@@ -208,6 +208,327 @@
     }
    ],
    "note": "**Clearance is U × V / P, with V as a flow rate, so a 24-hour volume has to be divided by 1440 minutes first.**\n\nThe work: V = 1440 mL / 1440 min = 1 mL/min. C = (50 mg/dL × 1 mL/min) / 2 mg/dL = 25 mL/min.\n\n25 mL/min: true. Matches the calculation above.\n\n30 mL/min: false. Too high; U × V / P gives 25.\n\n35 mL/min: false. Too high; U × V / P gives 25.\n\n40 mL/min: false. Too high; U × V / P gives 25.\n\n45 mL/min: false. Too high; U × V / P gives 25.\n\n50 mL/min: false. That's U × V with the plasma creatinine left out (or P taken as 1)."
+  },
+  {
+   "id": "renal-w01-lec04-q06",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "A healthy volunteer receives a continuous infusion of inulin and of a new investigational compound that is not bound to plasma proteins and is freely filtered at the glomerulus. Once plasma levels are stable, timed urine and plasma samples give the following clearances:\n\n[[labs 0]]\n\nWhich of the following best describes how the kidney handles the compound?",
+   "choices": [
+    "Filtered and neither reabsorbed nor secreted",
+    "Filtered and also secreted into the tubule",
+    "Filtered and partly reabsorbed",
+    "Filtered and completely reabsorbed",
+    "Not filtered and cleared only by secretion"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Clearance is the volume of plasma completely cleared of a substance per unit time, urine concentration times urine flow divided by plasma concentration. Inulin is freely filtered and neither reabsorbed nor secreted, so its excretion equals what is filtered and its clearance equals GFR, here 125 mL/min.</p><p>Urinary excretion equals filtered load minus reabsorption plus secretion. A freely filtered substance whose clearance exceeds GFR must be leaving the plasma by a second route on top of filtration: tubular secretion. This is the pattern the lecture gives for organic acids and bases. Clearance equal to GFR means neither reabsorbed nor secreted, below GFR means net reabsorption, and zero means complete reabsorption.</p>",
+    "table": null,
+    "why": [
+     "A substance neither reabsorbed nor secreted has a clearance equal to inulin clearance, not higher.",
+     "",
+     "Partial reabsorption makes excretion less than the filtered load, giving a clearance below GFR.",
+     "Complete reabsorption, as with glucose and amino acids, gives a clearance of zero.",
+     "The compound is stated to be freely filtered, so filtration contributes to its clearance."
+    ],
+    "takeaway": "Comparing a freely filtered substance's clearance with GFR (inulin clearance) shows its tubular handling: equal means neither reabsorbed nor secreted, lower means net reabsorption, higher means net secretion.",
+    "topic": "Clearance and renal handling",
+    "subject": "Physiology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Inulin clearance",
+      "125 mL/min"
+     ],
+     [
+      "Compound clearance",
+      "310 mL/min"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w01-lec04-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "A 45-year-old man with stable muscle mass has a serum creatinine of 1.0 mg/dL (normal 0.7 to 1.3). After an abrupt kidney injury, his glomerular filtration rate falls by half and then stays stable at that new level for several weeks. His diet, activity and muscle mass do not change.\n\nCompared with before the injury, which of the following best describes his creatinine values once a new steady state is reached?",
+   "choices": [
+    "Serum creatinine unchanged; urinary creatinine excretion half the previous rate",
+    "Serum creatinine about 1.5 mg/dL; urinary creatinine excretion three quarters of the previous rate",
+    "Serum creatinine about 4 mg/dL; urinary creatinine excretion twice the previous rate",
+    "Serum creatinine about 2 mg/dL; urinary creatinine excretion half the previous rate",
+    "Serum creatinine about 2 mg/dL; urinary creatinine excretion the same as before"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Creatinine is a by-product of muscle metabolism, produced at a fairly constant rate, and is cleared almost entirely by filtration. When GFR suddenly halves, the kidneys filter and excrete half as much creatinine at first, so production exceeds excretion and creatinine accumulates in the plasma.</p><p>As plasma creatinine rises, each milliliter filtered carries more creatinine, and excretion climbs back up. A steady state returns when excretion again equals production, which happens when plasma creatinine has doubled, because plasma creatinine is inversely proportional to GFR. At that point the daily amount excreted is the same as before the injury; only the plasma level is higher.</p>",
+    "table": null,
+    "why": [
+     "Plasma creatinine cannot stay the same while filtration is halved and production continues.",
+     "A 50% rise would leave filtered creatinine below production, so it would keep climbing until it doubles.",
+     "Excretion at steady state must equal production, which has not changed, so it cannot be twice the previous rate.",
+     "Halved excretion happens only in the first moments after the injury; at steady state excretion returns to equal production.",
+     ""
+    ],
+    "takeaway": "Plasma creatinine is inversely proportional to GFR: when GFR halves, plasma creatinine doubles at the new steady state, while urinary creatinine excretion returns to equal its unchanged production.",
+    "topic": "Serum creatinine after a fall in GFR",
+    "subject": "Physiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "renal-w01-lec04-q08",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "In a research study, a healthy volunteer has GFR measured by inulin clearance and by a timed 24-hour urine creatinine clearance on the same day. Inulin clearance is 120 mL/min and creatinine clearance is 136 mL/min. He is then given a drug that blocks organic cation secretion in the proximal tubule. Over the next days his serum creatinine rises slightly, his creatinine clearance falls toward 120 mL/min, and his inulin clearance is unchanged.\n\nWhich of the following best explains these findings?",
+   "choices": [
+    "A small amount of creatinine is normally secreted by the tubule",
+    "The drug lowered his true glomerular filtration rate",
+    "Creatinine is partly reabsorbed in the collecting duct",
+    "Inulin is partly secreted and so overestimates filtration",
+    "The drug increased his muscle production of creatinine"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Inulin is the reference substance for GFR because it is freely filtered and is neither reabsorbed nor secreted. Creatinine is cleared almost entirely by filtration, but a small amount is also secreted into the tubule. Because excretion is slightly more than the filtered load, creatinine clearance runs a little above the true GFR, which is the gap seen at baseline.</p><p>Blocking that secretion removes the extra route. Creatinine clearance drops toward inulin clearance and serum creatinine rises slightly, even though true filtration, shown by the unchanged inulin clearance, has not changed. A small rise in serum creatinine therefore does not always mean the kidneys are filtering less.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Unchanged inulin clearance shows that true filtration did not change.",
+     "Reabsorption would make creatinine clearance lower than inulin clearance, the opposite of the baseline result.",
+     "Inulin is neither secreted nor reabsorbed, which is why it is the gold standard for GFR.",
+     "Increased production would raise excretion as well, and it would not make clearance fall toward inulin clearance."
+    ],
+    "takeaway": "Creatinine is freely filtered and also secreted in small amounts, so creatinine clearance slightly overestimates GFR; blocking its secretion raises serum creatinine without any change in true filtration.",
+    "topic": "Creatinine secretion and clearance",
+    "subject": "Physiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "renal-w01-lec04-q09",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "A 19-year-old woman is brought to the emergency department with 2 weeks of increased thirst, frequent urination and a 4-kg weight loss. She has no history of kidney disease. Laboratory studies show:\n\n[[labs 0]]\n\nWhich of the following best explains the glucose in her urine?",
+   "choices": [
+    "Glucose is secreted into the tubule when plasma levels are high",
+    "The glomerular barrier becomes permeable to glucose in hyperglycemia",
+    "Basolateral glucose transporters in the proximal tubule are inhibited",
+    "Filtered glucose exceeds the capacity of proximal sodium-glucose transporters",
+    "Glucose reabsorption shifts from the proximal tubule to the collecting duct"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Glucose is freely filtered, so the filtered load rises in direct proportion to plasma glucose. Normally the proximal tubule reabsorbs all of it, mainly through apical sodium-glucose cotransporters, and no glucose appears in urine. Reabsorption by carriers is limited, however: once the carrier proteins are saturated, the system has reached its transport maximum (about 375 mg/min for glucose).</p><p>In uncontrolled diabetes mellitus the filtered load is far above that capacity, so the excess glucose stays in the tubule and is excreted. The unreabsorbed glucose also holds water in the lumen, which is why she has polyuria and thirst. Her kidneys are normal; the problem is that the load exceeds what a healthy proximal tubule can carry.</p>",
+    "table": null,
+    "why": [
+     "Glucose is filtered and reabsorbed, not secreted; its excretion comes from what escapes reabsorption.",
+     "Glucose is a small, freely filtered solute at any plasma level; the barrier does not change.",
+     "Nothing inhibits the basolateral transporters; they and the apical carriers are simply saturated.",
+     "",
+     "Glucose is reabsorbed in the proximal tubule; no downstream segment takes over."
+    ],
+    "takeaway": "Glucose reabsorption is carrier mediated and saturable: when the filtered load exceeds the transport maximum of the proximal sodium-glucose transporters, as in uncontrolled diabetes, glucose appears in the urine.",
+    "topic": "Transport maximum and glucosuria",
+    "subject": "Physiology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Plasma glucose",
+      "520 mg/dL (normal 70 to 100)"
+     ],
+     [
+      "Serum creatinine",
+      "0.8 mg/dL (normal 0.6 to 1.1)"
+     ],
+     [
+      "Urine glucose",
+      "4+ (normal negative)"
+     ],
+     [
+      "Urine protein",
+      "Negative"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w01-lec04-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "Proximal tubule cells grown as a sealed layer on a porous filter separate an apical chamber from a basolateral chamber. Glucose added to the apical chamber is taken up into the cells against its concentration gradient and passes to the basolateral side. Uptake stops when sodium is removed from the apical solution. Ouabain, a drug that inhibits the sodium-potassium ATPase, is then added to the basolateral chamber only.\n\nWhich of the following is the most likely effect of ouabain on apical glucose uptake?",
+   "choices": [
+    "Increased, because more sodium remains outside the cell to drive uptake",
+    "Unchanged, because the apical transporter does not use ATP directly",
+    "Unchanged, because ouabain acts only on the basolateral membrane",
+    "Increased, because intracellular sodium accumulates and drives exchange",
+    "Decreased, because the sodium gradient that powers the cotransporter dissipates"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Glucose uptake that runs against its gradient and requires apical sodium is secondary active transport through a sodium-glucose symporter. The symporter does not use ATP itself; it couples the downhill movement of sodium into the cell to the uphill movement of glucose.</p><p>That sodium gradient is created by primary active transport: the basolateral sodium-potassium ATPase pumps 3 sodium ions out of the cell and 2 potassium ions in for each ATP. Inhibiting the pump lets intracellular sodium rise, the inward sodium gradient collapses and apical glucose uptake falls, even though the drug never touches the apical membrane.</p>",
+    "table": null,
+    "why": [
+     "Sodium outside the cell only drives uptake if intracellular sodium is kept low, which requires the pump.",
+     "Although the symporter uses no ATP directly, it depends on the gradient the ATP-driven pump creates.",
+     "The basolateral pump sets the gradient that the apical transporter uses, so a basolateral drug still affects apical uptake.",
+     "Rising intracellular sodium reduces, rather than increases, the driving force for sodium-coupled uptake.",
+     ""
+    ],
+    "takeaway": "Secondary active cotransporters such as SGLT use the inward sodium gradient created by the basolateral sodium-potassium ATPase (primary active transport), so inhibiting the pump indirectly stops apical glucose uptake.",
+    "topic": "Secondary active transport depends on Na-K-ATPase",
+    "subject": "Physiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "renal-w01-lec04-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "A healthy volunteer filters about 25,500 mEq of sodium per day and normally reabsorbs about 99.4% of it, excreting about 150 mEq per day. An investigational drug lowers fractional sodium reabsorption from 99.4% to 98.4% without changing the glomerular filtration rate or the filtered load.\n\nWhich of the following best describes the change in his daily urinary sodium excretion?",
+   "choices": [
+    "It rises by about 1%, matching the change in reabsorption",
+    "It is unchanged because the filtered load is unchanged",
+    "It falls because more sodium is retained in the plasma",
+    "It rises to roughly 2.5 to 3 times the baseline value",
+    "It rises about 100-fold because reabsorption is nearly complete"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Excretion is the small difference between two very large numbers: filtered load minus reabsorption (plus any secretion). Because the kidney filters a huge amount of sodium and returns almost all of it, a change that looks tiny as a share of reabsorption is large compared with what normally reaches the urine.</p><p>At 99.4% reabsorption, 0.6% of the filtered load (about 150 mEq) is excreted. At 98.4%, 1.6% is excreted, about 400 mEq per day, so excretion rises to roughly 2.5 to 3 times baseline. This is the first principle of tubular reabsorption in the lecture: small changes in filtration or reabsorption cause large changes in urinary excretion, which is also why the kidney must tightly regulate both.</p>",
+    "table": null,
+    "why": [
+     "The 1% change applies to the filtered load, which is enormous, so excretion changes by far more than 1%.",
+     "An unchanged filtered load does not fix excretion; less reabsorption leaves more sodium in the tubule.",
+     "Reducing reabsorption returns less sodium to the blood, so excretion increases rather than falls.",
+     "",
+     "A 100-fold rise would require excreting most of the filtered load, far more than a 1% drop in reabsorption allows."
+    ],
+    "takeaway": "Because the kidney filters and reabsorbs very large amounts of solute, small changes in GFR or fractional reabsorption produce large proportional changes in urinary excretion.",
+    "topic": "Small changes in reabsorption, large changes in excretion",
+    "subject": "Physiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "renal-w01-lec04-q12",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "A healthy volunteer receives continuous infusions of inulin and of para-aminohippuric acid (PAH) at a low plasma concentration. Measurements are made before and 30 minutes after an intravenous drug is given. Systemic blood pressure does not change, and the drug has no direct effect on tubular transport.\n\n[[labs 0]]\n\nWhich action of the drug best explains these results?",
+   "choices": [
+    "Dilation of the afferent arteriole",
+    "Constriction of the afferent arteriole",
+    "Constriction of the efferent arteriole",
+    "Dilation of the efferent arteriole",
+    "Increased hydrostatic pressure in Bowman's space"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Inulin is freely filtered and neither reabsorbed nor secreted, so its clearance measures GFR, which is unchanged. PAH is removed by filtration plus proximal secretion so completely (about 90% in one pass) that its clearance estimates effective renal plasma flow. A fall in PAH clearance with GFR held constant means plasma flow fell while filtration was preserved, so filtration fraction (GFR divided by plasma flow) rose.</p><p>The arteriolar change that lowers renal blood flow while raising glomerular capillary hydrostatic pressure enough to hold GFR is moderate efferent constriction, the effect of angiotensin II at modest levels. Afferent constriction would lower both flow and GFR, and dilation of either arteriole would raise flow.</p>",
+    "table": null,
+    "why": [
+     "Afferent dilation raises both renal blood flow and GFR, but PAH clearance fell.",
+     "Afferent constriction lowers glomerular pressure, so GFR would fall along with flow.",
+     "",
+     "Efferent dilation raises renal blood flow and lowers glomerular pressure and GFR.",
+     "A higher Bowman's space pressure opposes filtration, so GFR would fall rather than stay at 125 mL/min."
+    ],
+    "takeaway": "PAH clearance estimates effective renal plasma flow and inulin clearance measures GFR; a fall in plasma flow with GFR maintained (rising filtration fraction) is the signature of moderate efferent arteriolar constriction.",
+    "topic": "PAH, inulin and filtration fraction",
+    "subject": "Physiology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "",
+      "Before",
+      "After"
+     ],
+     [
+      "Inulin clearance",
+      "125 mL/min",
+      "125 mL/min"
+     ],
+     [
+      "PAH clearance",
+      "585 mL/min",
+      "420 mL/min"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w01-lec04-q13",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "A 56-year-old man with type 2 diabetes mellitus is started on a new oral agent. Three months later his fasting plasma glucose has fallen from 190 to 130 mg/dL (normal 70 to 100), yet his urine now tests strongly positive for glucose, which it did not before. He has lost 3 kg and urinates slightly more often. Studies of this drug class show that only about half of filtered glucose is excreted, even though the drug blocks its target nearly completely.\n\nWhich transporter is most responsible for reclaiming the filtered glucose that is not excreted while he takes this drug?",
+   "choices": [
+    "GLUT2 on the apical membrane of the early proximal tubule",
+    "SGLT1 on the brush border of the late proximal tubule",
+    "SGLT2 on the brush border of the early proximal tubule",
+    "NKCC2 on the apical membrane of the thick ascending limb",
+    "GLUT1 on the apical membrane of the late proximal tubule"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Marked glucosuria despite a lower plasma glucose means the kidney is reabsorbing less glucose at a given load, which is what an inhibitor of the sodium-glucose cotransporter 2 (SGLT2) does. SGLT2 sits on the brush border of the early proximal tubule (S1) and normally reabsorbs about 90% of filtered glucose by secondary active transport.</p><p>When SGLT2 is blocked, more glucose reaches the late proximal tubule (S3), where SGLT1 on the brush border normally reabsorbs the remaining 10%. SGLT1 increases its uptake when more glucose is delivered to it, which is why blocking SGLT2 does not cause all filtered glucose to be lost. Glucose then leaves the cells across the basolateral membrane by facilitated diffusion through GLUT2 early and GLUT1 late.</p>",
+    "table": null,
+    "why": [
+     "GLUT2 is basolateral and moves glucose out of the cell by facilitated diffusion; it is not an apical uptake transporter.",
+     "",
+     "SGLT2 is the drug's target, so it is the transporter that is blocked.",
+     "NKCC2 moves sodium, potassium and chloride in the thick ascending limb, not glucose.",
+     "GLUT1 is basolateral in the late proximal tubule and handles glucose exit, not apical uptake."
+    ],
+    "takeaway": "SGLT2 in the early proximal tubule reabsorbs about 90% of filtered glucose and SGLT1 in the late proximal tubule the rest; when SGLT2 is inhibited, SGLT1 reclaims more of the extra glucose delivered to it, and GLUT2/GLUT1 handle basolateral exit.",
+    "topic": "SGLT2 and SGLT1 along the proximal tubule",
+    "subject": "Physiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "renal-w01-lec04-q14",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 04 slides",
+   "stem": "In a micropuncture study of a rat with normal hydration, tubular fluid is sampled at several points along one long-looped nephron. Fluid at the end of the proximal tubule has an osmolality of 300 mOsm/kg, about the same as plasma. Fluid at the bend of the loop deep in the medulla is about 1200 mOsm/kg. Fluid collected from the very beginning of the distal convoluted tubule is about 100 mOsm/kg.\n\nWhich property of the segment just upstream of the last sample best explains its low osmolality?",
+   "choices": [
+    "Apical sodium-potassium-chloride cotransport with very low water permeability",
+    "Isosmotic reabsorption of sodium and water in equal proportion",
+    "High water permeability with little solute reabsorption",
+    "Water reabsorption through channels inserted by antidiuretic hormone",
+    "Sodium reabsorption through epithelial sodium channels under aldosterone control"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The three samples trace how each segment treats water and solute. The proximal tubule reabsorbs about 65% of sodium and water together, so fluid leaving it is still near 300 mOsm/kg. The descending limb is highly permeable to water but not to most solutes, so water leaves into the hyperosmotic medulla and the fluid concentrates to about 1200 mOsm/kg at the bend.</p><p>The fluid then rises through the ascending limb, whose thick segment reabsorbs about 25% of filtered sodium, chloride and potassium through the apical NKCC2 cotransporter while being impermeable to water. Solute leaves and water stays behind, so the fluid arriving at the distal tubule is dilute (about 100 mOsm/kg). The early distal tubule continues this dilution through NCC, which is why it is called the diluting segment.</p>",
+    "table": "<table><tr><th>Segment</th><th>Main transport</th><th>Water permeability</th><th>Tubular fluid</th></tr><tr><td>Proximal tubule</td><td>About 65% of sodium and water, nearly all glucose and amino acids</td><td>High</td><td>Isosmotic (about 300)</td></tr><tr><td>Thin descending limb</td><td>Little solute</td><td>High</td><td>Concentrated (up to about 1200)</td></tr><tr><td>Thick ascending limb</td><td>About 25% of sodium, potassium, chloride through NKCC2</td><td>Impermeable</td><td>Diluted (about 100)</td></tr><tr><td>Early distal tubule</td><td>About 5% of sodium chloride through NCC</td><td>Low</td><td>Further diluted</td></tr><tr><td>Late distal tubule and collecting duct</td><td>Principal cells: sodium in, potassium out; intercalated cells: acid-base</td><td>Set by antidiuretic hormone</td><td>Depends on hormonal state</td></tr></table>",
+    "why": [
+     "",
+     "Isosmotic reabsorption describes the proximal tubule, which leaves fluid near plasma osmolality, not at 100 mOsm/kg.",
+     "High water permeability with little solute transport describes the descending limb, which concentrates the fluid.",
+     "Antidiuretic hormone regulated water reabsorption occurs in the collecting duct, downstream of this sample.",
+     "Aldosterone-regulated sodium reabsorption through epithelial sodium channels is a feature of the late distal tubule and collecting duct, downstream of this sample."
+    ],
+    "takeaway": "Tubular fluid is isosmotic leaving the proximal tubule, concentrated at the loop bend by water exit from the descending limb, and diluted to about 100 mOsm/kg by NKCC2 solute reabsorption in the water-impermeable thick ascending limb.",
+    "topic": "Segment transport and tubular fluid osmolality",
+    "subject": "Physiology"
+   },
+   "figures": []
   }
  ]
 }

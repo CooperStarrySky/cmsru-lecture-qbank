@@ -1,0 +1,666 @@
+{
+ "lecture_id": "renal-w03-lec17",
+ "block": "RENAL",
+ "week": 3,
+ "lecture": "17 Acid-Base Introduction",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "renal-w03-lec17-q01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 34-year-old man runs sprints until exhausted. Blood drawn right afterward shows a rise in lactate. His lungs and breathing control are normal, and he is breathing faster than at rest.\n\n[[labs 0]]\n\nWhich change in his blood best describes how the main extracellular buffer handled the added acid?",
+   "choices": [
+    "Bicarbonate fell while carbon dioxide was blown off by the lungs",
+    "Bicarbonate rose as carbonic acid released more of it into the plasma",
+    "Carbon dioxide rose and stayed high while bicarbonate was unchanged",
+    "Carbonic acid built up in plasma and became the main acid present",
+    "Phosphate took up most of the protons while bicarbonate was unchanged"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The main extracellular buffer is CO2 + H2O, carbonic acid, then HCO3- + H+. When lactic acid adds protons, they combine with bicarbonate and push the reaction to the left, toward carbonic acid and then CO2 and water (carbonic anhydrase speeds this up). With intact breathing, the extra CO2 is blown off, so it does not accumulate.</p><p>The net result is that only the bicarbonate concentration changes: it falls by roughly the amount of acid buffered. Carbonic acid stays at a negligible concentration because it is converted to CO2 so quickly. The buffer blunts the fall in pH but cannot reduce it to zero, and eventually it can be overcome.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Added acid consumes bicarbonate; it does not raise it.",
+     "With intact respiration, CO2 from buffering is exhaled, not retained.",
+     "Carbonic acid stays at a very low concentration because it is rapidly converted to CO2 and water.",
+     "Phosphate is a buffer, but the bicarbonate system with its near-unlimited CO2 exit is the main one, and bicarbonate does fall."
+    ],
+    "takeaway": "With intact respiration, an added acid is buffered by bicarbonate, the resulting CO2 is exhaled, and the net change is a fall in bicarbonate.",
+    "topic": "The bicarbonate and carbon dioxide buffer",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Rest",
+      "After sprints",
+      "Normal"
+     ],
+     [
+      "Lactate",
+      "1.0 mmol/L",
+      "9.0 mmol/L",
+      "0.5 to 2.2 mmol/L"
+     ],
+     [
+      "Arterial pH",
+      "7.41",
+      "7.33",
+      "7.35 to 7.45"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A student calculates acid excretion for a person who eats a typical diet producing about 100 mmol of nonvolatile acid per day. The lowest urine pH the kidney can reach is about 4.4, which corresponds to a free proton concentration of about 0.04 mmol/L. At a urine volume of 1.5 L/day, that is about 0.06 mmol of free protons per day.\n\nWhich conclusion about renal acid excretion follows from this calculation?",
+   "choices": [
+    "The lungs must excrete most of the dietary nonvolatile acid as carbon dioxide",
+    "Urine pH must fall well below 4.4 in people who eat a high-protein diet",
+    "Protons must be carried in the urine bound to bases such as phosphate and ammonia",
+    "The proximal tubule must excrete the daily acid load as free protons",
+    "Urine output must rise to several liters per day to clear the acid load"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>At the lowest achievable urine pH of 4.4, each liter carries only about 0.04 mmol of free protons. Excreting 100 mmol of acid that way would need about 2,500 L of urine a day, which is impossible. The kidney therefore cannot get rid of dietary acid as free H+.</p><p>Instead, the secreted proton is bound to a urinary base and carried out: filtered phosphate (HPO4 2- becomes H2PO4-, about 40 mmol a day) and ammonia (NH3 becomes NH4+). For each proton excreted this way, a bicarbonate is returned to the blood. Only volatile acid (carbonic acid, as CO2) can leave by the lungs; nonvolatile acid must leave by the kidney.</p>",
+    "table": null,
+    "why": [
+     "The lungs remove only volatile acid (CO2); dietary nonvolatile acid must be excreted by the kidney.",
+     "Urine pH cannot go below about 4.4, so lowering it further is not the solution.",
+     "",
+     "The proximal tubule mainly reclaims filtered bicarbonate; free protons alone cannot carry the load anywhere in the nephron.",
+     "Clearing the load as free protons would need about 2,500 L of urine a day, not a few liters."
+    ],
+    "takeaway": "Because urine pH cannot fall below about 4.4, the kidney excretes acid bound to phosphate and ammonia rather than as free protons.",
+    "topic": "Why the kidney needs urinary buffers",
+    "subject": "Acid-Base"
+   },
+   "figures": []
+  },
+  {
+   "id": "renal-w03-lec17-q03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 39-year-old woman is receiving intravenous amphotericin B for a disseminated fungal infection. After 10 days she develops a metabolic acidosis with a normal anion gap. Despite the acidemia, her urine pH remains 6.5. She has not had diarrhea.\n\n[[labs 0]]\n\nWhich mechanism best explains her acid-base disorder?",
+   "choices": [
+    "The proximal tubule loses its ability to reclaim filtered bicarbonate",
+    "Carbonic anhydrase in proximal tubular cells is directly inhibited",
+    "Excess renin release activates aldosterone and H+ ATPase activity",
+    "Protons leak back from the collecting duct lumen through holes in cell membranes",
+    "Unmeasured organic anions accumulate from impaired drug metabolism"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A normal anion gap acidosis with a urine pH that stays high during acidemia means the collecting duct cannot acidify the urine: distal (type I) renal tubular acidosis. Amphotericin B makes holes in cell membranes, so protons that type A intercalated cells pump into the lumen leak back into the cell and blood. The gradient cannot be held, and net acid excretion falls.</p><p>The lecture lists three distal mechanisms: backflow of protons with amphotericin, dysfunction of H+ ATPase in autoimmune disease, and blocked ammonia diffusion in interstitial disease. Proximal (type II) RTA is a failure to reclaim bicarbonate instead.</p>",
+    "table": null,
+    "why": [
+     "Failure of proximal bicarbonate reclamation is proximal (type II) RTA, not the amphotericin mechanism.",
+     "Carbonic anhydrase deficiency is a cause of proximal RTA, not how amphotericin acts.",
+     "Aldosterone increases H+ ATPase activity, which would cause alkalosis, not acidosis.",
+     "",
+     "Accumulating unmeasured anions would raise the anion gap, and her gap is normal (10)."
+    ],
+    "takeaway": "Amphotericin B causes distal (type I) RTA because protons leak back through holes in the collecting duct cell membranes.",
+    "topic": "Amphotericin and distal acid secretion",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "137 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Chloride",
+      "112 mEq/L",
+      "98 to 106 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "15 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Urine pH",
+      "6.5",
+      "4.5 to 8.0"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 55-year-old woman in the intensive care unit was resuscitated with 9 L of 0.9% sodium chloride over 2 days for hypotension. Her blood pressure has stabilized, her lactate has normalized and her glucose is normal. She has no diarrhea and takes no new medications.\n\n[[labs 0]]\n\nWhich is the most likely cause of her day 3 acid-base disorder?",
+   "choices": [
+    "Lactic acidosis from tissue hypoperfusion",
+    "Ketoacidosis from prolonged fasting",
+    "Excessive sodium chloride administration",
+    "Uremic acidosis from acute kidney injury",
+    "Respiratory acidosis from fatigue"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>On day 3 her anion gap is 141 minus 117 minus 14, or 10, which is normal, while bicarbonate has fallen by 10 and chloride has risen by 14. A low bicarbonate with a normal gap and a matching rise in chloride is a normal gap (hyperchloremic) metabolic acidosis.</p><p>The lecture divides normal gap acidosis into renal causes (renal tubular acidosis, chronic kidney disease, hypoaldosteronism) and extra-renal causes (excessive sodium chloride administration, intestinal fistulas, diarrhea). After 9 L of saline with no diarrhea or new drugs, excessive sodium chloride is the cause.</p>",
+    "table": null,
+    "why": [
+     "Lactic acidosis raises the anion gap, and her lactate is normal.",
+     "Ketoacidosis adds beta-hydroxybutyrate and raises the anion gap.",
+     "",
+     "Uremia, as in renal failure, adds unmeasured anions and raises the gap.",
+     "Her disorder is metabolic, with a primary fall in bicarbonate."
+    ],
+    "takeaway": "Large-volume sodium chloride causes a normal anion gap metabolic acidosis, in which chloride rises as bicarbonate falls.",
+    "topic": "Normal anion gap metabolic acidosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Day 1",
+      "Day 3",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "139 mEq/L",
+      "141 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Chloride",
+      "103 mEq/L",
+      "117 mEq/L",
+      "98 to 106 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "24 mEq/L",
+      "14 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Lactate",
+      "1.2 mmol/L",
+      "1.1 mmol/L",
+      "0.5 to 2.2 mmol/L"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A healthy 28-year-old woman at 30 weeks of pregnancy has routine arterial blood gas testing as part of a research study. She feels well, has no fever, pain or anxiety, and her lungs are clear. Respiratory rate is 20/min.\n\n[[labs 0]]\n\nWhich is the most likely primary cause of this acid-base pattern?",
+   "choices": [
+    "Loss of upper gastrointestinal contents raising bicarbonate",
+    "Progesterone-driven stimulation of ventilation",
+    "Increased mineralocorticoid activity in the collecting duct",
+    "Chloride loss through the skin in sweat",
+    "Bicarbonate retention as compensation for retained carbon dioxide"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A high pH with a low carbon dioxide is respiratory alkalosis: CO2 is blown off, pushing the buffer reaction to the left and lowering the proton concentration. Her slightly low bicarbonate is the expected metabolic compensation, not the primary process.</p><p>The lecture lists pregnancy among the causes of respiratory alkalosis because of progesterone, which stimulates breathing (along with pain, tumors, hyperventilation, panic attacks and cirrhosis, where progesterone metabolism is decreased). Vomiting, mineralocorticoid excess, chloride loss in cystic fibrosis and post-hypercapnia states are metabolic alkalosis causes, with a high bicarbonate.</p>",
+    "table": null,
+    "why": [
+     "Vomiting causes a metabolic alkalosis with a high bicarbonate; hers is low.",
+     "",
+     "Mineralocorticoid excess causes a metabolic alkalosis with a high bicarbonate.",
+     "Chloride loss, as in cystic fibrosis, is a metabolic alkalosis cause.",
+     "Post-hypercapnia bicarbonate retention is a metabolic alkalosis; her CO2 is low, not high."
+    ],
+    "takeaway": "Respiratory alkalosis (high pH, low carbon dioxide) occurs in pregnancy from progesterone-driven hyperventilation, with a modest compensatory fall in bicarbonate.",
+    "topic": "Respiratory alkalosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Arterial pH",
+      "7.46",
+      "7.35 to 7.45"
+     ],
+     [
+      "Partial pressure of carbon dioxide",
+      "30 mm Hg",
+      "35 to 45 mm Hg"
+     ],
+     [
+      "Bicarbonate",
+      "21 mEq/L",
+      "22 to 28 mEq/L"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q06",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 46-year-old woman with dry eyes and dry mouth from Sjogren syndrome is found to have a chronic interstitial infiltrate in her kidneys. Her serum shows a low bicarbonate, and her urine pH stays above 6.0 even when she is acidemic. Ammonium excretion in the urine is low.\n\n[[labs 0]]\n\nDisruption of which step best explains her inability to excrete acid?",
+   "choices": [
+    "Uptake of filtered bicarbonate by the proximal tubule through carbonic anhydrase",
+    "Transport of chloride into the type B intercalated cell lumen in exchange for bicarbonate",
+    "Proximal tubular breakdown of glutamine taken up from the blood into ammonium",
+    "Uptake of filtered sodium by the thick ascending limb through the sodium-potassium-chloride cotransporter",
+    "Diffusion of ammonia from the medullary interstitium into the collecting duct lumen"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Her anion gap is 139 minus 113 minus 15, or 11, so this is a normal anion gap metabolic acidosis, and the inappropriately high urine pH with low ammonium excretion points to distal renal tubular acidosis (type I). The lecture lists interstitial disease such as Sjogren syndrome as a cause because it blocks the diffusion of ammonia.</p><p>Normally ammonium made in the proximal tubule is reabsorbed in the thick ascending limb (standing in for potassium on the sodium-potassium-chloride cotransporter) and builds up in the medullary interstitium. Ammonia (NH3) then diffuses into the collecting duct lumen, where it traps protons secreted by type A intercalated cells as NH4+. If that diffusion is blocked, the protons cannot be carried out, urine acid excretion falls and the blood stays acidemic.</p>",
+    "table": null,
+    "why": [
+     "Failure to reclaim bicarbonate proximally is proximal (type II) RTA, which lets urine pH fall once serum bicarbonate drops.",
+     "Type B cells secrete bicarbonate and have a relatively small role; their failure would not cause acidosis.",
+     "Glutamine breakdown is proximal and is increased, not blocked, by acidosis; it is not what interstitial disease disrupts here.",
+     "The thick ascending limb carries ammonium into the interstitium, but the lecture places this disease's block at ammonia diffusion.",
+     ""
+    ],
+    "takeaway": "Distal (type I) RTA from interstitial disease such as Sjogren syndrome results from blocked ammonia diffusion into the collecting duct, so protons cannot be trapped as ammonium.",
+    "topic": "Interstitial disease and distal ammonia handling",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "139 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Chloride",
+      "113 mEq/L",
+      "98 to 106 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "15 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Arterial pH",
+      "7.30",
+      "7.35 to 7.45"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 66-year-old man with back pain, anemia and a monoclonal protein spike on serum electrophoresis is found to have a metabolic acidosis. When he is given intravenous sodium bicarbonate to raise his serum level toward normal, large amounts of bicarbonate immediately appear in his urine.\n\n[[labs 0]]\n\nWhich normal renal process is most impaired in this patient?",
+   "choices": [
+    "Proton secretion by H+ ATPase in type A intercalated cells",
+    "Reclamation of filtered bicarbonate in the proximal tubule",
+    "Bicarbonate secretion by type B intercalated cells",
+    "Ammonium production from glutamine in the collecting duct",
+    "Sodium chloride reabsorption in the distal convoluted tubule"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The anion gap is 138 minus 111 minus 16, or 11, a normal anion gap metabolic acidosis. Bicarbonate spilling into the urine as soon as the serum level is raised means the kidney cannot hold on to filtered bicarbonate. The proximal tubule normally reclaims 80% to 90% of the roughly 4,300 mEq of bicarbonate filtered daily, using proton secretion (sodium-hydrogen exchange and H+ ATPase) and carbonic anhydrase.</p><p>Failure of that step is proximal renal tubular acidosis (type II), and multiple myeloma, which his back pain, anemia and monoclonal protein suggest, is one of the causes the lecture lists, along with carbonic anhydrase deficiency, Sjogren syndrome and heavy metal toxicity. Distal (type I) RTA is a problem of acid secretion in the collecting duct instead.</p>",
+    "table": null,
+    "why": [
+     "Impaired H+ ATPase in type A cells is a distal (type I) RTA mechanism.",
+     "",
+     "Type B cells secrete bicarbonate; losing them would not cause acidosis.",
+     "Ammonium production from glutamine happens in the proximal tubule, and its failure would not cause immediate bicarbonate spilling.",
+     "Distal sodium chloride reabsorption is not the step that reclaims filtered bicarbonate."
+    ],
+    "takeaway": "Proximal (type II) RTA is failure to reclaim filtered bicarbonate in the proximal tubule; causes include multiple myeloma and carbonic anhydrase deficiency.",
+    "topic": "Proximal (type II) renal tubular acidosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "138 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Chloride",
+      "111 mEq/L",
+      "98 to 106 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "16 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Arterial pH",
+      "7.31",
+      "7.35 to 7.45"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q08",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 44-year-old woman has resistant hypertension despite three medications, including no diuretics. She reports muscle cramps. An adrenal mass is found on imaging, and plasma renin activity is suppressed.\n\n[[labs 0]]\n\nWhich renal effect contributes most directly to her elevated bicarbonate?",
+   "choices": [
+    "Increased H+ ATPase activity in type A intercalated cells",
+    "Increased bicarbonate secretion by type B intercalated cells",
+    "Reduced proton secretion in the proximal tubule from hypokalemia",
+    "Decreased glutamine breakdown in the proximal tubule",
+    "Reduced filtration of bicarbonate at the glomerulus"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Resistant hypertension, an adrenal mass, suppressed renin, hypokalemia and a metabolic alkalosis describe primary hyperaldosteronism. Aldosterone increases H+ ATPase activity in type A intercalated cells, so more protons are secreted into the urine. For every proton secreted, a new bicarbonate is returned to the blood, and serum bicarbonate rises.</p><p>The resulting hypokalemia adds to the problem: low potassium lowers intracellular pH, which promotes acid secretion in the proximal tubule and increases glutamine breakdown, producing more ammonium for excretion and more new bicarbonate. Both feed the alkalosis.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Type B cells secreting more bicarbonate would lower serum bicarbonate, not raise it.",
+     "Hypokalemia increases, not reduces, proximal acid secretion.",
+     "Hypokalemia increases glutamine breakdown, which adds bicarbonate; it is not decreased.",
+     "Bicarbonate filtration is not reduced; filtered load actually rises with serum bicarbonate."
+    ],
+    "takeaway": "Aldosterone excess causes metabolic alkalosis by increasing H+ ATPase activity in type A intercalated cells, and the hypokalemia it causes increases proximal acid secretion and ammoniagenesis.",
+    "topic": "Aldosterone excess and metabolic alkalosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "144 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Potassium",
+      "2.9 mEq/L",
+      "3.5 to 5.0 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "33 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Arterial pH",
+      "7.49",
+      "7.35 to 7.45"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q09",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 29-year-old man is brought to the emergency department confused and vomiting after drinking from an unlabeled bottle in his garage. He has no history of diabetes and has not had diarrhea. He is breathing deeply and rapidly.\n\n[[labs 0]]\n\nWhich best explains his low bicarbonate?",
+   "choices": [
+    "Loss of bicarbonate replaced by chloride from the gastrointestinal tract",
+    "Failure of the proximal tubule to reclaim filtered bicarbonate",
+    "Retention of carbon dioxide from depressed breathing",
+    "Excess chloride from intravenous sodium chloride solutions",
+    "Addition of acids with unmeasured anions from a toxic alcohol"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The anion gap is sodium minus chloride minus bicarbonate: 140 minus 102 minus 8, or 30, well above the normal of about 12. Everyone has a gap, made up mostly of albumin; an elevated gap means an unmeasured anion has been added along with its proton. The proton consumes bicarbonate, while the anion takes bicarbonate's place in the electrical balance without raising chloride.</p><p>With a normal glucose, a normal lactate and an ingestion from a garage bottle, a toxic alcohol such as ethylene glycol or methanol is the likely source (both appear in the MUDPILES and GOLDMARK lists). Gastrointestinal loss, renal tubular acidosis and excess saline cause a normal gap acidosis, where chloride rises as bicarbonate falls.</p>",
+    "table": null,
+    "why": [
+     "Diarrheal bicarbonate loss causes a normal gap acidosis with high chloride; his chloride is normal.",
+     "Proximal RTA causes a normal gap, high chloride acidosis.",
+     "He is breathing deeply and rapidly, which lowers carbon dioxide, and this is a metabolic disorder.",
+     "Excess saline causes a normal gap acidosis with high chloride.",
+     ""
+    ],
+    "takeaway": "An elevated anion gap means acid with an unmeasured anion has been added (for example a toxic alcohol), whereas bicarbonate loss raises chloride and leaves the gap normal.",
+    "topic": "High anion gap metabolic acidosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "140 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Chloride",
+      "102 mEq/L",
+      "98 to 106 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "8 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Glucose",
+      "96 mg/dL",
+      "70 to 110 mg/dL"
+     ],
+     [
+      "Lactate",
+      "1.6 mmol/L",
+      "0.5 to 2.2 mmol/L"
+     ],
+     [
+      "Arterial pH",
+      "7.12",
+      "7.35 to 7.45"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 69-year-old man with severe chronic obstructive pulmonary disease and long-standing carbon dioxide retention is intubated for a pneumonia flare. The ventilator is set to a high rate, and within 2 hours his carbon dioxide has been brought down to the normal range. He then has a brief seizure.\n\n[[labs 0]]\n\nWhich best explains his pH 2 hours after intubation?",
+   "choices": [
+    "New bicarbonate generated from glutamine during the past 2 hours",
+    "Respiratory alkalosis from overventilation below a normal carbon dioxide",
+    "Loss of acid in gastric secretions through a nasogastric tube",
+    "Kidney-retained bicarbonate, now unopposed by high carbon dioxide",
+    "Contraction of extracellular volume from sedation and positive pressure"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Before intubation he had chronic respiratory acidosis: retained CO2 pushes the buffer reaction to the right, and over days the kidney compensates by keeping more bicarbonate (36 mEq/L). The kidney's adjustment is slow, so when the ventilator rapidly lowers CO2 to normal, the high bicarbonate is left behind with nothing to balance it.</p><p>The result is a post-hypercapnic metabolic alkalosis, one of the lecture's causes of metabolic alkalosis: bicarbonate raised to compensate for an elevated CO2. His CO2 is normal, not low, so this is not respiratory alkalosis. Lowering CO2 gradually avoids this.</p>",
+    "table": null,
+    "why": [
+     "Bicarbonate is unchanged over the 2 hours; renal ammoniagenesis did not add new bicarbonate this quickly.",
+     "His CO2 is 40 mm Hg, which is normal, so this is not a respiratory alkalosis.",
+     "No gastric losses are described, and the bicarbonate did not rise.",
+     "",
+     "Volume contraction is not described and does not explain the pattern of a fixed bicarbonate with falling CO2."
+    ],
+    "takeaway": "Rapidly correcting chronic hypercapnia leaves the kidney's compensatory bicarbonate unopposed, causing a post-hypercapnic metabolic alkalosis.",
+    "topic": "Post-hypercapnic metabolic alkalosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Before intubation",
+      "2 hours after",
+      "Normal"
+     ],
+     [
+      "Arterial pH",
+      "7.32",
+      "7.58",
+      "7.35 to 7.45"
+     ],
+     [
+      "Partial pressure of carbon dioxide",
+      "72 mm Hg",
+      "40 mm Hg",
+      "35 to 45 mm Hg"
+     ],
+     [
+      "Bicarbonate",
+      "36 mEq/L",
+      "36 mEq/L",
+      "22 to 28 mEq/L"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 26-year-old woman has vomited repeatedly for 5 days. She is lightheaded on standing; blood pressure is 96/60 mm Hg and pulse 110/min. She takes no diuretics. Her vomiting has now stopped, yet the alkalosis persists over the next day while she drinks only water. She is given intravenous isotonic saline (0.9% sodium chloride) with no potassium or bicarbonate, and within hours her urine bicarbonate rises and serum bicarbonate begins to fall.\n\n[[labs 0]]\n\nWhich mechanism best explains why the saline infusion allowed her to excrete bicarbonate?",
+   "choices": [
+    "Saline corrected hypokalemia, so proximal glutamine breakdown fell",
+    "Saline expanded volume and suppressed aldosterone-driven proton pumping by type A cells",
+    "Saline diluted serum bicarbonate, lowering its filtered load at the glomerulus",
+    "Saline increased respiratory drive, so more carbon dioxide was exhaled",
+    "Saline delivered chloride distally, so type B cells could secrete bicarbonate"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Vomiting started the alkalosis by removing acid from the stomach, but something must keep it going once vomiting stops, since a healthy kidney would normally spill excess bicarbonate. The key is the type B intercalated cell, which secretes bicarbonate into the lumen only in exchange for chloride. In hypovolemia the proximal nephron reabsorbs sodium chloride avidly, so very little chloride reaches the distal tubule, and her serum chloride of 84 mEq/L makes it worse. Without luminal chloride, the type B cell cannot excrete bicarbonate, and the alkalosis is maintained.</p><p>Isotonic saline supplies chloride and restores volume, so chloride again reaches the distal nephron and type B cells secrete bicarbonate within hours. Lower aldosterone and corrected potassium also help over time, but she received no potassium, and the immediate rise in urine bicarbonate is the type B cell at work.</p>",
+    "table": "<table><tr><th>Phase</th><th>What happens</th></tr><tr><td>Generation</td><td>Vomiting removes gastric acid, raising serum bicarbonate</td></tr><tr><td>Maintenance</td><td>Hypovolemia increases proximal NaCl uptake; little chloride reaches type B cells, so bicarbonate is not excreted</td></tr><tr><td>Correction</td><td>Saline restores volume and distal chloride; type B cells exchange chloride for bicarbonate</td></tr></table>",
+    "why": [
+     "She received no potassium, so her hypokalemia was not corrected in those hours.",
+     "Lower aldosterone reduces proton secretion over time, but it does not explain the rapid appearance of bicarbonate in the urine.",
+     "A lower filtered load would reduce, not raise, the bicarbonate reaching the urine.",
+     "Saline has no meaningful effect on breathing, and exhaling CO2 would not raise urine bicarbonate.",
+     ""
+    ],
+    "takeaway": "Hypovolemia maintains metabolic alkalosis because type B intercalated cells secrete bicarbonate only in exchange for luminal chloride, which saline restores.",
+    "topic": "Chloride and the maintenance of metabolic alkalosis",
+    "subject": "Acid-Base"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "136 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Potassium",
+      "3.2 mEq/L",
+      "3.5 to 5.0 mEq/L"
+     ],
+     [
+      "Chloride",
+      "84 mEq/L",
+      "98 to 106 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "38 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Arterial pH",
+      "7.52",
+      "7.35 to 7.45"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "renal-w03-lec17-q12",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 17 slides",
+   "stem": "A 31-year-old man with type 1 diabetes recovers from a week of mild, persistent ketoacidosis managed as an outpatient. During that week his serum bicarbonate stayed near 17 mEq/L (normal 22 to 28). His urine pH was already at about 4.6 (range 4.5 to 8.0) on day 1 and stayed there all week, and his urinary phosphate excretion did not change, yet his daily net acid excretion roughly tripled by day 7.\n\nWhich renal adaptation best accounts for the rise in his acid excretion?",
+   "choices": [
+    "Increased proximal glutamine breakdown, excreting ammonium and making new bicarbonate",
+    "Further lowering of urine pH so that more free protons leave in each liter",
+    "Increased binding of secreted protons to filtered phosphate, excreted as titratable acid",
+    "Increased bicarbonate secretion by type B intercalated cells in the collecting duct",
+    "Increased reclamation of filtered bicarbonate by the thick ascending limb of the loop of Henle"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Free protons cannot carry much acid: at the lowest urine pH of about 4.4 a liter holds only about 0.04 mmol, and his urine pH was already near that floor and did not move. Phosphate buffering (titratable acid, about 40 mmol a day) depends on how much phosphate is filtered, and his phosphate excretion was unchanged. So neither of these can explain a tripling of acid excretion.</p><p>The adaptable system is ammonium. Acidemia lowers intracellular pH in proximal tubular cells, which increases breakdown of glutamine taken up from the blood into ammonium and bicarbonate. The ammonium is excreted (trapped in the collecting duct lumen as NH4+), and the bicarbonate returns to the blood as new bicarbonate, since it came without a proton. This is the kidney's main way to raise acid excretion over days.</p>",
+    "table": null,
+    "why": [
+     "",
+     "His urine pH stayed at about 4.6, near the floor, so free proton excretion could not rise meaningfully.",
+     "Titratable acid is limited by filtered phosphate, and his phosphate excretion did not change.",
+     "More bicarbonate secretion would add base to the urine, the opposite of excreting acid.",
+     "Reclaiming filtered bicarbonate only prevents loss; it does not create new bicarbonate or excrete acid."
+    ],
+    "takeaway": "Over days of acidemia the kidney raises acid excretion mainly by increasing proximal glutamine breakdown, excreting ammonium and generating new bicarbonate, since free protons and phosphate buffering are limited.",
+    "topic": "Ammoniagenesis as the adaptive response to acid loads",
+    "subject": "Acid-Base"
+   },
+   "figures": []
+  }
+ ]
+}
