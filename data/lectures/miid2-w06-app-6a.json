@@ -1360,6 +1360,1043 @@
     "deck": "06A Mycobacterial Diagnostics and Therapeutics"
    },
    "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 34-year-old man is evaluated for 5 weeks of cough, night sweats and a 4-kg weight loss. He moved to the United States from a country with a high incidence of tuberculosis 3 years ago. Temperature is 38.1 °C, pulse 96/min, respirations 18/min, and oxygen saturation 96% on room air. A chest radiograph shows a right upper lobe infiltrate without a cavity. Three induced sputum specimens collected 8 hours apart are all negative for acid-fast bacilli on smear. A nucleic acid amplification test (Xpert MTB/RIF) on the first specimen reports Mycobacterium tuberculosis detected and rifampin resistance not detected. Cultures are pending.\n\nWhich is the most appropriate interpretation of these results?",
+   "choices": [
+    "tuberculosis excluded by the three smears",
+    "presumptive pulmonary tuberculosis despite the smears",
+    "unconfirmed until a second amplification test",
+    "presumptive nontuberculous mycobacterial disease",
+    "a false positive caused by dead organisms"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The amplification test and the smear answer different questions. The <b>acid-fast smear</b> shows that mycobacteria are present, but it needs about <b>10,000 organisms per mL</b> and its <b>sensitivity against culture is only about 50%</b>, so negative smears lower the likelihood and the infectivity without excluding TB. The <b>nucleic acid amplification test</b> (Xpert MTB/RIF) detects <b>MTB DNA</b> and most rifampin resistance mutations, with a <b>very high positive predictive value</b> in respiratory specimens. The lecture's rule for combining them is direct: <b>amplification positive, even with a negative smear, is a presumptive diagnosis of MTB</b>. Here the smears are negative but the amplification test detects MTB, so he is managed as pulmonary TB. A positive test is not repeated, and cultures still go forward because only growth gives full susceptibility data.</p>",
+    "table": null,
+    "takeaway": "A positive TB amplification test means presumptive MTB even when AFB smears are negative; smears are only about 50% sensitive.",
+    "topic": "interpretations of results",
+    "subject": "Microbiology",
+    "why": [
+     "Smears miss about half of pulmonary TB and need about 10,000 organisms per mL",
+     "",
+     "A positive amplification test in sputum has a very high predictive value and is not repeated",
+     "NTM is presumed when the smear is positive and the amplification test is negative, the reverse of this pattern",
+     "Detecting dead organisms matters when a test is repeated during or after treatment, which he has not started"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Smears miss about half of pulmonary TB and need about 10,000 organisms per mL",
+      "if_right": "the smears had been the only test and the patient had no symptoms"
+     },
+     {
+      "choice": 2,
+      "why": "A positive amplification test in sputum has a very high predictive value and is not repeated",
+      "if_right": "the first test had been negative and suspicion stayed high"
+     },
+     {
+      "choice": 3,
+      "why": "NTM is presumed when the smear is positive and the amplification test is negative, the reverse of this pattern",
+      "if_right": "the smear had shown acid-fast bacilli and the amplification test had been negative"
+     },
+     {
+      "choice": 4,
+      "why": "Detecting dead organisms matters when a test is repeated during or after treatment, which he has not started",
+      "if_right": "he had finished a course of TB treatment before the test"
+     }
+    ],
+    "objective": "Understand Diagnostics for Mycobacterial Disease: Molecular testing: Nucleic Acid Amplification Tests",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      12,
+      14,
+      14,
+      13
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 47-year-old woman is being treated for pulmonary tuberculosis. She was treated for tuberculosis 6 years ago in another country and says she completed that course. Before her current treatment, a nucleic acid amplification test on sputum reported Mycobacterium tuberculosis detected with a rifampin resistance mutation. Her isolate was sent for sequencing, which found a single change in the rpoB gene and no mutations in katG, inhA, embB or pncA. Agar dilution testing on her cultured isolate later shows growth on rifampin-containing agar equal to 0.3% of growth on drug-free agar.\n\nWhich is the best interpretation of her rifampin results?",
+   "choices": [
+    "an rpoB mutation that does not cause phenotypic resistance",
+    "a mixed infection with a nontuberculous mycobacterium",
+    "multidrug-resistant tuberculosis acquired during therapy",
+    "resistance at a locus the sequencing does not examine",
+    "rifampin resistance missed by the agar dilution method"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Susceptibility can be measured two ways. <b>Phenotypic testing</b> grows the organism with the drug: by <b>agar dilution, susceptible means growth under 1%</b> of the growth on drug-free media. <b>Molecular testing</b> (Xpert for rpoB, sequencing panels, whole genome sequencing) looks for <b>known resistance mutations</b> and is much faster. The two can disagree, and the lecture names both directions. Some detected mutations <b>do not confer phenotypic resistance</b> (a false resistant result), and because <b>not every resistance locus is known</b>, a negative molecular test does not fully exclude resistance (a false susceptible result). Here the molecular tests flag rpoB, but the <b>organism grows at 0.3% on rifampin</b>, which is susceptible by the phenotypic definition. That is the first kind of discordance: a mutation that is detected but does not make the organism resistant.</p>",
+    "table": null,
+    "takeaway": "Molecular resistance tests can flag mutations that do not confer phenotypic resistance (false R) and can miss unknown loci (false S); phenotypic susceptible is under 1% growth on drug.",
+    "topic": "explanations of discordant results",
+    "subject": "Microbiology",
+    "why": [
+     "",
+     "The amplification test identified MTB and the result concerns one rpoB change in that isolate",
+     "MDR needs resistance to both isoniazid and rifampin, and no isoniazid mutation or phenotype is reported",
+     "Unknown loci explain a molecular test that misses resistance, but here the phenotype is susceptible",
+     "Agar dilution measures actual growth on the drug and called the isolate susceptible"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The amplification test identified MTB and the result concerns one rpoB change in that isolate",
+      "if_right": "the smear had been positive with a negative MTB amplification test"
+     },
+     {
+      "choice": 2,
+      "why": "MDR needs resistance to both isoniazid and rifampin, and no isoniazid mutation or phenotype is reported",
+      "if_right": "the isolate had grown on both isoniazid and rifampin agar"
+     },
+     {
+      "choice": 3,
+      "why": "Unknown loci explain a molecular test that misses resistance, but here the phenotype is susceptible",
+      "if_right": "sequencing had been negative while the isolate grew on the drug"
+     },
+     {
+      "choice": 4,
+      "why": "Agar dilution measures actual growth on the drug and called the isolate susceptible",
+      "if_right": "growth on rifampin agar had been 1% or more of drug-free growth"
+     }
+    ],
+    "objective": "Understand Diagnostics for Mycobacterial Disease: Antimicrobial Susceptibility and Resistance Testing",
+    "slides": {
+     "stem": [
+      13,
+      23
+     ],
+     "answer": [
+      25
+     ],
+     "distractors": [
+      22,
+      25,
+      43,
+      12
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 61-year-old woman with 6 weeks of cough and fatigue has a small left upper lobe nodule on chest CT. Temperature is 37.6 °C, pulse 84/min, and oxygen saturation 97% on room air. Three sputum specimens are smear negative for acid-fast bacilli and two nucleic acid amplification tests for Mycobacterium tuberculosis are negative. The specimens were liquefied, decontaminated and concentrated, then inoculated into both liquid and solid mycobacterial media. At 3 weeks the laboratory reports no growth in either medium, and the clinic asks whether the culture result can now be finalized.\n\nWhich is the most appropriate handling of these cultures?",
+   "choices": [
+    "finalize them once a third test is negative",
+    "replate them on routine bacterial media",
+    "finalize them as negative now",
+    "repeat decontamination and incubate 1 week",
+    "keep incubating them to 6 weeks"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Mycobacterial culture is slow because the organism is slow: <b>MTB doubles in 15 to 20 hours</b>, compared with minutes for ordinary bacteria. Respiratory specimens are <b>liquefied, decontaminated</b> (to kill other bacteria that would overgrow it) and <b>concentrated</b>, then put into <b>liquid and solid media</b>; liquid media grow about <b>twice as fast</b>. Species are grouped by growth rate on solid media: <b>rapid growers under 7 days</b>, intermediate 1 to 2 weeks, and <b>slow growers 2 to 8 weeks, which includes MTB</b>. For that reason <b>cultures are held for 6 weeks</b> before a negative result is reported. Here the smears and amplification tests are negative, which means TB is <b>not excluded</b> and the culture is the remaining test, so it keeps incubating to 6 weeks.</p>",
+    "table": null,
+    "takeaway": "Mycobacterial cultures are held 6 weeks because MTB is a slow grower (2 to 8 weeks), even with faster liquid media.",
+    "topic": "laboratory handling plans",
+    "subject": "Microbiology",
+    "why": [
+     "Negative smears and amplification tests do not exclude TB, so they cannot close out a culture",
+     "Routine media can grow some rapid-growing NTM, not slow-growing MTB",
+     "Liquid media speed growth about twofold, but MTB is a slow grower and cultures are held 6 weeks",
+     "Decontamination is a processing step before inoculation, and a week is still short of the 6-week hold",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Negative smears and amplification tests do not exclude TB, so they cannot close out a culture",
+      "if_right": "amplification tests had a perfect negative predictive value, which they do not"
+     },
+     {
+      "choice": 1,
+      "why": "Routine media can grow some rapid-growing NTM, not slow-growing MTB",
+      "if_right": "the concern had been a rapid grower showing filamentous Gram-positive rods"
+     },
+     {
+      "choice": 2,
+      "why": "Liquid media speed growth about twofold, but MTB is a slow grower and cultures are held 6 weeks",
+      "if_right": "the organism being sought were a rapid grower that appears within 7 days"
+     },
+     {
+      "choice": 3,
+      "why": "Decontamination is a processing step before inoculation, and a week is still short of the 6-week hold",
+      "if_right": "the cultures had been overgrown by other bacteria"
+     }
+    ],
+    "objective": "Understand Diagnostics for Mycobacterial Disease: AFB Cultures",
+    "slides": {
+     "stem": [
+      14,
+      15
+     ],
+     "answer": [
+      15
+     ],
+     "distractors": [
+      15,
+      19,
+      15,
+      14
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 72-year-old man had bladder cancer treated last year with instillations of live BCG into the bladder. He now has 6 weeks of fever, cough and weight loss. Chest radiograph shows a right upper lobe infiltrate without a cavity. Sputum is positive for acid-fast bacilli, and a nucleic acid amplification test detects the Mycobacterium tuberculosis complex with rifampin resistance not detected. He starts rifampin, isoniazid, pyrazinamide and ethambutol. At week 4 the reference laboratory identifies the isolate by sequencing as the BCG strain of Mycobacterium bovis.\n\nHow does this identification change his treatment plan?",
+   "choices": [
+    "ethambutol can stop for the rest of the course",
+    "a 4-month course with moxifloxacin can replace it",
+    "isoniazid alone can finish the course",
+    "the standard 6-month course is still enough",
+    "the course must run at least 9 months"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The length of a TB regimen hinges on <b>pyrazinamide</b>. Standard therapy gives <b>rifampin, isoniazid, pyrazinamide and ethambutol for 2 months</b>, then isoniazid and rifampin for 4. Pyrazinamide acts on <b>semi-dormant bacilli in acid pH</b>, speeds sterilization and adds the \"magic\" that lets the course <b>stop at 6 months, but only when rifampin plus pyrazinamide are both given in the first 2 months</b>; without them the <b>minimum is 9 months</b>. The MTB complex includes <b>M. bovis and its BCG strain</b>, which are <b>intrinsically resistant to pyrazinamide</b>. BCG is not given as a vaccine in the United States, but <b>live BCG is used to treat bladder cancer and can cause infection</b>. Once his isolate is identified as BCG, pyrazinamide has never been working, so the 6-month shortcut is gone and therapy runs at least 9 months, even though rifampin is active.</p>",
+    "table": null,
+    "takeaway": "M. bovis and BCG (including BCG from bladder cancer therapy) are intrinsically pyrazinamide resistant, so the course cannot be 6 months and runs at least 9.",
+    "topic": "changes to the treatment plan",
+    "subject": "Microbiology",
+    "why": [
+     "Ethambutol does not set the course length, and with pyrazinamide inactive it is one of only three working drugs while isoniazid susceptibility is unknown",
+     "The new 4-month regimen includes pyrazinamide, which cannot work against BCG",
+     "Single-drug isoniazid is a regimen for TB infection, never for TB disease",
+     "Six months requires effective pyrazinamide with rifampin early, and BCG is intrinsically pyrazinamide resistant",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ethambutol does not set the course length, and with pyrazinamide inactive it is one of only three working drugs while isoniazid susceptibility is unknown",
+      "if_right": "susceptibility had returned showing isoniazid and rifampin both active"
+     },
+     {
+      "choice": 1,
+      "why": "The new 4-month regimen includes pyrazinamide, which cannot work against BCG",
+      "if_right": "the strain had been pyrazinamide susceptible"
+     },
+     {
+      "choice": 2,
+      "why": "Single-drug isoniazid is a regimen for TB infection, never for TB disease",
+      "if_right": "he had a positive blood test with no symptoms and a normal radiograph"
+     },
+     {
+      "choice": 3,
+      "why": "Six months requires effective pyrazinamide with rifampin early, and BCG is intrinsically pyrazinamide resistant",
+      "if_right": "the isolate had been M. tuberculosis, which pyrazinamide acts on"
+     }
+    ],
+    "objective": "Treatment of TB Disease: Treatment Regimens",
+    "slides": {
+     "stem": [
+      17,
+      32
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      41,
+      41,
+      37,
+      42
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 39-year-old man with advanced HIV who stopped antiretroviral therapy 2 years ago has 6 weeks of fevers, drenching sweats, diarrhea and a 7-kg weight loss. He emigrated 10 years ago from a country with a high incidence of tuberculosis. Temperature is 38.9 °C and pulse 112/min. CD4 count is 22 cells/µL (normal 500-1,500). Hemoglobin is 9.1 g/dL (normal 13.5-17.5). Chest radiograph is clear. Mycobacterial blood cultures grow acid-fast bacilli after 17 days, forming non-pigmented colonies. A nucleic acid amplification test for Mycobacterium tuberculosis performed on the isolate is negative.\n\nWhich organism is most likely growing in his blood?",
+   "choices": [
+    "Mycobacterium avium complex",
+    "Mycobacterium marinum",
+    "Mycobacterium tuberculosis",
+    "Mycobacterium kansasii",
+    "Mycobacterium abscessus"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Nontuberculous mycobacteria (NTM) are <b>environmental organisms</b> sorted first by <b>growth rate</b> on solid media: <b>rapid growers appear in under 7 days</b>, slow growers take weeks. The slow growers include the <b>M. avium complex (MAC)</b>, the most common NTM in the United States, and the <b>pigmented</b> species <b>M. kansasii</b> and M. gordonae, whose colonies are yellow to orange. Each has a signature association, and for MAC it is <b>disseminated infection in advanced HIV</b>. Here the <b>blood isolate grew in 17 days</b> (a slow grower), its colonies are <b>non-pigmented</b>, and an <b>MTB amplification test on the isolate is negative</b>, so neither MTB nor a pigmented species fits. A profoundly low CD4 count with fevers, sweats, diarrhea and weight loss is the lecture's disseminated MAC picture.</p>",
+    "table": null,
+    "takeaway": "Disseminated slow-growing, non-pigmented NTM in advanced HIV with a negative MTB amplification test is M. avium complex.",
+    "topic": "mycobacterial species",
+    "subject": "Microbiology",
+    "why": [
+     "",
+     "Its association is fish tanks and aquariums, not disseminated disease in advanced HIV",
+     "The amplification test on the grown isolate is negative for MTB",
+     "It is a pigmented slow grower with yellow to orange colonies",
+     "A rapid grower appears within 7 days and is linked to surgical wound clusters"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Its association is fish tanks and aquariums, not disseminated disease in advanced HIV",
+      "if_right": "he had a hand lesion after cleaning an aquarium"
+     },
+     {
+      "choice": 2,
+      "why": "The amplification test on the grown isolate is negative for MTB",
+      "if_right": "the isolate had tested positive for MTB DNA"
+     },
+     {
+      "choice": 3,
+      "why": "It is a pigmented slow grower with yellow to orange colonies",
+      "if_right": "the colonies had been pigmented"
+     },
+     {
+      "choice": 4,
+      "why": "A rapid grower appears within 7 days and is linked to surgical wound clusters",
+      "if_right": "the culture had turned positive in under a week after a procedure"
+     }
+    ],
+    "objective": "Introduction to Non-Tuberculous Mycobacteria: NTM",
+    "slides": {
+     "stem": [
+      16,
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      17,
+      19,
+      20,
+      21
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t06",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 29-year-old woman with smear-positive pulmonary tuberculosis is in week 5 of rifampin, isoniazid, pyrazinamide and ethambutol under directly observed therapy. Her chest radiograph showed a right upper lobe infiltrate without a cavity. She feels better and has gained 2 kg. She reports mild aching in her knees, and serum uric acid is 7.9 mg/dL (normal 2.5-7.0); the joints look normal. Liver tests are normal. Phenotypic susceptibility testing on her culture has just returned: the isolate is susceptible to all four drugs she is taking.\n\nWhich drug can be stopped now without changing her planned 6-month course?",
+   "choices": [
+    "isoniazid alone",
+    "rifampin alone",
+    "pyrazinamide alone",
+    "ethambutol alone",
+    "pyrazinamide and ethambutol"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The standard regimen starts four drugs for four reasons. <b>Isoniazid and rifampin are the best drugs</b> and continue throughout. <b>Pyrazinamide</b> given with rifampin during the <b>first 2 months</b> adds the sterilizing \"magic\" that lets the total course stop at <b>6 months</b>; without it the minimum is 9. <b>Ethambutol is the hedge against isoniazid resistance</b>, which is common enough (about 10% of foreign-born and 5% of US-born cases) that rifampin should not be left exposed while results are pending. Her susceptibility results now show <b>isoniazid works</b>, so ethambutol has done its job and can stop. Her knee aching and slightly raised uric acid fit <b>pyrazinamide's</b> known effects, but they are mild, there is no gout, and stopping pyrazinamide at week 5 would cost her the 6-month course.</p>",
+    "table": null,
+    "takeaway": "Ethambutol is the hedge against isoniazid resistance and can stop once the isolate is isoniazid susceptible; pyrazinamide stays for 2 months to keep the course at 6 months.",
+    "topic": "first-line TB drugs",
+    "subject": "Microbiology",
+    "why": [
+     "Isoniazid is one of the two best drugs and continues into the continuation phase",
+     "Rifampin is the most important first-line drug and anchors the whole course",
+     "Pyrazinamide with rifampin in the first 2 months is what allows a 6-month course, and her symptoms are mild",
+     "",
+     "Both drop after 2 months, but at week 5 pyrazinamide is still needed for the 6-month course"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Isoniazid is one of the two best drugs and continues into the continuation phase",
+      "if_right": "her isolate had been isoniazid resistant"
+     },
+     {
+      "choice": 1,
+      "why": "Rifampin is the most important first-line drug and anchors the whole course",
+      "if_right": "rifampin had caused a serious toxicity such as immune thrombocytopenia"
+     },
+     {
+      "choice": 2,
+      "why": "Pyrazinamide with rifampin in the first 2 months is what allows a 6-month course, and her symptoms are mild",
+      "if_right": "she had true gout or hepatotoxicity and accepted a 9-month course"
+     },
+     {
+      "choice": 4,
+      "why": "Both drop after 2 months, but at week 5 pyrazinamide is still needed for the 6-month course",
+      "if_right": "she had already completed the 2-month initial phase"
+     }
+    ],
+    "objective": "Treatment of TB Disease: Treatment Regimens",
+    "slides": {
+     "stem": [
+      32,
+      41
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      41,
+      41,
+      41,
+      32
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t07",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 57-year-old man has a positive interferon-gamma release assay on employment screening, no symptoms and a normal chest radiograph. Given his other medications, he is started on daily isoniazid with pyridoxine for 6 months. He drinks four to five beers most evenings. Baseline alanine aminotransferase was 38 U/L (normal 7-56). At week 7 he reports 5 days of poor appetite, nausea, right upper quadrant discomfort and urine the color of tea. He also mentions occasional mild tingling in his toes. Temperature is 37.0 °C.\n\nWhich is the most appropriate next step?",
+   "choices": [
+    "double the daily pyridoxine dose",
+    "hold isoniazid and check liver tests",
+    "add rifapentine weekly to complete a 3HP course",
+    "continue isoniazid, since mild enzyme rises are common",
+    "check visual acuity and color discrimination"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Monitoring on TB infection treatment is mostly about <b>isoniazid</b>, which has two toxicities: <b>peripheral neuropathy</b>, prevented by <b>vitamin B6</b>, and <b>hepatitis</b>. Hepatitis risk <b>rises with age</b> (uncommon under 20, about <b>2% at 50 to 64</b>) and with <b>liver disease, alcohol and other liver toxins</b>. A <b>mild, transient rise in liver enzymes is common</b> (about 20%) and is not itself a reason to stop, but patients are taught the <b>symptoms of hepatitis</b>: anorexia, nausea, vomiting, right upper quadrant pain, dark urine, and numbness in the hands and feet. This man is in the higher-risk age band, drinks daily, and now has <b>poor appetite, nausea, right upper quadrant pain and tea-colored urine</b>, which is symptomatic hepatitis rather than a silent lab rise. Isoniazid is held and liver tests are checked; his toe tingling is already covered by pyridoxine and does not change that priority.</p>",
+    "table": null,
+    "takeaway": "Isoniazid hepatitis rises with age and alcohol; anorexia, nausea, RUQ pain and dark urine mean stop and check liver tests, unlike a common silent enzyme rise.",
+    "topic": "next steps in management",
+    "subject": "Microbiology",
+    "why": [
+     "B6 prevents isoniazid neuropathy but does nothing for the hepatitis symptoms that dominate",
+     "",
+     "Adding a drug does not address suspected liver injury, and rifamycin interactions led to isoniazid alone",
+     "Common mild rises are silent; he has the symptoms of hepatitis",
+     "Vision monitoring belongs to ethambutol, which is not part of TB infection treatment"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "B6 prevents isoniazid neuropathy but does nothing for the hepatitis symptoms that dominate",
+      "if_right": "his only complaint had been numbness and tingling with normal appetite and urine"
+     },
+     {
+      "choice": 2,
+      "why": "Adding a drug does not address suspected liver injury, and rifamycin interactions led to isoniazid alone",
+      "if_right": "he had no drug interactions and had not yet started therapy"
+     },
+     {
+      "choice": 3,
+      "why": "Common mild rises are silent; he has the symptoms of hepatitis",
+      "if_right": "he had no symptoms and only a slight enzyme rise on a routine check"
+     },
+     {
+      "choice": 4,
+      "why": "Vision monitoring belongs to ethambutol, which is not part of TB infection treatment",
+      "if_right": "he had been on ethambutol for TB disease with new blurry vision"
+     }
+    ],
+    "objective": "Treatment of LTBI: Regimens and monitoring",
+    "slides": {
+     "stem": [
+      37,
+      38
+     ],
+     "answer": [
+      38
+     ],
+     "distractors": [
+      30,
+      38,
+      37,
+      33
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t08",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 42-year-old man has 3 months of worsening midback pain and night sweats. MRI shows destruction of two adjacent thoracic vertebrae, and a biopsy grows Mycobacterium tuberculosis that is susceptible to all first-line drugs. Three sputum specimens are smear and culture negative, and his chest radiograph is normal. He completes 2 months of rifampin, isoniazid, pyrazinamide and ethambutol under directly observed therapy with full adherence. His pain has improved. Hemoglobin is 13.9 g/dL (normal 13.5-17.5) and liver tests are normal. His team plans the continuation phase with isoniazid and rifampin.\n\nWhich plan best fits his continuation phase?",
+   "choices": [
+    "isoniazid and rifampin for 4 months, 6 months in total",
+    "restart all four drugs for a second initial phase",
+    "stop treatment, since extrapulmonary TB is not infectious",
+    "isoniazid and rifampin for a longer continuation phase",
+    "isoniazid alone for 9 months, as for TB infection"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Treatment of TB disease runs in two phases: a <b>2-month initial phase</b> of four drugs and a <b>continuation phase of isoniazid and rifampin</b> lasting <b>4 to 7 months</b>. The continuation phase exists to <b>eradicate persisting bacilli for a durable cure</b>, so its length follows the <b>risk of relapse</b> after a short course. The lecture names the main reasons for a longer one: <b>cavitary disease with a culture still positive at 2 months</b>, no rifampin plus pyrazinamide in the initial phase, <b>some extrapulmonary disease (brain, bone and joint, disseminated)</b>, and sometimes drug resistance. His disease is in <b>bone</b>, so even with clean lungs, a susceptible isolate and perfect adherence, he gets the longer continuation. Extrapulmonary TB is not contagious, but infectiousness decides isolation, not how long a cure takes.</p>",
+    "table": null,
+    "takeaway": "Bone and joint, brain and disseminated TB, and cavitary disease with a positive 2-month culture, get a longer isoniazid plus rifampin continuation phase.",
+    "topic": "continuation phase plans",
+    "subject": "Microbiology",
+    "why": [
+     "Six months fits uncomplicated pulmonary TB; bone and joint disease is a reason for a longer continuation",
+     "He completed the initial phase with a susceptible isolate and is improving, so the regimen moves on",
+     "Infectiousness decides isolation; cure requires the full course, which here is longer",
+     "",
+     "Single-drug regimens treat TB infection, never TB disease"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Six months fits uncomplicated pulmonary TB; bone and joint disease is a reason for a longer continuation",
+      "if_right": "his TB had been pulmonary only with a negative culture at 2 months"
+     },
+     {
+      "choice": 1,
+      "why": "He completed the initial phase with a susceptible isolate and is improving, so the regimen moves on",
+      "if_right": "his isolate had shown new resistance or he had stopped taking drugs"
+     },
+     {
+      "choice": 2,
+      "why": "Infectiousness decides isolation; cure requires the full course, which here is longer",
+      "if_right": "the goal of therapy were only to stop transmission"
+     },
+     {
+      "choice": 4,
+      "why": "Single-drug regimens treat TB infection, never TB disease",
+      "if_right": "he had a positive blood test with no disease anywhere"
+     }
+    ],
+    "objective": "Treatment of TB Disease: Treatment Regimens",
+    "slides": {
+     "stem": [
+      41,
+      42
+     ],
+     "answer": [
+      42
+     ],
+     "distractors": [
+      41,
+      39,
+      37,
+      41
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t09",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 27-year-old woman has a positive interferon-gamma release assay found on screening before starting work at a hospital. She has no cough, fever or weight loss, and her chest radiograph is normal. She has epilepsy, well controlled on one antiseizure medication. Two years ago, during a course of rifampin given for a different infection, her antiseizure drug level fell to 40% of its usual value (target range 50-100%) and she had a seizure. She drinks no alcohol and her liver tests are normal. She asks for the shortest treatment possible.\n\nWhich regimen is most appropriate for her?",
+   "choices": [
+    "3 months of weekly isoniazid and rifapentine (3HP)",
+    "4 months of daily rifampin (4R)",
+    "6 months of daily isoniazid (6H)",
+    "2 months of rifampin, isoniazid, pyrazinamide and ethambutol",
+    "3 months of daily isoniazid and rifampin (3HR)"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>TB infection is treated with <b>one or two drugs</b>. The <b>preferred regimens are 3HP</b> (isoniazid plus rifapentine weekly for 3 months), <b>4R</b> (rifampin daily for 4 months) and <b>3HR</b> (isoniazid plus rifampin daily for 3 months); <b>6H and 9H</b> (isoniazid alone) are <b>alternatives</b>. All three preferred regimens contain a <b>rifamycin</b>, and rifamycins <b>induce cytochrome P450 and P-glycoprotein</b>, lowering the levels of co-administered drugs; on the monitoring list, <b>rifampin drug interactions are a major concern</b>. Her own history shows exactly that: rifampin dropped her antiseizure drug below range and she seized. Isoniazid has few drug interactions and her liver risk is low (young, no alcohol, normal liver tests), so <b>6H</b> is the safe choice despite being longer.</p>",
+    "table": null,
+    "takeaway": "All preferred LTBI regimens contain a rifamycin; when rifamycin drug interactions are a problem, use isoniazid alone (6H or 9H).",
+    "topic": "TB infection regimens",
+    "subject": "Microbiology",
+    "why": [
+     "Rifapentine is a rifamycin with the same interaction concern, however short the course",
+     "Rifampin is the drug that dropped her antiseizure level",
+     "",
+     "Four-drug regimens are for TB disease, not infection, and include rifampin",
+     "Adding isoniazid does not remove rifampin's interaction"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Rifapentine is a rifamycin with the same interaction concern, however short the course",
+      "if_right": "she took no medications affected by enzyme induction"
+     },
+     {
+      "choice": 1,
+      "why": "Rifampin is the drug that dropped her antiseizure level",
+      "if_right": "her past course had not affected any of her medications"
+     },
+     {
+      "choice": 3,
+      "why": "Four-drug regimens are for TB disease, not infection, and include rifampin",
+      "if_right": "her radiograph had shown active disease"
+     },
+     {
+      "choice": 4,
+      "why": "Adding isoniazid does not remove rifampin's interaction",
+      "if_right": "rifampin had never lowered her drug level"
+     }
+    ],
+    "objective": "Treatment of LTBI: Regimens and monitoring",
+    "slides": {
+     "stem": [
+      31,
+      37
+     ],
+     "answer": [
+      37
+     ],
+     "distractors": [
+      37,
+      37,
+      37,
+      41
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-t10",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 66-year-old man is admitted to an airborne isolation room for 4 weeks of cough and low-grade fever with a right upper lobe opacity. He lived in a congregate shelter until last month. Temperature is 37.9 °C, pulse 92/min, and oxygen saturation 95% on room air. White blood cell count is 10,800/µL (normal 4,500-11,000). Two sputum specimens are negative for acid-fast bacilli on smear, and a nucleic acid amplification test (Xpert MTB/RIF) on each is negative. A third smear is negative. Mycobacterial cultures are pending.\n\nWhich is the most appropriate decision about his isolation?",
+   "choices": [
+    "keep him isolated until his cultures finalize at 6 weeks",
+    "keep him isolated until 2 weeks of standard treatment",
+    "end airborne isolation, since these results meet the criteria",
+    "keep him isolated until a third amplification test is negative",
+    "keep him isolated until a fluorochrome stain is negative"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Isolation decisions turn on <b>infectivity</b>, not on whether TB has been excluded. A <b>positive smear correlates with organism number</b> (about 10,000 to 100,000 per mL), so it is a <b>marker of infectivity</b> in respiratory specimens. The <b>amplification test</b> adds sensitivity, and the lecture states that it is <b>a standard to help rule out infectivity and remove patients from airborne isolation</b>, alongside the smears: <b>two negative Xpert results are a criterion to stop isolation</b>. When smear and amplification are both negative, <b>TB is not excluded, but infectivity is lower</b>, and the cultures keep incubating. He has three negative smears and two negative Xpert tests, so isolation can end even though his cultures are still pending.</p>",
+    "table": null,
+    "takeaway": "Two negative Xpert amplification tests plus negative smears are a criterion to end airborne isolation; TB is not excluded and cultures continue.",
+    "topic": "isolation decisions",
+    "subject": "Microbiology",
+    "why": [
+     "Cultures settle the diagnosis, but isolation decisions rest on smears and amplification tests",
+     "Treatment is not indicated on these results and is not the isolation criterion here",
+     "",
+     "The criterion is two negative Xpert results, which he already has",
+     "A more sensitive stain is not part of the isolation criterion, and his smears are already negative"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cultures settle the diagnosis, but isolation decisions rest on smears and amplification tests",
+      "if_right": "no amplification test had been available"
+     },
+     {
+      "choice": 1,
+      "why": "Treatment is not indicated on these results and is not the isolation criterion here",
+      "if_right": "his amplification test had detected MTB"
+     },
+     {
+      "choice": 3,
+      "why": "The criterion is two negative Xpert results, which he already has",
+      "if_right": "only one amplification test had been run"
+     },
+     {
+      "choice": 4,
+      "why": "A more sensitive stain is not part of the isolation criterion, and his smears are already negative",
+      "if_right": "his smears had been positive"
+     }
+    ],
+    "objective": "Understand Diagnostics for Mycobacterial Disease: Molecular testing: Nucleic Acid Amplification Tests",
+    "slides": {
+     "stem": [
+      12,
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      15,
+      14,
+      9,
+      39
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-r01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 36-year-old man has 2 months of cough, fevers and weight loss. He was treated for pulmonary tuberculosis 5 years ago and stopped his pills after 2 months. Sputum is smear positive for acid-fast bacilli. Temperature is 38.3 °C and oxygen saturation 94% on room air. Albumin is 2.9 g/dL (normal 3.5-5.0). Phenotypic susceptibility testing on his culture shows resistance to isoniazid, rifampin, moxifloxacin and levofloxacin, and susceptibility to ethambutol, amikacin, bedaquiline and linezolid.\n\nWhich term best classifies his tuberculosis?",
+   "choices": [
+    "multidrug-resistant tuberculosis",
+    "mono-resistant tuberculosis",
+    "extensively drug-resistant tuberculosis",
+    "pre-extensively drug-resistant tuberculosis",
+    "drug-susceptible tuberculosis"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Drug-resistant TB is named in <b>nested tiers</b>. <b>Mono-resistant</b> TB resists any single drug (most often isoniazid or rifampin). <b>Multidrug-resistant (MDR)</b> TB resists <b>at least isoniazid and rifampin</b>. <b>Pre-XDR</b> is <b>MDR plus fluoroquinolone resistance</b>. <b>Extensively drug-resistant (XDR)</b> TB is MDR plus fluoroquinolone resistance <b>plus resistance to other key drugs</b>. Each tier contains the one before, so the right label is the <b>highest tier the isolate fully meets</b>. His isolate resists isoniazid and rifampin (MDR) and two <b>fluoroquinolones</b>, moxifloxacin and levofloxacin, but stays susceptible to the other key drugs, so it stops at pre-XDR. His prior incomplete, unobserved treatment also makes this <b>secondary (acquired) resistance</b>, the classic setup for MDR.</p>",
+    "table": null,
+    "takeaway": "MDR is resistance to isoniazid plus rifampin; adding fluoroquinolone resistance makes pre-XDR; XDR also needs resistance to other key drugs.",
+    "topic": "drug resistance categories",
+    "subject": "Microbiology",
+    "why": [
+     "He meets MDR, but the added fluoroquinolone resistance moves him to the next tier",
+     "Mono-resistance is a single drug, and he resists four",
+     "XDR also needs resistance to other key drugs, and he is susceptible to bedaquiline, linezolid and amikacin",
+     "",
+     "Phenotypic testing measured growth on drug and showed resistance to four drugs"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "He meets MDR, but the added fluoroquinolone resistance moves him to the next tier",
+      "if_right": "his isolate had been fluoroquinolone susceptible"
+     },
+     {
+      "choice": 1,
+      "why": "Mono-resistance is a single drug, and he resists four",
+      "if_right": "only isoniazid had shown resistance"
+     },
+     {
+      "choice": 2,
+      "why": "XDR also needs resistance to other key drugs, and he is susceptible to bedaquiline, linezolid and amikacin",
+      "if_right": "those key drugs had also failed on testing"
+     },
+     {
+      "choice": 4,
+      "why": "Phenotypic testing measured growth on drug and showed resistance to four drugs",
+      "if_right": "all four first-line drugs had tested susceptible"
+     }
+    ],
+    "objective": "Drug-Resistant and Multi-drug resistant Tuberculosis",
+    "slides": {
+     "stem": [
+      43,
+      44
+     ],
+     "answer": [
+      43
+     ],
+     "distractors": [
+      43,
+      43,
+      43,
+      41
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-r02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 63-year-old man on hemodialysis three times a week for end-stage kidney disease is diagnosed with smear-positive pulmonary tuberculosis. He also has fatty liver disease. Creatinine is 6.8 mg/dL (normal 0.7-1.3), and alanine aminotransferase is 61 U/L (normal 7-56) with normal bilirubin. Weight is 80 kg. His team plans standard therapy with rifampin, isoniazid, pyrazinamide and ethambutol and reviews each drug's dosing against his organ function before the first dose.\n\nWhich two drugs need their dose adjusted for his kidney function?",
+   "choices": [
+    "rifampin and pyrazinamide",
+    "isoniazid and rifampin",
+    "pyrazinamide and ethambutol",
+    "isoniazid and pyrazinamide",
+    "rifampin and ethambutol"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Whether a drug needs a lower dose in kidney failure depends on <b>how it leaves the body</b>, not where it is metabolized. Among the first-line drugs, <b>isoniazid</b> (hepatic metabolism, some people acetylate it slowly) and <b>rifampin</b> (hepatic metabolism and clearance) are handled by the <b>liver</b>. <b>Ethambutol is cleared by the kidneys</b> and needs dose adjustment. <b>Pyrazinamide</b> is the trap: it undergoes <b>hepatic metabolism but renal clearance</b>, so it too is adjusted in renal insufficiency. Ethambutol's main toxicity, <b>optic neuritis</b>, is dose dependent, which is why an unadjusted dose in kidney failure is risky. His fatty liver raises the stakes for hepatotoxicity monitoring but does not change which drugs the kidney clears.</p>",
+    "table": null,
+    "takeaway": "Pyrazinamide (hepatic metabolism, renal clearance) and ethambutol (renal) need dose adjustment in kidney failure; isoniazid and rifampin are hepatic.",
+    "topic": "pairs of first-line drugs",
+    "subject": "Microbiology",
+    "why": [
+     "Pyrazinamide is right, but rifampin's metabolism and clearance are hepatic",
+     "Both are cleared by the liver; his liver disease affects monitoring, not renal dosing",
+     "",
+     "Pyrazinamide is right, but isoniazid is metabolized and cleared by the liver",
+     "Ethambutol is right, but rifampin is cleared by the liver"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Pyrazinamide is right, but rifampin's metabolism and clearance are hepatic",
+      "if_right": "rifampin had been the renally cleared rifamycin"
+     },
+     {
+      "choice": 1,
+      "why": "Both are cleared by the liver; his liver disease affects monitoring, not renal dosing",
+      "if_right": "the question had asked about adjusting for liver disease"
+     },
+     {
+      "choice": 3,
+      "why": "Pyrazinamide is right, but isoniazid is metabolized and cleared by the liver",
+      "if_right": "isoniazid had been renally cleared"
+     },
+     {
+      "choice": 4,
+      "why": "Ethambutol is right, but rifampin is cleared by the liver",
+      "if_right": "rifampin had renal clearance like pyrazinamide"
+     }
+    ],
+    "objective": "Review Pharmacology of Anti-Tuberculous Medications",
+    "slides": {
+     "stem": [
+      29,
+      33
+     ],
+     "answer": [
+      32,
+      33
+     ],
+     "distractors": [
+      30,
+      31,
+      30,
+      31
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-r03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 34-year-old woman with multidrug-resistant pulmonary tuberculosis and a large left upper lobe cavity is admitted to start treatment while oral second-line drugs are being obtained. Her regimen includes an oral diarylquinoline and an intravenous drug that is cidal for replicating bacilli in cavities. Creatinine is 0.8 mg/dL (normal 0.6-1.1). Baseline electrocardiogram shows a QTc of 430 ms (normal under 460). Her team sets up monitoring for the toxicity of the intravenous drug.\n\nWhich monitoring targets the intravenous drug's main toxicities?",
+   "choices": [
+    "hearing tests and kidney function",
+    "serum uric acid and joint symptoms",
+    "a platelet count each week",
+    "visual acuity and color vision",
+    "serial electrocardiograms for QT"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The second-line drugs are easiest to keep straight by <b>route and target</b>. <b>Aminoglycosides</b> (amikacin, streptomycin) are <b>IV or IM only</b>, are <b>cidal for replicating bacilli, especially in cavities</b>, and carry <b>nephrotoxicity and ototoxicity</b>; their role is shrinking as oral drugs improve, and <b>amikacin</b> is the one used for MDR because streptomycin resistance is common. <b>Bedaquiline</b>, a <b>diarylquinoline</b>, is oral, inhibits <b>ATP synthase</b>, and causes <b>QT prolongation</b>, which is why her ECG was checked. The question asks about the intravenous drug, so the monitoring is <b>hearing and kidney function</b>.</p>",
+    "table": null,
+    "takeaway": "Aminoglycosides (amikacin) are IV or IM only, cidal in cavities, and cause nephrotoxicity and ototoxicity; bedaquiline is oral and prolongs QT.",
+    "topic": "monitoring plans",
+    "subject": "Microbiology",
+    "why": [
+     "",
+     "Raised uric acid and gout belong to pyrazinamide",
+     "Immune thrombocytopenia is a rare rifamycin effect",
+     "Vision monitoring is for ethambutol's optic neuritis",
+     "QT monitoring belongs to bedaquiline, the oral diarylquinoline"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Raised uric acid and gout belong to pyrazinamide",
+      "if_right": "the drug had been pyrazinamide"
+     },
+     {
+      "choice": 2,
+      "why": "Immune thrombocytopenia is a rare rifamycin effect",
+      "if_right": "the drug had been a rifamycin"
+     },
+     {
+      "choice": 3,
+      "why": "Vision monitoring is for ethambutol's optic neuritis",
+      "if_right": "the drug had been ethambutol"
+     },
+     {
+      "choice": 4,
+      "why": "QT monitoring belongs to bedaquiline, the oral diarylquinoline",
+      "if_right": "the question had asked about the oral drug"
+     }
+    ],
+    "objective": "Review Pharmacology of Anti-Tuberculous Medications",
+    "slides": {
+     "stem": [
+      35,
+      36
+     ],
+     "answer": [
+      36
+     ],
+     "distractors": [
+      33,
+      35,
+      32,
+      31
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-r04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 66-year-old man had open-heart surgery to replace his aortic valve 2 years ago. He now has 4 months of fevers, fatigue and a 6-kg weight loss. His brother completed treatment for pulmonary tuberculosis last year. Temperature is 38.4 °C. Hemoglobin is 10.2 g/dL (normal 13.5-17.5). Chest radiograph is clear and his surgical scar is healed. Mycobacterial blood cultures grow acid-fast bacilli after 3 weeks, forming non-pigmented colonies; a nucleic acid amplification test for Mycobacterium tuberculosis on the isolate is negative. The hospital reports similar infections in other patients who had heart surgery there.\n\nWhich organism is most likely responsible?",
+   "choices": [
+    "Mycobacterium kansasii",
+    "Mycobacterium chimaera",
+    "Mycobacterium marinum",
+    "Mycobacterium tuberculosis",
+    "Mycobacterium abscessus"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Nontuberculous mycobacteria live in <b>water and soil</b>, form <b>biofilms</b>, and have <b>no person-to-person spread</b>, so outbreaks trace back to a <b>shared environmental source</b>, not to a patient. The lecture gives several slow-growing NTM a signature: the <b>M. avium complex</b> (M. avium, M. intracellulare, <b>M. chimaera</b>) is the most common in the United States, <b>M. chimaera caused a large outbreak after heart surgery</b>, M. marinum goes with fish tanks, and M. kansasii is <b>pigmented</b>. Rapid growers such as M. abscessus appear <b>within 7 days</b> and cause <b>clusters of surgical wound infections</b>. Here a <b>slow-growing</b> (3 weeks), <b>non-pigmented</b> organism with a <b>negative MTB amplification test</b> is in the blood of a man <b>after heart surgery</b>, alongside other cases from the same hospital, which is the M. chimaera outbreak picture. His brother's TB is a real exposure, but the negative MTB test on the isolate removes it.</p>",
+    "table": null,
+    "takeaway": "M. chimaera (M. avium complex) caused a large outbreak after heart surgery: slow growing, non-pigmented, MTB test negative, environmental source.",
+    "topic": "mycobacterial species",
+    "subject": "Microbiology",
+    "why": [
+     "It forms pigmented colonies and has no heart surgery association",
+     "",
+     "Its association is fish tanks and aquariums",
+     "The amplification test on the grown isolate is negative for MTB",
+     "A rapid grower appears within 7 days and causes surgical wound clusters, but this grew at 3 weeks with a healed scar"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "It forms pigmented colonies and has no heart surgery association",
+      "if_right": "the colonies had been yellow to orange"
+     },
+     {
+      "choice": 2,
+      "why": "Its association is fish tanks and aquariums",
+      "if_right": "he had a skin lesion after cleaning an aquarium"
+     },
+     {
+      "choice": 3,
+      "why": "The amplification test on the grown isolate is negative for MTB",
+      "if_right": "the isolate had tested positive for MTB DNA"
+     },
+     {
+      "choice": 4,
+      "why": "A rapid grower appears within 7 days and causes surgical wound clusters, but this grew at 3 weeks with a healed scar",
+      "if_right": "the culture had turned positive in days with draining wounds"
+     }
+    ],
+    "objective": "Introduction to Non-Tuberculous Mycobacteria: NTM",
+    "slides": {
+     "stem": [
+      16,
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      17,
+      19,
+      20,
+      21
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-app-6a-r05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 6B slides (tutoring practice set)",
+   "stem": "A 45-year-old man is in week 6 of rifampin, isoniazid, pyrazinamide and ethambutol for pulmonary tuberculosis, taken under directly observed therapy with no missed doses. He was treated for tuberculosis 4 years ago abroad and stopped after 3 months. His cough is unchanged, temperature is 38.5 °C, and he has lost another 2 kg. Sputum smear remains 3+ for acid-fast bacilli and his week 6 culture is growing. Alanine aminotransferase is 40 U/L (normal 7-56). His first isolate was sent to the state laboratory for growth-based drug testing 3 weeks ago.\n\nWhich is the most appropriate next step?",
+   "choices": [
+    "plan a longer continuation phase of isoniazid and rifampin",
+    "wait for the phenotypic susceptibility results",
+    "add moxifloxacin alone to his current regimen",
+    "repeat the amplification test to show treatment failure",
+    "send the isolate for rapid molecular resistance testing"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The lecture lists <b>when to worry about MDR TB</b>: where the patient is from, <b>prior treatment now relapsing</b>, contact with an MDR case, and <b>not responding to standard therapy</b>. He has two of them, and his DOT record rules out missed doses as the reason. The problem is time: <b>phenotypic susceptibility takes up to 4 more weeks</b> after culture, and the lecture's example shows a resistant isolate reported 3 months after collection, meaning <b>3 months of ineffective treatment</b>. <b>Molecular detection of resistance</b> (sequencing for resistance mutations, the CDC panel with about a <b>3-day turnaround</b>, whole genome sequencing) closes that gap. Resistance is managed by <b>changing the regimen</b>, never by adding a single drug, since combination therapy is what prevents acquired resistance. A positive amplification test is never repeated, because it detects dead or alive organisms.</p>",
+    "table": null,
+    "takeaway": "Prior treatment with relapse and no response to standard therapy raise concern for MDR; get rapid molecular resistance testing rather than waiting weeks for phenotypic results.",
+    "topic": "next steps in management",
+    "subject": "Microbiology",
+    "why": [
+     "A longer continuation phase assumes isoniazid and rifampin work, which is exactly what is in doubt",
+     "Phenotypic testing can take weeks more, prolonging ineffective therapy while he worsens",
+     "Adding one drug to a possibly failing regimen invites resistance to it; regimens change as a whole",
+     "The amplification test detects dead or alive organisms and stays positive on treatment",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A longer continuation phase assumes isoniazid and rifampin work, which is exactly what is in doubt",
+      "if_right": "he had improved on a susceptible isolate with a cavity and positive 2-month culture"
+     },
+     {
+      "choice": 1,
+      "why": "Phenotypic testing can take weeks more, prolonging ineffective therapy while he worsens",
+      "if_right": "he had been improving with no reason to suspect resistance"
+     },
+     {
+      "choice": 2,
+      "why": "Adding one drug to a possibly failing regimen invites resistance to it; regimens change as a whole",
+      "if_right": "resistance had been ruled out and the drug replaced one lost to toxicity"
+     },
+     {
+      "choice": 3,
+      "why": "The amplification test detects dead or alive organisms and stays positive on treatment",
+      "if_right": "the first test had been negative and the diagnosis uncertain"
+     }
+    ],
+    "objective": "Drug-Resistant and Multi-drug resistant Tuberculosis",
+    "slides": {
+     "stem": [
+      45,
+      23
+     ],
+     "answer": [
+      23,
+      24
+     ],
+     "distractors": [
+      22,
+      41,
+      42,
+      14
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
   }
  ]
 }

@@ -1230,6 +1230,1046 @@
     "deck": "28 Antimicrobial Resistance"
    },
    "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 78-year-old woman who lives in a nursing home and has a chronic indwelling urinary catheter develops fever, flank pain and confusion. Temperature is 38.9 °C, pulse 112/min, blood pressure 96/60 mm Hg, and respirations 22/min. White blood cell count is 18,500/mm3 (normal 4,500-11,000). Urine and blood grow Klebsiella pneumoniae. Two years ago a urinary Klebsiella from her was resistant to ceftriaxone and aztreonam and cleared with ertapenem. Today's isolate is resistant to ceftriaxone, aztreonam, ertapenem and meropenem. When an extract of today's isolate is incubated with meropenem, the drug's ring is opened within minutes.\n\nWhich bacterial product best explains the change since her earlier infection?",
+   "choices": [
+    "an aminoglycoside-modifying enzyme",
+    "penicillin-binding protein 2a",
+    "an extended-spectrum beta-lactamase",
+    "a carbapenemase",
+    "a PC1 penicillinase"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Enterobacteriaceae become <b>carbapenem resistant</b> in two ways: they <b>reduce or narrow their porins</b> so less drug enters, or they make a <b>carbapenemase</b>, a beta-lactamase that <b>cleaves the beta-lactam ring of carbapenems</b> and in some cases of every beta-lactam. The beta-lactamases form an arms race: penicillinases defeated penicillin, <b>ESBLs</b> defeated the cephalosporins and aztreonam but still <b>spared carbapenems</b>, and carbapenemases answered the carbapenems. Her earlier isolate fits an ESBL, since ertapenem cured it. Today the <b>extract hydrolyzes meropenem directly</b>, so the new resistance is an enzyme acting on carbapenems, not a change in entry. In Klebsiella and Enterobacter the usual carbapenemase in the US is <b>KPC</b>, and its presence is part of the CDC definition of CRE.</p>",
+    "table": null,
+    "takeaway": "CRE resist carbapenems through porin loss and carbapenemases (such as KPC); unlike ESBLs, carbapenemases hydrolyze carbapenems.",
+    "topic": "resistance proteins",
+    "subject": "Microbiology",
+    "why": [
+     "AMEs add chemical groups to aminoglycosides and do not act on beta-lactams",
+     "PBP2a is an altered target in MRSA; it destroys nothing, so the extract would leave meropenem intact",
+     "An ESBL explains her earlier isolate, but ESBLs spare carbapenems and would leave meropenem intact",
+     "",
+     "PC1 is the staphylococcal penicillinase with little activity even on cephalosporins"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "AMEs add chemical groups to aminoglycosides and do not act on beta-lactams",
+      "if_right": "the failing drug had been gentamicin and it had carried new acetyl groups"
+     },
+     {
+      "choice": 1,
+      "why": "PBP2a is an altered target in MRSA; it destroys nothing, so the extract would leave meropenem intact",
+      "if_right": "the organism had been a staphylococcus with an intact drug and failing binding"
+     },
+     {
+      "choice": 2,
+      "why": "An ESBL explains her earlier isolate, but ESBLs spare carbapenems and would leave meropenem intact",
+      "if_right": "the extract had opened ceftriaxone while leaving meropenem untouched"
+     },
+     {
+      "choice": 4,
+      "why": "PC1 is the staphylococcal penicillinase with little activity even on cephalosporins",
+      "if_right": "the organism had been S. aureus resistant only to penicillin"
+     }
+    ],
+    "objective": "Explain the two mechanisms of carbapenem resistance employed by Enterobacteriaceae.",
+    "slides": {
+     "stem": [
+      8,
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      12,
+      21,
+      21,
+      39
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 24-year-old Army recruit who lives in a crowded barracks has a large, tender lump on his thigh that drains pus, with a cluster of pimples around it. Temperature is 38.1 °C, pulse 96/min, and blood pressure 124/78 mm Hg. White blood cell count is 12,900/mm3 (normal 4,500-11,000). After incision and drainage, the pus grows Gram-positive cocci in clusters that are coagulase positive. Susceptibility testing shows resistance to penicillin, with susceptibility to oxacillin, cefazolin and amoxicillin-clavulanate. A plasmid carrying a transposon is isolated from the organism.\n\nWhich bacterial product best explains this isolate's resistance pattern?",
+   "choices": [
+    "a carbapenemase",
+    "a mecA-encoded binding protein",
+    "a plasmid-borne penicillinase",
+    "a D-Ala-D-Lac ligase",
+    "an extended-spectrum beta-lactamase"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Staphylococci resist beta-lactams in two ways. <b>PC1</b> is a <b>penicillinase carried on a transposon on a plasmid</b>, made by almost all S. aureus; it destroys penicillins, has <b>little activity on most cephalosporins</b>, and is <b>blocked by beta-lactamase inhibitors</b>. The second is the mecA gene encoding <b>PBP2a</b>, an altered target that makes the strain resistant to <b>all beta-lactams</b>, which is what defines MRSA. Here only penicillin fails: <b>oxacillin, cefazolin and amoxicillin-clavulanate still work</b>, which is exactly the PC1 pattern and rules out PBP2a, because PBP2a would defeat all three. Crowded living is a risk factor for community-acquired MRSA, but the susceptibility report, not the setting, decides the mechanism.</p>",
+    "table": null,
+    "takeaway": "Nearly all S. aureus make PC1, a plasmid penicillinase blocked by inhibitors; only mecA-encoded PBP2a makes a strain MRSA, resistant to all beta-lactams.",
+    "topic": "resistance proteins",
+    "subject": "Microbiology",
+    "why": [
+     "Carbapenemases are the CRE enzyme that can destroy all beta-lactams",
+     "PBP2a makes the strain resistant to all beta-lactams, but oxacillin and cefazolin still work here",
+     "",
+     "The D-Ala-D-Lac pathway causes vancomycin resistance and does not affect penicillin",
+     "ESBLs are the Gram-negative enzymes that destroy cephalosporins, and cefazolin works here"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Carbapenemases are the CRE enzyme that can destroy all beta-lactams",
+      "if_right": "the organism had been a Klebsiella resistant to carbapenems"
+     },
+     {
+      "choice": 1,
+      "why": "PBP2a makes the strain resistant to all beta-lactams, but oxacillin and cefazolin still work here",
+      "if_right": "oxacillin, cefazolin and amoxicillin-clavulanate had all failed"
+     },
+     {
+      "choice": 3,
+      "why": "The D-Ala-D-Lac pathway causes vancomycin resistance and does not affect penicillin",
+      "if_right": "the failing drug had been vancomycin in an enterococcus"
+     },
+     {
+      "choice": 4,
+      "why": "ESBLs are the Gram-negative enzymes that destroy cephalosporins, and cefazolin works here",
+      "if_right": "the organism had been a Gram-negative rod resistant to cephalosporins and aztreonam"
+     }
+    ],
+    "objective": "Describe the two mechanisms of beta-lactam resistance found in MRSA.",
+    "slides": {
+     "stem": [
+      18,
+      21
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      22,
+      12,
+      14,
+      31
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 66-year-old man has been in the intensive care unit for 4 weeks after bowel surgery, with a central line in place, and has received courses of vancomycin and cefepime. He develops new fever. Temperature is 38.7 °C, pulse 108/min, and blood pressure 102/64 mm Hg. White blood cell count is 15,200/mm3 (normal 4,500-11,000). Blood cultures grow Gram-positive cocci in pairs and short chains that grow in 6.5% NaCl. The vancomycin MIC is 256 µg/mL (resistant above 4), and the isolate is also resistant to ampicillin. Cell wall synthesis in the isolate continues at its usual rate in vancomycin.\n\nWhich change in the organism best explains the vancomycin result?",
+   "choices": [
+    "fewer porins in the outer membrane",
+    "peptide bridges ending in D-Ala-D-Lac",
+    "a beta-lactamase that cleaves vancomycin",
+    "low-affinity PBP4 and PBP5 overproduced",
+    "a loop shielding the PBP active site"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Vancomycin does not bind a PBP. It binds the <b>D-Ala terminus of the penta-peptide bridge</b> and so blocks <b>transpeptidation</b>, halting wall growth. VRE carry an acquired gene cluster that builds <b>D-Ala-D-Lac</b> and puts it into the wall in place of <b>D-Ala-D-Ala</b>, lowering vancomycin binding about <b>1000-fold</b>, while <b>transpeptidation and transglycosylation proceed normally</b> with the new terminus. That is why this isolate keeps building its wall in vancomycin. Enterococcus is recognized by <b>growth in 6.5% NaCl</b>, and VRE is defined by an <b>MIC above 4</b>. Low-affinity PBPs explain why enterococci shrug off beta-lactams such as cefepime and ampicillin, but they cannot explain vancomycin failure, because vancomycin's target is the substrate, not the enzyme.</p>",
+    "table": null,
+    "takeaway": "VRE replace D-Ala-D-Ala with D-Ala-D-Lac at the end of the peptide bridge, cutting vancomycin binding about 1000-fold while cell wall synthesis continues.",
+    "topic": "resistance mechanisms",
+    "subject": "Microbiology",
+    "why": [
+     "Enterococci are Gram-positive and have no outer membrane porins",
+     "",
+     "Vancomycin is a glycopeptide, not a beta-lactam, so beta-lactamases do not act on it",
+     "These explain enterococcal beta-lactam resistance (cefepime, ampicillin), but vancomycin binds the peptide terminus, not PBPs",
+     "That is PBP2a, which blocks beta-lactams in MRSA and has no effect on vancomycin binding"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Enterococci are Gram-positive and have no outer membrane porins",
+      "if_right": "the organism had been a Gram-negative such as CRE failing carbapenems"
+     },
+     {
+      "choice": 2,
+      "why": "Vancomycin is a glycopeptide, not a beta-lactam, so beta-lactamases do not act on it",
+      "if_right": "the failing drug had been a penicillin destroyed by an enzyme"
+     },
+     {
+      "choice": 3,
+      "why": "These explain enterococcal beta-lactam resistance (cefepime, ampicillin), but vancomycin binds the peptide terminus, not PBPs",
+      "if_right": "the failing drug had been a beta-lactam rather than vancomycin"
+     },
+     {
+      "choice": 4,
+      "why": "That is PBP2a, which blocks beta-lactams in MRSA and has no effect on vancomycin binding",
+      "if_right": "the organism had been S. aureus failing oxacillin and cefazolin"
+     }
+    ],
+    "objective": "Understand the mechanism of vancomycin resistance in VRE.",
+    "slides": {
+     "stem": [
+      26,
+      29
+     ],
+     "answer": [
+      30,
+      31
+     ],
+     "distractors": [
+      29,
+      22,
+      11,
+      12
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 41-year-old man with burns over 35% of his body has been on a ventilator for 12 days. He received imipenem last month for a burn wound infection and improved. He now has a new lung infiltrate and purulent secretions. Temperature is 39.0 °C, pulse 118/min, and blood pressure 108/66 mm Hg. White blood cell count is 16,800/mm3 (normal 4,500-11,000). Tracheal aspirate grows non-motile Gram-negative coccobacilli in pairs that are catalase positive and oxidase negative. The same organism is recovered from his bed rails after routine disinfectant cleaning. It is resistant to imipenem, meropenem, gentamicin and ciprofloxacin.\n\nWhich antibiotic is the most appropriate treatment?",
+   "choices": [
+    "Tigecycline",
+    "Meropenem",
+    "Fosfomycin",
+    "Linezolid",
+    "Ceftaroline"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Acinetobacter baumannii is a <b>non-motile, aerobic Gram-negative coccobacillus, often in pairs</b>, <b>catalase positive and oxidase negative</b>, that <b>survives common disinfectants</b> and causes <b>ventilator-associated pneumonia</b> and <b>burn infections</b>, with days on a ventilator and prior antibiotics as risk factors. Treatment follows susceptibility: <b>if susceptible, imipenem or meropenem</b> remain effective; the other common option is <b>tigecycline, especially against carbapenem-resistant A. baumannii (CRAB)</b>. This isolate resists both carbapenems, so it is CRAB, and his earlier response to imipenem no longer predicts anything. Tigecycline is the listed drug that fits.</p>",
+    "table": null,
+    "takeaway": "A. baumannii (oxidase-negative, non-motile coccobacilli; VAP and burns; survives disinfectants) is treated with imipenem or meropenem if susceptible and with tigecycline when carbapenem resistant.",
+    "topic": "antibiotics",
+    "subject": "Microbiology",
+    "why": [
+     "",
+     "Carbapenems are first line only if the isolate is susceptible, and this one resists both imipenem and meropenem",
+     "Fosfomycin is on the CRE list, not the A. baumannii list",
+     "Linezolid is an MRSA and VRE drug for Gram-positive cocci",
+     "Ceftaroline is the cephalosporin that targets PBP2a in MRSA"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Carbapenems are first line only if the isolate is susceptible, and this one resists both imipenem and meropenem",
+      "if_right": "the isolate had been carbapenem susceptible"
+     },
+     {
+      "choice": 2,
+      "why": "Fosfomycin is on the CRE list, not the A. baumannii list",
+      "if_right": "the organism had been a carbapenem-resistant Klebsiella or E. coli"
+     },
+     {
+      "choice": 3,
+      "why": "Linezolid is an MRSA and VRE drug for Gram-positive cocci",
+      "if_right": "the organism had been VRE or MRSA"
+     },
+     {
+      "choice": 4,
+      "why": "Ceftaroline is the cephalosporin that targets PBP2a in MRSA",
+      "if_right": "the organism had been MRSA causing skin infection or community pneumonia"
+     }
+    ],
+    "objective": "Recognize CRE, VRE, MRSA, MDR-AB and MDR-PA infections based on laboratory findings and disease.",
+    "slides": {
+     "stem": [
+      34,
+      35
+     ],
+     "answer": [
+      42
+     ],
+     "distractors": [
+      42,
+      16,
+      24,
+      24
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 58-year-old woman with diabetes has been in the intensive care unit for 3 weeks with a urinary catheter and develops fever and dysuria. Temperature is 38.6 °C and pulse 104/min. White blood cell count is 14,100/mm3 (normal 4,500-11,000). Urine grows motile, oxidase-positive Gram-negative rods that do not ferment lactose, form yellow-green colonies on cetrimide agar and smell grape-like. The isolate is resistant to imipenem and gentamicin. An extract of the isolate leaves imipenem intact. Whole cells take up far less imipenem than a susceptible reference strain, and uptake stays low after an efflux inhibitor is added.\n\nWhich mechanism best explains the imipenem resistance?",
+   "choices": [
+    "low-affinity PBPs",
+    "aminoglycoside-modifying enzymes",
+    "carbapenemase production",
+    "reduced porin expression",
+    "efflux pump overproduction"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Pseudomonas aeruginosa is a <b>motile, oxidase-positive Gram-negative rod that does not ferment lactose</b>, makes pigments that turn colonies <b>yellow-green on cetrimide agar</b>, and has a <b>grape-like odor</b>. MDR-PA uses the same toolkit as A. baumannii: <b>beta-lactamases, AMEs, efflux, porin down-regulation and target changes</b>. Sort them by where the drug is stopped. An enzyme would destroy imipenem in the extract; it does not. A changed target would leave <b>uptake normal</b>; here uptake is low. A pump would be undone by an efflux inhibitor; uptake stays low. What remains is <b>reduced entry through porins</b>, the beta-barrel channels beta-lactams diffuse through to reach the PBPs. The gentamicin resistance is a separate problem and says nothing about how imipenem fails.</p>",
+    "table": null,
+    "takeaway": "P. aeruginosa (motile, oxidase positive, non-lactose fermenter, yellow-green on cetrimide, grape odor) can resist carbapenems by down-regulating porins, so less drug enters.",
+    "topic": "resistance mechanisms",
+    "subject": "Microbiology",
+    "why": [
+     "An altered target leaves drug uptake normal; this isolate takes up too little drug",
+     "AMEs explain the gentamicin resistance but act on aminoglycosides, not imipenem",
+     "A carbapenemase would open imipenem's ring in the extract, and here the drug stays intact",
+     "",
+     "Pumping would be reversed by the efflux inhibitor, but uptake stays low"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An altered target leaves drug uptake normal; this isolate takes up too little drug",
+      "if_right": "uptake had been normal while the drug failed to bind its PBPs"
+     },
+     {
+      "choice": 1,
+      "why": "AMEs explain the gentamicin resistance but act on aminoglycosides, not imipenem",
+      "if_right": "the question had asked about gentamicin"
+     },
+     {
+      "choice": 2,
+      "why": "A carbapenemase would open imipenem's ring in the extract, and here the drug stays intact",
+      "if_right": "the extract had hydrolyzed imipenem"
+     },
+     {
+      "choice": 4,
+      "why": "Pumping would be reversed by the efflux inhibitor, but uptake stays low",
+      "if_right": "uptake had returned to normal once the efflux inhibitor was added"
+     }
+    ],
+    "objective": "Explain the various strategies used by A. baumannii and P. aeruginosa to become resistant to aminoglycosides, beta-lactams, trimethoprim, and fluoroquinolones.",
+    "slides": {
+     "stem": [
+      43,
+      44
+     ],
+     "answer": [
+      11,
+      44
+     ],
+     "distractors": [
+      14,
+      40,
+      40,
+      39
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t06",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 71-year-old man in a long-term care facility, recently discharged after a 5-week hospital stay, has an infected sacral pressure wound. Six months ago he was treated with linezolid for a urinary infection. Temperature is 38.4 °C, pulse 102/min, and blood pressure 118/70 mm Hg. White blood cell count is 13,600/mm3 (normal 4,500-11,000). The wound grows two organisms. One is Gram-positive cocci in pairs and short chains that grow in 6.5% NaCl, with a vancomycin MIC of 64 µg/mL (resistant above 4). The other is Enterobacter that is resistant to all carbapenems and is documented to produce a carbapenemase.\n\nWhich single drug is listed as a treatment option for both organisms?",
+   "choices": [
+    "Vancomycin",
+    "Tigecycline",
+    "Linezolid",
+    "Daptomycin",
+    "Fosfomycin"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Treating a resistant infection starts with naming the organism, then choosing from that organism's own list. Growth in <b>6.5% NaCl</b> marks Enterococcus, and an <b>MIC above 4</b> makes it <b>VRE</b>, treated with <b>linezolid, daptomycin or tigecycline</b>. A carbapenem-resistant, <b>carbapenemase-producing</b> Enterobacter is <b>CRE</b>, treated with <b>tigecycline, fosfomycin or aminoglycosides</b>. Only <b>tigecycline</b> appears on both lists. It is the one red drug that crosses the Gram line, also appearing for MRSA and for carbapenem-resistant A. baumannii. Linezolid worked for him before, but it is a Gram-positive drug and would leave the CRE untreated.</p>",
+    "table": null,
+    "takeaway": "VRE is treated with linezolid, daptomycin or tigecycline and CRE with tigecycline, fosfomycin or aminoglycosides; tigecycline covers both.",
+    "topic": "antibiotics",
+    "subject": "Microbiology",
+    "why": [
+     "Vancomycin fails against VRE by definition and is not a CRE drug",
+     "",
+     "Linezolid treats VRE and MRSA but is not on the CRE list",
+     "Daptomycin treats VRE and MRSA but is not listed for CRE",
+     "Fosfomycin is a CRE drug but is not on the VRE list"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Vancomycin fails against VRE by definition and is not a CRE drug",
+      "if_right": "the enterococcus had been vancomycin susceptible and there had been no Gram-negative"
+     },
+     {
+      "choice": 2,
+      "why": "Linezolid treats VRE and MRSA but is not on the CRE list",
+      "if_right": "both organisms had been Gram-positive (VRE plus MRSA)"
+     },
+     {
+      "choice": 3,
+      "why": "Daptomycin treats VRE and MRSA but is not listed for CRE",
+      "if_right": "the second organism had been MRSA rather than CRE"
+     },
+     {
+      "choice": 4,
+      "why": "Fosfomycin is a CRE drug but is not on the VRE list",
+      "if_right": "the only organism had been CRE"
+     }
+    ],
+    "objective": "Know how to treat each resistant infection (responsible for drugs highlighted in red).",
+    "slides": {
+     "stem": [
+      8,
+      14,
+      26,
+      32
+     ],
+     "answer": [
+      16,
+      32
+     ],
+     "distractors": [
+      32,
+      32,
+      16,
+      24
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t07",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 63-year-old man with diabetes has been hospitalized for 4 weeks after a bowel resection and has a central line. He develops fever and hypotension. Temperature is 39.1 °C, pulse 122/min, and blood pressure 88/54 mm Hg. White blood cell count is 19,200/mm3 (normal 4,500-11,000). Ten days ago a urine culture grew motile, oxidase-positive Gram-negative rods with a grape-like odor that were resistant to ciprofloxacin and meropenem. A wound swab three days ago grew Gram-positive cocci in clusters susceptible to oxacillin. Today's blood culture Gram stain shows Gram-negative rods; susceptibilities will take two days.\n\nWhich empiric regimen is most appropriate while results are pending?",
+   "choices": [
+    "Gentamicin plus tobramycin",
+    "Piperacillin-tazobactam alone",
+    "Gentamicin plus piperacillin-tazobactam",
+    "Vancomycin plus daptomycin",
+    "Meropenem plus vancomycin"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The lecture's treatment rule for <b>multidrug-resistant P. aeruginosa</b> is a strategy rather than a single drug: patients at high risk for an MDR infection (underlying illness, prolonged hospital stay) are treated <b>empirically with two different drug classes that both cover Pseudomonas</b>, for example <b>an aminoglycoside plus piperacillin-tazobactam</b>. Two classes raise the chance that at least one works while susceptibilities are pending, because MDR-PA can resist beta-lactams, aminoglycosides, fluoroquinolones and carbapenems by porin loss, efflux, enzymes and target changes. Here the <b>earlier motile, oxidase-positive, grape-scented isolate</b> and today's <b>Gram-negative rods in the blood</b> point to Pseudomonas, and the patient carries every high-risk feature. The staph in the wound was <b>oxacillin susceptible</b> and is not what is growing in the blood.</p>",
+    "table": null,
+    "takeaway": "High-risk patients with suspected MDR Pseudomonas get two antipseudomonal drugs from different classes empirically, such as an aminoglycoside plus piperacillin-tazobactam.",
+    "topic": "empiric regimens",
+    "subject": "Microbiology",
+    "why": [
+     "Two aminoglycosides are one class, so one resistance mechanism such as an AME can defeat both",
+     "A single antipseudomonal drug leaves no backup if the isolate resists it",
+     "",
+     "Both cover Gram-positive cocci such as MRSA, not Gram-negative rods, and the wound staph was oxacillin susceptible",
+     "The earlier Pseudomonas already resisted meropenem, and vancomycin adds no Gram-negative coverage"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Two aminoglycosides are one class, so one resistance mechanism such as an AME can defeat both",
+      "if_right": "the rule had called for two drugs of any class"
+     },
+     {
+      "choice": 1,
+      "why": "A single antipseudomonal drug leaves no backup if the isolate resists it",
+      "if_right": "the patient had been low risk for an MDR infection"
+     },
+     {
+      "choice": 3,
+      "why": "Both cover Gram-positive cocci such as MRSA, not Gram-negative rods, and the wound staph was oxacillin susceptible",
+      "if_right": "the blood Gram stain had shown Gram-positive cocci in clusters resistant to oxacillin"
+     },
+     {
+      "choice": 4,
+      "why": "The earlier Pseudomonas already resisted meropenem, and vancomycin adds no Gram-negative coverage",
+      "if_right": "the earlier isolate had been carbapenem susceptible"
+     }
+    ],
+    "objective": "Know how to treat each resistant infection (responsible for drugs highlighted in red).",
+    "slides": {
+     "stem": [
+      43,
+      44
+     ],
+     "answer": [
+      44
+     ],
+     "distractors": [
+      16,
+      44,
+      24,
+      10
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t08",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 34-year-old woman has fever, flank pain and dysuria. Last year she had a skin abscess that grew MRSA and was treated with ceftaroline. Temperature is 38.7 °C, pulse 104/min, and blood pressure 118/72 mm Hg. White blood cell count is 14,600/mm3 (normal 4,500-11,000). Urinalysis shows many white blood cells. Urine grows Escherichia coli resistant to penicillin and ceftriaxone. In a disk test, ceftriaxone combined with clavulanic acid produces a large zone of inhibition around the disk, while ceftriaxone alone produces none. Molecular testing finds a plasmid-encoded enzyme gene.\n\nWhich beta-lactam is most likely to remain active against this isolate?",
+   "choices": [
+    "Ceftazidime",
+    "Ceftaroline",
+    "Oxacillin",
+    "Aztreonam",
+    "Meropenem"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Beta-lactamases form a ladder, and each rung destroys one more group of drugs. A <b>penicillinase</b> opens the ring of penicillins only. An <b>extended-spectrum beta-lactamase (ESBL)</b> destroys <b>penicillins, cephalosporins and the monobactam aztreonam</b>, and it <b>can be inhibited by clavulanic acid, tazobactam or sulbactam</b>. A <b>carbapenemase</b> adds the carbapenems, and in Enterobacteriaceae that is what defines CRE. This E. coli resists a penicillin and a third-generation cephalosporin, and <b>clavulanic acid restores ceftriaxone</b>, which names an ESBL. ESBLs stop short of carbapenems, so <b>meropenem</b> still works. Her old MRSA infection explains why ceftaroline was used then; ceftaroline is a cephalosporin aimed at PBP2a and is still hydrolyzed by an ESBL.</p>",
+    "table": null,
+    "takeaway": "ESBLs destroy penicillins, cephalosporins and aztreonam, are blocked by clavulanic acid, tazobactam or sulbactam, and spare carbapenems; carbapenemases do not.",
+    "topic": "beta-lactam drugs",
+    "subject": "Microbiology",
+    "why": [
+     "Ceftazidime is a cephalosporin, which an ESBL destroys on its own",
+     "Ceftaroline is a cephalosporin aimed at PBP2a in MRSA; an ESBL still destroys it",
+     "Oxacillin is a penicillin, the first group any beta-lactamase destroys, and it targets staph",
+     "ESBLs hydrolyze the monobactam aztreonam along with penicillins and cephalosporins",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ceftazidime is a cephalosporin, which an ESBL destroys on its own",
+      "if_right": "it had been paired with the inhibitor avibactam"
+     },
+     {
+      "choice": 1,
+      "why": "Ceftaroline is a cephalosporin aimed at PBP2a in MRSA; an ESBL still destroys it",
+      "if_right": "the infection had been MRSA rather than E. coli"
+     },
+     {
+      "choice": 2,
+      "why": "Oxacillin is a penicillin, the first group any beta-lactamase destroys, and it targets staph",
+      "if_right": "the isolate had been an oxacillin-susceptible S. aureus"
+     },
+     {
+      "choice": 3,
+      "why": "ESBLs hydrolyze the monobactam aztreonam along with penicillins and cephalosporins",
+      "if_right": "the enzyme had been a simple penicillinase"
+     }
+    ],
+    "objective": "Explain the two mechanisms of carbapenem resistance employed by Enterobacteriaceae.",
+    "slides": {
+     "stem": [
+      12,
+      17
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      12,
+      24,
+      16,
+      18
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t09",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 67-year-old woman with a prosthetic knee develops a hot, swollen, painful knee and fever 2 months after surgery; the incision is red and draining. Temperature is 39.2 °C, pulse 116/min, and blood pressure 94/58 mm Hg. White blood cell count is 19,400/mm3 (normal 4,500-11,000). Joint fluid and blood grow coagulase-positive Gram-positive cocci in clusters. The isolate is resistant to oxacillin, cefazolin and meropenem. A beta-lactamase test on the isolate is positive within 30 minutes. She is admitted to the hospital, and the prosthesis will stay in place for now while intravenous therapy begins.\n\nWhich antibiotic is the first choice for this infection?",
+   "choices": [
+    "Vancomycin",
+    "Aztreonam",
+    "Clindamycin",
+    "Fosfomycin",
+    "Amoxicillin-clavulanate"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>S. aureus causes bone, joint and <b>prosthetic device</b> infections. Resistance to <b>oxacillin, cefazolin and a carbapenem</b> means resistance to <b>all beta-lactams</b>, which defines <b>MRSA</b> and comes from mecA-encoded <b>PBP2a</b>. Nearly all staphylococci also make <b>PC1 penicillinase</b>, so a positive beta-lactamase test is expected, but adding an inhibitor cannot help because PBP2a is an <b>altered target</b>, not an enzyme. The <b>first-choice drug for MRSA is vancomycin</b>. Trimethoprim-sulfamethoxazole, clindamycin and the tetracyclines are the <b>at-home</b> options, which do not fit a hypotensive patient admitted for intravenous therapy.</p>",
+    "table": null,
+    "takeaway": "MRSA (resistant to all beta-lactams through PBP2a) is treated first with vancomycin; TMP-SMX, clindamycin and tetracyclines are at-home options.",
+    "topic": "antibiotics",
+    "subject": "Microbiology",
+    "why": [
+     "",
+     "Aztreonam does not bind Gram-positive PBPs and is not an MRSA drug",
+     "Clindamycin is an at-home MRSA option, not the first choice for a serious hospital infection",
+     "Fosfomycin is on the CRE list, not the MRSA list",
+     "Clavulanate blocks PC1, but PBP2a still keeps every beta-lactam out of its active site"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Aztreonam does not bind Gram-positive PBPs and is not an MRSA drug",
+      "if_right": "the organism had been a Gram-negative rod"
+     },
+     {
+      "choice": 2,
+      "why": "Clindamycin is an at-home MRSA option, not the first choice for a serious hospital infection",
+      "if_right": "she had a mild skin infection treated at home"
+     },
+     {
+      "choice": 3,
+      "why": "Fosfomycin is on the CRE list, not the MRSA list",
+      "if_right": "the organism had been a carbapenem-resistant Enterobacteriaceae"
+     },
+     {
+      "choice": 4,
+      "why": "Clavulanate blocks PC1, but PBP2a still keeps every beta-lactam out of its active site",
+      "if_right": "the isolate had been oxacillin susceptible with only a penicillinase"
+     }
+    ],
+    "objective": "Know how to treat each resistant infection (responsible for drugs highlighted in red).",
+    "slides": {
+     "stem": [
+      18,
+      23
+     ],
+     "answer": [
+      24
+     ],
+     "distractors": [
+      12,
+      24,
+      4,
+      16
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-t10",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "An 80-year-old woman in a nursing home with a long-term urinary catheter develops urinary frequency, suprapubic pain and low-grade fever. Temperature is 37.9 °C, pulse 92/min, and blood pressure 132/78 mm Hg. White blood cell count is 11,800/mm3 (normal 4,500-11,000). Urine grows Klebsiella pneumoniae that is resistant to ceftriaxone, aztreonam, piperacillin-tazobactam, ertapenem and meropenem and is documented to produce a Klebsiella pneumoniae carbapenemase. Blood cultures are negative. She has no drug allergies and her kidney function is at her usual baseline,, with a serum creatinine of 0.9 mg/dL (normal 0.6-1.1).\n\nWhich antibiotic is an appropriate option for this infection?",
+   "choices": [
+    "Imipenem-cilastatin",
+    "Daptomycin",
+    "Linezolid",
+    "Ceftaroline",
+    "Fosfomycin"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>CRE</b> are Enterobacteriaceae resistant to a carbapenem and <b>documented to produce a carbapenemase</b>. They infect patients in hospitals and <b>nursing homes</b>, especially those with <b>urinary catheters</b>, and <b>most CRE infections are UTIs</b>. Klebsiella pneumoniae carbapenemase (<b>KPC</b>) confers high-level resistance to <b>all beta-lactams</b>, so carbapenems, cephalosporins and inhibitor combinations cannot be relied on. Options are <b>extremely limited</b>: <b>tigecycline, fosfomycin and the aminoglycosides</b> (gentamicin, tobramycin, amikacin), with newer combinations such as ceftazidime-avibactam. Fosfomycin is the listed drug among these choices.</p>",
+    "table": null,
+    "takeaway": "CRE (carbapenem resistant plus a carbapenemase, mostly UTIs in catheterized or institutionalized patients) are treated with tigecycline, fosfomycin or aminoglycosides.",
+    "topic": "antibiotics",
+    "subject": "Microbiology",
+    "why": [
+     "Cilastatin only protects imipenem from renal dehydropeptidase; KPC still hydrolyzes imipenem",
+     "Daptomycin is an MRSA and VRE drug for Gram-positive organisms",
+     "Linezolid treats MRSA and VRE, not CRE",
+     "Ceftaroline is a beta-lactam aimed at MRSA's PBP2a and is hydrolyzed by KPC",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cilastatin only protects imipenem from renal dehydropeptidase; KPC still hydrolyzes imipenem",
+      "if_right": "the isolate had been carbapenem susceptible"
+     },
+     {
+      "choice": 1,
+      "why": "Daptomycin is an MRSA and VRE drug for Gram-positive organisms",
+      "if_right": "the urine had grown VRE"
+     },
+     {
+      "choice": 2,
+      "why": "Linezolid treats MRSA and VRE, not CRE",
+      "if_right": "the organism had been a Gram-positive coccus"
+     },
+     {
+      "choice": 3,
+      "why": "Ceftaroline is a beta-lactam aimed at MRSA's PBP2a and is hydrolyzed by KPC",
+      "if_right": "the organism had been MRSA"
+     }
+    ],
+    "objective": "Know how to treat each resistant infection (responsible for drugs highlighted in red).",
+    "slides": {
+     "stem": [
+      8,
+      14
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      24,
+      24,
+      10,
+      24
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-r01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 59-year-old man with diabetes has vertebral osteomyelitis after a skin infection. Temperature is 38.3 °C and pulse 98/min. White blood cell count is 13,800/mm3 (normal 4,500-11,000), and C-reactive protein is 9.6 mg/dL (normal under 0.8). A bone biopsy grows coagulase-positive Gram-positive cocci in clusters with an oxacillin MIC of 64 µg/mL (susceptible at 2 or less). The isolate also carries a plasmid with a transposon encoding a penicillinase. When the isolate is grown in a high oxacillin concentration, its cell wall crosslinking continues at the same rate as without drug.\n\nWhich feature of the protein responsible for oxacillin resistance explains these findings?",
+   "choices": [
+    "a peptide terminus ending in D-lactate",
+    "a narrowed porin channel in the outer membrane",
+    "an active site shielded from beta-lactams that still crosslinks",
+    "a pump that expels oxacillin from the cytoplasm",
+    "an enzyme that opens the oxacillin beta-lactam ring"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Penicillin-binding proteins do two jobs: <b>transpeptidation</b> links peptide bridges, and <b>transglycosylation</b> links NAG to NAM. Beta-lactams kill by binding the <b>transpeptidase domain</b> and stopping crosslinking. MRSA carries mecA, which encodes <b>PBP2a</b>, a PBP with an <b>extra loop that protrudes into the transpeptidase domain</b> and blocks access by molecules the size of typical beta-lactams, while the <b>loop does not affect normal enzymatic activity</b>. That is why this isolate keeps crosslinking at full speed in a high oxacillin concentration. Its plasmid penicillinase is <b>PC1</b>, which almost all staphylococci carry; it targets penicillins and is not what defeats oxacillin here.</p>",
+    "table": null,
+    "takeaway": "PBP2a (mecA) has a loop that keeps beta-lactams out of its transpeptidase site without affecting crosslinking, so MRSA builds its wall normally in any beta-lactam.",
+    "topic": "resistance features",
+    "subject": "Microbiology",
+    "why": [
+     "D-Ala-D-Lac blocks vancomycin binding, not beta-lactam binding to PBPs",
+     "S. aureus is Gram-positive and has no outer membrane porins",
+     "",
+     "Efflux is a Gram-negative strategy in this lecture (AB, PA), and beta-lactams act outside the cytoplasm",
+     "That describes PC1, which nearly all staph carry and which does not make a strain MRSA"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "D-Ala-D-Lac blocks vancomycin binding, not beta-lactam binding to PBPs",
+      "if_right": "the failing drug had been vancomycin in an enterococcus"
+     },
+     {
+      "choice": 1,
+      "why": "S. aureus is Gram-positive and has no outer membrane porins",
+      "if_right": "the organism had been a Gram-negative such as CRE"
+     },
+     {
+      "choice": 3,
+      "why": "Efflux is a Gram-negative strategy in this lecture (AB, PA), and beta-lactams act outside the cytoplasm",
+      "if_right": "the organism had been A. baumannii resistant to many unrelated classes"
+     },
+     {
+      "choice": 4,
+      "why": "That describes PC1, which nearly all staph carry and which does not make a strain MRSA",
+      "if_right": "the isolate had been resistant only to penicillin and restored by an inhibitor"
+     }
+    ],
+    "objective": "Describe the two mechanisms of beta-lactam resistance found in MRSA.",
+    "slides": {
+     "stem": [
+      21,
+      22
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      12,
+      40,
+      31,
+      11
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-r02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 72-year-old woman had a prosthetic aortic valve placed 2 months ago and now has fever, fatigue and a new murmur. Two years ago she had an MRSA bloodstream infection. Temperature is 38.5 °C and pulse 102/min. White blood cell count is 13,900/mm3 (normal 4,500-11,000). Echocardiography shows a vegetation on the valve. After 5 days of vancomycin she is no better and blood cultures stay positive. They grow Gram-positive cocci in chains that are nonhemolytic on blood agar and grow in 6.5% NaCl. The vancomycin MIC is 128 µg/mL (resistant above 4), and the ampicillin MIC is 1 µg/mL (susceptible at 8 or less).\n\nWhich drug is the most appropriate first choice now?",
+   "choices": [
+    "Aztreonam",
+    "Clindamycin",
+    "Ceftaroline",
+    "Ceftriaxone",
+    "Ampicillin"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Enterococci</b> are Gram-positive cocci in pairs and chains that tolerate <b>high salt (6.5% NaCl)</b> and cause bacteremia and <b>endocarditis</b>, especially in hospitalized patients with devices. Vancomycin binds the D-Ala-D-Ala end of the cell wall precursor; <b>VRE</b> builds <b>D-Ala-D-Lac</b> instead, so vancomycin fails, which is why this patient did not improve. VRE are hard to treat because enterococci are already <b>intrinsically resistant</b> to cephalosporins, clindamycin and low levels of aminoglycosides. The lecture's treatment rule starts with the susceptibility report: <b>if the isolate is susceptible to ampicillin, ampicillin is a frequent first choice</b>; otherwise the options are <b>daptomycin, linezolid and tigecycline</b>. Here the <b>ampicillin MIC of 1</b> is susceptible. Her old MRSA infection does not change what is growing now.</p>",
+    "table": null,
+    "takeaway": "VRE that remains ampicillin susceptible is treated first with ampicillin; otherwise daptomycin, linezolid or tigecycline.",
+    "topic": "antibiotics",
+    "subject": "Microbiology",
+    "why": [
+     "Aztreonam does not bind Gram-positive PBPs, so it never treats Gram-positive infections",
+     "Clindamycin resistance is intrinsic in enterococci",
+     "Ceftaroline targets PBP2a in MRSA, and enterococci are intrinsically resistant to cephalosporins",
+     "Enterococci are intrinsically resistant to cephalosporins through low-affinity PBPs",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Aztreonam does not bind Gram-positive PBPs, so it never treats Gram-positive infections",
+      "if_right": "the cultures had grown Gram-negative rods"
+     },
+     {
+      "choice": 1,
+      "why": "Clindamycin resistance is intrinsic in enterococci",
+      "if_right": "the organism had been a susceptible staph or anaerobe"
+     },
+     {
+      "choice": 2,
+      "why": "Ceftaroline targets PBP2a in MRSA, and enterococci are intrinsically resistant to cephalosporins",
+      "if_right": "the culture had grown oxacillin-resistant staph in clusters"
+     },
+     {
+      "choice": 3,
+      "why": "Enterococci are intrinsically resistant to cephalosporins through low-affinity PBPs",
+      "if_right": "the organism had been a streptococcus or Gram-negative rod"
+     }
+    ],
+    "objective": "Know how to treat each resistant infection (responsible for drugs highlighted in red).",
+    "slides": {
+     "stem": [
+      26,
+      33
+     ],
+     "answer": [
+      32
+     ],
+     "distractors": [
+      24,
+      29,
+      29,
+      4
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-r03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 52-year-old man has 3 days of fever, productive cough and pleuritic chest pain that began at home; he has not been hospitalized recently. Temperature is 39.1 °C, pulse 114/min, respirations 26/min, and oxygen saturation 90% on room air. White blood cell count is 18,200/mm3 (normal 4,500-11,000). Chest imaging shows a right lower lobe consolidation. Sputum and blood grow coagulase-positive Gram-positive cocci in clusters that are resistant to oxacillin, cefazolin and meropenem. A beta-lactamase test on the isolate is strongly positive. The isolate carries mecA.\n\nWhich beta-lactam acts directly on the protein responsible for this isolate's resistance?",
+   "choices": [
+    "Ceftaroline",
+    "Meropenem-vaborbactam",
+    "Amoxicillin-clavulanate",
+    "Cefazolin",
+    "Ceftazidime-avibactam"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>MRSA resists <b>all beta-lactams</b> because mecA encodes <b>PBP2a</b>, whose extra loop keeps typical beta-lactams out of the transpeptidase site. The positive beta-lactamase test reflects <b>PC1</b>, the penicillinase nearly all staphylococci carry, but destroying the drug is not the main problem: the <b>target</b> is. So adding an inhibitor to a beta-lactam, old or new, does not restore activity. The answer is a drug built to bind the altered target. <b>Ceftaroline</b> is a new cephalosporin that <b>directly targets PBP2a</b> and is approved for <b>skin infections and community-acquired pneumonia</b>, which is this patient's illness. Vancomycin remains the first-choice MRSA drug overall.</p>",
+    "table": null,
+    "takeaway": "Inhibitor combinations cannot overcome PBP2a; ceftaroline is the cephalosporin that directly targets PBP2a (skin infections, community-acquired pneumonia).",
+    "topic": "beta-lactam agents",
+    "subject": "Microbiology",
+    "why": [
+     "",
+     "Vaborbactam is a beta-lactamase inhibitor, and the combination is listed for CRE urinary infection",
+     "Clavulanate blocks PC1 but cannot open PBP2a's shielded active site",
+     "Cefazolin is a standard cephalosporin that PBP2a excludes; the isolate is resistant to it",
+     "Avibactam inhibits beta-lactamases; this combination is listed for CRE, not for PBP2a"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Vaborbactam is a beta-lactamase inhibitor, and the combination is listed for CRE urinary infection",
+      "if_right": "the organism had been a carbapenemase-producing Enterobacteriaceae"
+     },
+     {
+      "choice": 2,
+      "why": "Clavulanate blocks PC1 but cannot open PBP2a's shielded active site",
+      "if_right": "the isolate had carried only PC1 penicillinase"
+     },
+     {
+      "choice": 3,
+      "why": "Cefazolin is a standard cephalosporin that PBP2a excludes; the isolate is resistant to it",
+      "if_right": "the isolate had lacked mecA and been oxacillin susceptible"
+     },
+     {
+      "choice": 4,
+      "why": "Avibactam inhibits beta-lactamases; this combination is listed for CRE, not for PBP2a",
+      "if_right": "the organism had been a KPC-producing Klebsiella"
+     }
+    ],
+    "objective": "Know how to treat each resistant infection (responsible for drugs highlighted in red).",
+    "slides": {
+     "stem": [
+      18,
+      24
+     ],
+     "answer": [
+      24
+     ],
+     "distractors": [
+      21,
+      21,
+      16,
+      16
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-r04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 71-year-old man on a ventilator for 12 days after a stroke develops a new fever, purulent secretions and a rising oxygen requirement; he received several antibiotic courses during his stay. Temperature is 38.8 °C and white blood cell count is 16,100/mm3 (normal 4,500-11,000). Endotracheal aspirate grows motile Gram-negative rods that are oxidase positive, do not ferment lactose, and produce a blue-green pigment with a grape-like odor. Susceptibility testing shows non-susceptibility to gentamicin, imipenem and ciprofloxacin. The isolate remains susceptible to piperacillin-tazobactam, cefepime and aztreonam.\n\nHow is this isolate best classified?",
+   "choices": [
+    "Pan-drug resistant across every agent category",
+    "Multidrug resistant, with three drug categories failing",
+    "Extensively drug resistant, with only two categories left",
+    "Not resistant, since three agents still remain active",
+    "Carbapenem-resistant Enterobacteriaceae by definition"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Motile, <b>oxidase-positive</b> Gram-negative rods that do not ferment lactose and make a <b>blue-green pigment</b> with a <b>grape-like odor</b> are P. aeruginosa, a ventilator and ICU pathogen. Resistance is graded by counting <b>drug categories</b>. <b>MDR</b> means non-susceptible to at least one agent in <b>three or more categories</b>; <b>XDR</b> means only <b>one or two categories</b> still work; <b>PDR</b> means non-susceptible to <b>every agent in every category</b>. This isolate fails one agent each in aminoglycosides, carbapenems and fluoroquinolones, three categories, yet antipseudomonal penicillins, cephalosporins and the monobactam still work. That is <b>MDR-PA</b>, not XDR.</p>",
+    "table": null,
+    "takeaway": "MDR = non-susceptible to at least one agent in 3 or more categories; XDR = only 1 or 2 categories left; PDR = nothing works.",
+    "topic": "resistance classifications",
+    "subject": "Microbiology",
+    "why": [
+     "Several agents remain active, so it cannot be PDR",
+     "",
+     "Here at least three categories still work, so the isolate is not XDR",
+     "Remaining active agents do not cancel MDR; three failing categories define it",
+     "P. aeruginosa is not an Enterobacteriaceae, so CRE does not apply"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Several agents remain active, so it cannot be PDR",
+      "if_right": "every agent in every category had failed"
+     },
+     {
+      "choice": 2,
+      "why": "Here at least three categories still work, so the isolate is not XDR",
+      "if_right": "only one or two drug categories had remained active"
+     },
+     {
+      "choice": 3,
+      "why": "Remaining active agents do not cancel MDR; three failing categories define it",
+      "if_right": "the isolate had failed agents in fewer than three categories"
+     },
+     {
+      "choice": 4,
+      "why": "P. aeruginosa is not an Enterobacteriaceae, so CRE does not apply",
+      "if_right": "the isolate had been a gut-flora rod such as Klebsiella"
+     }
+    ],
+    "objective": "Recognize CRE, VRE, MRSA, MDR-AB and MDR-PA infections based on laboratory findings and disease.",
+    "slides": {
+     "stem": [
+      43,
+      35
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      35,
+      35,
+      8,
+      35
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec28-r05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 26 slides (tutoring practice set)",
+   "stem": "A 34-year-old woman is in a burn unit with partial-thickness burns over 30% of her body. On day 9 she has fever to 38.9 °C, pulse 118/min, and a green discharge from a thigh wound. White blood cell count is 17,400/mm3 (normal 4,500-11,000). Wound culture grows motile, oxidase-positive Gram-negative rods that produce a fluorescent yellow-green pigment on cetrimide agar. The isolate is resistant to gentamicin, tobramycin and amikacin, and outer membrane analysis shows reduced porin expression. When gentamicin is incubated with a cell extract of the isolate and recovered, the drug carries an added acetyl group and no longer binds ribosomes.\n\nWhich mechanism best accounts for this isolate's aminoglycoside resistance?",
+   "choices": [
+    "Overproduced efflux pumps expelling the drug",
+    "A low-affinity penicillin-binding protein",
+    "Point mutations in the bacterial DNA gyrase enzyme",
+    "Enzymatic modification of the drug by transferases",
+    "Reduced entry through the narrowed outer membrane porins"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Burn wounds are a classic P. aeruginosa site, and its <b>yellow-green fluorescent pigment on cetrimide agar</b> confirms the organism. For <b>aminoglycosides</b>, the <b>main mode of resistance</b> in A. baumannii and P. aeruginosa is <b>aminoglycoside-modifying enzymes (AMEs)</b>: acetyl-, adenyl- and phospho-transferases carried on transposable elements that <b>chemically modify the drug</b> so it no longer binds its ribosomal target. The extract experiment shows exactly that: gentamicin comes back with an <b>added acetyl group</b> and cannot bind ribosomes. Reduced porins are real here and lower entry of many drugs, but porin loss cannot explain a drug that has been chemically changed.</p>",
+    "table": null,
+    "takeaway": "AMEs (acetyl-, adenyl-, phospho-transferases) chemically modify aminoglycosides and are the main mode of aminoglycoside resistance in A. baumannii and P. aeruginosa.",
+    "topic": "resistance mechanisms",
+    "subject": "Microbiology",
+    "why": [
+     "Efflux removes intact drug; it does not add an acetyl group",
+     "Low-affinity PBPs defeat beta-lactams such as carbapenems, not aminoglycosides",
+     "Gyrase mutations cause fluoroquinolone resistance, not aminoglycoside resistance",
+     "",
+     "Porin loss lowers uptake but leaves the drug chemically intact"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Efflux removes intact drug; it does not add an acetyl group",
+      "if_right": "the drug had been recovered unchanged and blocking pumps restored it"
+     },
+     {
+      "choice": 1,
+      "why": "Low-affinity PBPs defeat beta-lactams such as carbapenems, not aminoglycosides",
+      "if_right": "the failing drug had been imipenem"
+     },
+     {
+      "choice": 2,
+      "why": "Gyrase mutations cause fluoroquinolone resistance, not aminoglycoside resistance",
+      "if_right": "the failing drugs had been fluoroquinolones"
+     },
+     {
+      "choice": 4,
+      "why": "Porin loss lowers uptake but leaves the drug chemically intact",
+      "if_right": "the recovered drug had been unchanged and less of it had entered the cell"
+     }
+    ],
+    "objective": "Explain the various strategies used by A. baumannii and P. aeruginosa to become resistant to aminoglycosides, beta-lactams, trimethoprim, and fluoroquinolones.",
+    "slides": {
+     "stem": [
+      43,
+      44
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      11,
+      41,
+      40,
+      40
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
   }
  ]
 }

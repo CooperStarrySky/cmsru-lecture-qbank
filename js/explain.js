@@ -53,7 +53,7 @@
     if (sl) {
       const pg = a => (a || []).join(", ");
       const wrong = (x.rows || []).map((r, i) => `${L[r.choice]} ${pg([sl.distractors[i]])}`).join(", ");
-      h += `<div class="pq-slides"><b>Slides</b> (${esc(x.deck || lec)}, 2025-26 deck): stem ${pg(sl.stem) || "n/a"} · answer ${pg(sl.answer)}${wrong ? " · wrong choices " + esc(wrong) : ""}</div>`;
+      h += `<div class="pq-slides"><b>Slides</b> (${esc(x.deck || lec)}, ${esc(x.deck_year || "2025-26")} deck): stem ${pg(sl.stem) || "n/a"} · answer ${pg(sl.answer)}${wrong ? " · wrong choices " + esc(wrong) : ""}</div>`;
     }
     h += `</div>`;
     h += `<div class="qf-cite">Practice question written from the slides${q.source_ref ? " · " + esc(q.source_ref) : ""}${x.topic ? " · Topic: " + esc(x.topic) : ""}</div>`;

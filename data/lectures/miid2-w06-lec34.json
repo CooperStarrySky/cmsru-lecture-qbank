@@ -1496,6 +1496,1076 @@
     "deck": "34 Antifungals"
    },
    "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-t01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 46-year-old woman who received a kidney transplant 8 months ago has had painful genital ulcers for 3 weeks. Viral testing of a lesion confirms herpes simplex virus type 2. She took oral acyclovir as prescribed for 14 days while the ulcers kept enlarging, and a switch to valacyclovir for 10 more days produced no improvement. She also takes tacrolimus. Temperature is 37.6 °C, pulse 92/min, blood pressure 128/80 mm Hg, and respirations 16/min. Serum creatinine is 1.1 mg/dL (normal 0.6-1.2). A repeat culture of the lesion again grows herpes simplex virus type 2.\n\nWhich change in the virus best explains the failure of both drugs?",
+   "choices": [
+    "mutation in the DNA terminase complex",
+    "mutation in the UL97 kinase gene",
+    "loss of viral thymidine kinase activity",
+    "altered viral endonuclease",
+    "mutation in the viral neuraminidase"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Acyclovir is inactive until the virus switches it on.</b> It is a <b>guanosine analog</b> that is first phosphorylated by <b>viral thymidine kinase</b>, then converted to the triphosphate by human kinases; acyclovir-triphosphate competes for the <b>viral DNA polymerase</b> and terminates chain growth. Because the first step belongs to the virus, the lecture's main resistance mechanism is a mutant <b>deficient in thymidine kinase</b>, with reduced polymerase affinity as the other. <b>Valacyclovir</b> is simply a prodrug that becomes acyclovir after first-pass hydrolysis, so it cannot rescue a thymidine kinase-deficient virus. Here the repeat culture still grows <b>HSV-2</b>, which rules out a CMV mechanism despite the transplant. The practical consequence is a switch to a drug that <b>does not need thymidine kinase</b>, such as foscarnet.</p>",
+    "table": null,
+    "takeaway": "Acyclovir (and its prodrug valacyclovir) needs HSV thymidine kinase for its first phosphorylation, so thymidine kinase-deficient HSV is resistant to both.",
+    "topic": "viral resistance changes",
+    "subject": "Pharmacology",
+    "why": [
+     "The terminase complex is the CMV target of letermovir, which does not act on HSV",
+     "UL97 is the CMV kinase that activates ganciclovir; this isolate is HSV",
+     "",
+     "The endonuclease is the influenza target of baloxavir",
+     "Neuraminidase is an influenza release protein targeted by oseltamivir"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The terminase complex is the CMV target of letermovir, which does not act on HSV",
+      "if_right": "she had CMV breaking through letermovir"
+     },
+     {
+      "choice": 1,
+      "why": "UL97 is the CMV kinase that activates ganciclovir; this isolate is HSV",
+      "if_right": "the culture had grown CMV and the failing drug were ganciclovir"
+     },
+     {
+      "choice": 3,
+      "why": "The endonuclease is the influenza target of baloxavir",
+      "if_right": "the infection were influenza treated with baloxavir"
+     },
+     {
+      "choice": 4,
+      "why": "Neuraminidase is an influenza release protein targeted by oseltamivir",
+      "if_right": "the patient had influenza failing a neuraminidase inhibitor"
+     }
+    ],
+    "objective": "Explain pharmacology of antiviral agents",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      14,
+      15,
+      16
+     ],
+     "distractors": [
+      19,
+      6,
+      9,
+      23
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w06-lec34/t01_expl.jpg",
+     "slide": null,
+     "caption": "Viral thymidine kinase (purple circle) adds the first phosphate to acyclovir; cellular kinases add the next two. Lose that viral enzyme and the drug never becomes active."
+    }
+   ]
+  },
+  {
+   "id": "miid2-w06-lec34-t02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 58-year-old man who received an allogeneic stem cell transplant 3 months ago has fever, cough and diarrhea. His cytomegalovirus viral load in blood has risen steadily over 2 weeks despite intravenous ganciclovir at full treatment doses. Genotype testing of the virus shows a mutation in UL97 and a normal UL54 gene. Temperature is 38.4 °C, pulse 104/min, blood pressure 118/72 mm Hg, respirations 20/min, and oxygen saturation 93% on room air. Absolute neutrophil count is 900/mm3 (normal 1,500-8,000), platelets 70,000/mm3 (normal 150,000-400,000), and serum creatinine 0.9 mg/dL (normal 0.6-1.2).\n\nWhich drug is most appropriate to treat his active infection?",
+   "choices": [
+    "foscarnet",
+    "acyclovir",
+    "letermovir",
+    "famciclovir",
+    "valganciclovir"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>CMV drug resistance follows the activation step.</b> <b>Ganciclovir</b> is triphosphorylated first by the CMV kinase <b>UL97</b>, then by cellular kinases, and is built into viral DNA to stop it; resistance comes from mutations in <b>UL97</b> (activation) or <b>UL54</b> (the polymerase). <b>Valganciclovir</b> is its oral prodrug and shares every resistance mechanism. <b>Foscarnet</b> inhibits pyrophosphate binding on the viral DNA polymerase and needs <b>no activation</b>, so a UL97 mutant stays susceptible. <b>Letermovir</b> also covers UL97 mutants on the lecture's chart, but it is <b>approved for prophylaxis</b>, and this man has <b>active disease</b>. His low neutrophils and platelets fit ganciclovir's marrow toxicity, which is a reason to stop ganciclovir, not a reason to choose a prophylaxis drug. Foscarnet will need hydration and electrolyte monitoring.</p>",
+    "table": null,
+    "takeaway": "Ganciclovir-resistant CMV with a UL97 mutation is treated with foscarnet, which needs no viral kinase; letermovir is for prophylaxis.",
+    "topic": "antiviral drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "",
+     "Acyclovir covers HSV and VZV, not CMV",
+     "Covers UL97 mutants but is approved for prophylaxis, not active disease",
+     "Famciclovir is an HSV and VZV drug activated by viral thymidine kinase",
+     "Prodrug of ganciclovir with the same UL97 resistance"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Acyclovir covers HSV and VZV, not CMV",
+      "if_right": "the infection were HSV"
+     },
+     {
+      "choice": 2,
+      "why": "Covers UL97 mutants but is approved for prophylaxis, not active disease",
+      "if_right": "he were a transplant patient needing CMV prevention"
+     },
+     {
+      "choice": 3,
+      "why": "Famciclovir is an HSV and VZV drug activated by viral thymidine kinase",
+      "if_right": "the infection were HSV or VZV"
+     },
+     {
+      "choice": 4,
+      "why": "Prodrug of ganciclovir with the same UL97 resistance",
+      "if_right": "the virus had no UL97 or UL54 mutation and he needed an oral option"
+     }
+    ],
+    "objective": "Apply information to a patient case",
+    "slides": {
+     "stem": [
+      19,
+      20
+     ],
+     "answer": [
+      22,
+      39
+     ],
+     "distractors": [
+      19,
+      23,
+      14,
+      18
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w06-lec34/t02_expl.jpg",
+     "slide": null,
+     "caption": "Ganciclovir (GCV) needs UL97 for its first phosphate; foscarnet (FOS) acts directly at the pyrophosphate binding site of the polymerase, so UL97 resistance does not affect it."
+    }
+   ]
+  },
+  {
+   "id": "miid2-w06-lec34-t03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 34-year-old woman with mild intermittent asthma develops fever, myalgias and a dry cough during a winter outbreak, and a rapid test is positive for influenza A. She is prescribed an antiviral to use twice daily for 5 days. She took the first dose with a glass of milk. On day 2 she returns with chest tightness and wheezing that began within minutes of each of her last two doses. Temperature is 38.0 °C, pulse 98/min, respirations 22/min, and oxygen saturation 94% on room air. Peak expiratory flow is 62% of her personal best. Blood glucose is 96 mg/dL (normal 70-99).\n\nWhich drug was most likely prescribed?",
+   "choices": [
+    "peramivir",
+    "zanamivir",
+    "oseltamivir",
+    "baloxavir marboxil"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>The neuraminidase inhibitors differ by route, and the route sets the unique side effect.</b> All three block <b>neuraminidase</b>, which cleaves sialic acid so new virions can leave the cell. <b>Oseltamivir</b> is oral and <b>zanamivir</b> is inhaled, and both are taken <b>twice daily for 5 days</b> for treatment; <b>peramivir</b> is a <b>single IV dose</b>. Class effects are insomnia, vertigo and neuropsychiatric events, most often with oseltamivir. <b>Zanamivir's</b> unique adverse effect is <b>bronchospasm</b>, and wheezing within minutes of each dose in a woman with <b>asthma</b> is that picture. The milk matters only for <b>baloxavir</b>, whose absorption is reduced by cations, but baloxavir is a single dose and does not cause bronchospasm.</p>",
+    "table": null,
+    "takeaway": "Zanamivir is the inhaled neuraminidase inhibitor and can cause bronchospasm, a risk in patients with asthma.",
+    "topic": "influenza antivirals",
+    "subject": "Pharmacology",
+    "why": [
+     "Peramivir is one IV dose, and its unique effects are hyperglycemia, LFT or CPK rise and SJS",
+     "",
+     "Same schedule, but its signature is neuropsychiatric events, not bronchospasm",
+     "Baloxavir is one oral dose; milk lowers its absorption but it does not cause bronchospasm"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Peramivir is one IV dose, and its unique effects are hyperglycemia, LFT or CPK rise and SJS",
+      "if_right": "she had received a single infusion and then a high glucose"
+     },
+     {
+      "choice": 2,
+      "why": "Same schedule, but its signature is neuropsychiatric events, not bronchospasm",
+      "if_right": "she had developed confusion or abnormal behavior on the drug"
+     },
+     {
+      "choice": 3,
+      "why": "Baloxavir is one oral dose; milk lowers its absorption but it does not cause bronchospasm",
+      "if_right": "she had taken one tablet and then had diarrhea"
+     }
+    ],
+    "objective": "List adverse effects for specific agents",
+    "slides": {
+     "stem": [
+      6,
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      8,
+      9
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w06-lec34/t03_expl.jpg",
+     "slide": null,
+     "caption": "Neuraminidase cleaves sialic acid so budding virions are released (top). A neuraminidase inhibitor leaves virions stuck to the cell (bottom); oseltamivir, zanamivir and peramivir all act here and differ only by route."
+    }
+   ]
+  },
+  {
+   "id": "miid2-w06-lec34-t04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 67-year-old man who received a heart transplant 2 years ago has had fever, cough and fatigue for 3 days, and a nasal test is positive for SARS-CoV-2. He is not hypoxemic and is being managed as an outpatient. His medications include tacrolimus, amiodarone and warfarin, and his transplant team will not allow any of these doses to be changed. The infusion center can see him every day this week. Temperature is 38.1 °C, pulse 88/min, blood pressure 132/78 mm Hg, respirations 18/min, and oxygen saturation 96% on room air. ALT is 28 U/L (normal 7-56).\n\nWhich treatment is most appropriate?",
+   "choices": [
+    "nirmatrelvir-ritonavir",
+    "oseltamivir",
+    "baloxavir marboxil",
+    "remdesivir",
+    "molnupiravir"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>All three COVID-19 drugs are for mild-to-moderate disease at high risk of progression, and the choice is about feasibility.</b> <b>Nirmatrelvir-ritonavir</b> is a protease inhibitor plus a <b>ritonavir booster</b>, given orally for 5 days and only if symptoms began within <b>5 days</b>; its catch is <b>many drug-drug interactions</b>. <b>Remdesivir</b> is an adenosine nucleotide prodrug whose ATP analog competes for incorporation by <b>RNA-dependent RNA polymerase</b>; it is given <b>IV for 3 days</b> and can cause infusion reactions and a raised ALT. <b>Molnupiravir</b> is the oral fallback when the other options are not available or feasible. This man is inside the 5-day window, but his <b>interacting medications cannot be changed</b>, and daily infusions are available, so <b>remdesivir</b> fits.</p>",
+    "table": null,
+    "takeaway": "For high-risk mild-to-moderate COVID-19, remdesivir (IV, 3 days) is used when nirmatrelvir-ritonavir's drug interactions make it unworkable; molnupiravir is the last resort.",
+    "topic": "antiviral drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "He is inside 5 days, but the ritonavir booster brings many drug interactions and his medications cannot be adjusted",
+     "Oseltamivir is an influenza neuraminidase inhibitor",
+     "Baloxavir is an influenza endonuclease inhibitor",
+     "",
+     "Molnupiravir is for outpatients when the other options are not available or feasible, and IV therapy is available"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "He is inside 5 days, but the ritonavir booster brings many drug interactions and his medications cannot be adjusted",
+      "if_right": "he took no interacting medications"
+     },
+     {
+      "choice": 1,
+      "why": "Oseltamivir is an influenza neuraminidase inhibitor",
+      "if_right": "he had influenza instead of COVID-19"
+     },
+     {
+      "choice": 2,
+      "why": "Baloxavir is an influenza endonuclease inhibitor",
+      "if_right": "his test had been positive for influenza"
+     },
+     {
+      "choice": 4,
+      "why": "Molnupiravir is for outpatients when the other options are not available or feasible, and IV therapy is available",
+      "if_right": "he could not reach an infusion center"
+     }
+    ],
+    "objective": "Describe common uses for agents discussed",
+    "slides": {
+     "stem": [
+      10,
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      10,
+      12,
+      9,
+      8
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-t05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 61-year-old man with acute leukemia and prolonged neutropenia has taken voriconazole prophylaxis for 4 weeks. He now has fever, left facial pain and swelling, and a black necrotic patch on the hard palate. His sinus CT shows opacification of the left maxillary sinus. Culture of a palatal biopsy grows Mucor. Temperature is 38.9 °C, pulse 112/min, blood pressure 104/66 mm Hg, and respirations 20/min. Absolute neutrophil count is 200/mm3 (normal 1,500-8,000). Serum creatinine is 1.6 mg/dL (normal 0.6-1.2), potassium 3.6 mEq/L (normal 3.5-5.0), and ALT 40 U/L (normal 7-56).\n\nWhich drug is most appropriate to start now?",
+   "choices": [
+    "micafungin",
+    "flucytosine",
+    "liposomal amphotericin B",
+    "fluconazole",
+    "itraconazole"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Antifungal choice starts with spectrum, then toxicity.</b> On the lecture's spectrum chart, <b>voriconazole</b> covers Candida, Aspergillus and Fusarium but <b>not Mucor</b>, which is how mucormycosis can break through voriconazole prophylaxis. The drugs that do cover Mucor are <b>amphotericin B</b> and the azoles <b>posaconazole and isavuconazole</b>. Itraconazole and fluconazole do not, the <b>echinocandins</b> cover only Candida and some Aspergillus, and <b>flucytosine</b> is a yeast drug avoided as monotherapy. The <b>raised creatinine</b> pulls toward a kidney-sparing drug, but no kidney-sparing option here covers Mucor. The answer is the formulation the lecture calls <b>least toxic</b>, <b>liposomal amphotericin B</b>, with saline loading to protect the kidney.</p>",
+    "table": null,
+    "takeaway": "Voriconazole does not cover Mucor; mucormycosis is treated with amphotericin B (liposomal is least nephrotoxic), or posaconazole or isavuconazole.",
+    "topic": "antifungal drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "Spares the kidney, but echinocandins have no Mucor activity",
+     "Flucytosine covers Candida and Cryptococcus and is avoided as monotherapy",
+     "",
+     "Fluconazole covers yeasts only",
+     "Itraconazole does not cover Mucor on the spectrum chart"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Spares the kidney, but echinocandins have no Mucor activity",
+      "if_right": "the infection had been invasive candidiasis"
+     },
+     {
+      "choice": 1,
+      "why": "Flucytosine covers Candida and Cryptococcus and is avoided as monotherapy",
+      "if_right": "it were paired with amphotericin for cryptococcal meningitis"
+     },
+     {
+      "choice": 3,
+      "why": "Fluconazole covers yeasts only",
+      "if_right": "the culture had grown Candida"
+     },
+     {
+      "choice": 4,
+      "why": "Itraconazole does not cover Mucor on the spectrum chart",
+      "if_right": "the mold had been Aspergillus or a dimorph"
+     }
+    ],
+    "objective": "Apply information to a patient case",
+    "slides": {
+     "stem": [
+      28,
+      38
+     ],
+     "answer": [
+      34,
+      35,
+      38
+     ],
+     "distractors": [
+      28,
+      31,
+      38,
+      36
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-t06",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 49-year-old woman with invasive aspergillosis after chemotherapy is started on an intravenous antifungal. During each of the first infusions she has flushing, chills and rigors. On day 6 she feels weak. Temperature is 37.4 °C, pulse 96/min, and blood pressure 112/70 mm Hg. Serum creatinine has risen from 0.8 to 1.9 mg/dL (normal 0.6-1.2). Potassium is 2.9 mEq/L (normal 3.5-5.0), magnesium 1.2 mg/dL (normal 1.7-2.2), bicarbonate 17 mEq/L (normal 22-28) with a normal anion gap, and hemoglobin 9.8 g/dL (normal 12.0-15.5), down from 11.6. ALT is 70 U/L (normal 7-56).\n\nWhich drug was most likely given?",
+   "choices": [
+    "voriconazole",
+    "amphotericin B",
+    "flucytosine",
+    "caspofungin",
+    "isavuconazole"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Amphotericin B binds ergosterol and lets ions leak, and the kidney shows the same leak.</b> Its nephrotoxicity is <b>dose limiting</b>: it <b>lowers GFR</b> through afferent arteriole constriction and directly damages the distal tubule, causing <b>renal tubular acidosis with potassium and magnesium wasting</b>. Less renal <b>erythropoietin</b> then produces <b>anemia</b>. It also causes <b>infusion reactions</b> (flushing, chills, rigors), which may be pre-treated, and the <b>liposomal</b> formulation is least toxic. Here the decisive pattern is the <b>non-gap acidosis with low potassium and magnesium</b> on top of a rising creatinine. Caspofungin shares the infusion reactions but not the kidney injury, and the ALT rise is too nonspecific to point to an azole.</p>",
+    "table": null,
+    "takeaway": "Amphotericin B causes infusion reactions and dose-limiting nephrotoxicity: low GFR, renal tubular acidosis with potassium and magnesium wasting, and anemia from low erythropoietin.",
+    "topic": "antifungal drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "Voriconazole raises LFTs and causes visual hallucinations, not tubular potassium and magnesium wasting",
+     "",
+     "Flucytosine suppresses marrow (leukopenia, thrombocytopenia) rather than wasting potassium and magnesium",
+     "Echinocandins cause infusion reactions and LFT rises but not renal tubular injury",
+     "Isavuconazole's effects are LFT rise, GI upset and QTc shortening"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Voriconazole raises LFTs and causes visual hallucinations, not tubular potassium and magnesium wasting",
+      "if_right": "she had seen visual hallucinations with a rising ALT"
+     },
+     {
+      "choice": 2,
+      "why": "Flucytosine suppresses marrow (leukopenia, thrombocytopenia) rather than wasting potassium and magnesium",
+      "if_right": "her white cells and platelets had fallen"
+     },
+     {
+      "choice": 3,
+      "why": "Echinocandins cause infusion reactions and LFT rises but not renal tubular injury",
+      "if_right": "her kidney function and electrolytes had stayed normal"
+     },
+     {
+      "choice": 4,
+      "why": "Isavuconazole's effects are LFT rise, GI upset and QTc shortening",
+      "if_right": "her ECG had shown a short QTc"
+     }
+    ],
+    "objective": "List adverse effects for specific agents",
+    "slides": {
+     "stem": [
+      34,
+      35,
+      37
+     ],
+     "answer": [
+      34,
+      35
+     ],
+     "distractors": [
+      28,
+      31,
+      28,
+      36
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w06-lec34/t06_expl.jpg",
+     "slide": null,
+     "caption": "Amphotericin's two kidney injuries: afferent arteriole constriction lowers GFR (left), and direct distal tubule damage wastes sodium, potassium and magnesium (right)."
+    }
+   ]
+  },
+  {
+   "id": "miid2-w06-lec34-t07",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 52-year-old woman who received a liver transplant 6 weeks ago develops fever and rigors 5 days after a central line was placed. She is in the surgical ICU. Two sets of blood cultures grow Candida glabrata. She takes tacrolimus, and her trough level is 8 ng/mL (reference 5-10 for her). Her oral thrush last year cleared quickly on fluconazole. Temperature is 38.7 °C, pulse 116/min, blood pressure 98/60 mm Hg, and respirations 22/min. Serum creatinine is 1.0 mg/dL (normal 0.6-1.2) and ALT 35 U/L (normal 7-56).\n\nWhich drug is most appropriate for her candidemia?",
+   "choices": [
+    "flucytosine",
+    "micafungin",
+    "voriconazole",
+    "fluconazole",
+    "caspofungin"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>For candidemia, think species first, then interactions.</b> The <b>echinocandins</b> (caspofungin, micafungin, anidulafungin) inhibit beta(1,3) glucan synthase and are active against Candida <b>including C. glabrata and C. auris</b>, the two species the lecture lists as <b>azole exceptions</b>. Their uses include <b>invasive candidiasis</b>. Azoles are also a problem in a transplant patient because they <b>inhibit CYP3A4</b> and raise immunosuppressant levels. Among the echinocandins, the lecture flags <b>caspofungin's interaction with tacrolimus and cyclosporine</b>. Her old thrush responding to fluconazole says nothing about this <b>C. glabrata</b> isolate. <b>Micafungin</b> covers the organism and leaves her stable tacrolimus level alone.</p>",
+    "table": null,
+    "takeaway": "Echinocandins treat invasive candidiasis including C. glabrata and C. auris (azole exceptions); caspofungin interacts with tacrolimus, so micafungin avoids that.",
+    "topic": "antifungal drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "Flucytosine is avoided as monotherapy for any fungus",
+     "",
+     "Also misses C. glabrata and inhibits CYP3A4",
+     "C. glabrata is an azole spectrum exception, and azoles raise tacrolimus levels",
+     "Covers C. glabrata, but caspofungin interacts with tacrolimus"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Flucytosine is avoided as monotherapy for any fungus",
+      "if_right": "it were paired with amphotericin for cryptococcal meningitis"
+     },
+     {
+      "choice": 2,
+      "why": "Also misses C. glabrata and inhibits CYP3A4",
+      "if_right": "the infection had been invasive Aspergillus"
+     },
+     {
+      "choice": 3,
+      "why": "C. glabrata is an azole spectrum exception, and azoles raise tacrolimus levels",
+      "if_right": "the blood had grown a susceptible Candida in a patient on no immunosuppressant"
+     },
+     {
+      "choice": 4,
+      "why": "Covers C. glabrata, but caspofungin interacts with tacrolimus",
+      "if_right": "she took no tacrolimus or cyclosporine"
+     }
+    ],
+    "objective": "Apply information to a patient case",
+    "slides": {
+     "stem": [
+      28,
+      31
+     ],
+     "answer": [
+      30,
+      31
+     ],
+     "distractors": [
+      31,
+      28,
+      29,
+      36
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-t08",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 38-year-old man with untreated HIV has 2 weeks of worsening headache and fever, and today he is confused. Examination shows neck stiffness and white plaques on the tongue and buccal mucosa that scrape off. CD4 count is 40 cells/mm3 (normal 500-1,500). Lumbar puncture shows encapsulated yeast on India ink stain, and the cryptococcal antigen is positive in cerebrospinal fluid. Temperature is 38.3 °C, pulse 102/min, blood pressure 124/76 mm Hg, and respirations 18/min. Serum creatinine is 0.9 mg/dL (normal 0.6-1.2), absolute neutrophil count 2,400/mm3 (normal 1,500-8,000), and ALT 30 U/L (normal 7-56).\n\nWhich regimen is most appropriate to start?",
+   "choices": [
+    "fluconazole plus micafungin",
+    "flucytosine plus voriconazole",
+    "micafungin plus flucytosine",
+    "amphotericin B plus flucytosine",
+    "itraconazole plus flucytosine"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Cryptococcal meningitis is the lecture's named use for amphotericin plus flucytosine.</b> <b>Amphotericin B</b> binds ergosterol, has the broadest spectrum and distributes to all tissues, and its common uses start with <b>cryptococcal meningitis</b>. <b>Flucytosine</b> covers Candida and Cryptococcus and is used <b>with amphotericin</b> for that infection, but it is avoided as monotherapy. The site matters as much as the organism: <b>echinocandins have no CNS distribution</b> and no Cryptococcus activity, and <b>itraconazole penetrates the CNS poorly</b>. The <b>thrush</b> is real Candida but is not what is threatening his life; the regimen has to be built for the <b>meninges</b>. Watch his marrow on flucytosine and his kidneys and potassium on amphotericin.</p>",
+    "table": null,
+    "takeaway": "Cryptococcal meningitis is treated with amphotericin B plus flucytosine; echinocandins and itraconazole do not reach the CNS well.",
+    "topic": "antifungal regimens",
+    "subject": "Pharmacology",
+    "why": [
+     "Built for the thrush, not the meninges, and micafungin has no CNS reach",
+     "The lecture pairs flucytosine with amphotericin, not voriconazole, for this infection",
+     "Echinocandins do not reach the CNS or cover Cryptococcus",
+     "",
+     "Itraconazole penetrates the CNS poorly, and flucytosine's partner in the lecture is amphotericin"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Built for the thrush, not the meninges, and micafungin has no CNS reach",
+      "if_right": "his only infection had been oral Candida"
+     },
+     {
+      "choice": 1,
+      "why": "The lecture pairs flucytosine with amphotericin, not voriconazole, for this infection",
+      "if_right": "the infection had been invasive Aspergillus"
+     },
+     {
+      "choice": 2,
+      "why": "Echinocandins do not reach the CNS or cover Cryptococcus",
+      "if_right": "the infection had been invasive candidiasis outside the CNS"
+     },
+     {
+      "choice": 4,
+      "why": "Itraconazole penetrates the CNS poorly, and flucytosine's partner in the lecture is amphotericin",
+      "if_right": "the infection had been outside the CNS"
+     }
+    ],
+    "objective": "Describe common uses for agents discussed",
+    "slides": {
+     "stem": [
+      34,
+      36
+     ],
+     "answer": [
+      34,
+      36
+     ],
+     "distractors": [
+      30,
+      38,
+      29,
+      38
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-t09",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 66-year-old woman with myelodysplastic syndrome and prolonged neutropenia has fever and cough. Chest CT shows nodular lung lesions, and a bronchoscopy culture grows Aspergillus. Her Candida esophagitis last year responded well to fluconazole. Her baseline ECG shows a QTc of 520 ms (normal under 460) that has been stable for years, and she had a syncopal episode with a polymorphic ventricular rhythm when it lengthened last year. Temperature is 38.5 °C, pulse 100/min, blood pressure 120/74 mm Hg, respirations 22/min, and oxygen saturation 92% on room air. Serum creatinine is 0.9 mg/dL (normal 0.6-1.2), and potassium is 4.2 mEq/L (normal 3.5-5.0).\n\nWhich antifungal is most appropriate?",
+   "choices": [
+    "isavuconazole",
+    "posaconazole",
+    "itraconazole",
+    "fluconazole",
+    "voriconazole"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>All azoles block ergosterol synthesis, so they are separated by spectrum and side effects.</b> For <b>Aspergillus</b>, the lecture's table lists <b>voriconazole, posaconazole and isavuconazole</b>, with itraconazole only partial and <b>fluconazole limited to yeasts</b>. The shared azole adverse effects are <b>raised LFTs, hepatitis, GI upset and QTc prolongation</b>, plus many CYP3A4 interactions. The exception is <b>isavuconazole</b>, whose unique adverse effect is <b>QTc shortening</b>. In this woman the decisive finding is a <b>QTc already at 520 ms</b> that must not lengthen, which makes isavuconazole the azole that covers the mold without adding QT risk. Her old response to fluconazole was a Candida infection and is irrelevant to a mold.</p>",
+    "table": null,
+    "takeaway": "Voriconazole, posaconazole and isavuconazole cover Aspergillus; azoles prolong QTc except isavuconazole, which shortens it.",
+    "topic": "azole antifungals",
+    "subject": "Pharmacology",
+    "why": [
+     "",
+     "Covers Aspergillus but shares azole QTc prolongation",
+     "Only partial Aspergillus activity, and it prolongs QTc and can cause cardiomyopathy",
+     "Fluconazole covers yeasts only, not molds",
+     "Covers Aspergillus but prolongs QTc like other azoles"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Covers Aspergillus but shares azole QTc prolongation",
+      "if_right": "her QTc had been normal"
+     },
+     {
+      "choice": 2,
+      "why": "Only partial Aspergillus activity, and it prolongs QTc and can cause cardiomyopathy",
+      "if_right": "the infection had been a dimorphic fungus with a normal ECG"
+     },
+     {
+      "choice": 3,
+      "why": "Fluconazole covers yeasts only, not molds",
+      "if_right": "the infection had been Candida"
+     },
+     {
+      "choice": 4,
+      "why": "Covers Aspergillus but prolongs QTc like other azoles",
+      "if_right": "her QTc had been normal"
+     }
+    ],
+    "objective": "Apply information to a patient case",
+    "slides": {
+     "stem": [
+      28,
+      38
+     ],
+     "answer": [
+      28
+     ],
+     "distractors": [
+      28,
+      28,
+      28,
+      38
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-t10",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 29-year-old man has 1 day of fever, chills, myalgias and cough, and a rapid test is positive for influenza B. A week ago his roommate was treated for influenza with oseltamivir. He is given an oral prodrug that is taken once and has a half-life of 79 hours. He takes it with yogurt and his usual calcium supplement, and his symptoms improve more slowly than expected. Temperature is 38.6 °C, pulse 96/min, blood pressure 122/76 mm Hg, respirations 18/min, and oxygen saturation 98% on room air. Blood glucose is 92 mg/dL (normal 70-99).\n\nWhich viral step does the active form of his drug block?",
+   "choices": [
+    "endonuclease activity needed for transcription",
+    "neuraminidase cleavage of sialic acid for release",
+    "RNA-dependent RNA polymerase nucleotide incorporation",
+    "terminase processing and packaging of DNA",
+    "protease cleavage of the viral polyprotein"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Influenza drugs act at the two ends of the cycle.</b> The <b>neuraminidase inhibitors</b> (oseltamivir, zanamivir, peramivir) act at the end, preventing release of new virions. <b>Baloxavir marboxil</b> acts early: the prodrug becomes <b>baloxavir</b>, which inhibits the viral <b>endonuclease</b> required for transcription, so replication stops. Its <b>79-hour half-life</b> means only <b>one dose</b> is needed, which is the decisive clue here, since oseltamivir is taken twice daily. Its adverse effects are diarrhea and nasopharyngitis, and its absorption is reduced by <b>cations such as calcium and dairy</b>, which fits his yogurt and calcium supplement and slower recovery.</p>",
+    "table": null,
+    "takeaway": "Baloxavir marboxil is a one-dose oral prodrug that inhibits the influenza endonuclease needed for transcription; cations such as calcium and dairy reduce its absorption.",
+    "topic": "viral replication steps",
+    "subject": "Pharmacology",
+    "why": [
+     "",
+     "That is the target of oseltamivir, zanamivir and peramivir",
+     "That is the COVID-19 target of remdesivir and molnupiravir",
+     "That is letermovir's CMV target",
+     "That is nirmatrelvir's COVID-19 target"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "That is the target of oseltamivir, zanamivir and peramivir",
+      "if_right": "he had been given a twice-daily oral or inhaled drug"
+     },
+     {
+      "choice": 2,
+      "why": "That is the COVID-19 target of remdesivir and molnupiravir",
+      "if_right": "his test had been positive for SARS-CoV-2"
+     },
+     {
+      "choice": 3,
+      "why": "That is letermovir's CMV target",
+      "if_right": "he had been a transplant patient on CMV prophylaxis"
+     },
+     {
+      "choice": 4,
+      "why": "That is nirmatrelvir's COVID-19 target",
+      "if_right": "he had COVID-19 and received nirmatrelvir-ritonavir"
+     }
+    ],
+    "objective": "Explain pharmacology of antiviral agents",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      7,
+      11,
+      10,
+      23
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w06-lec34/t10_expl.jpg",
+     "slide": null,
+     "caption": "Baloxavir blocks viral mRNA transcription inside the nucleus (red X), early in the cycle; the neuraminidase inhibitors act later, at release."
+    }
+   ]
+  },
+  {
+   "id": "miid2-w06-lec34-r01",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 51-year-old man who received a kidney transplant 5 months ago is admitted with cytomegalovirus colitis. His virus carries a UL97 mutation, so an intravenous antiviral that needs no activation was started 6 days ago with fluids. Today he reports tingling around his mouth and in his fingertips, and he has a brief muscle cramp in his hand during the exam. Temperature is 37.2 °C, pulse 92/min, and blood pressure 126/80 mm Hg. Serum calcium is 7.4 mg/dL (normal 8.5-10.5), magnesium 1.2 mg/dL (normal 1.7-2.2), phosphate 2.0 mg/dL (normal 2.5-4.5), potassium 3.2 mEq/L (normal 3.5-5.0), and creatinine 1.9 mg/dL (normal 0.6-1.2), up from 1.2 at admission.\n\nWhich drug is most likely causing these findings?",
+   "choices": [
+    "cidofovir",
+    "foscarnet",
+    "valganciclovir",
+    "letermovir",
+    "ganciclovir"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Foscarnet wastes electrolytes and injures the kidney.</b> It inhibits <b>pyrophosphate binding on the viral DNA polymerase</b> and needs <b>no thymidine kinase or UL97 step</b>, which is why it treats UL97-mutant CMV. Its adverse events are <b>nephrotoxicity</b>, <b>anemia</b>, and low <b>calcium, potassium, phosphate and magnesium</b>, so it needs <b>extra hydration and electrolyte correction</b>. His tingling and cramps are the symptoms of the low calcium and magnesium. The rising creatinine could tempt you toward <b>cidofovir</b>, which is also nephrotoxic, but cidofovir is not linked to this full electrolyte picture and would have been given with <b>probenecid</b>.</p>",
+    "table": null,
+    "takeaway": "Foscarnet causes nephrotoxicity and low calcium, potassium, phosphate and magnesium, so it needs hydration and electrolyte correction.",
+    "topic": "antiviral drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "Nephrotoxic, but not described with low calcium, magnesium, phosphate and potassium",
+     "",
+     "Oral prodrug of ganciclovir with the same resistance and marrow toxicity",
+     "Approved for prophylaxis; adverse events are GI upset, edema, fatigue, cough and headache",
+     "Causes marrow suppression and fails against a UL97 mutant"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nephrotoxic, but not described with low calcium, magnesium, phosphate and potassium",
+      "if_right": "his only problem had been a rising creatinine and he had received probenecid"
+     },
+     {
+      "choice": 2,
+      "why": "Oral prodrug of ganciclovir with the same resistance and marrow toxicity",
+      "if_right": "he were taking an oral drug and had a low white count"
+     },
+     {
+      "choice": 3,
+      "why": "Approved for prophylaxis; adverse events are GI upset, edema, fatigue, cough and headache",
+      "if_right": "he were on CMV prevention and had ankle swelling"
+     },
+     {
+      "choice": 4,
+      "why": "Causes marrow suppression and fails against a UL97 mutant",
+      "if_right": "his virus had no UL97 mutation and his counts had fallen"
+     }
+    ],
+    "objective": "List adverse effects for specific agents",
+    "slides": {
+     "stem": [
+      20,
+      22
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      21,
+      19,
+      19,
+      23
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-r02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 70-year-old woman with type 2 diabetes and a long-term bladder catheter has had fever, flank pain and cloudy urine for 2 days. Urine culture grows Candida albicans at high count, and susceptibility testing shows the isolate is susceptible to all azoles and echinocandins. Blood cultures are negative. She takes metformin and lisinopril. Temperature is 38.3 °C, pulse 98/min, and blood pressure 134/78 mm Hg. Urinalysis shows many white cells and yeast. White blood cell count is 13,200/mm3 (normal 4,500-11,000), serum creatinine 1.0 mg/dL (normal 0.6-1.2), and ALT 22 U/L (normal 7-56). The catheter is replaced.\n\nWhich antifungal is most appropriate to treat her infection?",
+   "choices": [
+    "anidulafungin",
+    "ibrexafungerp",
+    "micafungin",
+    "itraconazole",
+    "fluconazole"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Site comes before susceptibility.</b> A lab result only matters if the drug reaches the infection. <b>Azoles are widely distributed</b>, with the exception of <b>itraconazole, which penetrates poorly into urine and CNS</b>. <b>Fluconazole</b> covers Candida and reaches the urinary tract. <b>Echinocandins</b> are IV only, distribute widely to tissues, but have <b>no CNS or urinary distribution</b> because they are cleared mostly by the liver, so a susceptible result does not make them work in the bladder. <b>Ibrexafungerp</b> is approved only for <b>vulvovaginal candidiasis</b>.</p>",
+    "table": null,
+    "takeaway": "Fluconazole reaches the urine; echinocandins have no urinary distribution and itraconazole penetrates urine poorly.",
+    "topic": "antifungal drugs",
+    "subject": "Pharmacology",
+    "why": [
+     "Echinocandin with no urinary distribution",
+     "Approved only for vulvovaginal candidiasis",
+     "Echinocandin with no urinary distribution",
+     "Poor penetration into urine",
+     ""
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Echinocandin with no urinary distribution",
+      "if_right": "the infection had been invasive candidiasis in the blood"
+     },
+     {
+      "choice": 1,
+      "why": "Approved only for vulvovaginal candidiasis",
+      "if_right": "she had vulvovaginal candidiasis"
+     },
+     {
+      "choice": 2,
+      "why": "Echinocandin with no urinary distribution",
+      "if_right": "the Candida had been in the bloodstream"
+     },
+     {
+      "choice": 3,
+      "why": "Poor penetration into urine",
+      "if_right": "the infection had been outside the urinary tract and CNS"
+     }
+    ],
+    "objective": "Describe common uses for agents discussed",
+    "slides": {
+     "stem": [
+      27,
+      29,
+      30
+     ],
+     "answer": [
+      27,
+      29
+     ],
+     "distractors": [
+      30,
+      29,
+      32,
+      30
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-r03",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 45-year-old man is 10 days past an allogeneic stem cell transplant for leukemia. He is seropositive for cytomegalovirus, and his blood CMV viral load is undetectable. The team starts an oral drug to keep CMV from reactivating over the next several months, and the pharmacist adjusts his warfarin and voriconazole doses for interactions with it. He feels well. Temperature is 36.9 °C, pulse 80/min, and blood pressure 122/76 mm Hg. Absolute neutrophil count is 600/mm3 (normal 1,500-8,000), platelets 40,000/mm3 (normal 150,000-400,000), and serum creatinine 0.8 mg/dL (normal 0.6-1.2).\n\nWhich viral target does this drug act on?",
+   "choices": [
+    "DNA terminase complex",
+    "UL97 viral kinase",
+    "polymerase pyrophosphate site",
+    "viral thymidine kinase",
+    "influenza neuraminidase enzyme"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Letermovir works late, at packaging.</b> It inhibits the <b>CMV DNA terminase complex (UL51, UL56, UL89)</b>, so viral DNA is <b>not processed and packaged</b>, virion maturation is altered and genome unit lengths are not produced. It is <b>approved for prophylaxis</b>, which fits a patient with no detectable virus right after transplant. It has <b>many drug interactions</b>, including immunosuppressants, amiodarone, <b>warfarin</b>, phenytoin, <b>voriconazole</b>, statins and rifampin. Because it does not touch the polymerase, it avoids the marrow suppression of ganciclovir, which matters in a patient whose counts are already low after transplant.</p>",
+    "table": null,
+    "takeaway": "Letermovir inhibits the CMV DNA terminase complex, is approved for prophylaxis, and has many drug interactions.",
+    "topic": "viral drug targets",
+    "subject": "Pharmacology",
+    "why": [
+     "",
+     "UL97 adds ganciclovir's first phosphate",
+     "That is foscarnet's target",
+     "Thymidine kinase activates acyclovir and penciclovir for HSV and VZV",
+     "Neuraminidase is the influenza target of oseltamivir and zanamivir"
+    ],
+    "rows": [
+     {
+      "choice": 1,
+      "why": "UL97 adds ganciclovir's first phosphate",
+      "if_right": "the drug had been ganciclovir or valganciclovir"
+     },
+     {
+      "choice": 2,
+      "why": "That is foscarnet's target",
+      "if_right": "the drug had been IV foscarnet for resistant CMV"
+     },
+     {
+      "choice": 3,
+      "why": "Thymidine kinase activates acyclovir and penciclovir for HSV and VZV",
+      "if_right": "the drug had been valacyclovir for HSV prophylaxis"
+     },
+     {
+      "choice": 4,
+      "why": "Neuraminidase is the influenza target of oseltamivir and zanamivir",
+      "if_right": "he were being given influenza prophylaxis"
+     }
+    ],
+    "objective": "Explain pharmacology of antiviral agents",
+    "slides": {
+     "stem": [
+      23
+     ],
+     "answer": [
+      23
+     ],
+     "distractors": [
+      19,
+      22,
+      15,
+      7
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w06-lec34/r03_expl.jpg",
+     "slide": null,
+     "caption": "Letermovir acts on the DNA terminase complex, which cuts and packages new viral DNA late in the cycle."
+    }
+   ]
+  },
+  {
+   "id": "miid2-w06-lec34-r04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 39-year-old man with advanced HIV has cytomegalovirus retinitis. His virus carries mutations that make it resistant to ganciclovir, and foscarnet was stopped after a severe reaction. He is started on an intravenous nucleotide analog given once every 1 to 2 weeks, with more than a liter of saline before and during each infusion. A second oral drug is given with every dose. Temperature is 37.0 °C, pulse 84/min, and blood pressure 118/74 mm Hg. Serum creatinine is 0.9 mg/dL (normal 0.6-1.2), absolute neutrophil count 1,700/mm3 (normal 1,500-8,000), and CD4 count 30/mm3 (normal 500-1,500).\n\nWhich effect explains why the second oral drug is given?",
+   "choices": [
+    "it supplies the first phosphorylation step the antiviral needs to become active",
+    "it prevents the low calcium and magnesium the antiviral causes",
+    "it protects the bone marrow from the antiviral's myelosuppression",
+    "it reduces renal excretion of the antiviral, raising its levels and reducing nephrotoxicity",
+    "it blocks the viral terminase so the two drugs act at different steps"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Probenecid rides with cidofovir to protect the kidney.</b> <b>Cidofovir</b> is a nucleotide analog converted to <b>cidofovir diphosphate</b> and built into viral DNA. Because it already carries a phosphate, it needs <b>no viral kinase</b>, so it can work against ganciclovir-resistant virus. It has a <b>short serum half-life but a prolonged intracellular one</b>, which allows spaced dosing. <b>Probenecid reduces renal excretion</b>, which raises cidofovir levels and <b>reduces nephrotoxicity</b>; patients also need <b>more than 1 L of fluids before and during the infusion</b>. Cidofovir also causes <b>myelosuppression</b>, but probenecid does nothing for the marrow.</p>",
+    "table": null,
+    "takeaway": "Probenecid reduces renal excretion of cidofovir, raising its levels and reducing nephrotoxicity; hydration is also required.",
+    "topic": "drug mechanisms",
+    "subject": "Pharmacology",
+    "why": [
+     "Cidofovir needs no viral kinase step; it is converted to the diphosphate by cells",
+     "That electrolyte pattern belongs to foscarnet",
+     "Probenecid acts on renal excretion, not the marrow",
+     "",
+     "Terminase is letermovir's target, and probenecid has no antiviral action"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cidofovir needs no viral kinase step; it is converted to the diphosphate by cells",
+      "if_right": "the antiviral had been ganciclovir needing UL97"
+     },
+     {
+      "choice": 1,
+      "why": "That electrolyte pattern belongs to foscarnet",
+      "if_right": "the antiviral had been foscarnet and the second drug electrolyte replacement"
+     },
+     {
+      "choice": 2,
+      "why": "Probenecid acts on renal excretion, not the marrow",
+      "if_right": "the question had asked about a marrow growth factor"
+     },
+     {
+      "choice": 4,
+      "why": "Terminase is letermovir's target, and probenecid has no antiviral action",
+      "if_right": "the second drug had been letermovir for prophylaxis"
+     }
+    ],
+    "objective": "Explain pharmacology of antiviral agents",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      21,
+      23,
+      22,
+      21
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w06-lec34-r05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Session 34 slides (tutoring practice set)",
+   "stem": "A 62-year-old woman with acute leukemia was diagnosed with invasive pulmonary aspergillosis 5 days ago and started on an oral azole with nonlinear pharmacokinetics and a target blood level. Tonight she tells the nurse she sees bright colored shapes and people standing at the foot of her bed who are not there. She also has had nausea and vomited twice today. She is oriented to person, place and time. Temperature is 37.4 °C, pulse 88/min, and blood pressure 124/76 mm Hg. Serum glucose is 104 mg/dL (normal 70-99), sodium 138 mEq/L (normal 135-145), ALT 61 U/L (normal 7-56), and creatinine 0.8 mg/dL (normal 0.6-1.2).\n\nWhich antifungal is most likely responsible?",
+   "choices": [
+    "isavuconazole",
+    "posaconazole",
+    "voriconazole",
+    "itraconazole",
+    "fluconazole"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Find the adverse effect only one drug owns.</b> All azoles share <b>elevated LFTs, hepatitis, nausea and vomiting, and QTc prolongation</b>, so those findings cannot pick a drug. The lecture's azole table gives <b>voriconazole</b> a unique adverse effect, <b>visual hallucinations</b>, and notes its <b>nonlinear pharmacokinetics</b> with a target level of <b>2 to 5 mcg/mL</b>. It is a first-line Aspergillus drug, which fits this patient. <b>Isavuconazole</b> is the exception on the other side, with <b>QTc shortening</b>.</p>",
+    "table": null,
+    "takeaway": "Voriconazole's unique adverse effect is visual hallucinations; its pharmacokinetics are nonlinear, so levels are monitored.",
+    "topic": "azole antifungals",
+    "subject": "Pharmacology",
+    "why": [
+     "Its unique adverse effect is QTc shortening",
+     "Covers Aspergillus but has only the shared azole effects",
+     "",
+     "Covers Aspergillus only partly and has no hallucination signal",
+     "Covers Candida only, not Aspergillus"
+    ],
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Its unique adverse effect is QTc shortening",
+      "if_right": "her ECG had shown a shortened QTc"
+     },
+     {
+      "choice": 1,
+      "why": "Covers Aspergillus but has only the shared azole effects",
+      "if_right": "she had nausea and LFT rise with no hallucinations"
+     },
+     {
+      "choice": 3,
+      "why": "Covers Aspergillus only partly and has no hallucination signal",
+      "if_right": "she had been treated for Histoplasma with the oral solution"
+     },
+     {
+      "choice": 4,
+      "why": "Covers Candida only, not Aspergillus",
+      "if_right": "the infection had been candidemia"
+     }
+    ],
+    "objective": "List adverse effects for specific agents",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      28
+     ],
+     "distractors": [
+      28,
+      28,
+      28,
+      28
+     ]
+    },
+    "deck_year": "2026-27"
+   },
+   "figures": []
   }
  ]
 }
