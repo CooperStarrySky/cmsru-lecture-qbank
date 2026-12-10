@@ -20,18 +20,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Step 1 is the pH: 7.52 is alkalemia, meaning fewer protons in the system. Step 2 is the primary driver: the pCO2 is low (28) while the bicarbonate is not high, so blowing off carbon dioxide is what raised the pH. This is a primary respiratory alkalosis, which fits 40 minutes of hyperventilation.</p><p>Step 4 asks whether the kidney has compensated, and by how much. Renal compensation is slow: acutely, bicarbonate falls about 2 mEq/L for every 10 mm Hg drop in pCO2; chronically, about 4. Her pCO2 fell 12 mm Hg, so acute compensation predicts a bicarbonate near 21 to 22, which is what she has. Chronic compensation would have brought it down to about 19.</p>",
-    "table": null,
+    "html": "<p>The stepwise approach starts with the pH, then names the <b>primary driver</b>: in alkalemia, a pCO2 below 35 means respiratory and a high bicarbonate means metabolic. Next comes <b>expected compensation</b>, which the kidney does slowly. In respiratory alkalosis bicarbonate falls about <b>2 mEq/L per 10 mm Hg drop in pCO2 acutely</b> and about <b>4 chronically</b>, so the size of the bicarbonate fall dates the disorder.</p><p>Her pH is 7.52 with a pCO2 of 28, so this is respiratory alkalosis from 40 minutes of panic hyperventilation. A 12 mm Hg drop predicts a fall of about 2.4 acutely (bicarbonate near 22) or about 5 chronically (near 19). Her bicarbonate of 22 matches the acute rule, so this is <b>acute respiratory alkalosis, appropriately compensated</b>, with no second disorder. Her perioral tingling fits the alkalemia.</p>",
+    "table": "<table><tr><th>Primary disorder</th><th>Expected compensation</th></tr><tr><td>Metabolic acidosis</td><td>pCO2 = 1.5 x HCO3 + 8, plus or minus 2 (Winters)</td></tr><tr><td>Metabolic alkalosis</td><td>pCO2 rises 0.7 mm Hg per 1 mEq/L rise in HCO3</td></tr><tr><td>Acute respiratory acidosis</td><td>HCO3 rises 1 per 10 mm Hg rise in pCO2</td></tr><tr><td>Chronic respiratory acidosis</td><td>HCO3 rises 3.5 per 10 mm Hg rise in pCO2</td></tr><tr><td>Acute respiratory alkalosis</td><td>HCO3 falls 2 per 10 mm Hg fall in pCO2</td></tr><tr><td>Chronic respiratory alkalosis</td><td>HCO3 falls 4 per 10 mm Hg fall in pCO2</td></tr></table>",
     "why": [
      "",
-     "Chronic compensation (about 4 per 10 mm Hg) would lower bicarbonate to about 19, and her symptoms began under an hour ago.",
-     "A primary metabolic alkalosis requires a high bicarbonate; hers is not elevated.",
-     "Her bicarbonate is exactly where acute compensation predicts, so no separate acidosis is needed to explain it.",
-     "Her pH is alkalemic, so the primary process cannot be an acidosis."
+     "Chronic compensation would bring bicarbonate down to about 19, and hers is 22 after only 40 minutes.",
+     "A primary metabolic alkalosis needs a high bicarbonate, and hers is normal while pCO2 is low.",
+     "A concomitant metabolic acidosis would push bicarbonate below the expected 22.",
+     "Her pH is high, so the primary process cannot be an acidosis."
     ],
-    "takeaway": "In respiratory alkalosis, bicarbonate falls about 2 mEq/L per 10 mm Hg drop in pCO2 acutely and about 4 chronically, so the size of the fall dates the disorder.",
+    "takeaway": "In respiratory alkalosis bicarbonate falls about 2 mEq/L per 10 mm Hg pCO2 drop acutely and about 4 chronically, so the fall dates the disorder.",
     "topic": "Primary disorder and acute vs chronic compensation",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Chronic compensation would bring bicarbonate down to about 19, and hers is 22 after only 40 minutes.",
+      "if_right": "hyperventilation for days, as in pregnancy or cirrhosis, with bicarbonate near 19"
+     },
+     {
+      "choice": 2,
+      "why": "A primary metabolic alkalosis needs a high bicarbonate, and hers is normal while pCO2 is low.",
+      "if_right": "a high bicarbonate with a compensatory rise in pCO2 after vomiting"
+     },
+     {
+      "choice": 3,
+      "why": "A concomitant metabolic acidosis would push bicarbonate below the expected 22.",
+      "if_right": "a bicarbonate well below the predicted value, such as 15, with a low pCO2"
+     },
+     {
+      "choice": 4,
+      "why": "Her pH is high, so the primary process cannot be an acidosis.",
+      "if_right": "a low pH with a low bicarbonate and a low pCO2 fitting Winters formula"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      23
+     ],
+     "distractors": [
+      23,
+      8,
+      28,
+      9
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -63,29 +102,69 @@
    "id": "renal-w03-lec18-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 18 slides",
-   "stem": "A 63-year-old woman comes to the clinic with 3 weeks of fatigue and mild shortness of breath on exertion. Her history includes glaucoma, osteoarthritis of both knees, and type 2 diabetes, and her medication list was changed at her last eye visit. She has no vomiting or diarrhea.\n\n[[labs 0]]\n\nWhich of the following is the most likely cause of her acid-base disorder?",
+   "stem": "A 63-year-old woman comes to the clinic with 3 weeks of fatigue and mild shortness of breath on exertion. Her history includes glaucoma, osteoarthritis of both knees treated with over-the-counter analgesics, and type 2 diabetes. Her medications were adjusted at recent eye and primary care visits. She has no vomiting or diarrhea.\n\n[[labs 0]]\n\nWhich of the following is the most likely cause of her acid-base disorder?",
    "choices": [
-    "Salicylate toxicity from analgesic use for her knees",
-    "Diabetic ketoacidosis from poorly controlled diabetes",
-    "Carbonic anhydrase inhibitor therapy for her glaucoma",
-    "Lactic acidosis from poor tissue perfusion",
-    "Uremic acidosis from progressive kidney disease"
+    "Salicylate toxicity",
+    "Diabetic ketoacidosis",
+    "Lactic acidosis",
+    "Acetazolamide therapy",
+    "Uremic acidosis"
    ],
-   "answer": 2,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>She has acidemia (pH 7.31) with a low bicarbonate, so the primary disorder is a metabolic acidosis, and her pCO2 of 31 matches the expected respiratory compensation (1.5 x 16 + 8 = 32, plus or minus 2). The key step is the anion gap: 139 minus 113 minus 16 equals 10, which is normal (about 12 or less). The fall in bicarbonate has been replaced by chloride, not by an unmeasured anion.</p><p>A normal gap acidosis points to the HARDASS list: hyperalimentation, Addison disease, renal tubular acidosis, diarrhea, acetazolamide, spironolactone, saline infusion. With no diarrhea and a recent change at an eye visit, acetazolamide (a carbonic anhydrase inhibitor that makes the proximal tubule waste bicarbonate) is the best fit. Salicylates, ketoacidosis, lactate and uremia all belong to MUDPILES and raise the gap.</p>",
-    "table": null,
+    "html": "<p>Once a primary metabolic acidosis is found, the next step is the <b>anion gap</b> (sodium minus chloride minus bicarbonate, normal about 12), because it splits the causes into two lists. A high gap points to <b>MUDPILES or GOLDMARK</b> (methanol, uremia, DKA, lactate, salicylates and others), while a normal gap points to <b>HARDASS</b>: hyperalimentation, Addison disease, RTA, diarrhea, <b>acetazolamide</b>, spironolactone and saline. Acetazolamide, a carbonic anhydrase inhibitor used for glaucoma, blocks proximal bicarbonate reabsorption.</p><p>Her pH is 7.31 with a bicarbonate of 16, a metabolic acidosis, and her pCO2 of 31 fits Winters formula (32 plus or minus 2). The gap is 139 minus 113 minus 16, or <b>10, normal</b>, with high chloride, no ketones and a normal creatinine. That rules out every high-gap choice and leaves the glaucoma drug.</p>",
+    "table": "<table><tr><th>Normal gap (HARDASS)</th><th>High gap (MUDPILES, GOLDMARK)</th></tr><tr><td>Hyperalimentation, Addison disease, RTA, Diarrhea, Acetazolamide, Spironolactone, Saline infusion</td><td>Methanol, uremia, DKA, paraldehyde, isoniazid/iron, lactic acidosis, ethylene glycol, salicylates</td></tr></table>",
     "why": [
-     "Salicylates add an unmeasured anion and raise the anion gap, but her gap is 10.",
-     "Ketoacidosis raises the anion gap, and her ketones are negative with near-normal glucose.",
+     "Salicylate toxicity raises the anion gap, and hers is normal at 10.",
+     "DKA raises the gap with ketones and marked hyperglycemia; her glucose is 112 and ketones are negative.",
+     "Lactic acidosis raises the gap and needs poor perfusion, and she is stable with a normal gap.",
      "",
-     "Lactate is an unmeasured anion, so lactic acidosis raises the anion gap.",
-     "Her creatinine is normal, and uremic acidosis widens the anion gap."
+     "Uremia raises the gap and needs advanced kidney failure; her creatinine is 0.9."
     ],
     "takeaway": "Calculate the anion gap first: a normal gap acidosis (HARDASS, including acetazolamide) has a different cause list than a high gap acidosis (MUDPILES).",
     "topic": "Normal anion gap acidosis causes",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Salicylate toxicity raises the anion gap, and hers is normal at 10.",
+      "if_right": "a high anion gap acidosis with tinnitus after heavy aspirin use"
+     },
+     {
+      "choice": 1,
+      "why": "DKA raises the gap with ketones and marked hyperglycemia; her glucose is 112 and ketones are negative.",
+      "if_right": "a high gap acidosis with glucose over 400 and strongly positive ketones"
+     },
+     {
+      "choice": 2,
+      "why": "Lactic acidosis raises the gap and needs poor perfusion, and she is stable with a normal gap.",
+      "if_right": "a high gap acidosis with elevated lactate in shock"
+     },
+     {
+      "choice": 4,
+      "why": "Uremia raises the gap and needs advanced kidney failure; her creatinine is 0.9.",
+      "if_right": "a high gap acidosis with a markedly elevated BUN and creatinine"
+     }
+    ],
+    "objective": "Useful mnemonics",
+    "slides": {
+     "stem": [
+      11,
+      12
+     ],
+     "answer": [
+      15
+     ],
+     "distractors": [
+      13,
+      13,
+      13,
+      13
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -153,18 +232,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The pH of 7.32 is acidemia and the pCO2 is high, so carbon dioxide retention is the primary problem: a respiratory acidosis. The kidney compensates by reclaiming more bicarbonate, but it does so slowly, which is why acute and chronic rules differ. Acutely, bicarbonate rises only about 1 mEq/L per 10 mm Hg rise in pCO2; after days, about 3.5.</p><p>His pCO2 is 20 mm Hg above 40. Acute compensation predicts a bicarbonate near 26; chronic compensation predicts about 31 (24 + 7). His 29 sits in the chronic range, and a stable patient with long-standing lung disease fits a chronic, compensated process. Compensation never fully corrects the pH, which is why it remains mildly low.</p>",
-    "table": null,
+    "html": "<p>In respiratory acidosis the kidney compensates by reclaiming more bicarbonate, and that <b>adjustment is slow</b>. Acutely, bicarbonate rises only about <b>1 mEq/L per 10 mm Hg rise in pCO2</b>; after days it rises about <b>3.5 mEq/L per 10 mm Hg</b>. Comparing the measured bicarbonate with both predictions tells whether the process is acute, chronic, or mixed with a second metabolic disorder.</p><p>His pH is 7.34 with a pCO2 of 60, a respiratory acidosis. The pCO2 is 20 above normal, so acute compensation predicts a bicarbonate near 26 and chronic compensation near 31. His bicarbonate of 31 matches the chronic rule, and he has severe COPD at his usual baseline, so this is <b>chronic respiratory acidosis with the expected compensation</b>. Knowing his baseline matters, because a sudden change in his pCO2 later would be read against these numbers.</p>",
+    "table": "<table><tr><th>Primary disorder</th><th>Expected compensation</th></tr><tr><td>Metabolic acidosis</td><td>pCO2 = 1.5 x HCO3 + 8, plus or minus 2 (Winters)</td></tr><tr><td>Metabolic alkalosis</td><td>pCO2 rises 0.7 mm Hg per 1 mEq/L rise in HCO3</td></tr><tr><td>Acute respiratory acidosis</td><td>HCO3 rises 1 per 10 mm Hg rise in pCO2</td></tr><tr><td>Chronic respiratory acidosis</td><td>HCO3 rises 3.5 per 10 mm Hg rise in pCO2</td></tr><tr><td>Acute respiratory alkalosis</td><td>HCO3 falls 2 per 10 mm Hg fall in pCO2</td></tr><tr><td>Chronic respiratory alkalosis</td><td>HCO3 falls 4 per 10 mm Hg fall in pCO2</td></tr></table>",
     "why": [
-     "Acute compensation would raise bicarbonate only to about 26; his is higher and he has a chronic disease at baseline.",
-     "The higher bicarbonate is explained by chronic renal compensation, so a separate alkalosis is not needed.",
-     "The pH is acidemic, so a metabolic alkalosis cannot be the primary disorder.",
+     "Acute compensation would give a bicarbonate near 26, and his is 31 at a stable baseline.",
+     "His bicarbonate matches the chronic prediction exactly, so no extra alkalosis is needed to explain it.",
+     "His pH is acidemic, so the primary disorder cannot be an alkalosis.",
      "",
-     "A concomitant metabolic acidosis would leave bicarbonate lower than predicted, not near the chronic target."
+     "A concomitant metabolic acidosis would hold bicarbonate below the predicted 31."
     ],
     "takeaway": "Renal compensation for respiratory acidosis is slow: bicarbonate rises about 1 mEq/L per 10 mm Hg acutely and about 3.5 chronically.",
     "topic": "Metabolic compensation for respiratory acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Acute compensation would give a bicarbonate near 26, and his is 31 at a stable baseline.",
+      "if_right": "a sudden rise in pCO2 to 60 over hours with bicarbonate near 26"
+     },
+     {
+      "choice": 1,
+      "why": "His bicarbonate matches the chronic prediction exactly, so no extra alkalosis is needed to explain it.",
+      "if_right": "an acute pCO2 rise with a bicarbonate far above 26"
+     },
+     {
+      "choice": 2,
+      "why": "His pH is acidemic, so the primary disorder cannot be an alkalosis.",
+      "if_right": "a high pH with a high bicarbonate and a compensatory pCO2 rise"
+     },
+     {
+      "choice": 4,
+      "why": "A concomitant metabolic acidosis would hold bicarbonate below the predicted 31.",
+      "if_right": "chronic CO2 retention with a bicarbonate near 25"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      22,
+      22,
+      8,
+      22
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -176,7 +294,7 @@
      ],
      [
       "pH",
-      "7.32",
+      "7.34",
       "7.35 to 7.45"
      ],
      [
@@ -186,7 +304,7 @@
      ],
      [
       "Bicarbonate",
-      "29 mEq/L",
+      "31 mEq/L",
       "22 to 28 mEq/L"
      ]
     ]
@@ -207,18 +325,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Her pH of 7.51 is alkalemia, and the bicarbonate of 40 is high while the pCO2 is also high. The variable that moved in the direction of the pH is bicarbonate, so the primary disorder is a metabolic alkalosis, here from losing gastric acid by vomiting. A high pCO2 in this setting is the lungs compensating: slower breathing retains carbon dioxide and pushes the pH back toward normal.</p><p>The expected rise is about 0.7 mm Hg in pCO2 for each 1 mEq/L rise in bicarbonate. Her bicarbonate is 16 above 24, so the pCO2 should be about 40 + 11 = 51, exactly her value. Because it matches, no second respiratory disorder is present.</p>",
-    "table": null,
+    "html": "<p>When the primary disorder is metabolic, the <b>lungs compensate</b>. In metabolic alkalosis they hypoventilate, and pCO2 rises about <b>0.7 mm Hg per 1 mEq/L rise in bicarbonate</b>. A pCO2 above normal is therefore expected in metabolic alkalosis and does not by itself mean a second, respiratory disorder; the test is whether the measured pCO2 matches the prediction.</p><p>She has <b>vomiting, hypovolemia, hypokalemia and low chloride</b> with a pH of 7.51 and a bicarbonate of 40, a primary metabolic alkalosis. Bicarbonate is 16 above 24, which predicts a pCO2 rise of about 11, to roughly 51. Her pCO2 is 51, so it is <b>appropriate compensation</b>. Her clear lungs and normal oxygen saturation argue against a lung problem.</p>",
+    "table": "<table><tr><th>Primary disorder</th><th>Expected compensation</th></tr><tr><td>Metabolic acidosis</td><td>pCO2 = 1.5 x HCO3 + 8, plus or minus 2 (Winters)</td></tr><tr><td>Metabolic alkalosis</td><td>pCO2 rises 0.7 mm Hg per 1 mEq/L rise in HCO3</td></tr><tr><td>Acute respiratory acidosis</td><td>HCO3 rises 1 per 10 mm Hg rise in pCO2</td></tr><tr><td>Chronic respiratory acidosis</td><td>HCO3 rises 3.5 per 10 mm Hg rise in pCO2</td></tr><tr><td>Acute respiratory alkalosis</td><td>HCO3 falls 2 per 10 mm Hg fall in pCO2</td></tr><tr><td>Chronic respiratory alkalosis</td><td>HCO3 falls 4 per 10 mm Hg fall in pCO2</td></tr></table>",
     "why": [
-     "Her pCO2 is exactly what compensation predicts, so a separate respiratory acidosis is not needed to explain it.",
+     "Her pCO2 matches the predicted value for her bicarbonate, so no extra respiratory acidosis is needed.",
      "",
-     "A primary respiratory acidosis would produce acidemia, but her pH is 7.51.",
-     "Her lungs are clear with normal saturation, and the pCO2 matches expected compensation.",
-     "Weakness severe enough to cause hypoventilation would push pCO2 above the predicted value and lower the pH."
+     "Chronic CO2 retention would make the pH acidemic or near normal, but hers is 7.51 with vomiting as the cause.",
+     "Her lungs are clear and oxygen saturation is 97%, so there is no gas-exchange problem.",
+     "An acute respiratory acidosis would lower the pH, and hers is alkalemic."
     ],
-    "takeaway": "In metabolic alkalosis, the lungs compensate by hypoventilating; pCO2 rises about 0.7 mm Hg per 1 mEq/L rise in bicarbonate.",
+    "takeaway": "In metabolic alkalosis the lungs compensate by hypoventilating; pCO2 rises about 0.7 mm Hg per 1 mEq/L rise in bicarbonate.",
     "topic": "Respiratory compensation for metabolic alkalosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Her pCO2 matches the predicted value for her bicarbonate, so no extra respiratory acidosis is needed.",
+      "if_right": "a pCO2 well above the predicted 51, such as 65"
+     },
+     {
+      "choice": 2,
+      "why": "Chronic CO2 retention would make the pH acidemic or near normal, but hers is 7.51 with vomiting as the cause.",
+      "if_right": "a COPD patient with a low pH, high pCO2 and compensatory bicarbonate rise"
+     },
+     {
+      "choice": 3,
+      "why": "Her lungs are clear and oxygen saturation is 97%, so there is no gas-exchange problem.",
+      "if_right": "crackles, hypoxemia and a pCO2 above the predicted value after aspiration"
+     },
+     {
+      "choice": 4,
+      "why": "An acute respiratory acidosis would lower the pH, and hers is alkalemic.",
+      "if_right": "severe weakness with a low pH and a high pCO2"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      23
+     ],
+     "distractors": [
+      23,
+      22,
+      23,
+      9
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -271,18 +428,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The anion gap is 140 minus 110 minus 8 = 22, so lactate has produced a high gap metabolic acidosis, and the pCO2 of 20 matches Winters formula (1.5 x 8 + 8 = 20), so compensation is appropriate. Next comes the delta-delta. The gap rose by 10 (22 minus 12) but bicarbonate fell by 16 (24 minus 8), a ratio of about 0.6.</p><p>A ratio in the range of about 0.4 to 0.8 means bicarbonate fell more than the added anions can account for, so a second acidosis that does not raise the gap is present. Her chloride is high, and large-volume diarrhea removes bicarbonate from the body and replaces it with chloride: a normal gap (hyperchloremic) metabolic acidosis layered on the lactic acidosis.</p>",
-    "table": null,
+    "html": "<p>In a high anion gap acidosis the <b>gap rise should roughly match the bicarbonate fall</b>, since each lactate anion replaces one consumed bicarbonate. A simple check is to ask what bicarbonate the gap alone predicts. If the measured bicarbonate is <b>half or less than expected</b>, bicarbonate is being lost by a second route, a <b>concomitant normal gap acidosis</b>; if it is far higher, a metabolic alkalosis is hiding.</p><p>Her gap is 140 minus 116 minus 6, or 18, a rise of 6, which predicts a bicarbonate near 18. Her bicarbonate is 6, a third of that, and her chloride is high at 116. Lactate from septic shock explains the gap, and <b>12 to 15 watery stools a day</b> explain the extra bicarbonate loss. Her pCO2 of 17 matches Winters formula, so the lungs are compensating appropriately.</p>",
+    "table": "<table><tr><th>Normal gap (HARDASS)</th><th>High gap (MUDPILES, GOLDMARK)</th></tr><tr><td>Hyperalimentation, Addison disease, RTA, Diarrhea, Acetazolamide, Spironolactone, Saline infusion</td><td>Methanol, uremia, DKA, paraldehyde, isoniazid/iron, lactic acidosis, ethylene glycol, salicylates</td></tr></table>",
     "why": [
      "",
-     "A concomitant metabolic alkalosis would make bicarbonate higher than predicted, not lower.",
-     "Her pCO2 equals the Winters prediction, so there is no added respiratory acidosis.",
-     "Another unmeasured anion would raise the gap along with the bicarbonate fall, keeping the ratio near 1 to 2.",
-     "Her pCO2 is exactly what compensation predicts, so no added respiratory alkalosis is needed."
+     "A metabolic alkalosis would push bicarbonate above the predicted value, and hers is far below it.",
+     "Her pCO2 of 17 is within the Winters range (15 to 19), so there is no respiratory acidosis.",
+     "A second unmeasured anion would raise the gap further, not lower bicarbonate with a high chloride.",
+     "Her pCO2 matches the expected compensation, so there is no separate respiratory alkalosis."
     ],
-    "takeaway": "A delta-delta ratio under about 0.8 means bicarbonate fell more than the gap rose, revealing a concomitant normal gap acidosis such as diarrhea.",
+    "takeaway": "When bicarbonate in a high gap acidosis is half or less of what the gap predicts and chloride is high, a concomitant normal gap acidosis such as diarrhea is present.",
     "topic": "Delta-delta: high gap plus normal gap acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A metabolic alkalosis would push bicarbonate above the predicted value, and hers is far below it.",
+      "if_right": "a bicarbonate much higher than the gap rise predicts, as after vomiting"
+     },
+     {
+      "choice": 2,
+      "why": "Her pCO2 of 17 is within the Winters range (15 to 19), so there is no respiratory acidosis.",
+      "if_right": "a pCO2 well above the Winters prediction during the acidosis"
+     },
+     {
+      "choice": 3,
+      "why": "A second unmeasured anion would raise the gap further, not lower bicarbonate with a high chloride.",
+      "if_right": "a gap rise matching the bicarbonate fall with positive ketones"
+     },
+     {
+      "choice": 4,
+      "why": "Her pCO2 matches the expected compensation, so there is no separate respiratory alkalosis.",
+      "if_right": "a pCO2 well below the Winters prediction"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      13,
+      15
+     ],
+     "answer": [
+      28
+     ],
+     "distractors": [
+      28,
+      20,
+      12,
+      20
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -294,12 +491,12 @@
      ],
      [
       "pH",
-      "7.22",
+      "7.17",
       "7.35 to 7.45"
      ],
      [
       "pCO2",
-      "20 mm Hg",
+      "17 mm Hg",
       "35 to 45 mm Hg"
      ],
      [
@@ -309,12 +506,12 @@
      ],
      [
       "Chloride",
-      "110 mEq/L",
+      "116 mEq/L",
       "98 to 106 mEq/L"
      ],
      [
       "Bicarbonate",
-      "8 mEq/L",
+      "6 mEq/L",
       "22 to 28 mEq/L"
      ],
      [
@@ -340,18 +537,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>His anion gap is 140 minus 101 minus 7 = 32, a high gap metabolic acidosis. Ketones are negative, glucose and creatinine are normal, and the lactate is only slightly up, so none of those explains a gap of 32. Step 6 is the osmolar gap: calculated osmolality is 2 x 140 + 90/18 + 14/2.8 = 280 + 5 + 5 = 290, against a measured 332, a gap of 42 (above 10 is significant).</p><p>An osmolar gap means an unmeasured, osmotically active substance is circulating. Alcohols and their breakdown products do this, and an alcohol with a large osmolar gap plus a high anion gap acidosis fits methanol, whose metabolite formic acid supplies the unmeasured anion. The absent alcohol smell is a reminder that a toxic alcohol can be present without the odor of ethanol.</p>",
-    "table": null,
+    "html": "<p>After a high anion gap acidosis is found, the last step is the <b>osmolar gap</b>: measured osmolality minus calculated osmolality, where calculated = 2 x sodium + glucose/18 + BUN/2.8. A gap <b>above 10 is clinically significant</b>. Alcohols and their breakdown products are osmotically active, so ethanol, ethylene glycol, <b>methanol</b> and isopropyl alcohol raise the osmolar gap.</p><p>His anion gap is 140 minus 101 minus 7, or 32, and his calculated osmolality is 280 + 5 + 5 = 290, so the osmolar gap is <b>about 42</b>. Ketones are negative, BUN and creatinine are normal and lactate is barely elevated, so DKA, uremia and lactic acidosis do not explain a gap of 32. A high anion gap with a large osmolar gap and no ethanol odor points to methanol, which matters because <b>fomepizole and dialysis</b> must start early.</p>",
+    "table": "<table><tr><th>Normal gap (HARDASS)</th><th>High gap (MUDPILES, GOLDMARK)</th></tr><tr><td>Hyperalimentation, Addison disease, RTA, Diarrhea, Acetazolamide, Spironolactone, Saline infusion</td><td>Methanol, uremia, DKA, paraldehyde, isoniazid/iron, lactic acidosis, ethylene glycol, salicylates</td></tr></table>",
     "why": [
-     "Ketones are negative and glucose is normal, and ketoacidosis does not produce an osmolar gap of 42.",
-     "Salicylate toxicity raises the anion gap but does not create a large osmolar gap.",
-     "Creatinine and blood urea nitrogen are normal, so uremia is not the cause.",
+     "DKA needs hyperglycemia and ketones; his glucose is 90 and ketones are negative.",
+     "Salicylates raise the anion gap but are not alcohols and do not explain an osmolar gap of 42.",
+     "Uremia needs a high BUN and creatinine, and his are normal.",
      "",
-     "A lactate of 2.6 is far too small to explain an anion gap of 32, and sepsis does not raise the osmolar gap."
+     "His lactate of 2.6 cannot account for a gap of 32, and he is not hypotensive."
     ],
-    "takeaway": "A high anion gap acidosis with an osmolar gap above 10 points to a toxic alcohol such as methanol, because the alcohol and its metabolites are osmotically active.",
+    "takeaway": "A high anion gap acidosis with an osmolar gap above 10 points to a toxic alcohol such as methanol.",
     "topic": "Osmolar gap",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "DKA needs hyperglycemia and ketones; his glucose is 90 and ketones are negative.",
+      "if_right": "a high gap acidosis with glucose over 400 and strongly positive ketones"
+     },
+     {
+      "choice": 1,
+      "why": "Salicylates raise the anion gap but are not alcohols and do not explain an osmolar gap of 42.",
+      "if_right": "a high gap acidosis with tinnitus and a normal osmolar gap"
+     },
+     {
+      "choice": 2,
+      "why": "Uremia needs a high BUN and creatinine, and his are normal.",
+      "if_right": "a high gap acidosis with a markedly elevated BUN and creatinine"
+     },
+     {
+      "choice": 4,
+      "why": "His lactate of 2.6 cannot account for a gap of 32, and he is not hypotensive.",
+      "if_right": "a high gap acidosis with lactate above 8 in shock"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      31,
+      33
+     ],
+     "distractors": [
+      13,
+      13,
+      13,
+      13
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -429,20 +666,65 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The anion gap is 137 minus 110 minus 17 = 10, a normal gap acidosis, and the potassium is high. Type 4 RTA is the only renal tubular acidosis with a high serum potassium. Diabetes (with hyporeninemia) and trimethoprim-sulfamethoxazole, along with heparin, cyclosporine and potassium-sparing diuretics, are listed causes.</p><p>The sequence is: reduced aldosterone effect (low renin and aldosterone, or resistance in the distal tubule) causes potassium retention; the hyperkalemia then blocks ammonium production in the proximal tubule. Without ammonium, the kidney cannot excrete its acid load, so a normal gap acidosis follows. Distal hydrogen secretion itself is intact, which is why the urine pH can still fall below 5.5.</p>",
-    "table": null,
+    "html": "<p><b>Type 4 RTA is the only hyperkalemic RTA</b>. Low aldosterone effect, from hyporeninemia, decreased aldosterone production or aldosterone resistance in the distal tubule, impairs potassium secretion, and the resulting <b>hyperkalemia blocks ammonium production in the proximal tubule</b>. With less ammonium to carry acid, a normal gap acidosis develops, but distal acidification can still lower urine pH. Causes include <b>diabetes</b>, obstructive nephropathy, and drugs: cyclosporine, heparin, <b>trimethoprim-sulfamethoxazole</b> and potassium-sparing diuretics.</p><p>This man with diabetic kidney disease started TMP-SMX 5 days ago and now has a potassium of 6.2, a gap of 10 and a urine pH of 5.2. Hyperkalemia with a normal gap acidosis and acidic urine is type 4 RTA.</p>",
+    "table": "<table><tr><th>Feature</th><th>Distal (type 1)</th><th>Proximal (type 2)</th><th>Type 4</th></tr><tr><td>Defect</td><td>Cannot excrete H+ as NH4+</td><td>Cannot reabsorb HCO3</td><td>Aldosterone resistance; hyperkalemia blocks proximal NH4+ production</td></tr><tr><td>Urine pH</td><td>Above 5.5</td><td>Variable: below 5.5 once serum HCO3 is below threshold</td><td>Can acidify</td></tr><tr><td>Serum potassium</td><td>Low</td><td>Low</td><td>High</td></tr><tr><td>Hallmark</td><td>Calcium phosphate stones</td><td>Fanconi syndrome, hypophosphatemic rickets</td><td>Only hyperkalemic RTA</td></tr><tr><td>Causes</td><td>Amphotericin B, Sjogren, lupus, interstitial disease, analgesics</td><td>Multiple myeloma, carbonic anhydrase inhibitors, ifosfamide, heavy metals</td><td>Diabetes, hyporeninemia, obstruction, cyclosporine, heparin, TMP-SMX, potassium-sparing diuretics</td></tr></table>",
     "why": [
-     "Proximal bicarbonate wasting (type 2) causes low, not high, potassium.",
-     "Failure of alpha intercalated cells is type 1 RTA, which causes hypokalemia and urine pH above 5.5.",
-     "Unmeasured anions raise the anion gap, but his gap is normal.",
+     "Carbonic anhydrase inhibition causes proximal RTA with low potassium; his potassium is high.",
+     "Distal H+ secretion failure gives a urine pH above 5.5 and low potassium; his urine pH is 5.2.",
+     "Unmeasured anions raise the gap, and his gap is normal at 10.",
      "",
-     "He has no diarrhea, and diarrhea would cause potassium loss rather than hyperkalemia."
+     "He has no diarrhea, and the antibiotic's effect here is on renal potassium handling."
     ],
     "takeaway": "Type 4 RTA is the only hyperkalemic RTA: low aldosterone effect raises potassium, and hyperkalemia blocks proximal ammonium production.",
     "topic": "Type 4 renal tubular acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Carbonic anhydrase inhibition causes proximal RTA with low potassium; his potassium is high.",
+      "if_right": "a normal gap acidosis with hypokalemia after starting acetazolamide"
+     },
+     {
+      "choice": 1,
+      "why": "Distal H+ secretion failure gives a urine pH above 5.5 and low potassium; his urine pH is 5.2.",
+      "if_right": "hypokalemia with a urine pH fixed above 5.5 in Sjogren syndrome"
+     },
+     {
+      "choice": 2,
+      "why": "Unmeasured anions raise the gap, and his gap is normal at 10.",
+      "if_right": "a high gap acidosis in advanced kidney failure"
+     },
+     {
+      "choice": 4,
+      "why": "He has no diarrhea, and the antibiotic's effect here is on renal potassium handling.",
+      "if_right": "a normal gap acidosis with a negative urine anion gap after antibiotic-associated diarrhea"
+     }
+    ],
+    "objective": "Renal Tubular Acidosis",
+    "slides": {
+     "stem": [
+      41
+     ],
+     "answer": [
+      40
+     ],
+     "distractors": [
+      39,
+      37,
+      13,
+      15
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec18/q07_fig.jpg",
+     "slide": 40,
+     "caption": "Type 4 RTA: aldosterone resistance raises potassium, and hyperkalemia blocks ammonium production in the proximal tubule."
+    }
+   ],
    "labs": [
     [
      [
@@ -498,18 +780,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Her serum anion gap is 139 minus 113 minus 16 = 10, so this is a normal gap acidosis, and the question is whether the kidney or something outside it is the cause. Ammonium cannot be measured directly in urine, so the urine anion gap estimates it: urine sodium plus urine potassium minus urine chloride. Ammonium travels with chloride, so when the kidney is excreting a lot of ammonium, chloride outweighs sodium and potassium and the result is negative.</p><p>Here it is 40 + 35 minus 48 = +27, a positive value: chloride, and therefore ammonium, is low. The kidney is not getting rid of acid as ammonium, which points to a renal tubular acidosis (lupus is a listed cause of distal type 1 RTA) rather than to her loose stools. In diarrhea or saline infusion the healthy kidney excretes ammonium and the urine anion gap is negative.</p>",
-    "table": null,
+    "html": "<p>Urine ammonium cannot be measured directly, so it is inferred from the <b>urine anion gap</b> (urine sodium + potassium minus chloride). Ammonium travels with chloride, so when the kidney excretes ammonium, chloride exceeds sodium plus potassium and the gap is <b>negative</b>. In a normal gap acidosis, a <b>negative gap means an extrarenal cause</b> (diarrhea, saline) with the kidney responding normally; a <b>positive gap means the kidney is not excreting ammonium, an RTA</b>.</p><p>This woman with lupus has a normal gap acidosis (139 minus 113 minus 16 = 10) with hypokalemia. Her urine gap is 40 + 35 minus 48 = <b>+27</b>, so she is not excreting ammonium despite acidemia. Her loose stools are a lure; diarrhea would give a negative gap. Lupus is a cause of distal RTA, which fits.</p>",
+    "table": "<table><tr><th>Urine anion gap</th><th>Meaning</th><th>Causes</th></tr><tr><td>Negative</td><td>Ammonium being excreted</td><td>Diarrhea, saline infusion, hyperalimentation</td></tr><tr><td>Positive</td><td>Ammonium not excreted</td><td>Renal tubular acidosis</td></tr></table>",
     "why": [
      "",
-     "Diarrhea would produce a negative urine anion gap because the healthy kidney excretes ammonium.",
-     "The serum anion gap is normal, so no unmeasured anion is accumulating in the blood.",
-     "The urine anion gap is designed for exactly this setting, a normal gap acidosis.",
-     "Saline infusion is an extrarenal cause with a negative urine anion gap, and she received none."
+     "Normal ammonium excretion would make the urine gap negative, and hers is positive.",
+     "Her serum anion gap is normal, so unmeasured serum anions are not present.",
+     "The urine anion gap is designed to be read in a normal gap acidosis.",
+     "A positive urine gap means chloride is low relative to sodium and potassium, not that the kidney is retaining it after saline."
     ],
-    "takeaway": "In a normal gap acidosis, a negative urine anion gap means ammonium is being excreted (extrarenal cause like diarrhea), while a positive one points to RTA.",
+    "takeaway": "In a normal gap acidosis, a negative urine anion gap means ammonium is excreted (extrarenal cause), while a positive one points to RTA.",
     "topic": "Urine anion gap",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Normal ammonium excretion would make the urine gap negative, and hers is positive.",
+      "if_right": "urine chloride well above sodium plus potassium, such as a gap of minus 45"
+     },
+     {
+      "choice": 2,
+      "why": "Her serum anion gap is normal, so unmeasured serum anions are not present.",
+      "if_right": "a high serum anion gap with a large osmolar gap"
+     },
+     {
+      "choice": 3,
+      "why": "The urine anion gap is designed to be read in a normal gap acidosis.",
+      "if_right": "a high anion gap acidosis, where the urine gap is not the deciding test"
+     },
+     {
+      "choice": 4,
+      "why": "A positive urine gap means chloride is low relative to sodium and potassium, not that the kidney is retaining it after saline.",
+      "if_right": "a negative urine gap after large-volume saline"
+     }
+    ],
+    "objective": "Urine Anion Gap",
+    "slides": {
+     "stem": [
+      37
+     ],
+     "answer": [
+      42,
+      43
+     ],
+     "distractors": [
+      44,
+      13,
+      43,
+      43
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -572,18 +894,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>He has acidemia with a low bicarbonate, so the primary disorder is a metabolic acidosis, and the anion gap is 136 minus 84 minus 18 = 34, far above 12. Ketones explain the high gap. His pCO2 of 34 fits Winters formula (1.5 x 18 + 8 = 35, plus or minus 2), so respiratory compensation is appropriate. Step 5 then asks whether something else is hiding behind the high gap acidosis.</p><p>The anion gap rose by 22 (34 minus 12), but bicarbonate fell by only 6 (24 minus 18). If ketoacids were the only process, each added anion would have consumed about one bicarbonate, so bicarbonate should be near 2. The delta-delta ratio is 22/6, about 3.7, well above 2: bicarbonate is far higher than expected, which means a second process is adding bicarbonate. Three days of vomiting (loss of gastric acid) produced a concomitant metabolic alkalosis that masks how severe the ketoacidosis is.</p>",
+    "html": "<p>In a high anion gap metabolic acidosis, each unmeasured anion added replaces one consumed bicarbonate, so the <b>rise in the gap should roughly equal the fall in bicarbonate</b>. Comparing the two (the delta-delta) reveals a hidden second metabolic disorder. If the bicarbonate is <b>much higher than the gap predicts</b>, something has added bicarbonate, a <b>concomitant metabolic alkalosis</b>; if it is much lower, there is a concomitant normal gap acidosis.</p><p>His gap is 136 minus 84 minus 18, or 34, a rise of about 22 from 12, which should have dropped his bicarbonate to about 2. Instead it is 18, far higher than predicted, and his chloride of 84 is low. Three days of <b>vomiting</b> generated a metabolic alkalosis on top of the DKA. His pCO2 of 34 fits Winters formula (35 plus or minus 2), so there is no separate respiratory disorder.</p>",
     "table": null,
     "why": [
-     "A pure high gap acidosis would drop bicarbonate by about as much as the gap rose; his bicarbonate is far too high for that.",
-     "A concomitant normal gap acidosis would leave bicarbonate lower than expected (ratio under about 0.8), the opposite of his.",
-     "His pCO2 matches Winters formula, so there is no added respiratory acidosis.",
-     "The anion gap is 34, so this is not a normal gap acidosis.",
+     "A pure high gap acidosis would have dropped bicarbonate close to 2, not left it at 18.",
+     "A concomitant normal gap acidosis would push bicarbonate below the predicted value, and his is far above it.",
+     "His pCO2 of 34 falls within the Winters range of 33 to 37, so there is no respiratory acidosis.",
+     "A normal anion gap cannot fit a gap of 34.",
      ""
     ],
-    "takeaway": "When a high anion gap acidosis has a delta-delta ratio above 2, bicarbonate is higher than the gap predicts, revealing a concomitant metabolic alkalosis.",
+    "takeaway": "When the bicarbonate in a high gap acidosis is much higher than the gap rise predicts, a concomitant metabolic alkalosis (such as vomiting) is present.",
     "topic": "Delta-delta: high gap acidosis with metabolic alkalosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A pure high gap acidosis would have dropped bicarbonate close to 2, not left it at 18.",
+      "if_right": "a gap rise roughly equal to the bicarbonate fall"
+     },
+     {
+      "choice": 1,
+      "why": "A concomitant normal gap acidosis would push bicarbonate below the predicted value, and his is far above it.",
+      "if_right": "a bicarbonate much lower than the gap rise predicts, as with diarrhea"
+     },
+     {
+      "choice": 2,
+      "why": "His pCO2 of 34 falls within the Winters range of 33 to 37, so there is no respiratory acidosis.",
+      "if_right": "a pCO2 well above the Winters prediction, such as 45"
+     },
+     {
+      "choice": 3,
+      "why": "A normal anion gap cannot fit a gap of 34.",
+      "if_right": "a normal gap with high chloride"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      25,
+      28
+     ],
+     "distractors": [
+      25,
+      28,
+      20,
+      15
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -635,31 +997,77 @@
    "id": "renal-w03-lec18-q10",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 18 slides",
-   "stem": "A 16-year-old boy is brought in comatose 2 days after drinking homemade liquor at a party. Pupils are sluggish and unequal. Blood pressure is 150/96 mm Hg.\n\n[[labs 0]]\n\nWhich treatment most directly stops further production of the compound causing his acidosis and brain injury?",
+   "stem": "A 16-year-old boy is brought in comatose 2 days after drinking homemade liquor at a party. Pupils are sluggish and unequal. Blood pressure is 150/96 mm Hg.\n\n[[labs 0]]\n\nWhich treatment most directly stops the ingested alcohol from being converted into its toxic metabolites?",
    "choices": [
     "Intravenous sodium bicarbonate to raise the serum pH",
-    "A competitive inhibitor of alcohol dehydrogenase",
-    "An inhibitor of formaldehyde dehydrogenase",
     "Isotonic saline to dilute the osmolar gap",
-    "Insulin and dextrose to clear unmeasured anions"
+    "A competitive inhibitor of alcohol dehydrogenase",
+    "Insulin and dextrose to clear unmeasured anions",
+    "A higher ventilator rate to lower the pCO2"
    ],
-   "answer": 1,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A homemade alcohol, a high anion gap acidosis and a large osmolar gap point to methanol. Methanol itself causes only mild inebriation, ataxia and lethargy. The harm comes from its metabolism: alcohol dehydrogenase converts it to formaldehyde, and formaldehyde dehydrogenase converts that to formic acid. Formic acid drives the severe metabolic acidosis and the neuronal injury, brain edema and hemorrhage, and multiorgan failure.</p><p>Treatment blocks the first enzyme so no more toxic metabolites are made. Alcohol dehydrogenase has a greater affinity for ethanol and for fomepizole than for methanol, so either one competitively occupies the enzyme. Dialysis is then used to remove the methanol and any formic acid already generated.</p>",
+    "html": "<p>Methanol itself causes only ataxia, lethargy and mild inebriation; the damage comes from its metabolites. <b>Alcohol dehydrogenase</b> converts methanol to <b>formaldehyde</b>, and formaldehyde dehydrogenase converts that to <b>formic acid</b>, which causes the metabolic acidosis, neuronal injury, brain hemorrhage and edema, and multiorgan failure. Treatment therefore blocks the first enzyme: <b>fomepizole or ethanol</b>, both with greater affinity for alcohol dehydrogenase, stop new toxic product from forming. Dialysis then removes the methanol and any formic acid already made.</p><p>This boy drank homemade liquor, has no ethanol on board, and has a pH of 6.90 with an anion gap of 36 and an osmolar gap of 45, the methanol picture. Unequal sluggish pupils signal brain injury already under way, so blocking alcohol dehydrogenase is urgent.</p>",
     "table": null,
     "why": [
-     "Bicarbonate treats the pH but does nothing to stop methanol from being converted to formic acid.",
+     "Bicarbonate raises pH but does nothing to stop methanol from being metabolized.",
+     "Saline neither blocks the enzyme nor removes methanol.",
      "",
-     "Blocking the second enzyme would trap formaldehyde, itself a toxic compound, and is not the strategy taught.",
-     "Saline does not remove methanol or stop its metabolism; the osmolar gap reflects the alcohol itself.",
-     "Insulin clears ketoacids in diabetic ketoacidosis, not formic acid from methanol."
+     "Insulin and dextrose treat ketoacidosis, and his gap comes from formic acid.",
+     "Lowering pCO2 adjusts compensation but does not stop formic acid production."
     ],
-    "takeaway": "Methanol is harmful because alcohol dehydrogenase starts its conversion to formic acid; fomepizole or ethanol competitively blocks that enzyme, and dialysis removes what is already present.",
+    "takeaway": "Methanol is toxic because alcohol dehydrogenase starts its conversion to formaldehyde and formic acid; fomepizole or ethanol blocks that enzyme, and dialysis removes what is present.",
     "topic": "Methanol toxicity treatment",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bicarbonate raises pH but does nothing to stop methanol from being metabolized.",
+      "if_right": "severe acidemia that needed buffering after the alcohol dehydrogenase step was already blocked"
+     },
+     {
+      "choice": 1,
+      "why": "Saline neither blocks the enzyme nor removes methanol.",
+      "if_right": "a hypovolemic patient needing volume"
+     },
+     {
+      "choice": 3,
+      "why": "Insulin and dextrose treat ketoacidosis, and his gap comes from formic acid.",
+      "if_right": "DKA with ketones and hyperglycemia"
+     },
+     {
+      "choice": 4,
+      "why": "Lowering pCO2 adjusts compensation but does not stop formic acid production.",
+      "if_right": "a patient whose respiratory compensation is inadequate on the ventilator"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      3,
+      33
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      34,
+      31,
+      13,
+      20
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec18/q10_fig.jpg",
+     "slide": 34,
+     "caption": "Methanol is converted by alcohol dehydrogenase to formaldehyde and by formaldehyde dehydrogenase to formic acid; both products are toxic."
+    }
+   ],
    "labs": [
     [
      [
@@ -710,18 +1118,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The anion gap is 139 minus 114 minus 15 = 10, a normal gap acidosis. Despite systemic acidosis, her urine pH is 6.6: a kidney responding normally would push urine pH below 5.5. Inability to acidify the urine, low potassium, and Sjogren syndrome (a listed cause along with lupus, amphotericin B, analgesics and interstitial disease) define distal, type 1 renal tubular acidosis, in which the distal tubule cannot get rid of hydrogen ions or make ammonium.</p><p>Type 1 carries a high risk of calcium phosphate stones for two reasons taught together: calcium phosphate precipitates in alkaline urine, and the chronic acidosis is buffered by bone, releasing calcium and phosphate into the blood and the filtrate. Rickets-like bone disease and Fanconi features belong to proximal (type 2) RTA, and hyperkalemia belongs to type 4.</p>",
-    "table": null,
+    "html": "<p>A normal gap acidosis with hypokalemia is an RTA until shown otherwise, and the <b>urine pH</b> separates the types. In <b>distal (type 1) RTA</b> the collecting duct cannot excrete acid as ammonium, so <b>urine pH stays above 5.5</b> and plasma potassium is low. Distal RTA carries a <b>high risk of calcium phosphate stones</b>: the alkaline urine favors calcium phosphate precipitation, and the chronic acid load is buffered in bone, releasing calcium phosphate. Causes include amphotericin B, Sjogren, lupus, interstitial disease and analgesics.</p><p>This woman with Sjogren syndrome has a gap of 10, a potassium of 2.9, urine pH 6.6 despite a bicarbonate of 15, and no glucosuria. That is distal RTA without Fanconi features, so her major complication risk is <b>calcium phosphate nephrolithiasis</b>.</p>",
+    "table": "<table><tr><th>Feature</th><th>Distal (type 1)</th><th>Proximal (type 2)</th><th>Type 4</th></tr><tr><td>Defect</td><td>Cannot excrete H+ as NH4+</td><td>Cannot reabsorb HCO3</td><td>Aldosterone resistance; hyperkalemia blocks proximal NH4+ production</td></tr><tr><td>Urine pH</td><td>Above 5.5</td><td>Variable: below 5.5 once serum HCO3 is below threshold</td><td>Can acidify</td></tr><tr><td>Serum potassium</td><td>Low</td><td>Low</td><td>High</td></tr><tr><td>Hallmark</td><td>Calcium phosphate stones</td><td>Fanconi syndrome, hypophosphatemic rickets</td><td>Only hyperkalemic RTA</td></tr><tr><td>Causes</td><td>Amphotericin B, Sjogren, lupus, interstitial disease, analgesics</td><td>Multiple myeloma, carbonic anhydrase inhibitors, ifosfamide, heavy metals</td><td>Diabetes, hyporeninemia, obstruction, cyclosporine, heparin, TMP-SMX, potassium-sparing diuretics</td></tr></table>",
     "why": [
-     "Hypophosphatemic rickets is a risk of proximal (type 2) RTA, where phosphate is wasted with bicarbonate.",
-     "Glucosuria and phosphaturia are Fanconi syndrome findings of proximal (type 2) RTA; her urine glucose is negative.",
-     "Uric acid stones form in acidic urine, the opposite of her urine pH of 6.6.",
-     "Her potassium is low; hyperkalemia is the signature of type 4 RTA.",
+     "Hypophosphatemic rickets is a proximal (type 2) RTA risk, which would allow urine pH below 5.5 when acidemic.",
+     "Glucosuria with phosphaturia is Fanconi syndrome of proximal RTA, and her urine glucose is negative.",
+     "Uric acid stones form in acidic urine, and hers is persistently alkaline.",
+     "Her potassium is low; hyperkalemia belongs to type 4 RTA.",
      ""
     ],
     "takeaway": "Distal (type 1) RTA causes a normal gap acidosis with urine pH above 5.5 and hypokalemia, and carries a high risk of calcium phosphate stones.",
     "topic": "Distal (type 1) renal tubular acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hypophosphatemic rickets is a proximal (type 2) RTA risk, which would allow urine pH below 5.5 when acidemic.",
+      "if_right": "proximal RTA with Fanconi syndrome and hypophosphatemia"
+     },
+     {
+      "choice": 1,
+      "why": "Glucosuria with phosphaturia is Fanconi syndrome of proximal RTA, and her urine glucose is negative.",
+      "if_right": "a myeloma patient with glucosuria despite normal serum glucose"
+     },
+     {
+      "choice": 2,
+      "why": "Uric acid stones form in acidic urine, and hers is persistently alkaline.",
+      "if_right": "a persistently acidic urine below 5.5 with high uric acid excretion"
+     },
+     {
+      "choice": 3,
+      "why": "Her potassium is low; hyperkalemia belongs to type 4 RTA.",
+      "if_right": "a hyperkalemic normal gap acidosis on trimethoprim-sulfamethoxazole"
+     }
+    ],
+    "objective": "Renal Tubular Acidosis",
+    "slides": {
+     "stem": [
+      37
+     ],
+     "answer": [
+      37
+     ],
+     "distractors": [
+      39,
+      39,
+      37,
+      40
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -784,18 +1231,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A normal gap acidosis (gap 11) with glucosuria at a normal serum glucose, phosphaturia with low serum phosphate, and proteinuria is Fanconi syndrome, and multiple myeloma is a listed cause of proximal, type 2 RTA. The proximal tubule reabsorbs less bicarbonate, so bicarbonate is lost in the urine until the serum level falls low enough that the filtered load drops below the tubule's reduced reabsorptive threshold.</p><p>That is why urine pH is variable in type 2. Once serum bicarbonate settles at a low, stable level, the smaller filtered load can be reabsorbed, and the distal alpha intercalated cells, which are still functional, acidify the urine below 5.5. Urine pH rises above 5.5 only when serum bicarbonate climbs above the threshold (for example, with bicarbonate therapy) and spills into the urine.</p>",
-    "table": null,
+    "html": "<p>In <b>proximal (type 2) RTA</b> the proximal tubule reabsorbs less bicarbonate, so the serum bicarbonate falls until the filtered load drops to the <b>lowered reabsorption threshold</b>. Distal alpha intercalated cells still work, so <b>urine pH is variable</b>. Above threshold (normal serum bicarbonate or alkalemia) bicarbonate spills and urine pH is above 5.5. Once serum bicarbonate settles below the threshold during acidemia, nearly all filtered bicarbonate is reabsorbed and the intact distal nephron <b>acidifies the urine below 5.5</b>.</p><p>This man has myeloma, a normal gap acidosis, hypokalemia, glucosuria with a normal serum glucose, hypophosphatemia and proteinuria, a proximal RTA with <b>Fanconi features</b>. His bicarbonate has been stable at 16 for weeks, so he sits at his new threshold and his urine should be acidic.</p>",
+    "table": "<table><tr><th>Feature</th><th>Distal (type 1)</th><th>Proximal (type 2)</th><th>Type 4</th></tr><tr><td>Defect</td><td>Cannot excrete H+ as NH4+</td><td>Cannot reabsorb HCO3</td><td>Aldosterone resistance; hyperkalemia blocks proximal NH4+ production</td></tr><tr><td>Urine pH</td><td>Above 5.5</td><td>Variable: below 5.5 once serum HCO3 is below threshold</td><td>Can acidify</td></tr><tr><td>Serum potassium</td><td>Low</td><td>Low</td><td>High</td></tr><tr><td>Hallmark</td><td>Calcium phosphate stones</td><td>Fanconi syndrome, hypophosphatemic rickets</td><td>Only hyperkalemic RTA</td></tr><tr><td>Causes</td><td>Amphotericin B, Sjogren, lupus, interstitial disease, analgesics</td><td>Multiple myeloma, carbonic anhydrase inhibitors, ifosfamide, heavy metals</td><td>Diabetes, hyporeninemia, obstruction, cyclosporine, heparin, TMP-SMX, potassium-sparing diuretics</td></tr></table>",
     "why": [
-     "Inability to secrete hydrogen ions with persistently alkaline urine is distal (type 1) RTA; his distal cells work.",
-     "At a stable low serum level the filtered bicarbonate falls below the lowered threshold, so wasting stops and the urine can acidify.",
+     "Persistent failure to secrete H+ is distal RTA; his distal cells work.",
+     "Bicarbonate is lost only when serum levels exceed the threshold; at a stable low level it is reabsorbed.",
      "",
-     "A positive urine anion gap reflects absent ammonium, which is the defect of distal RTA, not the expected picture here.",
-     "The collecting duct defect is not the problem in proximal RTA, and urine above pH 7 occurs only when bicarbonate spills over."
+     "Ammonium excretion is intact in proximal RTA once at steady state, so the urine anion gap is not strongly positive.",
+     "The collecting duct does not secrete enough bicarbonate to push urine pH above 7 in acidemia."
     ],
-    "takeaway": "In proximal (type 2) RTA, urine pH is variable: below 5.5 once serum bicarbonate falls below the lowered threshold, because distal acidification is intact.",
+    "takeaway": "In proximal (type 2) RTA urine pH is variable: below 5.5 once serum bicarbonate falls below the lowered threshold, because distal acidification is intact.",
     "topic": "Proximal (type 2) renal tubular acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Persistent failure to secrete H+ is distal RTA; his distal cells work.",
+      "if_right": "distal RTA from Sjogren syndrome with urine pH fixed above 5.5"
+     },
+     {
+      "choice": 1,
+      "why": "Bicarbonate is lost only when serum levels exceed the threshold; at a stable low level it is reabsorbed.",
+      "if_right": "bicarbonate infused to raise serum levels toward normal"
+     },
+     {
+      "choice": 3,
+      "why": "Ammonium excretion is intact in proximal RTA once at steady state, so the urine anion gap is not strongly positive.",
+      "if_right": "distal RTA with absent ammonium excretion"
+     },
+     {
+      "choice": 4,
+      "why": "The collecting duct does not secrete enough bicarbonate to push urine pH above 7 in acidemia.",
+      "if_right": "a patient receiving a large bicarbonate infusion"
+     }
+    ],
+    "objective": "Renal Tubular Acidosis",
+    "slides": {
+     "stem": [
+      39
+     ],
+     "answer": [
+      38
+     ],
+     "distractors": [
+      37,
+      38,
+      43,
+      38
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -863,18 +1349,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Recalculate the anion gap at each point. On admission it was 133 minus 95 minus 8 = 30, a ketoacidosis. Now it is 140 minus 116 minus 15 = 9, which is normal, and ketones are negative: the ketoacidosis has resolved, so insulin is working. What remains is a normal gap acidosis with a much higher chloride, so the cause must come from the HARDASS list rather than from an unmeasured anion.</p><p>Saline infusion is on that list: 9 L of chloride-rich fluid replaced lost bicarbonate with chloride. To decide renal versus extrarenal, the urine anion gap is negative, meaning the kidney is excreting ammonium normally. That rules against any renal tubular acidosis and fits an extrarenal cause, and her normal potassium argues further against type 4 RTA, the hyperkalemic one.</p>",
-    "table": null,
+    "html": "<p>DKA is a <b>high anion gap acidosis</b>: ketoacid anions replace bicarbonate. Treatment with insulin stops ketoacid production, and as ketones clear the gap closes. But resuscitation with large volumes of <b>0.9% saline</b> adds chloride, so bicarbonate can stay low even after the gap normalizes, a <b>hyperchloremic normal gap acidosis</b>. The <b>urine anion gap</b> separates this from an RTA: negative means the kidney is excreting ammonium normally (saline, diarrhea), positive means a renal defect.</p><p>Her gap went from 30 on admission to 140 minus 116 minus 15, or 9, now; ketones are negative and chloride rose from 95 to 116 after 9 L of saline. Her urine anion gap is negative, so her kidneys excrete acid normally. Insulin is working; the persistent low bicarbonate is the chloride load.</p>",
+    "table": "<table><tr><th>Normal gap (HARDASS)</th><th>High gap (MUDPILES, GOLDMARK)</th></tr><tr><td>Hyperalimentation, Addison disease, RTA, Diarrhea, Acetazolamide, Spironolactone, Saline infusion</td><td>Methanol, uremia, DKA, paraldehyde, isoniazid/iron, lactic acidosis, ethylene glycol, salicylates</td></tr></table>",
     "why": [
-     "Ongoing ketoacidosis would keep the anion gap high and ketones positive; her gap is now 9 and ketones are negative.",
-     "Type 4 RTA causes hyperkalemia and a positive urine anion gap; her potassium is 3.8 and the urine gap is negative.",
+     "Ongoing ketoacid production would keep the gap high and ketones positive, and her gap has closed.",
+     "Type 4 RTA brings hyperkalemia and a positive urine gap; her potassium is normal and the urine gap negative.",
      "",
-     "Distal RTA would leave the urine anion gap positive because ammonium excretion fails; hers is negative.",
-     "Lactate is an unmeasured anion that would keep the anion gap elevated, but her gap is normal."
+     "Distal RTA gives a positive urine anion gap because ammonium is not excreted.",
+     "Lactic acidosis would widen the gap, and hers is normal."
     ],
     "takeaway": "When a high gap acidosis is treated with large volumes of saline, the gap can close while bicarbonate stays low: a hyperchloremic normal gap acidosis with a negative urine anion gap.",
     "topic": "Persistent acidosis after ketoacidosis treatment",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ongoing ketoacid production would keep the gap high and ketones positive, and her gap has closed.",
+      "if_right": "a persistently high anion gap with positive ketones on insulin"
+     },
+     {
+      "choice": 1,
+      "why": "Type 4 RTA brings hyperkalemia and a positive urine gap; her potassium is normal and the urine gap negative.",
+      "if_right": "a hyperkalemic normal gap acidosis with a positive urine gap"
+     },
+     {
+      "choice": 3,
+      "why": "Distal RTA gives a positive urine anion gap because ammonium is not excreted.",
+      "if_right": "a normal gap acidosis with hypokalemia, urine pH above 5.5 and a positive urine gap"
+     },
+     {
+      "choice": 4,
+      "why": "Lactic acidosis would widen the gap, and hers is normal.",
+      "if_right": "a high anion gap with lactate above 4 during shock"
+     }
+    ],
+    "objective": "Urine Anion Gap",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      15,
+      43
+     ],
+     "distractors": [
+      13,
+      40,
+      37,
+      13
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -939,18 +1465,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The pH of 7.12 and bicarbonate of 14 identify a metabolic acidosis, and the anion gap of 138 minus 100 minus 14 = 24 makes it high gap, fitting the lactate of 8.4. A pCO2 of 44 looks reassuring because it sits inside the normal range, but compensation is judged against what this acidosis demands, not against the normal range.</p><p>Winters formula predicts 1.5 x 14 + 8 = 29, plus or minus 2. His pCO2 is 15 mm Hg higher than that, so his lungs are not blowing off the carbon dioxide they should: a concomitant respiratory acidosis, explained by opioid-induced hypoventilation (8 breaths a minute). The delta-delta (gap up 12, bicarbonate down 10, ratio 1.2) shows no added metabolic process, so the second disorder is respiratory.</p>",
-    "table": null,
+    "html": "<p>In a metabolic acidosis, <b>Winters formula</b> predicts the respiratory compensation: expected pCO2 = 1.5 x bicarbonate + 8, plus or minus 2. A pCO2 <b>above that range</b> means the lungs are not compensating and a <b>concomitant respiratory acidosis</b> is present; below it means a concomitant respiratory alkalosis. A pCO2 in the normal range can look reassuring but is too high during a metabolic acidosis.</p><p>His gap is 138 minus 100 minus 14, or 24, with a lactate of 8.4, a high gap lactic acidosis from metformin. Winters predicts a pCO2 of 1.5 x 14 + 8 = 29, plus or minus 2. His pCO2 is <b>44</b>, far above that, from opioid-induced hypoventilation at 8 breaths a minute. Both processes lower the pH, which is why it is 7.12, and treating the opioid matters as much as the lactate.</p>",
+    "table": "<table><tr><th>Primary disorder</th><th>Expected compensation</th></tr><tr><td>Metabolic acidosis</td><td>pCO2 = 1.5 x HCO3 + 8, plus or minus 2 (Winters)</td></tr><tr><td>Metabolic alkalosis</td><td>pCO2 rises 0.7 mm Hg per 1 mEq/L rise in HCO3</td></tr><tr><td>Acute respiratory acidosis</td><td>HCO3 rises 1 per 10 mm Hg rise in pCO2</td></tr><tr><td>Chronic respiratory acidosis</td><td>HCO3 rises 3.5 per 10 mm Hg rise in pCO2</td></tr><tr><td>Acute respiratory alkalosis</td><td>HCO3 falls 2 per 10 mm Hg fall in pCO2</td></tr><tr><td>Chronic respiratory alkalosis</td><td>HCO3 falls 4 per 10 mm Hg fall in pCO2</td></tr></table>",
     "why": [
-     "A pCO2 in the normal range is not appropriate compensation here; Winters formula predicts about 29.",
+     "Appropriate compensation would put pCO2 near 27 to 31, and his is 44.",
      "",
-     "The delta-delta ratio is about 1.2, which fits a pure high gap acidosis with no hidden alkalosis.",
-     "With a respiratory primary acidosis, bicarbonate would rise, not fall to 14.",
-     "The anion gap is 24, and a respiratory alkalosis would make his pCO2 lower than predicted, not higher."
+     "A metabolic alkalosis would hold bicarbonate higher than the gap predicts; his bicarbonate fall roughly matches his gap rise.",
+     "A primary respiratory acidosis would need a pCO2 above 45 and a normal or high bicarbonate; his bicarbonate is 14.",
+     "His anion gap is 24, high, and his pCO2 is too high for an alkalosis."
     ],
     "takeaway": "Judge respiratory compensation with Winters formula; a pCO2 in the normal range during a metabolic acidosis can hide a concomitant respiratory acidosis.",
     "topic": "Winters formula and a hidden respiratory acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Appropriate compensation would put pCO2 near 27 to 31, and his is 44.",
+      "if_right": "a pCO2 of about 29 with the same bicarbonate"
+     },
+     {
+      "choice": 2,
+      "why": "A metabolic alkalosis would hold bicarbonate higher than the gap predicts; his bicarbonate fall roughly matches his gap rise.",
+      "if_right": "a bicarbonate far higher than the gap rise predicts after vomiting"
+     },
+     {
+      "choice": 3,
+      "why": "A primary respiratory acidosis would need a pCO2 above 45 and a normal or high bicarbonate; his bicarbonate is 14.",
+      "if_right": "a high pCO2 with a compensatory rise in bicarbonate"
+     },
+     {
+      "choice": 4,
+      "why": "His anion gap is 24, high, and his pCO2 is too high for an alkalosis.",
+      "if_right": "a normal gap acidosis with a pCO2 below the Winters prediction"
+     }
+    ],
+    "objective": "Stepwise approach to acid base disorders",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      28,
+      9,
+      15
+     ]
+    },
+    "deck": "18 Acid-Base in Action",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

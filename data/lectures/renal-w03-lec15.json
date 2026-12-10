@@ -20,18 +20,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Tremor, alopecia, new hypertension, a rising creatinine (acute kidney injury) and new hyperglycemia are the side effect profile of tacrolimus, a calcineurin inhibitor and one of the two second-line agents for minimal change disease (with rituximab). His proteinuria has improved, so the drug is working.</p><p>Tacrolimus binds FK506 binding protein; the complex inhibits calcineurin, which blocks transcription of cytokines including interleukin-2, IL-4 and IL-5 and so inhibits T cell proliferation. The other feared toxicity is posterior reversible encephalopathy.</p>",
-    "table": null,
+    "html": "<p>Five drug classes carry most glomerular disease treatment, and each has a mechanism that predicts its signature toxicity. <b>Calcineurin inhibitors</b> such as tacrolimus <b>bind FK506 binding protein</b>, and the downstream effect is blocked transcription of IL-2, IL-4 and IL-5, which stops T cell proliferation. Their side effect list is distinctive: <b>tremor, alopecia, hypertension, acute kidney injury, diabetes</b> and posterior reversible encephalopathy. Tacrolimus, along with rituximab, is the second-line option for minimal change disease that keeps relapsing on glucocorticoids. This man fits that path, and six weeks later he has a fine tremor, hair thinning, new hypertension, a rising creatinine and a high fasting glucose, which together point to a calcineurin inhibitor rather than to the B cell depleting alternative. Recognizing the pattern matters because the creatinine rise from a calcineurin inhibitor is easy to misread as relapse of the glomerular disease.</p>",
+    "table": "<table><tr><th>Drug</th><th>Mechanism</th><th>Signature toxicity</th></tr><tr><td>Glucocorticoids</td><td>Genomic: anti-inflammatory gene expression up, pro-inflammatory factors repressed (4 to 24 h)</td><td>Hypertension, diabetes, weight gain, osteoporosis, psychosis, adrenal insufficiency</td></tr><tr><td>Tacrolimus</td><td>Binds FK506 binding protein, blocks IL-2, IL-4, IL-5 transcription</td><td>Tremor, alopecia, hypertension, AKI, diabetes, PRES</td></tr><tr><td>Rituximab</td><td>Anti-CD20, depletes B cells</td><td>Infusion reaction, hepatitis B reactivation, hypogammaglobulinemia, PML</td></tr><tr><td>Cyclophosphamide</td><td>Alkylating agent, crosslinks DNA and RNA</td><td>Hemorrhagic cystitis, amenorrhea, sterility, myelosuppression, secondary malignancy</td></tr><tr><td>Mycophenolate</td><td>Prodrug of MPA, depletes guanosine nucleotides in T and B cells</td><td>Diarrhea, marrow suppression, contraindicated in pregnancy</td></tr></table>",
     "why": [
-     "Anti-CD20 therapy (rituximab) causes infusion reactions and hepatitis B reactivation, not tremor and diabetes.",
-     "DNA crosslinking is cyclophosphamide, whose toxicities are cystitis, myelosuppression and sterility.",
-     "Guanosine depletion is mycophenolate, whose toxicities are diarrhea and marrow suppression.",
+     "Rituximab is the other second-line MCD drug, but its toxicities are infusion reactions, hepatitis B reactivation and hypogammaglobulinemia, not tremor and hair loss.",
+     "Cyclophosphamide crosslinks DNA and RNA and causes hemorrhagic cystitis, amenorrhea and marrow suppression, not tremor, alopecia and hyperglycemia.",
+     "Mycophenolate depletes guanosine nucleotides and causes diarrhea and marrow suppression rather than tremor and hypertension.",
      "",
-     "Glucocorticoids cause hyperglycemia and hypertension but not tremor, alopecia or this creatinine rise."
+     "Glucocorticoid genomic effects explain weight gain, hypertension and diabetes, but he relapsed on steroids and the new drug is second line; tremor and alopecia point elsewhere."
     ],
-    "takeaway": "Tacrolimus binds FK506 binding protein and blocks IL-2 transcription; it causes tremor, alopecia, hypertension, AKI, diabetes and posterior reversible encephalopathy.",
+    "takeaway": "Tacrolimus binds FK506 binding protein to block IL-2 transcription; tremor, alopecia, hypertension, AKI, diabetes and PRES are its signature toxicities.",
     "topic": "Calcineurin inhibitors: tacrolimus",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Rituximab is the other second-line MCD drug, but its toxicities are infusion reactions, hepatitis B reactivation and hypogammaglobulinemia, not tremor and hair loss.",
+      "if_right": "a patient with hepatitis B core antibody who develops hepatitis after an anti-CD20 infusion"
+     },
+     {
+      "choice": 1,
+      "why": "Cyclophosphamide crosslinks DNA and RNA and causes hemorrhagic cystitis, amenorrhea and marrow suppression, not tremor, alopecia and hyperglycemia.",
+      "if_right": "painful gross hematuria, amenorrhea and leukopenia after alkylating therapy"
+     },
+     {
+      "choice": 2,
+      "why": "Mycophenolate depletes guanosine nucleotides and causes diarrhea and marrow suppression rather than tremor and hypertension.",
+      "if_right": "diarrhea and leukopenia in a woman on lupus nephritis maintenance planning pregnancy"
+     },
+     {
+      "choice": 4,
+      "why": "Glucocorticoid genomic effects explain weight gain, hypertension and diabetes, but he relapsed on steroids and the new drug is second line; tremor and alopecia point elsewhere.",
+      "if_right": "weight gain, striae, psychosis and osteoporosis after months of high-dose prednisone"
+     }
+    ],
+    "objective": "Know the mechanism and side effects of the key immunosuppressive drug classes used in glomerular disease.",
+    "slides": {
+     "stem": [
+      29,
+      12
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      14,
+      18,
+      21,
+      8
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -68,7 +108,7 @@
    "id": "renal-w03-lec15-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 15 slides",
-   "stem": "A 49-year-old woman is treated for rapidly progressive pauci-immune glomerulonephritis with glucocorticoids and an alkylating agent. Four months later she has painful gross hematuria with clots and suprapubic discomfort. Her menstrual periods have stopped. Urine culture is negative.\n\n[[labs 0]]\n\nWhich drug and mechanism best account for her new findings?",
+   "stem": "A 49-year-old woman is treated for rapidly progressive pauci-immune glomerulonephritis with glucocorticoids and a second induction agent. Four months later she has painful gross hematuria with clots and suprapubic discomfort. Her menstrual periods have stopped. Urine culture is negative.\n\n[[labs 0]]\n\nWhich drug and mechanism best account for her new findings?",
    "choices": [
     "Rituximab, which depletes CD20-positive B cells",
     "Tacrolimus, which inhibits calcineurin in T cells",
@@ -79,18 +119,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Hemorrhagic cystitis (painful bloody urine with clots and a negative culture), amenorrhea and low white cell and platelet counts (myelosuppression) are the classic toxicities of cyclophosphamide, an alkylating agent used for RPGN, lupus nephritis and ANCA vasculitis.</p><p>Cyclophosphamide crosslinks DNA and RNA, which blocks protein synthesis and leads to programmed cell death, with some selectivity for T cells. Its effects on oogenesis and spermatogenesis can cause sterility in a time- and dose-dependent way, and it carries a risk of secondary malignancy, although the doses used for glomerular disease are lower than chemotherapy doses.</p>",
-    "table": null,
+    "html": "<p>ANCA vasculitis induction pairs a glucocorticoid taper (or avacopan) with either rituximab or cyclophosphamide, and the two are told apart afterward by their toxicities. <b>Cyclophosphamide is an alkylating agent</b> that <b>crosslinks DNA and RNA</b>, blocks protein synthesis and drives programmed cell death, with some selectivity for T cells. Its side effects follow from that: <b>hemorrhagic cystitis</b>, <b>amenorrhea</b> and effects on oogenesis and spermatogenesis that lead to sterility in a time and dose dependent way, <b>myelosuppression</b>, and secondary malignancy. Rituximab, the other induction partner, depletes B cells and carries infusion reactions and hepatitis B reactivation instead. This woman has clot-forming gross hematuria with a sterile culture, new amenorrhea, and both leukopenia and thrombocytopenia, the full cyclophosphamide triad. That pattern is also why rituximab is preferred over cyclophosphamide in premenopausal women concerned about fertility.</p>",
+    "table": "<table><tr><th>Drug</th><th>Mechanism</th><th>Signature toxicity</th></tr><tr><td>Glucocorticoids</td><td>Genomic: anti-inflammatory gene expression up, pro-inflammatory factors repressed (4 to 24 h)</td><td>Hypertension, diabetes, weight gain, osteoporosis, psychosis, adrenal insufficiency</td></tr><tr><td>Tacrolimus</td><td>Binds FK506 binding protein, blocks IL-2, IL-4, IL-5 transcription</td><td>Tremor, alopecia, hypertension, AKI, diabetes, PRES</td></tr><tr><td>Rituximab</td><td>Anti-CD20, depletes B cells</td><td>Infusion reaction, hepatitis B reactivation, hypogammaglobulinemia, PML</td></tr><tr><td>Cyclophosphamide</td><td>Alkylating agent, crosslinks DNA and RNA</td><td>Hemorrhagic cystitis, amenorrhea, sterility, myelosuppression, secondary malignancy</td></tr><tr><td>Mycophenolate</td><td>Prodrug of MPA, depletes guanosine nucleotides in T and B cells</td><td>Diarrhea, marrow suppression, contraindicated in pregnancy</td></tr></table>",
     "why": [
-     "Rituximab causes infusion reactions and infections, not cystitis or amenorrhea.",
-     "Tacrolimus causes tremor, hypertension and AKI.",
-     "Mycophenolate causes diarrhea and marrow suppression but not hemorrhagic cystitis or amenorrhea.",
-     "Glucocorticoids cause hyperglycemia, hypertension and osteoporosis, not cystitis.",
+     "Rituximab is the other ANCA induction agent, but it does not injure the bladder or stop menses.",
+     "Tacrolimus causes tremor, hypertension and diabetes, not hemorrhagic cystitis or amenorrhea, and it is not an ANCA induction agent.",
+     "Mycophenolate causes diarrhea and marrow suppression, but not bladder bleeding or loss of menses.",
+     "Glucocorticoids cause hypertension, diabetes and weight gain; they do not cause hemorrhagic cystitis or cytopenias.",
      ""
     ],
-    "takeaway": "Cyclophosphamide crosslinks DNA and RNA; its toxicities are hemorrhagic cystitis, amenorrhea and sterility, myelosuppression and secondary malignancy.",
+    "takeaway": "Cyclophosphamide crosslinks DNA and RNA; hemorrhagic cystitis, amenorrhea and sterility, myelosuppression and secondary malignancy are its toxicities.",
     "topic": "Cyclophosphamide toxicity",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Rituximab is the other ANCA induction agent, but it does not injure the bladder or stop menses.",
+      "if_right": "hepatitis B reactivation or an infusion reaction during ANCA induction"
+     },
+     {
+      "choice": 1,
+      "why": "Tacrolimus causes tremor, hypertension and diabetes, not hemorrhagic cystitis or amenorrhea, and it is not an ANCA induction agent.",
+      "if_right": "new tremor, alopecia and hyperglycemia on a calcineurin inhibitor"
+     },
+     {
+      "choice": 2,
+      "why": "Mycophenolate causes diarrhea and marrow suppression, but not bladder bleeding or loss of menses.",
+      "if_right": "diarrhea with leukopenia on lupus nephritis maintenance"
+     },
+     {
+      "choice": 3,
+      "why": "Glucocorticoids cause hypertension, diabetes and weight gain; they do not cause hemorrhagic cystitis or cytopenias.",
+      "if_right": "cushingoid weight gain, striae, hyperglycemia and osteoporosis"
+     }
+    ],
+    "objective": "Know the mechanism and side effects of the key immunosuppressive drug classes used in glomerular disease.",
+    "slides": {
+     "stem": [
+      48,
+      19
+     ],
+     "answer": [
+      18,
+      19
+     ],
+     "distractors": [
+      16,
+      12,
+      22,
+      9
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -122,7 +203,7 @@
    "id": "renal-w03-lec15-q03",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 15 slides",
-   "stem": "A 27-year-old woman with class IV lupus nephritis achieved remission on glucocorticoids plus an oral drug that is a prodrug and depletes guanosine nucleotides preferentially in T and B lymphocytes. Over the past months she has had frequent loose stools. She tells her nephrologist she hopes to become pregnant in the next year.\n\n[[labs 0]]\n\nWhich statement about her current drug is most important to address now?",
+   "stem": "A 27-year-old woman with class IV lupus nephritis achieved remission on glucocorticoids plus an oral second agent that she still takes twice daily. Over the past months she has had frequent loose stools, and her white count has drifted down. She is not taking a calcineurin inhibitor. She tells her nephrologist she hopes to become pregnant in the next year.\n\n[[labs 0]]\n\nWhich statement about her current second agent is most important to address now?",
    "choices": [
     "It must be screened for hepatitis B reactivation before each dose",
     "It is contraindicated in pregnancy (fetal loss, malformations)",
@@ -133,18 +214,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A prodrug that depletes guanosine nucleotides in lymphocytes is mycophenolate mofetil, converted to mycophenolic acid. It suppresses both cell-mediated responses and antibody formation and reduces adhesion molecule expression, and it is a standard partner to glucocorticoids for class III and IV lupus nephritis.</p><p>Her diarrhea and mild leukopenia are its expected side effects. The point that must be acted on now is her pregnancy plan: mycophenolate is contraindicated in pregnancy because it raises the risk of first-trimester loss and congenital malformations, so her regimen has to change before she conceives.</p>",
-    "table": null,
+    "html": "<p>Class III or IV lupus nephritis is treated initially with glucocorticoids plus one other agent, and the usual oral choice is a <b>mycophenolic acid analog</b>. Mycophenolate mofetil is a prodrug of mycophenolic acid that <b>depletes guanosine nucleotides preferentially in T and B lymphocytes</b>, suppressing cell-mediated immunity and antibody formation. Its side effects are <b>diarrhea</b> and <b>bone marrow suppression</b>, and it is <b>contraindicated in pregnancy</b> because of a higher risk of first-trimester loss and congenital malformations. The other oral options are excluded here: the stem rules out a calcineurin inhibitor, and cyclophosphamide is intravenous. Her chronic loose stools and falling white count identify mycophenolate, and her plan to conceive within a year makes the pregnancy contraindication the issue to address now, before conception rather than after.</p>",
+    "table": "<table><tr><th>Drug</th><th>Mechanism</th><th>Signature toxicity</th></tr><tr><td>Glucocorticoids</td><td>Genomic: anti-inflammatory gene expression up, pro-inflammatory factors repressed (4 to 24 h)</td><td>Hypertension, diabetes, weight gain, osteoporosis, psychosis, adrenal insufficiency</td></tr><tr><td>Tacrolimus</td><td>Binds FK506 binding protein, blocks IL-2, IL-4, IL-5 transcription</td><td>Tremor, alopecia, hypertension, AKI, diabetes, PRES</td></tr><tr><td>Rituximab</td><td>Anti-CD20, depletes B cells</td><td>Infusion reaction, hepatitis B reactivation, hypogammaglobulinemia, PML</td></tr><tr><td>Cyclophosphamide</td><td>Alkylating agent, crosslinks DNA and RNA</td><td>Hemorrhagic cystitis, amenorrhea, sterility, myelosuppression, secondary malignancy</td></tr><tr><td>Mycophenolate</td><td>Prodrug of MPA, depletes guanosine nucleotides in T and B cells</td><td>Diarrhea, marrow suppression, contraindicated in pregnancy</td></tr></table>",
     "why": [
-     "Hepatitis B reactivation is a rituximab concern.",
+     "Hepatitis B reactivation is the warning for anti-CD20 therapy, which is an infusion, not her oral twice-daily agent.",
      "",
-     "Hemorrhagic cystitis is a cyclophosphamide toxicity.",
-     "Tremor and posterior encephalopathy are calcineurin inhibitor toxicities.",
-     "Avacopan blocks the C5a receptor; mycophenolate does not act on complement."
+     "Hemorrhagic cystitis comes from cyclophosphamide, an alkylating agent given intravenously at low dose in lupus, not from an oral agent causing diarrhea.",
+     "Tremor and PRES are calcineurin inhibitor toxicities, and the stem says she is not on one.",
+     "Avacopan blocks the C5a receptor in ANCA vasculitis and is not a lupus nephritis agent."
     ],
     "takeaway": "Mycophenolate depletes lymphocyte guanosine nucleotides, causes diarrhea and marrow suppression, and is contraindicated in pregnancy.",
     "topic": "Mycophenolate mofetil",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hepatitis B reactivation is the warning for anti-CD20 therapy, which is an infusion, not her oral twice-daily agent.",
+      "if_right": "a patient with prior hepatitis B exposure about to start rituximab"
+     },
+     {
+      "choice": 2,
+      "why": "Hemorrhagic cystitis comes from cyclophosphamide, an alkylating agent given intravenously at low dose in lupus, not from an oral agent causing diarrhea.",
+      "if_right": "painful gross hematuria and amenorrhea after cyclophosphamide induction"
+     },
+     {
+      "choice": 3,
+      "why": "Tremor and PRES are calcineurin inhibitor toxicities, and the stem says she is not on one.",
+      "if_right": "a lupus patient on mycophenolate plus a calcineurin inhibitor with new tremor and headache"
+     },
+     {
+      "choice": 4,
+      "why": "Avacopan blocks the C5a receptor in ANCA vasculitis and is not a lupus nephritis agent.",
+      "if_right": "an ANCA vasculitis patient given an oral drug to replace the glucocorticoid taper"
+     }
+    ],
+    "objective": "Know the mechanism and side effects of the key immunosuppressive drug classes used in glomerular disease.",
+    "slides": {
+     "stem": [
+      41,
+      22
+     ],
+     "answer": [
+      21,
+      22
+     ],
+     "distractors": [
+      16,
+      19,
+      12,
+      51
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -187,18 +309,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A young child with pure nephrotic syndrome, normal blood pressure, normal kidney function and normal complement most likely has minimal change disease. First-line therapy is glucocorticoids: when proteinuria resolves the dose is tapered, and if proteinuria and edema recur, the steroid dose is increased again.</p><p>Children have a higher probability of remission with steroids than adults. Rituximab and tacrolimus are second-line agents, reserved for disease that is steroid resistant, steroid dependent or frequently relapsing.</p>",
+    "html": "<p>A young child with abrupt nephrotic syndrome, no hematuria, normal blood pressure, normal complement and normal creatinine most likely has <b>minimal change disease</b>. MCD is treated <b>first line with glucocorticoids</b>; once proteinuria resolves the dose is tapered, a recurrence is met with a higher steroid dose, and rituximab or tacrolimus is reserved as <b>second line</b>. Response is faster and more complete in children: in the remission curves almost all children remit within about 4 weeks, while adults remit more slowly over months. This girl has a protein-to-creatinine ratio over 6,000 mg/g, an albumin of 1.7 and a bland sediment with normal C3 and C4, the classic pediatric MCD picture. Starting steroids without a biopsy is reasonable in a child because the response itself confirms the diagnosis.</p>",
     "table": null,
     "why": [
-     "Rituximab is second line for minimal change disease.",
-     "Tacrolimus is second line for minimal change disease.",
+     "Rituximab is second-line MCD therapy, used for relapsing or steroid-resistant disease, not at first presentation.",
+     "Tacrolimus is also second line, with tremor, hypertension and nephrotoxicity that are not justified before steroids have been tried.",
      "",
-     "Cyclophosphamide is used for RPGN, lupus nephritis and high-risk membranous nephropathy, not first-line minimal change disease.",
-     "Plasma exchange is considered for anti-GBM disease and severe ANCA vasculitis, not minimal change disease."
+     "Cyclophosphamide is reserved for MCD when glucocorticoids are contraindicated, and its sterility risk argues against it in a child.",
+     "Plasma exchange is considered for anti-GBM disease, severe ANCA vasculitis and FSGS, not new childhood nephrotic syndrome."
     ],
-    "takeaway": "Glucocorticoids are first-line for minimal change disease; children remit more often than adults.",
+    "takeaway": "Glucocorticoids are first-line for minimal change disease; children remit faster and more often than adults.",
     "topic": "Minimal change disease: first-line treatment",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Rituximab is second-line MCD therapy, used for relapsing or steroid-resistant disease, not at first presentation.",
+      "if_right": "a child with MCD who relapses on every steroid taper"
+     },
+     {
+      "choice": 1,
+      "why": "Tacrolimus is also second line, with tremor, hypertension and nephrotoxicity that are not justified before steroids have been tried.",
+      "if_right": "steroid-resistant MCD after more than 16 weeks of prednisone"
+     },
+     {
+      "choice": 3,
+      "why": "Cyclophosphamide is reserved for MCD when glucocorticoids are contraindicated, and its sterility risk argues against it in a child.",
+      "if_right": "an adult with MCD who cannot take glucocorticoids"
+     },
+     {
+      "choice": 4,
+      "why": "Plasma exchange is considered for anti-GBM disease, severe ANCA vasculitis and FSGS, not new childhood nephrotic syndrome.",
+      "if_right": "anti-GBM disease with alveolar hemorrhage or dialysis-requiring failure"
+     }
+    ],
+    "objective": "Treat minimal change disease and recognize steroid response, relapse and resistance.",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      29,
+      31
+     ],
+     "distractors": [
+      29,
+      29,
+      28,
+      53
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -230,7 +392,7 @@
    "id": "renal-w03-lec15-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 15 slides",
-   "stem": "A 66-year-old woman with newly diagnosed PR3-ANCA granulomatosis with polyangiitis and diabetes is started on rituximab. To limit glucocorticoid exposure, her team adds an oral drug that blocks the receptor for a complement fragment released when C5 is cleaved, interrupting leukocyte trafficking, migration and activation.\n\nWhich statement best describes the effect of this added drug on the complement system?",
+   "stem": "A 66-year-old woman with newly diagnosed PR3-ANCA granulomatosis with polyangiitis and poorly controlled diabetes is started on rituximab. To limit glucocorticoid exposure, her team adds avacopan in place of a full glucocorticoid taper. A resident asks whether she will need the same infection precautions as a patient on a drug that blocks cleavage of C5.\n\nWhich statement best describes the effect of avacopan on the complement system?",
    "choices": [
     "It blocks C3 convertase, so neither opsonization nor the membrane attack complex can form",
     "It blocks factor B, so the alternative pathway amplification loop cannot form",
@@ -241,20 +403,65 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The drug is avacopan, used with rituximab or cyclophosphamide in place of a glucocorticoid taper for ANCA vasculitis induction, which is attractive in a patient with diabetes since steroids cause hyperglycemia. Avacopan antagonizes the C5a receptor.</p><p>When C5 is cleaved, C5a recruits and activates leukocytes, the inflammatory cascade that damages vessels in ANCA vasculitis, while C5b goes on with C6 to C9 to form the membrane attack complex (MAC) that lyses organisms such as <i>Neisseria</i>. By blocking only the C5a receptor, avacopan stops the inflammatory signal without affecting MAC formation.</p>",
+    "html": "<p>All three complement pathways converge on C3 and its amplification loop, which generates a <b>C5 convertase</b>; cleavage of C5 then yields <b>C5a</b>, an inflammatory fragment, and <b>C5b</b>, which assembles with C6 to C9 into the <b>membrane attack complex</b> that lyses cells such as Neisseria. C5a acts through the <b>C5a receptor</b> to drive leukocyte trafficking, migration and activation, which is the injury mechanism in ANCA vasculitis. <b>Avacopan blocks the C5a receptor</b>, so the inflammatory cascade stops while C5 cleavage and <b>MAC formation are unaffected</b>. In ANCA induction it can replace the glucocorticoid taper alongside rituximab or cyclophosphamide, which is valuable in a diabetic patient. For this resident's question the answer is that, unlike a drug blocking C5 cleavage, avacopan leaves MAC-dependent defense against Neisseria intact.</p>",
     "table": null,
     "why": [
-     "Blocking C3 convertase would stop opsonization and MAC; avacopan acts far downstream.",
-     "Factor B inhibition is the mechanism of iptacopan, used in IgA nephropathy.",
+     "Avacopan acts far downstream of C3 convertase; opsonization by C3b and MAC formation both continue.",
+     "Factor B inhibition is iptacopan's mechanism in IgA nephropathy, not avacopan's.",
      "",
-     "Blocking C5 cleavage would prevent MAC formation, which avacopan specifically spares.",
-     "C1q blockade is not the mechanism of any drug in this lecture."
+     "Blocking C5 cleavage would remove C5b and therefore the MAC, which avacopan specifically leaves alone.",
+     "Avacopan does not act at C1q; the lectin and alternative pathways would also be untouched by a C1q blocker."
     ],
-    "takeaway": "Avacopan blocks the C5a receptor, preventing leukocyte recruitment without affecting the membrane attack complex, and can replace a glucocorticoid taper in ANCA vasculitis induction.",
+    "takeaway": "Avacopan blocks the C5a receptor, halting leukocyte recruitment without affecting the membrane attack complex, and can replace the glucocorticoid taper in ANCA induction.",
     "topic": "Avacopan",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Avacopan acts far downstream of C3 convertase; opsonization by C3b and MAC formation both continue.",
+      "if_right": "a drug acting at the central C3 step that stops both opsonization and MAC"
+     },
+     {
+      "choice": 1,
+      "why": "Factor B inhibition is iptacopan's mechanism in IgA nephropathy, not avacopan's.",
+      "if_right": "an IgA nephropathy patient given an oral complement inhibitor on maximal ARB"
+     },
+     {
+      "choice": 3,
+      "why": "Blocking C5 cleavage would remove C5b and therefore the MAC, which avacopan specifically leaves alone.",
+      "if_right": "a drug whose use raises Neisseria risk because C5b-9 cannot form"
+     },
+     {
+      "choice": 4,
+      "why": "Avacopan does not act at C1q; the lectin and alternative pathways would also be untouched by a C1q blocker.",
+      "if_right": "a drug that stops only classical pathway initiation"
+     }
+    ],
+    "objective": "Choose induction therapy for ANCA-associated vasculitis.",
+    "slides": {
+     "stem": [
+      50
+     ],
+     "answer": [
+      51
+     ],
+     "distractors": [
+      51,
+      56,
+      51,
+      51
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-lec15/q05_fig.jpg",
+     "slide": 51,
+     "caption": "Avacopan (CCX168) blocks C5aR, stopping leukocyte trafficking and activation while C5b-9 (MAC) still forms."
+    }
+   ]
   },
   {
    "id": "renal-w03-lec15-q06",
@@ -271,18 +478,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Pulmonary hemorrhage with crescentic GN and linear IgG is anti-GBM disease. The slides list anti-GBM disease with diffuse alveolar hemorrhage or with renal failure requiring dialysis among the conditions for therapeutic plasma exchange (TPE), along with ANCA vasculitis that is dialysis dependent or has alveolar hemorrhage, cryoglobulinemia and FSGS after transplant.</p><p>TPE removes the patient's plasma, and with it the circulating anti-GBM antibody, and replaces it with a replacement fluid. Plasmapheresis differs: it only removes plasma without replacement, and it may be used for antibody-mediated rejection. Glucocorticoids and cyclophosphamide stop new antibody production while TPE clears what is already circulating.</p>",
-    "table": null,
+    "html": "<p>Removing plasma can be done two ways, and the lecture separates them. <b>Plasmapheresis</b> only removes plasma, with no replacement, and is used for antibody-mediated transplant rejection. <b>Therapeutic plasma exchange</b> removes plasma and <b>replaces it with a fluid</b> such as albumin or plasma, clearing <b>circulating pathogenic antibody</b>; it does not touch the B cells that make it, which is why it is paired with glucocorticoids and cyclophosphamide. TPE is considered in ANCA vasculitis when the patient is dialysis dependent or has alveolar hemorrhage or cerebral vasculitis, in <b>anti-GBM disease with alveolar hemorrhage or dialysis-requiring failure</b>, and in cryoglobulinemia, FSGS and after transplant. This young smoker has pulmonary hemorrhage plus crescents with linear IgG and needs dialysis, which is anti-GBM disease with both TPE indications. The procedure ordered replaces plasma, so it is TPE, removing the anti-GBM antibody while immunosuppression shuts down its production.</p>",
+    "table": "<table><tr><th>Feature</th><th>Therapeutic plasma exchange</th><th>Plasmapheresis</th></tr><tr><td>Replacement fluid</td><td>Yes (albumin or plasma)</td><td>No</td></tr><tr><td>Uses</td><td>ANCA vasculitis (dialysis, DAH), anti-GBM (DAH, dialysis), cryoglobulinemia, FSGS, post-transplant</td><td>Antibody-mediated rejection</td></tr><tr><td>Acts on</td><td>Circulating antibody</td><td>Circulating antibody</td></tr></table>",
     "why": [
-     "Plasmapheresis removes plasma without replacement; this procedure uses a replacement fluid.",
-     "The procedure described replaces plasma, so it is TPE, and its indication here is anti-GBM disease.",
-     "Hemodialysis does not remove antibodies; it treats the kidney failure itself.",
-     "TPE removes antibody already circulating; it does not deplete B cells.",
+     "Plasmapheresis does remove plasma without replacement, but this procedure returns a replacement fluid.",
+     "Plasmapheresis is used in antibody-mediated rejection, but the procedure here replaces plasma and treats anti-GBM disease.",
+     "Hemodialysis is needed for his kidney failure, but it does not remove plasma or return a replacement fluid.",
+     "TPE removes antibody already circulating; it does not deplete B cells, which is the job of drugs like rituximab or cyclophosphamide.",
      ""
     ],
-    "takeaway": "Therapeutic plasma exchange removes circulating pathogenic antibody and replaces plasma; it is considered in anti-GBM disease with alveolar hemorrhage or dialysis-requiring failure and in severe ANCA vasculitis.",
+    "takeaway": "Therapeutic plasma exchange removes circulating antibody and replaces plasma; it is used in anti-GBM disease with alveolar hemorrhage or dialysis-requiring failure and in severe ANCA vasculitis.",
     "topic": "Therapeutic plasma exchange",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Plasmapheresis does remove plasma without replacement, but this procedure returns a replacement fluid.",
+      "if_right": "a procedure that removes plasma and returns none"
+     },
+     {
+      "choice": 1,
+      "why": "Plasmapheresis is used in antibody-mediated rejection, but the procedure here replaces plasma and treats anti-GBM disease.",
+      "if_right": "a kidney transplant recipient with antibody-mediated rejection"
+     },
+     {
+      "choice": 2,
+      "why": "Hemodialysis is needed for his kidney failure, but it does not remove plasma or return a replacement fluid.",
+      "if_right": "removing fluid, potassium and uremic toxins in kidney failure"
+     },
+     {
+      "choice": 3,
+      "why": "TPE removes antibody already circulating; it does not deplete B cells, which is the job of drugs like rituximab or cyclophosphamide.",
+      "if_right": "a description of rituximab's anti-CD20 B cell depletion"
+     }
+    ],
+    "objective": "Know when therapeutic plasma exchange is used in glomerular disease and how it differs from plasmapheresis.",
+    "slides": {
+     "stem": [
+      53
+     ],
+     "answer": [
+      53,
+      55
+     ],
+     "distractors": [
+      55,
+      55,
+      47,
+      14
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -301,18 +548,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Alongside disease-specific immunosuppression, every glomerular disease gets general supportive care. The slides set a proteinuria goal for most diseases of under 500 mg/g, reached with an ACE inhibitor, ARB or dual endothelin angiotensin receptor antagonist, an SGLT2 inhibitor, and a mineralocorticoid receptor antagonist.</p><p>The rest of the plan is blood pressure control, cholesterol control, and diet and exercise. Lowering proteinuria itself protects the kidney, so the choice of antihypertensive matters: agents that reduce glomerular protein leak are preferred over those that only lower pressure.</p>",
+    "html": "<p>Every glomerular disease shares a backbone of <b>non-immunosuppressive therapy</b> that runs alongside any disease-specific drug. The goal for most diseases is to lower proteinuria to <b>under 500 mg/g</b>, using an <b>ACE inhibitor, ARB or DEARA</b>, an <b>SGLT2 inhibitor</b> and a mineralocorticoid receptor antagonist. The plan also includes <b>blood pressure control</b>, cholesterol treatment and diet and exercise. This man with IgA nephropathy has 1,400 mg/g of proteinuria, a blood pressure of 142/90, a normal potassium and a high LDL. RAS blockade plus an SGLT2 inhibitor treats both his proteinuria and his pressure, and his normal potassium leaves room for RAS blockade. Lowering proteinuria matters because nephrotic and nephritic disease both drive edema, hypertension and progressive loss of function.</p>",
     "table": null,
     "why": [
-     "A loop diuretic treats edema, and 3,500 mg/g is the nephrotic threshold, not a treatment goal.",
+     "A loop diuretic treats edema, not proteinuria, and 3,500 mg/g is the nephrotic threshold, not a treatment goal.",
      "",
-     "Lowering pressure alone does not meet the proteinuria goal the slides set.",
-     "Blood pressure control is needed, but the plan must also target proteinuria.",
-     "Diet and exercise are part of care, but raising protein intake is not the strategy taught."
+     "A calcium channel blocker alone lowers pressure without the antiproteinuric effect that RAS blockade and SGLT2 inhibition provide.",
+     "Normal blood pressure alone is not the goal; proteinuria under 500 mg/g is, and thiazide plus potassium does not target it.",
+     "A high-protein diet does not appear in the guideline plan, which relies on proteinuria-lowering drugs plus general diet and exercise."
     ],
-    "takeaway": "General treatment of glomerular disease targets proteinuria under 500 mg/g with ACE inhibitor or ARB, SGLT2 inhibitor and mineralocorticoid receptor antagonist, plus blood pressure and cholesterol control.",
+    "takeaway": "General treatment of glomerular disease targets proteinuria under 500 mg/g with ACE inhibitor or ARB, SGLT2 inhibitor and MRA, plus blood pressure and cholesterol control.",
     "topic": "Non-immunosuppressive treatment of proteinuria",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A loop diuretic treats edema, not proteinuria, and 3,500 mg/g is the nephrotic threshold, not a treatment goal.",
+      "if_right": "a nephrotic patient with marked edema needing volume removal"
+     },
+     {
+      "choice": 2,
+      "why": "A calcium channel blocker alone lowers pressure without the antiproteinuric effect that RAS blockade and SGLT2 inhibition provide.",
+      "if_right": "blood pressure control in a patient who cannot take ACEi or ARB"
+     },
+     {
+      "choice": 3,
+      "why": "Normal blood pressure alone is not the goal; proteinuria under 500 mg/g is, and thiazide plus potassium does not target it.",
+      "if_right": "a patient with hypertension and no proteinuria"
+     },
+     {
+      "choice": 4,
+      "why": "A high-protein diet does not appear in the guideline plan, which relies on proteinuria-lowering drugs plus general diet and exercise.",
+      "if_right": "a plan built on diet and exercise counseling alongside RAS blockade"
+     }
+    ],
+    "objective": "Apply general non-immunosuppressive treatment goals to glomerular disease.",
+    "slides": {
+     "stem": [
+      56
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      27,
+      27,
+      27,
+      27
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -349,29 +635,68 @@
    "id": "renal-w03-lec15-q08",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 15 slides",
-   "stem": "A 33-year-old woman with IgA nephropathy has persistent proteinuria of 1.6 g/day (normal less than 0.15 g) despite maximal ARB therapy. Her nephrologist adds an oral drug that inhibits factor B, a key protein of one complement pathway, to reduce complement-driven glomerular injury.\n\nWhich drug was added, and which pathway does it act on?",
+   "stem": "A 33-year-old woman with IgA nephropathy has persistent proteinuria of 1.6 g/day (normal less than 0.15 g) despite maximal ARB therapy. She wants to avoid systemic glucocorticoids. Her nephrologist adds an oral complement inhibitor approved for her disease to reduce complement-driven glomerular injury.\n\nWhich drug was added, and what does it act on?",
    "choices": [
     "Avacopan; the C5a receptor downstream of all three pathways",
     "Sparsentan; the endothelin and angiotensin receptors",
     "Targeted-release budesonide; gut-associated lymphoid tissue",
-    "Iptacopan; the alternative complement pathway",
+    "Iptacopan; factor B of the alternative complement pathway",
     "Atrasentan; the endothelin receptor alone"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides list several options for IgA nephropathy: glucocorticoids (prednisone or targeted-release budesonide), the complement inhibitor iptacopan, the dual endothelin angiotensin receptor antagonist sparsentan, the endothelin receptor antagonist atrasentan, blood pressure and volume control, and clinical trials.</p><p>Iptacopan inhibits factor B. Factor B is part of the alternative pathway C3 convertase that drives the amplification loop, so blocking it blunts alternative pathway activation. This differs from avacopan, used in ANCA vasculitis, which blocks the C5a receptor further downstream.</p>",
-    "table": null,
+    "html": "<p>IgA nephropathy treatment adds disease-targeted drugs to RAS blockade and blood pressure control, and the options fall into four groups. <b>Glucocorticoids</b> can be given as prednisone or <b>targeted-release budesonide</b>. <b>Complement inhibitors</b> are represented by <b>iptacopan, a factor B inhibitor</b>, which acts on the alternative pathway. Receptor blockers include <b>sparsentan</b>, a dual endothelin angiotensin receptor antagonist, and <b>atrasentan</b>, an endothelin receptor antagonist. This woman has persistent proteinuria on a maximal ARB, wants to avoid steroids, and was given a complement inhibitor, which among IgA agents is iptacopan. Avacopan also targets complement, but it blocks the C5a receptor and belongs to ANCA vasculitis induction.</p>",
+    "table": "<table><tr><th>IgAN agent</th><th>Target</th></tr><tr><td>Prednisone or targeted-release budesonide</td><td>Glucocorticoid</td></tr><tr><td>Iptacopan</td><td>Factor B (complement inhibitor)</td></tr><tr><td>Sparsentan</td><td>Dual endothelin and angiotensin receptor antagonist</td></tr><tr><td>Atrasentan</td><td>Endothelin receptor antagonist</td></tr></table>",
     "why": [
-     "Avacopan blocks the C5a receptor and is used in ANCA vasculitis.",
-     "Sparsentan blocks endothelin and angiotensin receptors, not complement.",
-     "Budesonide is a glucocorticoid, not a complement inhibitor.",
+     "Avacopan targets the C5a receptor, but it is an ANCA vasculitis drug, not an IgA nephropathy agent.",
+     "Sparsentan is an IgA nephropathy drug, but it blocks endothelin and angiotensin receptors rather than complement.",
+     "Targeted-release budesonide is a glucocorticoid, which she wants to avoid, and it is not a complement inhibitor.",
      "",
-     "Atrasentan blocks only the endothelin receptor."
+     "Atrasentan blocks the endothelin receptor and has no complement action."
     ],
-    "takeaway": "IgA nephropathy options include glucocorticoids or targeted-release budesonide, iptacopan (factor B, alternative pathway), sparsentan (dual endothelin angiotensin) and atrasentan (endothelin).",
+    "takeaway": "IgA nephropathy options include prednisone or targeted-release budesonide, iptacopan (factor B, complement), sparsentan (dual endothelin angiotensin) and atrasentan (endothelin).",
     "topic": "IgA nephropathy: targeted therapies",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Avacopan targets the C5a receptor, but it is an ANCA vasculitis drug, not an IgA nephropathy agent.",
+      "if_right": "ANCA vasculitis induction where the glucocorticoid taper is replaced"
+     },
+     {
+      "choice": 1,
+      "why": "Sparsentan is an IgA nephropathy drug, but it blocks endothelin and angiotensin receptors rather than complement.",
+      "if_right": "an IgA patient switched from her ARB to a dual receptor antagonist"
+     },
+     {
+      "choice": 2,
+      "why": "Targeted-release budesonide is a glucocorticoid, which she wants to avoid, and it is not a complement inhibitor.",
+      "if_right": "an IgA patient choosing a steroid with targeted release"
+     },
+     {
+      "choice": 4,
+      "why": "Atrasentan blocks the endothelin receptor and has no complement action.",
+      "if_right": "an IgA patient adding a selective endothelin receptor antagonist"
+     }
+    ],
+    "objective": "Know the treatment options for IgA nephropathy.",
+    "slides": {
+     "stem": [
+      56
+     ],
+     "answer": [
+      56
+     ],
+     "distractors": [
+      51,
+      56,
+      56,
+      56
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -390,18 +715,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Weight gain, skin changes, psychiatric symptoms, hypertension, diabetes and osteoporosis are glucocorticoid side effects, along with infections, peptic ulcer and adrenal insufficiency. After months of high doses the patient's own adrenal axis is suppressed, so the drug must be tapered rather than stopped.</p><p>Glucocorticoids act in two ways. Genomic effects, the main anti-inflammatory action, upregulate anti-inflammatory proteins in the nucleus and repress translocation of pro-inflammatory factors, with an onset of 4 to 24 hours. Non-genomic effects through membrane glucocorticoid receptors act within minutes.</p>",
-    "table": null,
+    "html": "<p>Glucocorticoids act in two ways. Their main <b>genomic effects</b> upregulate anti-inflammatory proteins in the nucleus and repress translocation of pro-inflammatory factors, with an <b>onset of 4 to 24 hours</b>; non-genomic effects through membrane glucocorticoid receptors act within minutes. Their side effects are infections, <b>diabetes</b>, <b>hypertension</b>, <b>psychosis</b>, peptic ulcer, <b>osteoporosis</b>, skin changes, weight gain and <b>adrenal insufficiency</b>. This man on months of high-dose prednisone has weight gain, purple striae, insomnia with racing thoughts, new hypertension, hyperglycemia and low bone mass, the classic steroid picture. The point that changes management is adrenal insufficiency: after months of exogenous steroid the axis is suppressed, so the dose must be tapered rather than stopped abruptly.</p>",
+    "table": "<table><tr><th>Drug</th><th>Mechanism</th><th>Signature toxicity</th></tr><tr><td>Glucocorticoids</td><td>Genomic: anti-inflammatory gene expression up, pro-inflammatory factors repressed (4 to 24 h)</td><td>Hypertension, diabetes, weight gain, osteoporosis, psychosis, adrenal insufficiency</td></tr><tr><td>Tacrolimus</td><td>Binds FK506 binding protein, blocks IL-2, IL-4, IL-5 transcription</td><td>Tremor, alopecia, hypertension, AKI, diabetes, PRES</td></tr><tr><td>Rituximab</td><td>Anti-CD20, depletes B cells</td><td>Infusion reaction, hepatitis B reactivation, hypogammaglobulinemia, PML</td></tr><tr><td>Cyclophosphamide</td><td>Alkylating agent, crosslinks DNA and RNA</td><td>Hemorrhagic cystitis, amenorrhea, sterility, myelosuppression, secondary malignancy</td></tr><tr><td>Mycophenolate</td><td>Prodrug of MPA, depletes guanosine nucleotides in T and B cells</td><td>Diarrhea, marrow suppression, contraindicated in pregnancy</td></tr></table>",
     "why": [
      "",
-     "This describes rituximab.",
-     "This describes cyclophosphamide.",
-     "This describes tacrolimus.",
-     "This describes mycophenolate."
+     "B cell depletion and hepatitis B reactivation describe rituximab, which does not cause striae, weight gain or psychiatric effects.",
+     "DNA crosslinking with time and dose dependent sterility describes cyclophosphamide, which does not produce a cushingoid picture.",
+     "FK506 binding protein and PRES describe tacrolimus, which causes tremor and alopecia rather than striae and weight gain.",
+     "Guanosine depletion and fetal loss describe mycophenolate, which causes diarrhea and marrow suppression, not cushingoid features."
     ],
     "takeaway": "Glucocorticoids act mainly through genomic effects (onset 4 to 24 hours) and cause infection, diabetes, hypertension, psychosis, ulcer, osteoporosis, weight gain, skin changes and adrenal insufficiency.",
     "topic": "Glucocorticoids: mechanism and side effects",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "B cell depletion and hepatitis B reactivation describe rituximab, which does not cause striae, weight gain or psychiatric effects.",
+      "if_right": "a patient with prior hepatitis B exposure starting anti-CD20 therapy"
+     },
+     {
+      "choice": 2,
+      "why": "DNA crosslinking with time and dose dependent sterility describes cyclophosphamide, which does not produce a cushingoid picture.",
+      "if_right": "amenorrhea and hemorrhagic cystitis after alkylating therapy"
+     },
+     {
+      "choice": 3,
+      "why": "FK506 binding protein and PRES describe tacrolimus, which causes tremor and alopecia rather than striae and weight gain.",
+      "if_right": "tremor, alopecia and headache with posterior white matter edema"
+     },
+     {
+      "choice": 4,
+      "why": "Guanosine depletion and fetal loss describe mycophenolate, which causes diarrhea and marrow suppression, not cushingoid features.",
+      "if_right": "a woman with lupus nephritis on an oral agent who plans pregnancy"
+     }
+    ],
+    "objective": "Know the mechanism and side effects of the key immunosuppressive drug classes used in glomerular disease.",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      8,
+      9
+     ],
+     "distractors": [
+      14,
+      19,
+      12,
+      22
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -420,20 +785,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Membranous nephropathy that has not responded to 6 months of conservative therapy, with albumin below 2.5 g/dL and a high anti-PLA2R titer, is high risk, and the slides' title for that branch is to give rituximab. Rituximab is an anti-CD20 monoclonal antibody that depletes B cells through apoptosis, growth arrest, complement-mediated lysis and antibody-dependent cytotoxicity.</p><p>A positive core antibody with negative surface antigen means past hepatitis B exposure with the virus held in check by the immune system. Removing B cells can let it reactivate, which is a listed rituximab side effect alongside infusion reactions, hypogammaglobulinemia with infection, and progressive multifocal leukoencephalopathy.</p>",
-    "table": null,
+    "html": "<p>Membranous nephropathy is treated by risk group, and the risk group is set by eGFR, the amount of proteinuria and its response to <b>6 months of ACE inhibitor or ARB</b>. Proteinuria <b>over 8 g/day for more than 6 months</b> qualifies as high risk on its own, as do failure to halve proteinuria plus albumin under 2.5 g/dL or anti-PLA2R over 50 RU/mL. The preferred high-risk drug is <b>rituximab</b>, an anti-CD20 antibody that depletes B cells through apoptosis, growth arrest, complement lysis and antibody-dependent cytotoxicity. Its listed side effects are infusion reaction, hypogammaglobulinemia with infection, progressive multifocal leukoencephalopathy and <b>reactivation of hepatitis B</b>. This man has 9 g of proteinuria unchanged after 6 months and an albumin of 2.0, so he is high risk and the planned drug is rituximab. His <b>core antibody positive, surface antigen negative</b> serology marks past hepatitis B infection, which is exactly what B cell depletion can reawaken, so it has to be addressed before the first dose.</p>",
+    "table": "<table><tr><th>Risk group</th><th>Criteria (normal eGFR unless stated)</th><th>Treatment</th></tr><tr><td>Low</td><td>Proteinuria under 3.5 g/d with albumin over 3.0 g/dL, or a fall over 50% after 6 months of ACEi/ARB</td><td>Wait and see</td></tr><tr><td>Moderate</td><td>Proteinuria over 3.5 g/d, no fall over 50% after 6 months, no high-risk feature</td><td>Wait and see, rituximab, or CNI with or without glucocorticoids</td></tr><tr><td>High</td><td>eGFR under 60 and/or proteinuria over 8 g/d for over 6 months, or moderate criteria plus albumin under 2.5 g/dL or PLA2R Ab over 50 RU/mL</td><td>Rituximab, cyclophosphamide plus glucocorticoids, or CNI plus rituximab</td></tr><tr><td>Very high</td><td>Life-threatening nephrotic syndrome or unexplained rapid loss of function</td><td>Cyclophosphamide plus glucocorticoids</td></tr></table>",
     "why": [
      "",
-     "Hemorrhagic cystitis is a cyclophosphamide toxicity.",
-     "Tremor and hypertension are tacrolimus effects.",
-     "Pregnancy loss and malformations are why mycophenolate is contraindicated in pregnancy.",
-     "Posterior reversible encephalopathy is a calcineurin inhibitor toxicity."
+     "Hemorrhagic cystitis belongs to cyclophosphamide, and it has nothing to do with hepatitis B serology.",
+     "Tremor and hypertension come from calcineurin inhibitors, which are not the favored high-risk drug and do not depend on hepatitis B status.",
+     "Pregnancy loss and malformations are the contraindication for mycophenolate, which is not the planned drug and is unrelated to hepatitis B.",
+     "PRES is a calcineurin inhibitor toxicity, and no planned drug here acts by blocking cytokines."
     ],
-    "takeaway": "Rituximab depletes CD20-positive B cells and can reactivate hepatitis B, so past exposure matters before treatment.",
+    "takeaway": "High-risk membranous nephropathy is treated with rituximab, and B cell depletion can reactivate hepatitis B, so check core antibody before treatment.",
     "topic": "Rituximab: pretreatment screening",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Hemorrhagic cystitis belongs to cyclophosphamide, and it has nothing to do with hepatitis B serology.",
+      "if_right": "a patient given an alkylating agent who develops painful gross hematuria with clots"
+     },
+     {
+      "choice": 2,
+      "why": "Tremor and hypertension come from calcineurin inhibitors, which are not the favored high-risk drug and do not depend on hepatitis B status.",
+      "if_right": "a patient on tacrolimus with new tremor, alopecia and a rising creatinine"
+     },
+     {
+      "choice": 3,
+      "why": "Pregnancy loss and malformations are the contraindication for mycophenolate, which is not the planned drug and is unrelated to hepatitis B.",
+      "if_right": "a woman on mycophenolate who plans pregnancy"
+     },
+     {
+      "choice": 4,
+      "why": "PRES is a calcineurin inhibitor toxicity, and no planned drug here acts by blocking cytokines.",
+      "if_right": "a patient on tacrolimus with headache, seizures and posterior white matter edema"
+     }
+    ],
+    "objective": "Choose treatment for membranous nephropathy by KDIGO risk group.",
+    "slides": {
+     "stem": [
+      36,
+      37
+     ],
+     "answer": [
+      16,
+      14
+     ],
+     "distractors": [
+      19,
+      12,
+      22,
+      12
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-lec15/q10_fig.jpg",
+     "slide": 37,
+     "caption": "Membranous nephropathy treatment by risk group (KDIGO 2021): wait and see, then rituximab-based, then cyclophosphamide plus glucocorticoids."
+    }
+   ]
   },
   {
    "id": "renal-w03-lec15-q11",
@@ -450,20 +862,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides define steroid-resistant minimal change disease as proteinuria that stays above 3.5 g/day with less than a 50% reduction from baseline despite prednisone 1 mg/kg/day for more than 16 weeks. His protein fell only from 8.0 to 6.4 g (a 20% reduction) after 18 weeks, so he meets it. Adults respond less robustly to steroids than children.</p><p>Second-line therapy for minimal change disease is rituximab or tacrolimus. Continuing high-dose steroids would add more side effects (he already has weight gain and hyperglycemia) without benefit.</p>",
-    "table": null,
+    "html": "<p>Minimal change disease response is judged against the baseline proteinuria. <b>Complete remission</b> is proteinuria under 0.3 g/day with albumin over 3.5 g/dL; <b>partial remission</b> is 0.3 to 3.5 g/day with a fall of more than 50%. <b>Steroid-resistant MCD</b> is proteinuria still over 3.5 g/day with <b>less than a 50% reduction</b> despite prednisone 1 mg/kg/day for <b>more than 16 weeks</b>. Relapse terms (frequently relapsing, steroid dependent) only apply after a remission has been reached. This man went from 8.0 to 6.4 g, a 20% fall, after 18 weeks at full dose, and he is gaining weight and becoming hyperglycemic on steroids. He is steroid resistant, so the next step is a second-line agent, <b>rituximab or tacrolimus</b>, rather than more prednisone.</p>",
+    "table": "<table><tr><th>Term</th><th>Definition</th></tr><tr><td>Complete remission</td><td>Proteinuria under 0.3 g/d, stable creatinine, albumin over 3.5 g/dL</td></tr><tr><td>Partial remission</td><td>Proteinuria 0.3 to 3.5 g/d and a fall over 50% from baseline</td></tr><tr><td>Relapse</td><td>Proteinuria over 3.5 g/d after complete remission</td></tr><tr><td>Steroid resistant</td><td>Proteinuria over 3.5 g/d with under 50% reduction despite prednisone 1 mg/kg/d for over 16 weeks</td></tr><tr><td>Frequently relapsing</td><td>2 or more relapses in 6 months, or 4 or more in 12 months</td></tr><tr><td>Steroid dependent</td><td>Relapse during, or within 2 weeks of finishing, glucocorticoids</td></tr></table>",
     "why": [
-     "Partial remission needs a fall to 0.3 to 3.5 g/day with more than a 50% decrease; he has neither.",
-     "Frequent relapse requires prior remission and two or more relapses in 6 months; he never remitted.",
-     "Steroid dependence means relapse during or within 2 weeks of finishing steroids after a response.",
-     "Complete remission is proteinuria under 0.3 g/day with albumin over 3.5 g/dL.",
+     "Partial remission needs proteinuria under 3.5 g/day and a fall over 50%; he is at 6.4 g with only a 20% fall.",
+     "Frequently relapsing disease requires remissions followed by 2 or more relapses in 6 months, and he never remitted.",
+     "Steroid dependence means relapse during or within 2 weeks of finishing steroids after a remission, which he never achieved.",
+     "Complete remission requires proteinuria under 0.3 g/day and albumin over 3.5 g/dL; he has neither.",
      ""
     ],
-    "takeaway": "Steroid-resistant minimal change disease (proteinuria over 3.5 g/day with under 50% reduction after 16 weeks of prednisone) moves to rituximab or a calcineurin inhibitor.",
+    "takeaway": "Steroid-resistant MCD (over 3.5 g/day with under 50% reduction after over 16 weeks of prednisone) moves to rituximab or a calcineurin inhibitor.",
     "topic": "Steroid-resistant minimal change disease",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Partial remission needs proteinuria under 3.5 g/day and a fall over 50%; he is at 6.4 g with only a 20% fall.",
+      "if_right": "a fall from 8.0 to 2.5 g/day after 12 weeks of prednisone"
+     },
+     {
+      "choice": 1,
+      "why": "Frequently relapsing disease requires remissions followed by 2 or more relapses in 6 months, and he never remitted.",
+      "if_right": "two relapses in 6 months after complete remissions on prednisone"
+     },
+     {
+      "choice": 2,
+      "why": "Steroid dependence means relapse during or within 2 weeks of finishing steroids after a remission, which he never achieved.",
+      "if_right": "proteinuria returning 1 week after a completed prednisone taper"
+     },
+     {
+      "choice": 3,
+      "why": "Complete remission requires proteinuria under 0.3 g/day and albumin over 3.5 g/dL; he has neither.",
+      "if_right": "proteinuria of 0.2 g/day with albumin 3.8 g/dL and stable creatinine"
+     }
+    ],
+    "objective": "Treat minimal change disease and recognize steroid response, relapse and resistance.",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      30,
+      29
+     ],
+     "distractors": [
+      30,
+      30,
+      30,
+      30
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-lec15/q11_fig.jpg",
+     "slide": 30,
+     "caption": "KDIGO 2021 definitions of remission, relapse, steroid resistance, frequent relapse and steroid dependence in MCD."
+    }
+   ]
   },
   {
    "id": "renal-w03-lec15-q12",
@@ -480,20 +938,66 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Membranous nephropathy treatment is chosen by risk. With a normal eGFR, her proteinuria is now below 3.5 g/day after falling more than 50% on 6 months of ACE inhibitor therapy, which places her in the low-risk group. Low risk is managed by wait and see: continue renin-angiotensin blockade, blood pressure control and monitoring.</p><p>This follows the rule of thirds: about one third of patients recover spontaneously. Rituximab, cyclophosphamide with steroids, or a calcineurin inhibitor with rituximab are reserved for moderate and high risk, and cyclophosphamide with steroids for very high risk.</p>",
-    "table": null,
+    "html": "<p>Membranous nephropathy is not treated with immunosuppression by default; KDIGO assigns a <b>risk group</b> first. A patient is <b>low risk</b> with a normal eGFR and either proteinuria under 3.5 g/day with albumin over 3.0 g/dL, or a <b>fall of more than 50% after 6 months of ACE inhibitor or ARB</b>. Moderate risk means proteinuria still over 3.5 g/day without a 50% fall, high risk adds a low eGFR, proteinuria over 8 g/day, albumin under 2.5 g/dL or anti-PLA2R over 50, and very high risk is life-threatening nephrotic syndrome or unexplained rapid loss of function. Treatment escalates with the group, and <b>low risk is wait and see</b>. This woman fell from 5.0 to 1.8 g, a 64% drop, her albumin has normalized and her eGFR is normal, so she is low risk. Continuing conservative therapy spares her the toxicity of rituximab or cyclophosphamide when the disease is already settling.</p>",
+    "table": "<table><tr><th>Risk group</th><th>Criteria (normal eGFR unless stated)</th><th>Treatment</th></tr><tr><td>Low</td><td>Proteinuria under 3.5 g/d with albumin over 3.0 g/dL, or a fall over 50% after 6 months of ACEi/ARB</td><td>Wait and see</td></tr><tr><td>Moderate</td><td>Proteinuria over 3.5 g/d, no fall over 50% after 6 months, no high-risk feature</td><td>Wait and see, rituximab, or CNI with or without glucocorticoids</td></tr><tr><td>High</td><td>eGFR under 60 and/or proteinuria over 8 g/d for over 6 months, or moderate criteria plus albumin under 2.5 g/dL or PLA2R Ab over 50 RU/mL</td><td>Rituximab, cyclophosphamide plus glucocorticoids, or CNI plus rituximab</td></tr><tr><td>Very high</td><td>Life-threatening nephrotic syndrome or unexplained rapid loss of function</td><td>Cyclophosphamide plus glucocorticoids</td></tr></table>",
     "why": [
      "",
-     "Rituximab is for moderate or high risk disease.",
-     "Cyclophosphamide with glucocorticoids is for high or very high risk disease.",
-     "Calcineurin inhibitor plus rituximab is a high-risk option.",
-     "Plasma exchange is not part of membranous nephropathy treatment."
+     "Rituximab is for moderate or high risk disease; her proteinuria has fallen more than 50% on lisinopril.",
+     "Cyclophosphamide plus glucocorticoids is a high or very high risk regimen, not for low-risk disease.",
+     "A calcineurin inhibitor plus rituximab is a high-risk option, far beyond what low-risk disease needs.",
+     "Plasma exchange is not part of membranous nephropathy management at any risk level."
     ],
     "takeaway": "Low-risk membranous nephropathy (normal eGFR, proteinuria falling over 50% on ACE inhibitor or ARB) is managed by wait and see.",
     "topic": "Membranous nephropathy: low risk",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Rituximab is for moderate or high risk disease; her proteinuria has fallen more than 50% on lisinopril.",
+      "if_right": "proteinuria still 6 g/day after 6 months of ACEi with albumin 2.2 g/dL"
+     },
+     {
+      "choice": 2,
+      "why": "Cyclophosphamide plus glucocorticoids is a high or very high risk regimen, not for low-risk disease.",
+      "if_right": "life-threatening nephrotic syndrome or unexplained rapid loss of kidney function"
+     },
+     {
+      "choice": 3,
+      "why": "A calcineurin inhibitor plus rituximab is a high-risk option, far beyond what low-risk disease needs.",
+      "if_right": "high-risk disease with eGFR under 60 and proteinuria over 8 g/day for 6 months"
+     },
+     {
+      "choice": 4,
+      "why": "Plasma exchange is not part of membranous nephropathy management at any risk level.",
+      "if_right": "anti-GBM disease with alveolar hemorrhage"
+     }
+    ],
+    "objective": "Choose treatment for membranous nephropathy by KDIGO risk group.",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      36,
+      37
+     ],
+     "distractors": [
+      37,
+      37,
+      37,
+      53
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec15/q12_fig.jpg",
+     "slide": 37,
+     "caption": "Membranous nephropathy treatment by risk group (KDIGO 2021): wait and see, then rituximab-based, then cyclophosphamide plus glucocorticoids."
+    }
+   ],
    "labs": [
     [
      [
@@ -538,18 +1042,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Life-threatening nephrotic syndrome with a rapid decline in kidney function that is not otherwise explained places membranous nephropathy in the very high risk category. For that category the guideline gives one regimen: cyclophosphamide plus glucocorticoids.</p><p>Rituximab is favored for moderate and high risk disease, where a slower onset is acceptable; a calcineurin inhibitor with or without steroids is a moderate-risk option; wait and see is for low risk. Mycophenolate with hydroxychloroquine belongs to lupus nephritis, not idiopathic membranous nephropathy.</p>",
-    "table": null,
+    "html": "<p>The top KDIGO tier for membranous nephropathy is <b>very high risk</b>, defined by <b>life-threatening nephrotic syndrome</b> or <b>rapid deterioration of kidney function not otherwise explained</b>. That tier gets the most potent regimen, <b>cyclophosphamide plus glucocorticoids</b>, while high risk allows rituximab, cyclophosphamide plus glucocorticoids, or a calcineurin inhibitor plus rituximab, and moderate risk can still wait and see. The phrase not otherwise explained matters, which is why obstruction, renal vein thrombosis and nephrotoxins must be excluded first. This man has anasarca with effusions and ascites, 18 g of proteinuria with an albumin of 1.2, and a creatinine that nearly tripled in 6 weeks after a normal ultrasound, no renal vein thrombosis and no nephrotoxic drugs. Both very high risk features are present, so the recommended regimen is cyclophosphamide plus glucocorticoids, accepting its marrow, bladder and fertility toxicity.</p>",
+    "table": "<table><tr><th>Risk group</th><th>Criteria (normal eGFR unless stated)</th><th>Treatment</th></tr><tr><td>Low</td><td>Proteinuria under 3.5 g/d with albumin over 3.0 g/dL, or a fall over 50% after 6 months of ACEi/ARB</td><td>Wait and see</td></tr><tr><td>Moderate</td><td>Proteinuria over 3.5 g/d, no fall over 50% after 6 months, no high-risk feature</td><td>Wait and see, rituximab, or CNI with or without glucocorticoids</td></tr><tr><td>High</td><td>eGFR under 60 and/or proteinuria over 8 g/d for over 6 months, or moderate criteria plus albumin under 2.5 g/dL or PLA2R Ab over 50 RU/mL</td><td>Rituximab, cyclophosphamide plus glucocorticoids, or CNI plus rituximab</td></tr><tr><td>Very high</td><td>Life-threatening nephrotic syndrome or unexplained rapid loss of function</td><td>Cyclophosphamide plus glucocorticoids</td></tr></table>",
     "why": [
-     "Wait and see is only for low-risk disease.",
-     "Rituximab is the moderate and high risk choice, not very high risk.",
-     "A calcineurin inhibitor with or without steroids is a moderate-risk option.",
+     "Wait and see is for low or selected moderate risk disease, not anasarca with rapidly falling function.",
+     "Rituximab alone is the preferred high-risk option, but this patient has crossed into very high risk.",
+     "A calcineurin inhibitor with or without glucocorticoids is a moderate-risk option, and calcineurin inhibitors themselves can cause AKI.",
      "",
-     "Mycophenolate with hydroxychloroquine is a lupus nephritis regimen."
+     "Mycophenolate plus hydroxychloroquine belongs to lupus nephritis, and nothing here suggests lupus."
     ],
     "takeaway": "Very high risk membranous nephropathy (life-threatening nephrotic syndrome or unexplained rapid loss of function) is treated with cyclophosphamide plus glucocorticoids.",
     "topic": "Membranous nephropathy: very high risk",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Wait and see is for low or selected moderate risk disease, not anasarca with rapidly falling function.",
+      "if_right": "normal eGFR with proteinuria falling over 50% after 6 months of ACEi"
+     },
+     {
+      "choice": 1,
+      "why": "Rituximab alone is the preferred high-risk option, but this patient has crossed into very high risk.",
+      "if_right": "proteinuria over 8 g/day for 6 months with stable eGFR above 60"
+     },
+     {
+      "choice": 2,
+      "why": "A calcineurin inhibitor with or without glucocorticoids is a moderate-risk option, and calcineurin inhibitors themselves can cause AKI.",
+      "if_right": "moderate-risk disease with proteinuria over 3.5 g/day and no high-risk feature"
+     },
+     {
+      "choice": 4,
+      "why": "Mycophenolate plus hydroxychloroquine belongs to lupus nephritis, and nothing here suggests lupus.",
+      "if_right": "a woman with SLE and class III or IV lupus nephritis"
+     }
+    ],
+    "objective": "Choose treatment for membranous nephropathy by KDIGO risk group.",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      37
+     ],
+     "distractors": [
+      37,
+      37,
+      37,
+      41
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -596,18 +1139,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Proliferative GN in more than half of glomeruli with subendothelial deposits is class IV lupus nephritis. The guideline recommends that active class III or IV lupus nephritis, with or without a membranous component, be treated initially with glucocorticoids plus one of: a mycophenolic acid analog, low-dose intravenous cyclophosphamide, belimumab with either of those, or a mycophenolic acid analog with a calcineurin inhibitor when kidney function is not severely impaired.</p><p>Every option pairs glucocorticoids with a second agent. Treatment guided by extrarenal disease alone is the approach for class I or II with low-level proteinuria, and the remaining choices belong to ANCA vasculitis, minimal change disease and IgA nephropathy.</p>",
-    "table": null,
+    "html": "<p>Lupus nephritis treatment follows the biopsy class. <b>Class III or IV</b> lupus nephritis, the proliferative classes with subendothelial deposits, is treated initially with <b>glucocorticoids plus one other agent</b>: a <b>mycophenolic acid analog</b>, <b>low-dose intravenous cyclophosphamide</b>, belimumab with either of those, or MPAA plus a calcineurin inhibitor when eGFR is not severely impaired. By contrast, class I or II with low-level proteinuria gets immunosuppression guided by extrarenal lupus, and class V with low-level proteinuria gets RAS blockade and hydroxychloroquine. This woman has active nephritis with red cell casts, a proliferative lesion in 65% of glomeruli with subendothelial deposits and full house staining, and a low C3, which is class IV. Early response predicts long-term kidney outcome, and about 20% of lupus nephritis patients reach end-stage disease, so dual therapy starts at once.</p>",
+    "table": "<table><tr><th>Lupus nephritis class</th><th>Initial treatment</th></tr><tr><td>I or II, low-level proteinuria</td><td>Immunosuppression guided by extrarenal lupus</td></tr><tr><td>III or IV (with or without membranous component)</td><td>Glucocorticoids plus one of: MPAA, low-dose IV cyclophosphamide, belimumab with MPAA or cyclophosphamide, or MPAA plus a CNI</td></tr><tr><td>V, low-level proteinuria</td><td>RAS blockade and blood pressure control, immunosuppression guided by extrarenal lupus, hydroxychloroquine</td></tr><tr><td>V, nephrotic range</td><td>RAS blockade plus glucocorticoid and one other agent, plus hydroxychloroquine</td></tr></table>",
     "why": [
-     "Supportive therapy with extrarenal-guided immunosuppression is for class I or II, or class V with low-level proteinuria.",
+     "Immunosuppression guided by extrarenal lupus is the plan for class I or II with low-level proteinuria, not active proliferative disease.",
      "",
-     "Rituximab with avacopan is ANCA vasculitis induction.",
-     "Glucocorticoids alone followed by rituximab describes minimal change disease.",
-     "Budesonide and sparsentan are IgA nephropathy therapies."
+     "Rituximab plus avacopan with plasma exchange is an ANCA vasculitis regimen, and her biopsy is immune complex rich, not pauci-immune.",
+     "Glucocorticoids alone with rituximab added later is closer to MCD management; class IV needs a second agent from the start.",
+     "Budesonide and sparsentan are IgA nephropathy agents, not lupus nephritis therapy."
     ],
-    "takeaway": "Active class III or IV lupus nephritis is treated with glucocorticoids plus a second agent (mycophenolate, low-dose IV cyclophosphamide, belimumab combinations, or mycophenolate plus a calcineurin inhibitor).",
+    "takeaway": "Active class III or IV lupus nephritis is treated with glucocorticoids plus a second agent, most often a mycophenolic acid analog or low-dose IV cyclophosphamide.",
     "topic": "Lupus nephritis class III or IV: induction",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Immunosuppression guided by extrarenal lupus is the plan for class I or II with low-level proteinuria, not active proliferative disease.",
+      "if_right": "class II lupus nephritis with low-level proteinuria and quiet extrarenal disease"
+     },
+     {
+      "choice": 2,
+      "why": "Rituximab plus avacopan with plasma exchange is an ANCA vasculitis regimen, and her biopsy is immune complex rich, not pauci-immune.",
+      "if_right": "pauci-immune crescentic GN with positive ANCA and creatinine over 4 mg/dL"
+     },
+     {
+      "choice": 3,
+      "why": "Glucocorticoids alone with rituximab added later is closer to MCD management; class IV needs a second agent from the start.",
+      "if_right": "adult minimal change disease starting first-line therapy"
+     },
+     {
+      "choice": 4,
+      "why": "Budesonide and sparsentan are IgA nephropathy agents, not lupus nephritis therapy.",
+      "if_right": "IgA nephropathy with persistent proteinuria on maximal ARB"
+     }
+    ],
+    "objective": "Treat lupus nephritis according to histologic class.",
+    "slides": {
+     "stem": [
+      41
+     ],
+     "answer": [
+      41,
+      42
+     ],
+     "distractors": [
+      40,
+      50,
+      29,
+      56
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -650,20 +1233,65 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Thickened capillary walls with subepithelial deposits and no proliferation is pure class V (membranous) lupus nephritis. The guideline splits class V by proteinuria. With low-level proteinuria, as here (1.1 g/day, normal albumin), the plan is renin-angiotensin system blockade with blood pressure control, immunosuppression guided by extrarenal lupus (which is quiet), and hydroxychloroquine, while monitoring proteinuria and preventing complications.</p><p>Nephrotic-range class V adds combined immunosuppression, a glucocorticoid with one other agent. If her proteinuria worsens or complications such as thrombosis, dyslipidemia or edema develop, immunosuppression is considered.</p>",
-    "table": null,
+    "html": "<p>Pure <b>class V lupus nephritis</b> is the membranous pattern of lupus: thickened capillary walls with <b>subepithelial deposits</b> and no proliferation. Its management splits on the amount of proteinuria. With <b>low-level proteinuria</b>, the plan is <b>RAS blockade and blood pressure control</b>, immunosuppression guided by extrarenal lupus, and <b>hydroxychloroquine</b>, while monitoring for thrombosis, dyslipidemia and edema. With <b>nephrotic-range proteinuria</b>, a glucocorticoid plus one other agent is added. This woman has 1.1 g of proteinuria with a normal albumin and creatinine, no hematuria and quiet extrarenal disease, so she is on the low-level branch. If her proteinuria worsens or complications appear, she crosses to the immunosuppressive branch.</p>",
+    "table": "<table><tr><th>Lupus nephritis class</th><th>Initial treatment</th></tr><tr><td>I or II, low-level proteinuria</td><td>Immunosuppression guided by extrarenal lupus</td></tr><tr><td>III or IV (with or without membranous component)</td><td>Glucocorticoids plus one of: MPAA, low-dose IV cyclophosphamide, belimumab with MPAA or cyclophosphamide, or MPAA plus a CNI</td></tr><tr><td>V, low-level proteinuria</td><td>RAS blockade and blood pressure control, immunosuppression guided by extrarenal lupus, hydroxychloroquine</td></tr><tr><td>V, nephrotic range</td><td>RAS blockade plus glucocorticoid and one other agent, plus hydroxychloroquine</td></tr></table>",
     "why": [
-     "Glucocorticoids with mycophenolate or cyclophosphamide is induction for class III or IV.",
-     "Combined immunosuppression is for nephrotic-range class V, and this combination is not the listed regimen.",
-     "Cyclophosphamide with plasma exchange is not a class V regimen.",
+     "Glucocorticoids plus mycophenolate or cyclophosphamide is class III or IV therapy, and her biopsy shows no proliferation.",
+     "A glucocorticoid plus another agent is reserved for class V with nephrotic-range proteinuria; she has 1.1 g and a normal albumin.",
+     "Cyclophosphamide with plasma exchange is aimed at severe ANCA or anti-GBM disease, not low-level membranous lupus.",
      "",
-     "Class V is managed by the lupus algorithm, not as idiopathic membranous nephropathy."
+     "Rituximab alone is high-risk idiopathic membranous therapy; lupus class V follows its own algorithm, and low-level disease needs no immunosuppression."
     ],
-    "takeaway": "Class V lupus nephritis with low-level proteinuria is managed with RAS blockade, blood pressure control and hydroxychloroquine; nephrotic-range disease adds a glucocorticoid plus another agent.",
+    "takeaway": "Class V lupus nephritis with low-level proteinuria gets RAS blockade, blood pressure control and hydroxychloroquine; nephrotic-range disease adds a glucocorticoid plus another agent.",
     "topic": "Lupus nephritis class V",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glucocorticoids plus mycophenolate or cyclophosphamide is class III or IV therapy, and her biopsy shows no proliferation.",
+      "if_right": "proliferative lupus nephritis with subendothelial deposits and red cell casts"
+     },
+     {
+      "choice": 1,
+      "why": "A glucocorticoid plus another agent is reserved for class V with nephrotic-range proteinuria; she has 1.1 g and a normal albumin.",
+      "if_right": "class V lupus nephritis with 6 g/day proteinuria and edema"
+     },
+     {
+      "choice": 2,
+      "why": "Cyclophosphamide with plasma exchange is aimed at severe ANCA or anti-GBM disease, not low-level membranous lupus.",
+      "if_right": "ANCA vasculitis requiring dialysis with alveolar hemorrhage"
+     },
+     {
+      "choice": 4,
+      "why": "Rituximab alone is high-risk idiopathic membranous therapy; lupus class V follows its own algorithm, and low-level disease needs no immunosuppression.",
+      "if_right": "idiopathic anti-PLA2R membranous nephropathy at high risk"
+     }
+    ],
+    "objective": "Treat lupus nephritis according to histologic class.",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      43
+     ],
+     "distractors": [
+      41,
+      43,
+      53,
+      37
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec15/q15_fig.jpg",
+     "slide": 43,
+     "caption": "Pure class V lupus nephritis: low-level versus nephrotic-range proteinuria branches (KDIGO 2024)."
+    }
+   ],
    "labs": [
     [
      [
@@ -704,18 +1332,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>ANCA vasculitis induction is rituximab or cyclophosphamide (or both), each with a glucocorticoid taper or avacopan, with plasma exchange considered in selected patients. The guideline lists when each is preferred. Rituximab is preferred for children and adolescents, patients concerned about fertility, frail older adults, when glucocorticoid sparing matters most, relapsing disease and PR3-ANCA disease.</p><p>Cyclophosphamide is preferred when rituximab is hard to access or when the GN is severe, defined as a serum creatinine above 4 mg/dL. His creatinine of 5.6 mg/dL, MPO (not PR3) serology, first presentation, no frailty and no fertility concern all point to cyclophosphamide.</p>",
-    "table": null,
+    "html": "<p>Induction for <b>ANCA-associated vasculitis</b> is rituximab or cyclophosphamide, each combined with a glucocorticoid taper or <b>avacopan</b>, with plasma exchange considered in selected patients. KDIGO lists who should get which. <b>Rituximab is preferred</b> in children, premenopausal women and men concerned about fertility, frail older adults, when glucocorticoid sparing matters, in relapsing disease and in PR3-ANCA disease. <b>Cyclophosphamide is preferred</b> when rituximab is difficult to access or the GN is <b>severe, with creatinine over 4 mg/dL</b>. This man has new MPO-ANCA microscopic polyangiitis with a creatinine of 5.6, he is not frail, fertility is not a concern and the disease is not relapsing. The severe GN criterion decides it, even though rituximab is available.</p>",
+    "table": "<table><tr><th>Rituximab preferred</th><th>Cyclophosphamide preferred</th></tr><tr><td>Children and adolescents; premenopausal women and men concerned about fertility; frail older adults; glucocorticoid sparing important; relapsing disease; PR3-ANCA disease</td><td>Rituximab difficult to access; severe GN with creatinine over 4 mg/dL</td></tr></table>",
     "why": [
      "",
-     "Rituximab is preferred for relapsing, PR3, fertility-concerned, frail or young patients, none of which applies.",
-     "Tacrolimus is not an ANCA vasculitis induction agent.",
-     "Mycophenolate is used for lupus nephritis and IgA nephropathy, not ANCA induction here.",
-     "Belimumab is an add-on in lupus nephritis."
+     "Rituximab is the alternative induction agent, but none of its preference criteria apply and his creatinine is over 4 mg/dL.",
+     "Tacrolimus is used in MCD, membranous nephropathy and lupus, not as ANCA vasculitis induction.",
+     "Mycophenolate is a lupus nephritis and IgA nephropathy agent, not a guideline induction choice for severe ANCA GN.",
+     "Belimumab is paired with MPAA or cyclophosphamide in lupus nephritis, not used for ANCA vasculitis."
     ],
-    "takeaway": "In ANCA vasculitis induction, cyclophosphamide is preferred for severe GN (creatinine above 4 mg/dL) or when rituximab is unavailable; rituximab is preferred for young, fertility-concerned, frail, relapsing or PR3 disease.",
+    "takeaway": "In ANCA vasculitis induction, cyclophosphamide is preferred for severe GN (creatinine over 4 mg/dL) or no rituximab access; rituximab otherwise wins for young, fertility-concerned, frail, relapsing or PR3 patients.",
     "topic": "ANCA vasculitis: rituximab versus cyclophosphamide",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Rituximab is the alternative induction agent, but none of its preference criteria apply and his creatinine is over 4 mg/dL.",
+      "if_right": "a young woman with relapsing PR3-ANCA disease who wants children"
+     },
+     {
+      "choice": 2,
+      "why": "Tacrolimus is used in MCD, membranous nephropathy and lupus, not as ANCA vasculitis induction.",
+      "if_right": "steroid-resistant minimal change disease"
+     },
+     {
+      "choice": 3,
+      "why": "Mycophenolate is a lupus nephritis and IgA nephropathy agent, not a guideline induction choice for severe ANCA GN.",
+      "if_right": "class III or IV lupus nephritis starting initial therapy"
+     },
+     {
+      "choice": 4,
+      "why": "Belimumab is paired with MPAA or cyclophosphamide in lupus nephritis, not used for ANCA vasculitis.",
+      "if_right": "active class IV lupus nephritis treated with a combination regimen"
+     }
+    ],
+    "objective": "Choose induction therapy for ANCA-associated vasculitis.",
+    "slides": {
+     "stem": [
+      48
+     ],
+     "answer": [
+      49
+     ],
+     "distractors": [
+      49,
+      5,
+      5,
+      41
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -758,20 +1425,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Membranous nephropathy treatment follows its risk tier. His normal eGFR is the red herring: a normal eGFR appears in the low, moderate and high risk definitions alike, so it does not settle the tier. What matters is the response to conservative therapy. His proteinuria fell only from 7.0 to 5.6 g (20%), so it remains above 3.5 g/day with no decrease of more than 50% after 6 months of an ARB, which excludes low risk.</p><p>He also has markers that move him from moderate to high risk: serum albumin under 2.5 g/dL (25 g/L) and an anti-PLA2R level above 50 RU/mL. High risk is treated with rituximab (or cyclophosphamide plus glucocorticoids, or a calcineurin inhibitor plus rituximab). He is not very high risk, because his nephrotic syndrome is not life-threatening and his kidney function is not deteriorating.</p>",
-    "table": "<table><tr><th>Tier</th><th>Key features</th><th>Treatment</th></tr><tr><td>Low</td><td>Normal eGFR, proteinuria under 3.5 g/day or falling over 50% on ACEi or ARB</td><td>Wait and see</td></tr><tr><td>Moderate</td><td>Normal eGFR, proteinuria over 3.5 g/day not falling by half, no high-risk markers</td><td>Wait and see, rituximab, or calcineurin inhibitor with or without steroids</td></tr><tr><td>High</td><td>eGFR under 60 or proteinuria over 8 g for 6 months, or the moderate picture plus a marker (albumin under 2.5 g/dL, anti-PLA2R over 50)</td><td>Rituximab, cyclophosphamide plus steroids, or calcineurin inhibitor plus rituximab</td></tr><tr><td>Very high</td><td>Life-threatening nephrotic syndrome or unexplained rapid decline</td><td>Cyclophosphamide plus steroids</td></tr></table>",
+    "html": "<p>Membranous nephropathy risk is not decided by eGFR alone. A normal eGFR with proteinuria <b>over 3.5 g/day and no fall of more than 50% after 6 months</b> of ACE inhibitor or ARB is moderate risk, and that becomes <b>high risk</b> when at least one marker is added: <b>serum albumin under 2.5 g/dL</b>, <b>anti-PLA2R over 50 RU/mL</b>, or high urinary alpha-1 microglobulin, IgG or beta-2 microglobulin. High-risk disease is treated with <b>rituximab</b>, cyclophosphamide plus glucocorticoids, or a calcineurin inhibitor plus rituximab, and rituximab is the headline choice. Very high risk, reserved for life-threatening nephrotic syndrome or unexplained rapid decline, gets cyclophosphamide plus glucocorticoids. This man fell only from 7.0 to 5.6 g (20%) after 6 months of maximal losartan, and he has both an albumin of 2.2 and an anti-PLA2R of 165, so he is high risk despite a normal eGFR. Waiting because the eGFR looks fine would leave a patient with active autoantibody untreated.</p>",
+    "table": "<table><tr><th>Risk group</th><th>Criteria (normal eGFR unless stated)</th><th>Treatment</th></tr><tr><td>Low</td><td>Proteinuria under 3.5 g/d with albumin over 3.0 g/dL, or a fall over 50% after 6 months of ACEi/ARB</td><td>Wait and see</td></tr><tr><td>Moderate</td><td>Proteinuria over 3.5 g/d, no fall over 50% after 6 months, no high-risk feature</td><td>Wait and see, rituximab, or CNI with or without glucocorticoids</td></tr><tr><td>High</td><td>eGFR under 60 and/or proteinuria over 8 g/d for over 6 months, or moderate criteria plus albumin under 2.5 g/dL or PLA2R Ab over 50 RU/mL</td><td>Rituximab, cyclophosphamide plus glucocorticoids, or CNI plus rituximab</td></tr><tr><td>Very high</td><td>Life-threatening nephrotic syndrome or unexplained rapid loss of function</td><td>Cyclophosphamide plus glucocorticoids</td></tr></table>",
     "why": [
-     "A normal eGFR does not make him low risk; his proteinuria has not fallen by half and his markers are high-risk.",
-     "Glucocorticoids alone are first-line for minimal change disease, not for membranous nephropathy.",
+     "Wait and see is for low or moderate risk; his albumin under 2.5 g/dL and anti-PLA2R over 50 make him high risk even with normal eGFR.",
+     "Glucocorticoids alone are first-line for minimal change disease, not a KDIGO option for membranous nephropathy.",
      "",
-     "Cyclophosphamide with steroids is the only option for very high risk, which requires life-threatening disease or rapid loss of function.",
-     "This regimen belongs to lupus nephritis; his disease is idiopathic and anti-PLA2R positive."
+     "Cyclophosphamide plus glucocorticoids is the very high risk regimen; he has no life-threatening nephrotic syndrome or rapid decline.",
+     "Mycophenolate plus hydroxychloroquine reflects lupus care, and his idiopathic, anti-PLA2R positive disease is not lupus."
     ],
-    "takeaway": "In membranous nephropathy, failure to halve proteinuria after 6 months of ACE inhibitor or ARB plus albumin under 2.5 g/dL or anti-PLA2R over 50 RU/mL is high risk, treated with rituximab, even when eGFR is normal.",
+    "takeaway": "In membranous nephropathy, failure to halve proteinuria after 6 months of ACEi or ARB plus albumin under 2.5 g/dL or anti-PLA2R over 50 RU/mL is high risk, treated with rituximab even when eGFR is normal.",
     "topic": "Membranous nephropathy: risk stratification",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Wait and see is for low or moderate risk; his albumin under 2.5 g/dL and anti-PLA2R over 50 make him high risk even with normal eGFR.",
+      "if_right": "proteinuria falling from 7.0 to 3.0 g/day on losartan with normal eGFR"
+     },
+     {
+      "choice": 1,
+      "why": "Glucocorticoids alone are first-line for minimal change disease, not a KDIGO option for membranous nephropathy.",
+      "if_right": "an adult with minimal change disease and no steroid contraindication"
+     },
+     {
+      "choice": 3,
+      "why": "Cyclophosphamide plus glucocorticoids is the very high risk regimen; he has no life-threatening nephrotic syndrome or rapid decline.",
+      "if_right": "anasarca and a creatinine tripling over weeks with no other cause"
+     },
+     {
+      "choice": 4,
+      "why": "Mycophenolate plus hydroxychloroquine reflects lupus care, and his idiopathic, anti-PLA2R positive disease is not lupus.",
+      "if_right": "a woman with SLE and lupus nephritis"
+     }
+    ],
+    "objective": "Choose treatment for membranous nephropathy by KDIGO risk group.",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      36,
+      37
+     ],
+     "distractors": [
+      37,
+      29,
+      37,
+      41
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec15/q17_fig.jpg",
+     "slide": 37,
+     "caption": "Membranous nephropathy treatment by risk group (KDIGO 2021): wait and see, then rituximab-based, then cyclophosphamide plus glucocorticoids."
+    }
+   ],
    "labs": [
     [
      [
@@ -822,18 +1535,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides list when rituximab is preferred over cyclophosphamide for ANCA vasculitis: children and adolescents, premenopausal women and men concerned about fertility, frail older adults, when glucocorticoid sparing matters most, relapsing disease, and PR3-ANCA disease. She meets three of these at once: she is a premenopausal woman planning children, her disease is a relapse, and it is PR3-ANCA.</p><p>The crescents and rising creatinine are the red herring. Cyclophosphamide is preferred for severe GN, defined by a serum creatinine above 4 mg/dL, or when rituximab is hard to access; her creatinine is 3.2 mg/dL and rituximab is available. Cyclophosphamide would also threaten her fertility, since it damages oogenesis in a time- and dose-dependent way. Rituximab is given with a glucocorticoid taper or avacopan, and plasma exchange is only an add-on to consider.</p>",
-    "table": null,
+    "html": "<p>ANCA vasculitis induction is rituximab or cyclophosphamide, each with a glucocorticoid taper or avacopan, and KDIGO names who gets which. <b>Rituximab is preferred</b> for children and adolescents, <b>premenopausal women and men concerned about fertility</b>, frail older adults, when glucocorticoid sparing matters, in <b>relapsing disease</b> and in <b>PR3-ANCA disease</b>. <b>Cyclophosphamide is preferred</b> only when rituximab is hard to access or the GN is severe with <b>creatinine over 4 mg/dL</b>. Crescents alone do not move a patient to cyclophosphamide; the creatinine threshold does. This woman has three rituximab criteria at once (relapse, PR3-ANCA and plans for children), rituximab is available, and her creatinine of 3.2 is below the severe threshold. Choosing cyclophosphamide here would add a time and dose dependent risk of sterility that her plans make especially costly.</p>",
+    "table": "<table><tr><th>Rituximab preferred</th><th>Cyclophosphamide preferred</th></tr><tr><td>Children and adolescents; premenopausal women and men concerned about fertility; frail older adults; glucocorticoid sparing important; relapsing disease; PR3-ANCA disease</td><td>Rituximab difficult to access; severe GN with creatinine over 4 mg/dL</td></tr></table>",
     "why": [
-     "Crescents alone do not define severe GN here; the threshold is creatinine above 4 mg/dL, and cyclophosphamide threatens fertility.",
-     "Mycophenolate is not a listed ANCA induction agent and is itself contraindicated in pregnancy.",
-     "Tacrolimus is not an ANCA vasculitis induction agent.",
-     "Plasma exchange is only considered as an add-on and does not stop new antibody production.",
+     "Crescents do not define severe GN for this choice; creatinine over 4 mg/dL does, and her 3.2 plus fertility plans favor rituximab.",
+     "Mycophenolate is not a guideline ANCA induction agent, and it is itself contraindicated in pregnancy.",
+     "Tacrolimus is used for MCD, membranous and lupus disease, not ANCA vasculitis induction.",
+     "Plasma exchange is only considered as an add-on in dialysis-dependent or hemorrhagic ANCA disease, never as the sole induction.",
      ""
     ],
-    "takeaway": "Rituximab is preferred for ANCA vasculitis induction in fertility-concerned, relapsing or PR3-ANCA patients; cyclophosphamide is reserved for creatinine above 4 mg/dL or no rituximab access.",
+    "takeaway": "Rituximab is preferred for ANCA vasculitis induction in fertility-concerned, relapsing or PR3-ANCA patients; cyclophosphamide is reserved for creatinine over 4 mg/dL or no rituximab access.",
     "topic": "ANCA vasculitis: choosing induction",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Crescents do not define severe GN for this choice; creatinine over 4 mg/dL does, and her 3.2 plus fertility plans favor rituximab.",
+      "if_right": "new MPO-ANCA disease with creatinine 5.6 mg/dL and no fertility concerns"
+     },
+     {
+      "choice": 1,
+      "why": "Mycophenolate is not a guideline ANCA induction agent, and it is itself contraindicated in pregnancy.",
+      "if_right": "class III or IV lupus nephritis starting initial therapy"
+     },
+     {
+      "choice": 2,
+      "why": "Tacrolimus is used for MCD, membranous and lupus disease, not ANCA vasculitis induction.",
+      "if_right": "steroid-resistant minimal change disease"
+     },
+     {
+      "choice": 3,
+      "why": "Plasma exchange is only considered as an add-on in dialysis-dependent or hemorrhagic ANCA disease, never as the sole induction.",
+      "if_right": "dialysis-dependent ANCA vasculitis with diffuse alveolar hemorrhage, added to induction"
+     }
+    ],
+    "objective": "Choose induction therapy for ANCA-associated vasculitis.",
+    "slides": {
+     "stem": [
+      48
+     ],
+     "answer": [
+      49,
+      50
+     ],
+     "distractors": [
+      49,
+      5,
+      5,
+      53
+     ]
+    },
+    "deck": "15 Glomerulonephritis III",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

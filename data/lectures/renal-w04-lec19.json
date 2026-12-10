@@ -9,29 +9,69 @@
    "id": "renal-w04-lec19-q01",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 19 slides",
-   "stem": "A 58-year-old man on maintenance hemodialysis arrives for his session 5 kg above his target weight, with leg edema and crackles at both lung bases. His potassium is 4.6 mEq/L (range 3.5 to 5.0) and his blood urea nitrogen is 48 mg/dL (range 7 to 20), similar to his usual pre-dialysis values. The nurse sets the machine to remove 4 L of fluid by raising the pressure on the blood side of the dialyzer membrane relative to the dialysate side.\n\nWhich process is being used to remove his excess water?",
+   "stem": "A 58-year-old man on maintenance hemodialysis arrives for his session 5 kg above his target weight, with leg edema and crackles at both lung bases. His potassium is 4.6 mEq/L (range 3.5 to 5.0) and his blood urea nitrogen is 48 mg/dL (range 7 to 20), both similar to his usual pre-dialysis values. The nurse programs the machine to remove 4 L of water during the session without changing his dialysate or his blood and dialysate flow rates.\n\nWhich force does the machine adjust to remove this water?",
    "choices": [
-    "Diffusion of water down its concentration gradient into the dialysate",
-    "Movement of water toward a higher oncotic pressure in the dialysate",
-    "Ultrafiltration of water from higher to lower hydrostatic pressure",
-    "An osmotic gradient created by glucose added to the dialysate",
-    "Convective drag of water by urea crossing the membrane"
+    "The concentration gradient between blood and dialysate",
+    "The oncotic pressure of protein added to the dialysate",
+    "The osmotic pull of glucose added to the dialysate",
+    "The hydrostatic pressure difference across the membrane",
+    "The drag exerted on water by urea crossing the membrane"
    ],
-   "answer": 2,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Dialysis uses separate principles for solutes and for water. Diffusion moves solutes such as urea and potassium across the semipermeable membrane from high to low concentration. Water removal is ultrafiltration: water moves across the membrane from a place of high pressure (the blood) to a place of lower pressure (the dialysate). Raising the pressure difference across the membrane, as the nurse did, increases how much water is removed, which is how overload is corrected.</p><p>As water crosses, it drags smaller solutes with it. That is convection, or solvent drag: the solutes follow the water, not the other way around. An osmotic glucose gradient is how peritoneal dialysis removes fluid, not how a hemodialysis machine does.</p>",
-    "table": null,
+    "html": "<p>Dialysis moves solutes and water by different forces across a semipermeable membrane. <b>Diffusion</b> moves solutes such as urea and potassium from high to low concentration into the dialysate, and it is set by the concentration gradient. <b>Ultrafiltration</b> moves water from a place of high pressure (the blood) to a place of lower pressure (the dialysate), so the machine removes a chosen volume by setting the <b>hydrostatic pressure difference across the membrane</b>. As water crosses, smaller solutes are carried along with it; this is <b>convection, or solvent drag</b>, and the solute follows the water, never the reverse.</p><p>In this patient the potassium and urea are at his usual values, so the problem is <b>volume, not solutes</b>, and nothing about the dialysate or flows was changed. Removing 4 L therefore depends on the pressure gradient alone. An osmotic glucose gradient is how peritoneal dialysis pulls water, not how a hemodialysis machine does.</p>",
+    "table": "<table><tr><th>Process</th><th>What moves</th><th>Driving force</th></tr><tr><td>Diffusion</td><td>Solutes (urea, potassium)</td><td>Concentration gradient, blood to dialysate</td></tr><tr><td>Ultrafiltration</td><td>Water</td><td>Hydrostatic pressure, blood (high) to dialysate (low)</td></tr><tr><td>Convection (solvent drag)</td><td>Small solutes</td><td>Carried along by water during ultrafiltration</td></tr><tr><td>Peritoneal fluid removal</td><td>Water</td><td>Osmotic pull of dialysate glucose</td></tr></table>",
     "why": [
-     "Diffusion moves solutes down their concentration gradients; water removal in hemodialysis is driven by pressure.",
-     "Dialysate does not contain protein to create an oncotic pull; the pressure difference drives water out.",
+     "A concentration gradient drives diffusion of solutes, and his solute levels needed no change.",
+     "Dialysate carries no protein, so there is no oncotic pull toward it.",
+     "A glucose osmotic gradient removes water in peritoneal dialysis, not on a hemodialysis machine.",
      "",
-     "Glucose as an osmotic agent is the fluid-removal mechanism of peritoneal dialysis, not of the hemodialysis machine.",
-     "In convection, solutes are dragged along by moving water; solutes do not pull the water."
+     "In convection solutes are dragged by moving water; solutes do not pull water across."
     ],
-    "takeaway": "In hemodialysis, solutes are cleared mainly by diffusion, while water is removed by ultrafiltration down a hydrostatic pressure gradient, dragging small solutes by convection.",
+    "takeaway": "Hemodialysis removes water by ultrafiltration down a hydrostatic pressure gradient, clears solutes by diffusion down a concentration gradient, and loses small solutes by convection as water crosses.",
     "topic": "Ultrafiltration",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A concentration gradient drives diffusion of solutes, and his solute levels needed no change.",
+      "if_right": "a patient whose high potassium or urea needed lowering against fresh dialysate"
+     },
+     {
+      "choice": 1,
+      "why": "Dialysate carries no protein, so there is no oncotic pull toward it.",
+      "if_right": "a capillary where plasma protein holds water in the vessel by Starling forces"
+     },
+     {
+      "choice": 2,
+      "why": "A glucose osmotic gradient removes water in peritoneal dialysis, not on a hemodialysis machine.",
+      "if_right": "a peritoneal dialysis patient given a higher-glucose bag to remove more fluid"
+     },
+     {
+      "choice": 4,
+      "why": "In convection solutes are dragged by moving water; solutes do not pull water across.",
+      "if_right": "asking how small solutes are lost along with the water during ultrafiltration"
+     }
+    ],
+    "objective": "To review the principal mechanisms by which solutes are cleared from the body using dialysis",
+    "slides": {
+     "stem": [
+      6,
+      37
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      8,
+      43,
+      6
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -39,29 +79,69 @@
    "id": "renal-w04-lec19-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 19 slides",
-   "stem": "A 66-year-old woman on in-center hemodialysis three times a week has had rising pre-dialysis blood urea nitrogen values over 2 months (now 92 mg/dL; range 7 to 20), with nausea and poor appetite. Her access works well and she completes every session. Her current prescription uses a small dialyzer, 3-hour sessions, and modest blood and dialysate flow rates.\n\nWhich change to her prescription would most increase the amount of urea removed per session?",
+   "stem": "A 66-year-old woman on in-center hemodialysis three times a week has had rising pre-dialysis blood urea nitrogen values over 2 months (now 92 mg/dL; range 7 to 20), with nausea and poor appetite. Her access works well and she completes every session, and her weight gain between sessions is small. Her current prescription uses a small dialyzer, 3-hour sessions, and modest blood and dialysate flow rates.\n\nWhich change to her prescription would most increase the amount of urea removed per session?",
    "choices": [
-    "Shortening each session to reduce clotting in the circuit",
-    "Switching to a dialyzer with a smaller membrane surface area",
-    "Lowering the dialysate flow rate to lengthen its contact time",
-    "Adding urea to the dialysate to keep the membrane hydrated",
-    "Increasing the blood flow rate through the dialyzer"
+    "Raising the fluid removal target for each session",
+    "Increasing the blood flow rate through the dialyzer",
+    "Lowering the dialysate flow rate to lengthen contact time",
+    "Switching to a dialyzer with a thicker membrane",
+    "Adding glucose to the dialysate as an osmotic agent"
    ],
-   "answer": 4,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Urea leaves the blood mainly by diffusion, so anything that increases contact between blood and fresh dialysate, or keeps the concentration gradient steep, increases clearance. The factors that set dialysis efficiency are membrane surface area, duration of dialysis, dialysate flow rate, blood flow rate, and the concentration gradient.</p><p>Increasing blood flow delivers more urea-rich blood to the membrane each minute, and increasing dialysate flow keeps the dialysate side near zero urea so the gradient stays large. Shortening sessions, shrinking the surface area, slowing dialysate flow, or adding urea to the dialysate would each reduce clearance.</p>",
-    "table": null,
+    "html": "<p>Urea leaves the blood mainly by <b>diffusion</b>, so anything that keeps the concentration gradient steep or gives solute more chances to cross raises clearance. The determinants of dialysis efficiency are <b>membrane surface area, duration, dialysate flow rate, blood flow rate and the concentration gradient</b>. Faster blood flow delivers more urea-rich blood to the membrane each minute, and faster dialysate flow carries urea away so the gradient never flattens. The membrane itself resists solute movement in proportion to its thickness, and its pore size sets which solutes pass.</p><p>Her rising urea with good access and full attendance points to an <b>under-sized prescription</b>: small dialyzer, short sessions and modest flows. Of the options, only <b>raising blood flow</b> moves one of those efficiency factors in the right direction. Underdialysis matters because the uremic symptoms she already has (nausea, poor appetite, worsening nutrition) are themselves reasons dialysis is needed.</p>",
+    "table": "<table><tr><th>Factor</th><th>Change that raises urea clearance</th></tr><tr><td>Membrane surface area</td><td>Larger dialyzer</td></tr><tr><td>Duration</td><td>Longer sessions</td></tr><tr><td>Blood flow rate</td><td>Higher</td></tr><tr><td>Dialysate flow rate</td><td>Higher (keeps the gradient steep)</td></tr><tr><td>Concentration gradient</td><td>Steeper</td></tr><tr><td>Membrane thickness</td><td>Thinner (less resistance)</td></tr></table>",
     "why": [
-     "Shorter sessions reduce the duration of dialysis, one of the main determinants of how much urea is removed.",
-     "A smaller surface area reduces the membrane available for diffusion.",
-     "Slower dialysate flow lets urea build up on the dialysate side and flattens the gradient.",
-     "Urea in the dialysate would shrink the concentration gradient that drives urea out of the blood.",
-     ""
+     "More fluid removal adds a little convective loss but is not a main lever for urea clearance, and she has little fluid to remove.",
+     "",
+     "Slower dialysate flow lets urea build up in the dialysate, flattening the gradient and lowering clearance.",
+     "A thicker membrane adds resistance to solute movement and would lower clearance.",
+     "Dialysate glucose is the osmotic agent for fluid removal in peritoneal dialysis and does not clear urea."
     ],
-    "takeaway": "Dialysis efficiency rises with membrane surface area, session duration, blood flow, dialysate flow, and a steep concentration gradient.",
+    "takeaway": "Dialysis clearance rises with membrane surface area, session length, blood flow, dialysate flow and a steep concentration gradient, and falls with a thicker membrane.",
     "topic": "Determinants of dialysis efficiency",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "More fluid removal adds a little convective loss but is not a main lever for urea clearance, and she has little fluid to remove.",
+      "if_right": "a patient arriving well above target weight with edema and crackles"
+     },
+     {
+      "choice": 2,
+      "why": "Slower dialysate flow lets urea build up in the dialysate, flattening the gradient and lowering clearance.",
+      "if_right": "a choice to raise the dialysate flow rate to keep the gradient steep"
+     },
+     {
+      "choice": 3,
+      "why": "A thicker membrane adds resistance to solute movement and would lower clearance.",
+      "if_right": "a dialyzer with a larger surface area or thinner membrane"
+     },
+     {
+      "choice": 4,
+      "why": "Dialysate glucose is the osmotic agent for fluid removal in peritoneal dialysis and does not clear urea.",
+      "if_right": "a peritoneal dialysis patient needing more water removed"
+     }
+    ],
+    "objective": "To review the principal mechanisms by which solutes are cleared from the body using dialysis",
+    "slides": {
+     "stem": [
+      37,
+      33
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      6,
+      12,
+      7,
+      43
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -80,18 +160,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>He needs dialysis for oliguric AKI with marked volume overload (12 kg gained, worsening oxygenation), but he is hemodynamically unstable on a vasopressor. Intermittent hemodialysis removes fluid and solutes quickly over a few hours, which in an unstable patient can drop the blood pressure further.</p><p>Continuous kidney replacement therapy runs slowly over 24 hours. It removes less volume and solute per unit time but achieves better overall volume control in critically ill patients with AKI, which is why it is preferred for hypotension, acute respiratory distress, heart failure and raised intracranial pressure. Its costs are intensive care level care, immobility, and frequent need for anticoagulation.</p>",
-    "table": null,
+    "html": "<p>Dialysis for AKI can be given intermittently or continuously. <b>Continuous kidney replacement therapy (CKRT)</b> is a slow, 24-hour form that removes wastes, toxins and fluid with <b>less removal per unit time</b> than intermittent hemodialysis, which makes it the preferred modality for <b>hemodynamically unstable</b> patients. It also gives better volume control in the critically ill, and its indications include continuous volume control in heart failure or <b>acute respiratory distress syndrome</b>, hypotension and raised intracranial pressure. Its costs are ICU-level care, immobility, frequent anticoagulation and slower toxin clearance.</p><p>This man is on a vasopressor with a pressure of 98/58, has gained 12 kg, and has bilateral infiltrates on 50% oxygen. Rapid fluid removal over 4 hours would likely drop his pressure further, so <b>slow, continuous removal</b> is the safe choice. Delaying is not an option, since he is nearly anuric and overloaded.</p>",
+    "table": "<table><tr><th>Feature</th><th>Intermittent hemodialysis</th><th>Continuous therapy (CKRT)</th><th>Peritoneal dialysis</th></tr><tr><td>Speed of solute and fluid removal</td><td>Fastest</td><td>Slow, over 24 hours</td><td>Slow, variable by patient</td></tr><tr><td>Best for</td><td>Intoxication, severe hyperkalemia</td><td>Hypotension, ARDS, heart failure, high ICP</td><td>Chronic home therapy</td></tr><tr><td>Main drawbacks</td><td>Poorly tolerated if unstable</td><td>ICU care, immobility, anticoagulation</td><td>Needs a working peritoneum</td></tr></table>",
     "why": [
-     "Intermittent sessions remove fluid rapidly over a few hours, which risks worsening his hypotension.",
+     "Removing large volumes over 4 hours in a patient already on a vasopressor risks worsening hypotension.",
      "",
-     "Peritoneal dialysis is a home modality with slow, less predictable fluid removal and is not the choice here.",
-     "Rapid daily fluid removal still concentrates the volume shift into a short window and threatens his blood pressure.",
-     "He already meets indications (oliguria and overload impairing oxygenation), and continuous therapy is designed for unstable patients."
+     "Peritoneal dialysis removes solute and fluid slowly and unpredictably and cannot reliably separate the two in a critically ill patient.",
+     "Daily intermittent sessions still remove large volumes quickly, the problem in an unstable patient.",
+     "He is nearly anuric, overloaded and hypoxemic, so dialysis is already indicated now."
     ],
-    "takeaway": "Continuous kidney replacement therapy is the preferred modality for hemodynamically unstable patients, giving slower but better-tolerated volume and solute control.",
+    "takeaway": "Continuous kidney replacement therapy is preferred for hemodynamically unstable patients because it removes fluid and solute slowly over 24 hours with better volume control.",
     "topic": "Continuous kidney replacement therapy",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Removing large volumes over 4 hours in a patient already on a vasopressor risks worsening hypotension.",
+      "if_right": "a hemodynamically stable patient with AKI needing dialysis"
+     },
+     {
+      "choice": 2,
+      "why": "Peritoneal dialysis removes solute and fluid slowly and unpredictably and cannot reliably separate the two in a critically ill patient.",
+      "if_right": "a stable patient with kidney failure choosing a home modality"
+     },
+     {
+      "choice": 3,
+      "why": "Daily intermittent sessions still remove large volumes quickly, the problem in an unstable patient.",
+      "if_right": "a stable patient whose solute control needs more frequent sessions"
+     },
+     {
+      "choice": 4,
+      "why": "He is nearly anuric, overloaded and hypoxemic, so dialysis is already indicated now.",
+      "if_right": "a patient with recovering urine output and no overload, acidosis or hyperkalemia"
+     }
+    ],
+    "objective": "To define dialysis and the modalities used for treatment of acute kidney injury (AKI)",
+    "slides": {
+     "stem": [
+      20,
+      21
+     ],
+     "answer": [
+      22,
+      23,
+      24
+     ],
+     "distractors": [
+      23,
+      43,
+      23,
+      18
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -110,18 +232,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>An arteriovenous fistula is the preferred hemodialysis access because it carries a lower risk of infectious and thrombotic complications and stays open longer than a graft. It needs time to mature, which is why it is planned while the patient is still in stage 4, before dialysis is required.</p><p>A graft is considered when venous mapping is suboptimal, a fistula has failed, or expected survival is short; none applies to him. Catheters, tunneled or not, are for urgent or temporary needs and carry higher infection risk, and a peripherally inserted central catheter is not a dialysis access at all.</p>",
-    "table": null,
+    "html": "<p>Hemodialysis needs reliable vascular access, and the options differ in durability and complications. The <b>arteriovenous fistula</b> is the preferred access because it has the <b>lowest risk of infection and thrombosis</b> and <b>longer patency than a graft</b>. A graft is reserved for patients with <b>suboptimal venous mapping</b>, a failed fistula or low expected survival. Catheters are bridges: nontunneled ones for days in AKI, tunneled cuffed ones for weeks when chronic dialysis must start urgently.</p><p>This man has stage 4 CKD with a falling eGFR, has chosen in-center hemodialysis, and has <b>good-caliber veins on mapping</b> with no history of central lines. Nothing pushes him toward a graft, and he does not need dialysis today, so a fistula in the nondominant arm can be created now and given time to mature before it is needed.</p>",
+    "table": "<table><tr><th>Access</th><th>When used</th><th>Key features</th></tr><tr><td>Nontunneled catheter</td><td>AKI, days</td><td>Sutured, high infection risk, bleeds if dislodged</td></tr><tr><td>Tunneled cuffed catheter</td><td>Chronic dialysis started urgently</td><td>Usually internal jugular, cuff, weeks</td></tr><tr><td>Arteriovenous fistula</td><td>Preferred chronic access</td><td>Lowest infection and thrombosis, longest patency</td></tr><tr><td>Arteriovenous graft</td><td>Poor veins, failed fistula, low expected survival</td><td>Shorter patency than a fistula</td></tr></table>",
     "why": [
-     "A tunneled catheter is for chronic dialysis that must start urgently, not a planned start with good veins.",
-     "A nontunneled catheter is meant to stay only days and carries high infection and bleeding risk.",
+     "A tunneled catheter is a bridge for urgent chronic dialysis, and he has time to create a fistula.",
+     "A nontunneled catheter stays only days, carries high infection risk, and is meant for acute use.",
      "",
-     "A graft is reserved for poor venous mapping, a failed fistula, or low expected survival.",
-     "A peripherally inserted central catheter is not used for dialysis and damages the veins a fistula needs."
+     "A graft is chosen when veins are poor or a fistula failed, and his veins map well.",
+     "A PICC is not a dialysis access, and it threatens future fistula maturation."
     ],
-    "takeaway": "An arteriovenous fistula is the preferred hemodialysis access (lowest infection and thrombosis risk, longest patency), so it is placed ahead of need.",
+    "takeaway": "An arteriovenous fistula is the preferred hemodialysis access because it has the lowest infection and thrombosis risk and the longest patency; grafts are for poor veins or a failed fistula.",
     "topic": "Arteriovenous fistula",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A tunneled catheter is a bridge for urgent chronic dialysis, and he has time to create a fistula.",
+      "if_right": "a patient who needs chronic dialysis this week with no mature access"
+     },
+     {
+      "choice": 1,
+      "why": "A nontunneled catheter stays only days, carries high infection risk, and is meant for acute use.",
+      "if_right": "an ICU patient with AKI who needs dialysis today"
+     },
+     {
+      "choice": 3,
+      "why": "A graft is chosen when veins are poor or a fistula failed, and his veins map well.",
+      "if_right": "suboptimal venous mapping or a previously failed fistula"
+     },
+     {
+      "choice": 4,
+      "why": "A PICC is not a dialysis access, and it threatens future fistula maturation.",
+      "if_right": "a patient needing weeks of IV antibiotics with no plan for arm access"
+     }
+    ],
+    "objective": "To list the mechanical differences between peritoneal and hemodialysis",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      27,
+      26,
+      36,
+      34
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -140,18 +301,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>He has kidney failure that will not recover, with uremic symptoms that require dialysis now, and he has no mature access. A tunneled dialysis catheter (often called a permacath) is used exactly for patients who need chronic dialysis started urgently. It is usually placed in the internal jugular vein and held by a cuff under the skin, and it can stay in for weeks while a fistula is created and matures.</p><p>A tunneled catheter is still not considered permanent access. A nontunneled (temporary) catheter is held only by sutures and a dressing, is meant to stay days, carries a rising infection risk, and can bleed if dislodged, so it fits acute, short-term needs. A fistula cannot be used the day it is made.</p>",
+    "html": "<p>Dialysis catheters come in two kinds with different jobs. <b>Nontunneled catheters</b> are temporary: secured only with sutures and a dressing, intended for a period of days, with a <b>high infection risk</b> over time and a bleeding risk if dislodged. <b>Tunneled catheters</b> (permacaths) are secured by a <b>cuff</b>, usually placed in the <b>internal jugular vein</b>, stay for weeks, and are typically used for patients who need <b>chronic dialysis started urgently</b>. Neither is permanent; the long-term goal remains a fistula, which takes time to mature.</p><p>This man has small, scarred kidneys (chronic disease), uremic symptoms and an eGFR of 6, so he needs dialysis this week and will need it indefinitely while a fistula and transplant are pursued. That is exactly the bridge role of a <b>tunneled cuffed catheter</b>.</p>",
     "table": null,
     "why": [
-     "A nontunneled catheter is meant for days only, with rising infection risk and bleeding if dislodged.",
-     "A fistula needs weeks to mature before it can be cannulated.",
-     "Planning a graft does not meet a dialysis need this week, and a fistula is preferred when veins allow.",
-     "A peripherally inserted central catheter is not a dialysis access and harms future fistula sites.",
+     "A sutured nontunneled catheter is meant for days and carries a rising infection risk, too short for indefinite dialysis.",
+     "A fistula must mature before it can be used, so it cannot start dialysis this week.",
+     "A graft is also created ahead of need and is chosen for poor veins, not for starting dialysis now.",
+     "A PICC is not a dialysis access, and it endangers future fistula maturation.",
      ""
     ],
-    "takeaway": "A tunneled, cuffed dialysis catheter bridges patients who need chronic dialysis urgently; nontunneled catheters are for short-term acute use only.",
+    "takeaway": "A tunneled, cuffed internal jugular catheter bridges patients who need chronic dialysis urgently, while nontunneled catheters are only for days of acute use.",
     "topic": "Tunneled vs nontunneled dialysis catheters",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A sutured nontunneled catheter is meant for days and carries a rising infection risk, too short for indefinite dialysis.",
+      "if_right": "an ICU patient with AKI expected to recover who needs dialysis for a few days"
+     },
+     {
+      "choice": 1,
+      "why": "A fistula must mature before it can be used, so it cannot start dialysis this week.",
+      "if_right": "a stage 4 patient planning access months ahead of need"
+     },
+     {
+      "choice": 2,
+      "why": "A graft is also created ahead of need and is chosen for poor veins, not for starting dialysis now.",
+      "if_right": "a patient with suboptimal venous mapping or a failed fistula"
+     },
+     {
+      "choice": 3,
+      "why": "A PICC is not a dialysis access, and it endangers future fistula maturation.",
+      "if_right": "a patient needing weeks of IV antibiotics who is not headed for arm access"
+     }
+    ],
+    "objective": "To define dialysis and the modalities used for treatment of acute kidney injury (AKI)",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      26,
+      34,
+      36,
+      34
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -159,29 +359,70 @@
    "id": "renal-w04-lec19-q06",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 19 slides",
-   "stem": "Five patients with kidney failure ask about doing peritoneal dialysis at home. Each has been trained and has a home that allows safe catheter care.\n\nWhich patient has an absolute contraindication to peritoneal dialysis?",
+   "stem": "A 74-year-old man with type 2 diabetes and kidney failure from diabetic nephropathy lives alone and wants to dialyze at home. He has had several abdominal operations for bowel obstruction. Last month an attempt to place a peritoneal dialysis catheter was abandoned because dense adhesions had obliterated the peritoneal cavity, leaving no space for dialysate. His estimated glomerular filtration rate is 8 mL/min/1.73 m2 (range above 90), he has nausea and poor appetite, and he has no fistula or other access.\n\nWhich is the most appropriate plan for his kidney replacement therapy?",
    "choices": [
-    "A 78-year-old woman with type 2 diabetes who lives alone",
-    "A 30-year-old teacher who wants to keep working full time",
-    "A 55-year-old man who has never had any abdominal surgery",
-    "A 61-year-old man with dense peritoneal scarring from many past surgeries",
-    "A 45-year-old woman on in-center hemodialysis who prefers home care"
+    "Peritoneal dialysis by cycler after repeat home training",
+    "Peritoneal dialysis using a higher-glucose dialysate",
+    "Continuous kidney replacement therapy at home",
+    "Peritoneal dialysis once his diabetes is better controlled",
+    "Hemodialysis, started through a tunneled catheter"
    ],
-   "answer": 3,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Peritoneal dialysis uses the patient's own peritoneal membrane as the filter: dialysate is instilled into the abdomen, waste and water pass from the blood into it, and the fluid is drained hours later. It is a home modality, done by machine (a cycler) overnight or by hand, with visits only about twice a month.</p><p>Ideally anyone who wants peritoneal dialysis can do it. The only absolute contraindication is a peritoneum that is nonfunctional or inaccessible, as with dense scarring from many surgeries, because without a working membrane there is no filter. Age, diabetes, living alone, working full time and switching from hemodialysis are not contraindications; a desire to stay working is often a reason to choose it.</p>",
-    "table": null,
+    "html": "<p>Peritoneal dialysis uses the patient's own <b>peritoneal membrane as the filter</b>: dialysate is instilled into the abdomen, waste moves by diffusion and convection, water is pulled by glucose, and the fluid is drained hours later. It is a home modality, and ideally anyone who wants it can do it; the <b>only absolute contraindication is a nonfunctional or inaccessible peritoneum</b>. Age, living alone and diabetes do not exclude a patient. Hemodialysis instead uses an artificial membrane outside the body and needs vascular access.</p><p>This man's peritoneal cavity is <b>obliterated by adhesions</b>, so no form of peritoneal dialysis can work, whatever the bag or training. He has uremic symptoms with an eGFR of 8, so dialysis must start now, and with no mature access the bridge is a <b>tunneled cuffed catheter</b> for chronic hemodialysis while a fistula is planned.</p>",
+    "table": "<table><tr><th>Feature</th><th>Hemodialysis</th><th>Peritoneal dialysis</th></tr><tr><td>Membrane</td><td>Artificial dialyzer outside the body</td><td>Patient's peritoneum</td></tr><tr><td>Water removal</td><td>Ultrafiltration by hydrostatic pressure</td><td>Osmotic pull of dialysate glucose</td></tr><tr><td>Setting</td><td>Mostly in-center, 3 days a week, about 4 hours</td><td>Home, cycler or manual, clinic twice a month</td></tr><tr><td>Access</td><td>Fistula, graft or catheter</td><td>Tenckhoff catheter in the abdomen</td></tr><tr><td>Absolute contraindication</td><td>None listed</td><td>Nonfunctional or inaccessible peritoneum</td></tr></table>",
     "why": [
-     "Age, diabetes and living alone do not prevent home peritoneal dialysis.",
-     "Working full time is compatible with peritoneal dialysis, which can run overnight on a cycler.",
-     "An untouched abdomen is the ideal setting for a functioning peritoneum.",
-     "",
-     "Patients can move from in-center hemodialysis to home peritoneal dialysis if they wish."
+     "Training does not help when there is no usable peritoneal space for the cycler to fill.",
+     "Higher glucose increases osmotic water removal only in a peritoneum that can hold dialysate.",
+     "Continuous therapy is an ICU modality for unstable patients, not a home treatment.",
+     "Diabetes is not a contraindication; the obliterated peritoneum is, and glucose control will not reverse it.",
+     ""
     ],
-    "takeaway": "The only absolute contraindication to peritoneal dialysis is a nonfunctional or inaccessible peritoneum; otherwise anyone who wants it can do it.",
+    "takeaway": "The only absolute contraindication to peritoneal dialysis is a nonfunctional or inaccessible peritoneum; age, diabetes and living alone do not exclude it.",
     "topic": "Peritoneal dialysis candidacy",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Training does not help when there is no usable peritoneal space for the cycler to fill.",
+      "if_right": "a motivated patient with a normal peritoneum who failed home training once"
+     },
+     {
+      "choice": 1,
+      "why": "Higher glucose increases osmotic water removal only in a peritoneum that can hold dialysate.",
+      "if_right": "a peritoneal dialysis patient gaining fluid with a working peritoneum"
+     },
+     {
+      "choice": 2,
+      "why": "Continuous therapy is an ICU modality for unstable patients, not a home treatment.",
+      "if_right": "a hypotensive ICU patient with AKI and overload"
+     },
+     {
+      "choice": 3,
+      "why": "Diabetes is not a contraindication; the obliterated peritoneum is, and glucose control will not reverse it.",
+      "if_right": "a diabetic patient with a normal peritoneum who wants home dialysis"
+     }
+    ],
+    "objective": "To list the mechanical differences between peritoneal and hemodialysis",
+    "slides": {
+     "stem": [
+      47,
+      33
+     ],
+     "answer": [
+      47,
+      27
+     ],
+     "distractors": [
+      48,
+      43,
+      23,
+      47
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -200,18 +441,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>In peritoneal dialysis there is no machine-generated pressure gradient as in hemodialysis. Glucose in the dialysate is the osmotic agent for fluid removal: a higher glucose concentration makes the dialysate more concentrated than plasma, so water moves from the blood across the peritoneal membrane into the dialysate, carrying small solutes with it.</p><p>Solute removal in peritoneal dialysis happens by diffusion and convection with ultrafiltration, down the gradient from blood to dialysate. Two limits are taught: solute and fluid removal cannot be reliably separated, and both vary from patient to patient with how their membrane transports.</p>",
+    "html": "<p>Peritoneal dialysis removes solutes and water by separate processes. Solutes cross the peritoneal membrane by <b>diffusion and convection</b> down a concentration gradient from blood to dialysate, a gradient that cannot be changed. <b>Fluid removal depends on glucose as the osmotic agent</b> in the dialysate: water follows the osmotic pull out of the blood into the abdomen. Because both happen across the same membrane, solute and fluid removal <b>cannot be reliably separated</b>, and both vary from patient to patient.</p><p>This woman's urea and potassium are at baseline while she has gained 3 kg with new edema, so the problem is water. A bag with a <b>higher glucose concentration</b> raises the <b>osmotic gradient</b> during the long dwell and pulls more water from her blood. That is the peritoneal counterpart of turning up ultrafiltration pressure on a hemodialysis machine.</p>",
     "table": null,
     "why": [
      "",
-     "Dialysate glucose does not change capillary hydrostatic pressure; it works osmotically.",
-     "Glucose does not change membrane thickness; the membrane is the patient's own peritoneum.",
-     "Solutes follow water by convection; urea diffusion does not drag water into the abdomen.",
-     "Fluid removal in peritoneal dialysis is driven by the osmotic gradient, not by raising blood pressure."
+     "Peritoneal fluid removal is osmotic, and dialysate glucose does not change capillary hydrostatic pressure.",
+     "Glucose does not change the thickness of the peritoneum.",
+     "Water moves by the osmotic pull of glucose; solutes are dragged by water, not the reverse.",
+     "Glucose works locally across the peritoneum, not by raising systemic blood pressure."
     ],
-    "takeaway": "Peritoneal dialysis removes fluid osmotically, using dialysate glucose; solute and fluid removal cannot be reliably separated and vary between patients.",
+    "takeaway": "Peritoneal dialysis removes water by the osmotic pull of dialysate glucose, so a higher-glucose bag pulls more fluid, while solutes cross by diffusion and convection.",
     "topic": "Fluid removal in peritoneal dialysis",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Peritoneal fluid removal is osmotic, and dialysate glucose does not change capillary hydrostatic pressure.",
+      "if_right": "a hemodialysis machine set to raise pressure on the blood side of the membrane"
+     },
+     {
+      "choice": 2,
+      "why": "Glucose does not change the thickness of the peritoneum.",
+      "if_right": "a dialyzer chosen for a different membrane thickness to change solute resistance"
+     },
+     {
+      "choice": 3,
+      "why": "Water moves by the osmotic pull of glucose; solutes are dragged by water, not the reverse.",
+      "if_right": "asking how small solutes leave along with water by solvent drag"
+     },
+     {
+      "choice": 4,
+      "why": "Glucose works locally across the peritoneum, not by raising systemic blood pressure.",
+      "if_right": "a question about Starling forces in a systemic capillary bed"
+     }
+    ],
+    "objective": "To list the mechanical differences between peritoneal and hemodialysis",
+    "slides": {
+     "stem": [
+      47
+     ],
+     "answer": [
+      43
+     ],
+     "distractors": [
+      6,
+      7,
+      6,
+      8
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -221,27 +501,67 @@
    "source_ref": "Written from the 2026-27 Lecture 19 slides",
    "stem": "A 34-year-old woman with IgA nephropathy and stage 4 chronic kidney disease has an estimated glomerular filtration rate of 18 mL/min/1.73 m2 (range above 90), down from 26 a year ago. She feels well, works full time, has no heart, infectious or psychiatric illness, and is not on dialysis. Her brother has offered to donate a kidney.\n\nWhich of the following is the most appropriate recommendation?",
    "choices": [
-    "Start dialysis first, then refer for transplant once stable",
-    "Wait until her filtration rate falls below 15 before any referral",
-    "Refer now for transplant evaluation, aiming for a pre-emptive living donor kidney",
-    "Refer only for a deceased donor kidney, since relatives cannot donate",
-    "Place her on peritoneal dialysis, since transplant is for older patients"
+    "Refer now, aiming for a pre-emptive living donor transplant",
+    "Wait until her filtration rate falls below 15 before referral",
+    "Start peritoneal dialysis training, then refer once on dialysis",
+    "Refer once uremic symptoms appear, since she feels well now",
+    "List her only for a deceased donor kidney, which has a shorter wait"
    ],
-   "answer": 2,
+   "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Transplantation is the kidney replacement therapy of choice for CKD patients healthy enough for surgery and lifelong immunosuppression. The indication is irreversible chronic kidney disease, and listing is allowed once the estimated filtration rate falls below 20 mL/min/1.73 m2. She is at 18 and otherwise healthy, so referral should happen now.</p><p>A living donor kidney, related or unrelated, involves little waiting time, and the goal is a pre-emptive transplant, done before dialysis is ever needed. A deceased donor kidney involves a long wait. Starting dialysis first or waiting until a lower filtration rate wastes the window her brother's offer creates.</p>",
+    "html": "<p>Transplantation should be the kidney replacement therapy of choice for CKD patients <b>healthy enough for surgery and immunosuppression</b>. The indication is irreversible CKD, and <b>listing begins at an eGFR under 20 mL/min/1.73 m2</b>, before dialysis is needed. A <b>living donor</b> transplant, related or unrelated, carries little wait time, so its goal is a <b>pre-emptive transplant</b> that avoids dialysis altogether. Deceased donor kidneys come with a long wait and are scored by the Kidney Donor Profile Index.</p><p>This woman has progressive IgA nephropathy with an eGFR of 18, has no contraindication, and has a willing brother. She already crosses the listing threshold, so she should be <b>referred now</b> while she is well, aiming to receive her brother's kidney before she ever needs dialysis.</p>",
     "table": null,
     "why": [
-     "Dialysis is not required before transplant; the goal with a living donor is to transplant pre-emptively.",
-     "Listing is allowed below 20, and she is already at 18.",
      "",
-     "Living related donors are a standard source and carry little wait time.",
-     "Transplant is the therapy of choice for any patient healthy enough for surgery, not only older patients."
+     "Listing starts at eGFR under 20, not 15; 15 is a factor for starting dialysis.",
+     "The goal of a living donor transplant is to transplant before dialysis, so starting dialysis first defeats it.",
+     "Waiting for uremic symptoms forfeits the pre-emptive window she has now.",
+     "Deceased donor kidneys have a long wait, while a living donor offers little wait."
     ],
-    "takeaway": "Transplant is the preferred kidney replacement therapy for fit patients; listing starts at eGFR below 20, and living donation aims for a pre-emptive transplant.",
+    "takeaway": "Fit patients with irreversible CKD should be referred for transplant once eGFR falls under 20, and a living donor allows a pre-emptive transplant before dialysis.",
     "topic": "Timing of transplant referral",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Listing starts at eGFR under 20, not 15; 15 is a factor for starting dialysis.",
+      "if_right": "a patient deciding when to start dialysis, using eGFR under 15 with uremic symptoms"
+     },
+     {
+      "choice": 2,
+      "why": "The goal of a living donor transplant is to transplant before dialysis, so starting dialysis first defeats it.",
+      "if_right": "a patient with no donor and uremic symptoms who needs dialysis while waiting"
+     },
+     {
+      "choice": 3,
+      "why": "Waiting for uremic symptoms forfeits the pre-emptive window she has now.",
+      "if_right": "a patient deciding when to start dialysis rather than when to refer"
+     },
+     {
+      "choice": 4,
+      "why": "Deceased donor kidneys have a long wait, while a living donor offers little wait.",
+      "if_right": "a patient with no available living donor"
+     }
+    ],
+    "objective": "To discuss kidney transplantation, donor/recipient evaluation and management",
+    "slides": {
+     "stem": [
+      50
+     ],
+     "answer": [
+      50,
+      51
+     ],
+     "distractors": [
+      50,
+      51,
+      33,
+      51
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -260,18 +580,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The contraindications to receiving a kidney transplant include active coronary or cardiopulmonary disease, active illicit substance use, active local or systemic infection, atherosclerotic vascular disease, class III obesity, frailty, non-adherence, poorly controlled psychiatric illness, and untreated malignancy, HIV, or hepatitis B or C.</p><p>The word that matters in each is active or untreated. His HIV is controlled on therapy he takes reliably, his hepatitis C has been treated, and his drug use is in the past. None of these is an active problem, so there is no contraindication to evaluating him for transplantation.</p>",
-    "table": null,
+    "html": "<p>Contraindications to receiving a kidney transplant are problems that are <b>active, uncontrolled or untreated</b>: active coronary or cardiopulmonary disease, <b>active illicit substance use</b>, active infection, atherosclerotic vascular disease, class III obesity, frailty, non-adherence, poorly controlled psychiatric illness, and <b>untreated malignancy, HIV, or hepatitis B or C</b>. The pattern is that the word active or untreated carries the rule. A history of a condition that has been treated or controlled does not exclude a recipient.</p><p>This man's HIV is <b>controlled on antiretroviral therapy</b> with an undetectable load, his hepatitis C was <b>treated to cure</b>, his drug use ended 7 years ago, and his adherence is documented. None of the listed contraindications applies, so he can proceed with transplant evaluation.</p>",
+    "table": "<table><tr><th>Recipient contraindications</th><th>Donor contraindications</th></tr><tr><td>Active coronary or cardiopulmonary disease</td><td>Age under 18</td></tr><tr><td>Active illicit substance use, non-adherence</td><td>Uncontrolled hypertension</td></tr><tr><td>Active local or systemic infection</td><td>BMI above 35</td></tr><tr><td>Class III obesity, frailty</td><td>End organ damage</td></tr><tr><td>Poorly controlled psychiatric illness</td><td>Recurrent nephrolithiasis</td></tr><tr><td>Untreated malignancy, HIV, hepatitis B or C</td><td>Type 1 or type 2 diabetes</td></tr></table>",
     "why": [
-     "Only untreated HIV is a contraindication; his is controlled with an undetectable viral load.",
+     "Only untreated HIV is a contraindication, and his is controlled.",
      "",
      "Treated hepatitis C is not a contraindication, and no waiting period is required.",
-     "Controlled HIV does not restrict him to donors with HIV.",
-     "Only active illicit substance use is a contraindication; his ended 7 years ago."
+     "Controlled HIV does not restrict him to HIV-positive donors.",
+     "Only active illicit substance use is a contraindication, and he has been abstinent for 7 years."
     ],
     "takeaway": "Kidney transplant contraindications are active or untreated problems; controlled HIV, treated hepatitis C and past substance use do not exclude a recipient.",
     "topic": "Recipient contraindications",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Only untreated HIV is a contraindication, and his is controlled.",
+      "if_right": "a recipient with untreated HIV and a detectable viral load"
+     },
+     {
+      "choice": 2,
+      "why": "Treated hepatitis C is not a contraindication, and no waiting period is required.",
+      "if_right": "a recipient with active, untreated hepatitis C"
+     },
+     {
+      "choice": 3,
+      "why": "Controlled HIV does not restrict him to HIV-positive donors.",
+      "if_right": "a question about which infected donors may donate when their infection is treated"
+     },
+     {
+      "choice": 4,
+      "why": "Only active illicit substance use is a contraindication, and he has been abstinent for 7 years.",
+      "if_right": "a recipient currently using injection drugs"
+     }
+    ],
+    "objective": "To discuss kidney transplantation, donor/recipient evaluation and management",
+    "slides": {
+     "stem": [
+      54
+     ],
+     "answer": [
+      55,
+      56
+     ],
+     "distractors": [
+      56,
+      56,
+      57,
+      56
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -290,18 +650,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>After transplant, patients take lifelong immunosuppression, usually 2 or 3 drugs, typically including a calcineurin inhibitor such as tacrolimus whose blood levels must be monitored. The suppressed immune system makes certain opportunistic infections likely in the months after surgery, so prophylaxis is given for a period of time.</p><p>The taught prophylaxis covers Epstein-Barr virus, cytomegalovirus, Pneumocystis (PJP) and toxoplasmosis, usually with trimethoprim-sulfamethoxazole and valganciclovir. The two drugs split the work: trimethoprim-sulfamethoxazole covers Pneumocystis pneumonia and toxoplasmosis, and valganciclovir covers the herpesviruses, cytomegalovirus and Epstein-Barr virus.</p>",
+    "html": "<p>After a kidney transplant, patients take a <b>lifelong immunosuppressive regimen</b> of usually two or three drugs, typically including a <b>calcineurin inhibitor whose levels are monitored</b>. Kidney function is followed to detect rejection, and the original disease may recur in the graft. For a period after transplant, immunosuppression is paired with <b>antimicrobial prophylaxis</b> against EBV, CMV, Pneumocystis (PJP) and toxoplasmosis, usually with <b>trimethoprim-sulfamethoxazole and valganciclovir</b>.</p><p>The two prophylactic drugs split the coverage: <b>valganciclovir</b> is the antiviral that covers CMV and EBV, and <b>trimethoprim-sulfamethoxazole</b> covers <b>Pneumocystis pneumonia and toxoplasmosis</b>. This man, 6 weeks out on tacrolimus, mycophenolate and prednisone, is in that early high-risk window, which is why he takes it with no active infection.</p>",
     "table": null,
     "why": [
-     "Cytomegalovirus and Epstein-Barr virus are covered by valganciclovir, an antiviral.",
-     "Rejection is prevented by the immunosuppressive drugs, not by an antibiotic.",
-     "Hepatitis prophylaxis is not part of this regimen, and an antibiotic does not act on viruses.",
+     "CMV and EBV are covered by valganciclovir, the antiviral in his regimen.",
+     "Rejection is prevented by the immunosuppressants, not by an antimicrobial.",
+     "Hepatitis B and C reactivation are not the targets of his prophylaxis regimen.",
      "",
-     "Recurrence of the original disease is monitored with kidney function; no antibiotic prevents it."
+     "Recurrence of the original disease is monitored with kidney function, not prevented by an antibiotic."
     ],
-    "takeaway": "After kidney transplant, lifelong immunosuppression (usually including a monitored calcineurin inhibitor) is paired with time-limited prophylaxis: trimethoprim-sulfamethoxazole for Pneumocystis and toxoplasmosis, valganciclovir for cytomegalovirus and Epstein-Barr virus.",
+    "takeaway": "After kidney transplant, trimethoprim-sulfamethoxazole prevents Pneumocystis and toxoplasmosis and valganciclovir prevents CMV and EBV, alongside lifelong monitored immunosuppression.",
     "topic": "Post-transplant management",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CMV and EBV are covered by valganciclovir, the antiviral in his regimen.",
+      "if_right": "asking which of his drugs prevents cytomegalovirus and Epstein-Barr virus"
+     },
+     {
+      "choice": 1,
+      "why": "Rejection is prevented by the immunosuppressants, not by an antimicrobial.",
+      "if_right": "asking why he takes tacrolimus with level monitoring"
+     },
+     {
+      "choice": 2,
+      "why": "Hepatitis B and C reactivation are not the targets of his prophylaxis regimen.",
+      "if_right": "a recipient with treated hepatitis C being monitored after transplant"
+     },
+     {
+      "choice": 4,
+      "why": "Recurrence of the original disease is monitored with kidney function, not prevented by an antibiotic.",
+      "if_right": "a patient whose original glomerular disease returned in the graft"
+     }
+    ],
+    "objective": "To discuss kidney transplantation, donor/recipient evaluation and management",
+    "slides": {
+     "stem": [
+      59
+     ],
+     "answer": [
+      59
+     ],
+     "distractors": [
+      59,
+      59,
+      56,
+      59
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -320,20 +719,68 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A high anion gap acidosis without ketones and with only a modest lactate, coma, bruising, and kidney injury in a patient taking analgesics for knee pain raises high suspicion for salicylate intoxication. With AKI she cannot clear the drug herself. Dialysis indications in AKI follow AEIOU: acidosis (pH below 7.1), refractory electrolytes, intoxications (toxic alcohols, salicylates, lithium), overload, and uremia. She meets at least two, severe acidosis and a dialyzable intoxication.</p><p>Hemodialysis is chosen because it removes the toxin quickly. Continuous kidney replacement therapy is slower per unit time and is not the modality of choice for drug intoxications, and peritoneal dialysis is slower still and takes time to establish.</p>",
+    "html": "<p>In acute kidney injury, dialysis is a life-support measure, and the urgent indications are summarized as <b>AEIOU</b>: acidosis (pH under 7.1), electrolytes (refractory hyperkalemia), <b>intoxication or ingestion</b> (toxic alcohols, salicylates, lithium), overload and uremia. The modality must match the goal. Intermittent hemodialysis removes solutes fastest per unit time, while continuous therapy is slower and is <b>not the modality of choice for drug intoxications</b>.</p><p>Here the history of over-the-counter pills for knee pain, a coma, a bicarbonate of 6 with an anion gap of 35, negative ketones and a creatinine of 4.0 together point to <b>salicylate intoxication with AKI</b>. She meets two indications at once, severe acidosis and a dialyzable ingestion, with kidneys that cannot clear the drug. The next step is <b>intermittent hemodialysis</b>, without waiting for the level to return.</p>",
     "table": null,
     "why": [
      "",
-     "Continuous therapy removes toxins too slowly per hour and is not the modality of choice for drug intoxication.",
-     "Peritoneal dialysis clears solutes slowly and is not used for an acute poisoning.",
-     "Ketones are negative and glucose is only mildly elevated, so this is not ketoacidosis.",
-     "Fomepizole blocks alcohol dehydrogenase for toxic alcohols; it does nothing for a salicylate and delays removal."
+     "Continuous therapy removes toxins too slowly and is not used for drug intoxications.",
+     "Peritoneal dialysis clears solute slowly and cannot change its concentration gradient, so it is too slow for a poisoning.",
+     "Ketones are negative and glucose is only mildly high, so this is not diabetic ketoacidosis.",
+     "Fomepizole treats toxic alcohol ingestion, and waiting for a level delays dialysis in a comatose patient."
     ],
-    "takeaway": "Intoxication with a dialyzable drug such as a salicylate, especially with severe acidosis and AKI, is an indication for urgent hemodialysis.",
+    "takeaway": "Salicylate intoxication with severe acidosis and AKI is an urgent indication for intermittent hemodialysis, which clears a dialyzable drug fastest; continuous therapy is too slow for poisonings.",
     "topic": "Dialysis for intoxication in AKI",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Continuous therapy removes toxins too slowly and is not used for drug intoxications.",
+      "if_right": "a hypotensive patient with AKI and volume overload needing gentle fluid removal"
+     },
+     {
+      "choice": 2,
+      "why": "Peritoneal dialysis clears solute slowly and cannot change its concentration gradient, so it is too slow for a poisoning.",
+      "if_right": "a stable patient with kidney failure choosing a home modality"
+     },
+     {
+      "choice": 3,
+      "why": "Ketones are negative and glucose is only mildly high, so this is not diabetic ketoacidosis.",
+      "if_right": "a diabetic with high glucose, positive ketones and an anion gap acidosis"
+     },
+     {
+      "choice": 4,
+      "why": "Fomepizole treats toxic alcohol ingestion, and waiting for a level delays dialysis in a comatose patient.",
+      "if_right": "a patient with an osmolar gap after drinking antifreeze, before dialysis is arranged"
+     }
+    ],
+    "objective": "To examine the indications to initiate dialysis for treatment of AKI and chronic kidney disease (CKD)",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      15,
+      19,
+      25
+     ],
+     "distractors": [
+      25,
+      43,
+      14,
+      19
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w04-lec19/q11_fig.jpg",
+     "slide": 19,
+     "caption": "AEIOU: the urgent indications for dialysis in AKI."
+    }
+   ],
    "labs": [
     [
      [
@@ -389,18 +836,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hyperkalemia with ECG changes that does not respond to medical therapy is refractory hyperkalemia, the E of the AEIOU indications for dialysis in AKI. The question is then which modality. He is hemodynamically stable, so there is no reason to accept a slower method.</p><p>Continuous kidney replacement therapy removes solute more slowly per unit time and is specifically not the therapy of choice for severe hyperkalemia or drug intoxications. Intermittent hemodialysis through a nontunneled (temporary) catheter lowers potassium fastest. Peritoneal dialysis is slow, and ultrafiltration removes water rather than correcting potassium.</p>",
+    "html": "<p>Hyperkalemia that does not respond to medical therapy is a dialysis indication in AKI (the E of <b>AEIOU</b>). Calcium stabilizes the heart and insulin and albuterol shift potassium into cells, but none of them remove it; <b>diffusion against fresh dialysate</b> does. Because removal per unit time matters here, <b>intermittent hemodialysis</b> is the modality used. Continuous therapy is slower and is <b>not the modality of choice for severe hyperkalemia</b> or intoxications.</p><p>This man has ECG changes (peaked T waves, wide QRS) and a potassium still at 7.4 after three hours of calcium, insulin and albuterol, which makes his hyperkalemia <b>refractory</b>. He is alert and his pressure is 152/90, so nothing argues for the gentler continuous approach. He has no prior access, so treatment starts through a <b>temporary (nontunneled) catheter</b>.</p>",
     "table": null,
     "why": [
-     "Continuous therapy lowers potassium too slowly per hour and is not the choice for severe hyperkalemia.",
-     "Peritoneal dialysis clears potassium slowly and takes time to establish.",
-     "Ultrafiltration is the way to remove excess water; it is not the way to correct a dangerous potassium.",
+     "Continuous therapy lowers potassium too slowly for refractory hyperkalemia with ECG changes, and he is hemodynamically stable.",
+     "Peritoneal dialysis clears solute slowly and needs a catheter and dwell time, too slow for this emergency.",
+     "Ultrafiltration removes water, and potassium leaves with it at plasma concentration, so the level does not fall.",
      "",
-     "Medical therapy has already failed with ECG changes present; waiting risks arrhythmia."
+     "Three hours of maximal medical therapy failed and the ECG is abnormal, so waiting is unsafe."
     ],
-    "takeaway": "Refractory hyperkalemia is an indication for dialysis, and intermittent hemodialysis, not continuous therapy, is used because it removes potassium fastest.",
+    "takeaway": "Hyperkalemia refractory to medical therapy is an indication for dialysis, and intermittent hemodialysis is used because continuous therapy removes potassium too slowly.",
     "topic": "Limits of continuous therapy",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Continuous therapy lowers potassium too slowly for refractory hyperkalemia with ECG changes, and he is hemodynamically stable.",
+      "if_right": "a hypotensive patient on vasopressors needing slow fluid and solute removal"
+     },
+     {
+      "choice": 1,
+      "why": "Peritoneal dialysis clears solute slowly and needs a catheter and dwell time, too slow for this emergency.",
+      "if_right": "a stable patient with kidney failure starting a home modality"
+     },
+     {
+      "choice": 2,
+      "why": "Ultrafiltration removes water, and potassium leaves with it at plasma concentration, so the level does not fall.",
+      "if_right": "a volume-overloaded patient with normal electrolytes who only needs fluid removed"
+     },
+     {
+      "choice": 4,
+      "why": "Three hours of maximal medical therapy failed and the ECG is abnormal, so waiting is unsafe.",
+      "if_right": "a first potassium of 6.0 with a normal ECG before any treatment"
+     }
+    ],
+    "objective": "To examine the indications to initiate dialysis for treatment of AKI and chronic kidney disease (CKD)",
+    "slides": {
+     "stem": [
+      19
+     ],
+     "answer": [
+      19,
+      25,
+      26
+     ],
+     "distractors": [
+      25,
+      43,
+      6,
+      19
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -447,18 +935,60 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Positional chest pain with a friction rub and an enlarged cardiac silhouette in stage 5 CKD with a blood urea nitrogen over 100 is uremic pericarditis, a form of serositis. She also has other markers that guide dialysis initiation in CKD: uremic symptoms (nausea, poor appetite), worsening nutrition (5-kg weight loss), and hypervolemia with pleural effusions.</p><p>Uremic serositis is an indication to start dialysis now, and hemodialysis is the treatment, because removing the uremic toxins is what resolves the inflammation. Anti-inflammatory drugs treat the symptom, not the cause, and are a poor choice in advanced kidney failure. Delaying for a planned home modality or transplant listing leaves a dangerous, active indication untreated.</p>",
+    "html": "<p>In chronic kidney disease, the decision to start dialysis is guided by KDIGO and KDOQI factors rather than one number: <b>eGFR under 15</b>, <b>uremic symptoms</b>, encephalopathy, <b>serositis (pericarditis or pleuritis)</b>, uncontrolled hypertension, worsening nutritional status, <b>hypervolemia</b>, and electrolyte problems uncontrolled by medications. Uremic pericarditis is among the urgent indications listed for AKI as well. Any one of these in a patient with stage 5 disease is a reason to begin.</p><p>This woman has positional chest pain with a friction rub and an enlarged cardiac silhouette (pericarditis), pleural effusions, volume overload with JVD and crackles, nausea with 5 kg of weight loss, and a BUN over 100 with a bicarbonate of 15. That is <b>uremic serositis plus volume overload and declining nutrition</b>, so the next step is to <b>initiate hemodialysis</b> now. Peritoneal dialysis or transplant planning can follow once she is stable.</p>",
     "table": null,
     "why": [
      "",
-     "Anti-inflammatories do not remove the uremic toxins driving the pericarditis and are harmful to kidney function.",
-     "A diuretic does not treat uremic serositis, and waiting a week with a rub and effusions is unsafe.",
-     "A month of delay leaves an active uremic pericarditis untreated; dialysis must start now.",
-     "Transplant evaluation does not replace urgent dialysis for uremic serositis."
+     "Her pericarditis is uremic, and its treatment is dialysis, not an anti-inflammatory drug.",
+     "She has serositis, uremic symptoms and overload in stage 5 disease, so a week of diuretic trial delays a clear indication.",
+     "Waiting a month leaves untreated uremic pericarditis and overload.",
+     "Transplant evaluation does not treat active uremic serositis, which needs dialysis now."
     ],
-    "takeaway": "Uremic serositis (pericarditis or pleuritis), uremic symptoms, worsening nutrition and uncontrolled volume or electrolytes are indications to start dialysis in CKD.",
+    "takeaway": "Uremic serositis, uremic symptoms, worsening nutrition, hypervolemia and electrolytes uncontrolled by medication are indications to start dialysis in CKD.",
     "topic": "Dialysis initiation in CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Her pericarditis is uremic, and its treatment is dialysis, not an anti-inflammatory drug.",
+      "if_right": "a patient with normal kidney function and viral pericarditis"
+     },
+     {
+      "choice": 2,
+      "why": "She has serositis, uremic symptoms and overload in stage 5 disease, so a week of diuretic trial delays a clear indication.",
+      "if_right": "a stage 4 patient with mild edema and no uremic symptoms"
+     },
+     {
+      "choice": 3,
+      "why": "Waiting a month leaves untreated uremic pericarditis and overload.",
+      "if_right": "a well stage 5 patient with no uremic symptoms planning a home modality"
+     },
+     {
+      "choice": 4,
+      "why": "Transplant evaluation does not treat active uremic serositis, which needs dialysis now.",
+      "if_right": "a fit stage 4 patient with eGFR under 20 and no symptoms"
+     }
+    ],
+    "objective": "To examine the indications to initiate dialysis for treatment of AKI and chronic kidney disease (CKD)",
+    "slides": {
+     "stem": [
+      28,
+      29,
+      30
+     ],
+     "answer": [
+      31,
+      33
+     ],
+     "distractors": [
+      19,
+      33,
+      47,
+      50
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -506,18 +1036,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The planned permanent access in her arm is an arteriovenous fistula, the preferred access because of its lower infection and thrombosis risk. A fistula must mature, meaning the vein enlarges and thickens enough to be cannulated, and some patients' fistulas never do.</p><p>The listed risks for fistula non-maturation are older age, female sex, peripheral vascular disease, and a peripherally inserted central catheter. She already carries three of them, which she cannot change; the catheter is the one modifiable risk. Placing it in the arm being saved for access damages the veins the fistula depends on, so other venous access should be used.</p>",
+    "html": "<p>An arteriovenous fistula only works if the vein matures into a vessel large enough to cannulate. Listed risks for <b>fistula non-maturation</b> are <b>older age, female sex, peripheral vascular disease and a peripherally inserted central catheter (PICC)</b>. Age, sex and vascular disease cannot be changed, but a PICC is a choice, so protecting the arm planned for access is part of preparing a patient with advanced CKD for dialysis.</p><p>This 70-year-old woman with peripheral vascular disease already carries three of the four risks. A PICC in her left arm would add the <b>only avoidable risk</b> to the arm the kidney team is saving for permanent access, directly threatening <b>maturation of a future fistula</b>. The antibiotics should go through another route.</p>",
     "table": null,
     "why": [
-     "Peritoneal dialysis depends on a functioning peritoneum, not on arm veins.",
+     "The only absolute contraindication to peritoneal dialysis is a nonfunctional peritoneum, which an arm catheter does not affect.",
      "",
-     "Transplant listing depends on kidney function and medical fitness, not on arm veins.",
-     "A venous catheter does not change how creatinine is measured.",
-     "The catheter route does not change how the kidneys clear the drug."
+     "Transplant contraindications are active problems such as uncontrolled infection, and a treated osteomyelitis with an arm catheter is not one.",
+     "An arm catheter has no effect on how creatinine is measured.",
+     "A catheter route does not change how the kidneys clear a drug."
     ],
-    "takeaway": "Risks for arteriovenous fistula non-maturation include older age, female sex, peripheral vascular disease and a peripherally inserted central catheter, the one that can be avoided.",
+    "takeaway": "Older age, female sex, peripheral vascular disease and a PICC line all raise the risk of fistula non-maturation, and the PICC is the one risk that can be avoided.",
     "topic": "Fistula non-maturation risk",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The only absolute contraindication to peritoneal dialysis is a nonfunctional peritoneum, which an arm catheter does not affect.",
+      "if_right": "dense peritoneal adhesions from many past abdominal operations"
+     },
+     {
+      "choice": 2,
+      "why": "Transplant contraindications are active problems such as uncontrolled infection, and a treated osteomyelitis with an arm catheter is not one.",
+      "if_right": "an active systemic infection at the time of transplant evaluation"
+     },
+     {
+      "choice": 3,
+      "why": "An arm catheter has no effect on how creatinine is measured.",
+      "if_right": "a lab question about a factor that changes creatinine production"
+     },
+     {
+      "choice": 4,
+      "why": "A catheter route does not change how the kidneys clear a drug.",
+      "if_right": "a question about dosing a drug in reduced kidney function"
+     }
+    ],
+    "objective": "To list the mechanical differences between peritoneal and hemodialysis",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      47,
+      56,
+      17,
+      3
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -536,18 +1105,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Deceased donor kidneys are scored with the Kidney Donor Profile Index, which combines donor factors into one number estimating how long the kidney will function compared with all kidneys recovered in the U.S. over the last year. Lower scores mean longer expected function, and a score above 85% is considered high.</p><p>The factors that raise the score are older donor age, hypertension, diabetes, higher serum creatinine, cardiovascular disease, height and weight, donation after circulatory death, and hepatitis C positivity. The young donor after brain death with normal creatinine and none of those risks has the lowest score and the longest expected function; each other donor carries at least one factor that raises it.</p>",
-    "table": null,
+    "html": "<p>Deceased donor kidneys are scored with the <b>Kidney Donor Profile Index (KDPI)</b>, which combines donor factors into one number estimating how long the kidney will function relative to all kidneys recovered in the U.S. in the past year. <b>Lower KDPI means longer expected function.</b> The factors are <b>donor age, hypertension, diabetes, serum creatinine, cardiovascular disease, height, weight, donation after circulatory death (DCD) and hepatitis C positivity</b>; a KDPI above 85% is considered high.</p><p>Each wrong donor carries at least one factor that raises the score: older age with hypertension and diabetes, hepatitis C, circulatory death with a high creatinine, or coronary disease. The 26-year-old donor after brain death with a normal creatinine has <b>none of the adverse factors</b>, so that kidney has the lowest KDPI and the longest expected function.</p>",
+    "table": "<table><tr><th>Raises KDPI (shorter expected function)</th><th>Favorable</th></tr><tr><td>Older donor age</td><td>Young donor</td></tr><tr><td>Hypertension, diabetes</td><td>No hypertension or diabetes</td></tr><tr><td>High serum creatinine</td><td>Normal creatinine</td></tr><tr><td>Cardiovascular disease</td><td>No cardiovascular disease</td></tr><tr><td>Donation after circulatory death</td><td>Donation after brain death</td></tr><tr><td>Hepatitis C positive</td><td>Hepatitis C negative</td></tr></table>",
     "why": [
-     "Older age, hypertension and diabetes all raise the index and shorten expected function.",
-     "Hepatitis C positivity is one of the factors that raises the index.",
-     "Donation after circulatory death and a high creatinine both raise the index.",
-     "Cardiovascular disease and older age raise the index.",
+     "Age, hypertension and diabetes all raise the KDPI.",
+     "Young age helps, but hepatitis C positivity is a KDPI factor that raises the score.",
+     "Donation after circulatory death and a high creatinine both raise the KDPI.",
+     "Age and cardiovascular disease both raise the KDPI.",
      ""
     ],
-    "takeaway": "A lower Kidney Donor Profile Index means longer expected graft function; age, hypertension, diabetes, creatinine, cardiovascular disease, circulatory death and hepatitis C raise it.",
+    "takeaway": "A lower Kidney Donor Profile Index predicts longer graft function; older age, hypertension, diabetes, high creatinine, cardiovascular disease, circulatory death and hepatitis C raise it.",
     "topic": "Kidney Donor Profile Index",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Age, hypertension and diabetes all raise the KDPI.",
+      "if_right": "the only donor offered, compared with a waiting list time"
+     },
+     {
+      "choice": 1,
+      "why": "Young age helps, but hepatitis C positivity is a KDPI factor that raises the score.",
+      "if_right": "a donor list in which every other donor was older with hypertension and diabetes"
+     },
+     {
+      "choice": 2,
+      "why": "Donation after circulatory death and a high creatinine both raise the KDPI.",
+      "if_right": "a comparison against an older donor with diabetes and cardiovascular disease"
+     },
+     {
+      "choice": 3,
+      "why": "Age and cardiovascular disease both raise the KDPI.",
+      "if_right": "a comparison against donors with more adverse factors"
+     }
+    ],
+    "objective": "To discuss kidney transplantation, donor/recipient evaluation and management",
+    "slides": {
+     "stem": [
+      51
+     ],
+     "answer": [
+      52,
+      53
+     ],
+     "distractors": [
+      53,
+      53,
+      53,
+      53
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -566,18 +1175,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The membrane moves things in two different ways. Diffusion moves solutes such as potassium from high to low concentration, but it requires fresh dialysate flowing on the other side to keep that gradient; with no dialysate flow there is essentially no diffusion. Ultrafiltration moves water from the high pressure blood side to the lower pressure side, and that is all the team ran.</p><p>As water crosses, small solutes like potassium are dragged with it (convection), at roughly the concentration they had in plasma. Removing a liter of fluid that contains potassium at plasma concentration takes away potassium and water in the same proportion, so the concentration left behind barely changes. The trainee is right that potassium leaves her body, but wrong that its concentration falls: lowering a high potassium needs diffusion against fresh dialysate, which is why she still needs a full dialysis session.</p>",
+    "html": "<p>Hemodialysis changes solute concentration only by <b>diffusion</b>, which needs a <b>concentration gradient against fresh dialysate</b>. <b>Ultrafiltration</b> removes water down a hydrostatic pressure gradient, and the small solutes that leave with it do so by <b>convection (solvent drag)</b>, at roughly the concentration they had in plasma. Removing water that carries potassium at plasma concentration takes away both in proportion, so the plasma potassium concentration barely moves. Isolated ultrafiltration therefore corrects volume, not chemistry.</p><p>Here dialysate was not flowing, so there was <b>no diffusion</b> at all; 4 L of water left by ultrafiltration and carried potassium with it at about 5.9. Her lungs cleared, but her potassium will be <b>about the same</b>. Lowering it needs a session with dialysate flowing, which is why a high potassium cannot be fixed by fluid removal alone.</p>",
     "table": null,
     "why": [
      "",
-     "Potassium is dragged along, but at plasma concentration, so the concentration does not drop much without diffusion.",
-     "Small solutes like potassium pass freely with the water, so the membrane does not hold them back and concentrate them.",
-     "Without dialysate flow the far side fills with ultrafiltrate at plasma concentration, so there is no gradient for diffusion.",
-     "Ultrafiltration acts across the dialyzer membrane and does not shift potassium out of cells."
+     "Convection carries potassium out at plasma concentration, which removes potassium but does not lower its concentration.",
+     "The membrane does not hold potassium back; small solutes cross freely with the water.",
+     "With no dialysate flowing, there is no fresh fluid to keep a gradient, so diffusion contributes nothing meaningful.",
+     "The pressure gradient acts across the dialyzer membrane and does not shift potassium out of cells."
     ],
-    "takeaway": "Ultrafiltration removes water, and convection carries small solutes out at plasma concentration, so it corrects volume but not solute concentration; diffusion against fresh dialysate is needed to lower a high potassium.",
+    "takeaway": "Ultrafiltration removes water and carries small solutes out at plasma concentration by convection, so it fixes volume but not a high potassium; diffusion against fresh dialysate is needed for that.",
     "topic": "Ultrafiltration vs diffusion",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Convection carries potassium out at plasma concentration, which removes potassium but does not lower its concentration.",
+      "if_right": "a session with fresh dialysate flowing, allowing diffusion down a potassium gradient"
+     },
+     {
+      "choice": 2,
+      "why": "The membrane does not hold potassium back; small solutes cross freely with the water.",
+      "if_right": "a solute too large for the membrane pores, which would be concentrated as water left"
+     },
+     {
+      "choice": 3,
+      "why": "With no dialysate flowing, there is no fresh fluid to keep a gradient, so diffusion contributes nothing meaningful.",
+      "if_right": "standard hemodialysis with fresh dialysate continuously replacing the fluid"
+     },
+     {
+      "choice": 4,
+      "why": "The pressure gradient acts across the dialyzer membrane and does not shift potassium out of cells.",
+      "if_right": "a patient given a drug or acidosis that moves potassium out of cells"
+     }
+    ],
+    "objective": "To review the principal mechanisms by which solutes are cleared from the body using dialysis",
+    "slides": {
+     "stem": [
+      6,
+      9
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      7,
+      6,
+      8
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -596,18 +1245,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A living donor gives up half of her kidney mass, so donors are excluded when they have conditions that would threaten the remaining kidney. The taught contraindications to donation are age under 18, uncontrolled hypertension, a body mass index above 35, evidence of end-organ damage, recurrent nephrolithiasis, and type 1 or type 2 diabetes.</p><p>Three stone episodes in 6 years is recurrent nephrolithiasis, which would put her single remaining kidney at risk of obstruction and injury. Her hepatitis C was treated and is inactive, and treated, inactive HIV, hepatitis B or hepatitis C infections are not contraindications to donation. Her body mass index is below 35, her blood pressure and glucose are normal, and being a relative is a standard source of a living related transplant.</p>",
-    "table": null,
+    "html": "<p>A living donor gives up half their nephron mass, so donation is barred for conditions that threaten the donor's remaining kidney. Contraindications to donation are <b>age under 18, uncontrolled hypertension, BMI above 35, evidence of end organ damage, recurrent nephrolithiasis, and type 1 or type 2 diabetes</b>. By contrast, <b>HIV, hepatitis B and hepatitis C are not contraindications if the infection is treated and inactive</b>. Being related to the recipient is the basis of a living related transplant, not a barrier.</p><p>This woman's treated hepatitis C with an undetectable load, BMI of 31 (under 35), normal blood pressure and glucose, and normal kidney tests do not exclude her. Her <b>three stone episodes in 6 years</b> are <b>recurrent nephrolithiasis</b>, the one finding on the donation contraindication list.</p>",
+    "table": "<table><tr><th>Finding in this donor</th><th>Rule</th><th>Excludes her?</th></tr><tr><td>Treated hepatitis C, undetectable</td><td>Treated, inactive infection is allowed</td><td>No</td></tr><tr><td>BMI 31</td><td>Contraindication only above 35</td><td>No</td></tr><tr><td>Age 40</td><td>Contraindication only under 18</td><td>No</td></tr><tr><td>Sibling of recipient</td><td>Living related transplant</td><td>No</td></tr><tr><td>Three stone episodes</td><td>Recurrent nephrolithiasis</td><td>Yes</td></tr></table>",
     "why": [
-     "Treated, inactive hepatitis C is specifically not a contraindication to donation.",
-     "The cutoff is a body mass index above 35; hers is 31.",
+     "Hepatitis C that is treated and inactive is not a contraindication to donation.",
+     "The BMI cutoff for donation is above 35, and hers is 31.",
      "",
-     "Only donors under 18 are excluded by age.",
-     "Living related donation is a standard, preferred source of kidneys."
+     "The age contraindication is under 18.",
+     "A sibling donor is a living related transplant, which is encouraged."
     ],
-    "takeaway": "Living donor contraindications include age under 18, uncontrolled hypertension, BMI above 35, end-organ damage, recurrent nephrolithiasis and diabetes; treated, inactive viral infections are not.",
+    "takeaway": "Living kidney donation is contraindicated by age under 18, uncontrolled hypertension, BMI above 35, end organ damage, recurrent nephrolithiasis and diabetes; treated, inactive HIV or hepatitis is allowed.",
     "topic": "Living donor contraindications",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hepatitis C that is treated and inactive is not a contraindication to donation.",
+      "if_right": "a donor with active, untreated hepatitis C"
+     },
+     {
+      "choice": 1,
+      "why": "The BMI cutoff for donation is above 35, and hers is 31.",
+      "if_right": "a donor with a BMI above 35"
+     },
+     {
+      "choice": 3,
+      "why": "The age contraindication is under 18.",
+      "if_right": "a donor younger than 18"
+     },
+     {
+      "choice": 4,
+      "why": "A sibling donor is a living related transplant, which is encouraged.",
+      "if_right": "a question about the type of living donor transplant"
+     }
+    ],
+    "objective": "To discuss kidney transplantation, donor/recipient evaluation and management",
+    "slides": {
+     "stem": [
+      57
+     ],
+     "answer": [
+      57
+     ],
+     "distractors": [
+      57,
+      57,
+      57,
+      51
+     ]
+    },
+    "deck": "19 Kidney Replacement Therapy",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

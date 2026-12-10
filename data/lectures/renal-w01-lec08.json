@@ -358,20 +358,67 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hyperventilation has produced an acute respiratory alkalosis. Albumin carries negatively charged sites that are normally partly occupied by hydrogen ions. When plasma becomes alkalemic, hydrogen ions come off those sites, freeing negative charges that then bind calcium. Total calcium is unchanged, but the ionized (free) fraction falls.</p><p>Ionized calcium stabilizes voltage-gated ion channels in nerve and muscle. A drop makes them excitable, producing perioral and finger paresthesias, carpal spasm with a blood pressure cuff (Trousseau sign) and, if severe, tetany. Slowing her breathing corrects the pH and the symptoms.</p>",
+    "html": "<p>Ionized calcium, not total calcium, is the fraction that <b>stabilizes voltage-gated ion channels</b> in nerve and muscle. Albumin carries negatively charged sites that are partly occupied by hydrogen ions at normal pH. In <b>alkalemia</b>, hydrogen ions leave those sites, and the freed negative charges <b>bind more calcium</b>, so <b>ionized calcium falls while total calcium stays normal</b>. Less ionized calcium destabilizes the channels, so nerves fire with little provocation, producing perioral and finger tingling and carpal spasm when a cuff is inflated (<b>Trousseau sign</b>).</p><p>Here a pH of 7.58 with a PCO2 of 24 mm Hg is an <b>acute respiratory alkalosis</b> from hyperventilation, and the normal total calcium and albumin argue against any true calcium deficit. Nothing in bone, kidney or hormone handling can change meaningfully in 20 minutes; only the binding shift is fast enough. Slowing her breathing corrects the pH and the symptoms.</p>",
     "table": null,
     "why": [
-     "Renal calcium loss is too slow to cause symptoms within 20 minutes and is not how alkalosis acts here.",
-     "A low ionized calcium would raise, not suppress, parathyroid hormone.",
-     "Acute alkalosis does not move calcium into bone within minutes.",
+     "Alkalosis does not produce a renal calcium leak fast enough to matter in 20 minutes, and her total calcium is normal.",
+     "A fall in ionized calcium stimulates, rather than suppresses, PTH release through the calcium-sensing receptor.",
+     "Osteoclast inhibition would lower total calcium over days, yet her total calcium is normal.",
      "",
-     "Nothing suggests high phosphate or calcium-phosphate precipitation."
+     "Calcium phosphate precipitation needs hyperphosphatemia, as in tumor lysis or rhabdomyolysis, which nothing here suggests."
     ],
-    "takeaway": "Acute alkalemia increases calcium binding to albumin, lowering ionized calcium and causing neuromuscular irritability with a normal total calcium.",
+    "takeaway": "Acute alkalemia frees negative charges on albumin that bind calcium, lowering ionized calcium with an unchanged total calcium and causing tetany and a positive Trousseau sign.",
     "topic": "Plasma pH and ionized calcium",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Alkalosis does not produce a renal calcium leak fast enough to matter in 20 minutes, and her total calcium is normal.",
+      "if_right": "a total calcium falling over days after a loop diuretic is started"
+     },
+     {
+      "choice": 1,
+      "why": "A fall in ionized calcium stimulates, rather than suppresses, PTH release through the calcium-sensing receptor.",
+      "if_right": "a low PTH with low total calcium after neck surgery or radiation"
+     },
+     {
+      "choice": 2,
+      "why": "Osteoclast inhibition would lower total calcium over days, yet her total calcium is normal.",
+      "if_right": "a total calcium falling after bisphosphonate or calcitonin treatment of hypercalcemia"
+     },
+     {
+      "choice": 4,
+      "why": "Calcium phosphate precipitation needs hyperphosphatemia, as in tumor lysis or rhabdomyolysis, which nothing here suggests.",
+      "if_right": "hypocalcemia with a very high phosphate after tumor lysis or rhabdomyolysis"
+     }
+    ],
+    "objective": "Explain how plasma pH changes ionized calcium through albumin binding and why low ionized calcium causes neuromuscular irritability",
+    "slides": {
+     "stem": [
+      2,
+      3,
+      15
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      9,
+      40,
+      43,
+      15
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w01-lec08/q09_fig.jpg",
+     "slide": 14,
+     "caption": "In alkalemia, hydrogen ions leave albumin and calcium takes their place, lowering ionized calcium."
+    }
+   ],
    "labs": [
     [
      [
@@ -417,18 +464,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Her calcium is mildly high with low urine calcium and a normal (not raised) parathyroid hormone, so the kidney is holding on to calcium independent of hormones. Thiazides block the sodium-chloride cotransporter in the distal convoluted tubule. With less sodium entering the cell, the basolateral sodium-calcium exchanger works harder, intracellular calcium falls, and more calcium enters from the lumen through TRPV5. Thiazide-induced volume contraction also increases proximal reabsorption.</p><p>The net effect is reduced urinary calcium and a small rise in plasma calcium, which is why thiazides appear on the list of causes of hypercalcemia and are used to prevent calcium kidney stones. Loop diuretics do the opposite: they increase urinary calcium.</p>",
-    "table": null,
+    "html": "<p>Calcium is reabsorbed in three main places: about <b>70% in the proximal tubule</b>, about <b>20% paracellularly in the thick ascending limb</b> through claudin-16, driven by the lumen-positive voltage, and the final adjustment in the <b>distal convoluted tubule through TRPV5</b>, which PTH, calcitriol and estrogen regulate. Diuretics move these sites in opposite directions. A loop diuretic abolishes the lumen-positive voltage and <b>raises urine calcium</b>. A <b>thiazide</b> blocks the Na-Cl cotransporter in the DCT cell, and the cell then favors calcium entry through TRPV5 and exit through the Na/Ca exchanger, so <b>urinary calcium falls</b>.</p><p>In this patient the decisive findings are a <b>low 24-hour urine calcium</b> with a normal, not elevated, PTH while she takes hydrochlorothiazide. That combination means the kidney is holding onto calcium, not that bone or gut is adding it. This is why thiazides appear among the causes of mild hypercalcemia.</p>",
+    "table": "<table><tr><th>Diuretic</th><th>Site</th><th>Urine calcium</th><th>Urine magnesium</th></tr><tr><td>Loop</td><td>Thick ascending limb (NKCC2)</td><td>Increased (voltage lost)</td><td>Increased</td></tr><tr><td>Thiazide</td><td>Distal convoluted tubule (Na-Cl cotransporter)</td><td>Decreased (more TRPV5 reabsorption)</td><td>Increased (wasting)</td></tr></table>",
     "why": [
      "",
-     "Blocking NKCC2 reduces paracellular calcium reabsorption and raises urine calcium.",
-     "Calcitriol excess would raise urine calcium and often phosphate.",
-     "Her parathyroid hormone is in the low normal range, not raised.",
-     "Thiazides cause volume contraction, not expansion."
+     "More thick ascending limb reabsorption would need a stronger lumen-positive voltage, which a thiazide does not create.",
+     "Calcitriol-driven gut absorption would raise urine calcium, and thiazides do not stimulate calcitriol.",
+     "Her PTH is normal, so PTH-driven bone resorption does not explain the calcium.",
+     "Thiazides act in the distal convoluted tubule, not the proximal tubule, so a proximal change does not explain the low urine calcium."
     ],
-    "takeaway": "Thiazides increase calcium reabsorption in the distal convoluted tubule, lowering urine calcium and occasionally causing mild hypercalcemia; loop diuretics increase urine calcium.",
+    "takeaway": "Thiazides increase DCT calcium reabsorption through TRPV5, lowering urine calcium and sometimes causing mild hypercalcemia, while loop diuretics raise urine calcium.",
     "topic": "Thiazides and calcium reabsorption",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "More thick ascending limb reabsorption would need a stronger lumen-positive voltage, which a thiazide does not create.",
+      "if_right": "calcium retention after a loop diuretic is withdrawn and the voltage returns"
+     },
+     {
+      "choice": 2,
+      "why": "Calcitriol-driven gut absorption would raise urine calcium, and thiazides do not stimulate calcitriol.",
+      "if_right": "hypercalcemia with suppressed PTH and high calcitriol from granulomatous disease"
+     },
+     {
+      "choice": 3,
+      "why": "Her PTH is normal, so PTH-driven bone resorption does not explain the calcium.",
+      "if_right": "hypercalcemia with hypophosphatemia and a high PTH from a parathyroid adenoma"
+     },
+     {
+      "choice": 4,
+      "why": "Thiazides act in the distal convoluted tubule, not the proximal tubule, so a proximal change does not explain the low urine calcium.",
+      "if_right": "a change in bulk calcium reabsorption, which is 70% proximal"
+     }
+    ],
+    "objective": "Describe where calcium is reabsorbed along the nephron and how loop and thiazide diuretics change urinary calcium",
+    "slides": {
+     "stem": [
+      11,
+      15
+     ],
+     "answer": [
+      10,
+      11
+     ],
+     "distractors": [
+      8,
+      6,
+      13,
+      7
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -465,31 +553,101 @@
    "id": "renal-w01-lec08-q11",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 08 slides",
-   "stem": "A 59-year-old man with diabetic kidney disease has an estimated glomerular filtration rate of 18 mL/min/1.73 m2 and is not yet on dialysis. He reports bone aches. His parathyroid hormone is markedly elevated.\n\nWhich combination of findings best explains the elevated parathyroid hormone?",
+   "stem": "A 59-year-old man with diabetic kidney disease has an estimated glomerular filtration rate of 18 mL/min/1.73 m2 and is not yet on dialysis. He reports bone aches.\n\n[[labs 0]]\n\nDeficiency of which hormone, one that normally inhibits parathyroid hormone secretion, contributes most to his elevated parathyroid hormone?",
    "choices": [
-    "High calcium, low phosphate, high calcitriol",
-    "High calcium, high phosphate, low FGF-23",
-    "Low calcium, high phosphate, low calcitriol",
-    "Low calcium, low phosphate, high calcitriol",
-    "Normal calcium, low phosphate, low FGF-23"
+    "FGF-23",
+    "Calcitonin",
+    "25-hydroxycholecalciferol",
+    "Calcitriol",
+    "Estrogen"
    ],
-   "answer": 2,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Failing kidneys cannot excrete the daily phosphate load, so phosphate rises. Rising phosphate stimulates bone cells to secrete FGF-23, which inhibits renal 1-alpha-hydroxylase, and the shrinking kidney mass has less of that enzyme to begin with. Calcitriol falls, so less calcium is absorbed from the gut, and phosphate also binds calcium. Plasma calcium drifts down.</p><p>Low calcium, sensed by the calcium-sensing receptor, and low calcitriol, which normally inhibits parathyroid hormone secretion, both drive the parathyroid glands to secrete more hormone. This physiologic response to chronic hypocalcemia is secondary hyperparathyroidism. Over years it can become autonomous (tertiary) in end-stage kidney disease.</p>",
+    "html": "<p>PTH secretion has three brakes: <b>calcium acting on the calcium-sensing receptor</b>, <b>calcitriol</b> and <b>FGF-23</b>, each of which inhibits PTH release. Calcitriol is made by <b>renal 1-alpha-hydroxylase</b> from 25-hydroxycholecalciferol. As kidney mass is lost, 1-alpha-hydroxylase activity falls, and the rising FGF-23 of CKD further inhibits calcitriol synthesis. Low calcitriol removes its direct inhibition of the parathyroid gland and reduces intestinal calcium absorption, so <b>calcium falls</b>, which stimulates PTH again, while failing filtration <b>retains phosphate</b>.</p><p>This man's low calcium, high phosphate and markedly high PTH at an eGFR of 18 are <b>secondary hyperparathyroidism of CKD</b>. FGF-23 also restrains PTH, but in CKD it is high, not deficient. The hormone that is actually missing is calcitriol.</p>",
     "table": null,
     "why": [
-     "High calcium and calcitriol would suppress, not stimulate, parathyroid hormone.",
-     "High calcium would suppress parathyroid hormone, and FGF-23 is high, not low, in kidney disease.",
+     "FGF-23 does inhibit PTH, but in CKD its level rises rather than falls.",
+     "Calcitonin lowers calcium by inhibiting osteoclasts, has a minor physiologic role, and does not restrain PTH.",
+     "25-hydroxycholecalciferol is not made by the kidney, so it is not lost with kidney mass, and it does not directly inhibit PTH.",
      "",
-     "Kidney failure raises phosphate and lowers calcitriol.",
-     "Phosphate is retained, and FGF-23 rises, in advanced kidney disease."
+     "Estrogen promotes DCT calcium reabsorption but does not regulate PTH secretion."
     ],
-    "takeaway": "In chronic kidney disease, phosphate retention, high FGF-23 and low calcitriol lower calcium and remove calcitriol's brake, causing secondary hyperparathyroidism.",
+    "takeaway": "In CKD, falling renal 1-alpha-hydroxylase and rising FGF-23 lower calcitriol, removing its inhibition of PTH and lowering calcium, which with phosphate retention drives secondary hyperparathyroidism.",
     "topic": "Secondary hyperparathyroidism in CKD",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "FGF-23 does inhibit PTH, but in CKD its level rises rather than falls.",
+      "if_right": "a hormone that rises first in early CKD to keep phosphate normal"
+     },
+     {
+      "choice": 1,
+      "why": "Calcitonin lowers calcium by inhibiting osteoclasts, has a minor physiologic role, and does not restrain PTH.",
+      "if_right": "acute hypercalcemia treated with an osteoclast-inhibiting thyroid hormone"
+     },
+     {
+      "choice": 2,
+      "why": "25-hydroxycholecalciferol is not made by the kidney, so it is not lost with kidney mass, and it does not directly inhibit PTH.",
+      "if_right": "vitamin D deficiency from poor diet and little UV exposure with normal kidneys"
+     },
+     {
+      "choice": 4,
+      "why": "Estrogen promotes DCT calcium reabsorption but does not regulate PTH secretion.",
+      "if_right": "loss of a hormone that enhances distal calcium reabsorption after menopause"
+     }
+    ],
+    "objective": "Describe how PTH, calcitriol and FGF-23 regulate one another and why PTH rises in CKD",
+    "slides": {
+     "stem": [
+      44
+     ],
+     "answer": [
+      41,
+      45
+     ],
+     "distractors": [
+      41,
+      43,
+      38,
+      12
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w01-lec08/q11_fig.jpg",
+     "slide": 42,
+     "caption": "Hormonal regulation: how PTH, calcitriol and FGF-23 act on calcium, phosphate and one another."
+    }
+   ],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Calcium",
+      "7.9 mg/dL",
+      "8.5 to 10.3 mg/dL"
+     ],
+     [
+      "Phosphate",
+      "6.2 mg/dL",
+      "2.5 to 4.5 mg/dL"
+     ],
+     [
+      "Parathyroid hormone",
+      "420 pg/mL",
+      "10 to 65 pg/mL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w01-lec08-q12",
@@ -506,18 +664,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>After prolonged starvation her body's phosphate stores are depleted even though the plasma level looked normal. Feeding carbohydrate triggers insulin release, and insulin drives phosphate (and potassium) into cells, where it is used to make ATP and phosphorylated intermediates of glucose metabolism. The plasma phosphate falls abruptly.</p><p>Phosphate is the most abundant intracellular anion and is needed for ATP, so severe hypophosphatemia causes muscle weakness (including the respiratory muscles), confusion and delirium. This is refeeding syndrome, which is why feeding in severe malnutrition is started slowly with phosphate monitoring.</p>",
+    "html": "<p>Phosphate is mostly stored in bone, and about <b>15% is intracellular</b>, where it is the most abundant anion and is needed for ATP production. Plasma holds only a small fraction, so a shift into cells can drop the plasma level sharply. <b>Insulin drives phosphate into cells</b>, just as it does potassium. In <b>refeeding syndrome</b>, a malnourished patient whose body phosphate is already depleted receives a carbohydrate load, insulin surges, and phosphate and potassium move into cells. The resulting <b>hypophosphatemia causes muscle weakness, confusion and delirium</b>.</p><p>Here phosphate falls from 3.0 to 0.9 mg/dL within three days of carbohydrate-rich tube feeds in a 38 kg patient with anorexia, and <b>potassium falls with it</b>. A shift into cells is the only mechanism fast enough and the only one that explains both ions together.</p>",
     "table": null,
     "why": [
      "",
-     "Nothing in refeeding stimulates parathyroid hormone, and her calcium is normal.",
-     "FGF-23 is not released by carbohydrate feeding.",
-     "Calcitriol deficiency would lower phosphate slowly over weeks, not in 3 days.",
-     "Calcium binding in the gut is how phosphate binders work, not how refeeding acts."
+     "Feeding does not release PTH, and PTH-driven phosphaturia would not lower potassium at the same time.",
+     "FGF-23 does block intestinal phosphate absorption, but feeds do not release it and it would not shift potassium.",
+     "Calcitriol deficiency develops over weeks and would not explain a three-day fall in both phosphate and potassium.",
+     "Phosphate binding in the gut is a deliberate therapy for hyperphosphatemia and acts too slowly to explain this."
     ],
-    "takeaway": "Refeeding a malnourished patient releases insulin, which drives phosphate (and potassium) into cells, causing severe hypophosphatemia with weakness and delirium.",
+    "takeaway": "Refeeding a malnourished patient triggers insulin release, which shifts phosphate and potassium into cells and causes severe hypophosphatemia with weakness and delirium.",
     "topic": "Refeeding hypophosphatemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Feeding does not release PTH, and PTH-driven phosphaturia would not lower potassium at the same time.",
+      "if_right": "hypophosphatemia with hypercalcemia and a high PTH from a parathyroid adenoma"
+     },
+     {
+      "choice": 2,
+      "why": "FGF-23 does block intestinal phosphate absorption, but feeds do not release it and it would not shift potassium.",
+      "if_right": "phosphaturia and bone pain weeks after a ferric carboxymaltose infusion"
+     },
+     {
+      "choice": 3,
+      "why": "Calcitriol deficiency develops over weeks and would not explain a three-day fall in both phosphate and potassium.",
+      "if_right": "chronic hypophosphatemia with osteomalacia from vitamin D deficiency"
+     },
+     {
+      "choice": 4,
+      "why": "Phosphate binding in the gut is a deliberate therapy for hyperphosphatemia and acts too slowly to explain this.",
+      "if_right": "a dialysis patient whose high phosphate is treated with oral phosphorus binders"
+     }
+    ],
+    "objective": "Identify the causes of hypophosphatemia, including insulin-driven intracellular shift during refeeding",
+    "slides": {
+     "stem": [
+      16,
+      22
+     ],
+     "answer": [
+      16,
+      22
+     ],
+     "distractors": [
+      21,
+      19,
+      45,
+      47
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -565,18 +764,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>His urine magnesium is very low, so the kidney is conserving magnesium appropriately and the loss is not renal. Long-term proton pump inhibitors reduce magnesium absorption through the intestinal TRPM6 and TRPM7 channels, so the body's stores run down over years.</p><p>Magnesium, like calcium, stabilizes voltage-gated ion channels, so deficiency causes cramps, tetany and arrhythmias. It also removes magnesium's brake on ROMK, causing renal potassium wasting, and it impairs parathyroid hormone release and action, lowering calcium. That is why his potassium and calcium are low too, and why they correct only after magnesium is replaced.</p>",
-    "table": null,
+    "html": "<p>Magnesium balance depends on <b>intestinal absorption through TRPM6 and TRPM7</b> and on renal reabsorption, about 20% proximal, <b>70% paracellular in the thick ascending limb</b>, and fine-tuned through <b>TRPM6 in the distal convoluted tubule</b>. Causes of hypomagnesemia sort by route: <b>decreased GI absorption (proton pump inhibitors)</b>, increased GI losses (vomiting, diarrhea), or increased renal losses (loop and thiazide diuretics, Gitelman syndrome, tubular toxins). A kidney facing a low plasma magnesium should conserve it, so a <b>very low urine magnesium means the loss is not renal</b>.</p><p>This man has taken omeprazole for six years, has no diarrhea and takes no diuretics, and his urine magnesium is very low, so the defect is intestinal absorption. Low magnesium removes its inhibition of ROMK, causing <b>hypokalemia</b>, and destabilizes voltage-gated channels much as low calcium does, giving cramps and a positive Trousseau sign.</p>",
+    "table": "<table><tr><th>Cause</th><th>Site</th><th>Urine magnesium</th></tr><tr><td>Proton pump inhibitor</td><td>Intestine (TRPM6, TRPM7)</td><td>Low</td></tr><tr><td>Vomiting or diarrhea</td><td>Gastrointestinal loss</td><td>Low</td></tr><tr><td>Loop diuretic</td><td>Thick ascending limb (paracellular)</td><td>High</td></tr><tr><td>Thiazide, Gitelman syndrome</td><td>Distal convoluted tubule (TRPM6)</td><td>High</td></tr><tr><td>Cisplatin, amphotericin B, calcineurin inhibitors, cetuximab</td><td>Distal convoluted tubule (TRPM6)</td><td>High</td></tr></table>",
     "why": [
-     "Thick ascending limb defects (loop diuretics) cause renal wasting with high urine magnesium.",
-     "Distal tubule TRPM6 loss (thiazides, cisplatin) also causes high urine magnesium.",
-     "Parathyroid hormone increases distal magnesium reabsorption; it does not cause loss.",
+     "Losing the thick ascending limb voltage, as with loop diuretics, wastes magnesium into the urine, but his urine magnesium is very low.",
+     "Reduced DCT TRPM6 activity causes renal wasting, which his very low urine magnesium excludes.",
+     "PTH increases DCT magnesium reabsorption, so more PTH action would conserve magnesium, not lose it.",
      "",
-     "He has no diarrhea."
+     "He has no diarrhea, so gastrointestinal loss is not the route."
     ],
-    "takeaway": "Chronic proton pump inhibitor use reduces intestinal magnesium absorption via TRPM6/TRPM7; hypomagnesemia then causes secondary hypokalemia and hypocalcemia.",
+    "takeaway": "Proton pump inhibitors cause hypomagnesemia by reducing intestinal TRPM6 and TRPM7 absorption, recognized by a low urine magnesium; renal causes leave urine magnesium inappropriately high.",
     "topic": "Proton pump inhibitors and magnesium",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Losing the thick ascending limb voltage, as with loop diuretics, wastes magnesium into the urine, but his urine magnesium is very low.",
+      "if_right": "hypomagnesemia with a high urine magnesium in a patient on furosemide"
+     },
+     {
+      "choice": 1,
+      "why": "Reduced DCT TRPM6 activity causes renal wasting, which his very low urine magnesium excludes.",
+      "if_right": "a high fractional excretion of magnesium during cisplatin or amphotericin therapy"
+     },
+     {
+      "choice": 2,
+      "why": "PTH increases DCT magnesium reabsorption, so more PTH action would conserve magnesium, not lose it.",
+      "if_right": "renal magnesium retention driven by PTH acting on distal TRPM6"
+     },
+     {
+      "choice": 4,
+      "why": "He has no diarrhea, so gastrointestinal loss is not the route.",
+      "if_right": "hypomagnesemia with low urine magnesium in a patient with chronic diarrhea"
+     }
+    ],
+    "objective": "Describe intestinal and renal magnesium handling and the causes of hypomagnesemia",
+    "slides": {
+     "stem": [
+      23,
+      26
+     ],
+     "answer": [
+      25,
+      26
+     ],
+     "distractors": [
+      29,
+      32,
+      33,
+      36
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -624,26 +864,73 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A high urinary magnesium in the face of hypomagnesemia means the kidney is wasting it. Most filtered magnesium (about 70%) is reabsorbed paracellularly in the thick ascending limb through claudin-16, but the fine control happens in the distal convoluted tubule, where magnesium enters cells through TRPM6 channels.</p><p>Tubular toxic drugs such as cisplatin, amphotericin B, calcineurin inhibitors, cetuximab and pentamidine damage this distal pathway and cause urinary magnesium wasting. Thiazides and Gitelman syndrome waste magnesium at the same distal site.</p>",
+    "html": "<p>Most filtered magnesium is reabsorbed <b>paracellularly in the thick ascending limb (about 70%)</b> through claudin-16, with about 20% in the proximal tubule, but the <b>distal convoluted tubule sets the final amount</b> through the apical <b>TRPM6</b> channel. Several drugs act at that last step: <b>cisplatin</b>, amphotericin B, calcineurin inhibitors, cetuximab, pentamidine and rapamycin all impair DCT magnesium reabsorption, as do thiazides and Gitelman syndrome. Because little magnesium is reabsorbed downstream, a DCT defect shows up directly as urinary wasting.</p><p>In this patient the <b>high fractional excretion of magnesium despite a low plasma level</b> proves the loss is renal, and the absence of vomiting or diarrhea removes the gut. Cisplatin points to the DCT and TRPM6. Low magnesium also removes its inhibition of ROMK, so potassium wasting follows, which fits his palpitations.</p>",
     "table": null,
     "why": [
-     "The proximal tubule reabsorbs only about 20% of filtered magnesium and is not the site of these drugs' action.",
+     "The proximal tubule reabsorbs only about 20% of magnesium and is not where cisplatin causes wasting.",
      "",
-     "A thick ascending limb defect would waste calcium too, but his urine calcium is low.",
-     "ROMK secretes potassium; it is not a magnesium transporter.",
-     "An intestinal defect would give a low, not high, urinary magnesium."
+     "The thick ascending limb reabsorbs most magnesium, but cisplatin acts on the DCT, not on claudin-16.",
+     "ROMK in the principal cell secretes potassium and is inhibited by magnesium; it does not reabsorb magnesium.",
+     "An intestinal defect would make urine magnesium low, but his fractional excretion is high."
     ],
-    "takeaway": "The thick ascending limb reabsorbs most magnesium, but the distal convoluted tubule (TRPM6) fine-tunes it; cisplatin, amphotericin, calcineurin inhibitors and thiazides cause distal magnesium wasting.",
+    "takeaway": "The DCT fine-tunes magnesium through TRPM6, and cisplatin, amphotericin, calcineurin inhibitors and thiazides cause renal magnesium wasting there, with a high fractional excretion.",
     "topic": "Renal magnesium reabsorption",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The proximal tubule reabsorbs only about 20% of magnesium and is not where cisplatin causes wasting.",
+      "if_right": "a defect in bulk calcium reabsorption, which is 70% proximal"
+     },
+     {
+      "choice": 2,
+      "why": "The thick ascending limb reabsorbs most magnesium, but cisplatin acts on the DCT, not on claudin-16.",
+      "if_right": "magnesium wasting with hypercalciuria from a loop diuretic"
+     },
+     {
+      "choice": 3,
+      "why": "ROMK in the principal cell secretes potassium and is inhibited by magnesium; it does not reabsorb magnesium.",
+      "if_right": "potassium wasting that follows hypomagnesemia through loss of ROMK inhibition"
+     },
+     {
+      "choice": 4,
+      "why": "An intestinal defect would make urine magnesium low, but his fractional excretion is high.",
+      "if_right": "hypomagnesemia with low urine magnesium after years of proton pump inhibitor use"
+     }
+    ],
+    "objective": "Describe where magnesium is reabsorbed along the nephron and which drugs cause distal magnesium wasting",
+    "slides": {
+     "stem": [
+      32,
+      36
+     ],
+     "answer": [
+      30,
+      32
+     ],
+     "distractors": [
+      27,
+      28,
+      35,
+      26
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w01-lec08/q14_fig.jpg",
+     "slide": 32,
+     "caption": "Drugs that block distal convoluted tubule magnesium reabsorption through TRPM6."
+    }
+   ]
   },
   {
    "id": "renal-w01-lec08-q15",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 08 slides",
-   "stem": "An 81-year-old woman with chronic kidney disease (estimated glomerular filtration rate 15 mL/min/1.73 m2) has taken a magnesium-containing laxative several times a day for a week for constipation. She is now drowsy and too weak to stand. Her knee and ankle reflexes are absent. Pulse is 52/min and blood pressure is 92/58 mm Hg.\n\n[[labs 0]]\n\nWhich additional laboratory finding most likely explains her presentation?",
+   "stem": "An 81-year-old woman with chronic kidney disease (estimated glomerular filtration rate 15 mL/min/1.73 m2) has taken an over-the-counter antacid-laxative several times a day for a week for constipation. She is now drowsy and too weak to stand. Her knee and ankle reflexes are absent. Pulse is 52/min and blood pressure is 92/58 mm Hg.\n\n[[labs 0]]\n\nWhich additional laboratory finding most likely explains her presentation?",
    "choices": [
     "Potassium of 7.5 mEq/L",
     "Calcium of 6.8 mg/dL",
@@ -654,18 +941,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypermagnesemia is very rare because healthy kidneys excrete magnesium readily. It occurs mainly with a large magnesium load, oral or intravenous, in someone with kidney insufficiency, exactly her situation with a magnesium laxative and severe kidney disease.</p><p>Magnesium, like calcium, stabilizes voltage-gated ion channels; in excess it suppresses neuromuscular transmission and conduction. The result is loss of deep tendon reflexes, weakness progressing to paralysis, bradycardia, hypotension and eventually cardiac arrest. Her measured potassium, calcium and phosphate are only mildly abnormal and do not explain the picture.</p>",
-    "table": null,
+    "html": "<p>Magnesium, like calcium, <b>stabilizes voltage-gated ion channels</b>, so either extreme disturbs nerve and muscle. <b>Hypermagnesemia is very rare</b> because healthy kidneys clear a load quickly; it usually needs <b>a massive oral or IV magnesium load plus renal insufficiency</b>. High magnesium depresses neuromuscular function, causing weakness, <b>loss of deep tendon reflexes</b>, paralysis and, at the extreme, cardiac arrest. Hypomagnesemia does the opposite, with muscle spasms, tetany and arrhythmias.</p><p>This woman has an eGFR of 15 and has taken an antacid-laxative several times a day for a week, the classic source of a magnesium load. Drowsiness, <b>areflexia</b>, weakness, bradycardia and hypotension fit a markedly high magnesium. The other options either cause hyperexcitability (low calcium, low magnesium) or do not explain absent reflexes.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Main features</th></tr><tr><td>Hypocalcemia</td><td>Tetany, muscle spasms, Chvostek and Trousseau signs</td></tr><tr><td>Hypercalcemia</td><td>CNS depression, muscle weakness, reduced GI motility</td></tr><tr><td>Hypomagnesemia</td><td>Muscle spasms, tetany, arrhythmias, hypokalemia</td></tr><tr><td>Hypermagnesemia</td><td>Weakness, loss of deep tendon reflexes, paralysis, cardiac arrest</td></tr><tr><td>Hypophosphatemia</td><td>Muscle weakness, confusion, delirium</td></tr></table>",
     "why": [
-     "Her measured potassium is 5.1 mEq/L, and hyperkalemia does not typically abolish reflexes with drowsiness.",
-     "Her measured calcium is normal, and low calcium causes tetany with brisk, not absent, reflexes.",
-     "Her measured phosphate is mildly high, not low.",
-     "Low magnesium causes tetany and spasms, the opposite of absent reflexes.",
+     "Hyperkalemia can cause weakness and bradycardia, but the antacid-laxative load with areflexia and drowsiness points to magnesium.",
+     "Hypocalcemia increases excitability, causing tetany and Chvostek and Trousseau signs, not absent reflexes.",
+     "Hypophosphatemia causes weakness and confusion, but failing kidneys retain phosphate rather than lose it.",
+     "Low magnesium causes spasms, tetany and arrhythmias, the opposite of areflexia.",
      ""
     ],
-    "takeaway": "Hypermagnesemia usually requires a magnesium load plus kidney insufficiency and causes loss of deep tendon reflexes, weakness, paralysis and cardiac arrest.",
+    "takeaway": "Hypermagnesemia needs a magnesium load plus kidney insufficiency and causes weakness, loss of deep tendon reflexes, paralysis and cardiac arrest.",
     "topic": "Hypermagnesemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hyperkalemia can cause weakness and bradycardia, but the antacid-laxative load with areflexia and drowsiness points to magnesium.",
+      "if_right": "peaked T waves after spironolactone is added in a patient with CKD"
+     },
+     {
+      "choice": 1,
+      "why": "Hypocalcemia increases excitability, causing tetany and Chvostek and Trousseau signs, not absent reflexes.",
+      "if_right": "perioral tingling and carpal spasm after parathyroid surgery"
+     },
+     {
+      "choice": 2,
+      "why": "Hypophosphatemia causes weakness and confusion, but failing kidneys retain phosphate rather than lose it.",
+      "if_right": "weakness and delirium on day 3 of refeeding a malnourished patient"
+     },
+     {
+      "choice": 3,
+      "why": "Low magnesium causes spasms, tetany and arrhythmias, the opposite of areflexia.",
+      "if_right": "cramps and a positive Trousseau sign after years of proton pump inhibitor use"
+     }
+    ],
+    "objective": "Recognize the causes and clinical features of hypermagnesemia",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      23,
+      36
+     ],
+     "distractors": [
+      3,
+      2,
+      16,
+      23
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -676,19 +1003,19 @@
       "Normal"
      ],
      [
-      "Potassium",
-      "5.1 mEq/L",
-      "3.5 to 5.0 mEq/L"
+      "Sodium",
+      "138 mEq/L",
+      "135 to 145 mEq/L"
      ],
      [
-      "Calcium",
-      "9.0 mg/dL",
-      "8.5 to 10.3 mg/dL"
+      "Bicarbonate",
+      "21 mEq/L",
+      "22 to 28 mEq/L"
      ],
      [
-      "Phosphate",
-      "4.8 mg/dL",
-      "2.5 to 4.5 mg/dL"
+      "Creatinine",
+      "2.9 mg/dL",
+      "0.6 to 1.1 mg/dL"
      ]
     ]
    ]
@@ -697,29 +1024,69 @@
    "id": "renal-w01-lec08-q16",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 08 slides",
-   "stem": "A 52-year-old woman has been on hemodialysis for 11 years. Her parathyroid hormone has risen steadily despite phosphate binders and vitamin D therapy, and now her calcium is high as well. She has bone pain. Imaging shows enlarged parathyroid glands.\n\n[[labs 0]]\n\nWhich drug lowers her parathyroid hormone by making the glands more sensitive to calcium?",
+   "stem": "A 52-year-old woman has been on hemodialysis for 11 years. Her parathyroid hormone has risen steadily despite phosphate binders and vitamin D therapy, and now her calcium is high as well. She has bone pain. Imaging shows enlarged parathyroid glands.\n\n[[labs 0]]\n\nWhich drug is most appropriate to lower her parathyroid hormone?",
    "choices": [
     "Alendronate",
-    "Cinacalcet",
-    "Calcitriol",
     "Tenapanor",
-    "Calcitonin"
+    "Calcitriol",
+    "Calcitonin",
+    "Cinacalcet"
    ],
-   "answer": 1,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>After years of chronic kidney disease, the parathyroid glands, stimulated by low calcium, high phosphate and low calcitriol, have enlarged and now secrete hormone autonomously, even though her calcium is high. This is tertiary hyperparathyroidism, seen mainly in end-stage kidney disease.</p><p>Cinacalcet is a calcimimetic: it acts as an agonist at the calcium-sensing receptor on parathyroid cells, so the glands behave as if calcium were higher and secrete less hormone. Calcimimetics are used for primary and tertiary hyperparathyroidism. Vitamin D analogs would worsen her high calcium and phosphate.</p>",
-    "table": null,
+    "html": "<p>Hyperparathyroidism comes in three forms. <b>Secondary hyperparathyroidism</b> is the physiologic response to chronic hypocalcemia, as in CKD. When it goes uncontrolled for years, the glands develop autonomous PTH-secreting tissue, <b>tertiary hyperparathyroidism</b>, seen almost only in end-stage kidney disease, and calcium then rises along with PTH. <b>Calcimimetics such as cinacalcet</b> are calcium-sensing receptor agonists, so the parathyroid cell reads calcium as higher than it is and <b>sequesters rather than secretes PTH</b>; they treat primary and tertiary hyperparathyroidism.</p><p>This woman has been on hemodialysis for 11 years, her PTH kept rising despite binders and vitamin D, and now <b>calcium is high with enlarged glands</b>, which is tertiary disease. Calcitriol inhibits PTH but adds intestinal calcium and phosphate absorption when both are already high. Cinacalcet lowers PTH without adding calcium.</p>",
+    "table": "<table><tr><th>Drug</th><th>Action</th><th>Use</th></tr><tr><td>Cinacalcet</td><td>Calcium-sensing receptor agonist, less PTH secreted</td><td>Primary and tertiary hyperparathyroidism</td></tr><tr><td>Calcitriol</td><td>Inhibits PTH, more intestinal calcium and phosphate absorption</td><td>Low calcitriol states</td></tr><tr><td>Phosphorus binders</td><td>Less dietary phosphate available</td><td>Hyperphosphatemia</td></tr><tr><td>Tenapanor</td><td>Inhibits enterocyte phosphate absorption</td><td>Hyperphosphatemia</td></tr><tr><td>Bisphosphonates, calcitonin</td><td>Inhibit osteoclasts</td><td>Hypercalcemia</td></tr></table>",
     "why": [
-     "Alendronate is a bisphosphonate that inhibits osteoclasts; it does not act on the parathyroid gland.",
-     "",
-     "Calcitriol suppresses parathyroid hormone but raises calcium and phosphate, which are already high.",
-     "Tenapanor blocks intestinal phosphate absorption and does not act on the parathyroid.",
-     "Calcitonin inhibits osteoclasts and does not reduce parathyroid hormone."
+     "Alendronate, a bisphosphonate, inhibits osteoclasts to lower calcium but does not act on the parathyroid gland.",
+     "Tenapanor blocks enterocyte phosphate absorption and lowers phosphate, not PTH directly.",
+     "Calcitriol inhibits PTH but raises intestinal calcium and phosphate absorption, which her high calcium and phosphate cannot tolerate.",
+     "Calcitonin inhibits osteoclasts and lowers calcium but has no effect on PTH secretion.",
+     ""
     ],
-    "takeaway": "Calcimimetics such as cinacalcet activate the parathyroid calcium-sensing receptor and treat primary and tertiary hyperparathyroidism.",
+    "takeaway": "Tertiary hyperparathyroidism in long-term dialysis (high PTH with high calcium) is treated with a calcimimetic such as cinacalcet, a CaSR agonist, not with calcitriol.",
     "topic": "Calcimimetics for hyperparathyroidism",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Alendronate, a bisphosphonate, inhibits osteoclasts to lower calcium but does not act on the parathyroid gland.",
+      "if_right": "hypercalcemia of malignancy needing osteoclast inhibition after saline"
+     },
+     {
+      "choice": 1,
+      "why": "Tenapanor blocks enterocyte phosphate absorption and lowers phosphate, not PTH directly.",
+      "if_right": "a dialysis patient with hyperphosphatemia needing less intestinal phosphate uptake"
+     },
+     {
+      "choice": 2,
+      "why": "Calcitriol inhibits PTH but raises intestinal calcium and phosphate absorption, which her high calcium and phosphate cannot tolerate.",
+      "if_right": "secondary hyperparathyroidism in CKD with low calcium and low calcitriol"
+     },
+     {
+      "choice": 3,
+      "why": "Calcitonin inhibits osteoclasts and lowers calcium but has no effect on PTH secretion.",
+      "if_right": "acute hypercalcemia needing rapid osteoclast inhibition"
+     }
+    ],
+    "objective": "Distinguish secondary and tertiary hyperparathyroidism and choose the drug that lowers PTH in tertiary disease",
+    "slides": {
+     "stem": [
+      44
+     ],
+     "answer": [
+      47,
+      40
+     ],
+     "distractors": [
+      47,
+      47,
+      41,
+      43
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -751,29 +1118,69 @@
    "id": "renal-w01-lec08-q17",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 08 slides",
-   "stem": "A 67-year-old man with squamous cell carcinoma of the lung is brought in for confusion and constipation. He has been vomiting and drinking little. Blood pressure is 98/60 mm Hg and his mucous membranes are dry.\n\n[[labs 0]]\n\nIntravenous isotonic saline is started.\n\nOnce he is volume repleted, adding a loop diuretic would lower his calcium mainly by which mechanism?",
+   "stem": "A 67-year-old man with squamous cell carcinoma of the lung is brought in for confusion and constipation. He has been vomiting and drinking little. Blood pressure is 98/60 mm Hg and his mucous membranes are dry.\n\n[[labs 0]]\n\nIntravenous isotonic saline is started.\n\nOnce he is volume repleted, which drug and mechanism pairing would further lower his calcium?",
    "choices": [
-    "Inhibiting osteoclast-mediated resorption of bone",
-    "Inhibiting calcitriol synthesis by the kidney",
-    "Activating the calcium-sensing receptor on parathyroid cells",
-    "Binding dietary calcium in the intestinal lumen",
-    "Abolishing the thick ascending limb's lumen-positive voltage"
+    "Hydrochlorothiazide: increases urinary calcium excretion",
+    "Calcitonin: stimulates osteoblast deposition of bone mineral",
+    "Furosemide: increases urinary calcium excretion",
+    "A bisphosphonate: blocks intestinal calcium absorption",
+    "Cinacalcet: blocks PTH-related protein action on bone"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>His high calcium with low phosphate and suppressed parathyroid hormone points to a parathyroid hormone-related peptide made by the tumor. Hypercalcemia also impairs urine concentration and causes vomiting, so he is volume depleted, which makes his kidneys reabsorb more calcium. Saline restores volume and increases filtered and excreted calcium.</p><p>In the thick ascending limb, NKCC2 and potassium recycling through ROMK create a lumen-positive voltage that drives about 20% of filtered calcium (and most magnesium) between cells through claudin-16. A loop diuretic blocks NKCC2, abolishes this voltage and increases urinary calcium. Bisphosphonates and calcitonin lower calcium by a different route, inhibiting osteoclasts.</p>",
-    "table": null,
+    "html": "<p>Hypercalcemia is treated by blocking its sources and opening its exits. Bone resorption is blocked with <b>bisphosphonates or calcitonin, both of which inhibit osteoclasts</b>. Renal excretion is increased with <b>saline plus a loop diuretic</b>. Saline comes first because these patients are often volume depleted, and a diuretic in a dry patient makes things worse. Once volume is restored, <b>furosemide blocks NKCC2</b> in the thick ascending limb, which <b>abolishes the lumen-positive voltage</b> that drives paracellular calcium reabsorption through claudin-16, so more calcium reaches the urine.</p><p>His <b>undetectable PTH</b> with a squamous cell lung cancer points to PTH-independent hypercalcemia of malignancy (PTH-rP or lytic lesions). That makes urine and bone the targets, not the parathyroid gland. Only one option pairs a drug with the mechanism it actually uses.</p>",
+    "table": "<table><tr><th>Drug</th><th>Mechanism</th><th>Effect on plasma calcium</th></tr><tr><td>Saline then loop diuretic</td><td>Removes thick ascending limb voltage, more urinary calcium</td><td>Lowers</td></tr><tr><td>Bisphosphonate</td><td>Inhibits osteoclasts</td><td>Lowers</td></tr><tr><td>Calcitonin</td><td>Inhibits osteoclasts (major), less intestinal calcium absorption</td><td>Lowers</td></tr><tr><td>Thiazide</td><td>More DCT calcium reabsorption</td><td>Raises</td></tr><tr><td>Cinacalcet</td><td>Calcium-sensing receptor agonist, lowers PTH</td><td>Used in primary and tertiary hyperparathyroidism</td></tr></table>",
     "why": [
-     "Osteoclast inhibition is how bisphosphonates and calcitonin act, not loop diuretics.",
-     "Loop diuretics do not act on calcitriol synthesis.",
-     "Calcium-sensing receptor agonists (calcimimetics) act on the parathyroid; his parathyroid hormone is already suppressed.",
-     "Intestinal binding describes phosphate binders, not loop diuretics.",
-     ""
+     "Thiazides increase DCT calcium reabsorption and lower urine calcium, so they would raise his plasma calcium.",
+     "Calcitonin does lower calcium, but by inhibiting osteoclasts, not by stimulating osteoblasts.",
+     "",
+     "Bisphosphonates act on bone by inhibiting osteoclasts; they do not block intestinal calcium absorption.",
+     "Cinacalcet is a calcium-sensing receptor agonist for primary and tertiary hyperparathyroidism, and his PTH is already undetectable."
     ],
-    "takeaway": "For hypercalcemia, saline restores volume and a loop diuretic increases urine calcium by abolishing the thick ascending limb's lumen-positive voltage; bisphosphonates and calcitonin inhibit osteoclasts.",
+    "takeaway": "Hypercalcemia is treated with saline first, then a loop diuretic to raise urinary calcium, plus bisphosphonates or calcitonin to inhibit osteoclasts; thiazides lower urinary calcium and worsen it.",
     "topic": "Treatment of hypercalcemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Thiazides increase DCT calcium reabsorption and lower urine calcium, so they would raise his plasma calcium.",
+      "if_right": "calcium kidney stones with hypercalciuria needing less calcium in the urine"
+     },
+     {
+      "choice": 1,
+      "why": "Calcitonin does lower calcium, but by inhibiting osteoclasts, not by stimulating osteoblasts.",
+      "if_right": "the pairing named calcitonin with inhibition of osteoclast bone resorption"
+     },
+     {
+      "choice": 3,
+      "why": "Bisphosphonates act on bone by inhibiting osteoclasts; they do not block intestinal calcium absorption.",
+      "if_right": "the pairing named a bisphosphonate with inhibition of osteoclasts"
+     },
+     {
+      "choice": 4,
+      "why": "Cinacalcet is a calcium-sensing receptor agonist for primary and tertiary hyperparathyroidism, and his PTH is already undetectable.",
+      "if_right": "a dialysis patient with tertiary hyperparathyroidism, high PTH and high calcium"
+     }
+    ],
+    "objective": "Describe the pharmacologic treatment of hypercalcemia",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      47,
+      9
+     ],
+     "distractors": [
+      11,
+      43,
+      47,
+      47
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -821,18 +1228,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hilar lymphadenopathy with noncaseating granulomas indicates sarcoidosis. Activated macrophages in granulomas express 1-alpha-hydroxylase, the enzyme that converts 25-hydroxyvitamin D into calcitriol, and unlike the kidney enzyme it is not shut off by high calcium. Calcitriol rises without control.</p><p>Calcitriol increases intestinal absorption of both calcium and phosphate and renal reabsorption of both, so calcium rises and phosphate tends to be high normal or high. The high calcium acts on the calcium-sensing receptor to suppress parathyroid hormone. Calcitriol also inhibits parathyroid hormone secretion directly. The same pattern occurs with lymphoma and other granulomatous diseases such as tuberculosis.</p>",
-    "table": null,
+    "html": "<p>Calcitriol is made in two steps: 25-hydroxylation and then <b>1-alpha-hydroxylation</b>, the regulated step normally done in the kidney under PTH stimulation. In <b>granulomatous disorders</b> such as sarcoidosis, tuberculosis, leprosy and lymphoma, the lesions have 1-alpha-hydroxylase activity that does not answer to PTH. The excess calcitriol raises <b>intestinal and renal absorption of both calcium and phosphate</b>, so calcium rises and phosphate drifts up. The high calcium and calcitriol then <b>suppress PTH</b>, through the calcium-sensing receptor and calcitriol's direct inhibition of PTH secretion.</p><p>Here hilar adenopathy, tender shin nodules and noncaseating granulomas identify a granulomatous disease, so the hypercalcemia is PTH independent. The fitting pattern is <b>low PTH, high calcitriol and phosphate in the high normal range</b>, because calcitriol adds phosphate while the loss of PTH removes a phosphaturic signal.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Calcium</th><th>Phosphate</th><th>PTH</th><th>Calcitriol</th></tr><tr><td>Primary hyperparathyroidism</td><td>High</td><td>Low</td><td>High</td><td>High</td></tr><tr><td>Granulomatous disease</td><td>High</td><td>High normal</td><td>Low</td><td>High</td></tr><tr><td>Hypoparathyroidism</td><td>Low</td><td>High</td><td>Low</td><td>Low</td></tr><tr><td>Secondary hyperparathyroidism (CKD)</td><td>Low</td><td>High</td><td>High</td><td>Low</td></tr><tr><td>FGF-23 excess</td><td>Normal</td><td>Low</td><td>Normal to high</td><td>Low</td></tr></table>",
     "why": [
-     "High parathyroid hormone with low phosphate is primary hyperparathyroidism, not sarcoidosis.",
+     "High PTH with low phosphate is primary hyperparathyroidism, and in granulomatous disease the high calcium suppresses PTH.",
      "",
-     "Low calcitriol would not explain her high calcium.",
-     "High parathyroid hormone with low calcitriol and high phosphate is the pattern of chronic kidney disease.",
-     "Low calcitriol with low phosphate does not fit a calcitriol-driven hypercalcemia."
+     "Low calcitriol with low PTH cannot raise calcium; that pattern is hypoparathyroidism with hypocalcemia.",
+     "High PTH with low calcitriol and high phosphate is secondary hyperparathyroidism of CKD, which comes with low calcium.",
+     "Low calcitriol cannot be the source of her calcium, and low phosphate argues against calcitriol excess."
     ],
-    "takeaway": "Granulomatous diseases such as sarcoidosis make calcitriol through unregulated 1-alpha-hydroxylase, causing hypercalcemia with suppressed parathyroid hormone.",
+    "takeaway": "Granulomas make calcitriol through PTH-independent 1-alpha-hydroxylase, giving hypercalcemia with suppressed PTH, high calcitriol and high-normal phosphate.",
     "topic": "Granulomatous disease and calcitriol",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "High PTH with low phosphate is primary hyperparathyroidism, and in granulomatous disease the high calcium suppresses PTH.",
+      "if_right": "hypercalcemia with hypophosphatemia from a parathyroid adenoma"
+     },
+     {
+      "choice": 2,
+      "why": "Low calcitriol with low PTH cannot raise calcium; that pattern is hypoparathyroidism with hypocalcemia.",
+      "if_right": "hypocalcemia after surgical removal of the parathyroid glands"
+     },
+     {
+      "choice": 3,
+      "why": "High PTH with low calcitriol and high phosphate is secondary hyperparathyroidism of CKD, which comes with low calcium.",
+      "if_right": "a patient with advanced CKD and hypocalcemia"
+     },
+     {
+      "choice": 4,
+      "why": "Low calcitriol cannot be the source of her calcium, and low phosphate argues against calcitriol excess.",
+      "if_right": "hypocalcemia and hypophosphatemia from poor intake and vitamin D deficiency"
+     }
+    ],
+    "objective": "Explain how granulomatous disease causes hypercalcemia through unregulated calcitriol synthesis",
+    "slides": {
+     "stem": [
+      15,
+      45
+     ],
+     "answer": [
+      45,
+      41
+     ],
+     "distractors": [
+      49,
+      44,
+      44,
+      22
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -851,18 +1299,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Ferric carboxymaltose inhibits the proteolytic breakdown of FGF-23, so FGF-23 accumulates. FGF-23 reduces the number of sodium-phosphate cotransporters in the proximal tubule, so phosphate is wasted in the urine despite a low plasma level. It also reduces intestinal phosphate absorption and inhibits renal 1-alpha-hydroxylase, so calcitriol falls instead of rising as it normally would in response to low phosphate.</p><p>Low calcitriol limits calcium absorption, which stimulates parathyroid hormone (mildly high here), and parathyroid hormone itself adds to phosphaturia. Without enough phosphate, bone cannot mineralize, causing osteomalacia with pain and weakness. The same physiology occurs in tumor-induced osteomalacia and the genetic hypophosphatemic rickets.</p>",
-    "table": null,
+    "html": "<p><b>FGF-23</b> is a phosphaturic hormone: it <b>increases renal phosphate excretion</b> by reducing Na/Pi cotransport in the proximal tubule, <b>inhibits intestinal phosphate absorption</b>, <b>inhibits calcitriol synthesis</b>, and inhibits PTH. Anything that raises circulating FGF-23 therefore produces hypophosphatemia with phosphaturia and low calcitriol, and the shortage of both <b>impairs bone mineralization</b>, rickets in children and osteomalacia in adults. Causes include genetic hypophosphatemic rickets, tumor-induced osteomalacia, and <b>ferric carboxymaltose</b>, a form of IV iron that blocks the proteolytic breakdown of FGF-23.</p><p>Here severe hypophosphatemia, normal creatinine and bone pain weeks after ferric carboxymaltose point to FGF-23 accumulation. The expected pair is a kidney <b>wasting phosphate despite a low plasma level</b> and a <b>suppressed calcitriol</b>. The mildly high PTH fits the low calcitriol.</p>",
+    "table": "<table><tr><th>Hormone</th><th>Kidney</th><th>Intestine</th><th>Other</th></tr><tr><td>PTH</td><td>More calcium reabsorption, more phosphate excretion, stimulates calcitriol</td><td>None directly</td><td>Mobilizes calcium and phosphate from bone</td></tr><tr><td>Calcitriol</td><td>More calcium and phosphate reabsorption</td><td>More calcium and phosphate absorption</td><td>Inhibits PTH</td></tr><tr><td>FGF-23</td><td>More phosphate excretion, inhibits calcitriol</td><td>Less phosphate absorption</td><td>Inhibits PTH</td></tr></table>",
     "why": [
-     "A low urine phosphate would mean the kidney is conserving phosphate, which FGF-23 prevents.",
-     "Urine phosphate is high, not low, with FGF-23 excess.",
-     "FGF-23 suppresses calcitriol rather than raising it.",
-     "FGF-23 causes phosphaturia, and calcitriol is suppressed.",
+     "Low urine phosphate means the kidney is conserving phosphate, the opposite of an FGF-23 effect.",
+     "Low urine phosphate is the opposite of what FGF-23 does in the proximal tubule.",
+     "FGF-23 inhibits calcitriol synthesis, so calcitriol is low, not high.",
+     "FGF-23 raises urine phosphate and suppresses calcitriol, so neither half of this pair fits.",
      ""
     ],
-    "takeaway": "Excess FGF-23 (ferric carboxymaltose, tumor-induced osteomalacia, genetic rickets) causes hypophosphatemia with phosphaturia and low calcitriol, impairing bone mineralization.",
+    "takeaway": "Excess FGF-23 (ferric carboxymaltose, tumor-induced osteomalacia, hypophosphatemic rickets) causes phosphaturia, hypophosphatemia and low calcitriol, impairing bone mineralization.",
     "topic": "FGF-23 excess",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low urine phosphate means the kidney is conserving phosphate, the opposite of an FGF-23 effect.",
+      "if_right": "hypophosphatemia from poor intake in chronic alcohol use with appropriate renal conservation"
+     },
+     {
+      "choice": 1,
+      "why": "Low urine phosphate is the opposite of what FGF-23 does in the proximal tubule.",
+      "if_right": "hypophosphatemia from chronic diarrhea with renal conservation and vitamin D deficiency"
+     },
+     {
+      "choice": 2,
+      "why": "FGF-23 inhibits calcitriol synthesis, so calcitriol is low, not high.",
+      "if_right": "phosphaturia from primary hyperparathyroidism, in which PTH stimulates calcitriol"
+     },
+     {
+      "choice": 3,
+      "why": "FGF-23 raises urine phosphate and suppresses calcitriol, so neither half of this pair fits.",
+      "if_right": "an insulin-driven shift of phosphate into cells with an appropriately rising calcitriol"
+     }
+    ],
+    "objective": "Explain the effects of FGF-23 excess on phosphate, calcitriol and bone mineralization",
+    "slides": {
+     "stem": [
+      22,
+      46
+     ],
+     "answer": [
+      46,
+      41
+     ],
+     "distractors": [
+      22,
+      22,
+      41,
+      16
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -910,18 +1399,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The calcium-sensing receptor is on parathyroid cells and on the basolateral side of the thick ascending limb. An activating mutation makes it read a normal calcium as high. In the parathyroid gland it suppresses hormone secretion, so parathyroid hormone is low even though the plasma calcium is low; this is one of the listed causes of hypoparathyroidism. Without parathyroid hormone, calcium falls and phosphate rises because renal phosphate excretion decreases.</p><p>In the thick ascending limb, receptor activation reduces calcium (and magnesium) reabsorption, so urine calcium is inappropriately high for her low plasma level. That combination, low parathyroid hormone with relatively high urine calcium, separates this disorder from other causes of hypocalcemia.</p>",
-    "table": null,
+    "html": "<p>The <b>calcium-sensing receptor (CaSR)</b> lets tissues read plasma calcium. On parathyroid chief cells, CaSR activation <b>suppresses PTH secretion</b>. On the thick ascending limb, CaSR activation <b>inhibits paracellular calcium and magnesium reabsorption</b>, leaving more calcium in the urine. A <b>gain-of-function CaSR mutation</b> makes both tissues behave as if calcium were high. The glands secrete too little PTH, so calcium falls and phosphate rises, which is why activating CaSR mutations are listed among the causes of hypoparathyroidism. The kidney, also misreading calcium as high, keeps excreting it.</p><p>Here lifelong cramps, maternal inheritance, hypocalcemia with hyperphosphatemia, and a gene expressed on both chief cells and thick ascending limb cells point to an activating CaSR mutation. The result is <b>low PTH with inappropriately high urine calcium</b> for her low plasma calcium. The normal magnesium and the absence of surgery, radiation or autoimmune disease make other causes of hypoparathyroidism unlikely.</p>",
+    "table": "<table><tr><th>Site of CaSR</th><th>Normal effect of calcium binding</th><th>Result of a gain-of-function mutation</th></tr><tr><td>Parathyroid chief cell</td><td>PTH sequestered, less secreted</td><td>Low PTH, hypocalcemia, high phosphate</td></tr><tr><td>Thick ascending limb</td><td>Less paracellular calcium and magnesium reabsorption</td><td>Inappropriately high urine calcium</td></tr></table>",
     "why": [
-     "High parathyroid hormone is the normal response to hypocalcemia, which the mutant receptor prevents.",
-     "The parathyroid gland is suppressed, not stimulated, by the overactive receptor.",
+     "High PTH with low urine calcium is the normal response to hypocalcemia, which a constantly activated CaSR prevents.",
+     "PTH cannot be high when the receptor that suppresses it is constantly activated.",
      "",
-     "Low urine calcium would be expected if the receptor were inactive, not overactive.",
-     "Her low calcium with high phosphate indicates deficient, not normal, parathyroid hormone effect."
+     "Low PTH fits, but the thick ascending limb CaSR is overactive too, so urine calcium is high, not low.",
+     "A constantly activated CaSR suppresses PTH below normal, and the kidney does not conserve calcium."
     ],
-    "takeaway": "Activating calcium-sensing receptor mutations cause hypoparathyroidism (low calcium, high phosphate, low parathyroid hormone) with inappropriately high urine calcium.",
+    "takeaway": "An activating CaSR mutation suppresses PTH and blocks thick ascending limb calcium reabsorption, causing hypocalcemia, hyperphosphatemia, low PTH and inappropriately high urine calcium.",
     "topic": "Calcium-sensing receptor",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "High PTH with low urine calcium is the normal response to hypocalcemia, which a constantly activated CaSR prevents.",
+      "if_right": "hypocalcemia from vitamin D deficiency with an intact parathyroid response"
+     },
+     {
+      "choice": 1,
+      "why": "PTH cannot be high when the receptor that suppresses it is constantly activated.",
+      "if_right": "secondary hyperparathyroidism in a patient also taking a loop diuretic"
+     },
+     {
+      "choice": 3,
+      "why": "Low PTH fits, but the thick ascending limb CaSR is overactive too, so urine calcium is high, not low.",
+      "if_right": "low PTH with a kidney that conserves calcium appropriately"
+     },
+     {
+      "choice": 4,
+      "why": "A constantly activated CaSR suppresses PTH below normal, and the kidney does not conserve calcium.",
+      "if_right": "a normocalcemic person with intact parathyroid and renal calcium sensing"
+     }
+    ],
+    "objective": "Explain the role of the calcium-sensing receptor in the parathyroid gland and thick ascending limb and the effect of activating mutations",
+    "slides": {
+     "stem": [
+      44
+     ],
+     "answer": [
+      40,
+      9,
+      44
+     ],
+     "distractors": [
+      44,
+      44,
+      29,
+      40
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

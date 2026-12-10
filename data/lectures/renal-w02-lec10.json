@@ -9,29 +9,69 @@
    "id": "renal-w02-lec10-q01",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 10 slides",
-   "stem": "A 58-year-old man has a contrast CT for left flank pain, which shows a 4 mm left ureteral stone. The radiologist also notes a 2.5 cm round lesion in the right kidney with a hairline-thin smooth wall, homogeneous water attenuation, no septations, no calcifications and no enhancement. He has no family history of kidney disease.\n\n[[labs 0]]\n\nWhich is the most appropriate management of the right kidney lesion?",
+   "stem": "A 58-year-old man has a contrast CT for left flank pain, which shows a 4 mm left ureteral stone. The radiologist also notes a 2.5 cm round lesion in the right kidney with a hairline-thin smooth wall, homogeneous water attenuation, no septations, no calcifications and no enhancement. Blood pressure is 124/78 mm Hg. He has no family history of kidney disease.\n\n[[labs 0]]\n\nWhich is the most appropriate management of the right kidney lesion?",
    "choices": [
     "Referral to urology for partial nephrectomy",
-    "Reassurance with no further evaluation of the lesion",
-    "Percutaneous biopsy of the lesion",
-    "Genetic testing for a polycystin gene mutation",
-    "Starting tolvaptan to limit cyst growth"
+    "Lisinopril to slow kidney cyst growth",
+    "Genetic testing for a polycystin mutation",
+    "Reassurance with no further follow-up",
+    "Tolvaptan to slow cyst growth"
    ],
-   "answer": 1,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Kidney cysts are fluid-filled sacs, broadly simple or complex. Simple cysts are round and smooth with thin, sharply demarcated walls and homogeneous contents; they usually cause no symptoms, are found incidentally (an incidentaloma), become more common with age and in men, and make up about 70% of kidney masses.</p><p>His lesion has every feature of a Bosniak class I cyst: hairline-thin wall, water attenuation, no septa, calcifications or enhancement. Class I lesions have essentially 0% malignant potential, so reassurance is appropriate. Surgery is reserved for lesions with features that raise malignant risk (thick or irregular walls or septa with enhancement, enhancing soft tissue).</p>",
-    "table": "<table><tr><th>Bosniak class</th><th>Imaging features</th><th>Malignant</th></tr><tr><td>I</td><td>Hairline-thin wall, water attenuation, no septa, calcification or enhancement</td><td>About 0%</td></tr><tr><td>II</td><td>Few thin septa, fine calcification, or small sharply marginated high-attenuation nonenhancing lesion</td><td>About 0%</td></tr><tr><td>IIF</td><td>Minimally thickened or more septa, thick or nodular calcification</td><td>About 5%</td></tr><tr><td>III</td><td>Thickened or irregular walls or septa with measurable enhancement</td><td>About 50%</td></tr><tr><td>IV</td><td>Enhancing soft-tissue components (nodules)</td><td>About 100%</td></tr></table>",
+    "html": "<p>Kidney cysts are sorted as <b>simple or complex</b>, because that distinction sets the risk of malignant potential. Simple cysts are round and smooth with thin, sharply demarcated walls and homogeneous contents; they are usually found incidentally, become more common with age and in men, and make up roughly 70% of kidney masses. The <b>Bosniak system</b> grades cysts on imaging from class I (about 0% malignant) through II, IIF, III and IV (about 100%), and only high-risk lesions go to urology for partial or total nephrectomy.</p><p>This lesion has every class I feature: a <b>hairline-thin wall</b>, water attenuation, and <b>no septa, calcification or enhancement</b>. With essentially no malignant potential, the right answer is <b>reassurance</b>. A solitary simple cyst in a normotensive man with no family history also gives no reason to think of hereditary cystic disease, so polycystin testing, ACE inhibition and tolvaptan have no role.</p>",
+    "table": "<table><tr><th>Bosniak class</th><th>Imaging features</th><th>Malignant</th></tr><tr><td>I</td><td>Hairline-thin wall, water attenuation, no septa, calcification or enhancement</td><td>About 0%</td></tr><tr><td>II</td><td>Few thin septa, fine calcification, or small sharply marginated high-attenuation nonenhancing lesion</td><td>About 0%</td></tr><tr><td>IIF</td><td>Minimally thickened or more septa, thick or nodular calcification, only perceived enhancement</td><td>About 5%</td></tr><tr><td>III</td><td>Thickened or irregular walls or septa with measurable enhancement</td><td>About 50%</td></tr><tr><td>IV</td><td>Enhancing soft-tissue components (nodules)</td><td>About 100%</td></tr></table>",
     "why": [
-     "Nephrectomy is for high-risk complex lesions (Bosniak III and IV), not a simple cyst.",
+     "Nephrectomy is reserved for high-risk complex lesions, and a class I cyst has about 0% malignant potential.",
+     "ACE inhibitors treat hypertension in ADPKD; he is normotensive with a single benign cyst.",
+     "One simple cyst without a family history or enlarged kidneys does not suggest a polycystin disorder.",
      "",
-     "Biopsy is not needed for a lesion with no features of malignant potential.",
-     "A single simple cyst with no family history does not suggest hereditary polycystic disease.",
-     "Tolvaptan is for high-risk ADPKD with rapid cyst growth, not an incidental simple cyst."
+     "Tolvaptan is only for ADPKD patients at high risk by total kidney volume for age."
     ],
-    "takeaway": "A Bosniak I simple cyst (thin wall, water attenuation, no septa, calcification or enhancement) has essentially no malignant potential and needs only reassurance.",
+    "takeaway": "A Bosniak I cyst (hairline-thin wall, water attenuation, no septa, calcification or enhancement) has about 0% malignant potential and needs only reassurance.",
     "topic": "Simple renal cyst",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nephrectomy is reserved for high-risk complex lesions, and a class I cyst has about 0% malignant potential.",
+      "if_right": "a cyst with thickened, irregular, measurably enhancing walls or an enhancing soft-tissue nodule"
+     },
+     {
+      "choice": 1,
+      "why": "ACE inhibitors treat hypertension in ADPKD; he is normotensive with a single benign cyst.",
+      "if_right": "a hypertensive adult with bilaterally enlarged polycystic kidneys and an affected parent"
+     },
+     {
+      "choice": 2,
+      "why": "One simple cyst without a family history or enlarged kidneys does not suggest a polycystin disorder.",
+      "if_right": "a young adult with innumerable bilateral cysts, enlarged kidneys and a parent on dialysis"
+     },
+     {
+      "choice": 4,
+      "why": "Tolvaptan is only for ADPKD patients at high risk by total kidney volume for age.",
+      "if_right": "a young ADPKD patient in class 1C to 1E with preserved GFR"
+     }
+    ],
+    "objective": "Bosniak System",
+    "slides": {
+     "stem": [
+      3,
+      4
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      18,
+      13,
+      18
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -69,20 +109,65 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Complex cysts show internal septations, calcifications, thickened walls and vascularity (enhancement), and the more complex the cyst, the higher the risk of malignancy. The Bosniak system sorts cysts by malignant potential on imaging.</p><p>Thickened, irregular walls and septa with measurable enhancement make this a Bosniak class III lesion, about 50% of which are malignant (class IV, with enhancing soft-tissue nodules, approaches 100%). Lesions at high risk of malignancy are managed by urology and often require partial or total nephrectomy.</p>",
-    "table": null,
+    "html": "<p>Complex cysts carry <b>internal septations, calcifications, thickened walls and vascularity</b>, and the risk of malignancy rises with each added feature. The Bosniak system turns those imaging findings into a risk class. The key dividing line is enhancement: classes II and IIF allow septa and even nodular calcification with only perceived enhancement, <b>class III</b> is the first with <b>measurable enhancement of thickened or irregular walls or septa</b> (about 50% malignant), and class IV adds enhancing soft-tissue nodules (about 100%).</p><p>This 4 cm cyst has thick, irregular, measurably enhancing walls and septa but no solid nodule, which places it in class III. Lesions at <b>high risk of malignant potential</b> are managed by <b>urology</b> and often need <b>partial or total nephrectomy</b>. Calling it benign or waiting years risks missing a cancer half the time.</p>",
+    "table": "<table><tr><th>Bosniak class</th><th>Imaging features</th><th>Malignant</th></tr><tr><td>I</td><td>Hairline-thin wall, water attenuation, no septa, calcification or enhancement</td><td>About 0%</td></tr><tr><td>II</td><td>Few thin septa, fine calcification, or small sharply marginated high-attenuation nonenhancing lesion</td><td>About 0%</td></tr><tr><td>IIF</td><td>Minimally thickened or more septa, thick or nodular calcification, only perceived enhancement</td><td>About 5%</td></tr><tr><td>III</td><td>Thickened or irregular walls or septa with measurable enhancement</td><td>About 50%</td></tr><tr><td>IV</td><td>Enhancing soft-tissue components (nodules)</td><td>About 100%</td></tr></table>",
     "why": [
-     "Most cysts are benign, but this one has features with about 50% malignant potential.",
-     "Waiting years would delay treatment of a lesion that is malignant about half the time.",
-     "ACE inhibitors treat hypertension in ADPKD; they do not address a possibly malignant complex cyst.",
+     "Most cysts are benign, but measurable enhancement of thick septa makes this one about 50% malignant.",
+     "A lesion that is malignant about half the time is not left for years of surveillance.",
+     "ACE inhibitors treat hypertension in ADPKD and do nothing for a possibly malignant complex cyst.",
      "",
-     "A single complex cyst in an older adult is a malignancy question, not a hereditary cystic disease."
+     "A single complex cyst in an older adult raises cancer risk, not hereditary cystic disease."
     ],
-    "takeaway": "Complex cysts with thickened, irregular, enhancing walls or septa (Bosniak III) or enhancing nodules (Bosniak IV) are high risk and are referred to urology for partial or total nephrectomy.",
+    "takeaway": "Bosniak III (thickened or irregular walls or septa with measurable enhancement, about 50% malignant) and IV (enhancing nodules) are high risk and go to urology for nephrectomy.",
     "topic": "Complex cyst and Bosniak classification",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Most cysts are benign, but measurable enhancement of thick septa makes this one about 50% malignant.",
+      "if_right": "a round, hairline-thin, homogeneous, nonenhancing cyst"
+     },
+     {
+      "choice": 1,
+      "why": "A lesion that is malignant about half the time is not left for years of surveillance.",
+      "if_right": "a cyst with a few thin septa and fine calcification but no measurable enhancement"
+     },
+     {
+      "choice": 2,
+      "why": "ACE inhibitors treat hypertension in ADPKD and do nothing for a possibly malignant complex cyst.",
+      "if_right": "a hypertensive ADPKD patient needing blood pressure control"
+     },
+     {
+      "choice": 4,
+      "why": "A single complex cyst in an older adult raises cancer risk, not hereditary cystic disease.",
+      "if_right": "bilateral innumerable cysts in a young adult with an affected parent"
+     }
+    ],
+    "objective": "Risk of malignancy",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      6,
+      18,
+      13
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w02-lec10/q02_fig.jpg",
+     "slide": 6,
+     "caption": "Bosniak classes I to IV with features and approximate malignant risk"
+    }
+   ],
    "labs": [
     [
      [
@@ -118,18 +203,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Autosomal recessive polycystic kidney disease (ARPKD) is caused by mutations in PKHD1 (polycystic kidney and hepatic disease 1), which encodes fibrocystin, a protein important in ciliary function. Loss of function drives cyst growth in the kidneys and the hepatobiliary tract. Healthy carrier parents with no family history fit recessive inheritance (carrier frequency about 1 in 70).</p><p>ARPKD is often found on prenatal ultrasound at about 24 weeks or later: enlarged kidneys, compressed lungs, oligohydramnios and loss of corticomedullary differentiation. Neonates often have respiratory distress from underdeveloped lungs, feeding problems from kidney compression, and hyponatremia from a defect in free water excretion.</p>",
-    "table": null,
+    "html": "<p>Three hereditary cystic diseases are separated by inheritance, gene and age of onset. <b>ARPKD</b> is autosomal recessive, caused by <b>PKHD1</b> mutations affecting <b>fibrocystin</b>, a protein important in ciliary function, so cysts form in both the kidneys and the hepatobiliary tract. ADPKD (PKD1 or PKD2, polycystin 1 or 2) and ADTKD (UMOD, uromodulin) are dominant and usually show up in adults.</p><p>ARPKD is often found on <b>prenatal ultrasound at about 24 weeks or later</b>: enlarged kidneys, compressed lungs, <b>oligohydramnios</b> and loss of corticomedullary differentiation. Neonates have respiratory distress from underdeveloped lungs and hyponatremia from impaired free water excretion, exactly as here. <b>Healthy parents with normal kidneys</b> fit carriers of a recessive gene (carrier frequency about 1 in 70), which argues against both dominant diseases.</p>",
+    "table": "<table><tr><th>Disease</th><th>Inheritance</th><th>Gene and protein</th><th>Typical picture</th></tr><tr><td>ARPKD</td><td>Recessive (healthy carrier parents)</td><td>PKHD1, fibrocystin</td><td>Prenatal or childhood: enlarged kidneys, oligohydramnios, hepatic fibrosis and portal hypertension</td></tr><tr><td>ADTKD</td><td>Dominant</td><td>UMOD, uromodulin (thick ascending limb)</td><td>Early gout, bland urine, normal blood pressure, shrinking kidneys</td></tr><tr><td>ADPKD</td><td>Dominant</td><td>PKD1 or PKD2, polycystin 1 or 2</td><td>Adult: enlarging cystic kidneys, hypertension, hematuria, extrarenal cysts and aneurysms</td></tr></table>",
     "why": [
      "",
-     "PKD1 causes autosomal dominant PKD, which would usually show an affected parent and presents in adulthood.",
-     "UMOD causes autosomal dominant tubulointerstitial kidney disease with gout and small kidneys, not neonatal enlarged kidneys.",
-     "COL4A5 causes X-linked Alport syndrome, a basement membrane disease without massive cystic kidneys.",
-     "PKD2 causes the milder form of autosomal dominant PKD, not a neonatal recessive presentation."
+     "PKD1 disease is dominant, so a parent would usually be affected, and it presents in adulthood.",
+     "UMOD disease causes early gout and small kidneys in young adults, not massive neonatal kidneys.",
+     "Type IV collagen disease is a basement membrane disorder with hematuria, not huge cystic kidneys at birth.",
+     "PKD2 causes the milder, later form of dominant polycystic disease."
     ],
-    "takeaway": "ARPKD is caused by PKHD1 (fibrocystin) mutations and presents prenatally or in infancy with enlarged kidneys, oligohydramnios and pulmonary hypoplasia.",
+    "takeaway": "ARPKD is autosomal recessive (PKHD1, fibrocystin) and presents prenatally with enlarged kidneys, oligohydramnios and pulmonary hypoplasia in a child of healthy carrier parents.",
     "topic": "ARPKD genetics",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "PKD1 disease is dominant, so a parent would usually be affected, and it presents in adulthood.",
+      "if_right": "an adult with enlarging cystic kidneys, hypertension and a parent on dialysis"
+     },
+     {
+      "choice": 2,
+      "why": "UMOD disease causes early gout and small kidneys in young adults, not massive neonatal kidneys.",
+      "if_right": "a young man with teenage gout, bland urine, small kidneys and an affected father"
+     },
+     {
+      "choice": 3,
+      "why": "Type IV collagen disease is a basement membrane disorder with hematuria, not huge cystic kidneys at birth.",
+      "if_right": "a boy with hematuria, hearing loss and a split, laminated basement membrane"
+     },
+     {
+      "choice": 4,
+      "why": "PKD2 causes the milder, later form of dominant polycystic disease.",
+      "if_right": "an adult with ADPKD whose cysts grow slowly and who reaches end-stage disease later than PKD1"
+     }
+    ],
+    "objective": "Genetics/Inheritance",
+    "slides": {
+     "stem": [
+      8,
+      9
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      13,
+      11,
+      14,
+      14
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -148,18 +273,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Autosomal dominant tubulointerstitial kidney disease (ADTKD) is caused by UMOD mutations affecting uromodulin (Tamm-Horsfall protein), which is made in the thick ascending limb of the loop of Henle. Clinically it causes hyperuricemia (up to 75%) and gout (50 to 60%), often in the teens or early adulthood, plus progressive CKD with a median age of end-stage disease around 45.</p><p>Patients are typically normotensive with no hematuria or proteinuria, and the kidneys shrink over time; corticomedullary cysts may appear but are neither sensitive nor specific. His early gout, bland urine, small kidneys and a dominant family pattern fit ADTKD rather than the polycystic diseases, which enlarge the kidneys.</p>",
-    "table": null,
+    "html": "<p><b>ADTKD</b> is autosomal dominant and caused by <b>UMOD</b> mutations affecting <b>uromodulin</b> (Tamm-Horsfall protein), which is made in the <b>thick ascending limb</b> of the loop of Henle. Faulty uromodulin impairs trafficking of NKCC, causing natriuresis and mild volume contraction, so the proximal tubule reabsorbs more sodium and urate. That is why uric acid is high in up to 75% of patients and gout appears in 50 to 60%, often in the teens or early adulthood (median onset 25).</p><p>The kidney picture is quiet: progressive CKD (median end-stage disease about 45), <b>normal blood pressure with no hematuria or proteinuria</b>, and kidneys that shrink over time; corticomedullary cysts may be present but are neither sensitive nor specific. This man has early gout, a father with early gout and dialysis, bland urine and small kidneys. The polycystic diseases enlarge the kidneys instead.</p>",
+    "table": "<table><tr><th>Disease</th><th>Inheritance</th><th>Gene and protein</th><th>Typical picture</th></tr><tr><td>ARPKD</td><td>Recessive (healthy carrier parents)</td><td>PKHD1, fibrocystin</td><td>Prenatal or childhood: enlarged kidneys, oligohydramnios, hepatic fibrosis and portal hypertension</td></tr><tr><td>ADTKD</td><td>Dominant</td><td>UMOD, uromodulin (thick ascending limb)</td><td>Early gout, bland urine, normal blood pressure, shrinking kidneys</td></tr><tr><td>ADPKD</td><td>Dominant</td><td>PKD1 or PKD2, polycystin 1 or 2</td><td>Adult: enlarging cystic kidneys, hypertension, hematuria, extrarenal cysts and aneurysms</td></tr></table>",
     "why": [
-     "Fibrocystin defects cause ARPKD, which presents in infancy or childhood with enlarged kidneys and liver disease.",
-     "Polycystin 1 defects cause ADPKD, with large cystic kidneys, hypertension and hematuria rather than early gout.",
+     "Fibrocystin disease is recessive and appears in infancy or childhood with enlarged kidneys and liver fibrosis.",
+     "Polycystin 1 disease enlarges the kidneys and causes hypertension and hematuria, not early gout with small kidneys.",
      "",
-     "Type IV collagen disease presents with hematuria, which he does not have.",
-     "APOL1 disease is a podocyte injury with proteinuria, and his urine is bland."
+     "Type IV collagen disease causes hematuria, and his urine is bland.",
+     "Podocyte injury produces proteinuria, and his albumin-to-creatinine ratio is normal."
     ],
-    "takeaway": "ADTKD (UMOD, uromodulin made in the thick ascending limb) causes early gout and progressive CKD with bland urine, normal blood pressure and shrinking kidneys.",
+    "takeaway": "ADTKD (UMOD, uromodulin from the thick ascending limb) causes early gout and progressive CKD with bland urine, normal blood pressure and small kidneys.",
     "topic": "ADTKD protein defect",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fibrocystin disease is recessive and appears in infancy or childhood with enlarged kidneys and liver fibrosis.",
+      "if_right": "a child of healthy parents with enlarged echogenic kidneys and portal hypertension"
+     },
+     {
+      "choice": 1,
+      "why": "Polycystin 1 disease enlarges the kidneys and causes hypertension and hematuria, not early gout with small kidneys.",
+      "if_right": "a hypertensive adult with hematuria and large kidneys full of cysts"
+     },
+     {
+      "choice": 3,
+      "why": "Type IV collagen disease causes hematuria, and his urine is bland.",
+      "if_right": "a young man with hematuria, hearing loss and lens abnormalities"
+     },
+     {
+      "choice": 4,
+      "why": "Podocyte injury produces proteinuria, and his albumin-to-creatinine ratio is normal.",
+      "if_right": "a patient with heavy proteinuria and a podocytopathy on biopsy"
+     }
+    ],
+    "objective": "Genetics/Inheritance",
+    "slides": {
+     "stem": [
+      11,
+      12
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      8,
+      13,
+      12,
+      12
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -202,18 +367,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Bilaterally enlarged cystic kidneys with hypertension, flank pain, hematuria and an affected parent fit autosomal dominant polycystic kidney disease (ADPKD), caused by PKD1 or PKD2 mutations affecting polycystin 1 or 2. Impaired ciliary function increases cell proliferation and fluid secretion, so cysts grow and the kidneys enlarge over a lifetime.</p><p>ADPKD has renal manifestations (hypertension, CKD, hematuria, cyst infection, a concentrating defect, kidney stones) and extrarenal ones: liver or pancreas cysts, intracranial aneurysm, cardiac valve involvement, seminal vesicle cysts, diverticula and abdominal wall hernias. Of the choices, only intracranial aneurysm belongs to ADPKD.</p>",
-    "table": null,
+    "html": "<p><b>ADPKD</b> is autosomal dominant, caused by <b>PKD1 or PKD2</b> mutations affecting polycystin 1 or 2. Impaired ciliary function increases cell proliferation and fluid secretion, so cysts grow and the kidneys enlarge across a lifetime; the larger the kidneys, the more significant the manifestations. PKD1 accounts for about 85% of cases and is more severe than PKD2.</p><p>Renal manifestations are hypertension, CKD, hematuria, cyst infection, a concentrating defect and stones. The <b>extrarenal</b> list is what gets tested: <b>liver or pancreas cysts</b>, <b>intracranial aneurysm</b>, cardiac valve involvement, seminal vesicle cysts, diverticula and abdominal wall hernias. Her enlarged cystic kidneys, flank pain, hematuria and an affected mother make the diagnosis, and only intracranial aneurysm on the list belongs to it.</p>",
+    "table": "<table><tr><th>ADPKD renal</th><th>ADPKD extrarenal</th></tr><tr><td>Hypertension</td><td>Liver or pancreas cysts</td></tr><tr><td>Chronic kidney disease</td><td>Intracranial aneurysm</td></tr><tr><td>Hematuria</td><td>Cardiac valve involvement</td></tr><tr><td>Cyst infection</td><td>Seminal vesicle cysts</td></tr><tr><td>Urine concentrating defect</td><td>Diverticula</td></tr><tr><td>Kidney stones</td><td>Abdominal wall hernias</td></tr></table>",
     "why": [
-     "Sensorineural hearing loss belongs to Alport syndrome (type IV collagen), not ADPKD.",
-     "Adolescent gout is the hallmark of ADTKD (uromodulin), not ADPKD.",
-     "Hepatic fibrosis with portal hypertension is the liver disease of ARPKD in children.",
-     "Anterior lens abnormalities belong to Alport syndrome.",
+     "Sensorineural hearing loss belongs to type IV collagen disease, not polycystin disease.",
+     "Gout in adolescence is the hallmark of UMOD disease, which shrinks the kidneys.",
+     "Hepatic fibrosis with portal hypertension is the liver disease of recessive ARPKD in children.",
+     "Anterior lens abnormalities belong to type IV collagen disease.",
      ""
     ],
-    "takeaway": "ADPKD extrarenal manifestations include liver and pancreas cysts, intracranial aneurysm, valve disease, seminal vesicle cysts, diverticula and hernias.",
+    "takeaway": "ADPKD extrarenal manifestations are liver and pancreas cysts, intracranial aneurysm, valve involvement, seminal vesicle cysts, diverticula and abdominal wall hernias.",
     "topic": "ADPKD extrarenal manifestations",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Sensorineural hearing loss belongs to type IV collagen disease, not polycystin disease.",
+      "if_right": "a young man with hematuria, hearing loss and an affected maternal uncle"
+     },
+     {
+      "choice": 1,
+      "why": "Gout in adolescence is the hallmark of UMOD disease, which shrinks the kidneys.",
+      "if_right": "a young adult with teenage gout, bland urine, small kidneys and an affected parent"
+     },
+     {
+      "choice": 2,
+      "why": "Hepatic fibrosis with portal hypertension is the liver disease of recessive ARPKD in children.",
+      "if_right": "a child of healthy parents with enlarged kidneys, splenomegaly and low platelets"
+     },
+     {
+      "choice": 3,
+      "why": "Anterior lens abnormalities belong to type IV collagen disease.",
+      "if_right": "a boy with hematuria, hearing loss and an abnormally shaped lens"
+     }
+    ],
+    "objective": "Renal and Extrarenal Manifestations",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      14,
+      12,
+      9,
+      14
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -251,18 +456,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypertension management in ADPKD follows the HALT-PKD study and applies to every patient: a low blood pressure goal, an ACE inhibitor or an ARB as the usual first drug (never both together), and dietary sodium limited to under 2 g a day.</p><p>Tolvaptan is reserved for patients identified as high risk by total kidney volume for age (classes 1C, 1D and 1E, with rapid cyst growth). He is class 1B, which is slow growth and low risk, so tolvaptan is not indicated, but his blood pressure still needs treatment now.</p>",
+    "html": "<p>ADPKD management has a part for everyone and a part for the high-risk few. <b>For all patients</b>, hypertension is treated according to the <b>HALT-PKD study</b>: a blood pressure goal under 110/75, an <b>ACE inhibitor or an ARB</b> to start (<b>never both together</b>), and <b>dietary sodium under 2 g a day</b>.</p><p>Tolvaptan is added only for patients judged high risk by total kidney volume for age, classes 1C, 1D and 1E, whose rapid cyst growth predicts early end-stage disease. This man is <b>class 1B</b>, slow growth and low risk, so tolvaptan is not indicated, but his pressure of 148/94 is far above goal and his salt intake is high. Lisinopril with sodium restriction treats what he has now.</p>",
     "table": null,
     "why": [
-     "Tolvaptan is for high-risk classes 1C to 1E; class 1B is slow growth and low risk.",
+     "Tolvaptan is reserved for classes 1C to 1E, and class 1B is slow growth with low risk.",
      "",
      "An ACE inhibitor and an ARB should not be used together.",
-     "His blood pressure is above goal now, and treatment applies to all patients regardless of GFR.",
+     "His pressure is above goal now, and blood pressure treatment applies to every ADPKD patient.",
      "Nephrectomy is not a treatment for hypertension in early ADPKD."
     ],
-    "takeaway": "In ADPKD, hypertension is treated in every patient with an ACE inhibitor or ARB (not both) and sodium restriction under 2 g a day; tolvaptan is only for high-risk patients.",
+    "takeaway": "Every hypertensive ADPKD patient gets an ACE inhibitor or ARB (not both), a goal under 110/75 and sodium under 2 g a day; tolvaptan is only for high-risk classes 1C to 1E.",
     "topic": "Blood pressure management in ADPKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tolvaptan is reserved for classes 1C to 1E, and class 1B is slow growth with low risk.",
+      "if_right": "a young patient whose total kidney volume for age places him in class 1D or 1E"
+     },
+     {
+      "choice": 2,
+      "why": "An ACE inhibitor and an ARB should not be used together.",
+      "if_right": "a patient with lisinopril cough who is switched to losartan alone, not given both"
+     },
+     {
+      "choice": 3,
+      "why": "His pressure is above goal now, and blood pressure treatment applies to every ADPKD patient.",
+      "if_right": "a patient already below the HALT-PKD goal of 110/75"
+     },
+     {
+      "choice": 4,
+      "why": "Nephrectomy is not a treatment for hypertension in early ADPKD.",
+      "if_right": "a lesion with enhancing soft-tissue nodules suspicious for cancer"
+     }
+    ],
+    "objective": "Treatment",
+    "slides": {
+     "stem": [
+      17,
+      18
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      18,
+      18,
+      18,
+      6
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -300,18 +545,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His history (kidney disease from infancy, a concentrating defect with polyuria and polydipsia, early hypertension, progressive CKD and unaffected parents) fits autosomal recessive polycystic kidney disease (ARPKD). ARPKD affects both the kidneys and the hepatobiliary tract, because fibrocystin dysfunction also drives cyst formation and bile duct dilatation in the liver.</p><p>In children the liver disease shows as hepatomegaly, bile duct dilatation and hepatic fibrosis, which leads to portal hypertension. His splenomegaly and low platelets (splenic sequestration) with preserved liver synthetic function point to portal hypertension, and hematemesis from varices is its classic bleed. That is why management includes serial labs and imaging for splenomegaly as a sign of portal hypertension.</p>",
-    "table": null,
+    "html": "<p>ARPKD presents along an age spectrum: about a third before age 1, a third between 1 and 20, and a third after 20. In infants and children it shows as <b>polyuria and polydipsia</b> from a concentrating defect, metabolic acidosis, early hypertension and progressive loss of kidney function. Because fibrocystin also governs the bile ducts, the liver is involved too: <b>hepatomegaly, bile duct dilatation and hepatic fibrosis</b>, which leads to <b>portal hypertension</b>.</p><p>This boy has lifelong kidney disease with healthy parents and a sibling, a firm liver, a <b>large spleen with low platelets</b> and preserved albumin and bilirubin. That is portal hypertension with intact synthetic function, and hematemesis is its bleed. This is why ARPKD follow-up includes <b>serial imaging for splenomegaly</b> as a sign of portal hypertension.</p>",
+    "table": "<table><tr><th>Disease</th><th>Inheritance</th><th>Gene and protein</th><th>Typical picture</th></tr><tr><td>ARPKD</td><td>Recessive (healthy carrier parents)</td><td>PKHD1, fibrocystin</td><td>Prenatal or childhood: enlarged kidneys, oligohydramnios, hepatic fibrosis and portal hypertension</td></tr><tr><td>ADTKD</td><td>Dominant</td><td>UMOD, uromodulin (thick ascending limb)</td><td>Early gout, bland urine, normal blood pressure, shrinking kidneys</td></tr><tr><td>ADPKD</td><td>Dominant</td><td>PKD1 or PKD2, polycystin 1 or 2</td><td>Adult: enlarging cystic kidneys, hypertension, hematuria, extrarenal cysts and aneurysms</td></tr></table>",
     "why": [
-     "Uremic bleeding does not explain an enlarged spleen and low platelet count with only mild CKD.",
-     "Hepatic cysts are an extrarenal feature of ADPKD in adults, and they do not explain splenomegaly.",
-     "Intracranial aneurysm belongs to ADPKD and causes subarachnoid hemorrhage, not hematemesis.",
-     "Nothing points to peptic ulcer, and it would not cause splenomegaly or thrombocytopenia.",
+     "Uremic platelet dysfunction does not explain splenomegaly and a low platelet count with only moderate CKD.",
+     "Liver cysts are an adult ADPKD feature and do not cause splenomegaly or variceal bleeding.",
+     "Intracranial aneurysm belongs to ADPKD and bleeds into the subarachnoid space, not the gut.",
+     "Nothing points to an ulcer, and an ulcer would not enlarge the spleen or lower platelets.",
      ""
     ],
-    "takeaway": "ARPKD involves the liver: hepatic fibrosis and bile duct dilatation lead to portal hypertension, so splenomegaly is monitored as its sign.",
+    "takeaway": "ARPKD involves the liver: hepatic fibrosis causes portal hypertension, so splenomegaly with thrombocytopenia and variceal bleeding appear in childhood.",
     "topic": "ARPKD hepatic complications",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Uremic platelet dysfunction does not explain splenomegaly and a low platelet count with only moderate CKD.",
+      "if_right": "an adult with advanced uremia, a normal spleen and normal platelet count who oozes after procedures"
+     },
+     {
+      "choice": 1,
+      "why": "Liver cysts are an adult ADPKD feature and do not cause splenomegaly or variceal bleeding.",
+      "if_right": "an adult with ADPKD and many liver cysts causing right upper quadrant pain"
+     },
+     {
+      "choice": 2,
+      "why": "Intracranial aneurysm belongs to ADPKD and bleeds into the subarachnoid space, not the gut.",
+      "if_right": "an adult with ADPKD and a sudden severe headache"
+     },
+     {
+      "choice": 3,
+      "why": "Nothing points to an ulcer, and an ulcer would not enlarge the spleen or lower platelets.",
+      "if_right": "a patient with epigastric pain and NSAID use with a normal spleen"
+     }
+    ],
+    "objective": "Epidemiology and clinical features",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9,
+      10
+     ],
+     "distractors": [
+      9,
+      14,
+      14,
+      9
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -348,31 +633,73 @@
    "id": "renal-w02-lec10-q08",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 10 slides",
-   "stem": "Five patients with ADPKD are seen in a nephrology clinic. Each has had MRI with total kidney volume (right plus left, from the ellipsoid formula) plotted against age, and none has a contraindication to treatment.\n\nWhich patient is the best candidate for tolvaptan?",
+   "stem": "Five patients with ADPKD are seen in a nephrology clinic. Each has had MRI with height-adjusted total kidney volume (HtTKV, right plus left kidney, from the ellipsoid formula). The reference chart of HtTKV against age used in the clinic is shown. None has a contraindication to treatment.\n\nWhich patient is the best candidate for tolvaptan?",
    "choices": [
-    "A 71-year-old woman in class 1A with an estimated GFR of 52",
-    "A 39-year-old man in class 1B with an estimated GFR of 88",
-    "A 45-year-old woman in class 1A with an estimated GFR of 75",
-    "A 29-year-old man in class 1D with an estimated GFR of 94",
-    "A 66-year-old man in class 1B with an estimated GFR of 47"
+    "A 68-year-old woman with an HtTKV of 750 mL/m and an eGFR of 49",
+    "A 30-year-old man with an HtTKV of 280 mL/m and an eGFR of 96",
+    "A 45-year-old woman with an HtTKV of 220 mL/m and an eGFR of 82",
+    "A 30-year-old man with an HtTKV of 700 mL/m and an eGFR of 94",
+    "A 60-year-old man with an HtTKV of 600 mL/m and an eGFR of 58"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>In ADPKD, cyst growth increases total kidney volume (TKV), and TKV growth drives GFR decline. Measuring TKV on CT or MRI and plotting it against age sorts patients into risk classes: 1A and 1B mean slow cyst growth with a low risk of progressing to end-stage disease, while 1C, 1D and 1E mean rapid growth and high risk.</p><p>High-risk patients can be treated with tolvaptan to slow cyst growth, which delays end-stage disease, and those who start early benefit the most. A young man in class 1D who still has a normal GFR is the ideal candidate. A low GFR in an older patient in a slow class reflects slow, long-standing disease, not rapid growth.</p>",
-    "table": null,
+    "html": "<p>In ADPKD, <b>cyst growth raises total kidney volume</b>, and TKV growth drives GFR decline. TKV is calculated from CT or MRI (ellipsoid formula in three planes, right plus left) and <b>plotted against age</b>, because the same volume means very different growth rates at 30 and at 68. <b>Classes 1A and 1B</b> are slow cyst growth with low risk of end-stage disease; <b>classes 1C, 1D and 1E</b> are rapid growth and high risk.</p><p>High-risk patients can be treated with tolvaptan to slow cyst growth and delay end-stage disease, and <b>those who start early benefit most</b>. Plotted on the chart, the 30-year-old with 700 mL/m sits in class 1D, while the 60-year-old with 600 and the 68-year-old with 750 both fall in class 1B despite similar or larger volumes. A low GFR in an older patient in a slow class reflects decades of slow disease, not the rapid growth tolvaptan targets.</p>",
+    "table": "<table><tr><th>Class</th><th>Cyst growth</th><th>Risk of end-stage disease</th><th>Tolvaptan</th></tr><tr><td>1A, 1B</td><td>Slow</td><td>Low</td><td>Not indicated</td></tr><tr><td>1C, 1D, 1E</td><td>Rapid</td><td>High</td><td>Consider, best started early</td></tr></table>",
     "why": [
-     "Class 1A is slow growth, and her age and GFR reflect slowly progressive disease that tolvaptan is not meant for.",
-     "Class 1B is slow growth with a low risk of progression.",
-     "Class 1A is the lowest-risk group.",
+     "At 68, 750 mL/m falls in class 1B, slow growth; the largest volume here is not the fastest-growing.",
+     "At 30, 280 mL/m plots in class 1B, slow growth with low risk.",
+     "At 45, 220 mL/m plots in class 1A, the lowest-risk group.",
      "",
-     "His reduced GFR at 66 in class 1B reflects slow disease over decades, not the rapid growth tolvaptan targets."
+     "At 60, 600 mL/m plots in class 1B, so the reduced GFR reflects slow, long-standing disease."
     ],
-    "takeaway": "Total kidney volume for age identifies high-risk ADPKD (classes 1C to 1E), and those patients benefit most from tolvaptan started early.",
+    "takeaway": "Tolvaptan candidacy in ADPKD comes from total kidney volume plotted for age (classes 1C to 1E are high risk), not from absolute volume or GFR alone, and early starters benefit most.",
     "topic": "Risk stratification by total kidney volume",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "At 68, 750 mL/m falls in class 1B, slow growth; the largest volume here is not the fastest-growing.",
+      "if_right": "the same 750 mL/m in a patient in her early 30s, which would plot in class 1D"
+     },
+     {
+      "choice": 1,
+      "why": "At 30, 280 mL/m plots in class 1B, slow growth with low risk.",
+      "if_right": "an HtTKV high enough at 30 to cross into class 1C or above"
+     },
+     {
+      "choice": 2,
+      "why": "At 45, 220 mL/m plots in class 1A, the lowest-risk group.",
+      "if_right": "a 45-year-old whose HtTKV is over about 900 mL/m"
+     },
+     {
+      "choice": 4,
+      "why": "At 60, 600 mL/m plots in class 1B, so the reduced GFR reflects slow, long-standing disease.",
+      "if_right": "a 60-year-old with an HtTKV above about 900 mL/m, plotting in class 1C"
+     }
+    ],
+    "objective": "Kidney Volume and Risk of ESRD",
+    "slides": {
+     "stem": [
+      16,
+      17
+     ],
+     "answer": [
+      15,
+      17
+     ],
+     "distractors": [
+      17,
+      17,
+      17,
+      17
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w02-lec10/q08_stem.jpg"
   },
   {
    "id": "renal-w02-lec10-q09",
@@ -389,18 +716,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Tolvaptan is a vasopressin V2 receptor antagonist. In ADPKD it blocks the V2-driven intracellular signaling that promotes cell proliferation and fluid secretion, slowing cyst growth. The same V2 blockade in the collecting duct prevents aquaporin 2 from being inserted into the luminal membrane, so the kidney cannot reabsorb water and loses free water in the urine.</p><p>That produces large volumes of dilute urine (his urine osmolality of 90 is well below plasma) and a high-normal serum sodium, the major side effect of the drug. Long-term use also requires close monitoring of liver tests because of the risk of liver toxicity. His prediabetes is a distraction: urine glucose is negative, so there is no osmotic diuresis.</p>",
-    "table": null,
+    "html": "<p><b>Tolvaptan</b> is a <b>vasopressin V2 receptor antagonist</b>. In ADPKD it blocks the V2-driven intracellular signaling that promotes cell proliferation and fluid secretion, slowing cyst growth in high-risk patients. The same V2 blockade acts on collecting duct principal cells, where vasopressin normally drives <b>aquaporin 2 insertion</b> into the luminal membrane.</p><p>Without that insertion the kidney cannot reabsorb water, so free water is lost in the urine: <b>large volumes of dilute urine</b> with thirst and a high-normal sodium, the drug's major side effect. His urine osmolality of 90 confirms a water diuresis, and the <b>negative urine glucose</b> removes the prediabetes distractor because an osmotic diuresis would need glucose in the tubule. Long-term use also requires <b>close monitoring of liver tests</b> for hepatotoxicity.</p>",
+    "table": "<table><tr><th>Polyuria type</th><th>Urine osmolality</th><th>Clue</th></tr><tr><td>Water diuresis (tolvaptan, V2 blockade)</td><td>Very low</td><td>No glucose, high-normal sodium</td></tr><tr><td>Osmotic diuresis (glucose)</td><td>Near or above plasma</td><td>Glucosuria</td></tr><tr><td>Loop diuretic</td><td>Near plasma</td><td>Natriuresis, washed-out medulla</td></tr></table>",
     "why": [
-     "Urine glucose is negative, and an osmotic diuresis would not make urine this dilute.",
-     "Blocking the thick ascending limb transporter is how loop diuretics work; tolvaptan acts on V2 receptors in the collecting duct.",
+     "Urine glucose is negative, and an osmotic diuresis would not drop urine osmolality to 90.",
+     "Blocking the thick ascending limb transporter is the loop diuretic action, not the V2 antagonist's.",
      "",
-     "Tolvaptan blocks the kidney's vasopressin receptor; vasopressin release itself is not suppressed.",
-     "His GFR is unchanged, and isosthenuria would fix urine near 300, not dilute it to 90."
+     "Tolvaptan blocks the renal receptor; vasopressin release itself is intact or increased.",
+     "His GFR is unchanged, and CKD fixes urine near plasma osmolality rather than diluting it to 90."
     ],
-    "takeaway": "Tolvaptan (V2 antagonist) slows ADPKD cyst growth but blocks aquaporin 2 insertion, causing large-volume dilute polyuria, and it requires liver test monitoring.",
+    "takeaway": "Tolvaptan (V2 antagonist) slows ADPKD cyst growth but blocks aquaporin 2 insertion, causing large-volume dilute polyuria, and it needs liver test monitoring.",
     "topic": "Tolvaptan adverse effects",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Urine glucose is negative, and an osmotic diuresis would not drop urine osmolality to 90.",
+      "if_right": "a patient with uncontrolled diabetes, glucosuria and urine osmolality near plasma"
+     },
+     {
+      "choice": 1,
+      "why": "Blocking the thick ascending limb transporter is the loop diuretic action, not the V2 antagonist's.",
+      "if_right": "a patient started on furosemide with natriuresis and isosthenuric urine"
+     },
+     {
+      "choice": 3,
+      "why": "Tolvaptan blocks the renal receptor; vasopressin release itself is intact or increased.",
+      "if_right": "a patient with pituitary damage and polyuria that corrects with desmopressin"
+     },
+     {
+      "choice": 4,
+      "why": "His GFR is unchanged, and CKD fixes urine near plasma osmolality rather than diluting it to 90.",
+      "if_right": "advanced CKD with urine osmolality fixed near 300"
+     }
+    ],
+    "objective": "Treatment",
+    "slides": {
+     "stem": [
+      17,
+      18
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      18,
+      11,
+      18,
+      9
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -453,18 +820,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>UMOD mutations affect uromodulin, made in the thick ascending limb. The abnormal protein impairs trafficking of the sodium-potassium-chloride cotransporter (NKCC) to the membrane, so less sodium is reabsorbed there. The resulting natriuresis causes mild volume contraction, and the proximal tubule responds by increasing sodium reabsorption, carrying urate along with it.</p><p>The kidney therefore excretes too little of the urate it filters (his fractional excretion of urate is low), and uric acid rises early, before kidney function is badly reduced. That is why gout in ADTKD starts in the teens or early adulthood (median onset about 25 versus 40 to 60 in the general population). His weekend beer is a red herring: a diet effect would not lower the fractional excretion of urate or explain the dominant family pattern.</p>",
+    "html": "<p>ADTKD shows how a thick ascending limb defect can raise uric acid. Mutant <b>uromodulin</b> impairs <b>trafficking of NKCC</b> to the membrane, so less sodium is reabsorbed there. The resulting <b>natriuresis causes mild volume contraction</b>, and the proximal tubule answers by reabsorbing more sodium, carrying urate with it (<b>increased proximal urate absorption</b>).</p><p>The result is under-excretion of urate, seen here as a <b>low fractional excretion of urate</b> while creatinine is still near normal, and gout that starts early (median 25 versus 40 to 60 in the general population). The weekend beer is the distractor: a dietary purine load raises production but does not lower fractional excretion or explain dominant inheritance across three generations. Recognizing the pattern matters because ADTKD also brings progressive CKD with a median end-stage age near 45.</p>",
     "table": null,
     "why": [
      "",
-     "Dietary purines raise urate production, but they do not explain a low fractional excretion of urate or the family pattern.",
-     "His creatinine is still near normal, and a low fractional excretion means each nephron is reabsorbing more urate, not just filtering less.",
-     "The mechanism taught is NKCC trafficking and proximal reabsorption, not deposits blocking secretion.",
-     "His problem is under-excretion (low fractional excretion), not overproduction."
+     "Dietary purines raise production but cannot explain a low fractional excretion of urate or the family pattern.",
+     "His creatinine is near normal, and a low fractional excretion means each nephron reabsorbs more urate, not merely filters less.",
+     "The mechanism is NKCC trafficking and proximal reabsorption, not luminal deposits blocking secretion.",
+     "He under-excretes urate (low fractional excretion) rather than overproducing it."
     ],
-    "takeaway": "In ADTKD, mutant uromodulin impairs NKCC trafficking in the thick ascending limb, causing volume contraction that increases proximal urate reabsorption and early gout.",
+    "takeaway": "In ADTKD, mutant uromodulin impairs NKCC trafficking in the thick ascending limb, causing volume contraction that increases proximal sodium and urate reabsorption and early gout.",
     "topic": "Mechanism of hyperuricemia in ADTKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Dietary purines raise production but cannot explain a low fractional excretion of urate or the family pattern.",
+      "if_right": "a man with a normal fractional excretion of urate after a purine-rich binge"
+     },
+     {
+      "choice": 2,
+      "why": "His creatinine is near normal, and a low fractional excretion means each nephron reabsorbs more urate, not merely filters less.",
+      "if_right": "advanced CKD in which urate rises in step with creatinine"
+     },
+     {
+      "choice": 3,
+      "why": "The mechanism is NKCC trafficking and proximal reabsorption, not luminal deposits blocking secretion.",
+      "if_right": "a tubular obstruction from casts in the lumen"
+     },
+     {
+      "choice": 4,
+      "why": "He under-excretes urate (low fractional excretion) rather than overproducing it.",
+      "if_right": "high cell turnover with a normal or high fractional excretion of urate"
+     }
+    ],
+    "objective": "Pathophysiology",
+    "slides": {
+     "stem": [
+      11,
+      12
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      12,
+      12,
+      11,
+      11
+     ]
+    },
+    "deck": "10 Renal Cystic Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

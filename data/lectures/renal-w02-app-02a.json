@@ -20,18 +20,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Orthostatic lightheadedness, thirst, a positive tilt test (systolic drop over 20 mm Hg and pulse rise over 20/min), a low jugular venous pressure and no edema all say he is volume depleted. Low effective volume is sensed by the baroreceptors, which trigger vasopressin (ADH) release even without a high plasma osmolality. ADH inserts water channels in the medullary collecting duct, so water moves into the concentrated medullary interstitium and the urine becomes concentrated (high urine osmolality).</p><p>The same low volume and pressure activate the renin-angiotensin-aldosterone system. Sodium is reabsorbed avidly in the proximal tubule (through physical factors and angiotensin II) and in the aldosterone-sensitive distal nephron, so the spot urine sodium falls below about 20 mEq/L. Concentrated urine with little sodium is the classic picture of extrarenal volume loss with intact kidneys.</p>",
-    "table": null,
+    "html": "<p>A spot urine reflects two separate hormone systems, and volume depletion turns both on. <b>Baroreceptors</b> sensing low effective volume stimulate <b>ADH</b>, which acts on the medullary collecting duct so water moves into the concentrated medullary interstitium; the result is a <b>high urine osmolality</b>. Low volume and pressure also activate the <b>RAAS</b>, so sodium is reabsorbed in the proximal tubule (through physical factors) and in the aldosterone-sensitive distal nephron, giving a <b>low urine sodium</b>.</p><p>This man is volume depleted by history (orthostatic dizziness, thirst) and by examination: a <b>positive tilt test</b> (systolic drop over 20, pulse rise over 20), a JVP under 5 cm and no edema. Diarrhea is an extrarenal loss, so his kidneys are intact and respond normally, producing concentrated urine with little sodium. A high urine sodium in the same setting would point to a kidney that is losing salt.</p>",
+    "table": "<table><tr><th>Spot urine</th><th>Osmolality</th><th>Sodium</th><th>Fits</th></tr><tr><td>Extrarenal volume loss</td><td>High</td><td>Low</td><td>Diarrhea, intact kidneys</td></tr><tr><td>SIADH</td><td>High</td><td>High</td><td>Euvolemic hypotonic hyponatremia</td></tr><tr><td>Primary polydipsia</td><td>Low</td><td>Low</td><td>ADH suppressed by water load</td></tr><tr><td>Diuretic or tubular damage</td><td>Near plasma</td><td>High</td><td>Kidney cannot retain sodium</td></tr></table>",
     "why": [
-     "Dilute urine means ADH is suppressed, which does not fit a baroreceptor stimulus this strong.",
+     "Dilute urine means ADH is off, which cannot happen with a baroreceptor stimulus this strong.",
      "",
-     "Concentrated urine with abundant sodium is the SIADH pattern or a renal sodium leak, not diarrhea with intact kidneys.",
-     "Urine fixed near plasma osmolality with high sodium suggests diuretic effect or intrinsic tubular damage.",
-     "Dilute urine with high sodium would mean the kidney is ignoring both volume signals."
+     "Concentrated urine with abundant sodium means the kidney is not retaining sodium, the opposite of RAAS activation.",
+     "Urine near plasma osmolality with high sodium suggests diuretic action or tubular damage, not intact kidneys.",
+     "Dilute urine with high sodium would mean the kidney ignores both volume signals."
     ],
-    "takeaway": "In extrarenal volume depletion, baroreceptor-stimulated ADH raises urine osmolality and RAAS activation lowers urine sodium.",
+    "takeaway": "In extrarenal volume depletion, baroreceptor-driven ADH concentrates the urine and RAAS activation lowers urine sodium below about 20 mEq/L.",
     "topic": "Urine studies in volume depletion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Dilute urine means ADH is off, which cannot happen with a baroreceptor stimulus this strong.",
+      "if_right": "a patient with a large water intake that suppresses ADH, as in primary polydipsia"
+     },
+     {
+      "choice": 2,
+      "why": "Concentrated urine with abundant sodium means the kidney is not retaining sodium, the opposite of RAAS activation.",
+      "if_right": "a euvolemic patient with hypotonic hyponatremia from SIADH"
+     },
+     {
+      "choice": 3,
+      "why": "Urine near plasma osmolality with high sodium suggests diuretic action or tubular damage, not intact kidneys.",
+      "if_right": "a patient taking a loop diuretic who loses sodium and cannot concentrate urine"
+     },
+     {
+      "choice": 4,
+      "why": "Dilute urine with high sodium would mean the kidney ignores both volume signals.",
+      "if_right": "a volume-expanded patient drinking large amounts of water on a high-salt diet"
+     }
+    ],
+    "objective": "Interpret urine osmolality and urine sodium in a volume-depleted patient",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -50,18 +89,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The goal is to expand the intravascular space. Normal saline has a sodium concentration of 154 mEq/L, and because sodium is effectively confined to the extracellular fluid, saline stays in the extracellular compartment. About one quarter of the extracellular fluid is intravascular, so roughly 250 mL of every liter stays in the vessels.</p><p>Dextrose in water behaves as free water once the glucose is metabolized and spreads through total body water; only about 1/12 is intravascular, so a liter adds only about 80 mL to the vascular space. Sports drinks have very low cation concentrations and act nearly like pure water. Packed red cells are the most potent expanders but are reserved for severe anemia or active bleeding because of limited supply, cost and complications.</p>",
-    "table": null,
+    "html": "<p>How much of a liter stays in the vessels depends on <b>which compartment the fluid distributes into</b>. <b>Normal saline</b> (sodium 154 mEq/L) is <b>restricted to the extracellular fluid</b>, and about one quarter of the ECF is intravascular, so roughly <b>250 mL of each liter</b> stays in the vascular space. <b>5% dextrose in water</b> becomes free water once the glucose is used and spreads through total body water, only 1/12 of which is intravascular, so a liter adds only about <b>82 mL</b>.</p><p>Sports drinks carry very few cations (about 5 to 23 mEq/L) and act nearly like pure water. Packed red cells are the most potent expander but are reserved for severe anemia or active bleeding because of limited supply, cost and complications. This woman is volume depleted from diarrhea, with a normal hemoglobin and no bleeding, so saline is the sensible choice.</p>",
+    "table": "<table><tr><th>Fluid</th><th>Distributes into</th><th>Intravascular gain per liter</th></tr><tr><td>Normal saline</td><td>Extracellular fluid</td><td>About 250 mL</td></tr><tr><td>5% dextrose in water</td><td>Total body water</td><td>About 82 mL</td></tr><tr><td>Sports drink</td><td>Nearly total body water</td><td>Trivial</td></tr><tr><td>Packed red cells</td><td>Vascular space</td><td>Most, but only for anemia or bleeding</td></tr></table>",
     "why": [
-     "Spreading through total body water is exactly why dextrose in water expands plasma so little (about 80 mL per liter).",
-     "Sports drinks carry very little sodium and act nearly like pure water.",
-     "Red cells do stay in the vessels, but they are not used for volume without severe anemia or bleeding.",
+     "Spreading through total body water is exactly why dextrose in water adds only about 82 mL of plasma per liter.",
+     "Sports drinks have very low cation concentrations and act nearly like pure water.",
+     "Red cells stay in the vessels, but without severe anemia or bleeding they are not used for volume.",
      "",
-     "Free water spreads through all compartments and does little to restore vascular volume."
+     "Free water spreads through every compartment and restores little vascular volume."
     ],
-    "takeaway": "Normal saline is restricted to the extracellular fluid (about 250 mL of each liter stays intravascular), so it is the volume expander of choice; dextrose in water expands plasma by only about 80 mL per liter.",
+    "takeaway": "Normal saline stays in the extracellular fluid, so about 250 mL per liter remains intravascular, versus about 82 mL for dextrose in water.",
     "topic": "Choosing a fluid for volume expansion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Spreading through total body water is exactly why dextrose in water adds only about 82 mL of plasma per liter.",
+      "if_right": "a hypernatremic patient with normal blood pressure who needs free water"
+     },
+     {
+      "choice": 1,
+      "why": "Sports drinks have very low cation concentrations and act nearly like pure water.",
+      "if_right": "mild thirst after exercise in a patient with normal vital signs"
+     },
+     {
+      "choice": 2,
+      "why": "Red cells stay in the vessels, but without severe anemia or bleeding they are not used for volume.",
+      "if_right": "a patient with active bleeding or severe anemia and hypotension"
+     },
+     {
+      "choice": 4,
+      "why": "Free water spreads through every compartment and restores little vascular volume.",
+      "if_right": "an alert hypernatremic patient with normal volume who can drink"
+     }
+    ],
+    "objective": "Choose the fluid that best expands intravascular volume",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -80,18 +158,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>She has hyponatremia with a normal volume examination (no orthostasis, normal jugular venous pressure, no edema), so this is euvolemic hyponatremia. The differential includes SIADH, primary polydipsia (or low-solute intake such as beer potomania), pseudohyponatremia and hypertonic hyponatremia from another osmole such as glucose.</p><p>Plasma osmolality and glucose separate the groups first: a low plasma osmolality confirms true hypotonic hyponatremia and excludes pseudohyponatremia and hypertonic hyponatremia. Urine osmolality and electrolytes then separate the hypotonic causes: dilute urine points to primary polydipsia, while concentrated urine with plenty of sodium points to SIADH.</p>",
-    "table": null,
+    "html": "<p>Hyponatremia work-up starts with a <b>volume assessment</b> and then two pairs of tests. With a normal volume examination (no orthostasis, JVP about 6 cm, moist mucosa, no edema) the differential is <b>SIADH, primary polydipsia, pseudohyponatremia</b> and perhaps hypertonic hyponatremia. <b>Plasma osmolality and glucose</b> come first: a low plasma osmolality confirms true hypotonic hyponatremia and excludes the pseudo and hypertonic forms.</p><p><b>Urine osmolality and urine electrolytes</b> then split the hypotonic causes. Maximally dilute urine points to primary polydipsia or beer potomania, while concentrated urine with copious electrolytes in a euvolemic patient fits SIADH. Her lisinopril and normal exam give no reason to chase heart failure, adrenal disease, muscle injury or nephrotic syndrome first.</p>",
+    "table": "<table><tr><th>Step</th><th>Finding</th><th>Points to</th></tr><tr><td>1. Plasma osmolality</td><td>Normal, no extra osmole</td><td>Pseudohyponatremia</td></tr><tr><td></td><td>High (glucose or other osmole)</td><td>Hypertonic hyponatremia</td></tr><tr><td></td><td>Low</td><td>True hypotonic hyponatremia, go to step 2</td></tr><tr><td>2. Urine osmolality</td><td>Maximally dilute</td><td>Primary polydipsia, beer potomania</td></tr><tr><td></td><td>Concentrated, high urine sodium, euvolemic</td><td>SIADH</td></tr></table>",
     "why": [
      "",
-     "Renin and aldosterone are used in the work-up of hypertension with hypokalemia, not as the first step in euvolemic hyponatremia.",
-     "These evaluate heart failure, but her volume examination shows no congestion.",
-     "These look for muscle breakdown, which does not explain hyponatremia.",
-     "These evaluate nephrotic syndrome, an edematous state she does not have."
+     "Renin and aldosterone are not the first branch point in euvolemic hyponatremia.",
+     "Her normal JVP, clear lungs and no edema give no sign of heart failure.",
+     "Muscle breakdown does not explain hyponatremia in a euvolemic patient.",
+     "Nephrotic syndrome is an edematous state, and she has no edema."
     ],
-    "takeaway": "In euvolemic hyponatremia, measure plasma osmolality and glucose (true hypotonicity?) and urine osmolality and electrolytes (SIADH versus primary polydipsia).",
+    "takeaway": "In euvolemic hyponatremia, measure plasma osmolality and glucose (is it truly hypotonic?) and urine osmolality and electrolytes (SIADH versus primary polydipsia).",
     "topic": "Next test in euvolemic hyponatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Renin and aldosterone are not the first branch point in euvolemic hyponatremia.",
+      "if_right": "resistant hypertension with hypokalemia and an adrenal nodule"
+     },
+     {
+      "choice": 2,
+      "why": "Her normal JVP, clear lungs and no edema give no sign of heart failure.",
+      "if_right": "hyponatremia with orthopnea, high JVP, crackles and edema"
+     },
+     {
+      "choice": 3,
+      "why": "Muscle breakdown does not explain hyponatremia in a euvolemic patient.",
+      "if_right": "a crush injury with dark urine and acute kidney injury"
+     },
+     {
+      "choice": 4,
+      "why": "Nephrotic syndrome is an edematous state, and she has no edema.",
+      "if_right": "hyponatremia with anasarca and frothy urine"
+     }
+    ],
+    "objective": "Choose the studies that narrow the differential of euvolemic hyponatremia",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      4,
+      2,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -128,31 +245,104 @@
    "id": "renal-w02-app-02a-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 02A slides",
-   "stem": "A 70-year-old woman develops hyponatremia (sodium 124 mEq/L; normal 135 to 145 mEq/L) 2 weeks after hydrochlorothiazide is added for hypertension. Her plasma osmolality is low and she is clinically euvolemic. A resident asks why thiazides, rather than loop diuretics, are the diuretics classically linked to hyponatremia.\n\nWhich explanation is most accurate?",
+   "stem": "A 76-year-old woman started hydrochlorothiazide for hypertension 3 weeks ago. Since then she has been drinking about 3 L of water a day to stay hydrated, and she now feels mildly nauseated. She is euvolemic on examination and takes no other medications. Her physician stops the thiazide and, because she still needs a diuretic, considers furosemide instead.\n\n[[labs 0]]\n\nWhich property of furosemide makes it less likely to cause this problem?",
    "choices": [
-    "Thiazides stimulate vasopressin release from the posterior pituitary",
-    "Thiazides block the medullary concentrating gradient, so the urine cannot be concentrated",
-    "Thiazides impair maximal dilution; loop diuretics impair maximal concentration",
-    "Loop diuretics cause more sodium loss, so plasma sodium rises with loop diuretics",
-    "Thiazides increase water channel insertion in the proximal tubule"
+    "It blocks the distal diluting segment, limiting urine dilution",
+    "It washes out the medullary gradient, limiting urine concentration",
+    "It suppresses vasopressin release from the posterior pituitary",
+    "It causes more sodium than water loss, so plasma sodium rises",
+    "It blocks proximal water channels that vasopressin inserts"
    ],
-   "answer": 2,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The distal convoluted tubule is a diluting segment: it removes sodium chloride without water, lowering the osmolality of tubular fluid. Thiazides block that step, so the kidney cannot make maximally dilute urine and cannot excrete a water load well. Because the medullary interstitial gradient is left intact, any vasopressin present can still concentrate the urine, and water is retained.</p><p>Loop diuretics block sodium-potassium-2-chloride transport in the thick ascending limb, which builds the medullary gradient. Washing out that gradient impairs maximal concentration, so loop diuretics tend to cause water loss rather than retention. That is why a loop diuretic contributes to hypernatremia in a patient who cannot drink, and a thiazide contributes to hyponatremia.</p>",
-    "table": null,
+    "html": "<p>Excreting a water load requires <b>maximal urine dilution</b>, which depends on the distal convoluted tubule removing sodium chloride without water. <b>Thiazides block that diluting step</b>, so a patient on a thiazide cannot make maximally dilute urine. Because the medullary gradient is untouched, any vasopressin present still concentrates the urine, and a large water intake is retained.</p><p><b>Loop diuretics</b> block sodium-potassium-2-chloride transport in the thick ascending limb, which builds the medullary gradient, so they <b>impair maximal concentration</b> instead. This woman's urine osmolality of 310 with plasma at 262 shows she cannot dilute her urine below plasma despite drinking 3 L a day, the thiazide pattern. A loop diuretic tends toward water loss, which is why it contributes to <b>hypernatremia</b> in a patient without access to water, and a thiazide to <b>hyponatremia</b>.</p>",
+    "table": "<table><tr><th>Diuretic</th><th>Segment</th><th>Impairs</th><th>Water tendency</th></tr><tr><td>Thiazide</td><td>Distal convoluted tubule (diluting segment)</td><td>Maximal dilution</td><td>Hyponatremia with high water intake</td></tr><tr><td>Loop</td><td>Thick ascending limb (builds medullary gradient)</td><td>Maximal concentration</td><td>Hypernatremia when water access is poor</td></tr></table>",
     "why": [
-     "Thiazides act in the kidney; they do not directly stimulate pituitary vasopressin release.",
-     "Abolishing the medullary gradient is the loop diuretic effect, which impairs concentration, not dilution.",
+     "Blocking the distal diluting segment is the thiazide action that caused her hyponatremia.",
      "",
-     "Both cause sodium loss; the difference that matters for water is dilution versus concentration.",
-     "Proximal water reabsorption is not regulated by vasopressin, and thiazides do not act there."
+     "Diuretics act in the kidney; neither directly suppresses pituitary vasopressin release.",
+     "Both diuretics lose sodium; what decides plasma sodium here is the ability to dilute or concentrate urine.",
+     "Vasopressin inserts water channels in the collecting duct, not the proximal tubule, and furosemide acts on neither."
     ],
-    "takeaway": "Thiazides impair maximal urine dilution (and predispose to hyponatremia); loop diuretics impair maximal concentration (and predispose to hypernatremia when water intake is poor).",
+    "takeaway": "Thiazides impair maximal urine dilution and predispose to hyponatremia; loop diuretics wash out the medullary gradient, impair concentration and predispose to hypernatremia.",
     "topic": "Thiazide versus loop diuretics and urine dilution",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Blocking the distal diluting segment is the thiazide action that caused her hyponatremia.",
+      "if_right": "the drug being described were hydrochlorothiazide rather than furosemide"
+     },
+     {
+      "choice": 2,
+      "why": "Diuretics act in the kidney; neither directly suppresses pituitary vasopressin release.",
+      "if_right": "polyuria from posterior pituitary damage with low vasopressin levels"
+     },
+     {
+      "choice": 3,
+      "why": "Both diuretics lose sodium; what decides plasma sodium here is the ability to dilute or concentrate urine.",
+      "if_right": "a rise in plasma sodium from water lost in excess of sodium, as with fever and poor intake"
+     },
+     {
+      "choice": 4,
+      "why": "Vasopressin inserts water channels in the collecting duct, not the proximal tubule, and furosemide acts on neither.",
+      "if_right": "a drug acting on collecting duct principal cells to block aquaporin 2 insertion"
+     }
+    ],
+    "objective": "Contrast the effects of thiazide and loop diuretics on urine dilution and concentration",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "125 mEq/L",
+      "136 to 144 mEq/L"
+     ],
+     [
+      "Glucose",
+      "88 mg/dL",
+      "64 to 100 mg/dL"
+     ],
+     [
+      "Plasma osmolality",
+      "262 mOsm/kg",
+      "275 to 295 mOsm/kg"
+     ],
+     [
+      "Urine osmolality",
+      "310 mOsm/kg",
+      "50 to 1,200 mOsm/kg"
+     ],
+     [
+      "Urine sodium",
+      "55 mEq/L",
+      "below 20 suggests sodium retention"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w02-app-02a-q05",
@@ -161,26 +351,65 @@
    "stem": "A 72-year-old man with prior myocardial infarctions is admitted for 2 weeks of worsening breathlessness, orthopnea and leg swelling. He often skips his diuretic and eats mostly take-out food. Blood pressure is 106/70 mm Hg and pulse 116/min. Jugular venous pressure is 12 cm, there are bibasilar crackles, an S3 and pitting edema to the knees. Chest radiograph shows cardiomegaly and pulmonary edema.\n\n[[labs 0]]\n\nWhich best explains his low urine sodium despite total body sodium overload?",
    "choices": [
     "Suppression of renin by high atrial stretch",
-    "Excess natriuretic peptide acting on the collecting duct",
-    "Acute tubular necrosis from poor cardiac output",
-    "Sodium-depleted diet from processed and prepared foods",
-    "Reduced effective arterial blood volume sensed by the kidney"
+    "Natriuretic peptide action on the collecting duct",
+    "Low effective arterial volume sensed by the kidney",
+    "Tubular injury from poor cardiac output",
+    "Vasopressin excess concentrating the urine"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>He is clearly overloaded: orthopnea, high jugular venous pressure, crackles, edema and pulmonary edema on imaging. Yet his kidneys retain sodium avidly, shown by a urine sodium under 20 mEq/L. The reason is that the kidney responds to effective arterial blood volume, not total volume. A failing heart underfills the arterial tree, so the kidney behaves as though the patient were volume depleted.</p><p>This low effective arterial blood volume, with avid renal sodium reabsorption, is the shared feature of all edema-forming states (heart failure, cirrhosis and nephrotic syndrome). It explains why the edema keeps building on a high-salt diet.</p>",
+    "html": "<p>The kidney does not measure total body sodium; it responds to <b>effective arterial blood volume</b>. In <b>edema-forming states</b> (heart failure, cirrhosis, nephrotic syndrome) the arterial tree is underfilled even though total extracellular volume is high, so the kidney behaves as if the patient were volume depleted. The RAAS is activated through baroreceptor-driven sympathetic activity, low afferent arteriolar stretch and low sodium chloride delivery to the macula densa.</p><p>This man is plainly overloaded: orthopnea, a JVP of 12 cm, crackles, an S3, edema and pulmonary edema on the film. His <b>urine sodium under 20</b> signals <b>avid renal sodium reabsorption</b>, the shared feature of all edema-forming states, and his take-out diet keeps feeding the retention. A low urine sodium therefore says nothing about total sodium; it reports how full the arteries seem to the kidney.</p>",
     "table": null,
     "why": [
-     "Renin is high, not suppressed, because the kidney senses low arterial filling.",
-     "Natriuretic peptides promote sodium excretion and would raise urine sodium, not lower it.",
-     "Tubular necrosis damages sodium reabsorption and typically raises urine sodium.",
-     "Take-out and processed foods are high in sodium, not low.",
-     ""
+     "Renin is high in heart failure because the kidney senses low arterial filling.",
+     "Natriuretic peptides promote sodium excretion and would raise urine sodium.",
+     "",
+     "Tubular injury impairs sodium reabsorption and typically raises urine sodium.",
+     "Vasopressin sets urine concentration, not urine sodium, and in SIADH urine sodium is high."
     ],
     "takeaway": "A low urine sodium in heart failure reflects avid renal sodium reabsorption driven by reduced effective arterial blood volume, the common feature of edema-forming states.",
     "topic": "Urine sodium in heart failure",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Renin is high in heart failure because the kidney senses low arterial filling.",
+      "if_right": "true volume expansion with well-filled arteries, as with a high salt intake and normal heart"
+     },
+     {
+      "choice": 1,
+      "why": "Natriuretic peptides promote sodium excretion and would raise urine sodium.",
+      "if_right": "a patient whose high urine sodium follows natriuretic peptide release from atrial stretch"
+     },
+     {
+      "choice": 3,
+      "why": "Tubular injury impairs sodium reabsorption and typically raises urine sodium.",
+      "if_right": "acute kidney injury with muddy brown casts and a high urine sodium"
+     },
+     {
+      "choice": 4,
+      "why": "Vasopressin sets urine concentration, not urine sodium, and in SIADH urine sodium is high.",
+      "if_right": "a euvolemic hyponatremic patient with concentrated urine and a high urine sodium"
+     }
+    ],
+    "objective": "Interpret a low urine sodium in an edema-forming state",
+    "slides": {
+     "stem": [
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      4,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -193,7 +422,7 @@
      [
       "Sodium",
       "134 mEq/L",
-      "135 to 145 mEq/L"
+      "136 to 144 mEq/L"
      ],
      [
       "Blood urea nitrogen",
@@ -203,7 +432,7 @@
      [
       "Creatinine",
       "1.9 mg/dL",
-      "0.6 to 1.2 mg/dL"
+      "0.8 to 1.2 mg/dL"
      ],
      [
       "Urine sodium",
@@ -228,18 +457,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Low effective arterial blood volume triggers renin release by three routes. The baroreceptors raise sympathetic nerve activity to the granular cells of the juxtaglomerular apparatus. The afferent arteriole is less stretched, which the granular cells sense directly. And the proximal tubule reabsorbs more solute, so less sodium chloride reaches the macula densa, which signals the granular cells to release renin.</p><p>The resulting angiotensin II and aldosterone drive the avid sodium reabsorption that keeps the edema building, even though total body sodium is already high.</p>",
-    "table": null,
+    "html": "<p>In heart failure the RAAS is activated because the kidney senses <b>low effective arterial blood volume</b>, even when total body fluid is high. Renin release from the <b>granular cells of the juxtaglomerular complex</b> rises by three routes. Baroreceptors increase <b>sympathetic nerve activity</b> to the granular cells. The <b>afferent arteriole is less stretched</b>, which the granular cells sense directly. And the proximal tubule reabsorbs more solute, so <b>less sodium chloride reaches the macula densa</b>, which signals renin release.</p><p>Of the choices, only reduced macula densa delivery points the right way; the others are the same signals in reverse or act on a different organ. The resulting angiotensin II and aldosterone drive the avid sodium reabsorption that keeps the edema building.</p>",
+    "table": "<table><tr><th>Signal in heart failure</th><th>Direction</th><th>Effect on renin</th></tr><tr><td>Sympathetic activity (baroreceptors)</td><td>Up</td><td>Up</td></tr><tr><td>Afferent arteriolar stretch</td><td>Down</td><td>Up</td></tr><tr><td>NaCl delivery to macula densa</td><td>Down</td><td>Up</td></tr></table>",
     "why": [
-     "Afferent stretch is reduced, not increased, when arterial filling falls; high stretch suppresses renin.",
+     "Afferent stretch falls when arterial filling falls, and high stretch suppresses renin.",
      "More sodium chloride at the macula densa suppresses renin.",
-     "Sympathetic activity is increased, not reduced, by baroreceptor unloading.",
+     "Baroreceptor unloading raises, not lowers, sympathetic activity to the kidney.",
      "",
-     "Potassium stimulates aldosterone directly at the adrenal, not renin from the kidney."
+     "Potassium stimulates aldosterone at the adrenal, not renin at the kidney."
     ],
     "takeaway": "In heart failure, renin rises from baroreceptor-driven sympathetic activity, low afferent arteriolar stretch and low sodium chloride delivery to the macula densa.",
     "topic": "Renin release in heart failure",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Afferent stretch falls when arterial filling falls, and high stretch suppresses renin.",
+      "if_right": "well-filled arteries with high renal perfusion pressure suppressing renin"
+     },
+     {
+      "choice": 1,
+      "why": "More sodium chloride at the macula densa suppresses renin.",
+      "if_right": "a high salt intake with increased distal delivery and low renin"
+     },
+     {
+      "choice": 2,
+      "why": "Baroreceptor unloading raises, not lowers, sympathetic activity to the kidney.",
+      "if_right": "a well-perfused patient on a sympatholytic drug with low renin"
+     },
+     {
+      "choice": 4,
+      "why": "Potassium stimulates aldosterone at the adrenal, not renin at the kidney.",
+      "if_right": "hyperkalemia directly raising aldosterone secretion"
+     }
+    ],
+    "objective": "Explain the signals that raise renin in heart failure",
+    "slides": {
+     "stem": [
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -250,26 +518,65 @@
    "stem": "A 59-year-old man is evaluated for confusion. His volume examination is normal. Recent medications include citalopram started 3 weeks ago for depression and hydrochlorothiazide for hypertension.\n\n[[labs 0]]\n\nWhich conclusion is best supported by these results?",
    "choices": [
     "Primary polydipsia, because the plasma osmolality is low",
-    "Pseudohyponatremia, because the glucose is in the normal range",
-    "Hypertonic hyponatremia, because the urine is concentrated",
-    "Beer potomania, because the urine contains sodium and potassium",
-    "SIADH, because the urine is concentrated despite low plasma tonicity"
+    "Pseudohyponatremia, because the plasma glucose is normal",
+    "SIADH, because urine is concentrated while plasma is dilute",
+    "Hypertonic hyponatremia, because the urine osmolality is high",
+    "Beer potomania, because urine sodium and potassium are measurable"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The low plasma osmolality (246) confirms true hypotonic hyponatremia, which excludes pseudohyponatremia and hypertonic hyponatremia; the normal glucose agrees. A urine osmolality of 505 means the kidney is making concentrated urine even though plasma is dilute, so vasopressin is acting when it should be fully suppressed. That excludes primary polydipsia and beer potomania, in which ADH is suppressed and the urine is maximally dilute.</p><p>Euvolemia, hypotonic plasma, concentrated urine and abundant urine electrolytes together fit the syndrome of inappropriate antidiuresis (SIADH). The likely trigger is the recently started selective serotonin reuptake inhibitor, and the thiazide adds to the problem by impairing maximal urine dilution.</p>",
-    "table": null,
+    "html": "<p>Interpret hyponatremia labs in a fixed order. First, the <b>plasma osmolality</b>: a low value (here 246) confirms <b>true hypotonic hyponatremia</b> and excludes pseudohyponatremia and hypertonic hyponatremia, and the normal glucose agrees. Second, the <b>urine osmolality</b>: with dilute plasma, ADH should be fully off and the urine maximally dilute.</p><p>His urine osmolality of 505 means vasopressin is acting when it should not, which <b>excludes primary polydipsia and beer potomania</b>. A euvolemic patient with hypotonic plasma, <b>concentrated urine and copious urine electrolytes</b> has SIAD. The recently started serotonin reuptake inhibitor is the likely trigger, and the thiazide adds to the problem because it <b>impairs maximal urine dilution</b>.</p>",
+    "table": "<table><tr><th>Step</th><th>Finding</th><th>Points to</th></tr><tr><td>1. Plasma osmolality</td><td>Normal, no extra osmole</td><td>Pseudohyponatremia</td></tr><tr><td></td><td>High (glucose or other osmole)</td><td>Hypertonic hyponatremia</td></tr><tr><td></td><td>Low</td><td>True hypotonic hyponatremia, go to step 2</td></tr><tr><td>2. Urine osmolality</td><td>Maximally dilute</td><td>Primary polydipsia, beer potomania</td></tr><tr><td></td><td>Concentrated, high urine sodium, euvolemic</td><td>SIADH</td></tr></table>",
     "why": [
-     "Primary polydipsia makes the urine maximally dilute, not 505 mOsm/kg.",
-     "Pseudohyponatremia has a normal plasma osmolality; his is low.",
-     "Hypertonic hyponatremia has a high plasma osmolality from another osmole; his is low.",
-     "Low-solute intake suppresses ADH and gives dilute urine, which he does not have.",
-     ""
+     "Primary polydipsia suppresses ADH and makes the urine maximally dilute, not 505 mOsm/kg.",
+     "Pseudohyponatremia has a normal plasma osmolality, and his is low.",
+     "",
+     "Hypertonic hyponatremia needs a high plasma osmolality from another osmole such as glucose.",
+     "Low solute intake suppresses ADH and yields dilute urine, which he does not have."
     ],
-    "takeaway": "Hypotonic, euvolemic hyponatremia with inappropriately concentrated urine and high urine sodium is SIADH; dilute urine would point to primary polydipsia.",
+    "takeaway": "Hypotonic, euvolemic hyponatremia with inappropriately concentrated urine and high urine sodium is SIADH; maximally dilute urine would point to primary polydipsia or beer potomania.",
     "topic": "Interpreting labs in hypotonic hyponatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Primary polydipsia suppresses ADH and makes the urine maximally dilute, not 505 mOsm/kg.",
+      "if_right": "hypotonic plasma with a maximally dilute urine in a patient drinking large volumes"
+     },
+     {
+      "choice": 1,
+      "why": "Pseudohyponatremia has a normal plasma osmolality, and his is low.",
+      "if_right": "a low measured sodium with a normal plasma osmolality and no extra osmole"
+     },
+     {
+      "choice": 3,
+      "why": "Hypertonic hyponatremia needs a high plasma osmolality from another osmole such as glucose.",
+      "if_right": "severe hyperglycemia pulling water out of cells with a high plasma osmolality"
+     },
+     {
+      "choice": 4,
+      "why": "Low solute intake suppresses ADH and yields dilute urine, which he does not have.",
+      "if_right": "a heavy beer drinker with poor food intake and maximally dilute urine"
+     }
+    ],
+    "objective": "Use plasma and urine osmolality to identify the cause of hypotonic hyponatremia",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -282,12 +589,12 @@
      [
       "Sodium",
       "117 mEq/L",
-      "135 to 145 mEq/L"
+      "136 to 144 mEq/L"
      ],
      [
       "Glucose",
       "96 mg/dL",
-      "70 to 100 mg/dL"
+      "64 to 100 mg/dL"
      ],
      [
       "Plasma osmolality",
@@ -316,7 +623,7 @@
    "id": "renal-w02-app-02a-q08",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 02A slides",
-   "stem": "A 55-year-old man with small cell lung cancer is brought in because he has become lethargic, vomited twice and is now oriented only to self. He is euvolemic on examination. Plasma osmolality is 240 mOsm/kg (275 to 295 mOsm/kg) and urine osmolality is 560 mOsm/kg (50 to 1,200 mOsm/kg).\n\n[[labs 0]]\n\nWhich is the most appropriate immediate treatment and its goal?",
+   "stem": "A 55-year-old man is brought in because he has become lethargic, vomited twice and is now oriented only to self. He started sertraline 5 weeks ago and also takes hydrochlorothiazide. He is euvolemic on examination. Plasma osmolality is 240 mOsm/kg (275 to 295 mOsm/kg) and urine osmolality is 560 mOsm/kg (50 to 1,200 mOsm/kg).\n\n[[labs 0]]\n\nWhich is the most appropriate immediate treatment and its goal?",
    "choices": [
     "Hypertonic (3%) saline, to draw water out of swollen brain cells",
     "Normal saline, to correct the volume depletion that drives ADH",
@@ -327,18 +634,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypotonic plasma pulls water into brain cells. Lethargy, vomiting and confusion with a sodium of 114 are signs of cerebral edema and raised intracranial pressure, which is the most dangerous feature of his presentation. The immediate goal is to shrink the brain, and hypertonic (3%) saline raises plasma osmolality enough to draw water out of brain cells.</p><p>The intermediate goal is negative water balance so the sodium rises over time: stop any offending drugs, restrict water and treat the cause of SIADH. Normal saline is a poor choice in SIADH because the kidney excretes the sodium in concentrated urine and keeps part of the water. Correction must not be too fast, because rapid rises in sodium risk osmotic demyelination.</p>",
+    "html": "<p>Hypotonic plasma pulls water into brain cells, so the most worrying feature of hyponatremia is the brain. <b>Lethargy and confusion</b> are <b>signs of intracranial hypertension</b> from brain swelling. Treatment therefore has two goals. The <b>immediate goal</b> is to reduce intracranial pressure by dehydrating the brain with <b>3% saline</b>, which raises plasma tonicity enough to draw water out of brain cells.</p><p>The <b>intermediate goal</b> is <b>negative water balance</b> so the sodium rises over time: withhold the sertraline (the likely cause of his SIAD) and the thiazide (which impairs urine dilution) and restrict water. This man is euvolemic with concentrated urine, so normal saline offers nothing, and fluid restriction alone is too slow for a brain that is already symptomatic. Correction must not overshoot, because too-rapid correction risks osmotic demyelination.</p>",
     "table": null,
     "why": [
      "",
-     "He is euvolemic; in SIADH normal saline can even lower the sodium because the sodium is excreted in concentrated urine.",
-     "Fluid restriction is the slower, intermediate step and is too slow for cerebral edema.",
-     "Dextrose in water is free water and would worsen the hyponatremia and brain swelling.",
-     "A diuretic alone acts too slowly and does not address the immediate brain swelling."
+     "He is euvolemic with SIAD; there is no volume depletion driving ADH for saline to correct.",
+     "Water restriction is the slower intermediate step and cannot relieve brain swelling now.",
+     "Dextrose in water is free water and would worsen the hyponatremia and the brain swelling.",
+     "A diuretic alone acts over days and does not address brain swelling now."
     ],
-    "takeaway": "Hyponatremia with neurologic symptoms signals cerebral edema; the immediate treatment is hypertonic (3%) saline, followed by negative water balance.",
+    "takeaway": "Hyponatremia with lethargy or confusion signals raised intracranial pressure: give 3% saline first, then create negative water balance by stopping the cause and restricting water.",
     "topic": "Treating symptomatic hyponatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "He is euvolemic with SIAD; there is no volume depletion driving ADH for saline to correct.",
+      "if_right": "a hypovolemic patient with orthostasis, low JVP and low urine sodium"
+     },
+     {
+      "choice": 2,
+      "why": "Water restriction is the slower intermediate step and cannot relieve brain swelling now.",
+      "if_right": "an asymptomatic patient with chronic SIAD and a mildly low sodium"
+     },
+     {
+      "choice": 3,
+      "why": "Dextrose in water is free water and would worsen the hyponatremia and the brain swelling.",
+      "if_right": "a hypernatremic patient who needs free water replaced"
+     },
+     {
+      "choice": 4,
+      "why": "A diuretic alone acts over days and does not address brain swelling now.",
+      "if_right": "an edematous patient with sodium overload who needs negative sodium balance"
+     }
+    ],
+    "objective": "Set the immediate and intermediate goals of treating symptomatic hyponatremia",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2,
+      3
+     ],
+     "distractors": [
+      1,
+      2,
+      1,
+      4
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -351,17 +698,17 @@
      [
       "Sodium",
       "114 mEq/L",
-      "135 to 145 mEq/L"
+      "136 to 144 mEq/L"
      ],
      [
       "Sodium 2 months ago",
-      "133 mEq/L",
-      "135 to 145 mEq/L"
+      "137 mEq/L",
+      "136 to 144 mEq/L"
      ],
      [
       "Glucose",
       "90 mg/dL",
-      "70 to 100 mg/dL"
+      "64 to 100 mg/dL"
      ]
     ]
    ]
@@ -381,18 +728,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Over days of hyponatremia, brain cells adapt by exporting solutes, which limits swelling. When plasma sodium is then raised quickly (here 20 mEq/L in a day), the adapted cells cannot regain solute fast enough and lose water abruptly. The resulting injury is osmotic demyelination syndrome, classically in the pons, with a delay of several days and deficits such as dysarthria, dysphagia and quadriparesis.</p><p>That is why the workshop asks whether too-rapid correction is a risk: it is, and the treatment plan for chronic hyponatremia must raise the sodium deliberately and slowly. Her alcohol use and malnutrition add to her risk.</p>",
+    "html": "<p>Treating hyponatremia has a ceiling as well as a floor. The immediate goal in symptomatic hyponatremia is to shrink a swollen brain, and the intermediate goal is to raise the sodium over time through negative water balance. When sodium is raised <b>too quickly</b>, the danger flips from brain swelling to <b>osmotic demyelination syndrome</b>, in which brain cells that have adjusted to low tonicity are injured when plasma tonicity rises abruptly.</p><p>Her sodium rose 20 mEq/L in one day after <b>long-standing hyponatremia</b>, she improved at first, and <b>days later</b> developed <b>dysarthria, dysphagia and quadriparesis</b>. That delayed course after a fast correction is the signature of osmotic demyelination rather than the hyponatremia itself. It is why every treatment plan for chronic hyponatremia aims for a deliberate, controlled rise.</p>",
     "table": null,
     "why": [
-     "Brain swelling is the danger of the hyponatremia itself, before correction, not days after a rapid rise.",
-     "A stroke would not follow this tidy delay after rapid correction, and she was not hypercoagulable.",
-     "Wernicke encephalopathy causes confusion, ophthalmoplegia and ataxia, not dysarthria and quadriparesis after correction.",
+     "Brain swelling is the danger of the low sodium itself, before correction, not days after a fast rise.",
+     "Nothing suggests a clot, and a stroke would not follow this delay after rapid correction.",
+     "Thiamine deficiency causes confusion, ophthalmoplegia and ataxia, not delayed dysarthria and quadriparesis after correction.",
      "",
-     "Her sodium went up, not down; recurrence would not produce this deficit pattern."
+     "Her sodium went up, not down, so recurrent hyponatremia cannot explain the new deficits."
     ],
-    "takeaway": "Raising chronic hyponatremia too quickly causes osmotic demyelination syndrome, with delayed dysarthria, dysphagia and quadriparesis.",
+    "takeaway": "Correcting chronic hyponatremia too quickly causes osmotic demyelination syndrome, with delayed dysarthria, dysphagia and quadriparesis.",
     "topic": "Osmotic demyelination",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Brain swelling is the danger of the low sodium itself, before correction, not days after a fast rise.",
+      "if_right": "new lethargy and vomiting while the sodium is still falling"
+     },
+     {
+      "choice": 1,
+      "why": "Nothing suggests a clot, and a stroke would not follow this delay after rapid correction.",
+      "if_right": "sudden one-sided weakness in a patient with atrial fibrillation"
+     },
+     {
+      "choice": 2,
+      "why": "Thiamine deficiency causes confusion, ophthalmoplegia and ataxia, not delayed dysarthria and quadriparesis after correction.",
+      "if_right": "a malnourished drinker with confusion, gaze palsy and unsteady gait"
+     },
+     {
+      "choice": 4,
+      "why": "Her sodium went up, not down, so recurrent hyponatremia cannot explain the new deficits.",
+      "if_right": "a falling sodium with renewed lethargy and confusion"
+     }
+    ],
+    "objective": "Recognize the risk of too-rapid correction of hyponatremia",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -411,18 +797,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypernatremia is a water problem: negative water balance relative to sodium. Fever greatly increases insensible losses, which are electrolyte-free water. Furosemide washes out the medullary gradient and impairs maximal urine concentration, so the kidney keeps losing water it should be saving. Normally thirst would correct all of this, but her lethargy and dementia block access to water.</p><p>She is also volume depleted (low pressure, tachycardia, flat neck veins, hemoconcentration), which reflects negative sodium balance from the diuretic plus no salt intake. Volume status and plasma sodium are separate questions: sodium balance sets her volume, water balance sets her sodium concentration.</p>",
-    "table": null,
+    "html": "<p>Plasma sodium concentration is set by <b>water balance</b>, while volume is set by sodium balance, and hypernatremia means <b>negative water balance</b>. Two things must go together: <b>loss of water in excess of salt</b>, and <b>inadequate water intake</b>, since thirst would otherwise correct it. Fever raises <b>insensible losses</b> of electrolyte-free water (about 1,000 mL for every degree over 100 F), and a continued <b>loop diuretic impairs maximal concentration</b>, so the kidney keeps losing water it should save.</p><p>This woman has both losses, and her dementia and lethargy cut off <b>access to water</b>. She is also volume depleted (low pressure, tachycardia, flat neck veins, hemoconcentration) from negative sodium balance on the diuretic with no salt intake. Treatment stops the losses, gives saline for volume and water for the sodium, and her thirst finishes the job once she is alert.</p>",
+    "table": "<table><tr><th>Question</th><th>Set by</th><th>Her problem</th></tr><tr><td>Volume status</td><td>Sodium balance</td><td>Depleted: diuretic sodium loss, no salt intake</td></tr><tr><td>Plasma sodium</td><td>Water balance</td><td>High: fever and loop diuretic water loss, no access to water</td></tr></table>",
     "why": [
-     "She has had almost no intake, and volume overload, not depletion, would follow sodium excess.",
+     "She has eaten almost nothing, and sodium excess would expand volume, not deplete it.",
      "",
-     "Losing more sodium than water while drinking would lower plasma sodium, not raise it.",
-     "Nothing points to diabetes insipidus; the loop diuretic and fever explain the water loss.",
-     "Neither shift is present here, and bicarbonate administration is not part of the history."
+     "Losing more sodium than water while still drinking would lower plasma sodium, not raise it.",
+     "Nothing points to diabetes insipidus; fever and the loop diuretic explain her water loss.",
+     "Neither water shift into cells nor bicarbonate loading is part of her story."
     ],
-    "takeaway": "Hypernatremia reflects negative water balance: water lost in excess of salt (fever, loop diuretics) plus inadequate water intake, often from impaired access to water.",
+    "takeaway": "Hypernatremia is negative water balance: water lost in excess of salt (fever, loop diuretics) plus inadequate intake, often from impaired access to water.",
     "topic": "Mechanism of hypernatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "She has eaten almost nothing, and sodium excess would expand volume, not deplete it.",
+      "if_right": "a volume-expanded patient given large amounts of salt with edema"
+     },
+     {
+      "choice": 2,
+      "why": "Losing more sodium than water while still drinking would lower plasma sodium, not raise it.",
+      "if_right": "a thiazide-treated patient drinking heavily who becomes hyponatremic"
+     },
+     {
+      "choice": 3,
+      "why": "Nothing points to diabetes insipidus; fever and the loop diuretic explain her water loss.",
+      "if_right": "new polyuria with dilute urine after pituitary surgery"
+     },
+     {
+      "choice": 4,
+      "why": "Neither water shift into cells nor bicarbonate loading is part of her story.",
+      "if_right": "a patient given large amounts of hypertonic sodium bicarbonate"
+     }
+    ],
+    "objective": "Explain hypernatremia as negative water balance from water loss and poor intake",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      3,
+      2,
+      3,
+      3
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -475,18 +900,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Edema and pulmonary congestion mean too much sodium in the extracellular fluid, so the goal is negative sodium balance. With a urine sodium near 10 mEq/L, her daily sodium excretion is tiny; no realistic diet can bring intake below that output. The fix is to raise her fractional excretion of sodium with a diuretic (natriuretic) drug, which decongests the lungs by reducing intravascular volume.</p><p>Dietary restriction still matters, to about 100 mEq per day, because it lets the diuretic actually achieve negative balance instead of being outpaced by intake. Restriction is the partner to the diuretic, not a substitute.</p>",
+    "html": "<p>Edema and pulmonary congestion mean <b>too much sodium in the extracellular fluid</b>, so the <b>goal of treatment is negative sodium balance</b>, which decongests the lungs by reducing intravascular volume. Balance is intake minus output, and a heart failure patient with a urine sodium near 10 mEq/L excretes almost nothing. No realistic diet can bring intake below that tiny output, so the output must rise.</p><p>That is the job of a <b>diuretic (natriuretic) drug</b>, which raises the <b>fractional excretion of sodium</b>. <b>Dietary restriction to about 100 mEq/day</b> still matters, because it lets the diuretic actually achieve negative balance instead of being outpaced by intake. Diet is the partner to the diuretic, not a substitute for it.</p>",
     "table": null,
     "why": [
-     "Her excretion is so low that intake cannot realistically fall below it.",
-     "Her aldosterone is driven by low effective arterial volume, which diet alone does not correct.",
+     "Her urine sodium is so low that intake cannot realistically fall below her output.",
+     "Her aldosterone is driven by low effective arterial volume, which a diet does not correct.",
      "",
-     "Sodium restriction changes total sodium (volume), not the plasma sodium concentration.",
+     "Sodium restriction changes total body sodium and volume, not the plasma sodium concentration.",
      "Extracellular volume overload is a sodium problem; water follows the retained sodium."
     ],
-    "takeaway": "In heart failure with avid sodium retention, a diuretic must raise sodium excretion to create negative sodium balance; dietary restriction (about 100 mEq/day) lets the diuretic succeed but cannot work alone.",
+    "takeaway": "In heart failure with avid sodium retention, only a diuretic can raise sodium excretion enough for negative balance; restriction to about 100 mEq/day lets it succeed.",
     "topic": "Treating sodium overload in heart failure",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Her urine sodium is so low that intake cannot realistically fall below her output.",
+      "if_right": "a patient with a high urine sodium excretion on a very high salt intake"
+     },
+     {
+      "choice": 1,
+      "why": "Her aldosterone is driven by low effective arterial volume, which a diet does not correct.",
+      "if_right": "a volume-expanded patient with well-filled arteries on a high salt intake"
+     },
+     {
+      "choice": 3,
+      "why": "Sodium restriction changes total body sodium and volume, not the plasma sodium concentration.",
+      "if_right": "a patient without water access whose water loss, not salt restriction, raises plasma sodium"
+     },
+     {
+      "choice": 4,
+      "why": "Extracellular volume overload is a sodium problem; water follows the retained sodium.",
+      "if_right": "euvolemic hyponatremia from water retention in SIAD"
+     }
+    ],
+    "objective": "Explain why a diuretic is needed to create negative sodium balance in heart failure",
+    "slides": {
+     "stem": [
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      3,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -505,18 +969,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The first branch point in any hyponatremia is the plasma osmolality. Here it is normal (288), so the plasma is not hypotonic. With a normal glucose and urea, there is no extra osmole raising tonicity either, which rules out hypertonic hyponatremia. A low measured sodium with normal plasma osmolality is pseudohyponatremia: a very high protein (or lipid) concentration takes up plasma volume and makes the measured sodium read low, while the sodium in plasma water is normal.</p><p>The sertraline and the concentrated urine are tempting because together they look like SIADH, but SIADH requires hypotonic plasma, and his is not hypotonic. Because his tonicity is normal, his brain cells are not swollen and there is no water problem to treat; the work-up should address the high protein instead.</p>",
-    "table": null,
+    "html": "<p>The first branch point in any hyponatremia is the <b>plasma osmolality</b>. A low value confirms true hypotonic hyponatremia; a <b>normal value</b> with normal glucose and urea means there is no hypotonicity and no extra osmole, which is <b>pseudohyponatremia</b>. The urine osmolality and urine sodium only become meaningful after hypotonicity is confirmed.</p><p>Here the measured plasma osmolality is <b>288, inside the normal range</b>, with normal glucose and urea and a very high total protein, so the low measured sodium is an artifact. The <b>sertraline and concentrated urine are the trap</b>: together they look like SIAD, but SIAD requires hypotonic plasma. With normal tonicity, brain cells are not swollen and there is <b>no water problem to treat</b>; the work-up turns to the high protein instead.</p>",
+    "table": "<table><tr><th>Step</th><th>Finding</th><th>Points to</th></tr><tr><td>1. Plasma osmolality</td><td>Normal, no extra osmole</td><td>Pseudohyponatremia</td></tr><tr><td></td><td>High (glucose or other osmole)</td><td>Hypertonic hyponatremia</td></tr><tr><td></td><td>Low</td><td>True hypotonic hyponatremia, go to step 2</td></tr><tr><td>2. Urine osmolality</td><td>Maximally dilute</td><td>Primary polydipsia, beer potomania</td></tr><tr><td></td><td>Concentrated, high urine sodium, euvolemic</td><td>SIADH</td></tr></table>",
     "why": [
      "",
-     "SIADH needs hypotonic plasma; his plasma osmolality is normal, so the drug is not the explanation here.",
-     "An extra osmole would raise the plasma osmolality above normal; his is normal and glucose and urea are normal.",
-     "He is euvolemic, and concentrated urine is not the issue when plasma is not hypotonic.",
-     "Urine sodium of 55 fits normal intake; nothing suggests salt wasting, and plasma is not hypotonic."
+     "SIAD requires hypotonic plasma, and his plasma osmolality is normal.",
+     "An extra osmole would push plasma osmolality above normal, and his glucose and urea are normal.",
+     "He is euvolemic, and urine concentration does not matter when plasma is not hypotonic.",
+     "A urine sodium of 55 fits ordinary intake, and the plasma is not hypotonic."
     ],
-    "takeaway": "Check plasma osmolality first: hyponatremia with normal plasma osmolality and no extra osmole is pseudohyponatremia (from high protein or lipid), which excludes SIADH whatever the drug list.",
+    "takeaway": "Check plasma osmolality first: hyponatremia with a normal plasma osmolality and no extra osmole is pseudohyponatremia, which rules out SIAD whatever the drug list.",
     "topic": "Plasma osmolality first in hyponatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "SIAD requires hypotonic plasma, and his plasma osmolality is normal.",
+      "if_right": "the same drug history with a plasma osmolality of 250 and concentrated urine"
+     },
+     {
+      "choice": 2,
+      "why": "An extra osmole would push plasma osmolality above normal, and his glucose and urea are normal.",
+      "if_right": "marked hyperglycemia with a high plasma osmolality"
+     },
+     {
+      "choice": 3,
+      "why": "He is euvolemic, and urine concentration does not matter when plasma is not hypotonic.",
+      "if_right": "orthostasis, low JVP and a low urine sodium after diarrhea"
+     },
+     {
+      "choice": 4,
+      "why": "A urine sodium of 55 fits ordinary intake, and the plasma is not hypotonic.",
+      "if_right": "volume depletion with a high urine sodium from ongoing renal salt loss"
+     }
+    ],
+    "objective": "Use plasma osmolality as the first branch point in hyponatremia",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      1,
+      2
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -579,18 +1082,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Two separate problems are present. His plasma sodium is high because he has lost water in excess of sodium (negative water balance). But hypotension, tachycardia, flat neck veins, rising creatinine and minimal urine show he has also lost a large amount of sodium, so his extracellular and intravascular volume are low. Sodium balance sets volume, and the volume problem is the one threatening his organs now.</p><p>Normal saline stays in the extracellular fluid and restores vascular volume far better per liter than dextrose in water, which spreads through total body water. With a sodium of 154 mEq/L it is still more dilute than his plasma, so it does not worsen the hypernatremia. Once he is hemodynamically stable, free water is added to correct the water deficit, and when he is alert his thirst and access to water will help.</p>",
-    "table": null,
+    "html": "<p>Every sodium disorder needs two separate questions: <b>sodium balance sets volume</b>, and <b>water balance sets plasma sodium concentration</b>. His high sodium means negative water balance, but his hypotension, tachycardia, flat neck veins, poor turgor, rising creatinine and minimal urine show he has also lost a great deal of sodium, so his <b>intravascular volume is low</b>. The volume problem is the one threatening his organs now.</p><p>Treatment stops the losses and <b>replenishes salt to treat the volume depletion</b> and water to treat the hypernatremia. <b>Normal saline</b> stays in the extracellular fluid, about 250 mL of each liter remaining intravascular, while dextrose in water spreads through total body water and adds only about 82 mL. Free water follows once he is stable, and once he is alert, thirst and access to water let him correct the rest himself.</p>",
+    "table": "<table><tr><th>Problem</th><th>Evidence</th><th>Treat with</th></tr><tr><td>Negative sodium balance (volume)</td><td>Hypotension, tachycardia, flat JVP, rising creatinine</td><td>Normal saline first</td></tr><tr><td>Negative water balance (sodium 162)</td><td>Hypernatremia, poor intake</td><td>Free water once stable, then thirst</td></tr></table>",
     "why": [
-     "Water alone barely expands vascular volume; it fixes the concentration but not the shock.",
-     "Hypertonic saline would worsen his hypernatremia.",
+     "Water alone barely expands vascular volume, so it fixes the concentration but not the shock.",
+     "Hypertonic saline would raise his sodium further.",
      "He is too drowsy and hypotensive to rely on drinking now.",
      "",
-     "A diuretic would deepen his volume depletion; he has a sodium deficit, not excess."
+     "A diuretic would deepen the volume depletion; he has a sodium deficit, not excess."
     ],
-    "takeaway": "In hypernatremia with hypovolemia, treat sodium balance (volume) and water balance separately: restore intravascular volume with normal saline first, then replace free water.",
+    "takeaway": "In hypovolemic hypernatremia, restore intravascular volume with normal saline first, then replace free water; sodium balance and water balance are treated separately.",
     "topic": "Fluid choice in hypovolemic hypernatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Water alone barely expands vascular volume, so it fixes the concentration but not the shock.",
+      "if_right": "a hemodynamically stable hypernatremic patient with normal volume"
+     },
+     {
+      "choice": 1,
+      "why": "Hypertonic saline would raise his sodium further.",
+      "if_right": "symptomatic hyponatremia with confusion from brain swelling"
+     },
+     {
+      "choice": 2,
+      "why": "He is too drowsy and hypotensive to rely on drinking now.",
+      "if_right": "an alert, stable patient with mild hypernatremia and access to water"
+     },
+     {
+      "choice": 4,
+      "why": "A diuretic would deepen the volume depletion; he has a sodium deficit, not excess.",
+      "if_right": "an edematous patient with sodium overload and pulmonary congestion"
+     }
+    ],
+    "objective": "Treat volume depletion and hypernatremia as separate sodium and water problems",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3,
+      1
+     ],
+     "distractors": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    "deck": "02A Sodium Water Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

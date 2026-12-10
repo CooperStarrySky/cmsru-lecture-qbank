@@ -141,7 +141,7 @@
    "id": "renal-w01-lec07-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 07 slides",
-   "stem": "A 56-year-old man on hemodialysis missed two sessions. He reports weakness in both legs. Pulse is 48/min. An electrocardiogram shows tall, narrow, peaked T waves and a prolonged PR interval.\n\n[[labs 0]]\n\nWhich change in his muscle and cardiac cells best explains these findings?",
+   "stem": "A 56-year-old man on hemodialysis missed two sessions. He reports weakness in both legs. Pulse is 48/min. An electrocardiogram shows tall, narrow, peaked T waves and a prolonged PR interval.\n\n[[labs 0]]\n\nWhich change in the resting membrane potential of his muscle and cardiac cells best explains these findings?",
    "choices": [
     "More negative, because more potassium leaves the cells down its gradient",
     "Less negative, because less potassium leaves the cells",
@@ -152,20 +152,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The resting membrane potential depends mostly on potassium leaving the cell down its concentration gradient (about 140 mEq/L inside versus 3.5 to 5 outside). When extracellular potassium rises, that gradient shrinks, less potassium leaves, more positive charge stays inside, and the resting potential becomes less negative (depolarized), for example from about -70 to -60 mV.</p><p>Sustained depolarization inactivates voltage-gated sodium channels, so muscle becomes weak or paralyzed, and cardiac conduction slows: peaked T waves, PR prolongation, bradycardia, AV block and, at higher levels, ventricular fibrillation or asystole. Hypokalemia does the opposite, hyperpolarizing the cell.</p>",
-    "table": null,
+    "html": "<p>The resting membrane potential of about -70 mV comes mainly from <b>potassium leaving the cell down its concentration gradient</b>, from about 145 mEq/L inside to about 4 outside, opposed by the electrical gradient. In <b>hyperkalemia</b> the outside concentration rises, the outward gradient shrinks, more potassium stays in the cell, and the membrane becomes <b>less negative (depolarized)</b>. A persistently depolarized membrane inactivates sodium channels, which causes muscle weakness or paralysis and slows cardiac conduction. Hypokalemia does the reverse and hyperpolarizes the membrane.</p><p>He missed dialysis and has a potassium of 7.4 with leg weakness, a pulse of 48, <b>peaked T waves and a prolonged PR interval</b>. These fit the depolarized membrane of hyperkalemia, which can progress to sinus arrest or ventricular fibrillation.</p>",
+    "table": "<table><tr><th></th><th>Hyperkalemia</th><th>Hypokalemia</th></tr><tr><td>Outward K gradient</td><td>Smaller</td><td>Larger</td></tr><tr><td>Resting potential</td><td>Less negative (about -60 mV)</td><td>More negative (about -80 mV)</td></tr><tr><td>Muscle</td><td>Weakness, paralysis</td><td>Severe weakness</td></tr><tr><td>ECG</td><td>Peaked T, long PR, AV block, ventricular fibrillation</td><td>Low T, U waves, low ST segment</td></tr></table>",
     "why": [
-     "A more negative potential is the effect of hypokalemia, when the outward gradient grows.",
+     "A larger outward gradient occurs with hypokalemia; his plasma potassium is high.",
      "",
-     "The pump does not offset a large change in extracellular potassium; the potential changes.",
-     "Pump stimulation shifts potassium into cells but is not what sets his potential here.",
-     "The depolarization comes from the reduced potassium gradient, not new sodium entry."
+     "The pump does not offset the change in gradient, and his ECG shows the membrane effect.",
+     "Pump stimulation shifts potassium into cells and lowers plasma potassium, the opposite of his finding.",
+     "Here depolarization comes from reduced potassium efflux, not from open sodium channels."
     ],
-    "takeaway": "Hyperkalemia shrinks the outward potassium gradient and depolarizes cells, causing weakness and conduction abnormalities such as peaked T waves and AV block.",
+    "takeaway": "Hyperkalemia shrinks the outward potassium gradient and depolarizes (makes less negative) the resting potential, causing weakness, peaked T waves and AV block.",
     "topic": "Hyperkalemia and the resting membrane potential",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A larger outward gradient occurs with hypokalemia; his plasma potassium is high.",
+      "if_right": "a potassium of 2.5 with low T waves and prominent U waves"
+     },
+     {
+      "choice": 2,
+      "why": "The pump does not offset the change in gradient, and his ECG shows the membrane effect.",
+      "if_right": "a normal potassium with a normal ECG"
+     },
+     {
+      "choice": 3,
+      "why": "Pump stimulation shifts potassium into cells and lowers plasma potassium, the opposite of his finding.",
+      "if_right": "insulin or catecholamines driving potassium into cells and lowering plasma potassium"
+     },
+     {
+      "choice": 4,
+      "why": "Here depolarization comes from reduced potassium efflux, not from open sodium channels.",
+      "if_right": "hyperkalemic periodic paralysis from a gain of function voltage-gated sodium channel"
+     }
+    ],
+    "objective": "Describe how hyperkalemia changes the resting membrane potential and causes weakness and conduction abnormalities",
+    "slides": {
+     "stem": [
+      10,
+      9
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      6,
+      4,
+      12,
+      13
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w01-lec07/q05_fig.jpg",
+     "slide": 9,
+     "caption": "ECG changes across the range of serum potassium"
+    }
+   ],
    "labs": [
     [
      [
@@ -206,18 +252,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>With an inorganic acid (hydrochloric acid, chloride-rich fluids), the hydrogen ion enters cells but the chloride anion largely stays out. Hydrogen ions accumulate inside the cell, and to keep electrical balance other cations, mainly potassium, are pushed out down the electrical gradient. Normal anion gap acidosis therefore raises plasma potassium.</p><p>Organic acids like lactic acid and ketoacids enter cells together with their anion through the monocarboxylate transporter and are metabolized, so hydrogen ions do not build up inside and there is no driving force to push potassium out. High anion gap acidosis does not by itself raise plasma potassium.</p>",
-    "table": null,
+    "html": "<p>Whether acidemia raises plasma potassium depends on the acid. In an <b>inorganic (normal anion gap) acidosis</b>, such as HCl or chloride-rich fluids, chloride stays outside cells while hydrogen ions accumulate inside and <b>push potassium out</b> down the electrical gradient. In an <b>organic (high anion gap) acidosis</b>, such as lactic acid or ketoacids, the acid <b>enters cells with its anion through the monocarboxylate transporter</b> and is metabolized. Hydrogen does not accumulate, so nothing pushes potassium out.</p><p>Both patients have the same bicarbonate of 14. Patient 1's acidosis came from chloride-rich fluid, so potassium rose to 5.6; patient 2's is lactic, so potassium stayed at 4.1. The type of acid, not the degree of acidemia, predicts the potassium.</p>",
+    "table": "<table><tr><th></th><th>Inorganic acidosis</th><th>Organic acidosis</th></tr><tr><td>Anion gap</td><td>Normal</td><td>High</td></tr><tr><td>Examples</td><td>HCl, chloride-rich IV fluids</td><td>Lactic acid, ketoacids</td></tr><tr><td>Fate of the acid</td><td>Chloride stays out; hydrogen accumulates in cells</td><td>Enters cells with its anion and is metabolized</td></tr><tr><td>Plasma potassium</td><td>Rises</td><td>No rise</td></tr></table>",
     "why": [
-     "Lactate does not inhibit the sodium-potassium pump; this is not the mechanism.",
-     "Chloride does not open potassium channels; the effect is from intracellular hydrogen ion accumulation.",
+     "Lactate does not inhibit the pump; it simply leaves no hydrogen behind to displace potassium.",
+     "Chloride stays outside cells; it is the retained hydrogen that pushes potassium out.",
      "",
-     "Both patients have normal kidneys, and aldosterone would not explain the shift difference.",
-     "The rise in patient 1 reflects a shift out of cells, not reduced excretion."
+     "Both patients have normal kidney function, and the difference arises from shifts between cells and ECF.",
+     "The rise in patient 1 is a shift out of cells, not reduced renal secretion."
     ],
-    "takeaway": "Inorganic (normal anion gap) acidosis shifts potassium out of cells; organic (high anion gap) acidosis does not, because the acid enters cells with its anion and is metabolized.",
+    "takeaway": "Inorganic (normal gap) acidosis shifts potassium out of cells, but organic (high gap) acidosis does not, because the acid enters cells with its anion and is metabolized.",
     "topic": "Acidosis type and plasma potassium",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lactate does not inhibit the pump; it simply leaves no hydrogen behind to displace potassium.",
+      "if_right": "beta blockade reducing pump activity and raising plasma potassium"
+     },
+     {
+      "choice": 1,
+      "why": "Chloride stays outside cells; it is the retained hydrogen that pushes potassium out.",
+      "if_right": "intracellular hydrogen accumulating and displacing potassium in a normal gap acidosis"
+     },
+     {
+      "choice": 3,
+      "why": "Both patients have normal kidney function, and the difference arises from shifts between cells and ECF.",
+      "if_right": "a volume-depleted patient losing potassium in the urine under high aldosterone"
+     },
+     {
+      "choice": 4,
+      "why": "The rise in patient 1 is a shift out of cells, not reduced renal secretion.",
+      "if_right": "hyperkalemia from amiloride reducing distal potassium secretion"
+     }
+    ],
+    "objective": "Contrast the effects of inorganic and organic metabolic acidosis on plasma potassium",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      42,
+      15,
+      25,
+      28
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -236,18 +321,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A potassium of 6.9 mEq/L with a normal electrocardiogram, no weakness, normal kidney function and no causative drugs is suspicious for a measurement artifact rather than true hyperkalemia. His extremely high count of fragile leukemic cells can lyse in the collection tube during and after phlebotomy, releasing their intracellular potassium (about 140 mEq/L) into the sample.</p><p>This is pseudohyperkalemia. Other causes on the same list are hemolysis during the draw and prolonged fist clenching, which depolarizes forearm muscle. Repeating the test with careful technique, for example a plasma sample handled promptly, will show the true, normal value. Treating the number would be harmful.</p>",
+    "html": "<p><b>Pseudohyperkalemia</b> is a high measured potassium without a true rise in plasma potassium. It occurs when potassium leaves cells <b>after the blood is drawn</b>: hemolysis during phlebotomy, depolarization of forearm muscle from fist clenching, or <b>fragile leukemic cells or platelets</b> lysing in the collection tube. True hyperkalemia depolarizes membranes and produces weakness and ECG changes. A very high value with a <b>normal ECG</b> and no symptoms should raise the question of an artifact.</p><p>He has a white count of 310,000 from CLL, a potassium of 6.9 on a clotted sample, normal kidney function, no relevant drugs, no weakness and a normal ECG. His leukemic cells released potassium in the tube. Treating the value as real would expose him to potassium-lowering therapy he does not need.</p>",
     "table": null,
     "why": [
      "",
-     "True intravascular cell lysis would produce real hyperkalemia with electrocardiographic changes.",
-     "He has normal kidney function and nothing suggesting adrenal insufficiency.",
-     "No acidosis is described, and true hyperkalemia would alter the electrocardiogram.",
-     "Reduced distal delivery causes true hyperkalemia, usually with kidney disease."
+     "Lysis inside the circulation causes true hyperkalemia, which his normal ECG and strength argue against.",
+     "Low aldosterone causes true hyperkalemia from reduced excretion, and nothing suggests it.",
+     "Nothing suggests acidosis, and a shift out of cells would produce true hyperkalemia with ECG effects.",
+     "Reduced distal sodium delivery causes true retention, and his kidney function and volume are normal."
     ],
-    "takeaway": "Very high white cell or platelet counts, hemolysis during phlebotomy and fist clenching can cause pseudohyperkalemia, a high measured potassium without true hyperkalemia.",
+    "takeaway": "Very high white cell or platelet counts, phlebotomy hemolysis and fist clenching cause pseudohyperkalemia, a high measured potassium with no ECG or clinical effect.",
     "topic": "Pseudohyperkalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Lysis inside the circulation causes true hyperkalemia, which his normal ECG and strength argue against.",
+      "if_right": "tumor lysis after chemotherapy with peaked T waves"
+     },
+     {
+      "choice": 2,
+      "why": "Low aldosterone causes true hyperkalemia from reduced excretion, and nothing suggests it.",
+      "if_right": "adrenal insufficiency with hyperkalemia and hyponatremia"
+     },
+     {
+      "choice": 3,
+      "why": "Nothing suggests acidosis, and a shift out of cells would produce true hyperkalemia with ECG effects.",
+      "if_right": "a normal gap acidosis from chloride-rich fluids raising plasma potassium"
+     },
+     {
+      "choice": 4,
+      "why": "Reduced distal sodium delivery causes true retention, and his kidney function and volume are normal.",
+      "if_right": "severe volume depletion limiting sodium delivery to ENaC"
+     }
+    ],
+    "objective": "Recognize causes of pseudohyperkalemia",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      17
+     ],
+     "distractors": [
+      17,
+      42,
+      14,
+      42
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -290,18 +414,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hydrochlorothiazide blocks the sodium-chloride cotransporter in the distal convoluted tubule, so more sodium flows on to the late distal tubule and cortical collecting duct. Principal cells reabsorb that sodium through epithelial sodium channels (ENaC), leaving the lumen more electronegative. That negative lumen pulls potassium out of the cell through ROMK channels, so potassium secretion rises.</p><p>Diuretic-induced volume loss also activates aldosterone, which adds more open ENaC and ROMK channels. Her urine potassium is high, confirming renal loss. Gitelman syndrome, a genetic defect in the same cotransporter, produces the same picture.</p>",
+    "html": "<p>In the late distal tubule and cortical collecting duct, principal cells reabsorb sodium through <b>ENaC</b>. Because sodium enters without an anion, the lumen becomes <b>electronegative</b>, and that voltage drives <b>potassium secretion through ROMK</b>. Anything that raises <b>distal sodium delivery</b> increases this exchange: loop and thiazide diuretics, and their genetic counterparts Bartter and Gitelman syndromes. The volume loss these cause also raises angiotensin II and aldosterone, which further stimulate ENaC and ROMK.</p><p>After starting hydrochlorothiazide she has potassium 3.0, bicarbonate 30 and a <b>high urine potassium</b> with no vomiting or diarrhea. The thiazide blocks NaCl reabsorption in the distal convoluted tubule, so more sodium reaches principal cells, and the extra ENaC reabsorption drives potassium into the urine.</p>",
     "table": null,
     "why": [
-     "The H-K ATPase reabsorbs potassium and is upregulated, not inhibited, in hypokalemia.",
+     "The H-K ATPase reabsorbs potassium, and a thiazide does not inhibit it.",
      "",
-     "Thiazides do not act on ROMK directly; the effect comes through downstream sodium delivery.",
-     "Alkalemia causes only a minor shift, and her urine potassium shows renal loss.",
-     "Loss of the thick ascending limb voltage is the action of loop diuretics, not thiazides."
+     "Thiazides block the NaCl cotransporter; they do not open ROMK.",
+     "Alkalemia causes only a minor shift, and her high urine potassium shows renal loss.",
+     "Loss of the lumen-positive voltage in the thick ascending limb follows loop diuretics, not thiazides."
     ],
-    "takeaway": "Diuretics that act upstream of the collecting duct increase distal sodium delivery; sodium reabsorption through ENaC makes the lumen negative and drives potassium secretion through ROMK.",
+    "takeaway": "Diuretics acting upstream of the collecting duct raise distal sodium delivery; ENaC reabsorption makes the lumen negative and drives potassium secretion through ROMK.",
     "topic": "Distal sodium delivery and potassium secretion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The H-K ATPase reabsorbs potassium, and a thiazide does not inhibit it.",
+      "if_right": "a defect that blocks intercalated cell H-K ATPase, leaving filtered potassium unreclaimed"
+     },
+     {
+      "choice": 2,
+      "why": "Thiazides block the NaCl cotransporter; they do not open ROMK.",
+      "if_right": "renal potassium wasting from hypomagnesemia releasing its brake on ROMK"
+     },
+     {
+      "choice": 3,
+      "why": "Alkalemia causes only a minor shift, and her high urine potassium shows renal loss.",
+      "if_right": "hypokalemia with a low urine potassium after insulin or a carbohydrate meal"
+     },
+     {
+      "choice": 4,
+      "why": "Loss of the lumen-positive voltage in the thick ascending limb follows loop diuretics, not thiazides.",
+      "if_right": "a patient on furosemide with hypokalemia and a high urine calcium"
+     }
+    ],
+    "objective": "Explain how increased distal sodium delivery causes renal potassium wasting",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      33,
+      34
+     ],
+     "distractors": [
+      36,
+      35,
+      41,
+      22
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -348,18 +512,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His kidney function and acid-base status are essentially unchanged, so the rise reflects reduced potassium secretion. Trimethoprim blocks the epithelial sodium channel (ENaC) on the apical membrane of principal cells in the late distal tubule and cortical collecting duct, the same site as amiloride and triamterene.</p><p>Without sodium entry through ENaC, the lumen loses its negative charge, so there is less electrical drive for potassium to leave through ROMK. The result is hyperkalemia, particularly at the high doses used for Pneumocystis. Mineralocorticoid receptor blockers (spironolactone, eplerenone, finerenone) reach the same endpoint one step upstream.</p>",
-    "table": null,
+    "html": "<p>Potassium secretion in principal cells depends on the <b>lumen-negative voltage</b> created by sodium entering through <b>ENaC</b>. Two drug groups reduce it: mineralocorticoid receptor blockers (spironolactone, eplerenone, finerenone) remove aldosterone's stimulus, and <b>ENaC blockers (amiloride, triamterene and trimethoprim)</b> block the channel directly. With less sodium entry, the lumen is less negative, ROMK secretes less potassium, and plasma potassium rises. ACE inhibitors and ARBs raise potassium by a different route, lowering aldosterone.</p><p>On day 5 of high-dose trimethoprim-sulfamethoxazole his potassium rose from 4.3 to 6.1 with a stable creatinine and no other new drugs. <b>Trimethoprim acts like amiloride</b> at ENaC, which is why potassium deserves monitoring during high-dose therapy.</p>",
+    "table": "<table><tr><th>Drug</th><th>Target</th><th>Effect on potassium</th></tr><tr><td>Loop diuretic</td><td>NKCC2, thick ascending limb</td><td>Lowers (more distal sodium)</td></tr><tr><td>Thiazide</td><td>NaCl cotransporter, distal tubule</td><td>Lowers (more distal sodium)</td></tr><tr><td>Spironolactone, eplerenone, finerenone</td><td>Mineralocorticoid receptor</td><td>Raises</td></tr><tr><td>Amiloride, triamterene, trimethoprim</td><td>ENaC, principal cell</td><td>Raises</td></tr><tr><td>ACE inhibitor, ARB</td><td>Lower aldosterone</td><td>Raises</td></tr></table>",
     "why": [
-     "Loop diuretics increase distal sodium delivery and cause potassium loss.",
-     "Thiazides likewise increase potassium secretion and cause hypokalemia.",
-     "ACE inhibitors can raise potassium by lowering aldosterone, but that is not trimethoprim's mechanism.",
-     "Insulin lowers plasma potassium by shifting it into cells.",
+     "Furosemide increases distal sodium delivery and causes hypokalemia.",
+     "Hydrochlorothiazide raises distal sodium delivery and lowers potassium.",
+     "Lisinopril raises potassium by lowering aldosterone, not by blocking ENaC directly.",
+     "Insulin shifts potassium into cells and lowers it.",
      ""
     ],
-    "takeaway": "Trimethoprim, amiloride and triamterene block ENaC in principal cells, reducing the lumen-negative voltage that drives potassium secretion and causing hyperkalemia.",
+    "takeaway": "Trimethoprim, like amiloride and triamterene, blocks ENaC in principal cells, removing the lumen-negative voltage that drives potassium secretion and causing hyperkalemia.",
     "topic": "Drugs that block potassium secretion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Furosemide increases distal sodium delivery and causes hypokalemia.",
+      "if_right": "hypokalemia and metabolic alkalosis after starting a loop diuretic"
+     },
+     {
+      "choice": 1,
+      "why": "Hydrochlorothiazide raises distal sodium delivery and lowers potassium.",
+      "if_right": "hypokalemia with a high urine potassium after starting a thiazide"
+     },
+     {
+      "choice": 2,
+      "why": "Lisinopril raises potassium by lowering aldosterone, not by blocking ENaC directly.",
+      "if_right": "hyperkalemia from a drug that lowers aldosterone, such as an ARB"
+     },
+     {
+      "choice": 3,
+      "why": "Insulin shifts potassium into cells and lowers it.",
+      "if_right": "the fastest way to lower potassium in a hyperglycemic patient"
+     }
+    ],
+    "objective": "Identify drugs that cause hyperkalemia by acting on principal cells",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      28
+     ],
+     "distractors": [
+      23,
+      32,
+      42,
+      12
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -406,18 +609,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Intracellular magnesium normally binds and partly blocks ROMK, the potassium secretory channel of principal cells. When magnesium is depleted, this restraint is lost, ROMK passes more potassium into the lumen, and potassium is wasted in the urine, as her high urine potassium shows.</p><p>Potassium given while magnesium remains low is largely excreted, so the hypokalemia appears refractory. Replacing magnesium first, or together with potassium, restores the brake on ROMK and lets the potassium correct. Her diarrhea and alcohol use explain both deficits.</p>",
+    "html": "<p>Distal potassium secretion runs through <b>ROMK</b> in principal cells, and <b>magnesium normally restrains</b> it. In <b>hypomagnesemia</b> that brake is lost, ROMK secretes more potassium, and the kidney wastes potassium. Potassium given while magnesium is still low leaves in the urine, so plasma potassium does not climb until <b>magnesium is replaced</b>. Other drivers of ROMK secretion are a high potassium diet, aldosterone and high distal sodium delivery.</p><p>She has alcohol use disorder and chronic diarrhea, a magnesium of 0.9, and a potassium that barely moved after 120 mEq of potassium chloride while her urine potassium stayed high. That persistent <b>renal potassium wasting</b> despite replacement is the clue that magnesium is the missing piece.</p>",
     "table": null,
     "why": [
      "",
-     "The H-K ATPase reabsorbs potassium, so activating it would conserve potassium.",
-     "Aldosterone is not the link between magnesium and potassium here.",
-     "The kidney, not the colon, is the site of her ongoing loss, shown by high urine potassium.",
-     "There is no evidence of an insulin-driven shift, and her urine shows renal loss."
+     "The H-K ATPase reabsorbs potassium, so activating it would raise plasma potassium.",
+     "Magnesium does not drive aldosterone; angiotensin II and hyperkalemia do.",
+     "Her ongoing losses are renal, shown by the high urine potassium, not colonic.",
+     "An insulin shift would leave urine potassium low, but hers stays high."
     ],
-    "takeaway": "Hypomagnesemia releases magnesium's inhibition of ROMK, causing renal potassium wasting that does not correct until magnesium is replaced.",
+    "takeaway": "Hypomagnesemia removes magnesium's inhibition of ROMK, causing renal potassium wasting that does not correct until magnesium is replaced.",
     "topic": "Hypomagnesemia and ROMK",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The H-K ATPase reabsorbs potassium, so activating it would raise plasma potassium.",
+      "if_right": "falling urine potassium during a low potassium diet"
+     },
+     {
+      "choice": 2,
+      "why": "Magnesium does not drive aldosterone; angiotensin II and hyperkalemia do.",
+      "if_right": "hypokalemia from volume depletion raising angiotensin II and aldosterone"
+     },
+     {
+      "choice": 3,
+      "why": "Her ongoing losses are renal, shown by the high urine potassium, not colonic.",
+      "if_right": "potassium lost in diarrhea with a low urine potassium"
+     },
+     {
+      "choice": 4,
+      "why": "An insulin shift would leave urine potassium low, but hers stays high.",
+      "if_right": "hypokalemia with a low urine potassium after a high carbohydrate meal"
+     }
+    ],
+    "objective": "Explain why hypomagnesemia causes hypokalemia that resists replacement",
+    "slides": {
+     "stem": [
+      35
+     ],
+     "answer": [
+      35,
+      37,
+      41
+     ],
+     "distractors": [
+      36,
+      25,
+      38,
+      12
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -464,18 +708,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>When dietary potassium is low and plasma potassium falls, the distal nephron switches from secreting potassium to reclaiming it. Secretion through ROMK and BK channels in the collecting duct decreases, and alpha intercalated cells increase activity of the apical H-K ATPase, which pumps hydrogen ions into the lumen in exchange for reabsorbing potassium.</p><p>Angiotensin II also restrains ROMK during low intake, so the body can reabsorb sodium without wasting potassium. Together these adaptations drive urinary potassium very low.</p>",
-    "table": null,
+    "html": "<p>The distal nephron adjusts potassium excretion in both directions. Secretion runs through <b>ROMK</b> in principal cells, stimulated by a high potassium diet, aldosterone, hypomagnesemia and high distal sodium delivery, and through flow-activated <b>BK (maxi-K) channels</b>. Reabsorption runs through the <b>H-K ATPase of alpha intercalated cells</b>, which moves potassium from lumen into cell in exchange for hydrogen. A <b>low potassium diet</b> turns ROMK down, and hypokalemia turns the H-K ATPase up.</p><p>After 2 weeks of very low intake, the volunteers' plasma potassium is slightly low, aldosterone has fallen and urine potassium is under 15 mEq a day. The only transporter whose <b>activity increases</b> to reclaim potassium is the H-K ATPase; ROMK, BK and ENaC activity fall or stay level.</p>",
+    "table": "<table><tr><th>Stimulus</th><th>Transporter change</th><th>Urine potassium</th></tr><tr><td>High potassium diet</td><td>ROMK and BK up</td><td>Up</td></tr><tr><td>High urine flow</td><td>BK up</td><td>Up</td></tr><tr><td>Aldosterone</td><td>ENaC and ROMK up</td><td>Up</td></tr><tr><td>Hypomagnesemia</td><td>ROMK up</td><td>Up</td></tr><tr><td>Low potassium diet</td><td>ROMK down</td><td>Down</td></tr><tr><td>Hypokalemia</td><td>H-K ATPase up</td><td>Down</td></tr></table>",
     "why": [
-     "ROMK activity falls with a low potassium diet; it secretes, not reabsorbs, potassium.",
-     "BK channels secrete potassium and are stimulated by high urine flow and high potassium intake.",
-     "Greater ENaC activity would make the lumen more negative and increase potassium secretion.",
+     "ROMK activity falls on a low potassium diet, and more of it would raise urine potassium.",
+     "BK channels secrete potassium in response to high flow, which would raise urine potassium.",
+     "More ENaC activity would drive potassium secretion, and their aldosterone has fallen.",
      "",
-     "NKCC2 reabsorbs potassium upstream, but it is not the regulated site that responds to low intake."
+     "NKCC2 handles potassium in the thick ascending limb and does not set final urine potassium."
     ],
-    "takeaway": "In hypokalemia or low potassium intake, alpha intercalated cells increase H-K ATPase activity to reabsorb potassium, while ROMK and BK secretion decrease.",
+    "takeaway": "With low potassium intake or hypokalemia, alpha intercalated cells increase H-K ATPase reabsorption of potassium while ROMK and BK secretion fall.",
     "topic": "Potassium conservation in the collecting duct",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ROMK activity falls on a low potassium diet, and more of it would raise urine potassium.",
+      "if_right": "a rise in urine potassium on a high potassium diet"
+     },
+     {
+      "choice": 1,
+      "why": "BK channels secrete potassium in response to high flow, which would raise urine potassium.",
+      "if_right": "potassium wasting during polyuria from high urine flow"
+     },
+     {
+      "choice": 2,
+      "why": "More ENaC activity would drive potassium secretion, and their aldosterone has fallen.",
+      "if_right": "high aldosterone driving sodium reabsorption and potassium secretion"
+     },
+     {
+      "choice": 4,
+      "why": "NKCC2 handles potassium in the thick ascending limb and does not set final urine potassium.",
+      "if_right": "the thick ascending limb reabsorbing about 25% of filtered potassium"
+     }
+    ],
+    "objective": "Describe how the distal nephron regulates potassium secretion and reabsorption",
+    "slides": {
+     "stem": [
+      37
+     ],
+     "answer": [
+      36,
+      37
+     ],
+     "distractors": [
+      35,
+      36,
+      26,
+      21
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -494,18 +778,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His urine potassium is low, so he is not losing potassium; it has moved into cells (translocation). Three hormones activate the sodium-potassium ATPase and drive potassium into cells minute to minute: insulin, catecholamines (epinephrine) and thyroid hormone, which increases the number of pumps. He is hyperthyroid, and a high-carbohydrate meal (insulin) after vigorous exercise (catecholamines) added a sudden extra push.</p><p>This is hypokalemic periodic paralysis: low potassium hyperpolarizes muscle cells, impairing depolarization and causing paralysis. In this disorder hypokalemia is the cause of the weakness, unlike hyperkalemic periodic paralysis, in which leaky sodium channels cause prolonged depolarization and potassium leaks out of cells.</p>",
-    "table": null,
+    "html": "<p>Minute-to-minute potassium balance depends on <b>translocation</b> between cells and ECF through the <b>sodium-potassium ATPase</b>. Three hormones push potassium into cells by activating the pump: <b>insulin, catecholamines and thyroid hormone</b>, which increases the number of pumps. In <b>hypokalemic periodic paralysis</b>, an impaired voltage-gated sodium channel leaves muscle prone to hyperpolarization, and an inward potassium shift tips it into paralysis. Typical triggers are a <b>high carbohydrate meal</b>, through the insulin it releases, and rest after vigorous exercise, and the disorder may accompany hyperthyroidism.</p><p>He has weight loss, heat intolerance, tremor, goiter and a high free thyroxine, and woke paralyzed after pasta and soccer. His <b>urine potassium is low</b>, so the kidney is conserving potassium and none is being lost; it has moved into cells. The low urine potassium is the clue that separates a shift from a loss.</p>",
+    "table": "<table><tr><th></th><th>Hyperkalemic periodic paralysis</th><th>Hypokalemic periodic paralysis</th></tr><tr><td>Sodium channel defect</td><td>Gain of function (opens too easily)</td><td>Impaired (does not open easily enough)</td></tr><tr><td>Membrane</td><td>Prolonged depolarization, then inactivation</td><td>Persistent hyperpolarization</td></tr><tr><td>Potassium</td><td>Cause and effect</td><td>Cause, not effect</td></tr><tr><td>Triggers</td><td>High potassium foods, stress, fasting</td><td>Carbohydrate meals, rest after exercise</td></tr><tr><td>Typical patient</td><td>Children</td><td>Adults, may have hyperthyroidism</td></tr></table>",
     "why": [
-     "Renal loss would raise urine potassium, but his is low.",
-     "Gastrointestinal loss does not fit an overnight attack after a meal with no diarrhea.",
-     "Leaky sodium channels and potassium release describe hyperkalemic periodic paralysis.",
-     "Pump inhibition would move potassium out of cells and raise plasma potassium.",
+     "Renal loss would raise urine potassium, and his is low.",
+     "Colonic BK secretion rises in kidney failure with high aldosterone and would not drop potassium to 1.9 overnight.",
+     "Leaky sodium channels with potassium leaking out describe hyperkalemic periodic paralysis.",
+     "Inhibiting the pump would keep potassium outside cells and raise plasma potassium.",
      ""
     ],
-    "takeaway": "Insulin, catecholamines and thyroid hormone stimulate the sodium-potassium ATPase and shift potassium into cells; this underlies hypokalemic periodic paralysis, often with hyperthyroidism and carbohydrate meals.",
+    "takeaway": "Insulin, catecholamines and thyroid hormone stimulate the Na-K ATPase and shift potassium into cells, the basis of hypokalemic periodic paralysis after carbohydrate meals in hyperthyroidism.",
     "topic": "Hypokalemic periodic paralysis",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Renal loss would raise urine potassium, and his is low.",
+      "if_right": "hypokalemia with a high urine potassium after starting a thiazide"
+     },
+     {
+      "choice": 1,
+      "why": "Colonic BK secretion rises in kidney failure with high aldosterone and would not drop potassium to 1.9 overnight.",
+      "if_right": "a dialysis patient with high aldosterone and doubled stool potassium"
+     },
+     {
+      "choice": 2,
+      "why": "Leaky sodium channels with potassium leaking out describe hyperkalemic periodic paralysis.",
+      "if_right": "a child with attacks after high potassium foods and a high plasma potassium"
+     },
+     {
+      "choice": 3,
+      "why": "Inhibiting the pump would keep potassium outside cells and raise plasma potassium.",
+      "if_right": "beta-adrenergic blockade contributing to hyperkalemia"
+     }
+    ],
+    "objective": "Explain how insulin, catecholamines and thyroid hormone shift potassium into cells",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      12,
+      13
+     ],
+     "distractors": [
+      41,
+      38,
+      13,
+      42
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -548,18 +872,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>He has the triad of hypokalemia, hypertension and metabolic alkalosis, which looks like mineralocorticoid excess, yet his aldosterone and renin are both low. Something other than aldosterone is activating the mineralocorticoid receptor in principal cells. Cortisol binds that receptor strongly and circulates at far higher levels than aldosterone. Normally the enzyme 11-beta-hydroxysteroid dehydrogenase type 2 converts cortisol to cortisone, which binds the receptor weakly, protecting it.</p><p>Glycyrrhetinic acid in black licorice inhibits this enzyme. Cortisol then acts as a mineralocorticoid, opening epithelial sodium channels (ENaC) and increasing ROMK activity; sodium reabsorption raises blood pressure and makes the lumen negative, driving potassium secretion. This is the syndrome of apparent mineralocorticoid excess.</p>",
-    "table": null,
+    "html": "<p>Cortisol binds the <b>mineralocorticoid receptor</b> as strongly as aldosterone and circulates at far higher levels. Principal cells protect the receptor with <b>11-beta-hydroxysteroid dehydrogenase type 2</b>, which converts cortisol to cortisone, a weak binder. When that enzyme is mutated, <b>inhibited by glycyrrhetinic acid in black licorice</b>, or overwhelmed by cortisol from ectopic ACTH, cortisol activates the receptor unopposed. ENaC and ROMK are stimulated, giving the triad of <b>hypokalemia, hypertension and metabolic alkalosis</b>, while renin and aldosterone are suppressed.</p><p>He has new hypertension, potassium 2.8 and bicarbonate 32 after months of daily black licorice, with <b>low renin and low aldosterone</b>. The suppressed aldosterone rules out primary aldosteronism and points to cortisol acting at the receptor.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Renin</th><th>Aldosterone</th><th>Blood pressure</th></tr><tr><td>Primary aldosteronism</td><td>Low</td><td>High</td><td>High</td></tr><tr><td>Renal artery stenosis, renin-secreting tumor</td><td>High</td><td>High</td><td>High</td></tr><tr><td>Apparent mineralocorticoid excess</td><td>Low</td><td>Low</td><td>High</td></tr><tr><td>Bartter, Gitelman, loop or thiazide diuretics</td><td>High</td><td>High</td><td>Low or normal</td></tr></table>",
     "why": [
-     "An aldosterone-producing adenoma would give a high aldosterone, not a low one.",
-     "Blocked upstream salt transport (diuretics, Bartter, Gitelman) causes volume loss, not hypertension.",
-     "Excess adrenocorticotropic hormone can cause the syndrome through cortisol, not aldosterone, and nothing suggests a tumor here.",
+     "An aldosterone-secreting adenoma would raise aldosterone, but his is low.",
+     "Blocked salt transport upstream causes hypokalemia with low or normal pressure and high renin.",
+     "ACTH-driven aldosterone release would raise aldosterone, and his is low.",
      "",
-     "A channel mutation would not explain the link to licorice."
+     "Nothing points to an inherited channel defect, and his findings began with daily licorice."
     ],
-    "takeaway": "In apparent mineralocorticoid excess, loss of 11-beta-hydroxysteroid dehydrogenase type 2 activity (mutation, licorice, or cortisol excess) lets cortisol activate the mineralocorticoid receptor, causing hypokalemia, hypertension and metabolic alkalosis with low aldosterone.",
+    "takeaway": "Loss of 11-beta-HSD2 activity (mutation, licorice or cortisol excess) lets cortisol activate the mineralocorticoid receptor, causing hypokalemia, hypertension and metabolic alkalosis with low renin and aldosterone.",
     "topic": "Apparent mineralocorticoid excess",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An aldosterone-secreting adenoma would raise aldosterone, but his is low.",
+      "if_right": "hypertension and hypokalemia with high aldosterone and low renin"
+     },
+     {
+      "choice": 1,
+      "why": "Blocked salt transport upstream causes hypokalemia with low or normal pressure and high renin.",
+      "if_right": "a child with low normal blood pressure, high renin and high urine calcium"
+     },
+     {
+      "choice": 2,
+      "why": "ACTH-driven aldosterone release would raise aldosterone, and his is low.",
+      "if_right": "hypokalemia with high aldosterone and an elevated ACTH level"
+     },
+     {
+      "choice": 4,
+      "why": "Nothing points to an inherited channel defect, and his findings began with daily licorice.",
+      "if_right": "lifelong hypertension with hypokalemia and low renin and aldosterone and no licorice exposure"
+     }
+    ],
+    "objective": "Explain the syndrome of apparent mineralocorticoid excess",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      29,
+      30,
+      31
+     ],
+     "distractors": [
+      27,
+      32,
+      31,
+      28
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -607,18 +972,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>She has renal potassium wasting, metabolic alkalosis, low-normal blood pressure, high renin and aldosterone, and high urine calcium with medullary calcification. A defect in salt reabsorption upstream of the collecting duct explains the potassium loss: more sodium reaches principal cells, ENaC makes the lumen negative, and ROMK secretes potassium, with secondary aldosterone adding to it. The high urine calcium places the defect in the thick ascending limb, where NKCC2 activity creates the lumen-positive voltage that drives paracellular calcium reabsorption.</p><p>This is Bartter syndrome, the genetic counterpart of a loop diuretic such as furosemide. Gitelman syndrome, the counterpart of a thiazide, also wastes potassium but lowers urine calcium, because thiazides increase calcium reabsorption in the distal tubule.</p>",
-    "table": null,
+    "html": "<p>Inherited defects in tubular salt transporters behave like lifelong diuretic use. <b>Bartter syndrome</b> is a defect in the <b>thick ascending limb</b>, the NKCC2 site, so it mimics a <b>loop diuretic</b>; <b>Gitelman syndrome</b> is a defect in the distal convoluted tubule NaCl cotransporter, so it mimics a thiazide. Both send more sodium to principal cells, where ENaC reabsorption drives potassium and hydrogen secretion, and both cause volume loss that raises renin and aldosterone. The result is hypokalemia, metabolic alkalosis and low to normal blood pressure.</p><p>She has polyuria, salt craving, poor growth, low normal pressure, potassium 2.6, bicarbonate 33, high renin and aldosterone, and a <b>high urine calcium with medullary calcium deposits</b>. The high urine calcium places the defect in the thick ascending limb, so long-term furosemide reproduces it most closely.</p>",
+    "table": "<table><tr><th></th><th>Bartter syndrome</th><th>Gitelman syndrome</th></tr><tr><td>Segment</td><td>Thick ascending limb</td><td>Distal convoluted tubule</td></tr><tr><td>Mimics</td><td>Loop diuretic</td><td>Thiazide</td></tr><tr><td>Potassium, bicarbonate</td><td>Low, high</td><td>Low, high</td></tr><tr><td>Urine calcium</td><td>High</td><td>Low</td></tr></table>",
     "why": [
-     "Thiazides waste potassium but lower urine calcium, the pattern of Gitelman syndrome.",
-     "Spironolactone blocks the mineralocorticoid receptor and retains potassium.",
+     "A thiazide mimics Gitelman syndrome, which lowers urine calcium rather than raising it.",
+     "Spironolactone blocks the mineralocorticoid receptor and causes hyperkalemia.",
      "",
-     "Amiloride blocks ENaC and retains potassium.",
-     "Trimethoprim blocks ENaC and causes hyperkalemia."
+     "Amiloride blocks ENaC and raises potassium.",
+     "Trimethoprim blocks ENaC like amiloride and raises potassium."
     ],
-    "takeaway": "Bartter syndrome mimics a loop diuretic (thick ascending limb defect): hypokalemia, metabolic alkalosis and high urine calcium; Gitelman mimics a thiazide with low urine calcium.",
+    "takeaway": "Bartter syndrome mimics a loop diuretic (thick ascending limb defect, high urine calcium) and Gitelman mimics a thiazide; both cause hypokalemic metabolic alkalosis with high renin and aldosterone.",
     "topic": "Bartter syndrome and the thick ascending limb",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A thiazide mimics Gitelman syndrome, which lowers urine calcium rather than raising it.",
+      "if_right": "hypokalemic metabolic alkalosis with a low urine calcium in an adolescent"
+     },
+     {
+      "choice": 1,
+      "why": "Spironolactone blocks the mineralocorticoid receptor and causes hyperkalemia.",
+      "if_right": "hyperkalemia in a patient taking a mineralocorticoid receptor blocker"
+     },
+     {
+      "choice": 3,
+      "why": "Amiloride blocks ENaC and raises potassium.",
+      "if_right": "hyperkalemia after starting a potassium-sparing diuretic"
+     },
+     {
+      "choice": 4,
+      "why": "Trimethoprim blocks ENaC like amiloride and raises potassium.",
+      "if_right": "hyperkalemia during high-dose trimethoprim-sulfamethoxazole"
+     }
+    ],
+    "objective": "Relate Bartter and Gitelman syndromes to the diuretics they mimic",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32,
+      23
+     ],
+     "distractors": [
+      32,
+      28,
+      28,
+      28
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -671,18 +1076,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Normally about 90% of dietary potassium is absorbed in the gut and about 10% leaves in stool, with the kidney excreting the rest. When the kidney can no longer do this, the colon adapts. Aldosterone, high here because of the hyperkalemia, acts on colonic epithelial cells much as it does on principal cells, increasing apical ENaC and stimulating BK (maxi-K) channels that secrete potassium into the lumen.</p><p>Fecal potassium excretion can roughly double, to about 20% of intake, which helps keep him alive between dialysis sessions. Cation exchange resins (sodium polystyrene, patiromer, sodium zirconium) exploit the same route, binding potassium in the gut to raise fecal excretion further.</p>",
+    "html": "<p>Of the 90 to 100 mEq of potassium eaten daily, about 90% is absorbed and only about 10% leaves in stool; the kidney excretes the rest. When kidney function is lost, <b>aldosterone stimulates BK channels in colonic cells</b>, roughly <b>doubling fecal potassium</b> to about 20% of intake. In the colonic cell, aldosterone also drives sodium entry through ENaC, and the basolateral Na-K ATPase loads potassium that exits into the lumen through BK. <b>Cation exchange resins</b> (sodium polystyrene, patiromer, sodium zirconium) push stool losses further, to about 40%.</p><p>He makes almost no urine, has a high aldosterone and has <b>stool potassium about twice normal</b> on a usual diet, which keeps his potassium near the upper limit between dialysis sessions. That is the colonic adaptation to kidney failure.</p>",
     "table": null,
     "why": [
-     "H-K ATPase activity would conserve potassium, lowering stool potassium.",
+     "Colonic H-K ATPase reabsorption would lower stool potassium, not raise it.",
      "",
-     "Insulin shifts potassium into cells but does not increase stool potassium.",
-     "He is not described as taking a resin, and resins bind potassium rather than block absorption.",
-     "Cell lysis is not a regulated adaptation and would not explain a steady doubling."
+     "Insulin moves potassium into cells but does not add it to stool.",
+     "A resin raises stool potassium by binding it, but he is not taking one.",
+     "Lysis of cells in the lumen is not a regulated route and would not track aldosterone."
     ],
-    "takeaway": "With kidney failure, aldosterone stimulates colonic BK channels, roughly doubling fecal potassium excretion; cation exchange resins increase it further.",
+    "takeaway": "In kidney failure, aldosterone stimulates colonic BK channels and roughly doubles fecal potassium excretion; cation exchange resins raise it further.",
     "topic": "Colonic potassium excretion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Colonic H-K ATPase reabsorption would lower stool potassium, not raise it.",
+      "if_right": "reduced stool potassium during potassium depletion"
+     },
+     {
+      "choice": 2,
+      "why": "Insulin moves potassium into cells but does not add it to stool.",
+      "if_right": "a fall in plasma potassium after an insulin infusion"
+     },
+     {
+      "choice": 3,
+      "why": "A resin raises stool potassium by binding it, but he is not taking one.",
+      "if_right": "a dialysis patient started on patiromer whose stool potassium rose to about 40% of intake"
+     },
+     {
+      "choice": 4,
+      "why": "Lysis of cells in the lumen is not a regulated route and would not track aldosterone.",
+      "if_right": "a large load of shed cells breaking down in the bowel, independent of aldosterone"
+     }
+    ],
+    "objective": "Describe gastrointestinal potassium excretion and its adaptation in kidney failure",
+    "slides": {
+     "stem": [
+      38
+     ],
+     "answer": [
+      38,
+      39
+     ],
+     "distractors": [
+      36,
+      12,
+      40,
+      17
+     ]
+    },
+    "deck": "07 Potassium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

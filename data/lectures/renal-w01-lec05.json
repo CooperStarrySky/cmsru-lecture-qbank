@@ -138,18 +138,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Sodium is held almost entirely in the extracellular fluid (ECF) by the Na,K-ATPase and the cell membrane's permeabilities, so sodium salts make up nearly all ECF osmoles. Adding pure sodium chloride raises ECF osmolarity, and water moves by osmosis out of the cells into the ECF until the two compartments match again.</p><p>The result is an expanded ECF and a shrunken intracellular fluid (ICF). This is the core idea of the lecture: ECF volume follows total body sodium content, not sodium concentration. Even without drinking, the extra salt enlarges the ECF by pulling water from cells.</p>",
-    "table": null,
+    "html": "<p>Sodium is held almost entirely in the extracellular fluid by the ubiquitous <b>Na,K-ATPase</b> and the cell membrane's permeabilities, so sodium salts make up nearly all ECF osmoles. Because ECF osmolarity is held in a narrow range, <b>ECF volume is set by total body sodium content</b>, not its concentration. Adding isotonic saline expands the ECF by the volume given. Adding <b>pure NaCl</b> raises ECF osmolarity, so water moves by osmosis <b>out of the cells into the ECF</b> until the compartments are equal again. Loss of sodium, as with diarrhea, shrinks the ECF.</p><p>This man ate salt without water, and his slightly higher serum sodium confirms ECF osmolarity rose before equilibration was complete. The ECF therefore gained water drawn from cells: ECF up and ICF down. Over the next days the kidney excretes the extra sodium and the ECF returns to normal.</p>",
+    "table": "<table><tr><th>What is added</th><th>ECF volume</th><th>ICF volume</th></tr><tr><td>Isotonic NaCl solution</td><td>Up by the volume given</td><td>Unchanged</td></tr><tr><td>Pure NaCl (salt, no water)</td><td>Up</td><td>Down</td></tr><tr><td>Pure water</td><td>Up a little</td><td>Up more (2:1 split)</td></tr><tr><td>Sodium loss (diarrhea)</td><td>Down</td><td>Unchanged</td></tr></table>",
     "why": [
-     "Added sodium raises ECF osmolarity, so water must shift; the compartments cannot stay the same.",
-     "Water moves toward the higher osmolarity, which is the ECF, so the ECF grows rather than shrinks.",
+     "Retained salt raises ECF osmolarity, so water must shift and volumes change.",
+     "A shrinking ECF with swelling cells follows loss of ECF solute relative to water, the reverse of a salt load.",
      "",
-     "No water was added to the body, so both compartments cannot grow; the ECF gains what the ICF loses.",
-     "Nothing left the body, so total water is unchanged and both compartments cannot shrink."
+     "Both compartments expand when pure water is added, which lowers rather than raises serum sodium.",
+     "Both compartments shrink with pure water loss, which would not occur after eating salt."
     ],
-    "takeaway": "Adding sodium to the body expands the ECF; pure salt does so by raising ECF osmolarity and drawing water out of cells.",
+    "takeaway": "Because sodium is restricted to the ECF, a pure salt load raises ECF osmolarity and pulls water out of cells, expanding the ECF and shrinking the ICF.",
     "topic": "Sodium content sets ECF volume",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Retained salt raises ECF osmolarity, so water must shift and volumes change.",
+      "if_right": "an iso-osmotic intake already fully excreted, leaving body sodium unchanged"
+     },
+     {
+      "choice": 1,
+      "why": "A shrinking ECF with swelling cells follows loss of ECF solute relative to water, the reverse of a salt load.",
+      "if_right": "a fall in ECF osmolarity, such as water retention with a low serum sodium"
+     },
+     {
+      "choice": 3,
+      "why": "Both compartments expand when pure water is added, which lowers rather than raises serum sodium.",
+      "if_right": "drinking a large volume of pure water with a slight fall in serum sodium"
+     },
+     {
+      "choice": 4,
+      "why": "Both compartments shrink with pure water loss, which would not occur after eating salt.",
+      "if_right": "evaporative water loss without sodium loss and a rising serum sodium"
+     }
+    ],
+    "objective": "Predict the effect of total body sodium balance on ECF volume",
+    "slides": {
+     "stem": [
+      12,
+      15
+     ],
+     "answer": [
+      15,
+      19
+     ],
+     "distractors": [
+      13,
+      16,
+      16,
+      16
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -157,29 +198,71 @@
    "id": "renal-w01-lec05-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 05 slides",
-   "stem": "A 58-year-old woman has had profuse watery diarrhea for 3 days. She is lightheaded on standing. Blood pressure is 88/54 mm Hg, pulse is 124/min, and her skin is cool and pale with poor turgor. Serum sodium is 139 mEq/L (135 to 145). The team wants the intravenous fluid that will restore her circulating volume most effectively per liter given.\n\nWhich fluid is most appropriate?",
+   "stem": "A 58-year-old woman has had profuse watery diarrhea for 3 days. She is lightheaded on standing. Blood pressure is 88/54 mm Hg, pulse is 124/min, and her skin is cool and pale with poor turgor. Serum sodium is 139 mEq/L (135 to 145). She receives 1 liter of intravenous isotonic (0.9 percent) sodium chloride over an hour.\n\nOnce the infused fluid has distributed and before any of it is excreted, which change in her body fluid compartments is expected?",
    "choices": [
-    "Isotonic (0.9 percent) sodium chloride",
-    "5 percent dextrose in water",
-    "Half-isotonic (0.45 percent) sodium chloride",
-    "Free water by mouth",
-    "An intravenous loop diuretic"
+    "ECF rises by about one third of a liter, and ICF rises by about two thirds",
+    "Plasma volume rises by 1 liter, and interstitial volume is unchanged",
+    "ECF rises by about 1 liter, and ICF volume is unchanged",
+    "ECF rises by more than 1 liter as water is drawn out of cells",
+    "ECF rises by about two thirds of a liter, and ICF rises by about one third"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Diarrhea removes sodium from the body, and because ECF volume follows total body sodium content, she has ECF volume depletion. Her tachycardia, hypotension, cool pale skin and poor turgor are the signs of that depletion and of the sympathetic response to it. Treatment means creating a positive sodium balance: sodium intake greater than sodium elimination.</p><p>Isotonic saline has the same osmolarity as plasma water, so a liter stays entirely in the ECF and expands it by that liter. Dextrose water is effectively free water once the glucose is metabolized and spreads mostly into cells, so far less stays in the circulation. Half-isotonic saline delivers only half the sodium per liter.</p>",
-    "table": null,
+    "html": "<p>Diarrhea removes sodium, and since <b>ECF volume follows total body sodium content</b>, sodium loss is ECF volume depletion; her hypotension, tachycardia, cool pale skin and poor turgor are its signs. Treatment is to create a <b>positive sodium balance</b>, for example with parenteral isotonic saline or a salt-containing oral rehydration solution. Isotonic saline has the same osmolarity as plasma water, so it creates no osmotic gradient across cell membranes; it stays in the ECF and <b>expands the ECF by the volume infused</b> while the ICF is unchanged. Within the ECF it spreads between plasma and interstitium in their usual proportion, with blood about <b>one quarter of the ECF</b>.</p><p>The decisive point is that the infusion is iso-osmotic, so her 1 liter all stays extracellular. Pure water would instead spread two to one into the cells, which is why it restores circulating volume poorly.</p>",
+    "table": "<table><tr><th>1 liter given</th><th>ECF gain</th><th>ICF gain</th></tr><tr><td>Isotonic saline</td><td>About 1 L</td><td>None</td></tr><tr><td>Pure water (ICF:ECF = 2:1)</td><td>About 1/3 L</td><td>About 2/3 L</td></tr><tr><td>Half-isotonic saline (half saline, half water)</td><td>About 2/3 L</td><td>About 1/3 L</td></tr><tr><td>Pure NaCl without water</td><td>Rises, with water drawn from cells</td><td>Falls</td></tr></table>",
     "why": [
+     "A two-to-one split into the cells is how pure water distributes, because it lowers ECF osmolarity.",
+     "Saline does not stay in the vessels; it spreads across the whole ECF, of which plasma is only about a quarter.",
      "",
-     "Dextrose water provides no sodium; its water distributes mostly into cells and does little for ECF volume.",
-     "Half-isotonic saline carries half the sodium, so less of each liter stays in the ECF.",
-     "Free water without sodium does not create positive sodium balance and mostly enters cells.",
-     "A loop diuretic would increase sodium loss and worsen her depletion."
+     "Water leaves cells only when ECF osmolarity rises, as with pure salt; isotonic saline creates no gradient.",
+     "Only half-isotonic saline, part saline and part free water, would send some fluid into the cells."
     ],
-    "takeaway": "Sodium depletion is treated by positive sodium balance; isotonic saline expands the ECF by the volume infused.",
+    "takeaway": "Isotonic saline creates no osmotic gradient, so it stays extracellular and expands the ECF by the volume infused, while free water distributes two to one into cells.",
     "topic": "Treating sodium depletion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A two-to-one split into the cells is how pure water distributes, because it lowers ECF osmolarity.",
+      "if_right": "1 liter of free water given by mouth or as 5 percent dextrose in water"
+     },
+     {
+      "choice": 1,
+      "why": "Saline does not stay in the vessels; it spreads across the whole ECF, of which plasma is only about a quarter.",
+      "if_right": "a fluid restricted to the vascular space, which saline is not"
+     },
+     {
+      "choice": 3,
+      "why": "Water leaves cells only when ECF osmolarity rises, as with pure salt; isotonic saline creates no gradient.",
+      "if_right": "ingestion of salt without water, raising ECF osmolarity"
+     },
+     {
+      "choice": 4,
+      "why": "Only half-isotonic saline, part saline and part free water, would send some fluid into the cells.",
+      "if_right": "1 liter of half-isotonic (0.45 percent) sodium chloride"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      54,
+      55
+     ],
+     "answer": [
+      56,
+      57,
+      13
+     ],
+     "distractors": [
+      16,
+      11,
+      15,
+      16
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -198,18 +281,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Bleeding lowers arterial pressure, which the arterial baroreceptors in the carotid sinus and aortic arch sense as reduced stretch. Their signals travel in the glossopharyngeal (IX) and vagus (X) nerves to the brainstem, which activates the sympathetic nervous system.</p><p>Sympathetic activation restores pressure through vasoconstriction and stronger contraction, and its side effects are the classic bedside picture of volume depletion: tachycardia, cool pale skin from cutaneous vasoconstriction, and diaphoresis. Renal sodium retention through renin and aldosterone follows but takes much longer.</p>",
-    "table": null,
+    "html": "<p>Blood pressure equals cardiac output times peripheral vascular resistance, and stroke volume reflects how full the circulation is. When volume falls, <b>arterial baroreceptors</b> in the aortic arch and carotid sinus sense <b>reduced pressure or stretch</b> and signal through the <b>glossopharyngeal (IX) and vagus (X) nerves</b> to the brainstem, which <b>activates the sympathetic nervous system</b>. Sympathetic activation restores pressure through vasoconstriction and increased inotropy and produces the bedside signs of volume depletion: <b>tachycardia, cool pale skin and diaphoresis</b>. Renal responses such as renin and aldosterone take longer and act on sodium handling.</p><p>This man's findings appeared within minutes of the bleed, before any change in renal sodium handling, which points to the fast neural efferent limb. Hypotension with poor perfusion signs, if not corrected, progresses to shock and organ dysfunction.</p>",
+    "table": "<table><tr><th>Manifestation of ECF depletion</th><th>Cause</th></tr><tr><td>Tachycardia, cool pale skin, diaphoresis, low turgor, hypotension</td><td>Baroreceptor-driven sympathetic activation</td></tr><tr><td>Shock, impaired organ function</td><td>Direct hypoperfusion</td></tr></table>",
     "why": [
-     "Natriuretic peptides are released when the heart is overfilled, which is the opposite situation.",
+     "Natriuretic peptides are released when the atria are distended by volume excess, not after a bleed.",
      "",
-     "Adenosine from the macula densa is released with high sodium chloride delivery, as in volume expansion.",
-     "Aldosterone acts over hours and changes sodium handling, not pulse and skin within minutes.",
-     "Vagal parasympathetic activation would slow the heart rather than speed it."
+     "Macula densa adenosine responds to high NaCl delivery and acts on GFR, not on heart rate or skin.",
+     "Aldosterone acts on renal sodium reabsorption over hours and does not cause sweating or pallor.",
+     "Parasympathetic activation slows the heart and would not produce tachycardia and diaphoresis."
     ],
-    "takeaway": "Low arterial pressure reduces baroreceptor firing (IX and X), activating the sympathetic system, which explains tachycardia, cool pale skin and diaphoresis in volume depletion.",
+    "takeaway": "Low arterial pressure reduces baroreceptor firing carried by nerves IX and X, activating the sympathetic system, which causes the tachycardia, cool pale skin and sweating of volume depletion.",
     "topic": "Efferent limb in volume depletion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Natriuretic peptides are released when the atria are distended by volume excess, not after a bleed.",
+      "if_right": "volume expansion with atrial distension promoting sodium excretion"
+     },
+     {
+      "choice": 2,
+      "why": "Macula densa adenosine responds to high NaCl delivery and acts on GFR, not on heart rate or skin.",
+      "if_right": "a rise in single-nephron GFR that raises NaCl delivery to the thick ascending limb"
+     },
+     {
+      "choice": 3,
+      "why": "Aldosterone acts on renal sodium reabsorption over hours and does not cause sweating or pallor.",
+      "if_right": "a falling urine sodium over the hours after a sustained drop in pressure"
+     },
+     {
+      "choice": 4,
+      "why": "Parasympathetic activation slows the heart and would not produce tachycardia and diaphoresis.",
+      "if_right": "bradycardia with warm skin after vagal stimulation"
+     }
+    ],
+    "objective": "Relate changes in ECF volume to changes in hemodynamics",
+    "slides": {
+     "stem": [
+      54
+     ],
+     "answer": [
+      24,
+      54
+     ],
+     "distractors": [
+      30,
+      28,
+      52,
+      24
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -228,18 +351,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>This is tubuloglomerular feedback. When more filtrate reaches the cortical thick ascending limb, the macula densa cells take up more sodium chloride through their apical sodium-potassium-2-chloride cotransporter. They respond by generating adenosine, which acts on the afferent arteriole and constricts it, lowering glomerular pressure and GFR.</p><p>The point is to keep distal delivery from exceeding what the distal nephron can reabsorb, which would otherwise cause unregulated solute loss. Blocking the cotransporter removes the sensor's input, which is why the response disappears.</p>",
-    "table": null,
+    "html": "<p>The juxtaglomerular apparatus modulates GFR through <b>tubuloglomerular feedback</b>. The macula densa is a group of specialized cells of the <b>cortical thick ascending limb</b> that take up NaCl through the apical <b>NKCC2</b> cotransporter. With volume expansion the sequence is: more solute reaches the cortical thick ascending limb, macula densa NaCl transport rises, the macula densa <b>generates adenosine</b>, and adenosine acts on the afferent arteriole to cause <b>afferent arteriolar constriction</b>, lowering GFR. This keeps distal delivery from exceeding the reabsorptive capacity of the distal nephron.</p><p>In this experiment GFR rose, NaCl delivery rose, and the nephron's filtration fell back within seconds; blocking NKCC2 abolished the response. That combination is tubuloglomerular feedback through adenosine. The opposite arm, low delivery, uses prostaglandins and nitric oxide to raise renin instead.</p>",
+    "table": "<table><tr><th>Macula densa NaCl transport</th><th>Mediator</th><th>Result</th></tr><tr><td>High (volume expansion)</td><td>Adenosine</td><td>Afferent arteriolar constriction, lower GFR</td></tr><tr><td>Low (volume depletion)</td><td>COX-2 prostaglandins and nitric oxide</td><td>More renin release</td></tr></table>",
     "why": [
-     "Prostaglandins and nitric oxide are the macula densa's signals when sodium chloride delivery is low, and they stimulate renin.",
-     "Renin release is suppressed, not stimulated, by high macula densa sodium chloride, and efferent constriction would not lower GFR here.",
-     "Natriuretic peptides dilate the afferent arteriole, which would raise GFR further, and they do not depend on the macula densa cotransporter.",
+     "Prostaglandins and nitric oxide are the macula densa signals of low NaCl delivery, and they raise renin rather than lower GFR.",
+     "Renin release is suppressed, not stimulated, when macula densa NaCl transport is high.",
+     "Atrial natriuretic peptide acts on the granular cells and systemically; its effect is not abolished by blocking NKCC2 at the macula densa.",
      "",
-     "Renal sympathetic activity rises in volume depletion, not after saline expansion, and it acts by increasing renin."
+     "Sympathetic input to granular cells rises with low pressure and promotes renin, and it does not depend on macula densa NKCC2."
     ],
-    "takeaway": "Tubuloglomerular feedback: more sodium chloride at the macula densa (via NKCC2) leads to adenosine, afferent arteriolar constriction and a lower GFR.",
+    "takeaway": "In tubuloglomerular feedback, more NaCl uptake through macula densa NKCC2 generates adenosine, which constricts the afferent arteriole and lowers GFR.",
     "topic": "Tubuloglomerular feedback",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Prostaglandins and nitric oxide are the macula densa signals of low NaCl delivery, and they raise renin rather than lower GFR.",
+      "if_right": "reduced NaCl delivery to the macula densa during volume depletion"
+     },
+     {
+      "choice": 1,
+      "why": "Renin release is suppressed, not stimulated, when macula densa NaCl transport is high.",
+      "if_right": "low distal NaCl delivery with rising renin and angiotensin II"
+     },
+     {
+      "choice": 2,
+      "why": "Atrial natriuretic peptide acts on the granular cells and systemically; its effect is not abolished by blocking NKCC2 at the macula densa.",
+      "if_right": "a response that persists after NKCC2 blockade and follows atrial distension"
+     },
+     {
+      "choice": 4,
+      "why": "Sympathetic input to granular cells rises with low pressure and promotes renin, and it does not depend on macula densa NKCC2.",
+      "if_right": "hypotension with baroreceptor-driven renin release"
+     }
+    ],
+    "objective": "Describe the physiology of sodium homeostasis",
+    "slides": {
+     "stem": [
+      28,
+      29
+     ],
+     "answer": [
+      28,
+      29
+     ],
+     "distractors": [
+      30,
+      30,
+      30,
+      30
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -258,18 +422,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Dietary sodium is unregulated and highly variable, so neutral balance depends on adjusting sodium elimination. Extrarenal loss (mostly gut) is small and unregulated, so the kidney does the adjusting. After an abrupt change in intake, it takes several days for renal excretion to catch up.</p><p>During those days intake exceeds output, so total body sodium rises and the ECF expands, which shows up as a small weight gain. The expanded volume is what signals the kidney to excrete more. Once urine sodium matches intake, a new steady state is reached at a slightly larger ECF volume, and weight stops rising.</p>",
+    "html": "<p>Neutral external sodium balance means <b>intake equals elimination</b>. Dietary sodium is unregulated, highly variable and far above need, about 100 to 200 mEq a day. <b>Extrarenal loss</b>, mostly gut, is only 5 to 10 mEq a day and unregulated, so the <b>kidney does the adjusting</b>. After an abrupt change in intake it <b>takes days</b> for renal excretion to match the new intake. During that lag the body is in positive balance, the retained sodium expands the ECF, and weight rises; once excretion catches up, a new steady state is reached at a slightly larger ECF.</p><p>This volunteer jumps from 100 to 250 mEq a day with constant extrarenal losses. His urine sodium will climb over several days toward 250, and his weight will rise and then plateau. The same lag explains why sudden salt loads are dangerous in patients whose kidneys cannot raise excretion.</p>",
     "table": null,
     "why": [
      "",
-     "Renal adjustment is not immediate; it takes days to reach the new balance.",
-     "The kidney does adapt; output rises until it matches intake, so weight does not keep climbing.",
-     "Extrarenal sodium loss is small and unregulated; the gut does not adjust to absorb extra intake.",
-     "Volume expansion increases rather than decreases sodium excretion."
+     "Renal excretion does not match a new intake on the first day; there is a lag of several days.",
+     "A kidney that never adjusts would cause relentless sodium gain; normal kidneys catch up within days.",
+     "Gut sodium loss is small and unregulated, so it cannot absorb a 150 mEq increase.",
+     "A higher intake raises, not lowers, urine sodium, and GFR is not suppressed by it."
     ],
-    "takeaway": "Sodium intake is unregulated; the kidney adjusts excretion to match it over several days, and the transient positive balance expands the ECF.",
+    "takeaway": "Sodium intake is unregulated, so the kidney matches excretion to intake over several days, and the transient positive balance expands the ECF before a new steady state.",
     "topic": "External sodium balance",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Renal excretion does not match a new intake on the first day; there is a lag of several days.",
+      "if_right": "a measurement taken several days after the diet change, once excretion has caught up"
+     },
+     {
+      "choice": 2,
+      "why": "A kidney that never adjusts would cause relentless sodium gain; normal kidneys catch up within days.",
+      "if_right": "a patient whose kidneys cannot increase sodium excretion"
+     },
+     {
+      "choice": 3,
+      "why": "Gut sodium loss is small and unregulated, so it cannot absorb a 150 mEq increase.",
+      "if_right": "profuse diarrhea that raises stool sodium"
+     },
+     {
+      "choice": 4,
+      "why": "A higher intake raises, not lowers, urine sodium, and GFR is not suppressed by it.",
+      "if_right": "a switch to a lower sodium diet"
+     }
+    ],
+    "objective": "Describe the physiology of sodium homeostasis",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      36,
+      37
+     ],
+     "distractors": [
+      36,
+      36,
+      36,
+      39
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -288,18 +492,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The macula densa is a specialized group of cells in the cortical thick ascending limb, and it takes up sodium chloride through the same sodium-potassium-2-chloride cotransporter (NKCC2) that loop diuretics block. Its renin signal depends on how much sodium chloride it transports, not on what actually arrives in the lumen.</p><p>When furosemide blocks NKCC2 in the macula densa, the cells \"see\" low sodium chloride transport, generate prostaglandins and nitric oxide, and stimulate renin release from the granular cells. Renin then raises angiotensin II and aldosterone. This is why loop diuretics activate the renin-angiotensin-aldosterone system.</p>",
-    "table": null,
+    "html": "<p>The <b>macula densa</b> is a specialized group of cells of the cortical thick ascending limb, and it takes up NaCl through <b>NKCC2</b>, the same cotransporter loop diuretics block. Its renin signal depends on how much NaCl it actually transports: low transport makes it generate <b>COX-2 prostaglandins and nitric oxide</b>, which stimulate renin from the granular cells of the afferent arteriole. Loop diuretics block NKCC2 in the macula densa, so the cells sense \"low NaCl\" even when plenty is delivered, and <b>loop diuretics stimulate the renin-angiotensin-aldosterone system</b> directly.</p><p>Here renin and aldosterone rose within a week of starting furosemide, before the ECF had fallen much, so volume loss is not yet the driver. The direct effect on macula densa NKCC2 explains the early rise. The extra aldosterone adds to the potassium wasting of loop diuretics.</p>",
+    "table": "<table><tr><th>Renin stimulus</th><th>Signal to granular cells</th></tr><tr><td>Low NaCl transport at the macula densa</td><td>COX-2 prostaglandins and nitric oxide</td></tr><tr><td>Baroreceptor-driven renal sympathetic activity</td><td>Beta-1 receptors</td></tr><tr><td>Low afferent arteriolar pressure</td><td>Reduced stretch of granular cells</td></tr></table>",
     "why": [
-     "Furosemide does not act on beta-1 receptors; sympathetic stimulation of renin is a separate pathway.",
-     "Lower, not higher, afferent arteriolar pressure stimulates renin, and furosemide does not raise it.",
-     "Blocking angiotensin converting enzyme would lower angiotensin II and aldosterone.",
+     "Furosemide has no direct beta-1 agonist action; sympathetic stimulation of renin comes from baroreceptors.",
+     "Higher afferent pressure stretches granular cells and suppresses, not raises, renin.",
+     "Blocking ACE would lower angiotensin II and aldosterone, not raise aldosterone.",
      "",
-     "ENaC blockers act in the distal nephron and are not loop diuretics."
+     "ENaC blockade is the amiloride mechanism in principal cells, not where furosemide acts."
     ],
-    "takeaway": "Loop diuretics stimulate renin because the macula densa senses sodium chloride through NKCC2, the same transporter they block.",
+    "takeaway": "Loop diuretics stimulate renin directly because the macula densa senses NaCl through NKCC2, the same transporter they block.",
     "topic": "Loop diuretics and the renin system",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Furosemide has no direct beta-1 agonist action; sympathetic stimulation of renin comes from baroreceptors.",
+      "if_right": "renin rising from baroreceptor-driven sympathetic activity during hypotension"
+     },
+     {
+      "choice": 1,
+      "why": "Higher afferent pressure stretches granular cells and suppresses, not raises, renin.",
+      "if_right": "renin falling as afferent arteriolar pressure rises"
+     },
+     {
+      "choice": 2,
+      "why": "Blocking ACE would lower angiotensin II and aldosterone, not raise aldosterone.",
+      "if_right": "an ACE inhibitor with high renin but low aldosterone"
+     },
+     {
+      "choice": 4,
+      "why": "ENaC blockade is the amiloride mechanism in principal cells, not where furosemide acts.",
+      "if_right": "amiloride causing hyperkalemia through reduced principal cell sodium uptake"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      62
+     ],
+     "answer": [
+      28,
+      30,
+      62
+     ],
+     "distractors": [
+      30,
+      30,
+      31,
+      67
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -318,18 +563,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Thiazides block the sodium chloride cotransporter of the early distal convoluted tubule, so more sodium flows on to the aldosterone-sensitive distal nephron. There, principal cells take up sodium through ENaC, which makes the lumen electronegative. That negative lumen favors potassium secretion through ROMK.</p><p>More sodium delivery means more ENaC uptake, a more negative lumen and more potassium secretion. Volume loss also raises aldosterone, which adds to potassium and acid secretion, producing hypokalemia with metabolic alkalosis. Loop diuretics cause the same pattern by the same downstream mechanism.</p>",
-    "table": null,
+    "html": "<p>Thiazides block the <b>sodium chloride cotransporter of the early distal convoluted tubule</b>, so more sodium flows on to the <b>aldosterone-sensitive distal nephron</b>. There principal cells take up sodium through <b>ENaC</b>, which makes the lumen <b>electronegative</b>, and that negative lumen favors potassium secretion through <b>ROMK</b> channels. More distal sodium delivery therefore means more potassium secretion and hypokalemia. Volume contraction adds aldosterone, which strengthens the effect, and the same process underlies the metabolic alkalosis of loop and thiazide diuretics.</p><p>This man's low potassium and high bicarbonate after starting hydrochlorothiazide fit increased distal sodium delivery driving potassium secretion. Potassium-sparing drugs work at exactly this step, which is why they are added when hypokalemia limits a thiazide.</p>",
+    "table": "<table><tr><th>Segment</th><th>Share of filtered Na</th><th>Diuretic class</th><th>Key effects</th></tr><tr><td>Proximal tubule</td><td>About 65%</td><td>Carbonic anhydrase inhibitors</td><td>Weak (offset downstream); bicarbonaturia, metabolic acidosis</td></tr><tr><td>Thick ascending limb</td><td>About 25%</td><td>Loop diuretics</td><td>Most efficacious (FENa up to 20 to 25%); stimulate renin; hypokalemia, alkalosis; Ca and Mg loss</td></tr><tr><td>Early distal convoluted tubule</td><td>About 5%</td><td>Thiazides</td><td>Main antihypertensive diuretic; hypokalemia, alkalosis</td></tr><tr><td>Aldosterone-sensitive distal nephron</td><td>About 5%</td><td>MR antagonists, ENaC blockers</td><td>Potassium sparing; hyperkalemia, type IV RTA acidosis</td></tr></table>",
     "why": [
      "",
-     "Thiazides block sodium chloride cotransport, not potassium reabsorption.",
-     "Thiazides act on the distal convoluted tubule, not ROMK in the thick ascending limb.",
-     "Thiazides do not block the Na,K-ATPase; the potassium is lost in the urine, not shifted into cells.",
-     "Thiazides increase, not decrease, sodium delivery to the collecting duct, and aldosterone rises."
+     "Thiazides block sodium chloride cotransport, not a potassium reabsorption pathway in the early DCT.",
+     "Thiazides do not act in the thick ascending limb, and potassium loss arises downstream in principal cells.",
+     "A transcellular shift is not how diuretics lower potassium; the loss is renal secretion.",
+     "Thiazides raise, not lower, sodium delivery to the collecting duct, and potassium is wasted rather than retained."
     ],
-    "takeaway": "Loop and thiazide diuretics waste potassium by increasing sodium delivery to principal cells, where ENaC makes the lumen negative and drives potassium secretion via ROMK.",
+    "takeaway": "Loop and thiazide diuretics waste potassium by raising sodium delivery to principal cells, where ENaC makes the lumen negative and drives potassium secretion via ROMK.",
     "topic": "Diuretic-induced hypokalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Thiazides block sodium chloride cotransport, not a potassium reabsorption pathway in the early DCT.",
+      "if_right": "a drug that blocked a potassium reabsorption pathway, which is not the thiazide target"
+     },
+     {
+      "choice": 2,
+      "why": "Thiazides do not act in the thick ascending limb, and potassium loss arises downstream in principal cells.",
+      "if_right": "a loop diuretic in the thick ascending limb, which still wastes potassium distally"
+     },
+     {
+      "choice": 3,
+      "why": "A transcellular shift is not how diuretics lower potassium; the loss is renal secretion.",
+      "if_right": "potassium moving into cells without a rise in urinary potassium"
+     },
+     {
+      "choice": 4,
+      "why": "Thiazides raise, not lower, sodium delivery to the collecting duct, and potassium is wasted rather than retained.",
+      "if_right": "a potassium-sparing diuretic that reduces sodium uptake in principal cells"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      63
+     ],
+     "answer": [
+      64,
+      65
+     ],
+     "distractors": [
+      63,
+      62,
+      65,
+      67
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -364,18 +649,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Spironolactone is a mineralocorticoid receptor antagonist acting on the aldosterone-sensitive distal nephron (late distal convoluted tubule, connecting tubule and collecting ducts). By blocking aldosterone's action, it reduces sodium uptake through ENaC in principal cells. With less sodium reabsorbed, the lumen is less negative, and potassium secretion through ROMK falls.</p><p>That is why these drugs are called potassium sparing, and why their side effects are hyperkalemia and a metabolic acidosis that looks like type IV renal tubular acidosis, since acid secretion in this segment also depends on aldosterone. ENaC blockers such as amiloride cause the same picture.</p>",
-    "table": null,
+    "html": "<p>The <b>aldosterone-sensitive distal nephron</b> (late DCT, connecting tubule and collecting ducts) reabsorbs about 5% of filtered sodium through ENaC in principal cells, and that sodium uptake makes the lumen negative so potassium and acid can be secreted. Two drug classes act here: <b>mineralocorticoid receptor antagonists</b> such as spironolactone and <b>ENaC blockers</b> such as amiloride. By reducing sodium reabsorption they <b>inhibit potassium secretion</b>, which is why they are called potassium sparing. Their side effects are <b>hyperkalemia</b> and a <b>metabolic acidosis like type IV RTA</b>.</p><p>This woman's high potassium, high chloride and low bicarbonate after adding spironolactone are exactly those effects. In heart failure patients already on other drugs, potassium has to be watched closely after starting this class.</p>",
+    "table": "<table><tr><th>Segment</th><th>Share of filtered Na</th><th>Diuretic class</th><th>Key effects</th></tr><tr><td>Proximal tubule</td><td>About 65%</td><td>Carbonic anhydrase inhibitors</td><td>Weak (offset downstream); bicarbonaturia, metabolic acidosis</td></tr><tr><td>Thick ascending limb</td><td>About 25%</td><td>Loop diuretics</td><td>Most efficacious (FENa up to 20 to 25%); stimulate renin; hypokalemia, alkalosis; Ca and Mg loss</td></tr><tr><td>Early distal convoluted tubule</td><td>About 5%</td><td>Thiazides</td><td>Main antihypertensive diuretic; hypokalemia, alkalosis</td></tr><tr><td>Aldosterone-sensitive distal nephron</td><td>About 5%</td><td>MR antagonists, ENaC blockers</td><td>Potassium sparing; hyperkalemia, type IV RTA acidosis</td></tr></table>",
     "why": [
-     "NKCC2 blockade is the loop diuretic mechanism, which wastes potassium.",
-     "Carbonic anhydrase inhibitors act proximally and do not cause hyperkalemia this way.",
-     "Blocking the sodium chloride cotransporter is the thiazide mechanism, which causes hypokalemia.",
-     "Spironolactone blocks aldosterone's receptor rather than increasing aldosterone's effect.",
+     "NKCC2 blockade is the loop diuretic mechanism, which wastes potassium and causes alkalosis.",
+     "Carbonic anhydrase inhibitors cause bicarbonate loss but they waste rather than retain potassium.",
+     "Blocking the sodium chloride cotransporter is the thiazide mechanism, which causes hypokalemia and alkalosis.",
+     "Spironolactone blocks aldosterone action and does not increase aldosterone release or shift potassium out of cells.",
      ""
     ],
-    "takeaway": "Mineralocorticoid receptor antagonists and ENaC blockers spare potassium by reducing distal sodium reabsorption; their side effects are hyperkalemia and type IV RTA-like metabolic acidosis.",
+    "takeaway": "Mineralocorticoid receptor antagonists and ENaC blockers spare potassium by reducing distal sodium reabsorption, so their side effects are hyperkalemia and type IV RTA-like metabolic acidosis.",
     "topic": "Potassium-sparing diuretics",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NKCC2 blockade is the loop diuretic mechanism, which wastes potassium and causes alkalosis.",
+      "if_right": "furosemide with hypokalemia and metabolic alkalosis"
+     },
+     {
+      "choice": 1,
+      "why": "Carbonic anhydrase inhibitors cause bicarbonate loss but they waste rather than retain potassium.",
+      "if_right": "acetazolamide with alkaline urine and normal or low potassium"
+     },
+     {
+      "choice": 2,
+      "why": "Blocking the sodium chloride cotransporter is the thiazide mechanism, which causes hypokalemia and alkalosis.",
+      "if_right": "hydrochlorothiazide with low potassium and high bicarbonate"
+     },
+     {
+      "choice": 3,
+      "why": "Spironolactone blocks aldosterone action and does not increase aldosterone release or shift potassium out of cells.",
+      "if_right": "a direct transcellular potassium shift without a change in renal handling"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      67
+     ],
+     "answer": [
+      67,
+      52
+     ],
+     "distractors": [
+      62,
+      61,
+      63,
+      52
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -410,18 +735,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Carbonic anhydrase inhibitors act in the proximal tubule and block sodium bicarbonate reabsorption, which depends on sodium-hydrogen exchange fed by carbonic anhydrase. Bicarbonate is lost in the urine (alkaline urine), and the serum bicarbonate falls, giving a metabolic acidosis with a high chloride.</p><p>The diuresis is weak because the extra sodium leaving the proximal tubule is mostly picked up again by the downstream segments, which increase their reabsorption. As serum bicarbonate falls, less is filtered, so the drug's effect fades further. That is why these drugs are poor diuretics, and metabolic acidosis is their main side effect.</p>",
-    "table": null,
+    "html": "<p>Carbonic anhydrase inhibitors such as acetazolamide act in the <b>proximal tubule</b>, which reabsorbs about 65% of filtered sodium, mostly through <b>sodium-hydrogen exchange (NHE3)</b> fed by carbonic anhydrase. Blocking it stops <b>sodium bicarbonate reabsorption</b>, so bicarbonate appears in the urine (alkaline urine) and serum bicarbonate falls, giving <b>metabolic acidosis from bicarbonaturia</b> with a high chloride. Even so, the net diuresis is weak, because the sodium that escapes the proximal tubule is <b>recaptured by increased downstream reabsorption</b>.</p><p>This man had alkaline urine and a modest diuresis on day 1, then near-baseline urine output despite continued dosing, with a hyperchloremic acidosis by day 4. Both features come from the proximal site of action, which is why this class is a poor drug for edema.</p>",
+    "table": "<table><tr><th>Segment</th><th>Share of filtered Na</th><th>Diuretic class</th><th>Key effects</th></tr><tr><td>Proximal tubule</td><td>About 65%</td><td>Carbonic anhydrase inhibitors</td><td>Weak (offset downstream); bicarbonaturia, metabolic acidosis</td></tr><tr><td>Thick ascending limb</td><td>About 25%</td><td>Loop diuretics</td><td>Most efficacious (FENa up to 20 to 25%); stimulate renin; hypokalemia, alkalosis; Ca and Mg loss</td></tr><tr><td>Early distal convoluted tubule</td><td>About 5%</td><td>Thiazides</td><td>Main antihypertensive diuretic; hypokalemia, alkalosis</td></tr><tr><td>Aldosterone-sensitive distal nephron</td><td>About 5%</td><td>MR antagonists, ENaC blockers</td><td>Potassium sparing; hyperkalemia, type IV RTA acidosis</td></tr></table>",
     "why": [
-     "NKCC2 is the loop diuretic target, and the bicarbonate loss here is in urine, not stool.",
+     "NKCC2 is the loop diuretic target, and bicarbonate is lost in urine, not stool, with acetazolamide.",
      "",
-     "ENaC blockers act distally and cause hyperkalemia; acetazolamide does not block ENaC.",
-     "Sodium chloride cotransport is the thiazide target in the distal convoluted tubule, downstream of the proximal tubule.",
-     "Tubuloglomerular feedback does not stop bicarbonate filtration; bicarbonate is freely filtered."
+     "ENaC blockade is amiloride's action in principal cells, not acetazolamide's.",
+     "Sodium chloride cotransport is the thiazide target in the early DCT; bicarbonate does not shift into cells here.",
+     "Bicarbonate is freely filtered, and the problem is failed proximal reabsorption rather than reduced filtration."
     ],
-    "takeaway": "Carbonic anhydrase inhibitors block proximal sodium bicarbonate reabsorption; downstream segments blunt the diuresis, and bicarbonaturia causes metabolic acidosis.",
+    "takeaway": "Carbonic anhydrase inhibitors block proximal sodium bicarbonate reabsorption; downstream segments blunt the diuresis, and bicarbonaturia causes a hyperchloremic metabolic acidosis.",
     "topic": "Carbonic anhydrase inhibitors",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NKCC2 is the loop diuretic target, and bicarbonate is lost in urine, not stool, with acetazolamide.",
+      "if_right": "diarrhea with stool bicarbonate loss in a patient on furosemide"
+     },
+     {
+      "choice": 2,
+      "why": "ENaC blockade is amiloride's action in principal cells, not acetazolamide's.",
+      "if_right": "amiloride with hyperkalemia and mild acidosis"
+     },
+     {
+      "choice": 3,
+      "why": "Sodium chloride cotransport is the thiazide target in the early DCT; bicarbonate does not shift into cells here.",
+      "if_right": "a thiazide with hypokalemia and metabolic alkalosis"
+     },
+     {
+      "choice": 4,
+      "why": "Bicarbonate is freely filtered, and the problem is failed proximal reabsorption rather than reduced filtration.",
+      "if_right": "tubuloglomerular feedback reducing GFR after high distal NaCl delivery"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      61
+     ],
+     "answer": [
+      61,
+      42
+     ],
+     "distractors": [
+      62,
+      67,
+      63,
+      29
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -445,31 +810,78 @@
    "id": "renal-w01-lec05-q13",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 05 slides",
-   "stem": "A 71-year-old man with heart failure arrives short of breath with crackles over both lung fields, leg edema to the knees and a 7 kg weight gain. Chest radiograph shows pulmonary edema. He has normal kidney function. The team wants the drug class that can produce the largest increase in his fractional excretion of sodium.\n\nWhich drug is most appropriate?",
+   "stem": "A 71-year-old man with heart failure arrives short of breath with crackles over both lung fields, leg edema to the knees and a 7 kg weight gain. Kidney function is normal. He is given one intravenous dose of a diuretic, and two hours later his fractional excretion of sodium is 22 percent (baseline under 1 percent).\n\nThis degree of natriuresis is best explained by blockade of which transporter?",
    "choices": [
-    "Acetazolamide",
-    "Hydrochlorothiazide",
-    "Amiloride",
-    "Furosemide",
-    "Spironolactone"
+    "Sodium-potassium-2-chloride cotransporter of the thick ascending limb",
+    "Sodium chloride cotransporter of the early distal convoluted tubule",
+    "Sodium-hydrogen exchange fed by carbonic anhydrase in the proximal tubule",
+    "Epithelial sodium channel of collecting duct principal cells",
+    "Mineralocorticoid receptor of the aldosterone-sensitive distal nephron"
    ],
-   "answer": 3,
+   "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Volume overload is treated by creating a negative sodium balance: limit sodium intake and increase renal sodium excretion by blocking tubular reabsorption. How much a diuretic can do depends on how much sodium its segment normally handles and whether downstream segments can compensate.</p><p>Loop diuretics block NKCC2 in the thick ascending limb, which reabsorbs about 25 percent of filtered sodium, and their effect is dose dependent, raising fractional sodium excretion up to 20 to 25 percent. That makes them the most efficacious class and the right choice for pulmonary edema. Thiazides act on a segment handling about 5 percent and are mainly antihypertensives, and potassium-sparing drugs act on the last 5 percent.</p>",
-    "table": "<table><tr><th>Segment</th><th>Share of filtered sodium</th><th>Diuretic class</th></tr><tr><td>Proximal tubule</td><td>About 65 percent</td><td>Carbonic anhydrase inhibitors (weak, offset downstream)</td></tr><tr><td>Thick ascending limb</td><td>About 25 percent</td><td>Loop diuretics (most efficacious)</td></tr><tr><td>Distal convoluted tubule</td><td>About 5 percent</td><td>Thiazides (antihypertensive)</td></tr><tr><td>Aldosterone-sensitive distal nephron</td><td>About 5 percent</td><td>Mineralocorticoid receptor antagonists, ENaC blockers</td></tr></table>",
+    "html": "<p>Volume overload is treated by creating a <b>negative sodium balance</b>: limit intake and raise renal excretion by blocking tubular reabsorption. Normally the kidney filters about 27,000 mEq of sodium a day and excretes well under 1%. How far a diuretic can raise the <b>fractional excretion of sodium</b> depends on how much sodium its segment handles and whether downstream segments can recapture it. The proximal tubule reabsorbs about 65%, but escaped sodium is <b>recaptured downstream</b>, so carbonic anhydrase inhibitors are weak. The <b>thick ascending limb</b> reabsorbs about 25% and the segments after it cannot compensate, so <b>loop diuretics</b> are the most efficacious class and can raise FENa to <b>20 to 25%</b>. The DCT and aldosterone-sensitive distal nephron each handle only about 5%.</p><p>This man's FENa of 22% is reachable only by blocking NKCC2. That is why loop diuretics are the drugs for pulmonary edema from volume overload.</p>",
+    "table": "<table><tr><th>Segment</th><th>Share of filtered Na</th><th>Diuretic class</th><th>Key effects</th></tr><tr><td>Proximal tubule</td><td>About 65%</td><td>Carbonic anhydrase inhibitors</td><td>Weak (offset downstream); bicarbonaturia, metabolic acidosis</td></tr><tr><td>Thick ascending limb</td><td>About 25%</td><td>Loop diuretics</td><td>Most efficacious (FENa up to 20 to 25%); stimulate renin; hypokalemia, alkalosis; Ca and Mg loss</td></tr><tr><td>Early distal convoluted tubule</td><td>About 5%</td><td>Thiazides</td><td>Main antihypertensive diuretic; hypokalemia, alkalosis</td></tr><tr><td>Aldosterone-sensitive distal nephron</td><td>About 5%</td><td>MR antagonists, ENaC blockers</td><td>Potassium sparing; hyperkalemia, type IV RTA acidosis</td></tr></table>",
     "why": [
-     "Acetazolamide acts proximally but its effect is largely offset downstream, so it is a weak diuretic.",
-     "Thiazides block a segment that reabsorbs about 5 percent of filtered sodium and are best used for hypertension.",
-     "Amiloride blocks ENaC in the aldosterone-sensitive distal nephron, which handles only about 5 percent of filtered sodium.",
      "",
-     "Spironolactone acts on the aldosterone-sensitive distal nephron and produces only a modest natriuresis."
+     "The early DCT handles only about 5% of filtered sodium, so a thiazide cannot push FENa to 22%.",
+     "Although the proximal tubule reabsorbs most sodium, downstream segments recapture what it releases, so the natriuresis stays small.",
+     "ENaC carries only about 5% of filtered sodium, so its blockers are weak natriuretics.",
+     "Mineralocorticoid antagonists act on the same small distal share and cannot produce a FENa of 22%."
     ],
-    "takeaway": "Loop diuretics are the most efficacious natriuretic class because the thick ascending limb reabsorbs about 25 percent of filtered sodium and proximal losses are recaptured downstream.",
+    "takeaway": "Loop diuretics are the most efficacious natriuretics, raising FENa up to 20 to 25%, because the thick ascending limb handles about 25% of filtered sodium and later segments cannot recapture it.",
     "topic": "Choosing a diuretic by site of action",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The early DCT handles only about 5% of filtered sodium, so a thiazide cannot push FENa to 22%.",
+      "if_right": "a hypertensive patient whose blood pressure falls with a modest natriuresis"
+     },
+     {
+      "choice": 2,
+      "why": "Although the proximal tubule reabsorbs most sodium, downstream segments recapture what it releases, so the natriuresis stays small.",
+      "if_right": "alkaline urine with a weak diuresis and a falling serum bicarbonate"
+     },
+     {
+      "choice": 3,
+      "why": "ENaC carries only about 5% of filtered sodium, so its blockers are weak natriuretics.",
+      "if_right": "a mild diuresis with a rising serum potassium on amiloride"
+     },
+     {
+      "choice": 4,
+      "why": "Mineralocorticoid antagonists act on the same small distal share and cannot produce a FENa of 22%.",
+      "if_right": "heart failure treated with spironolactone that raises serum potassium"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      58,
+      59
+     ],
+     "answer": [
+      60,
+      62
+     ],
+     "distractors": [
+      63,
+      61,
+      67,
+      67
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w01-lec05/q13_fig.jpg",
+     "slide": 40,
+     "caption": "Share of filtered sodium reabsorbed by each segment: about 65% proximal, 25% thick ascending limb, 5% DCT and 5% aldosterone-sensitive distal nephron."
+    }
+   ]
   },
   {
    "id": "renal-w01-lec05-q14",
@@ -486,18 +898,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His ascites, edema and weight gain mean total body sodium and ECF volume are expanded. Yet his kidneys behave as though he is volume depleted: renin and aldosterone are high and urine sodium is nearly zero. What the body senses is not total ECF volume but the effective arterial circulating volume (EACV), the part of the blood volume in the arterial tree actually perfusing tissues.</p><p>In cirrhosis with ascites, and in heart failure, total ECF can be expanded while the EACV is absolutely reduced. The arterial baroreceptors and the juxtaglomerular apparatus sense underfilling, activate the sympathetic system and renin-angiotensin-aldosterone axis, and the kidney retains sodium, which adds further to the edema.</p>",
+    "html": "<p>The body does not sense total ECF volume. It senses the <b>effective arterial circulating volume (EACV)</b>, the unmeasurable fraction of blood in the arterial circulation that is actually perfusing tissue, normally about 20% of plasma volume. Sensors in the atria, ventricles, aortic arch, carotid sinus, afferent arteriole and macula densa all report on arterial filling. In <b>cirrhosis with ascites and in heart failure</b>, total ECF is expanded but EACV can be <b>absolutely reduced</b>, so the sensors read underfilling and drive <b>renin, aldosterone and avid sodium retention</b>.</p><p>This man has ascites, edema and a 6 kg weight gain, so his ECF and body sodium are increased. Yet renin and aldosterone are high and urine sodium is under 10 mEq/L, the profile of volume depletion. The only explanation is a low EACV despite an expanded ECF. The retention adds still more fluid to the ascites, which is why sodium restriction and diuretics are needed in such patients.</p>",
     "table": null,
     "why": [
      "Ascites, edema and weight gain show his total ECF is expanded, not reduced.",
-     "Sensing excess stretch would inhibit sympathetic activity and release natriuretic peptides, leading to sodium loss.",
-     "Low intake would not explain high renin and aldosterone with expanding fluid; elimination is what is regulated.",
-     "High sodium chloride at the macula densa would lower renin release, not raise it.",
+     "Excess baroreceptor stretch would suppress sympathetic activity and release natriuretic peptides, promoting sodium excretion.",
+     "Intake does not explain high renin and aldosterone; the kidney is retaining sodium actively.",
+     "High macula densa NaCl delivery suppresses renin and reduces GFR, the opposite of this profile.",
      ""
     ],
-    "takeaway": "The kidney defends effective arterial circulating volume, not total ECF; in cirrhosis and heart failure a low EACV drives sodium retention despite an expanded ECF.",
+    "takeaway": "The kidney defends effective arterial circulating volume, not total ECF, so in cirrhosis and heart failure a low EACV drives renin, aldosterone and sodium retention despite an expanded ECF.",
     "topic": "Effective arterial circulating volume",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ascites, edema and weight gain show his total ECF is expanded, not reduced.",
+      "if_right": "a patient after diarrhea with hypotension, poor turgor and no edema"
+     },
+     {
+      "choice": 1,
+      "why": "Excess baroreceptor stretch would suppress sympathetic activity and release natriuretic peptides, promoting sodium excretion.",
+      "if_right": "volume expansion with hypertension and a high urine sodium"
+     },
+     {
+      "choice": 2,
+      "why": "Intake does not explain high renin and aldosterone; the kidney is retaining sodium actively.",
+      "if_right": "a low urine sodium with normal renin in a patient on a very low salt diet"
+     },
+     {
+      "choice": 3,
+      "why": "High macula densa NaCl delivery suppresses renin and reduces GFR, the opposite of this profile.",
+      "if_right": "volume expansion with high distal delivery and suppressed renin"
+     }
+    ],
+    "objective": "Describe the physiology of sodium homeostasis",
+    "slides": {
+     "stem": [
+      58,
+      22
+     ],
+     "answer": [
+      22,
+      21
+     ],
+     "distractors": [
+      21,
+      24,
+      36,
+      28
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -536,20 +989,65 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>In volume depletion, three signals raise renin from the granular cells of the afferent arteriole. Low sodium chloride delivery to the macula densa makes it generate prostaglandins (through cyclooxygenase-2) and nitric oxide, which stimulate renin. Baroreceptor-driven renal sympathetic activity stimulates renin through beta-1 receptors. And lower pressure in the afferent arteriole itself, sensed by the granular cells, also raises renin.</p><p>A cyclooxygenase-2 inhibitor removes the prostaglandin arm of the macula densa signal, so renin rises less than expected. The sympathetic and pressure arms still work, which is why renin is still above normal.</p>",
-    "table": null,
+    "html": "<p>Three signals raise renin from the <b>granular cells of the afferent arteriole</b> in volume depletion. First, low NaCl delivery to the macula densa reduces its NaCl transport, and it responds by generating <b>prostaglandins through cyclooxygenase-2</b> and nitric oxide, which stimulate renin. Second, baroreceptor-driven <b>renal sympathetic activity acts on beta-1 receptors</b>. Third, <b>reduced afferent arteriolar pressure</b> lowers granular cell stretch. Renin then drives angiotensin II and aldosterone to defend the circulation.</p><p>This woman is volume depleted, yet her renin is lower than expected while still elevated. A selective <b>COX-2 inhibitor</b> removes only the macula densa prostaglandin signal, leaving sympathetic and stretch inputs working, which fits a partial blunting. Blunting that limb weakens her defense of blood pressure during volume loss.</p>",
+    "table": "<table><tr><th>Renin stimulus</th><th>Signal to granular cells</th></tr><tr><td>Low NaCl transport at the macula densa</td><td>COX-2 prostaglandins and nitric oxide</td></tr><tr><td>Baroreceptor-driven renal sympathetic activity</td><td>Beta-1 receptors</td></tr><tr><td>Low afferent arteriolar pressure</td><td>Reduced stretch of granular cells</td></tr></table>",
     "why": [
-     "The sympathetic arm works through beta-1 receptors and is not blocked by a cyclooxygenase-2 inhibitor.",
+     "Beta-1 sympathetic input is not prostaglandin dependent, so a COX-2 inhibitor leaves it intact.",
      "",
-     "The granular cells' own pressure sensing does not depend on cyclooxygenase-2.",
-     "Angiotensin II on the zona glomerulosa is downstream of renin and stimulates aldosterone, not renin.",
-     "Adenosine is the macula densa signal for high sodium chloride delivery, and it constricts the afferent arteriole rather than raising renin."
+     "The stretch-sensing pathway in granular cells does not use cyclooxygenase.",
+     "Angiotensin II acting on the zona glomerulosa releases aldosterone; it is downstream of renin, not a renin stimulus.",
+     "Adenosine is released when macula densa NaCl delivery is high and constricts the afferent arteriole; it does not raise renin."
     ],
-    "takeaway": "Renin rises with low macula densa sodium chloride (via COX-2 prostaglandins and nitric oxide), renal sympathetic activity (beta-1) and reduced afferent arteriolar pressure.",
+    "takeaway": "Renin rises in volume depletion through macula densa COX-2 prostaglandins and nitric oxide, beta-1 renal sympathetic activity and reduced afferent arteriolar stretch, so COX-2 inhibition blunts one limb.",
     "topic": "Stimuli for renin release",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Beta-1 sympathetic input is not prostaglandin dependent, so a COX-2 inhibitor leaves it intact.",
+      "if_right": "a patient on a beta blocker whose renin rise is blunted"
+     },
+     {
+      "choice": 2,
+      "why": "The stretch-sensing pathway in granular cells does not use cyclooxygenase.",
+      "if_right": "a stimulus acting through afferent arteriolar pressure and calcium entry"
+     },
+     {
+      "choice": 3,
+      "why": "Angiotensin II acting on the zona glomerulosa releases aldosterone; it is downstream of renin, not a renin stimulus.",
+      "if_right": "a drug that keeps granular cells stretched despite falling afferent pressure"
+     },
+     {
+      "choice": 4,
+      "why": "Adenosine is released when macula densa NaCl delivery is high and constricts the afferent arteriole; it does not raise renin.",
+      "if_right": "the step by which angiotensin II raises aldosterone, after renin is released"
+     }
+    ],
+    "objective": "Describe the physiology of sodium homeostasis",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      30
+     ],
+     "distractors": [
+      30,
+      30,
+      31,
+      28
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w01-lec05/q15_fig.jpg",
+     "slide": 30,
+     "caption": "Renin release from granular cells: low macula densa NaCl transport acts through COX-2 prostaglandins and nitric oxide, alongside beta-1 sympathetic input and reduced arteriolar stretch."
+    }
+   ]
   },
   {
    "id": "renal-w01-lec05-q16",
@@ -566,18 +1064,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Efferent arteriolar constriction does two things downstream. It lowers the hydrostatic pressure in the peritubular capillaries, because the constricted vessel sits between the glomerulus and that bed. And because more plasma water was filtered at the glomerulus, the blood leaving it carries concentrated protein, so peritubular oncotic pressure rises.</p><p>Both changes favor uptake of fluid from the interstitium into the peritubular capillaries, which pulls proximal reabsorbate away and increases net proximal reabsorption. This is glomerulotubular balance: proximal reabsorption rises with GFR, so changes in filtration do not flood the distal nephron. Increased flow stimulating apical cilia on proximal cells contributes too.</p>",
-    "table": null,
+    "html": "<p><b>Glomerular-tubular balance</b> means proximal reabsorption rises with GFR. One mechanism runs through the efferent arteriole. <b>Angiotensin II constricts the efferent arteriole</b>, which raises glomerular capillary pressure and the fraction of plasma filtered. Downstream, the peritubular capillaries now have <b>lower hydrostatic pressure</b>, because the constricted vessel sits between them and the glomerulus, and <b>higher oncotic pressure</b>, because more protein-free fluid was removed upstream. Both Starling changes favor uptake of fluid from the interstitium into the capillary, so proximal reabsorption increases. Flow stimulation of apical cilia on proximal cells adds a second mechanism.</p><p>Here angiotensin II and a higher filtration fraction are given, so the peritubular bed must show lower hydrostatic and higher oncotic pressure. This coupling keeps a rise in GFR from flooding the distal nephron.</p>",
+    "table": "<table><tr><th>Peritubular force</th><th>After efferent constriction</th><th>Effect on uptake</th></tr><tr><td>Capillary hydrostatic pressure</td><td>Falls</td><td>Favors reabsorption</td></tr><tr><td>Capillary oncotic pressure</td><td>Rises (more plasma filtered upstream)</td><td>Favors reabsorption</td></tr></table>",
     "why": [
-     "Higher hydrostatic and lower oncotic pressure in the peritubular capillaries would oppose reabsorption.",
-     "Peritubular hydrostatic pressure falls, not rises, after efferent constriction.",
-     "Oncotic pressure rises because more plasma water was filtered upstream.",
-     "Glomerulotubular balance taught here works through altered peritubular Starling forces (and flow on apical cilia), not a stated change in NHE3 number.",
+     "Higher hydrostatic and lower oncotic pressure would push fluid out of the capillary and reduce reabsorption.",
+     "Efferent constriction lowers, not raises, downstream hydrostatic pressure.",
+     "Oncotic pressure rises when a larger fraction of plasma is filtered upstream.",
+     "The stem describes changed capillary forces from efferent constriction, which is the Starling mechanism of glomerular-tubular balance.",
      ""
     ],
-    "takeaway": "Glomerulotubular balance: angiotensin II efferent constriction lowers peritubular hydrostatic pressure and raises oncotic pressure, so proximal reabsorption rises with GFR.",
+    "takeaway": "In glomerular-tubular balance, angiotensin II efferent constriction lowers peritubular hydrostatic pressure and raises oncotic pressure, so proximal reabsorption rises with GFR.",
     "topic": "Glomerulotubular balance",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Higher hydrostatic and lower oncotic pressure would push fluid out of the capillary and reduce reabsorption.",
+      "if_right": "efferent arteriolar dilation with a falling filtration fraction"
+     },
+     {
+      "choice": 1,
+      "why": "Efferent constriction lowers, not raises, downstream hydrostatic pressure.",
+      "if_right": "a rise in renal venous pressure that raises peritubular hydrostatic pressure"
+     },
+     {
+      "choice": 2,
+      "why": "Oncotic pressure rises when a larger fraction of plasma is filtered upstream.",
+      "if_right": "a fall in plasma protein concentration lowering peritubular oncotic pressure"
+     },
+     {
+      "choice": 3,
+      "why": "The stem describes changed capillary forces from efferent constriction, which is the Starling mechanism of glomerular-tubular balance.",
+      "if_right": "proximal reabsorption rising with no change in arteriolar tone or filtration fraction"
+     }
+    ],
+    "objective": "Describe the physiology of sodium homeostasis",
+    "slides": {
+     "stem": [
+      45
+     ],
+     "answer": [
+      45,
+      46,
+      44
+     ],
+     "distractors": [
+      44,
+      44,
+      44,
+      42
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -596,20 +1135,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The segment that reabsorbs about 25 percent of filtered sodium is the thick ascending limb, and the drug is a loop diuretic that blocks the apical sodium-potassium-2-chloride cotransporter (NKCC2). Normally potassium brought in by NKCC2 leaks back into the lumen through ROMK channels, making the lumen positive. That lumen-positive potential pushes sodium, magnesium and calcium between the cells (paracellular reabsorption).</p><p>When NKCC2 is blocked, less potassium enters and recycles, the lumen-positive potential is lost, and paracellular calcium and magnesium reabsorption falls, so both are lost in the urine. His low potassium and high bicarbonate are the other expected effects: more sodium reaching the distal nephron drives potassium and acid secretion.</p>",
-    "table": null,
+    "html": "<p>The <b>thick ascending limb</b> reabsorbs about 25% of filtered sodium through the apical <b>NKCC2</b> cotransporter, powered by basolateral Na,K-ATPase. Potassium brought in by NKCC2 leaks back into the lumen through <b>ROMK</b> channels, which sets up a <b>lumen-positive potential</b>. That positive lumen drives <b>paracellular reabsorption of Na, Ca and Mg</b> between the cells. Loop diuretics block NKCC2, so potassium recycling and the positive potential collapse, and calcium and magnesium are lost in the urine. Loop diuretics also cause hypokalemia and metabolic alkalosis by sending more sodium to the distal nephron.</p><p>This patient lost 4 kg on an intravenous diuretic acting in the segment that handles a quarter of filtered sodium, a loop diuretic. His high urine calcium and low magnesium follow from losing the lumen-positive potential.</p>",
+    "table": "<table><tr><th>Segment</th><th>Share of filtered Na</th><th>Diuretic class</th><th>Key effects</th></tr><tr><td>Proximal tubule</td><td>About 65%</td><td>Carbonic anhydrase inhibitors</td><td>Weak (offset downstream); bicarbonaturia, metabolic acidosis</td></tr><tr><td>Thick ascending limb</td><td>About 25%</td><td>Loop diuretics</td><td>Most efficacious (FENa up to 20 to 25%); stimulate renin; hypokalemia, alkalosis; Ca and Mg loss</td></tr><tr><td>Early distal convoluted tubule</td><td>About 5%</td><td>Thiazides</td><td>Main antihypertensive diuretic; hypokalemia, alkalosis</td></tr><tr><td>Aldosterone-sensitive distal nephron</td><td>About 5%</td><td>MR antagonists, ENaC blockers</td><td>Potassium sparing; hyperkalemia, type IV RTA acidosis</td></tr></table>",
     "why": [
-     "Blocking proximal sodium-hydrogen exchange is the carbonic anhydrase inhibitor pattern, which causes metabolic acidosis, not alkalosis.",
-     "ENaC blockade acts in the aldosterone-sensitive distal nephron and causes high, not low, potassium.",
+     "Blocked proximal sodium-hydrogen exchange is the carbonic anhydrase inhibitor mechanism, which causes acidosis, not this alkalosis with calcium and magnesium loss.",
+     "ENaC blockers act in collecting duct principal cells, spare potassium and do not handle a quarter of filtered sodium.",
      "",
-     "Mineralocorticoid receptor blockade raises potassium and is not the drug described.",
-     "The losses come from losing the electrical driving force in the thick ascending limb, not from competition with sodium downstream."
+     "Mineralocorticoid antagonists act in the aldosterone-sensitive distal nephron, raise potassium and do not cause calcium or magnesium wasting.",
+     "The loss comes from collapse of the voltage that drives paracellular uptake in the thick limb, not from competition further downstream."
     ],
-    "takeaway": "In the thick ascending limb, NKCC2 plus ROMK potassium recycling creates a lumen-positive potential that drives paracellular calcium and magnesium reabsorption; loop diuretics abolish it.",
+    "takeaway": "In the thick ascending limb, NKCC2 plus ROMK potassium recycling makes the lumen positive and drives paracellular Ca and Mg reabsorption, which loop diuretics abolish.",
     "topic": "Thick ascending limb transport",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Blocked proximal sodium-hydrogen exchange is the carbonic anhydrase inhibitor mechanism, which causes acidosis, not this alkalosis with calcium and magnesium loss.",
+      "if_right": "acetazolamide with alkaline urine and a hyperchloremic metabolic acidosis"
+     },
+     {
+      "choice": 1,
+      "why": "ENaC blockers act in collecting duct principal cells, spare potassium and do not handle a quarter of filtered sodium.",
+      "if_right": "amiloride with hyperkalemia and a mild metabolic acidosis"
+     },
+     {
+      "choice": 3,
+      "why": "Mineralocorticoid antagonists act in the aldosterone-sensitive distal nephron, raise potassium and do not cause calcium or magnesium wasting.",
+      "if_right": "spironolactone with hyperkalemia and a type IV RTA-like acidosis"
+     },
+     {
+      "choice": 4,
+      "why": "The loss comes from collapse of the voltage that drives paracellular uptake in the thick limb, not from competition further downstream.",
+      "if_right": "a thiazide raising distal sodium delivery, which does not waste calcium this way"
+     }
+    ],
+    "objective": "Apply knowledge of renal sodium transport to treatment of disorders of sodium homeostasis",
+    "slides": {
+     "stem": [
+      62,
+      47
+     ],
+     "answer": [
+      48,
+      62
+     ],
+     "distractors": [
+      61,
+      67,
+      67,
+      64
+     ]
+    },
+    "deck": "05 Sodium Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w01-lec05/q17_fig.jpg",
+     "slide": 48,
+     "caption": "Thick ascending limb: NKCC2 uptake and apical potassium recycling make the lumen positive, which drives paracellular Na, Ca and Mg reabsorption."
+    }
+   ],
    "labs": [
     [
      [

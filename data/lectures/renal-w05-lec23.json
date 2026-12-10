@@ -20,18 +20,60 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>An older Black man with a hard posterior nodule on rectal examination, a PSA well above 10 ng/mL and sclerotic vertebral lesions has prostatic adenocarcinoma with osteoblastic bone metastases. Bone-forming metastases raise alkaline phosphatase (osteoblast activity) while calcium usually stays normal. Grossly the cancer forms firm, white, often multifocal nodules in the peripheral zone, which is why it is felt on rectal examination and why urinary symptoms come late.</p><p>Its precursor is high-grade prostatic intraepithelial neoplasia, not benign prostatic hyperplasia. Hyperplasia involves the central and periurethral (transition) region and compresses the urethra early, which is the opposite pattern. The peripheral location also explains early extraprostatic extension and spread to obturator, iliac and periaortic nodes.</p>",
+    "html": "<p>Prostatic adenocarcinoma is the most frequent cancer in men, rises with age, is especially common in Black men in the US, and is <b>not related to benign prostatic hyperplasia</b>. Its precursor is <b>high-grade prostatic intraepithelial neoplasia</b>, and grossly it forms <b>firm, white, multifocal nodules in the peripheral zone</b>. Hyperplasia instead enlarges the central and periurethral region, which is why it squeezes the urethra early. Because cancer starts at the periphery, it is felt as a hard nodule on rectal examination, extends beyond the capsule early and spreads to obturator, iliac and periaortic nodes. Its bone metastases are characteristically <b>osteoblastic</b>, so they appear as dense, sclerotic lesions.</p><p>In this man the <b>hard posterior nodule</b>, a PSA above 10 ng/mL (where the chance of cancer exceeds 50%) and sclerotic vertebral lesions all point to a peripheral-zone adenocarcinoma that has already reached bone.</p>",
     "table": "<table><tr><th></th><th>Prostatic adenocarcinoma</th><th>Benign prostatic hyperplasia</th></tr><tr><td>Zone</td><td>Peripheral</td><td>Central / periurethral</td></tr><tr><td>Precursor</td><td>High-grade intraepithelial neoplasia</td><td>None (not a cancer precursor)</td></tr><tr><td>Rectal exam</td><td>Hard, irregular nodule</td><td>Smooth, rubbery enlargement</td></tr><tr><td>Urinary symptoms</td><td>Late</td><td>Early</td></tr></table>",
     "why": [
-     "Periurethral nodular enlargement is benign prostatic hyperplasia, which is not a precursor of prostate cancer.",
-     "A central mass compressing the urethra early fits hyperplasia; cancer is peripheral and causes urinary symptoms late.",
-     "A brown tumor with a central scar is the description of a renal oncocytoma, not a prostate cancer.",
+     "Periurethral nodular enlargement is hyperplasia, which is not a cancer precursor and does not make sclerotic bone lesions.",
+     "A central mass that compresses the urethra early fits hyperplasia's location, while cancer is peripheral and gives urinary symptoms late.",
+     "A mahogany-brown mass with a central scar is a renal oncocytoma, a benign kidney tumor.",
      "",
-     "Grapelike polypoid growths describe embryonal rhabdomyosarcoma (sarcoma botryoides) of the bladder in children."
+     "Grapelike polypoid growths describe embryonal rhabdomyosarcoma, a childhood tumor of the bladder."
     ],
-    "takeaway": "Prostatic adenocarcinoma arises as firm, white, multifocal nodules in the peripheral zone, is unrelated to hyperplasia, and spreads to bone as osteoblastic metastases.",
+    "takeaway": "Prostatic adenocarcinoma arises from high-grade intraepithelial neoplasia as firm, white, multifocal peripheral-zone nodules, is unrelated to hyperplasia, and sends osteoblastic metastases to bone.",
     "topic": "Prostatic adenocarcinoma: location and spread",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Periurethral nodular enlargement is hyperplasia, which is not a cancer precursor and does not make sclerotic bone lesions.",
+      "if_right": "a smooth, enlarged gland with early urinary obstruction and a PSA below 4"
+     },
+     {
+      "choice": 1,
+      "why": "A central mass that compresses the urethra early fits hyperplasia's location, while cancer is peripheral and gives urinary symptoms late.",
+      "if_right": "early hesitancy and weak stream from central enlargement without a hard peripheral nodule"
+     },
+     {
+      "choice": 2,
+      "why": "A mahogany-brown mass with a central scar is a renal oncocytoma, a benign kidney tumor.",
+      "if_right": "a well-circumscribed brown renal mass with a stellate central scar and eosinophilic granular cells"
+     },
+     {
+      "choice": 4,
+      "why": "Grapelike polypoid growths describe embryonal rhabdomyosarcoma, a childhood tumor of the bladder.",
+      "if_right": "a toddler with a polypoid grapelike mass filling the bladder lumen"
+     }
+    ],
+    "objective": "Recognize their key gross and microscopic features.",
+    "slides": {
+     "stem": [
+      5,
+      6,
+      15
+     ],
+     "answer": [
+      6,
+      7
+     ],
+     "distractors": [
+      8,
+      8,
+      27,
+      35
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -63,31 +105,90 @@
    "id": "renal-w05-lec23-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 23 slides",
-   "stem": "A 69-year-old man with prostatic adenocarcinoma metastatic to bone underwent bilateral orchiectomy 18 months ago, and his PSA fell from 42 to 1.1 ng/mL (normal below 4.0). It has now risen to 9.6 ng/mL. Serum testosterone is in the castrate range. His oncologist explains that the tumor is still being driven by androgens made outside the testes, mainly in the adrenal glands, and wants a drug that will lower androgen production at that site.\n\nWhich drug best fits this goal?",
+   "stem": "A 69-year-old man with prostatic adenocarcinoma metastatic to bone underwent bilateral orchiectomy 18 months ago, and his PSA fell from 42 to 1.1 ng/mL. It has now risen again. Serum testosterone remains in the castrate range. His oncologist wants to add a drug that lowers the amount of androgen his body is still producing, rather than one that only blocks the androgen receptor.\n\n[[labs 0]]\n\nWhich drug best fits this goal?",
    "choices": [
     "Degarelix",
-    "Flutamide",
+    "Bicalutamide",
     "Leuprolide",
-    "Triptorelin",
-    "Abiraterone"
+    "Abiraterone",
+    "Goserelin"
    ],
-   "answer": 4,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Prostate cancer cells depend on testosterone and dihydrotestosterone. Orchiectomy removes testicular androgen, but the adrenal glands still make androgen precursors. Abiraterone inhibits CYP17, an enzyme needed to make androgens in both the testes and the adrenal glands, so it lowers androgen production even after castration.</p><p>Luteinizing hormone-releasing hormone (LHRH) agonists (leuprolide, goserelin, triptorelin) and the antagonist degarelix work by shutting down pituitary drive to the testes, which have already been removed here. Antiandrogens (flutamide, bicalutamide, enzalutamide) block the androgen receptor; they reduce androgen effect but do not lower androgen production.</p>",
-    "table": "<table><tr><th>Class</th><th>Examples</th><th>Where it acts</th></tr><tr><td>LHRH agonist</td><td>Leuprolide, goserelin, triptorelin</td><td>Pituitary, so testicular androgen falls</td></tr><tr><td>LHRH antagonist</td><td>Degarelix</td><td>Pituitary, so testicular androgen falls</td></tr><tr><td>CYP17 inhibitor</td><td>Abiraterone</td><td>Androgen synthesis in testes and adrenals</td></tr><tr><td>Antiandrogen</td><td>Flutamide, bicalutamide, enzalutamide</td><td>Androgen receptor blocked</td></tr></table>",
+    "html": "<p>Prostate cancer cells depend on testosterone and dihydrotestosterone, so <b>androgen deprivation therapy</b> attacks androgen at different steps. <b>LHRH agonists</b> (leuprolide, goserelin, triptorelin) and the <b>LHRH antagonist degarelix</b> act at the pituitary to shut down the signal that drives testicular androgen, and bilateral orchiectomy removes that source directly. A <b>CYP17 inhibitor, abiraterone</b>, blocks an enzyme of androgen synthesis itself, so it lowers androgen made anywhere in the body. Antiandrogens (flutamide, bicalutamide, enzalutamide) take a different route and <b>block the androgen receptor</b> without lowering production.</p><p>This man's testes are gone and his testosterone is castrate, yet the PSA is climbing, so the tumor is being fed by <b>androgen made outside the testes</b>. Adding another pituitary-acting drug changes nothing, and a receptor blocker does not lower production, which leaves abiraterone as the only option that fits.</p>",
+    "table": "<table><tr><th>Class</th><th>Examples</th><th>Step blocked</th></tr><tr><td>Orchiectomy</td><td>Bilateral orchiectomy</td><td>Removes testicular androgen</td></tr><tr><td>LHRH agonist</td><td>Leuprolide, goserelin, triptorelin</td><td>Pituitary drive to the testes</td></tr><tr><td>LHRH antagonist</td><td>Degarelix</td><td>Pituitary drive to the testes</td></tr><tr><td>CYP17 inhibitor</td><td>Abiraterone</td><td>Androgen synthesis itself</td></tr><tr><td>Antiandrogen</td><td>Flutamide, bicalutamide, enzalutamide</td><td>Androgen receptor</td></tr></table>",
     "why": [
-     "Degarelix is an LHRH antagonist that suppresses testicular androgen; it does not act on the adrenal glands.",
-     "Flutamide blocks the androgen receptor; it does not lower the amount of androgen produced.",
-     "Leuprolide is an LHRH agonist that works through the pituitary-testis axis, already removed by orchiectomy.",
-     "Triptorelin is another LHRH agonist with the same testicular target as leuprolide.",
-     ""
+     "Degarelix is an LHRH antagonist that lowers testicular androgen, a source orchiectomy already removed.",
+     "Bicalutamide blocks the androgen receptor and does not lower the amount of androgen produced.",
+     "Leuprolide is an LHRH agonist that suppresses the testes through the pituitary, and his testes are gone.",
+     "",
+     "Goserelin is another LHRH agonist with the same testicular target as leuprolide."
     ],
-    "takeaway": "Androgen deprivation works at different steps: LHRH agonists and antagonists act through the testes, abiraterone blocks CYP17 androgen synthesis including adrenal production, and antiandrogens block the receptor.",
+    "takeaway": "After castration, residual androgen comes from outside the testes, so only a CYP17 inhibitor (abiraterone) lowers production further; LHRH drugs act through the testes and antiandrogens only block the receptor.",
     "topic": "Androgen deprivation therapy",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Degarelix is an LHRH antagonist that lowers testicular androgen, a source orchiectomy already removed.",
+      "if_right": "a man with intact testes starting androgen deprivation who wants to avoid surgery"
+     },
+     {
+      "choice": 1,
+      "why": "Bicalutamide blocks the androgen receptor and does not lower the amount of androgen produced.",
+      "if_right": "the goal were to block androgen action at the receptor rather than reduce production"
+     },
+     {
+      "choice": 2,
+      "why": "Leuprolide is an LHRH agonist that suppresses the testes through the pituitary, and his testes are gone.",
+      "if_right": "first-line medical castration in a man with intact testes"
+     },
+     {
+      "choice": 4,
+      "why": "Goserelin is another LHRH agonist with the same testicular target as leuprolide.",
+      "if_right": "medical rather than surgical castration in a man who still has his testes"
+     }
+    ],
+    "objective": "Discuss their clinical manifestations and complications.",
+    "slides": {
+     "stem": [
+      15,
+      16
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      16,
+      16,
+      16,
+      16
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Prostate-specific antigen (PSA)",
+      "9.6 ng/mL",
+      "below 4.0 ng/mL"
+     ],
+     [
+      "Testosterone",
+      "Castrate range",
+      "300 to 1,000 ng/dL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w05-lec23-q03",
@@ -104,18 +205,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria, flank pain and a solid renal mass in an older smoker point to renal cell carcinoma, the most common kidney tumor, derived from tubular epithelial cells. Renal cell carcinoma is known for paraneoplastic syndromes because the tumor can make hormones the kidney normally regulates. Erythropoietin secretion drives red cell production and causes polycythemia, which is what this hemoglobin and hematocrit show.</p><p>His hypertension fits a second paraneoplastic product, renin. A PTH-like hormone causes hypercalcemia, but his calcium is normal. Normal oxygen saturation argues against hypoxic drive, and a normal albumin argues against hemoconcentration.</p>",
-    "table": "<table><tr><th>Tumor product</th><th>Finding</th></tr><tr><td>Erythropoietin</td><td>Polycythemia</td></tr><tr><td>Renin</td><td>Hypertension</td></tr><tr><td>PTH-like hormone</td><td>Hypercalcemia (hyperparathyroidism picture)</td></tr></table>",
+    "html": "<p>Renal cell carcinoma is the most common kidney tumor (80 to 90%), derives from tubular epithelium, and is linked to tobacco, cystic renal disease, analgesics and sickle cell disease. It typically appears in the sixth decade with <b>hematuria, flank pain, an abdominal mass</b> or an incidental finding on imaging. It is known for <b>paraneoplastic syndromes</b> because the tumor can secrete hormones: <b>erythropoietin causes polycythemia</b>, <b>renin causes hypertension</b>, and a <b>PTH-like hormone causes a hyperparathyroid picture</b> with hypercalcemia.</p><p>This smoker with hematuria, flank pain and a solid renal mass has a hemoglobin of 19.2 g/dL with a normal oxygen saturation and normal albumin, so the red cell mass is truly increased and not driven by hypoxia or volume loss. Tumor erythropoietin explains it, and his blood pressure of 162/98 fits renin from the same tumor.</p>",
+    "table": "<table><tr><th>Tumor product</th><th>Finding</th></tr><tr><td>Erythropoietin</td><td>Polycythemia</td></tr><tr><td>Renin</td><td>Hypertension</td></tr><tr><td>PTH-like hormone</td><td>Hypercalcemia (hyperparathyroid picture)</td></tr></table>",
     "why": [
-     "Hemoconcentration would raise albumin too, and his albumin is normal.",
+     "Hemoconcentration would raise albumin along with hemoglobin, and his albumin is normal.",
      "",
-     "Renin explains his high blood pressure, not his high hemoglobin.",
-     "His oxygen saturation is 98%, so there is no hypoxemic stimulus for red cell production.",
-     "A PTH-like hormone causes hypercalcemia; his calcium is normal and it does not raise hemoglobin."
+     "Renin explains his blood pressure of 162/98 but does not raise red cell mass.",
+     "His oxygen saturation is 98%, so there is no hypoxic stimulus for red cell production.",
+     "A PTH-like hormone raises calcium, which is normal, and does not raise hemoglobin."
     ],
-    "takeaway": "Renal cell carcinoma causes paraneoplastic syndromes: erythropoietin (polycythemia), renin (hypertension) and a PTH-like hormone (hypercalcemia).",
+    "takeaway": "Renal cell carcinoma secretes erythropoietin (polycythemia), renin (hypertension) and a PTH-like hormone (hypercalcemia) as paraneoplastic syndromes.",
     "topic": "Renal cell carcinoma paraneoplastic syndromes",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hemoconcentration would raise albumin along with hemoglobin, and his albumin is normal.",
+      "if_right": "a vomiting, dehydrated patient whose albumin and hematocrit are both high"
+     },
+     {
+      "choice": 2,
+      "why": "Renin explains his blood pressure of 162/98 but does not raise red cell mass.",
+      "if_right": "the question asked what explains his hypertension"
+     },
+     {
+      "choice": 3,
+      "why": "His oxygen saturation is 98%, so there is no hypoxic stimulus for red cell production.",
+      "if_right": "a low oxygen saturation with diffuse lung lesions on imaging"
+     },
+     {
+      "choice": 4,
+      "why": "A PTH-like hormone raises calcium, which is normal, and does not raise hemoglobin.",
+      "if_right": "a calcium above 10.5 mg/dL with suppressed parathyroid hormone"
+     }
+    ],
+    "objective": "Discuss their clinical manifestations and complications.",
+    "slides": {
+     "stem": [
+      17,
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      20,
+      20,
+      20
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -163,18 +304,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The single most important prognostic factor in renal cell carcinoma is pathologic stage: tumor size and invasion of the capsule, perinephric fat or renal vein. This tumor is confined to the kidney, so the remaining question is tumor type. Papillary and chromophobe renal cell carcinoma carry a more favorable prognosis than clear cell carcinoma.</p><p>Sarcomatoid differentiation, where tumor cells look like a spindle cell sarcoma, signals a poor prognosis and can appear in any type of renal cell carcinoma. A yellow cut surface with hemorrhage and clear cytoplasm are simply the usual features of clear cell carcinoma.</p>",
-    "table": "<table><tr><th>Feature</th><th>Effect on prognosis</th></tr><tr><td>Pathologic stage (size, capsule, fat, renal vein)</td><td>Most important factor</td></tr><tr><td>Papillary or chromophobe type</td><td>Favorable</td></tr><tr><td>Sarcomatoid differentiation (any type)</td><td>Poor</td></tr></table>",
+    "html": "<p>For renal cell carcinoma the <b>pathologic stage is the most important prognostic factor</b>: tumor size and invasion of the capsule, perinephric fat or renal vein. After stage, the tumor type matters. <b>Papillary and chromophobe renal cell carcinoma are favorable</b> compared with clear cell carcinoma, while <b>sarcomatoid differentiation in any type is poor</b>. Clear cell carcinoma is graded by nuclear features on a scale of 1 to 4, and its routine look (yellow cut surface with hemorrhage and necrosis, clear cells with fine vessels) carries no extra risk by itself.</p><p>This tumor is <b>confined to the kidney</b>, without fat or renal vein involvement, so stage is already known and favorable. Of the possible findings, only a sarcomatoid component would shift his outlook clearly toward the poor end.</p>",
+    "table": "<table><tr><th>Feature</th><th>Effect on prognosis</th></tr><tr><td>Pathologic stage (size, capsule, fat, renal vein)</td><td>Most important factor</td></tr><tr><td>Papillary or chromophobe type</td><td>Favorable</td></tr><tr><td>Clear cell type</td><td>Reference (worse than papillary or chromophobe)</td></tr><tr><td>Sarcomatoid differentiation, any type</td><td>Poor</td></tr></table>",
     "why": [
-     "Papillary renal cell carcinoma has a more favorable prognosis than the clear cell type.",
-     "Granular cells with perinuclear halos describe chromophobe carcinoma, another favorable type.",
-     "A yellow, hemorrhagic cut surface is the typical gross look of clear cell carcinoma, not a special risk factor.",
+     "Papillary renal cell carcinoma carries a more favorable prognosis than clear cell carcinoma.",
+     "Granular cells with perinuclear halos are chromophobe carcinoma, another favorable type.",
+     "A yellow, hemorrhagic cut surface is the usual gross look of clear cell carcinoma, not an added risk factor.",
      "",
      "Clear cytoplasm from lipid and glycogen is the routine microscopic look of clear cell carcinoma."
     ],
-    "takeaway": "Renal cell carcinoma prognosis depends mostly on pathologic stage; papillary and chromophobe types are favorable, and sarcomatoid differentiation in any type is poor.",
+    "takeaway": "Renal cell carcinoma prognosis depends first on pathologic stage; papillary and chromophobe types are favorable, and sarcomatoid differentiation in any type is poor.",
     "topic": "Renal cell carcinoma prognosis",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Papillary renal cell carcinoma carries a more favorable prognosis than clear cell carcinoma.",
+      "if_right": "the question asked which finding would improve his outlook"
+     },
+     {
+      "choice": 1,
+      "why": "Granular cells with perinuclear halos are chromophobe carcinoma, another favorable type.",
+      "if_right": "a tumor of eosinophilic cells with halos and sharp membranes where a favorable type is sought"
+     },
+     {
+      "choice": 2,
+      "why": "A yellow, hemorrhagic cut surface is the usual gross look of clear cell carcinoma, not an added risk factor.",
+      "if_right": "the question asked for the typical gross appearance of clear cell carcinoma"
+     },
+     {
+      "choice": 4,
+      "why": "Clear cytoplasm from lipid and glycogen is the routine microscopic look of clear cell carcinoma.",
+      "if_right": "the question asked why clear cell carcinoma looks clear under the microscope"
+     }
+    ],
+    "objective": "Assess their prognosis and natural history.",
+    "slides": {
+     "stem": [
+      17,
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      19,
+      18,
+      19
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -182,7 +363,7 @@
    "id": "renal-w05-lec23-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 23 slides",
-   "stem": "A 66-year-old man has a 4-cm right renal mass found on imaging for abdominal pain. He has no hematuria. Hemoglobin is 14.6 g/dL (13.5 to 17.5) and calcium 9.3 mg/dL (8.5 to 10.5). Partial nephrectomy is performed. The mass is well circumscribed and mahogany brown, with a stellate central scar. Microscopy shows uniform nests of cells with abundant, eosinophilic, granular cytoplasm and no clear cells.\n\nWhich statement best describes the origin and expected behavior of this tumor?",
+   "stem": "A 66-year-old man has a 4-cm right renal mass found on imaging for abdominal pain. He has no hematuria. Partial nephrectomy is performed, and the cut surface of the mass is shown. Microscopy shows uniform nests of cells with abundant eosinophilic, granular cytoplasm and no clear cells.\n\n[[labs 0]]\n\nWhich statement best describes the origin and expected behavior of this tumor?",
    "choices": [
     "Proximal tubule epithelium; metastasizes to lung and bone in most cases",
     "Primitive metanephric blastema; responds to chemotherapy and radiation",
@@ -193,20 +374,80 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A well-circumscribed, tan to mahogany-brown renal tumor with a central scar, made of cells with eosinophilic granular cytoplasm, is an oncocytoma. The granular pink cytoplasm comes from huge numbers of mitochondria.</p><p>Oncocytoma is derived from the intercalated cells of the collecting duct and behaves as a benign neoplasm that does not metastasize, so local removal is curative. The key look-alike is chromophobe renal cell carcinoma, which also has eosinophilic cytoplasm but shows perinuclear halos and sharp cell membranes.</p>",
+    "html": "<p>Benign renal tumors are recognized by their gross and microscopic look. <b>Oncocytoma</b> is a well-circumscribed, <b>tan to mahogany-brown tumor with a central scar</b>, built of uniform nests of cells with abundant <b>eosinophilic granular cytoplasm</b>, and the granularity comes from huge numbers of <b>mitochondria</b>. It is derived from <b>collecting duct intercalated cells</b> and behaves as a benign neoplasm that does not metastasize. Clear cell renal cell carcinoma, by contrast, is yellow with hemorrhage and necrosis and made of clear cells, and angiomyolipoma is yellow-tan from fat with no epithelium.</p><p>The specimen shows a brown, round tumor with a <b>pale stellate scar in its center</b>, and the microscopy shows granular eosinophilic cells with no clear cells. His normal hemoglobin and calcium also give no hint of a paraneoplastic carcinoma.</p>",
     "table": "<table><tr><th>Tumor</th><th>Gross</th><th>Microscopic</th><th>Behavior</th></tr><tr><td>Clear cell renal cell carcinoma</td><td>Yellow, hemorrhage, necrosis</td><td>Clear cells (lipid, glycogen), fine vessels</td><td>Malignant</td></tr><tr><td>Oncocytoma</td><td>Mahogany brown, central scar</td><td>Eosinophilic granular cells (mitochondria)</td><td>Benign</td></tr><tr><td>Angiomyolipoma</td><td>Yellow-tan (fat)</td><td>Vessels, smooth muscle, fat; no epithelium</td><td>Benign</td></tr></table>",
     "why": [
-     "Proximal tubule origin and metastasis describe renal cell carcinoma, not this brown tumor with a central scar.",
+     "Tubular origin with metastasis describes renal cell carcinoma, which is yellow and hemorrhagic, not brown with a central scar.",
      "Blastema is the embryonic tissue of Wilms tumor, a childhood tumor.",
      "Mesenchymal tissue linked to tuberous sclerosis describes angiomyolipoma, which contains fat, muscle and vessels.",
-     "Urothelial carcinoma arises in the renal pelvis and is multifocal; it is not made of granular eosinophilic nests.",
+     "Urothelial carcinoma arises in the renal pelvis and is often multifocal, not a brown mass of granular cells.",
      ""
     ],
-    "takeaway": "Oncocytoma is a benign brown renal tumor with a central scar, made of mitochondria-rich eosinophilic cells derived from collecting duct intercalated cells.",
+    "takeaway": "Oncocytoma is a benign, mahogany-brown renal tumor with a central scar, made of mitochondria-rich eosinophilic cells derived from collecting duct intercalated cells.",
     "topic": "Renal oncocytoma",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tubular origin with metastasis describes renal cell carcinoma, which is yellow and hemorrhagic, not brown with a central scar.",
+      "if_right": "a yellow, hemorrhagic, necrotic mass made of clear cells"
+     },
+     {
+      "choice": 1,
+      "why": "Blastema is the embryonic tissue of Wilms tumor, a childhood tumor.",
+      "if_right": "a 2-year-old with a pale tan mass of blastema, stroma and immature tubules"
+     },
+     {
+      "choice": 2,
+      "why": "Mesenchymal tissue linked to tuberous sclerosis describes angiomyolipoma, which contains fat, muscle and vessels.",
+      "if_right": "a fat-containing mass of smooth muscle and thick vessels without epithelium"
+     },
+     {
+      "choice": 3,
+      "why": "Urothelial carcinoma arises in the renal pelvis and is often multifocal, not a brown mass of granular cells.",
+      "if_right": "a filling defect in the renal pelvis with atypical cells on urine cytology"
+     }
+    ],
+    "objective": "Recognize their key gross and microscopic features.",
+    "slides": {
+     "stem": [
+      27,
+      28
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      17,
+      22,
+      25,
+      29
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w05-lec23/q05_stem.jpg",
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Hemoglobin",
+      "14.6 g/dL",
+      "13.5 to 17.5 g/dL"
+     ],
+     [
+      "Calcium",
+      "9.3 mg/dL",
+      "8.5 to 10.5 mg/dL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w05-lec23-q06",
@@ -214,27 +455,67 @@
    "source_ref": "Written from the 2026-27 Lecture 23 slides",
    "stem": "A 67-year-old man comes to the clinic after three episodes of painless red urine. He worked for 30 years in a factory that made aniline dyes and smoked a pack of cigarettes daily for 35 years. Urine cytology shows atypical cells. Cystoscopy shows a papillary mass on the lateral bladder wall, and computed tomography urography shows a filling defect in the left renal pelvis.\n\nWhich feature of this cancer best explains finding tumor in both the bladder and the renal pelvis?",
    "choices": [
-    "Lymphatic spread from the bladder up the ureter",
-    "Hematogenous metastasis to the kidney from the bladder",
-    "A field effect across the urothelial lining, so it is often multifocal",
-    "Reflux of tumor cells from the bladder into an obstructed kidney",
-    "Direct extension of tumor through the full length of the ureteral wall"
+    "Lymphatic spread from the bladder tumor up along the ureter",
+    "Hematogenous metastasis from the bladder to the renal pelvis",
+    "Independent tumors arising at several sites of the urothelium",
+    "Retrograde reflux of shed tumor cells from the bladder into the kidney",
+    "Direct extension of the tumor through the length of the ureteral wall"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Painless hematuria in an older male smoker exposed to aniline dyes is urothelial (transitional cell) carcinoma. Smoking, azo and aniline dyes and drugs such as cyclophosphamide and analgesics are its risk factors, and men are affected about three times as often as women, usually in the seventh decade.</p><p>Urothelium lines the renal pelvis, ureters and bladder, and the carcinogens that reach the urine bathe all of it. That is why urothelial carcinoma is often multifocal, arising as separate tumors at several sites rather than spreading from one. The whole tract is imaged, and diagnosis is made with urine cytology and biopsy.</p>",
+    "html": "<p>Urothelial (transitional cell) carcinoma arises from the urothelium that lines the <b>renal pelvis, ureter and bladder</b>, and it is <b>often multifocal</b>, with separate tumors appearing at several sites along that lining. It peaks in the seventh decade, affects <b>men about three times as often as women</b>, and its risk factors are <b>smoking, azo and aniline dyes</b> and drugs such as cyclophosphamide and analgesics. Non-invasive tumors are papillary or flat in situ lesions, and depth of invasion into the detrusor drives prognosis. Hematuria is the usual presentation, and urine cytology and biopsy make the diagnosis.</p><p>This smoker with decades of aniline dye exposure has painless hematuria, atypical cells on cytology, a papillary bladder mass and a separate <b>filling defect in the renal pelvis</b>. Two tumors in two parts of the same lining reflect the multifocal nature of urothelial carcinoma rather than spread from one site.</p>",
     "table": null,
     "why": [
-     "Lymphatic spread goes to pelvic nodes, not upstream to the renal pelvis lining.",
-     "Hematogenous spread from the bladder targets distant organs, not the urothelium of the renal pelvis.",
+     "Lymphatic spread carries tumor to regional nodes, not onto the lining of the renal pelvis.",
+     "Hematogenous spread targets distant organs, not the urothelial surface of the same tract.",
      "",
-     "Reflux is not the explanation; separate primary tumors arise from the exposed lining.",
-     "Ureteral wall extension would require deep invasion along the whole ureter, which is not how these tumors present."
+     "Reflux of shed cells is not the explanation; separate tumors arise from the lining itself.",
+     "Tumor running the whole ureter would require deep invasion along its length, which this presentation does not show."
     ],
-    "takeaway": "Urothelial carcinoma (risk factors smoking, aniline dyes, cyclophosphamide, analgesics) arises from the lining of the renal pelvis, ureter and bladder and is often multifocal.",
+    "takeaway": "Urothelial carcinoma (risk factors smoking, aniline and azo dyes, cyclophosphamide, analgesics) arises anywhere along the renal pelvis, ureter and bladder lining and is often multifocal.",
     "topic": "Urothelial carcinoma: risk factors and multifocality",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lymphatic spread carries tumor to regional nodes, not onto the lining of the renal pelvis.",
+      "if_right": "enlarged pelvic lymph nodes on imaging after a deeply invasive bladder tumor"
+     },
+     {
+      "choice": 1,
+      "why": "Hematogenous spread targets distant organs, not the urothelial surface of the same tract.",
+      "if_right": "lung or bone lesions in a patient with muscle-invasive bladder cancer"
+     },
+     {
+      "choice": 3,
+      "why": "Reflux of shed cells is not the explanation; separate tumors arise from the lining itself.",
+      "if_right": "a single tumor with documented seeding only downstream of an obstruction"
+     },
+     {
+      "choice": 4,
+      "why": "Tumor running the whole ureter would require deep invasion along its length, which this presentation does not show.",
+      "if_right": "a continuous mass filling the ureter from the bladder up to the renal pelvis"
+     }
+    ],
+    "objective": "Describe the epidemiology and risk factors of urogenital tumors.",
+    "slides": {
+     "stem": [
+      29,
+      34
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      29,
+      29,
+      29,
+      30
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -242,59 +523,159 @@
    "id": "renal-w05-lec23-q07",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 23 slides",
-   "stem": "A 55-year-old woman was treated with cyclophosphamide for 2 years for a systemic vasculitis. She now has microscopic hematuria with 25 red blood cells per high-power field (normal 0 to 3) and no infection on culture. Cystoscopy shows several flat, red, velvety patches on the bladder wall, with no raised or papillary lesion. Biopsy shows atypical cells replacing the full thickness of the urothelium, with an intact basement membrane.\n\nWhich statement best describes this lesion?",
+   "stem": "A 55-year-old woman was treated with cyclophosphamide for 2 years for a systemic vasculitis. She now has microscopic hematuria with no infection on culture. Cystoscopy shows several flat, red, velvety patches on the bladder wall, with no raised or papillary lesion. Biopsy shows atypical cells replacing the full thickness of the urothelium, with an intact basement membrane.\n\n[[labs 0]]\n\nWhich statement best describes the expected natural history of this lesion?",
    "choices": [
-    "A flat, non-invasive carcinoma that can progress to invasive carcinoma",
-    "A low-grade papillary carcinoma with a minimal risk of progression",
-    "Squamous metaplasia from chronic irritation that predisposes to squamous cancer",
-    "Reactive urothelial change from the drug that resolves once it is stopped",
-    "An invasive carcinoma that has already reached the detrusor muscle layer"
+    "It regresses once the cyclophosphamide is stopped",
+    "It is a low-grade papillary tumor that rarely invades",
+    "Fewer than 1 in 10 progress, so observation suffices",
+    "About one third progress to invasive carcinoma",
+    "It has already spread to the pelvic lymph nodes"
    ],
-   "answer": 0,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Cyclophosphamide is a risk factor for urothelial carcinoma. Flat, red, velvety patches with full-thickness cytologic atypia and no invasion through the basement membrane are urothelial carcinoma in situ, the flat form of non-invasive urothelial cancer (the other form is papillary).</p><p>Carcinoma in situ is often multifocal, and about one third of cases progress to invasive carcinoma, which is why it is treated rather than watched. Invasive urothelial carcinoma usually arises from these flat in situ lesions or from papillary tumors.</p>",
-    "table": null,
+    "html": "<p>Urothelial carcinoma in situ is a <b>flat lesion of the transitional epithelium with full-thickness atypia and no invasion</b>. Cystoscopically it appears as <b>red, velvety, flat patches</b>, often multifocal, rather than an exophytic growth. It is a true carcinoma, and <b>about one third progress to invasive carcinoma</b>, which is why invasive urothelial cancer is said to arise from either flat in situ lesions or papillary tumors. Risk factors include smoking, dyes and drugs such as <b>cyclophosphamide</b>.</p><p>This woman's cyclophosphamide exposure, hematuria, flat velvety patches and biopsy with full-thickness atypia over an <b>intact basement membrane</b> identify carcinoma in situ. It is neither a reactive change nor a papillary tumor, and its real risk of becoming invasive is what makes it important to treat.</p>",
+    "table": "<table><tr><th>Lesion</th><th>Architecture</th><th>Invasion</th><th>Natural history</th></tr><tr><td>Urothelial carcinoma in situ</td><td>Flat, red velvety patches, full-thickness atypia</td><td>None</td><td>About one third become invasive</td></tr><tr><td>Low-grade papillary urothelial carcinoma</td><td>Exophytic papillary</td><td>Uncommon (about 10%)</td><td>Usually superficial</td></tr><tr><td>High-grade papillary urothelial carcinoma</td><td>Exophytic papillary, marked atypia</td><td>Common (about 80%)</td><td>Often invades</td></tr></table>",
     "why": [
+     "Full-thickness atypia is a neoplasm, not a reactive drug change that resolves.",
+     "A papillary tumor is an exophytic growth, and this lesion is flat with no papillary component.",
+     "Progression in under 10% describes the penile in situ squamous lesions, not urothelial carcinoma in situ.",
      "",
-     "A papillary carcinoma is an exophytic growth; this lesion is flat with no papillary component.",
-     "Squamous metaplasia follows chronic irritation such as exstrophy or schistosomiasis, and the cells here are atypical urothelium.",
-     "Full-thickness atypia is a neoplasm, not a reactive change that resolves.",
-     "The basement membrane is intact, so the lesion has not invaded at all."
+     "The basement membrane is intact, so the lesion has not invaded and cannot have reached nodes."
     ],
-    "takeaway": "Urothelial carcinoma in situ is a flat, often multifocal, full-thickness atypia without invasion that can progress to invasive carcinoma; cyclophosphamide is a risk factor.",
+    "takeaway": "Urothelial carcinoma in situ is a flat, often multifocal, full-thickness atypia without invasion, and about one third progress to invasive carcinoma.",
     "topic": "Urothelial carcinoma in situ",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Full-thickness atypia is a neoplasm, not a reactive drug change that resolves.",
+      "if_right": "mild reactive atypia without full-thickness involvement after a recent drug exposure"
+     },
+     {
+      "choice": 1,
+      "why": "A papillary tumor is an exophytic growth, and this lesion is flat with no papillary component.",
+      "if_right": "a raised papillary mass on cystoscopy with mild architectural disorder"
+     },
+     {
+      "choice": 2,
+      "why": "Progression in under 10% describes the penile in situ squamous lesions, not urothelial carcinoma in situ.",
+      "if_right": "a velvety plaque on the glans with full-thickness squamous atypia"
+     },
+     {
+      "choice": 4,
+      "why": "The basement membrane is intact, so the lesion has not invaded and cannot have reached nodes.",
+      "if_right": "a muscle-invasive tumor with enlarged pelvic nodes on imaging"
+     }
+    ],
+    "objective": "Assess their prognosis and natural history.",
+    "slides": {
+     "stem": [
+      29,
+      30
+     ],
+     "answer": [
+      30,
+      31
+     ],
+     "distractors": [
+      29,
+      31,
+      47,
+      34
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Urine red blood cells",
+      "25 per high-power field",
+      "0 to 3 per high-power field"
+     ],
+     [
+      "Urine culture",
+      "No growth",
+      "No growth"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w05-lec23-q08",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 23 slides",
-   "stem": "A 3-year-old boy is brought to the emergency department because he has strained to urinate for a week and now has blood in his diaper. Ultrasound shows a mass filling the bladder lumen. Cystoscopy shows clusters of soft, polypoid, grapelike masses projecting from the bladder wall. Biopsy shows small primitive cells beneath the urothelium; a few elongated cells have cross-striations in their cytoplasm.\n\nThis tumor shows differentiation toward which tissue?",
+   "stem": "A 3-year-old boy is brought to the emergency department because he has strained to urinate for a week and now has blood in his diaper. Ultrasound shows a mass filling the bladder lumen. Cystoscopy shows clusters of soft, polypoid, grapelike masses projecting from the bladder wall. Biopsy shows sheets of small primitive cells beneath the urothelium.\n\nWhich additional microscopic finding would best confirm the cell lineage of this tumor?",
    "choices": [
-    "Urothelium",
-    "Smooth muscle",
-    "Squamous epithelium",
-    "Metanephric blastema",
-    "Skeletal muscle"
+    "Glomeruloid structures formed by epithelial cords around vessels",
+    "Elongated tumor cells with cross-striations in their cytoplasm",
+    "Immature tubules set among blastema and primitive spindled stroma",
+    "Full-thickness urothelial atypia over an intact basement membrane",
+    "Mature fat and thick-walled vessels mixed with smooth muscle"
    ],
-   "answer": 4,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Grapelike polypoid growths in the bladder of a young child are embryonal rhabdomyosarcoma, also called sarcoma botryoides. It is a rare non-epithelial tumor of children, made of primitive rhabdomyoblasts.</p><p>Rhabdomyoblasts are cells differentiating toward skeletal muscle, and cross-striations in their cytoplasm are the clue. Bladder cancers of adults are epithelial (urothelial, or squamous and adenocarcinoma in settings such as exstrophy), and blastema belongs to Wilms tumor of the kidney.</p>",
+    "html": "<p>Primary bladder tumors other than urothelial carcinoma are rare, and in young children the important one is <b>embryonal rhabdomyosarcoma</b>. It grows as a <b>polypoid, grapelike mass (sarcoma botryoides)</b> projecting into the lumen and is a non-epithelial tumor <b>derived from skeletal muscle</b>. Its cells are primitive <b>rhabdomyoblasts</b>, and the proof of skeletal muscle lineage is finding <b>cross-striations</b> in some of them. Urothelial carcinoma, by contrast, is an epithelial tumor of older adults, and squamous or glandular bladder cancers follow chronic irritation such as exstrophy.</p><p>This 3-year-old has a grapelike polypoid mass filling the bladder with primitive cells under the urothelium, which already suggests the diagnosis. Striated rhabdomyoblasts would settle the lineage.</p>",
     "table": null,
     "why": [
-     "Urothelial carcinoma is an epithelial tumor of older adults, not a primitive tumor with striated cells.",
-     "Smooth muscle does not have cross-striations; striations mark skeletal muscle.",
-     "Squamous carcinoma of the bladder follows chronic irritation in adults, such as exstrophy or schistosomiasis.",
-     "Metanephric blastema is the embryonic tissue of Wilms tumor, which arises in the kidney.",
-     ""
+     "Glomeruloid Schiller-Duval structures belong to yolk sac tumor, a germ cell tumor of the testis.",
+     "",
+     "Blastema, stroma and immature tubules are Wilms tumor, which arises in the kidney rather than the bladder lumen.",
+     "Full-thickness urothelial atypia is urothelial carcinoma in situ, a flat adult lesion.",
+     "Fat, thick vessels and smooth muscle are angiomyolipoma, a benign renal tumor."
     ],
-    "takeaway": "Embryonal rhabdomyosarcoma (sarcoma botryoides) is a childhood bladder tumor that forms grapelike polypoid growths and is derived from skeletal muscle.",
+    "takeaway": "Embryonal rhabdomyosarcoma (sarcoma botryoides) forms grapelike polypoid growths in a child's bladder and is derived from skeletal muscle, shown by rhabdomyoblasts with cross-striations.",
     "topic": "Embryonal rhabdomyosarcoma of the bladder",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glomeruloid Schiller-Duval structures belong to yolk sac tumor, a germ cell tumor of the testis.",
+      "if_right": "a young man with a testicular mass and a markedly elevated alpha-fetoprotein"
+     },
+     {
+      "choice": 2,
+      "why": "Blastema, stroma and immature tubules are Wilms tumor, which arises in the kidney rather than the bladder lumen.",
+      "if_right": "a toddler with a solid mass replacing the kidney"
+     },
+     {
+      "choice": 3,
+      "why": "Full-thickness urothelial atypia is urothelial carcinoma in situ, a flat adult lesion.",
+      "if_right": "an older smoker with flat, red, velvety bladder patches"
+     },
+     {
+      "choice": 4,
+      "why": "Fat, thick vessels and smooth muscle are angiomyolipoma, a benign renal tumor.",
+      "if_right": "fat-containing renal masses in a patient with tuberous sclerosis"
+     }
+    ],
+    "objective": "Recognize their key gross and microscopic features.",
+    "slides": {
+     "stem": [
+      35,
+      36
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      42,
+      22,
+      30,
+      25
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -313,20 +694,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Most testicular tumors in young men are malignant germ cell tumors. LDH and placental-like alkaline phosphatase rise in all of them, so LDH does not narrow the type. Alpha-fetoprotein points to a yolk sac component (and some embryonal carcinomas), while hCG points to choriocarcinoma.</p><p>Yolk sac tumor is made of cords of epithelial cells forming Schiller-Duval bodies, glomeruloid structures with a central vessel. AFP is also used to monitor for recurrence after treatment. Germ cell tumors spread to lymph nodes early but are cured in more than 90% of patients with surgery, radiation and chemotherapy.</p>",
-    "table": "<table><tr><th>Marker</th><th>Tumor</th></tr><tr><td>LDH, placental-like alkaline phosphatase</td><td>All germ cell tumors, including seminoma</td></tr><tr><td>Alpha-fetoprotein</td><td>Yolk sac tumor (and some embryonal carcinoma)</td></tr><tr><td>hCG</td><td>Choriocarcinoma (rarely seminoma)</td></tr></table>",
+    "html": "<p>Testicular germ cell tumors are almost always malignant, arise in men aged 25 to 45, and carry serum markers that point to the components inside. <b>LDH and placental-like alkaline phosphatase rise in all germ cell tumors</b>, including seminoma. <b>Alpha-fetoprotein (AFP) rises with a yolk sac component</b> (and some embryonal carcinomas), and <b>hCG rises with choriocarcinoma</b>. Each component has its own look: yolk sac tumor forms cords of epithelial cells with <b>glomeruloid Schiller-Duval bodies</b>, choriocarcinoma shows cytotrophoblasts and syncytiotrophoblasts, and seminoma has glycogen-rich cells with lymphocyte-filled septae.</p><p>This 24-year-old has a solid testicular mass with an <b>AFP of 820 ng/mL</b> and a normal hCG. That marker profile predicts a yolk sac component, whose microscopic signature is the Schiller-Duval body.</p>",
+    "table": "<table><tr><th>Marker</th><th>Tumor component</th></tr><tr><td>LDH, placental-like alkaline phosphatase</td><td>All germ cell tumors, including seminoma</td></tr><tr><td>Alpha-fetoprotein</td><td>Yolk sac tumor (and some embryonal carcinoma)</td></tr><tr><td>hCG</td><td>Choriocarcinoma (rarely seminoma)</td></tr></table>",
     "why": [
-     "Glycogen-rich cells with lymphocytes in fibrous septae describe seminoma, which does not make AFP.",
+     "Glycogen-rich cells with lymphocytic septae are seminoma, which does not make AFP.",
      "",
-     "Cytotrophoblasts and syncytiotrophoblasts make up choriocarcinoma, which raises hCG, normal here.",
+     "Cytotrophoblasts with syncytiotrophoblasts are choriocarcinoma, which raises hCG, normal here.",
      "Tissues from all three germ layers describe teratoma, which is not the AFP-secreting element.",
-     "Rectangular crystals (Reinke crystals) describe a Leydig cell tumor, a stromal tumor without AFP."
+     "Rectangular crystals describe a Leydig cell tumor, a hormone-producing stromal tumor without AFP."
     ],
     "takeaway": "In testicular germ cell tumors, AFP signals a yolk sac component (Schiller-Duval bodies) and hCG signals choriocarcinoma, while LDH and placental-like alkaline phosphatase rise in all types.",
     "topic": "Testicular germ cell tumors: tumor markers",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glycogen-rich cells with lymphocytic septae are seminoma, which does not make AFP.",
+      "if_right": "a tan, bulging, nodular tumor with normal AFP and raised LDH"
+     },
+     {
+      "choice": 2,
+      "why": "Cytotrophoblasts with syncytiotrophoblasts are choriocarcinoma, which raises hCG, normal here.",
+      "if_right": "a markedly elevated hCG with a normal AFP"
+     },
+     {
+      "choice": 3,
+      "why": "Tissues from all three germ layers describe teratoma, which is not the AFP-secreting element.",
+      "if_right": "a mixed tumor with cartilage and bronchial epithelium and normal markers"
+     },
+     {
+      "choice": 4,
+      "why": "Rectangular crystals describe a Leydig cell tumor, a hormone-producing stromal tumor without AFP.",
+      "if_right": "a boy with precocious puberty and a testicular nodule"
+     }
+    ],
+    "objective": "Discuss their clinical manifestations and complications.",
+    "slides": {
+     "stem": [
+      37,
+      44
+     ],
+     "answer": [
+      42,
+      43
+     ],
+     "distractors": [
+      41,
+      42,
+      42,
+      45
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w05-lec23/q09_fig.jpg",
+     "slide": 43,
+     "caption": "Non-seminomatous germ cell tumors: embryonal carcinoma, teratoma, yolk sac tumor with Schiller-Duval bodies, and choriocarcinoma."
+    }
+   ],
    "labs": [
     [
      [
@@ -367,18 +795,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Precocious puberty in a boy with a unilateral testicular nodule, adult-range testosterone and tumor cells with rectangular eosinophilic crystals (Reinke crystals) is a Leydig cell tumor. Leydig cells are the interstitial cells between seminiferous tubules that normally make testosterone, so the tumor can produce androgens and sometimes estrogen.</p><p>In boys it causes precocious puberty; in adults the estrogen effect causes feminization and gynecomastia. Leydig cell tumors are usually benign, and orchiectomy is curative. Sertoli cell tumors, the other stromal tumor, are hormonally inactive.</p>",
+    "html": "<p>Testicular stromal tumors arise from the non-germ cells of the testis and are usually benign. <b>Leydig cell tumors</b> come from the <b>interstitial Leydig cells</b> between the tubules and are hormonally active, producing <b>androgens and/or estrogen</b>. In boys the result is <b>precocious puberty</b>, and in adults feminization. Microscopically they are uniform eosinophilic cells that may contain <b>Reinke crystals</b>. Sertoli cell tumors, by contrast, are hormonally inactive and form tubules without spermatogenesis.</p><p>This 7-year-old has pubic hair, acne, a deepening voice, rapid growth and an adult testosterone level with a <b>testicular nodule of eosinophilic cells containing rectangular crystals</b>. That is a Leydig cell tumor, arising from the interstitial cells.</p>",
     "table": "<table><tr><th></th><th>Leydig cell tumor</th><th>Sertoli cell tumor</th></tr><tr><td>Origin</td><td>Interstitial Leydig cells</td><td>Sertoli cells of tubules</td></tr><tr><td>Hormones</td><td>Androgens and/or estrogen</td><td>Inactive</td></tr><tr><td>Clue</td><td>Reinke crystals; precocious puberty or feminization</td><td>Tubules without spermatogenesis</td></tr><tr><td>Behavior</td><td>Usually benign</td><td>Usually benign</td></tr></table>",
     "why": [
-     "Sertoli cell tumors are hormonally inactive and form tubules; they would not cause virilization.",
-     "Primitive spermatogonia give rise to seminoma, which does not make testosterone or Reinke crystals.",
-     "Trophoblast cells form choriocarcinoma, which would show cytotrophoblasts and syncytiotrophoblasts, not crystals.",
+     "Sertoli cell tumors are hormonally inactive and form tubules, so they would not virilize a child.",
+     "Primitive spermatogonia give rise to seminoma, which makes no testosterone and has no crystals.",
+     "Trophoblast cells form choriocarcinoma, with cytotrophoblasts and syncytiotrophoblasts rather than crystals.",
      "",
      "Yolk sac elements form Schiller-Duval bodies and secrete AFP, not testosterone."
     ],
     "takeaway": "Leydig cell tumors arise from interstitial cells, contain Reinke crystals and secrete androgens or estrogen, causing precocious puberty in boys or feminization in adults.",
     "topic": "Leydig cell tumor",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Sertoli cell tumors are hormonally inactive and form tubules, so they would not virilize a child.",
+      "if_right": "a hormonally silent nodule of uniform tubules without spermatogenesis"
+     },
+     {
+      "choice": 1,
+      "why": "Primitive spermatogonia give rise to seminoma, which makes no testosterone and has no crystals.",
+      "if_right": "a young adult with a tan bulging tumor of glycogen-rich cells and raised LDH"
+     },
+     {
+      "choice": 2,
+      "why": "Trophoblast cells form choriocarcinoma, with cytotrophoblasts and syncytiotrophoblasts rather than crystals.",
+      "if_right": "a testicular mass with a markedly elevated hCG"
+     },
+     {
+      "choice": 4,
+      "why": "Yolk sac elements form Schiller-Duval bodies and secrete AFP, not testosterone.",
+      "if_right": "a testicular mass with a high AFP and glomeruloid structures"
+     }
+    ],
+    "objective": "Discuss their clinical manifestations and complications.",
+    "slides": {
+     "stem": [
+      45
+     ],
+     "answer": [
+      45
+     ],
+     "distractors": [
+      46,
+      38,
+      42,
+      42
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -397,18 +864,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Penile cancer is usually squamous cell carcinoma arising from the surface epithelium, most often in uncircumcised men with long-standing phimosis (trapped keratin and debris under the foreskin) and with high-risk human papillomavirus types 16 and 18. Full-thickness squamous atypia with an intact basement membrane is carcinoma in situ.</p><p>The in situ lesions are named by site: erythroplasia of Queyrat on the glans (or foreskin) and Bowen disease on the shaft. Both are precursors of invasive squamous carcinoma, although fewer than 10% progress. Invasive tumors are exophytic or ulcerated and locally destructive; the verrucous subtype looks like a condyloma and has a better prognosis.</p>",
+    "html": "<p>Carcinoma of the penis is a <b>squamous cell carcinoma</b> arising from the surface epithelium. Its risk factors are being <b>uncircumcised with phimosis</b> and infection with <b>high-risk HPV types 16 and 18</b>. It has two in situ precursors named by site: <b>erythroplasia of Queyrat on the glans</b> (or foreskin) and <b>Bowen disease on the shaft</b>. Invasive tumors are exophytic or ulcerative and locally destructive, while the verrucous, condyloma-like subtype is low grade with a better prognosis.</p><p>This uncircumcised man with long-standing phimosis has a flat, velvety plaque on the glans, full-thickness squamous atypia with an intact basement membrane and HPV 16. A flat in situ lesion on the glans is erythroplasia of Queyrat, a precursor that can become invasive carcinoma.</p>",
     "table": "<table><tr><th>Lesion</th><th>Site</th><th>Nature</th></tr><tr><td>Erythroplasia of Queyrat</td><td>Glans or foreskin</td><td>Squamous carcinoma in situ</td></tr><tr><td>Bowen disease</td><td>Shaft</td><td>Squamous carcinoma in situ</td></tr><tr><td>Verrucous carcinoma</td><td>Usually glans</td><td>Low-grade invasive, condyloma-like, better prognosis</td></tr></table>",
     "why": [
-     "Bowen disease is the same kind of in situ lesion but on the shaft; this plaque is on the glans.",
+     "Bowen disease is the same kind of in situ lesion but on the shaft, and this plaque is on the glans.",
      "Verrucous carcinoma is an exophytic, condyloma-like invasive tumor, not a flat in situ plaque.",
      "",
-     "A condyloma is benign, while full-thickness squamous atypia is carcinoma in situ.",
-     "The lesion is squamous atypia of the glans surface, not urothelial carcinoma from the urethra."
+     "Full-thickness squamous atypia is carcinoma in situ, not a benign wart.",
+     "The atypical cells are squamous and lie on the glans surface, not urothelial cells from the urethra."
     ],
-    "takeaway": "Penile squamous cell carcinoma is linked to phimosis in uncircumcised men and HPV 16 and 18; its in situ precursors are erythroplasia of Queyrat (glans) and Bowen disease (shaft).",
+    "takeaway": "Penile squamous cell carcinoma is linked to phimosis in uncircumcised men and HPV 16 and 18; its in situ precursors are erythroplasia of Queyrat on the glans and Bowen disease on the shaft.",
     "topic": "Penile squamous cell carcinoma and precursors",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bowen disease is the same kind of in situ lesion but on the shaft, and this plaque is on the glans.",
+      "if_right": "the same flat, full-thickness squamous atypia located on the penile shaft"
+     },
+     {
+      "choice": 1,
+      "why": "Verrucous carcinoma is an exophytic, condyloma-like invasive tumor, not a flat in situ plaque.",
+      "if_right": "a warty exophytic mass that invades the basement membrane"
+     },
+     {
+      "choice": 3,
+      "why": "Full-thickness squamous atypia is carcinoma in situ, not a benign wart.",
+      "if_right": "a warty growth with viral change but no full-thickness atypia"
+     },
+     {
+      "choice": 4,
+      "why": "The atypical cells are squamous and lie on the glans surface, not urothelial cells from the urethra.",
+      "if_right": "atypical urothelial cells lining the distal urethra on biopsy"
+     }
+    ],
+    "objective": "Describe the epidemiology and risk factors of urogenital tumors.",
+    "slides": {
+     "stem": [
+      47
+     ],
+     "answer": [
+      47
+     ],
+     "distractors": [
+      47,
+      47,
+      47,
+      30
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -427,20 +933,68 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Each pattern is graded first. Fused, poorly formed and cribriform glands are Gleason pattern 4; well-formed individual glands are pattern 3; pattern 5 (no glands, solid sheets, cords, single cells, comedonecrosis) is absent. The Gleason score adds the primary (most common) pattern to the secondary (second most common) pattern, so this tumor is 4 + 3 = 7.</p><p>The Grade Group separates the two kinds of score 7: 3 + 4 = 7 is Grade Group 2, while 4 + 3 = 7 is Grade Group 3, because a tumor that is mostly pattern 4 is less differentiated. Score 6 (3 + 3) is Grade Group 1, score 8 (4 + 4) is Grade Group 4, and 9 to 10 is Grade Group 5.</p>",
-    "table": "<table><tr><th>Gleason score</th><th>Grade Group</th></tr><tr><td>3 + 3 = 6</td><td>1</td></tr><tr><td>3 + 4 = 7</td><td>2</td></tr><tr><td>4 + 3 = 7</td><td>3</td></tr><tr><td>4 + 4 = 8</td><td>4</td></tr><tr><td>9 to 10</td><td>5</td></tr></table>",
+    "html": "<p>Prostatic adenocarcinoma is graded by how well it forms glands. Each pattern gets a number: <b>pattern 3 is well-formed individual glands</b>, <b>pattern 4 is fused, poorly formed, cribriform or glomeruloid glands</b>, and pattern 5 has no glands at all (solid sheets, cords, single cells, comedonecrosis). The <b>Gleason score</b> adds the primary (most common) pattern to the secondary (second most common) one, so scores run from 6 to 10. The Grade Group, reported in parallel, runs from 1 to 5 and splits the two kinds of score 7: <b>3 + 4 is Grade Group 2, while 4 + 3 is Grade Group 3</b>.</p><p>Here most of the tumor is cribriform and fused glands (pattern 4) with a smaller component of separate glands (pattern 3), giving <b>4 + 3 = 7</b>. Because the dominant pattern is the less differentiated one, the tumor is placed in Grade Group 3, a step worse than a 3 + 4 tumor with the same score.</p>",
+    "table": "<table><tr><th>Gleason score</th><th>Grade Group</th></tr><tr><td>3 + 3 = 6</td><td>1</td></tr><tr><td>3 + 4 = 7</td><td>2</td></tr><tr><td>4 + 3 = 7</td><td>3</td></tr><tr><td>4 + 4 = 8</td><td>4</td></tr><tr><td>9 to 10 (for example 5 + 5)</td><td>5</td></tr></table>",
     "why": [
-     "A score of 6 needs pattern 3 for both components; this tumor is mostly pattern 4.",
-     "Grade Group 2 is 3 + 4 = 7, where well-formed glands are the primary pattern; here they are the minor component.",
+     "A score of 6 requires pattern 3 in both components, and this tumor is mostly pattern 4.",
+     "Grade Group 2 is 3 + 4, with well-formed glands as the primary pattern, but here they are the minor component.",
      "",
-     "Grade Group 4 is 4 + 4 = 8; the secondary component here is pattern 3.",
-     "Cribriform glands are pattern 4, not pattern 5; Grade Group 5 needs a score of 9 or 10."
+     "Grade Group 4 is 4 + 4, and the secondary component here is pattern 3.",
+     "Cribriform glands are pattern 4, and Grade Group 5 needs pattern 5 elements such as solid sheets or comedonecrosis."
     ],
-    "takeaway": "The Gleason score is primary plus secondary pattern, and the Grade Group splits score 7 into Group 2 (3 + 4) and Group 3 (4 + 3) because the primary pattern matters most.",
+    "takeaway": "The Gleason score is primary plus secondary pattern; Grade Group splits score 7 into Group 2 (3 + 4) and Group 3 (4 + 3) because the dominant pattern matters most.",
     "topic": "Gleason score and Grade Group",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A score of 6 requires pattern 3 in both components, and this tumor is mostly pattern 4.",
+      "if_right": "only well-formed, separate individual glands throughout the tumor"
+     },
+     {
+      "choice": 1,
+      "why": "Grade Group 2 is 3 + 4, with well-formed glands as the primary pattern, but here they are the minor component.",
+      "if_right": "mostly well-formed individual glands with a smaller cribriform or fused-gland component"
+     },
+     {
+      "choice": 3,
+      "why": "Grade Group 4 is 4 + 4, and the secondary component here is pattern 3.",
+      "if_right": "fused and cribriform glands making up both the primary and secondary patterns"
+     },
+     {
+      "choice": 4,
+      "why": "Cribriform glands are pattern 4, and Grade Group 5 needs pattern 5 elements such as solid sheets or comedonecrosis.",
+      "if_right": "solid sheets, single cells or comedonecrosis forming most of the tumor"
+     }
+    ],
+    "objective": "Assess their prognosis and natural history.",
+    "slides": {
+     "stem": [
+      9,
+      15
+     ],
+     "answer": [
+      12,
+      13,
+      14
+     ],
+     "distractors": [
+      13,
+      13,
+      13,
+      9
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec23/q12_fig.jpg",
+     "slide": 11,
+     "caption": "Benign prostate beside Gleason patterns 3, 4 and 5: separate glands, then fused and cribriform glands, then no glands."
+    }
+   ]
   },
   {
    "id": "renal-w05-lec23-q13",
@@ -457,18 +1011,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A young woman with a cerebellar hemangioblastoma, bilateral multifocal renal tumors and an affected parent has von Hippel-Lindau syndrome, an autosomal dominant condition caused by the VHL gene on chromosome 3p. Hereditary renal cell carcinoma comes earlier and is often bilateral and multifocal, unlike the sporadic tumor of the sixth decade. The biopsy (clear cytoplasm full of lipid and glycogen, fine vasculature) is clear cell renal cell carcinoma.</p><p>VHL is a tumor suppressor. When it is lost, hypoxia-inducible factor alpha is no longer degraded and accumulates, switching on signaling that drives growth and new vessels. VHL loss is also the common change in sporadic clear cell carcinoma.</p>",
-    "table": null,
+    "html": "<p>About 95% of renal cell carcinoma is sporadic, but hereditary cases cluster in <b>von Hippel-Lindau syndrome</b>, an autosomal dominant condition caused by the <b>VHL gene on chromosome 3p</b>. It brings cerebellar hemangioblastomas, retinal angiomas, pheochromocytomas and clear cell renal cell carcinoma, and the hereditary kidney tumors come <b>earlier and are often bilateral and multifocal</b>. VHL is a tumor suppressor: when it is lost, <b>hypoxia-inducible factor alpha accumulates</b> and switches on signaling that drives transformation, and VHL loss is also the usual change in sporadic tumors. Microscopically clear cell carcinoma shows <b>clear cytoplasm rich in lipid and glycogen</b> with a fine network of vessels.</p><p>This 31-year-old has a cerebellar hemangioblastoma, five renal masses in both kidneys and a father with early kidney cancer, which together identify von Hippel-Lindau syndrome. The clear cell biopsy confirms the tumor type that follows VHL loss.</p>",
+    "table": "<table><tr><th>Tumor</th><th>Molecular change</th></tr><tr><td>Clear cell renal cell carcinoma</td><td>VHL loss (3p), hypoxia-inducible factor accumulates</td></tr><tr><td>Papillary renal cell carcinoma</td><td>Trisomy 7 and 17, loss of Y</td></tr><tr><td>Wilms tumor</td><td>WT1, WT2, WTX, beta-catenin; WNT pathway activation</td></tr><tr><td>Angiomyolipoma</td><td>TSC1 (chromosome 9) or TSC2 (chromosome 16)</td></tr><tr><td>Testicular germ cell tumor</td><td>Isochromosome 12p</td></tr></table>",
     "why": [
      "",
-     "WT1 loss with WNT activation drives Wilms tumor, a childhood embryonal tumor.",
-     "TSC1 or TSC2 mutation (tuberous sclerosis) produces angiomyolipoma, which has no clear epithelial cells.",
-     "Trisomy 7 and 17 is the change of papillary renal cell carcinoma, not clear cell carcinoma with brain hemangioblastoma.",
+     "WT1 loss with WNT activation drives Wilms tumor, an embryonal tumor of young children.",
+     "TSC1 or TSC2 mutation produces angiomyolipoma, which has fat, smooth muscle and vessels but no clear epithelial cells.",
+     "Trisomy 7 and 17 marks papillary renal cell carcinoma, not clear cell tumors with a hemangioblastoma.",
      "Isochromosome 12p is the consistent change in testicular germ cell tumors."
     ],
-    "takeaway": "Von Hippel-Lindau syndrome (VHL tumor suppressor, chromosome 3p) causes early, bilateral, multifocal clear cell renal cell carcinoma through accumulation of hypoxia-inducible factor.",
+    "takeaway": "Von Hippel-Lindau syndrome (VHL tumor suppressor, chromosome 3p) causes early, bilateral, multifocal clear cell renal cell carcinoma because hypoxia-inducible factor accumulates.",
     "topic": "Von Hippel-Lindau syndrome and clear cell RCC",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "WT1 loss with WNT activation drives Wilms tumor, an embryonal tumor of young children.",
+      "if_right": "a toddler with aniridia, genitourinary anomalies and a flank mass of blastema and immature tubules"
+     },
+     {
+      "choice": 2,
+      "why": "TSC1 or TSC2 mutation produces angiomyolipoma, which has fat, smooth muscle and vessels but no clear epithelial cells.",
+      "if_right": "seizures, facial angiofibromas and fat-containing renal masses without epithelium"
+     },
+     {
+      "choice": 3,
+      "why": "Trisomy 7 and 17 marks papillary renal cell carcinoma, not clear cell tumors with a hemangioblastoma.",
+      "if_right": "renal tumors with a papillary growth pattern on biopsy"
+     },
+     {
+      "choice": 4,
+      "why": "Isochromosome 12p is the consistent change in testicular germ cell tumors.",
+      "if_right": "a young man with a solid testicular mass and elevated LDH"
+     }
+    ],
+    "objective": "Explain their molecular pathogenesis.",
+    "slides": {
+     "stem": [
+      17,
+      19
+     ],
+     "answer": [
+      17
+     ],
+     "distractors": [
+      21,
+      25,
+      19,
+      37
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -487,20 +1081,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Aniridia, a genitourinary anomaly (undescended testis) and developmental delay make up WAGR syndrome, caused by deletion involving WT1 on chromosome 11. Together with a solid renal mass in a toddler, the diagnosis is Wilms tumor (nephroblastoma), the most common intra-abdominal solid tumor of childhood, usually seen at ages 1 to 3.</p><p>Wilms tumor is an embryonic tumor that recapitulates the developing kidney: cellular nests of undifferentiated blastema, primitive spindled stromal cells and immature tubules, sometimes immature glomeruli. Grossly it is pale tan and replaces much of the kidney. Older age (over 2 years), capsular invasion and anaplasia worsen prognosis, but long-term survival is about 90%.</p>",
-    "table": "<table><tr><th>Syndrome</th><th>Features</th><th>Gene</th></tr><tr><td>WAGR</td><td>Wilms tumor, aniridia, genitourinary anomalies, intellectual disability</td><td>WT1</td></tr><tr><td>Denys-Drash</td><td>Ambiguous genitalia, nephrotic syndrome, renal failure by age 3</td><td>WT1</td></tr><tr><td>Beckwith-Wiedemann</td><td>Organomegaly, hemihypertrophy</td><td>WT2</td></tr></table>",
+    "html": "<p>Wilms tumor (nephroblastoma) is an <b>embryonic kidney tumor of children</b>, most often at ages 1 to 3, and is the most common intra-abdominal solid tumor of childhood. About 95% are sporadic; inherited cases come with <b>WAGR syndrome</b> (WT1: Wilms tumor, aniridia, genitourinary anomalies, intellectual disability), Denys-Drash syndrome and Beckwith-Wiedemann syndrome. Grossly it is a large, pale tan tumor, and microscopically it recreates the developing kidney: <b>blastema, primitive spindled stroma and immature tubules</b>. Older age (over 2 years), capsular invasion and anaplastic histology worsen the prognosis, but long-term survival is about 90%.</p><p>This 2-year-old has <b>absent irises, an undescended testis and developmental delay</b>, which is WAGR, together with a solid mass replacing the kidney. The resected tumor will show the triphasic embryonic picture.</p>",
+    "table": "<table><tr><th>Syndrome</th><th>Features</th></tr><tr><td>WAGR (WT1)</td><td>Wilms tumor, aniridia, genitourinary anomalies, intellectual disability</td></tr><tr><td>Denys-Drash</td><td>Ambiguous genitalia, renal dysgenesis with nephrotic syndrome, hypertension, renal failure by age 3</td></tr><tr><td>Beckwith-Wiedemann (WT2)</td><td>Organomegaly, somatic overgrowth, hemihypertrophy</td></tr></table>",
     "why": [
      "Clear cells with fine vasculature are clear cell renal cell carcinoma, a tumor of adults in the sixth decade.",
-     "Fat, smooth muscle and thick vessels describe angiomyolipoma, linked to tuberous sclerosis, not WAGR.",
+     "Fat, smooth muscle and thick vessels describe angiomyolipoma, linked to tuberous sclerosis rather than WAGR.",
      "",
      "Eosinophilic granular cells full of mitochondria describe oncocytoma, a benign adult tumor.",
-     "Grapelike rhabdomyoblast growths are embryonal rhabdomyosarcoma, which arises in the bladder, not the kidney."
+     "Grapelike rhabdomyoblast growths are embryonal rhabdomyosarcoma, which arises in the bladder."
     ],
-    "takeaway": "Wilms tumor, often with WAGR syndrome (WT1, chromosome 11), presents as a flank mass at ages 1 to 3 and shows blastema, primitive stroma and immature tubules.",
+    "takeaway": "Wilms tumor, often with WAGR syndrome (WT1), presents as a flank mass at ages 1 to 3 and shows blastema, primitive stroma and immature tubules.",
     "topic": "Wilms tumor",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Clear cells with fine vasculature are clear cell renal cell carcinoma, a tumor of adults in the sixth decade.",
+      "if_right": "a 60-year-old smoker with hematuria and a yellow, hemorrhagic renal mass"
+     },
+     {
+      "choice": 1,
+      "why": "Fat, smooth muscle and thick vessels describe angiomyolipoma, linked to tuberous sclerosis rather than WAGR.",
+      "if_right": "seizures and facial angiofibromas with fat-containing renal masses"
+     },
+     {
+      "choice": 3,
+      "why": "Eosinophilic granular cells full of mitochondria describe oncocytoma, a benign adult tumor.",
+      "if_right": "an older adult with a brown renal mass and a central scar"
+     },
+     {
+      "choice": 4,
+      "why": "Grapelike rhabdomyoblast growths are embryonal rhabdomyosarcoma, which arises in the bladder.",
+      "if_right": "a toddler with a polypoid grapelike mass filling the bladder"
+     }
+    ],
+    "objective": "Recognize their key gross and microscopic features.",
+    "slides": {
+     "stem": [
+      21,
+      24
+     ],
+     "answer": [
+      22,
+      23
+     ],
+     "distractors": [
+      19,
+      25,
+      27,
+      35
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec23/q14_fig.jpg",
+     "slide": 23,
+     "caption": "Wilms tumor: nests of blastema, primitive spindled stroma and immature tubules."
+    }
+   ]
   },
   {
    "id": "renal-w05-lec23-q15",
@@ -517,18 +1158,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Childhood-onset seizures, facial angiofibromas and hypopigmented leaf-shaped macules are features of tuberous sclerosis complex. A fat-containing renal mass made of blood vessels (angio), smooth muscle (myo) and mature fat (lipoma) is angiomyolipoma, a benign mixed mesenchymal tumor.</p><p>Angiomyolipoma is associated with tuberous sclerosis, caused by mutation of TSC1 (chromosome 9) or TSC2 (chromosome 16). About 80% of people with tuberous sclerosis develop angiomyolipomas, though fewer than half of all angiomyolipomas occur in that setting. The absence of epithelium separates it from renal cell carcinoma.</p>",
+    "html": "<p>Angiomyolipoma is a <b>benign mixed mesenchymal tumor</b> named for its parts: thick-walled blood vessels (angio), smooth muscle (myo) and mature fat (lipoma), with <b>no epithelial elements</b>. It is associated with <b>tuberous sclerosis complex</b>, caused by mutation of <b>TSC1 on chromosome 9 or TSC2 on chromosome 16</b>. About 80% of people with tuberous sclerosis develop angiomyolipomas, although fewer than half of all angiomyolipomas occur in that setting. The fat makes the tumor yellow-tan grossly, and multiple tumors are common.</p><p>This woman has childhood seizures, papules across the face and leaf-shaped hypopigmented macules, a picture of tuberous sclerosis, plus <b>bilateral fat-containing renal masses</b> whose biopsy shows fat, muscle and vessels. One TSC mutation explains both the skin and the kidney.</p>",
     "table": null,
     "why": [
-     "VHL loss causes clear cell renal cell carcinoma and cerebellar hemangioblastomas, an epithelial tumor without fat.",
+     "VHL loss causes clear cell renal cell carcinoma, an epithelial tumor without mature fat.",
      "",
      "WT1 deletion underlies Wilms tumor in WAGR syndrome, a childhood embryonal tumor.",
-     "P16 deletion is common in non-invasive urothelial carcinoma, not mesenchymal kidney tumors.",
+     "p16 deletion is common in non-invasive urothelial carcinoma, not in mesenchymal kidney tumors.",
      "Isochromosome 12p is the change seen in testicular germ cell tumors."
     ],
-    "takeaway": "Angiomyolipoma is a benign tumor of vessels, smooth muscle and fat associated with tuberous sclerosis (TSC1 on chromosome 9, TSC2 on chromosome 16).",
+    "takeaway": "Angiomyolipoma (vessels, smooth muscle and fat, no epithelium) is associated with tuberous sclerosis from TSC1 (chromosome 9) or TSC2 (chromosome 16) mutation.",
     "topic": "Angiomyolipoma and tuberous sclerosis",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "VHL loss causes clear cell renal cell carcinoma, an epithelial tumor without mature fat.",
+      "if_right": "a cerebellar hemangioblastoma with bilateral clear cell renal tumors"
+     },
+     {
+      "choice": 2,
+      "why": "WT1 deletion underlies Wilms tumor in WAGR syndrome, a childhood embryonal tumor.",
+      "if_right": "a toddler with aniridia and a flank mass of blastema and immature tubules"
+     },
+     {
+      "choice": 3,
+      "why": "p16 deletion is common in non-invasive urothelial carcinoma, not in mesenchymal kidney tumors.",
+      "if_right": "a flat or papillary non-invasive urothelial tumor of the bladder"
+     },
+     {
+      "choice": 4,
+      "why": "Isochromosome 12p is the change seen in testicular germ cell tumors.",
+      "if_right": "a young man with a solid testicular mass and elevated LDH"
+     }
+    ],
+    "objective": "Explain their molecular pathogenesis.",
+    "slides": {
+     "stem": [
+      25,
+      26
+     ],
+     "answer": [
+      25
+     ],
+     "distractors": [
+      17,
+      21,
+      29,
+      37
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -547,18 +1228,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The mass is invasive urothelial carcinoma, since it grows into the detrusor muscle; the flat lesion with full-thickness atypia and an intact basement membrane is carcinoma in situ. The two pathways differ molecularly: deletions of the p16 tumor suppressor are common in non-invasive (in situ) tumors, while p53 alterations are more frequent in invasive tumors.</p><p>Depth of invasion is the key prognostic factor. Superficial tumors have a 10-year survival above 95%, while tumors that invade the muscular wall carry a mortality of about 25% to 30%. Superficial tumors are treated with transurethral resection; deeper tumors need cystectomy, chemotherapy or intravesical immunotherapy.</p>",
+    "html": "<p>Urothelial carcinoma runs from non-invasive to invasive forms, and each end has its own molecular signature. Non-invasive tumors are either <b>papillary carcinoma or flat carcinoma in situ</b>, and they commonly carry <b>deletion of the p16 tumor suppressor</b>. Invasive carcinoma, especially <b>muscle-invasive bladder cancer</b> that reaches the detrusor, is characterized by <b>p53 alteration</b>. Depth of invasion is the key prognostic factor: superficial tumors have a 10-year survival over 95%, while tumors invading the muscle wall carry a mortality around 25 to 30%.</p><p>Her resected mass shows <b>nests of tumor between detrusor bundles</b>, so it is invasive and fits p53. The second biopsy (flat, full-thickness atypia with an intact basement membrane) is carcinoma in situ, the lesion where p16 deletion is typical.</p>",
     "table": "<table><tr><th></th><th>Non-invasive (papillary or flat in situ)</th><th>Invasive (into detrusor)</th></tr><tr><td>Typical change</td><td>p16 deletion</td><td>p53 alteration</td></tr><tr><td>Outcome</td><td>10-year survival over 95%</td><td>Mortality about 25% to 30%</td></tr><tr><td>Treatment</td><td>Transurethral resection</td><td>Cystectomy, chemotherapy or immunotherapy</td></tr></table>",
     "why": [
      "",
-     "P16 deletion is the change typical of non-invasive, in situ urothelial lesions like her second biopsy.",
+     "p16 deletion is typical of non-invasive urothelial lesions, such as her second biopsy, not the muscle-invasive mass.",
      "VHL loss drives clear cell renal cell carcinoma, not bladder cancer.",
      "TSC1 mutation causes tuberous sclerosis and angiomyolipoma.",
      "Isochromosome 12p is the consistent change in testicular germ cell tumors."
     ],
-    "takeaway": "In urothelial carcinoma, p16 deletion marks non-invasive tumors and p53 alteration invasive ones, and depth of invasion (detrusor muscle) drives prognosis.",
+    "takeaway": "In urothelial carcinoma, p16 deletion marks non-invasive (papillary or in situ) tumors and p53 alteration marks invasive ones, and depth of invasion into the detrusor drives prognosis.",
     "topic": "Urothelial carcinoma: invasion and molecular change",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "p16 deletion is typical of non-invasive urothelial lesions, such as her second biopsy, not the muscle-invasive mass.",
+      "if_right": "the question asked about the flat in situ lesion with an intact basement membrane"
+     },
+     {
+      "choice": 2,
+      "why": "VHL loss drives clear cell renal cell carcinoma, not bladder cancer.",
+      "if_right": "a renal mass of clear cells in a patient with a cerebellar hemangioblastoma"
+     },
+     {
+      "choice": 3,
+      "why": "TSC1 mutation causes tuberous sclerosis and angiomyolipoma.",
+      "if_right": "fat-containing renal masses with seizures and facial angiofibromas"
+     },
+     {
+      "choice": 4,
+      "why": "Isochromosome 12p is the consistent change in testicular germ cell tumors.",
+      "if_right": "a young man with a solid testicular mass"
+     }
+    ],
+    "objective": "Explain their molecular pathogenesis.",
+    "slides": {
+     "stem": [
+      29,
+      30,
+      33
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      29,
+      17,
+      25,
+      37
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -568,27 +1290,67 @@
    "source_ref": "Written from the 2026-27 Lecture 23 slides",
    "stem": "A 36-year-old man notices a heavy, painless enlargement of his left testis. As an infant his left testis had not descended, and he had an orchiopexy at age 2. Ultrasound shows a solid intratesticular mass. Orchiectomy shows a tan, solid, nodular tumor whose cut surface bulges.\n\n[[labs 0]]\n\nWhich microscopic appearance is most likely?",
    "choices": [
-    "Large uniform cells with pale, glycogen-rich cytoplasm in nests separated by fibrous septae containing lymphocytes",
-    "Primitive undifferentiated cells arranged in cords around vascular channels, forming pseudoglands",
-    "Tubular structures lined by uniform cells with no spermatogenesis and no hormone production",
-    "Atypical germ cells confined within seminiferous tubules, with no invasive tumor present",
-    "Uniform eosinophilic cells with rectangular crystals that produce androgens and estrogen"
+    "Primitive undifferentiated cells in cords around vascular channels, forming pseudoglands",
+    "Tubules lined by uniform cells without spermatogenesis, producing no hormones",
+    "Large glycogen-rich cells in nests between fibrous septae containing lymphocytes",
+    "Atypical germ cells confined within seminiferous tubules, with no invasive tumor",
+    "Uniform eosinophilic cells with rectangular crystals that secrete androgens"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Cryptorchidism raises the risk of germ cell tumors about 20 to 40 times, even after orchiopexy. A tan, solid, bulging tumor in a man in his thirties with normal AFP and hCG but raised LDH and placental-like alkaline phosphatase (elevated in all germ cell tumors) fits seminoma, the most common germ cell tumor. Seminomas tend to occur at an older age than non-seminomatous tumors.</p><p>Seminoma recreates primitive spermatogonia: large, uniform cells with pale to eosinophilic, glycogen-rich cytoplasm in nests separated by fibrous septae infiltrated by lymphocytes. Its precursor, germ cell neoplasia in situ, is atypical germ cells confined to tubules, but that alone would not form a bulging mass.</p>",
-    "table": null,
+    "html": "<p><b>Cryptorchidism raises the risk of germ cell tumors 20 to 40 times</b>, and these tumors arise from germ cell neoplasia in situ, atypical germ cells confined to the tubules. <b>Seminoma</b>, the tumor of primitive spermatogonia, is grossly <b>tan, solid and nodular with a bulging cut surface</b>. Microscopically it is made of <b>large, uniform atypical cells with pale to eosinophilic, glycogen-rich cytoplasm</b> in nests separated by <b>fibrous septae infiltrated by lymphocytes</b>. LDH and placental-like alkaline phosphatase rise as in all germ cell tumors, but AFP does not, and hCG only rarely.</p><p>This man had an undescended testis and now has a tan, bulging, nodular tumor with <b>normal AFP and hCG</b> but raised LDH and placental-like alkaline phosphatase. That combination fits a pure seminoma.</p>",
+    "table": "<table><tr><th>Tumor</th><th>Microscopy</th><th>Marker clue</th></tr><tr><td>Seminoma</td><td>Large glycogen-rich cells, lymphocyte-filled septae</td><td>AFP normal; LDH, placental-like alkaline phosphatase up</td></tr><tr><td>Embryonal carcinoma</td><td>Primitive cells in cords around vessels (pseudoglandular)</td><td>AFP may rise</td></tr><tr><td>Yolk sac tumor</td><td>Epithelial cords, Schiller-Duval bodies</td><td>AFP high</td></tr><tr><td>Choriocarcinoma</td><td>Cytotrophoblasts and syncytiotrophoblasts</td><td>hCG high</td></tr></table>",
     "why": [
+     "Primitive cells in pseudoglandular cords are embryonal carcinoma, a non-seminomatous tumor that may raise AFP.",
+     "Hormonally inactive tubules without spermatogenesis are a Sertoli cell tumor, which does not raise germ cell markers.",
      "",
-     "Primitive cells in pseudoglandular cords describe embryonal carcinoma, a non-seminomatous tumor.",
-     "Hormonally inactive tubules without spermatogenesis describe a Sertoli cell tumor, a usually benign stromal tumor.",
-     "Atypical germ cells confined to tubules is the in situ precursor, which does not form a bulging nodular mass.",
-     "Rectangular crystals in hormone-producing cells describe a Leydig cell tumor, not a germ cell tumor."
+     "Germ cells confined to tubules are the in situ precursor, which does not form a bulging nodular mass.",
+     "Rectangular crystals in androgen-secreting cells are a Leydig cell tumor, a stromal rather than germ cell tumor."
     ],
-    "takeaway": "Cryptorchidism greatly raises the risk of germ cell tumors; seminoma has normal AFP, shows a tan bulging cut surface, and is made of glycogen-rich cells with lymphocyte-infiltrated septae.",
+    "takeaway": "Cryptorchidism greatly raises germ cell tumor risk; seminoma has normal AFP, a tan bulging nodular cut surface, and glycogen-rich cells in nests with lymphocyte-filled septae.",
     "topic": "Seminoma and cryptorchidism",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Primitive cells in pseudoglandular cords are embryonal carcinoma, a non-seminomatous tumor that may raise AFP.",
+      "if_right": "a mass with a raised AFP and primitive cells around vascular channels"
+     },
+     {
+      "choice": 1,
+      "why": "Hormonally inactive tubules without spermatogenesis are a Sertoli cell tumor, which does not raise germ cell markers.",
+      "if_right": "a usually benign testicular mass with normal LDH and no endocrine signs"
+     },
+     {
+      "choice": 3,
+      "why": "Germ cells confined to tubules are the in situ precursor, which does not form a bulging nodular mass.",
+      "if_right": "a biopsy near a tumor showing tubules with atypical germ cells and no spermatogenesis"
+     },
+     {
+      "choice": 4,
+      "why": "Rectangular crystals in androgen-secreting cells are a Leydig cell tumor, a stromal rather than germ cell tumor.",
+      "if_right": "a boy with precocious puberty or an adult with feminization"
+     }
+    ],
+    "objective": "Recognize their key gross and microscopic features.",
+    "slides": {
+     "stem": [
+      37,
+      40
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      42,
+      46,
+      39,
+      45
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -636,18 +1398,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The morphology described is classic seminoma, and LDH rises in all germ cell tumors, so the LDH fits. AFP does not. Pure seminoma does not make AFP (it rarely raises hCG). AFP comes from a yolk sac component, and sometimes from embryonal carcinoma.</p><p>Mixed germ cell tumors are common, so an elevated AFP with a seminoma report means a non-seminomatous component is present somewhere, either in tissue that was not sampled or already in a metastasis. An AFP that stays high after the testis is removed points to disease remaining outside the testis. AFP is exactly the marker used to monitor yolk sac and embryonal tumors for recurrence, and the patient is managed as having a non-seminomatous tumor.</p>",
+    "html": "<p>Germ cell tumor markers are read as a map of what the tumor contains. <b>LDH and placental-like alkaline phosphatase rise in every germ cell tumor</b>, so they confirm germ cell origin without naming a type. <b>AFP comes only from yolk sac elements</b> (and some embryonal carcinoma), and <b>hCG comes from choriocarcinoma</b>, rarely from seminoma. Mixed patterns, including seminoma elements, are common, and these markers are also used to monitor for recurrence after treatment.</p><p>Here the sections show classic seminoma, yet the <b>AFP was 260 and is still 190 four weeks after surgery</b>. Pure seminoma cannot make AFP, so a <b>yolk sac or embryonal component</b> must exist somewhere, either in tissue that was not sampled or already in metastases.</p>",
     "table": "<table><tr><th>Marker</th><th>Source</th></tr><tr><td>LDH, placental-like alkaline phosphatase</td><td>All germ cell tumors</td></tr><tr><td>AFP</td><td>Yolk sac (and some embryonal) components only</td></tr><tr><td>hCG</td><td>Choriocarcinoma (rarely seminoma)</td></tr></table>",
     "why": [
      "Seminoma does not produce AFP at any size; at most it occasionally raises hCG.",
-     "Choriocarcinoma produces hCG, which is normal here, not AFP.",
-     "LDH and placental-like alkaline phosphatase rise in all germ cell tumors; AFP rises only with yolk sac or embryonal elements.",
+     "Choriocarcinoma produces hCG, which is essentially normal here, not AFP.",
+     "LDH and placental-like alkaline phosphatase rise in all germ cell tumors, but AFP rises only with yolk sac or embryonal elements.",
      "",
      "Leydig cell tumors make androgens or estrogen, not AFP."
     ],
-    "takeaway": "Pure seminoma does not make AFP, so an elevated or persistent AFP with a seminoma report means a yolk sac or embryonal component is present in unsampled tissue or metastases.",
+    "takeaway": "Pure seminoma does not make AFP, so an elevated or persistent AFP with a seminoma report means a yolk sac or embryonal component in unsampled tissue or metastases.",
     "topic": "Germ cell tumor markers: AFP with a seminoma report",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Seminoma does not produce AFP at any size; at most it occasionally raises hCG.",
+      "if_right": "a seminoma with a mildly raised hCG and a normal AFP"
+     },
+     {
+      "choice": 1,
+      "why": "Choriocarcinoma produces hCG, which is essentially normal here, not AFP.",
+      "if_right": "a markedly elevated hCG that stays high after orchiectomy"
+     },
+     {
+      "choice": 2,
+      "why": "LDH and placental-like alkaline phosphatase rise in all germ cell tumors, but AFP rises only with yolk sac or embryonal elements.",
+      "if_right": "the persistent marker were LDH rather than AFP"
+     },
+     {
+      "choice": 4,
+      "why": "Leydig cell tumors make androgens or estrogen, not AFP.",
+      "if_right": "a testicular mass with virilization or gynecomastia and Reinke crystals"
+     }
+    ],
+    "objective": "Discuss their clinical manifestations and complications.",
+    "slides": {
+     "stem": [
+      40,
+      41
+     ],
+     "answer": [
+      37,
+      44
+     ],
+     "distractors": [
+      37,
+      44,
+      37,
+      45
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -666,18 +1469,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A large yellow, hemorrhagic renal mass is clear cell renal cell carcinoma, a tumor known for paraneoplastic syndromes. Her calcium is high while intact PTH is suppressed, so the parathyroid glands are responding normally and something else is acting like PTH. The low phosphate is a PTH-type effect (phosphate wasting by the kidney), which points to a circulating PTH-like hormone made by the tumor rather than bone destruction.</p><p>Bone metastasis is the tempting answer, because renal cell carcinoma does spread to bone and she has back pain, but the bone scan is clean and her pain has another explanation. Primary hyperparathyroidism would give a high PTH, and osteoblastic metastases (the prostate cancer pattern) form bone rather than release calcium.</p>",
-    "table": null,
+    "html": "<p>Renal cell carcinoma can secrete hormones that produce <b>paraneoplastic syndromes</b>: erythropoietin (polycythemia), renin (hypertension) and a <b>PTH-like hormone</b> that produces a hyperparathyroid picture. The PTH-like hormone acts on the same targets as parathyroid hormone, so calcium rises and phosphate falls. Because it is not the native molecule, the assay for <b>intact PTH reads low</b>, suppressed by the high calcium. Bone metastasis is the other way calcium can rise, and renal cell carcinoma does spread to bone, but that requires bone lesions.</p><p>This woman has a large, yellow, hemorrhagic renal tumor, a calcium of 13.4 with a low phosphate and a <b>suppressed intact PTH of 6</b>, and a <b>bone scan without lesions</b>. A tumor-made PTH-like hormone explains every value.</p>",
+    "table": "<table><tr><th>Cause of high calcium</th><th>Intact PTH</th><th>Phosphate</th><th>Bone scan</th></tr><tr><td>Tumor PTH-like hormone</td><td>Low</td><td>Low</td><td>Normal</td></tr><tr><td>Parathyroid adenoma</td><td>High</td><td>Low</td><td>Normal</td></tr><tr><td>Lytic bone metastases</td><td>Low</td><td>Normal or high</td><td>Lesions</td></tr></table>",
     "why": [
-     "Bone destruction can raise calcium, but the bone scan shows no lesions and phosphate would not be low.",
+     "Destructive bone metastases would show on the bone scan, which is clean.",
      "A parathyroid adenoma would make intact PTH high, not suppressed.",
      "",
-     "Osteoblastic metastases build bone (the prostate pattern) and do not cause this hypercalcemia.",
-     "Renin explains hypertension in renal cell carcinoma; it does not raise calcium."
+     "Osteoblastic metastases build bone, the prostate pattern, and do not cause this hypercalcemia.",
+     "Renin explains hypertension in renal cell carcinoma, not a high calcium."
     ],
-    "takeaway": "Renal cell carcinoma can cause hypercalcemia through a tumor-made PTH-like hormone, recognized by high calcium, low phosphate and suppressed intact PTH.",
+    "takeaway": "Renal cell carcinoma can cause hypercalcemia through a tumor-made PTH-like hormone, recognized by high calcium, low phosphate and suppressed intact PTH without bone lesions.",
     "topic": "Renal cell carcinoma: hypercalcemia mechanism",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Destructive bone metastases would show on the bone scan, which is clean.",
+      "if_right": "multiple lytic lesions on imaging with a suppressed PTH"
+     },
+     {
+      "choice": 1,
+      "why": "A parathyroid adenoma would make intact PTH high, not suppressed.",
+      "if_right": "a high calcium with an inappropriately high intact PTH and no renal mass"
+     },
+     {
+      "choice": 3,
+      "why": "Osteoblastic metastases build bone, the prostate pattern, and do not cause this hypercalcemia.",
+      "if_right": "sclerotic vertebral lesions in an older man with a high PSA"
+     },
+     {
+      "choice": 4,
+      "why": "Renin explains hypertension in renal cell carcinoma, not a high calcium.",
+      "if_right": "a renal mass with high blood pressure and normal calcium"
+     }
+    ],
+    "objective": "Discuss their clinical manifestations and complications.",
+    "slides": {
+     "stem": [
+      18,
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      20,
+      6,
+      20
+     ]
+    },
+    "deck": "23 Urogenital Tumors",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

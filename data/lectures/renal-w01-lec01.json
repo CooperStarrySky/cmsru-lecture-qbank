@@ -20,18 +20,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>This patient has the symptoms the lecture lists for hypovolemia (dizziness on standing, dry mouth, thirst, low urine output, a history of diarrhea and vomiting) and the matching signs (tachycardia, dry mucous membranes and axillae, and orthostatic hypotension, here a systolic drop of more than 20 mm Hg within 3 minutes of standing). The GI losses carried out sodium along with water.</p><p>Hypovolemia is defined as a loss of total body sodium. Because sodium is largely restricted to the extracellular fluid, losing it shrinks the vascular and interstitial compartments, which is what produces the hemodynamic findings. The normal serum sodium is the clue that this is not simply dehydration: dehydration (a free water deficit) raises sodium concentration, and the lecture stresses that dehydration does not equal hypovolemia.</p>",
+    "html": "<p>Volume status is a question about <b>total body sodium</b>, because sodium is restricted mainly to the extracellular fluid, split between the vascular and interstitial compartments. <b>Hypovolemia is a loss of total body sodium</b> that shrinks the extracellular fluid, hypervolemia is a gain that expands it, and dehydration is a separate problem that does not equal hypovolemia. Patients with hypovolemia report dizziness, especially on standing, fatigue, thirst, dry mouth, low urine output and a history of fluid loss such as diarrhea or vomiting. On exam they show tachycardia, hypotension, dry mucous membranes and axillae, and <b>orthostatic vital signs</b>, a systolic drop of 20 mm Hg or a diastolic drop of 10 mm Hg within 3 minutes of standing. This man has GI losses, a <b>24 mm Hg systolic fall with a pulse rise on standing</b>, dry axillae and scant urine, and his <b>normal serum sodium</b> shows the losses carried sodium and water out together. Reading volume status this way is central to vignettes across surgery, anesthesia, internal medicine and pediatrics.</p>",
     "table": null,
     "why": [
-     "A pure free water deficit (dehydration) would raise serum sodium, and his sodium is normal; his findings come from lost extracellular volume.",
+     "A pure free water deficit would push serum sodium up, yet his sodium is normal and his findings are those of extracellular volume loss.",
      "",
-     "Fluid moving into the interstitium would produce edema, which is not described here.",
-     "A gain of total body sodium is hypervolemia, which presents with edema and hypertension, not orthostatic hypotension.",
-     "Potassium shifts do not explain dizziness, orthostasis and dry mucous membranes; the problem is extracellular sodium and volume."
+     "A shift into the interstitium produces edema, and he has dry axillae and mucous membranes with no swelling.",
+     "A gain of total body sodium is hypervolemia, which brings edema, hypertension and a raised jugular venous pressure, not orthostatic hypotension.",
+     "Potassium shifts do not explain orthostatic hypotension, dry axillae and oliguria after diarrhea and vomiting, which all reflect lost extracellular volume."
     ],
-    "takeaway": "Hypovolemia is a loss of total body sodium that shrinks the extracellular fluid, producing orthostatic hypotension, tachycardia and dry mucous membranes; it is distinct from dehydration, which is a free water deficit.",
+    "takeaway": "Hypovolemia is a loss of total body sodium that shrinks the extracellular fluid, recognized by orthostatic hypotension (systolic drop of 20 or diastolic drop of 10 mm Hg within 3 minutes), tachycardia and dry mucous membranes; it is not the same as dehydration.",
     "topic": "Hypovolemia vs dehydration",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A pure free water deficit would push serum sodium up, yet his sodium is normal and his findings are those of extracellular volume loss.",
+      "if_right": "a patient with a high serum sodium from inadequate water intake and no orthostatic change"
+     },
+     {
+      "choice": 2,
+      "why": "A shift into the interstitium produces edema, and he has dry axillae and mucous membranes with no swelling.",
+      "if_right": "a patient with low vascular volume but visible leg or sacral edema"
+     },
+     {
+      "choice": 3,
+      "why": "A gain of total body sodium is hypervolemia, which brings edema, hypertension and a raised jugular venous pressure, not orthostatic hypotension.",
+      "if_right": "a patient with orthopnea, leg edema, crackles and an elevated jugular venous pressure"
+     },
+     {
+      "choice": 4,
+      "why": "Potassium shifts do not explain orthostatic hypotension, dry axillae and oliguria after diarrhea and vomiting, which all reflect lost extracellular volume.",
+      "if_right": "a patient whose main abnormality was serum potassium, with normal orthostatic vital signs"
+     }
+    ],
+    "objective": "Examining Patient Volume Status",
+    "slides": {
+     "stem": [
+      5,
+      6
+     ],
+     "answer": [
+      4,
+      6,
+      9
+     ],
+     "distractors": [
+      18,
+      4,
+      8,
+      4
+     ]
+    },
+    "deck": "01 Nephrology Basics",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -39,29 +81,70 @@
    "id": "renal-w01-lec01-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 01 slides",
-   "stem": "A 66-year-old woman comes to the clinic because she has become short of breath when walking to her mailbox over the past 3 weeks. She now sleeps on three pillows because lying flat makes her breathless, and her shoes no longer fit. Blood pressure is 162/94 mm Hg, pulse is 84/min and oxygen saturation is 91% on room air. There is pitting edema to the mid-shin bilaterally and her abdomen is mildly distended.\n\nWhich of the following additional findings is most likely on physical examination?",
+   "stem": "A 66-year-old woman comes to the clinic with 3 weeks of breathlessness when walking to her mailbox. She now sleeps propped on three pillows, and some nights she wakes breathless an hour or two after lying down. Her shoes no longer fit and her abdomen feels full. Blood pressure is 162/94 mm Hg (normal under 120/80), pulse is 84/min and oxygen saturation is 91% on room air (normal 95 to 100%).\n\nWhich of the following best describes her total body sodium and the findings most likely on examination?",
    "choices": [
-    "Dry axillae and dry mucous membranes",
-    "A drop in systolic pressure of 25 mm Hg on standing",
-    "Neck veins that are flat when she is supine",
-    "Elevated jugular venous pressure and an S3",
-    "Resting tachycardia that resolves when she lies down"
+    "Loss of total body sodium; resting tachycardia and a postural fall in systolic pressure",
+    "Gain of total body sodium; dry axillae and flat neck veins with clear lungs",
+    "Free water deficit with normal total body sodium; dry mucous membranes and thirst",
+    "Gain of total body sodium; crackles, an S3 and elevated jugular venous pressure",
+    "Loss of total body sodium; leg edema from fluid shifting into the interstitium"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Dyspnea on exertion, orthopnea, leg swelling and a swollen abdomen are the symptoms of hypervolemia, and hypertension with hypoxia are among its signs. Hypervolemia is a gain of total body sodium, which expands the extracellular fluid in both the vascular and interstitial compartments.</p><p>That expanded volume shows up on examination as elevated jugular venous pressure, crackles in the lungs, an S3 on cardiac auscultation, ascites with a fluid wave and edema in the legs, ankles, thighs or sacrum. The other choices are signs of the opposite state, a loss of total body sodium.</p>",
-    "table": null,
+    "html": "<p>Hypervolemia is a <b>gain of total body sodium</b>, and because sodium stays in the extracellular fluid, the extra volume fills both the vascular and the interstitial compartments. The symptoms follow where that fluid goes: <b>shortness of breath with walking</b>, <b>orthopnea</b> (breathless lying flat), breathlessness that starts minutes to hours after lying down, swelling that starts in the legs, and a swollen abdomen. The signs are hypertension, hypoxia, ascites with a fluid wave, rales or crackles, an <b>S3</b>, edema of the legs, ankles, thighs or sacrum, and an <b>elevated jugular venous pressure</b>. Her exertional dyspnea, three-pillow orthopnea, waking breathless after lying down, tight shoes, full abdomen, blood pressure of 162/94 and saturation of 91% all point to expanded extracellular volume, so crackles, an S3 and a raised JVP are the expected exam. The quick contrast is that hypovolemic patients complain of dizziness and show hypotension, while hypervolemic patients complain of swelling and show <b>hypertension with edema</b>.</p>",
+    "table": "<table><tr><th></th><th>Hypovolemia</th><th>Hypervolemia</th></tr><tr><td>Total body sodium</td><td>Lost</td><td>Gained</td></tr><tr><td>Main complaint</td><td>Dizziness, worse on standing; thirst, dry mouth, low urine output</td><td>Swelling; dyspnea on walking, orthopnea</td></tr><tr><td>Blood pressure</td><td>Hypotension, orthostatic drop (20 systolic or 10 diastolic within 3 minutes)</td><td>Hypertension</td></tr><tr><td>Other signs</td><td>Tachycardia, dry mucous membranes and axillae</td><td>Crackles, S3, elevated JVP, ascites, edema, hypoxia</td></tr><tr><td>Typical history</td><td>Diarrhea, vomiting</td><td>Leg and abdominal swelling</td></tr></table>",
     "why": [
-     "Dry axillae and mucous membranes are signs of hypovolemia, not volume overload.",
-     "Orthostatic hypotension reflects a depleted vascular volume, the opposite of her picture.",
-     "Flat neck veins when supine suggest low venous pressure, as in hypovolemia.",
+     "Tachycardia and a postural fall in pressure are signs of sodium loss, and she is hypertensive with swelling rather than dizzy.",
+     "The sodium status is right, but dry axillae, flat neck veins and clear lungs are the exam of volume depletion, not expansion.",
+     "A free water problem is not a volume disorder, and orthopnea, edema and hypertension mean her total body sodium has risen.",
      "",
-     "Postural tachycardia is part of the hypovolemic picture, not of sodium and volume excess."
+     "Sodium loss shrinks the extracellular fluid and causes hypotension, so it cannot explain edema with hypertension and hypoxia."
     ],
-    "takeaway": "Hypervolemia (a gain of total body sodium) presents with dyspnea, orthopnea and edema, and on exam with hypertension, elevated jugular venous pressure, crackles, an S3, ascites and edema.",
+    "takeaway": "Hypervolemia is a gain of total body sodium: patients complain of dyspnea, orthopnea and swelling, and on exam have hypertension, crackles, an S3, ascites, edema and an elevated jugular venous pressure.",
     "topic": "Hypervolemia on exam",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tachycardia and a postural fall in pressure are signs of sodium loss, and she is hypertensive with swelling rather than dizzy.",
+      "if_right": "a patient with diarrhea and vomiting who becomes dizzy on standing with a 20 mm Hg systolic drop"
+     },
+     {
+      "choice": 1,
+      "why": "The sodium status is right, but dry axillae, flat neck veins and clear lungs are the exam of volume depletion, not expansion.",
+      "if_right": "a dizzy, hypotensive patient after GI losses, paired with a loss of total body sodium"
+     },
+     {
+      "choice": 2,
+      "why": "A free water problem is not a volume disorder, and orthopnea, edema and hypertension mean her total body sodium has risen.",
+      "if_right": "a thirsty patient with a high serum sodium, normal blood pressure and no edema"
+     },
+     {
+      "choice": 4,
+      "why": "Sodium loss shrinks the extracellular fluid and causes hypotension, so it cannot explain edema with hypertension and hypoxia.",
+      "if_right": "a patient with hypotension, tachycardia and dry mucous membranes after fluid losses"
+     }
+    ],
+    "objective": "Examining Patient Volume Status",
+    "slides": {
+     "stem": [
+      7,
+      8
+     ],
+     "answer": [
+      8,
+      9
+     ],
+     "distractors": [
+      6,
+      6,
+      18,
+      9
+     ]
+    },
+    "deck": "01 Nephrology Basics",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -80,18 +163,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Serum creatinine reflects both kidney clearance and how much creatinine muscle produces. Weight lifting and high muscle mass are on the lecture's list of causes of increased production. A man with a large muscle mass generates more creatinine, so his serum level runs high even when filtration is normal, and the creatinine-based eGFR underestimates his true GFR.</p><p>Cystatin C is made by all nucleated cells at a fairly steady rate, is freely filtered and is neither reabsorbed nor secreted, so it depends much less on muscle mass. Its normal value, together with a normal urinalysis and blood pressure, points to normal kidney function with a creatinine level inflated by production rather than by reduced clearance.</p>",
+    "html": "<p>Serum creatinine reflects both <b>kidney clearance and creatinine production by muscle</b>, and the equations that convert it to eGFR assume production is constant and typical. <b>Weight lifting and high muscle mass increase production</b>, so serum creatinine runs high even when filtration is normal and the creatinine-based eGFR <b>underestimates true GFR</b>. <b>Cystatin C</b> is produced by all nucleated cells, is freely filtered with no reabsorption or secretion and depends much less on muscle mass, so it gives a cleaner read of filtration. It is not perfect either: thyroid disease, steroids, obesity, smoking, heart disease and inflammation alter it. This powerlifter has a creatinine of 1.5 and a creatinine eGFR of 66, but a normal cystatin C with an eGFR of 118, a normal blood pressure and a normal urinalysis. The discrepancy comes from his muscle making extra creatinine, and the <b>cystatin C value is the one to believe</b>.</p>",
     "table": null,
     "why": [
-     "Cystatin C is freely filtered and not reabsorbed or secreted, which is why it works as a filtration marker.",
-     "Nothing else suggests kidney disease, and cystatin C is a valid filtration marker; the creatinine is the misleading value.",
-     "The pattern of one abnormal and one normal marker points to production, not reduced clearance of both.",
-     "Cystatin C production comes from all nucleated cells and is much less tied to muscle mass than creatinine.",
+     "Cystatin C is freely filtered with no reabsorption or secretion, so tubular handling cannot lower its serum level.",
+     "Nothing suggests nephron loss, and cystatin C tracks filtration well; it is his creatinine that is misleading.",
+     "His cystatin C based eGFR of 118 shows filtration is normal, so creatinine clearance is not reduced.",
+     "Cystatin C depends much less on muscle mass, and his level is normal, so his muscle is not raising it.",
      ""
     ],
-    "takeaway": "High muscle mass raises creatinine production, so serum creatinine overstates kidney dysfunction; cystatin C, which depends less on muscle mass, can clarify the true filtration rate.",
+    "takeaway": "High muscle mass raises creatinine production, so creatinine-based eGFR underestimates true GFR; cystatin C, made by all nucleated cells and less dependent on muscle, clarifies filtration.",
     "topic": "Creatinine vs cystatin C discrepancy",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cystatin C is freely filtered with no reabsorption or secretion, so tubular handling cannot lower its serum level.",
+      "if_right": "a patient whose cystatin C was altered by a non-renal factor such as thyroid disease or steroids"
+     },
+     {
+      "choice": 1,
+      "why": "Nothing suggests nephron loss, and cystatin C tracks filtration well; it is his creatinine that is misleading.",
+      "if_right": "a patient whose creatinine and cystatin C were both elevated, giving matching low eGFRs"
+     },
+     {
+      "choice": 2,
+      "why": "His cystatin C based eGFR of 118 shows filtration is normal, so creatinine clearance is not reduced.",
+      "if_right": "a patient with rising creatinine and cystatin C together after an acute illness"
+     },
+     {
+      "choice": 3,
+      "why": "Cystatin C depends much less on muscle mass, and his level is normal, so his muscle is not raising it.",
+      "if_right": "a patient with thyroid disease, steroid use, obesity, smoking or inflammation raising cystatin C"
+     }
+    ],
+    "objective": "Measuring Kidney Function",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      11,
+      12,
+      14
+     ],
+     "distractors": [
+      14,
+      14,
+      11,
+      14
+     ]
+    },
+    "deck": "01 Nephrology Basics",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -119,31 +243,91 @@
    "id": "renal-w01-lec01-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 01 slides",
-   "stem": "A 58-year-old woman with type 2 diabetes mellitus and hypertension comes for her annual visit. She has had trouble completing timed urine collections in the past because she works long shifts away from home. Her physician wants a quantitative measure of the albumin in her urine and orders a test on her first morning void. The result is a urine albumin-to-creatinine ratio of 400 mg albumin per gram of creatinine.\n\nWhich of the following best approximates her daily urine albumin excretion?",
+   "stem": "A 79-year-old woman with metastatic breast cancer and type 2 diabetes mellitus has lost 9 kg over the past year and now uses a wheelchair because of weakness. She cannot manage a 24-hour urine collection at home, so a spot sample is taken from her first morning void.\n\n[[labs 0]]\n\nCompared with a correctly collected 24-hour urine, how does this ratio most likely relate to her true daily albumin excretion?",
    "choices": [
-    "About 40 mg per day",
-    "About 4 grams per day",
-    "About 400 mg per day",
-    "About 4 mg per day",
-    "About 40 grams per day"
+    "It overstates it, because she makes much less than 1 g of creatinine a day",
+    "It understates it, because she makes much less than 1 g of creatinine a day",
+    "It matches it, because the ratio corrects for how concentrated the urine is",
+    "It understates it, because a first morning void is the most dilute sample",
+    "It overstates it, because albumin is concentrated overnight more than creatinine"
    ],
-   "answer": 2,
+   "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The 24-hour urine collection is the gold standard for measuring urine protein, but it is cumbersome: the patient must follow the instructions exactly and keep the sample refrigerated, which this patient cannot easily do. A spot urine albumin-to-creatinine (or protein-to-creatinine) ratio, ideally on a first morning void, is the practical alternative.</p><p>The ratio works because creatinine is in the denominator and the body produces roughly 1 gram of creatinine per day. With the denominator effectively equal to one day of creatinine, the number of milligrams of albumin per gram of creatinine roughly equals the milligrams of albumin excreted in 24 hours. A ratio of 400 mg/g therefore corresponds to about 400 mg per day.</p>",
+    "html": "<p>The 24-hour urine collection is the <b>gold standard</b> for urine protein, but it is cumbersome: patients must follow instructions exactly and keep the sample refrigerated. The practical substitute is a <b>spot urine albumin (or protein) to creatinine ratio</b>, ideally from a first morning void, reported as mg albumin per g creatinine. It works only because of an assumption: <b>about 1 g of creatinine is produced and excreted each day</b>, so the gram of creatinine in the denominator stands in for one day, and 400 mg/g reads as roughly 400 mg per day. Creatinine production, however, falls with malignancy, frailty, chronic illness and amputations. This woman has metastatic cancer, a 9-kg weight loss, wheelchair-level weakness and a serum creatinine of 0.5, so her daily creatinine output is well under 1 g, the denominator is too small and the ratio <b>overstates her true daily albumin excretion</b>. At the extremes of muscle mass the ratio drifts in a predictable direction, and a 24-hour collection settles the number when it would change management.</p>",
     "table": null,
     "why": [
-     "This is off by a factor of ten; the ratio maps directly onto daily excretion because about 1 g of creatinine is made per day.",
-     "This assumes 10 g of creatinine per day, far above the roughly 1 g the lecture assumes.",
      "",
-     "This would require 100 g of creatinine per day; the ratio is not divided by 100.",
-     "This would mean 100 g of creatinine per day in the other direction; the ratio and the daily value are roughly equal."
+     "Less creatinine in the denominator makes the ratio larger, not smaller, so low production inflates the estimate.",
+     "The ratio corrects for urine concentration but still assumes 1 g of creatinine per day, an assumption her low muscle mass breaks.",
+     "The first morning void is the preferred sample, and dilution affects albumin and creatinine equally, so it cancels in the ratio.",
+     "Albumin and creatinine sit in the same sample and are concentrated together overnight, so concentration cancels in the ratio."
     ],
-    "takeaway": "A spot urine albumin (or protein) to creatinine ratio approximates 24-hour excretion because about 1 g of creatinine is produced per day, making it a practical substitute for the cumbersome 24-hour collection.",
+    "takeaway": "A spot urine albumin (or protein) to creatinine ratio approximates daily excretion only because about 1 g of creatinine is excreted per day; low muscle mass makes it overstate, and high muscle mass understate, true excretion.",
     "topic": "Spot urine albumin-to-creatinine ratio",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Less creatinine in the denominator makes the ratio larger, not smaller, so low production inflates the estimate.",
+      "if_right": "a muscular weight lifter excreting well over 1 g of creatinine a day"
+     },
+     {
+      "choice": 2,
+      "why": "The ratio corrects for urine concentration but still assumes 1 g of creatinine per day, an assumption her low muscle mass breaks.",
+      "if_right": "a patient with average, stable muscle mass excreting about 1 g of creatinine a day"
+     },
+     {
+      "choice": 3,
+      "why": "The first morning void is the preferred sample, and dilution affects albumin and creatinine equally, so it cancels in the ratio.",
+      "if_right": "a spot ratio in a young man with high muscle mass from weight training"
+     },
+     {
+      "choice": 4,
+      "why": "Albumin and creatinine sit in the same sample and are concentrated together overnight, so concentration cancels in the ratio.",
+      "if_right": "a patient whose high ratio comes from low creatinine output due to frailty or cancer, not concentration"
+     }
+    ],
+    "objective": "Measuring Protein in the Urine",
+    "slides": {
+     "stem": [
+      16,
+      12
+     ],
+     "answer": [
+      16,
+      12
+     ],
+     "distractors": [
+      12,
+      16,
+      16,
+      16
+     ]
+    },
+    "deck": "01 Nephrology Basics",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Urine albumin-to-creatinine ratio",
+      "400 mg/g",
+      "under 30 mg/g"
+     ],
+     [
+      "Serum creatinine",
+      "0.5 mg/dL",
+      "0.6 to 1.1 mg/dL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w01-lec01-q05",
@@ -160,18 +344,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Serum creatinine depends on two things: how well the kidneys clear it and how much muscle makes it. Equations that turn creatinine into an eGFR assume production is constant and typical for age and sex. Amputations and frailty, both on the lecture's list of causes of decreased production, mean she makes far less creatinine, so her serum level is low even if filtration is reduced. The creatinine-based eGFR therefore overestimates her true GFR.</p><p>Cystatin C is produced by all nucleated cells, is freely filtered and is neither reabsorbed nor secreted, so it depends much less on muscle mass. A cystatin C based equation (part of CKD-EPI 2021) gives a better estimate in patients whose muscle mass is unusual. Inulin clearance is the gold standard but is not feasible clinically.</p>",
-    "table": null,
+    "html": "<p>Serum creatinine depends on two things: how well the kidneys clear it and <b>how much muscle produces</b>, and every creatinine-based equation assumes production is constant. Production falls with <b>amputations</b>, cirrhosis, frailty, malignancy and chronic illness, and rises with weight lifting and high muscle mass. When production is low, serum creatinine stays low even as filtration falls, so a creatinine-based eGFR <b>overestimates the true GFR</b>. <b>Cystatin C</b> is made by all nucleated cells, is always produced, is freely filtered without reabsorption or secretion and depends much less on muscle mass, and the 2021 CKD-EPI equations use it alone or combined with creatinine. This woman has bilateral below-knee amputations, frailty and weight loss, so her creatinine of 0.7 and eGFR of 92 are falsely reassuring, and a patient like her can have a cystatin C based eGFR near 45. Measured GFR with inulin is the gold standard but is not feasible clinically, which makes cystatin C the practical next step.</p>",
+    "table": "<table><tr><th>Creatinine production</th><th>Causes</th><th>Serum creatinine</th><th>Creatinine-based eGFR vs true GFR</th></tr><tr><td>Decreased</td><td>Amputations, cirrhosis, frailty, malignancy, chronic illness</td><td>Falsely low</td><td>Overestimates</td></tr><tr><td>Increased</td><td>Weight lifting, high muscle mass</td><td>Falsely high</td><td>Underestimates</td></tr><tr><td>Constant and typical</td><td>Stable muscle mass</td><td>Tracks kidney function</td><td>Reasonable estimate</td></tr></table>",
     "why": [
      "",
-     "A normal-looking eGFR is misleading here because low muscle mass lowers creatinine production and inflates the estimate.",
-     "Changing dietary protein does not correct the underlying problem of low creatinine production from reduced muscle.",
-     "Cockcroft-Gault still uses serum creatinine, so it carries the same muscle mass error.",
-     "Urinalysis is a qualitative measure of urine protein and does not estimate GFR."
+     "A normal-range eGFR is exactly what low creatinine production produces, so it cannot be trusted in a frail amputee.",
+     "A protein meal does nothing to fix the low muscle mass that makes her creatinine misleading.",
+     "Cockcroft-Gault still runs on serum creatinine, so it carries the same error from her low muscle mass.",
+     "Urine protein measures kidney damage, not filtration, so it cannot correct a misleading eGFR."
     ],
-    "takeaway": "Creatinine-based eGFR assumes normal, constant creatinine production; with low muscle mass (amputation, frailty, cirrhosis) it overestimates GFR, and cystatin C, which is less dependent on muscle, gives a better estimate.",
+    "takeaway": "Creatinine-based eGFR assumes normal, constant creatinine production, so low muscle mass (amputation, frailty, cirrhosis, malignancy) makes it overestimate GFR; cystatin C, which depends less on muscle, gives a better estimate.",
     "topic": "Creatinine production and eGFR",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A normal-range eGFR is exactly what low creatinine production produces, so it cannot be trusted in a frail amputee.",
+      "if_right": "a patient with average, stable muscle mass and a creatinine-based eGFR above 90"
+     },
+     {
+      "choice": 2,
+      "why": "A protein meal does nothing to fix the low muscle mass that makes her creatinine misleading.",
+      "if_right": "a patient with stable, typical muscle mass whose single creatinine needed confirming under steady conditions"
+     },
+     {
+      "choice": 3,
+      "why": "Cockcroft-Gault still runs on serum creatinine, so it carries the same error from her low muscle mass.",
+      "if_right": "a patient with typical muscle mass needing a creatinine clearance estimate from age, weight and creatinine"
+     },
+     {
+      "choice": 4,
+      "why": "Urine protein measures kidney damage, not filtration, so it cannot correct a misleading eGFR.",
+      "if_right": "a diabetic patient needing albuminuria quantified to stage kidney damage"
+     }
+    ],
+    "objective": "Measuring Kidney Function",
+    "slides": {
+     "stem": [
+      12,
+      15
+     ],
+     "answer": [
+      14,
+      15
+     ],
+     "distractors": [
+      11,
+      11,
+      13,
+      16
+     ]
+    },
+    "deck": "01 Nephrology Basics",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -190,18 +415,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The lecture describes urinalysis as a qualitative test that measures only albumin. His albumin-to-creatinine ratio is normal, so the dipstick has nothing to detect, yet the protein-to-creatinine ratio shows a large amount of protein in the urine. The protein must therefore be something other than albumin.</p><p>Anemia, hypercalcemia, back pain and kidney injury in an older adult raise concern for a plasma cell disorder, in which small filtered immunoglobulin light chains spill into the urine. The broader point for any patient: a negative dipstick does not exclude proteinuria, and a quantitative measure (spot ratio or the gold standard 24-hour collection) is needed when the clinical picture suggests it.</p>",
-    "table": null,
+    "html": "<p>Urine protein can be measured three ways, and they do not all measure the same thing. The <b>urinalysis dipstick is qualitative and detects only albumin</b>. The spot urine <b>protein-to-creatinine ratio</b> captures total protein while the albumin-to-creatinine ratio captures albumin alone, both approximating daily excretion because about 1 g of creatinine is excreted per day, and the 24-hour collection remains the gold standard. When the protein ratio is high but the albumin ratio is normal, the urine is carrying a <b>protein other than albumin</b>, and the dipstick reads negative. This man has a protein-to-creatinine ratio of 2.4 g/g with an albumin-to-creatinine ratio of 25 mg/g, so roughly 2.4 g a day of non-albumin protein is reaching his urine. His anemia, hypercalcemia, back pain and rising creatinine suggest an abnormal protein made outside the kidney, and a <b>negative dipstick cannot exclude heavy proteinuria</b> when that protein is not albumin.</p>",
+    "table": "<table><tr><th>Test</th><th>What it measures</th><th>Type</th><th>Notes</th></tr><tr><td>24-hour urine collection</td><td>Total protein</td><td>Quantitative</td><td>Gold standard; cumbersome, must be refrigerated</td></tr><tr><td>Spot protein-to-creatinine ratio</td><td>Total protein, including non-albumin</td><td>Quantitative estimate</td><td>Assumes about 1 g creatinine per day; first morning void</td></tr><tr><td>Spot albumin-to-creatinine ratio</td><td>Albumin only</td><td>Quantitative estimate</td><td>Same 1 g/day assumption</td></tr><tr><td>Urinalysis dipstick</td><td>Albumin only</td><td>Qualitative</td><td>Misses non-albumin protein</td></tr></table>",
     "why": [
-     "A first morning void is the preferred, most concentrated sample, and the same sample shows heavy protein on the quantitative test.",
+     "Dilution would lower albumin and creatinine together, and a first morning void is the preferred sample, so it cannot explain a normal albumin ratio beside a high protein ratio.",
      "",
-     "Both ratios use the same creatinine denominator, yet only one is abnormal, so the denominator cannot explain the difference.",
-     "The dipstick is a qualitative albumin test, not a total protein test with a high threshold.",
-     "The protein is present in the urine, as the protein-to-creatinine ratio shows; it was simply not albumin."
+     "Low creatinine output would raise both ratios equally, yet his albumin ratio is normal while his protein ratio is high.",
+     "The dipstick does not measure total protein at any threshold; it detects albumin only.",
+     "The protein is reaching the urine, since the protein-to-creatinine ratio on the same sample is 2.4 g/g."
     ],
-    "takeaway": "The urinalysis dipstick is a qualitative test that detects albumin only; non-albumin proteinuria requires a quantitative measure such as a spot urine protein-to-creatinine ratio or a 24-hour collection.",
+    "takeaway": "The urinalysis dipstick is qualitative and detects albumin only, so heavy non-albumin proteinuria (high protein-to-creatinine ratio, normal albumin-to-creatinine ratio) gives a negative dipstick.",
     "topic": "Urinalysis detects albumin only",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Dilution would lower albumin and creatinine together, and a first morning void is the preferred sample, so it cannot explain a normal albumin ratio beside a high protein ratio.",
+      "if_right": "a dilute random sample in which the dipstick missed modest albuminuria later shown on a ratio"
+     },
+     {
+      "choice": 2,
+      "why": "Low creatinine output would raise both ratios equally, yet his albumin ratio is normal while his protein ratio is high.",
+      "if_right": "a frail patient with low muscle mass in whom both the albumin and protein ratios ran high"
+     },
+     {
+      "choice": 3,
+      "why": "The dipstick does not measure total protein at any threshold; it detects albumin only.",
+      "if_right": "a patient with heavy albuminuria above 3 g a day, which the dipstick would detect"
+     },
+     {
+      "choice": 4,
+      "why": "The protein is reaching the urine, since the protein-to-creatinine ratio on the same sample is 2.4 g/g.",
+      "if_right": "a sample in which the protein and albumin ratios were both normal"
+     }
+    ],
+    "objective": "Measuring Protein in the Urine",
+    "slides": {
+     "stem": [
+      16,
+      17
+     ],
+     "answer": [
+      17,
+      16
+     ],
+     "distractors": [
+      16,
+      12,
+      17,
+      16
+     ]
+    },
+    "deck": "01 Nephrology Basics",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

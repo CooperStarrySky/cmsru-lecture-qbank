@@ -160,18 +160,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Glomeruli deep in the cortex near the medulla belong to juxtamedullary nephrons. Their defining features are long loops of Henle that dip deep into the medulla and long efferent arterioles that divide into specialized peritubular capillaries, the vasa recta. The long loops help build the medullary osmotic gradient, and the vasa recta help preserve it.</p><p>Without that gradient, water cannot be drawn out of the collecting ducts even when the animal is water deprived, so urine stays large in volume and dilute. Cortical nephrons, with superficial glomeruli, short loops barely entering the medulla and tubules wrapped in ordinary peritubular capillaries, survive but contribute little to concentrating ability.</p>",
-    "table": null,
+    "html": "<p>Nephrons come in two types defined by where their glomeruli sit. <b>Cortical nephrons</b> have glomeruli in the outer cortex, short loops of Henle that barely enter the medulla and tubules wrapped in extensive peritubular capillaries. <b>Juxtamedullary nephrons</b> have glomeruli deep in the cortex near the medulla, <b>long loops of Henle</b> that dip deep into the medulla and long efferent arterioles that divide into the <b>vasa recta</b>. The long loops help establish the <b>medullary osmotic gradient</b> and the vasa recta help preserve it by countercurrent exchange, and that gradient is what lets water leave the collecting ducts when the body must conserve it. The toxin destroyed the deep-cortex glomeruli, so total GFR barely changed, but after water deprivation the animals could not concentrate their urine and made a large volume of dilute urine. Losing the long-looped nephrons therefore costs concentrating ability far more than it costs filtration.</p>",
+    "table": "<table><tr><th></th><th>Cortical nephron</th><th>Juxtamedullary nephron</th></tr><tr><td>Glomerulus</td><td>Outer cortex</td><td>Deep cortex, next to the medulla</td></tr><tr><td>Loop of Henle</td><td>Short, barely into the medulla</td><td>Long, deep into the medulla</td></tr><tr><td>Capillaries after the efferent arteriole</td><td>Extensive peritubular capillaries</td><td>Vasa recta</td></tr><tr><td>Main contribution</td><td>Filtration and reabsorption</td><td>Builds (loops) and preserves (vasa recta) the medullary gradient</td></tr></table>",
     "why": [
-     "Short loops barely entering the medulla describe the spared cortical nephrons, not the destroyed ones.",
-     "Every nephron has a macula densa, so its loss would not distinguish these nephrons, and it regulates filtration rather than concentration.",
+     "Short loops that barely reach the medulla belong to the cortical nephrons, which were spared.",
+     "Every nephron has a macula densa, and losing it would disturb tubuloglomerular feedback, not abolish the medullary gradient.",
      "",
-     "Extensive peritubular capillaries around cortical tubules are a feature of the spared cortical nephrons.",
-     "Glomerular pressure is not what distinguishes these nephron types in the lecture, and it would not explain dilute urine."
+     "Extensive peritubular capillaries surround cortical nephron tubules; juxtamedullary efferents form vasa recta instead.",
+     "Nephron types are not distinguished by glomerular pressure, and a pressure loss would mainly lower GFR, which barely changed."
     ],
-    "takeaway": "Juxtamedullary nephrons have deep glomeruli, long loops of Henle and vasa recta that establish and preserve the medullary osmotic gradient; cortical nephrons have short loops and ordinary peritubular capillaries.",
+    "takeaway": "Juxtamedullary nephrons (deep glomeruli, long loops, vasa recta) build and preserve the medullary osmotic gradient needed to concentrate urine; cortical nephrons have short loops and ordinary peritubular capillaries.",
     "topic": "Cortical vs juxtamedullary nephrons",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Short loops that barely reach the medulla belong to the cortical nephrons, which were spared.",
+      "if_right": "a toxin that selectively destroyed nephrons with glomeruli in the outer cortex"
+     },
+     {
+      "choice": 1,
+      "why": "Every nephron has a macula densa, and losing it would disturb tubuloglomerular feedback, not abolish the medullary gradient.",
+      "if_right": "an experiment in which sodium chloride delivery no longer changed single-nephron GFR"
+     },
+     {
+      "choice": 3,
+      "why": "Extensive peritubular capillaries surround cortical nephron tubules; juxtamedullary efferents form vasa recta instead.",
+      "if_right": "loss of the capillary network around outer cortical tubules that takes up reabsorbed fluid"
+     },
+     {
+      "choice": 4,
+      "why": "Nephron types are not distinguished by glomerular pressure, and a pressure loss would mainly lower GFR, which barely changed.",
+      "if_right": "an experiment where destroying the nephrons sharply lowered total GFR"
+     }
+    ],
+    "objective": "Describe the different contributions of cortical and medullary nephrons",
+    "slides": {
+     "stem": [
+      6
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      24,
+      6,
+      4
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -190,18 +229,60 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>All three layers of the filtration barrier carry a negative charge: the fenestrated endothelium, the basement membrane (whose sulfated glycosaminoglycans on the proteoglycan agrin give it a strong net negative charge) and the podocytes. For any given radius, positively charged molecules are filtered more easily than negatively charged ones because the barrier repels anions. At baseline the anionic dextran passes least.</p><p>Removing heparan sulfate strips much of the basement membrane's negative charge while the structure looks normal. The anionic dextran is no longer repelled, so its filtration rises the most. This is the same principle the lecture uses for minimal change disease, where negative charge is lost before any histologic change and albumin, a negatively charged protein, appears in the urine.</p>",
+    "html": "<p>Filterability across the glomerular barrier depends on <b>size and charge</b>. Filterability falls as size rises, so electrolytes filter freely and albumin approaches zero, and at any given radius <b>positively charged molecules filter more easily than negatively charged ones</b>. The reason is that all three layers carry negative charge: the fenestrated endothelium, the podocytes and the basement membrane, whose <b>sulfated glycosaminoglycans on heparan sulfate proteoglycan (agrin)</b> give it a strong net negative charge. At baseline, then, the cationic dextran passes most easily, the neutral one next and the anionic one least. Stripping the heparan sulfate side chains removes much of that negative charge without changing pore size, so the <b>anionic dextran gains the most</b> while the others change little. The same thing happens in minimal change disease, where negative charges are lost before any change is visible on histology and albumin leaks into the urine.</p>",
     "table": null,
     "why": [
-     "Cationic molecules are filtered most easily, not least, because the barrier is negatively charged.",
-     "Filterability depends on charge as well as size, so equal radius does not mean equal filtration.",
-     "The treatment removes charge, not structure, so a charge-dependent change, not a size-dependent one, is expected.",
-     "The negative barrier repels anions, so negatively charged dextran is filtered least at baseline, not most.",
+     "Cations are filtered most easily at baseline because the negative barrier does not repel them, and losing that charge helps anions most.",
+     "Equal radius does not mean equal filtration, because the barrier's negative charge also sorts molecules by charge.",
+     "Heparan sulfate removal changes charge, not pore size, and light microscopy was unchanged; the neutral dextran is least affected.",
+     "The negative barrier repels anions, so the anionic dextran is filtered least, not most, at baseline, and it rises after charge loss.",
      ""
     ],
-    "takeaway": "The glomerular filtration barrier is negatively charged in all three layers, so at a given size cations filter more easily than anions; loss of that charge (as in minimal change disease) lets negatively charged proteins such as albumin through without visible structural change.",
+    "takeaway": "All three layers of the filtration barrier are negatively charged, so at a given radius cations filter more easily than anions; losing that charge (as in minimal change disease) lets anionic proteins such as albumin through with normal histology.",
     "topic": "Charge selectivity of the filtration barrier",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cations are filtered most easily at baseline because the negative barrier does not repel them, and losing that charge helps anions most.",
+      "if_right": "a barrier carrying a net positive charge that repelled cations"
+     },
+     {
+      "choice": 1,
+      "why": "Equal radius does not mean equal filtration, because the barrier's negative charge also sorts molecules by charge.",
+      "if_right": "a barrier with no fixed charge, where size alone set filterability"
+     },
+     {
+      "choice": 2,
+      "why": "Heparan sulfate removal changes charge, not pore size, and light microscopy was unchanged; the neutral dextran is least affected.",
+      "if_right": "an injury that enlarged the pores, letting larger molecules through regardless of charge"
+     },
+     {
+      "choice": 3,
+      "why": "The negative barrier repels anions, so the anionic dextran is filtered least, not most, at baseline, and it rises after charge loss.",
+      "if_right": "a positively charged barrier that attracted anions and lost that pull after treatment"
+     }
+    ],
+    "objective": "Describe the elements of glomerular filtration barrier and how they determine what enters Bowman’s space",
+    "slides": {
+     "stem": [
+      11,
+      12
+     ],
+     "answer": [
+      10,
+      11,
+      12
+     ],
+     "distractors": [
+      12,
+      12,
+      11,
+      12
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -220,18 +301,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria, proteinuria and slowly declining kidney function in a young male with a family history of early kidney failure, plus a biopsy showing a thinned and split basement membrane, fit Alport syndrome. The lecture describes Alport syndrome as a nephritic syndrome caused by mutations of type IV collagen, which disrupt barrier function and lead to hematuria, proteinuria and chronic kidney disease.</p><p>The glomerular basement membrane is built from laminin, type IV collagen, nidogen and heparan sulfate proteoglycan (agrin). Type IV collagen gives it structural integrity, so a defect weakens the middle layer of the barrier. Nephrin, podocin and CD2AP are slit diaphragm proteins of the podocyte layer, and defects there classically cause protein leak rather than this basement membrane lesion.</p>",
-    "table": null,
+    "html": "<p>The glomerular filtration barrier has three layers, and each has its own clinically relevant proteins. The <b>basement membrane is built from laminin, type IV collagen, nidogen and heparan sulfate proteoglycan (agrin)</b>, while the podocyte <b>filtration slit</b> depends on nephrin, which binds adjacent foot processes, podocin, which stabilizes nephrin, and CD2AP, an adaptor for both. <b>Alport syndrome</b> is a nephritic syndrome caused by mutations of <b>type IV collagen</b> that disrupt barrier function and lead to hematuria, proteinuria and chronic kidney disease. This young man has hematuria and proteinuria found on screening, a maternal uncle on dialysis at 35, a creatinine at the top of normal and electron microscopy showing irregular thinning and splitting of one layer, the basement membrane. A slit diaphragm defect would instead damage the podocyte layer, so the layer that looks abnormal is what points to the protein.</p>",
+    "table": "<table><tr><th>Layer</th><th>Key components</th><th>Clinical link</th></tr><tr><td>Fenestrated endothelium</td><td>Fenestrae, negative charge</td><td>Retains blood cells</td></tr><tr><td>Basement membrane</td><td>Laminin, type IV collagen, nidogen, heparan sulfate proteoglycan (agrin); strong negative charge</td><td>Alport syndrome (type IV collagen); charge loss in minimal change disease</td></tr><tr><td>Podocytes (filtration slit)</td><td>Nephrin (forms the slit), podocin (stabilizes nephrin), CD2AP (adaptor); negative charge</td><td>Slit diaphragm protein defects</td></tr></table>",
     "why": [
      "",
-     "Nephrin forms the filtration slit between podocyte foot processes; its loss affects the podocyte layer, not the basement membrane.",
-     "Heparan sulfate contributes negative charge; losing it causes protein leak, not a split basement membrane with hematuria.",
-     "Podocin stabilizes nephrin in the slit diaphragm of the podocyte layer, not the basement membrane.",
-     "The lesion is in the glomerular basement membrane, and the lecture ties Alport syndrome to type IV collagen, not laminin."
+     "Nephrin forms the filtration slit between podocyte foot processes, so its loss damages the podocyte layer, not the basement membrane.",
+     "Heparan sulfate supplies negative charge, and losing charge leaks protein without thinning or splitting any layer.",
+     "Podocin stabilizes nephrin in the slit diaphragm, a podocyte structure, not part of the basement membrane.",
+     "Laminin belongs to the basement membrane, not the mesangial matrix, and the defect in this family is in type IV collagen."
     ],
-    "takeaway": "Alport syndrome is caused by mutations in type IV collagen of the glomerular basement membrane, causing hematuria, proteinuria and chronic kidney disease; nephrin, podocin and CD2AP are podocyte slit diaphragm proteins.",
+    "takeaway": "Alport syndrome is a type IV collagen defect of the glomerular basement membrane (hematuria, proteinuria, CKD), whereas nephrin, podocin and CD2AP are podocyte filtration-slit proteins.",
     "topic": "Alport syndrome and the basement membrane",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Nephrin forms the filtration slit between podocyte foot processes, so its loss damages the podocyte layer, not the basement membrane.",
+      "if_right": "a biopsy showing an abnormal filtration slit between podocyte foot processes with an intact basement membrane"
+     },
+     {
+      "choice": 2,
+      "why": "Heparan sulfate supplies negative charge, and losing charge leaks protein without thinning or splitting any layer.",
+      "if_right": "albuminuria with loss of negative charge and normal-looking histology"
+     },
+     {
+      "choice": 3,
+      "why": "Podocin stabilizes nephrin in the slit diaphragm, a podocyte structure, not part of the basement membrane.",
+      "if_right": "a podocyte slit diaphragm defect with an intact basement membrane on electron microscopy"
+     },
+     {
+      "choice": 4,
+      "why": "Laminin belongs to the basement membrane, not the mesangial matrix, and the defect in this family is in type IV collagen.",
+      "if_right": "a basement membrane disorder traced to its laminin rather than its collagen"
+     }
+    ],
+    "objective": "Describe the elements of glomerular filtration barrier and how they determine what enters Bowman’s space",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      11
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -250,18 +370,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>As blood moves from the afferent to the efferent end of the glomerular capillary, fluid is filtered out while protein stays behind, so the protein concentration and oncotic pressure rise along the capillary. How steeply they rise depends on the filtration fraction, the share of plasma that is filtered (glomerular filtration rate divided by renal plasma flow).</p><p>If plasma flow falls with no initial change in filtration, the filtration fraction rises, so each unit of plasma loses a larger share of its water and its oncotic pressure climbs faster. The higher oncotic pressure opposes filtration over more of the capillary and lowers GFR. This is how renal blood flow can influence GFR independent of glomerular hydrostatic pressure: less flow means more oncotic pressure and less filtration.</p>",
+    "html": "<p>As blood moves from the afferent to the efferent end of the glomerular capillary, fluid is filtered out while protein stays behind, so <b>protein concentration and oncotic pressure rise along the capillary</b>. How steeply they rise depends on the arterial oncotic pressure entering and on the <b>filtration fraction</b>, GFR divided by renal plasma flow, normally about 125/650 or 19%. If renal plasma flow falls while glomerular hydrostatic pressure is held, the same filtration pulls fluid from a smaller volume of plasma, filtration fraction rises and <b>πGC climbs more steeply</b>, reaching its opposing value earlier along the capillary. Net filtration pressure therefore falls over more of the capillary length and <b>GFR falls</b>. In this preparation PGC, PBS and incoming protein were all held constant, so plasma flow was the only change, which makes the point that <b>renal blood flow influences GFR independently of PGC</b>: more flow lowers oncotic pressure and raises GFR, and less flow does the opposite.</p>",
     "table": null,
     "why": [
-     "This is the effect of increasing plasma flow; reducing flow does the opposite.",
+     "That is the effect of raising plasma flow, which lowers filtration fraction; halving flow does the reverse.",
      "",
-     "The incoming protein concentration is the same, but its rise along the capillary depends on filtration fraction, which has changed.",
-     "Filtration fraction is GFR divided by plasma flow, so cutting flow with no initial change in GFR raises it.",
-     "Filtrate is essentially protein free, so Bowman's space oncotic pressure stays near zero."
+     "Entering protein sets the starting oncotic pressure, but its rise along the capillary depends on how much of that plasma is filtered.",
+     "Filtration fraction is GFR divided by plasma flow, so halving flow with filtration initially unchanged raises it.",
+     "Bowman's space oncotic pressure stays near zero because the intact barrier keeps protein out of the filtrate."
     ],
-    "takeaway": "Reducing renal plasma flow raises filtration fraction, which makes glomerular capillary oncotic pressure rise more steeply and lowers GFR, so renal blood flow affects GFR independently of glomerular hydrostatic pressure.",
+    "takeaway": "Lowering renal plasma flow raises filtration fraction (GFR/RPF), so glomerular capillary oncotic pressure rises more steeply and GFR falls; renal blood flow affects GFR independently of glomerular hydrostatic pressure.",
     "topic": "Renal plasma flow, filtration fraction and oncotic pressure",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "That is the effect of raising plasma flow, which lowers filtration fraction; halving flow does the reverse.",
+      "if_right": "renal plasma flow doubled with glomerular hydrostatic pressure held constant"
+     },
+     {
+      "choice": 2,
+      "why": "Entering protein sets the starting oncotic pressure, but its rise along the capillary depends on how much of that plasma is filtered.",
+      "if_right": "measurements taken only at the afferent end, before any filtration has occurred"
+     },
+     {
+      "choice": 3,
+      "why": "Filtration fraction is GFR divided by plasma flow, so halving flow with filtration initially unchanged raises it.",
+      "if_right": "renal plasma flow increased with GFR initially unchanged"
+     },
+     {
+      "choice": 4,
+      "why": "Bowman's space oncotic pressure stays near zero because the intact barrier keeps protein out of the filtrate.",
+      "if_right": "a damaged barrier letting large amounts of protein into Bowman's space"
+     }
+    ],
+    "objective": "Understand the factors that modify the glomerular filtration rate",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      16,
+      16,
+      16,
+      14
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -269,61 +428,162 @@
    "id": "renal-w01-lec03-q08",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 03 slides",
-   "stem": "A 34-year-old woman has had vomiting and diarrhea for 4 days from a viral gastroenteritis and has been taking high-dose ibuprofen for abdominal cramps and fever. She is lightheaded on standing. Blood pressure is 98/60 mm Hg and pulse is 112/min. Serum creatinine is 2.1 mg/dL; it was 0.8 mg/dL at a visit last month. Urine output has fallen sharply.\n\nLoss of which protective effect best explains why her kidney function fell so sharply?",
+   "stem": "A 34-year-old woman has had vomiting and diarrhea for 4 days from a viral gastroenteritis. For cramps and fever she has been taking high-dose ibuprofen around the clock. She is lightheaded on standing. Blood pressure is 98/60 mm Hg (normal under 120/80) and pulse is 112/min (normal 60 to 100). Urine output has fallen sharply.\n\n[[labs 0]]\n\nWhich of the following best explains why her glomerular filtration rate fell so sharply?",
    "choices": [
-    "Prostaglandin-mediated dilation of the afferent arteriole",
-    "Angiotensin II mediated constriction of the efferent arteriole",
-    "Natriuretic peptide mediated dilation of the afferent arteriole",
-    "Adenosine-mediated constriction of the afferent arteriole",
-    "Sympathetic constriction of both glomerular arterioles"
+    "Loss of angiotensin II constriction of the efferent arteriole, lowering glomerular pressure",
+    "Adenosine constriction of the afferent arteriole from high sodium chloride at the macula densa",
+    "Dopamine-mediated constriction of both arterioles, lowering renal blood flow and filtration",
+    "Unopposed afferent constriction after loss of prostaglandin dilation, lowering glomerular pressure",
+    "Loss of natriuretic peptide dilation of the arterioles as cardiac work falls with volume loss"
    ],
-   "answer": 0,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Vomiting and diarrhea have lowered her effective circulating volume, which activates the sympathetic nervous system and the renin-angiotensin system and tends to constrict the renal arterioles. The kidney counters this with vasodilator prostaglandins, which relax the arterioles and protect blood flow and filtration during sympathetic stimulation and reduced perfusion.</p><p>Ibuprofen, a nonsteroidal anti-inflammatory drug, blocks prostaglandin synthesis. With the vasodilator buffer gone, the vasoconstrictor signals act unopposed, the afferent arteriole narrows, glomerular capillary hydrostatic pressure falls and GFR drops. The combination of volume depletion and an NSAID is therefore especially harmful.</p>",
-    "table": null,
+    "html": "<p>When effective circulating volume falls, sympathetic activity and the renin-angiotensin system rise, and both tend to <b>constrict the renal arterioles</b>. The kidney buffers this with <b>vasodilator prostaglandins</b>, produced in response to sympathetic stimulation, which relax the arterioles and protect renal blood flow and GFR during reduced perfusion. Afferent tone matters most for filtration, because <b>afferent constriction lowers renal blood flow, PGC and GFR</b>, whereas angiotensin II at modest levels favors the efferent arteriole and helps hold PGC up. This woman is volume depleted from vomiting and diarrhea, with orthostatic lightheadedness, a pulse of 112 and a blood pressure of 98/60, so her GFR has become <b>prostaglandin dependent</b>. High-dose ibuprofen, an NSAID, removed that dilation, leaving afferent constriction unopposed, and her creatinine rose from 0.8 to 2.1. NSAIDs are therefore most dangerous to the kidney exactly when a patient is volume depleted.</p>",
+    "table": "<table><tr><th>Mediator</th><th>Released in response to</th><th>Effect on arterioles</th><th>Renal blood flow</th></tr><tr><td>Adrenaline (sympathetic, alpha-1)</td><td>Sympathetic stimulation</td><td>Constricts afferent and efferent</td><td>Down</td></tr><tr><td>Angiotensin II</td><td>Low blood pressure (RAAS)</td><td>Efferent more at modest levels; both at high levels</td><td>Down</td></tr><tr><td>Adenosine (tubuloglomerular feedback)</td><td>High NaCl at the macula densa</td><td>Constricts afferent</td><td>Down</td></tr><tr><td>Prostaglandins</td><td>Sympathetic stimulation, low NaCl at the macula densa</td><td>Relax arterioles; protect GFR</td><td>Up</td></tr><tr><td>ANP and BNP</td><td>Increased cardiac work</td><td>Relax arterioles</td><td>Up</td></tr><tr><td>Dopamine</td><td>Intrarenal</td><td>Relaxes arterioles</td><td>Up</td></tr></table>",
     "why": [
+     "Losing efferent angiotensin II tone is the ACE inhibitor mechanism; ibuprofen leaves angiotensin II intact, and it is high in volume depletion.",
+     "Low blood pressure and GFR lower sodium chloride delivery to the macula densa, which favors afferent dilation, not adenosine constriction.",
+     "Dopamine binds receptors on both arterioles and relaxes them, so it would protect, not reduce, renal blood flow.",
      "",
-     "Angiotensin II efferent constriction helps maintain GFR, and ibuprofen does not block it.",
-     "Natriuretic peptides are released with increased cardiac work and volume expansion, not during volume depletion.",
-     "Adenosine constriction lowers GFR; losing it would not explain a fall in function.",
-     "Sympathetic constriction contributes to her injury but is not a protective effect that ibuprofen removes."
+     "Natriuretic peptides are released with increased cardiac work, and losing them would not explain a sharp fall tied to ibuprofen."
     ],
-    "takeaway": "Renal vasodilator prostaglandins buffer arteriolar constriction and protect GFR during low effective circulating volume; NSAIDs remove this protection and can sharply lower GFR.",
+    "takeaway": "During low effective circulating volume, renal prostaglandins dilate the arterioles and protect GFR; NSAIDs remove this, leaving afferent constriction unopposed so PGC and GFR fall sharply.",
     "topic": "Prostaglandins protect GFR in low volume",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Losing efferent angiotensin II tone is the ACE inhibitor mechanism; ibuprofen leaves angiotensin II intact, and it is high in volume depletion.",
+      "if_right": "a volume-depleted patient whose creatinine rose after starting an ACE inhibitor"
+     },
+     {
+      "choice": 1,
+      "why": "Low blood pressure and GFR lower sodium chloride delivery to the macula densa, which favors afferent dilation, not adenosine constriction.",
+      "if_right": "high distal sodium chloride delivery after a rise in blood pressure or GFR"
+     },
+     {
+      "choice": 2,
+      "why": "Dopamine binds receptors on both arterioles and relaxes them, so it would protect, not reduce, renal blood flow.",
+      "if_right": "adrenaline acting on alpha-1 receptors of both arterioles during strong sympathetic stimulation"
+     },
+     {
+      "choice": 4,
+      "why": "Natriuretic peptides are released with increased cardiac work, and losing them would not explain a sharp fall tied to ibuprofen.",
+      "if_right": "a patient with high cardiac work in whom natriuretic peptides had been relaxing both arterioles"
+     }
+    ],
+    "objective": "Describe the different intrinsic and extrinsic mechanisms that regulate renal blood flow and glomerular filtration rate",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      21,
+      17
+     ],
+     "distractors": [
+      21,
+      25,
+      21,
+      21
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Serum creatinine",
+      "2.1 mg/dL (0.8 mg/dL last month)",
+      "0.6 to 1.1 mg/dL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w01-lec03-q09",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 03 slides",
-   "stem": "In a micropuncture experiment, investigators perfuse the loop of Henle of a single rat nephron and measure that nephron's glomerular filtration rate. Raising the sodium chloride concentration of the fluid reaching the end of the thick ascending limb lowers the single-nephron GFR within seconds. The response is abolished when the perfusate contains a drug that blocks the apical sodium-potassium-chloride cotransporter (NKCC2).\n\nWhich of the following mediates the fall in filtration in this experiment?",
+   "stem": "In a micropuncture experiment, investigators perfuse the loop of Henle of a single rat nephron and measure that nephron's glomerular filtration rate. Within seconds of raising the sodium chloride concentration of the fluid reaching the end of the thick ascending limb, single-nephron GFR falls. Systemic and renal perfusion pressures are held constant throughout.\n\nWhich sequence best describes the mechanism of this response?",
    "choices": [
-    "Prostaglandin release that constricts the efferent arteriole",
-    "Renin release that constricts the afferent arteriole through angiotensin II",
-    "Stretch-activated calcium entry into afferent smooth muscle",
-    "Natriuretic peptide release that dilates the efferent arteriole",
-    "Adenosine signaling that constricts the afferent arteriole"
+    "Afferent wall stretch rises; calcium enters smooth muscle; afferent arteriole constricts",
+    "Macula densa NaCl uptake rises; renin is released; angiotensin II constricts the afferent arteriole",
+    "Macula densa NaCl uptake rises; ATP is converted to adenosine; afferent arteriole constricts",
+    "Macula densa NaCl uptake rises; adenosine is released; efferent arteriole dilates",
+    "Macula densa NaCl uptake rises; natriuretic peptides are released; efferent arteriole dilates"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The sensor is the macula densa, specialized cells at the junction of the thick ascending limb and early distal tubule that sense sodium chloride through the NKCC2 cotransporter. Blocking NKCC2 removes the signal, which identifies the pathway as tubuloglomerular feedback, part of the juxtaglomerular complex.</p><p>When more sodium chloride reaches the macula densa (as when blood pressure or GFR rises), the cells release ATP, which is converted to adenosine. Adenosine causes the afferent arteriole to contract, lowering glomerular pressure and GFR and returning distal sodium chloride delivery toward normal. Low delivery does the reverse: prostaglandins dilate the afferent arteriole and renin release leads to efferent constriction.</p>",
+    "html": "<p>Tubuloglomerular feedback links what reaches the end of the nephron to how much that same nephron filters. The sensor is the <b>macula densa</b>, specialized cells at the junction of the thick ascending limb and early distal tubule that take up sodium chloride through the apical <b>NKCC2</b> cotransporter, and the effector is the neighboring afferent arteriole of the juxtaglomerular complex. When blood pressure or GFR rises, more NaCl reaches the macula densa, uptake rises, and <b>ATP is released and converted to adenosine</b>, which <b>constricts the afferent arteriole</b> and brings GFR back down. When NaCl delivery falls, the macula densa releases prostaglandins that dilate the afferent arteriole and activates renin release, whose angiotensin II constricts the efferent arteriole, and both raise GFR. In this experiment only the NaCl reaching the end of the thick ascending limb changed while perfusion pressure was held constant, so the fall in single-nephron GFR is feedback through adenosine, not a myogenic response. Together with the myogenic mechanism, this feedback lets the kidney <b>autoregulate</b> blood flow and GFR across a range of pressures.</p>",
     "table": null,
     "why": [
-     "Prostaglandins are released when macula densa sodium chloride is low, and they dilate the arterioles.",
-     "Renin release is the response to low, not high, sodium chloride delivery, and angiotensin II preferentially constricts the efferent arteriole.",
-     "Stretch-induced calcium entry is the myogenic mechanism, which responds to pressure, not tubular sodium chloride.",
-     "Natriuretic peptides come from the heart in response to cardiac work, not from the macula densa.",
-     ""
+     "Myogenic constriction is triggered by stretch from higher pressure, and perfusion pressure was held constant while only tubular NaCl changed.",
+     "Renin release is the response to low, not high, NaCl delivery, and its angiotensin II acts mainly on the efferent arteriole.",
+     "",
+     "Adenosine constricts the afferent arteriole; efferent dilation is not part of the high-NaCl feedback signal.",
+     "Natriuretic peptides come from the heart in response to cardiac work, not from the macula densa, and they relax the arterioles."
     ],
-    "takeaway": "In tubuloglomerular feedback, increased sodium chloride uptake by the macula densa through NKCC2 releases ATP and adenosine, constricting the afferent arteriole to lower GFR; low delivery triggers prostaglandins and renin.",
+    "takeaway": "High NaCl delivery to the macula densa increases NKCC2 uptake, releasing ATP converted to adenosine, which constricts the afferent arteriole and lowers GFR; low delivery triggers prostaglandins and renin.",
     "topic": "Tubuloglomerular feedback",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Myogenic constriction is triggered by stretch from higher pressure, and perfusion pressure was held constant while only tubular NaCl changed.",
+      "if_right": "a step rise in renal perfusion pressure with tubular flow to the macula densa blocked"
+     },
+     {
+      "choice": 1,
+      "why": "Renin release is the response to low, not high, NaCl delivery, and its angiotensin II acts mainly on the efferent arteriole.",
+      "if_right": "low NaCl delivery to the macula densa after a fall in blood pressure or GFR"
+     },
+     {
+      "choice": 3,
+      "why": "Adenosine constricts the afferent arteriole; efferent dilation is not part of the high-NaCl feedback signal.",
+      "if_right": "an ACE inhibitor removing angiotensin II efferent tone and lowering glomerular pressure"
+     },
+     {
+      "choice": 4,
+      "why": "Natriuretic peptides come from the heart in response to cardiac work, not from the macula densa, and they relax the arterioles.",
+      "if_right": "increased cardiac work releasing ANP and BNP, which relax both arterioles"
+     }
+    ],
+    "objective": "Describe the different intrinsic and extrinsic mechanisms that regulate renal blood flow and glomerular filtration rate",
+    "slides": {
+     "stem": [
+      24,
+      25
+     ],
+     "answer": [
+      25,
+      24
+     ],
+     "distractors": [
+      23,
+      25,
+      25,
+      21
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w01-lec03/q09_fig.jpg",
+     "slide": 25,
+     "caption": "High NaCl uptake through NKCC2 at the macula densa releases ATP, converted to adenosine, which constricts the neighboring afferent arteriole."
+    }
+   ]
   },
   {
    "id": "renal-w01-lec03-q10",
@@ -340,18 +600,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A slow stream and nocturia in an older man, a distended bladder and bilateral dilated collecting systems point to bladder outlet obstruction backing up into both kidneys. The pressure in the urinary tract rises and is transmitted upstream through the tubules into Bowman's space.</p><p>Glomerular filtration rate is the filtration coefficient times net filtration pressure, where net filtration pressure is glomerular capillary hydrostatic pressure minus Bowman's space hydrostatic pressure minus glomerular capillary oncotic pressure (Bowman's space oncotic pressure is normally zero). Bowman's capsule pressure is not a day-to-day regulator of filtration, but obstruction is the classic way it rises, and a higher back pressure lowers net filtration pressure and GFR. His normal blood pressure and albumin argue against the other forces as the cause.</p>",
-    "table": null,
+    "html": "<p>GFR equals the <b>filtration coefficient times net filtration pressure</b>, GFR = Kf x (PGC minus PBS minus πGC plus πBS), and πBS is normally zero. With PGC of 60, PBS of 18 and πGC of 32 mm Hg, net filtration pressure is only 10 mm Hg, so a modest change in any term moves GFR a lot. Glomerular capillary pressure is the primary regulated term, while <b>Bowman's capsule pressure is not a primary regulator</b>; it rises meaningfully only when the <b>urinary tract is obstructed</b> and pressure is transmitted back up the tubules. This man's slow stream, nocturia, bladder palpable to the umbilicus and bilateral dilated collecting systems describe outlet obstruction backing up into both kidneys. The raised <b>hydrostatic pressure in Bowman's space</b> opposes filtration, net filtration pressure falls and his creatinine has tripled. Relieving the obstruction lowers PBS and is what lets filtration recover.</p>",
+    "table": "<table><tr><th>Term</th><th>Normal value</th><th>If it rises, GFR</th><th>What changes it</th></tr><tr><td>Kf (filtration coefficient)</td><td>12.5 mL/min/mm Hg</td><td>Rises</td><td>Surface area, membrane thickness (falls with uncontrolled hypertension or type 2 diabetes)</td></tr><tr><td>PGC (glomerular capillary hydrostatic)</td><td>60 mm Hg</td><td>Rises</td><td>Primary regulator: arterial pressure, afferent and efferent resistance</td></tr><tr><td>PBS (Bowman's space hydrostatic)</td><td>18 mm Hg</td><td>Falls</td><td>Urinary tract obstruction</td></tr><tr><td>πGC (glomerular capillary oncotic)</td><td>32 mm Hg</td><td>Falls</td><td>Arterial oncotic pressure and filtration fraction</td></tr><tr><td>πBS (Bowman's space oncotic)</td><td>About 0</td><td>Would rise</td><td>Normally no protein in filtrate</td></tr></table>",
     "why": [
-     "Bowman's space oncotic pressure is normally about zero, and a decrease would not lower filtration.",
-     "Glomerular capillary oncotic pressure depends on plasma protein and filtration fraction, neither of which is changed by obstruction here.",
-     "Capillary hydrostatic pressure is set by arterial pressure and arteriolar resistance, and his blood pressure is normal.",
+     "Bowman's space oncotic pressure is normally about zero, so it has no room to fall and obstruction does not act through it.",
+     "Capillary oncotic pressure rises with plasma protein or filtration fraction, and his albumin is normal with no change in plasma flow described.",
+     "His blood pressure is normal and nothing constricts the afferent arteriole, so glomerular capillary pressure is not the term that changed.",
      "",
-     "Basement membrane thickening develops over years with diabetes or hypertension, not over 2 days of obstruction."
+     "Basement membrane thickening lowers Kf over years of uncontrolled hypertension or diabetes, not over months with a distended bladder."
     ],
-    "takeaway": "Urinary tract obstruction raises Bowman's space hydrostatic pressure, which opposes filtration and lowers GFR; Bowman's capsule pressure is otherwise not a regulator of GFR.",
+    "takeaway": "Urinary tract obstruction raises Bowman's space hydrostatic pressure, which opposes filtration and lowers net filtration pressure and GFR; otherwise Bowman's pressure is not a regulator of GFR.",
     "topic": "Starling forces: urinary obstruction",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bowman's space oncotic pressure is normally about zero, so it has no room to fall and obstruction does not act through it.",
+      "if_right": "a leaky barrier that had let protein into Bowman's space and was then repaired, removing that filtrate oncotic pressure"
+     },
+     {
+      "choice": 1,
+      "why": "Capillary oncotic pressure rises with plasma protein or filtration fraction, and his albumin is normal with no change in plasma flow described.",
+      "if_right": "a fall in renal plasma flow that raised filtration fraction, or a high plasma protein concentration"
+     },
+     {
+      "choice": 2,
+      "why": "His blood pressure is normal and nothing constricts the afferent arteriole, so glomerular capillary pressure is not the term that changed.",
+      "if_right": "hypotension or afferent arteriolar constriction lowering glomerular capillary pressure"
+     },
+     {
+      "choice": 4,
+      "why": "Basement membrane thickening lowers Kf over years of uncontrolled hypertension or diabetes, not over months with a distended bladder.",
+      "if_right": "long-standing uncontrolled hypertension or type 2 diabetes thickening the basement membrane"
+     }
+    ],
+    "objective": "Recall the Starling Forces and apply this concept to the glomerular filtration process and rate",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      14,
+      15
+     ],
+     "distractors": [
+      14,
+      16,
+      17,
+      15
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -370,20 +670,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>With low effective circulating volume (heart failure, diuretic, poor intake, low blood pressure), the kidney releases renin and makes angiotensin II. At these levels, angiotensin II preferentially constricts the efferent arteriole, which holds up glomerular capillary hydrostatic pressure and maintains GFR while blood flow is reduced.</p><p>An ACE inhibitor removes that efferent tone. Dilating the efferent arteriole lowers outflow resistance, so renal blood flow rises but glomerular capillary hydrostatic pressure falls, and GFR falls with it. Less creatinine is filtered and serum creatinine rises. The same reasoning explains why the kidney depends on angiotensin II when perfusion is reduced.</p>",
+    "html": "<p>Glomerular capillary pressure sits between two resistances, so the two arterioles move it in opposite directions. <b>Afferent constriction</b> lowers renal blood flow, PGC and GFR; <b>efferent constriction</b> lowers renal blood flow but raises PGC and maintains or raises GFR; and efferent dilation raises renal blood flow but <b>lowers PGC and GFR</b>. Angiotensin II, made through the renin-angiotensin system when pressure or perfusion is low, constricts the efferent arteriole more than the afferent at modest levels, which is how the kidney holds GFR up when perfusion falls. This man has heart failure, a loop diuretic, poor intake and a blood pressure of 96/58, so his glomerular pressure depends on <b>angiotensin II efferent tone</b>. The ACE inhibitor removed it: the efferent arteriole dilated, renal blood flow rose, but PGC fell and his creatinine rose from 1.2 to 2.0. Patients with low effective circulating volume are the ones most likely to lose GFR when efferent tone is released.</p>",
     "table": "<table><tr><th>Change</th><th>Renal blood flow</th><th>Glomerular pressure</th><th>GFR</th></tr><tr><td>Afferent constriction</td><td>Down</td><td>Down</td><td>Down</td></tr><tr><td>Afferent dilation</td><td>Up</td><td>Up</td><td>Up</td></tr><tr><td>Moderate efferent constriction</td><td>Down</td><td>Up</td><td>Maintained or up</td></tr><tr><td>Marked efferent constriction</td><td>Down a lot</td><td>Up</td><td>Can fall (filtration fraction and oncotic pressure rise)</td></tr><tr><td>Efferent dilation</td><td>Up</td><td>Down</td><td>Down</td></tr></table>",
     "why": [
-     "Afferent dilation raises glomerular pressure and GFR, which would lower creatinine, not raise it.",
-     "Afferent constriction lowers GFR, but an ACE inhibitor acts by removing angiotensin II tone on the efferent arteriole, and blood flow would not fall.",
+     "Afferent dilation raises glomerular pressure and GFR, the opposite of his rising creatinine.",
+     "Afferent constriction lowers GFR too, but an ACE inhibitor removes efferent tone rather than adding afferent tone, and blood flow would fall.",
      "",
-     "Efferent constriction is what angiotensin II does; the ACE inhibitor removes it.",
-     "Efferent dilation lowers outflow resistance, which raises blood flow and lowers glomerular pressure, the reverse of this pattern."
+     "Efferent constriction is what angiotensin II does; blocking its production removes that constriction.",
+     "Efferent dilation lowers glomerular pressure, so it cannot raise PGC or GFR."
     ],
-    "takeaway": "Angiotensin II preferentially constricts the efferent arteriole to maintain glomerular pressure and GFR when perfusion is low; removing it (ACE inhibition) dilates the efferent arteriole, raising renal blood flow but lowering glomerular pressure and GFR.",
+    "takeaway": "At modest levels angiotensin II preferentially constricts the efferent arteriole to hold PGC and GFR when perfusion is low; ACE inhibition dilates it, raising renal blood flow but lowering PGC and GFR.",
     "topic": "Angiotensin II and the efferent arteriole",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Afferent dilation raises glomerular pressure and GFR, the opposite of his rising creatinine.",
+      "if_right": "a vasodilator acting mainly on the afferent arteriole, raising GFR"
+     },
+     {
+      "choice": 1,
+      "why": "Afferent constriction lowers GFR too, but an ACE inhibitor removes efferent tone rather than adding afferent tone, and blood flow would fall.",
+      "if_right": "an NSAID removing prostaglandin dilation during volume depletion, or strong sympathetic activation"
+     },
+     {
+      "choice": 3,
+      "why": "Efferent constriction is what angiotensin II does; blocking its production removes that constriction.",
+      "if_right": "marked efferent constriction from very high angiotensin II, where falling plasma flow lowers GFR despite higher PGC"
+     },
+     {
+      "choice": 4,
+      "why": "Efferent dilation lowers glomerular pressure, so it cannot raise PGC or GFR.",
+      "if_right": "afferent dilation combined with efferent constriction, the classic natriuretic peptide pattern"
+     }
+    ],
+    "objective": "Describe the different intrinsic and extrinsic mechanisms that regulate renal blood flow and glomerular filtration rate",
+    "slides": {
+     "stem": [
+      21,
+      26
+     ],
+     "answer": [
+      18,
+      21
+     ],
+     "distractors": [
+      17,
+      17,
+      18,
+      18
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w01-lec03/q11_fig.jpg",
+     "slide": 18,
+     "caption": "As efferent resistance rises, renal blood flow falls steadily while GFR first rises, then falls once filtration fraction and oncotic pressure climb."
+    }
+   ]
   },
   {
    "id": "renal-w01-lec03-q12",
@@ -400,18 +747,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Over a wide range of pressures, the kidney keeps blood flow and GFR relatively stable by adjusting its own resistance (autoregulation). With tubuloglomerular feedback disabled, the remaining intrinsic mechanism is the myogenic response: higher pressure stretches the afferent arteriole wall, stretch depolarizes the smooth muscle, calcium enters and the vessel contracts, limiting the rise in glomerular pressure and flow.</p><p>Blocking L-type calcium channels removes the calcium entry that drives this contraction. The afferent arteriole can no longer resist stretching, so as perfusion pressure rises, more pressure and flow reach the glomerulus and both renal blood flow and GFR increase roughly in step with pressure.</p>",
-    "table": null,
+    "html": "<p>Autoregulation keeps renal blood flow and GFR relatively stable across a range of perfusion pressures by letting the kidney adjust its own resistance. It has two local mechanisms: the <b>myogenic mechanism</b> and tubuloglomerular feedback. In the myogenic response, higher pressure stretches the afferent arteriole wall, <b>stretch promotes depolarization and calcium entry through voltage-gated calcium channels</b>, and the smooth muscle contracts, limiting the rise in glomerular pressure and flow; low pressure does the opposite. In the first run, blood flow and GFR stayed flat from 80 to 160 mm Hg. In the second run, tubuloglomerular feedback was disabled by diverting tubular flow and the <b>L-type calcium channel blocker</b> removed the calcium entry the myogenic response needs, so no autoregulation is left and <b>renal blood flow and GFR follow perfusion pressure</b> upward. A kidney that cannot autoregulate passes swings in arterial pressure straight through to its glomeruli.</p>",
+    "table": "<table><tr><th>Mechanism</th><th>Type</th><th>Trigger</th><th>Response</th></tr><tr><td>Myogenic</td><td>Intrinsic (autoregulation)</td><td>High pressure stretches the afferent arteriole</td><td>Depolarization, calcium entry, afferent constriction</td></tr><tr><td>Tubuloglomerular feedback</td><td>Intrinsic (autoregulation)</td><td>High NaCl at the macula densa</td><td>ATP and adenosine, afferent constriction</td></tr><tr><td>Renin-angiotensin system</td><td>Extrinsic</td><td>Low pressure, low GFR, low NaCl</td><td>Angiotensin II, efferent constriction at modest levels</td></tr><tr><td>Sympathetic nerves</td><td>Extrinsic</td><td>Very low blood pressure (MAP under 65)</td><td>Constriction of both arterioles</td></tr></table>",
     "why": [
-     "Tubuloglomerular feedback was disabled in both runs by diverting flow from the macula densa.",
-     "There is no mechanism by which rising pressure dilates the efferent arteriole to lower GFR here.",
-     "An isolated perfused kidney has no circulating angiotensin II response to rely on, and it would not replace afferent autoregulation.",
+     "Tubuloglomerular feedback was disabled by diverting tubular flow from the macula densa, so it cannot compensate.",
+     "Higher pressure does not dilate the efferent arteriole; with autoregulation gone, flow and GFR rise rather than fall.",
+     "Angiotensin II rises when pressure is low, so it does not hold GFR steady as pressure climbs.",
      "",
-     "Stronger afferent constriction is what calcium channel blockade prevents."
+     "Afferent constriction with pressure is the myogenic response itself, which needs the calcium entry the drug blocked."
     ],
-    "takeaway": "The myogenic mechanism autoregulates renal blood flow and GFR: increased pressure stretches the afferent arteriole, causing depolarization, calcium entry and constriction; blocking calcium entry abolishes it so flow and GFR follow pressure.",
+    "takeaway": "In the myogenic mechanism, higher pressure stretches the afferent arteriole, causing depolarization, calcium entry and constriction; with it and tubuloglomerular feedback blocked, renal blood flow and GFR rise with perfusion pressure.",
     "topic": "Myogenic autoregulation",
-    "subject": "Physiology"
+    "subject": "Physiology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tubuloglomerular feedback was disabled by diverting tubular flow from the macula densa, so it cannot compensate.",
+      "if_right": "a run with tubular flow intact and only the myogenic calcium entry blocked"
+     },
+     {
+      "choice": 1,
+      "why": "Higher pressure does not dilate the efferent arteriole; with autoregulation gone, flow and GFR rise rather than fall.",
+      "if_right": "an ACE inhibitor removing angiotensin II efferent tone in a low-perfusion state"
+     },
+     {
+      "choice": 2,
+      "why": "Angiotensin II rises when pressure is low, so it does not hold GFR steady as pressure climbs.",
+      "if_right": "a fall in perfusion pressure that stimulated renin, with angiotensin II constricting the efferent arteriole"
+     },
+     {
+      "choice": 4,
+      "why": "Afferent constriction with pressure is the myogenic response itself, which needs the calcium entry the drug blocked.",
+      "if_right": "the control run, in which stretch-induced calcium entry constricted the afferent arteriole"
+     }
+    ],
+    "objective": "Describe the different intrinsic and extrinsic mechanisms that regulate renal blood flow and glomerular filtration rate",
+    "slides": {
+     "stem": [
+      22
+     ],
+     "answer": [
+      23,
+      22
+     ],
+     "distractors": [
+      24,
+      18,
+      26,
+      23
+     ]
+    },
+    "deck": "03 Glomerular Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

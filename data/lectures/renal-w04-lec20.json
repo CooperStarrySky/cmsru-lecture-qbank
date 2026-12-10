@@ -9,7 +9,7 @@
    "id": "renal-w04-lec20-q01",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 20 slides",
-   "stem": "A 58-year-old man with obesity and type 2 diabetes mellitus has his second episode of left flank pain. A plain abdominal radiograph (KUB) shows no stone, but a noncontrast CT scan shows a 7-mm stone in the left renal pelvis. He passed a stone last year that was never analyzed.\n\n[[labs 0]]\n\nUrinalysis shows rhomboid, rosette-shaped crystals.\n\nIn addition to a high fluid intake, which therapy is most likely to dissolve this stone and prevent new ones?",
+   "stem": "A 58-year-old man with obesity and type 2 diabetes mellitus has his second episode of left flank pain. A plain abdominal radiograph (KUB) shows no stone, but a noncontrast CT scan shows a 7-mm stone in the left renal pelvis. He passed a stone last year that was never analyzed.\n\n[[labs 0]]\n\nUrine microscopy is shown.\n\nIn addition to a high fluid intake, which therapy is most likely to dissolve this stone and prevent new ones?",
    "choices": [
     "Hydrochlorothiazide to lower urinary calcium excretion",
     "Potassium citrate to raise the urine pH",
@@ -20,20 +20,62 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A stone missed on KUB but seen on noncontrast CT is radiolucent, and with a urine pH of 5.0, rhomboid crystals, diabetes and obesity this is a uric acid stone. Insulin resistance impairs renal ammoniagenesis, so secreted acid is not buffered as ammonium and the urine stays persistently acidic. At a low pH urate is converted to poorly soluble uric acid, which precipitates even when total uric acid excretion is normal, as it is here.</p><p>Uric acid stones are very responsive to diet and potassium citrate: raising the urine pH converts uric acid back to soluble urate, and existing stones can dissolve. A xanthine oxidase inhibitor is a second-line agent. Thiazides and calcium measures target calcium stones, and urease-directed antibiotics target struvite stones.</p>",
-    "table": null,
+    "html": "<p>Stones are first sorted by how they appear on imaging: calcium-based and struvite stones are radiopaque, while <b>uric acid stones are radiolucent</b>, so a stone missed on KUB but seen on noncontrast CT points away from calcium. Uric acid precipitates in <b>acidic urine</b>, and the classic setting is <b>insulin resistance</b>, which impairs renal ammoniagenesis so secreted acid is not buffered as ammonium and the urine stays acidic. That is why uric acid stones form even when total uric acid excretion is normal. Because pH controls solubility, these stones are <b>very responsive to diet and potassium citrate</b>, and existing stones <b>can dissolve</b>; a xanthine oxidase inhibitor is the second-line agent.</p><p>This obese diabetic man has a radiolucent stone, a urine pH of 5.0, normal urine calcium and uric acid, and the irregular plate and rosette crystals of uric acid on microscopy. Raising his urine pH with <b>potassium citrate</b>, plus fluids, addresses the cause and can dissolve the stone.</p>",
+    "table": "<table><tr><th>Stone</th><th>Urine pH that favors it</th><th>KUB</th><th>Key cause</th><th>Main treatment</th></tr><tr><td>Calcium oxalate</td><td>Not affected by pH</td><td>Radiopaque</td><td>Hypercalciuria, hyperoxaluria, low citrate, low volume</td><td>Fluids, normal calcium, less salt and meat, thiazide, potassium citrate</td></tr><tr><td>Calcium phosphate</td><td>Alkaline (above 6)</td><td>Radiopaque</td><td>Distal RTA, alkaline urine</td><td>As for calcium stones; caution with potassium citrate</td></tr><tr><td>Uric acid</td><td>Acidic</td><td>Radiolucent</td><td>Insulin resistance, impaired ammoniagenesis, purine diet</td><td>Potassium citrate (can dissolve), then xanthine oxidase inhibitor</td></tr><tr><td>Struvite</td><td>Alkaline</td><td>Radiopaque</td><td>Urease-producing organisms</td><td>Infection control, often surgery</td></tr><tr><td>Cystine</td><td>Acidic</td><td>Radiolucent group in this lecture</td><td>Autosomal recessive tubular transport defect</td><td>3 to 4 L fluid a day, alkali to pH over 7.0</td></tr></table>",
     "why": [
-     "Thiazides lower urinary calcium and help calcium stones, but urine calcium here is normal and the stone is uric acid.",
+     "Thiazides lower urine calcium for calcium stones, but his calcium is normal and the stone is radiolucent.",
      "",
-     "Restricting dietary calcium is not recommended for any stone type and does nothing for uric acid solubility.",
-     "Acetazolamide raises urine pH only transiently and lowers urinary citrate, which is listed as a cause of stone risk.",
-     "Urease-producing organisms cause struvite stones in alkaline urine, the opposite of this acidic urine picture."
+     "Restricting dietary calcium is not recommended and has no effect on uric acid solubility.",
+     "Acetazolamide lowers urinary citrate and is a cause of hypocitraturia, not a stone treatment.",
+     "Urease-directed antibiotics treat struvite stones, which form in alkaline urine with infection."
     ],
-    "takeaway": "Uric acid stones form in persistently acidic urine (insulin resistance impairs ammoniagenesis), are radiolucent on KUB, and dissolve with urine alkalinization by potassium citrate.",
+    "takeaway": "Uric acid stones are radiolucent, form in persistently acidic urine (impaired ammoniagenesis in insulin resistance), and can dissolve with urine alkalinization by potassium citrate.",
     "topic": "Uric acid stones: treatment",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Thiazides lower urine calcium for calcium stones, but his calcium is normal and the stone is radiolucent.",
+      "if_right": "a recurrent calcium oxalate former with high urine calcium despite diet"
+     },
+     {
+      "choice": 2,
+      "why": "Restricting dietary calcium is not recommended and has no effect on uric acid solubility.",
+      "if_right": "no stone type; normal dietary calcium is advised for calcium oxalate formers"
+     },
+     {
+      "choice": 3,
+      "why": "Acetazolamide lowers urinary citrate and is a cause of hypocitraturia, not a stone treatment.",
+      "if_right": "asking which drug causes low urinary citrate and calcium phosphate stones"
+     },
+     {
+      "choice": 4,
+      "why": "Urease-directed antibiotics treat struvite stones, which form in alkaline urine with infection.",
+      "if_right": "an alkaline urine with recurrent infections and a large radiopaque stone"
+     }
+    ],
+    "objective": "Uric acid stones: acidic urine from impaired ammoniagenesis in insulin resistance, radiolucent, very responsive to potassium citrate.",
+    "slides": {
+     "stem": [
+      13,
+      19,
+      29
+     ],
+     "answer": [
+      32
+     ],
+     "distractors": [
+      32,
+      22,
+      23,
+      32
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w04-lec20/q01_stem.jpg",
    "labs": [
     [
      [
@@ -73,7 +115,7 @@
    "id": "renal-w04-lec20-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 20 slides",
-   "stem": "A 67-year-old woman with a neurogenic bladder from multiple sclerosis performs intermittent self-catheterization and has had several urinary tract infections. She now has fever and right flank pain. CT shows a large branching stone filling the right renal pelvis and calyces.\n\n[[labs 0]]\n\nUrine microscopy shows rectangular \"coffin-lid\" crystals. Urine culture grows a gram-negative rod that swarms on agar.\n\nWhich process best explains the formation of this stone?",
+   "stem": "A 67-year-old woman with a neurogenic bladder from multiple sclerosis performs intermittent self-catheterization and has had several urinary tract infections. She now has fever and right flank pain. CT shows a large radiopaque stone filling the right renal pelvis.\n\n[[labs 0]]\n\nUrine microscopy is shown. A urine culture is pending.\n\nWhich process best explains the formation of this stone?",
    "choices": [
     "Insulin resistance impairs ammonium generation and acidifies the urine",
     "Fat malabsorption frees dietary oxalate for absorption in the colon",
@@ -84,20 +126,61 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A staghorn stone in a patient with recurrent infections, an irregular urinary tract and alkaline urine with coffin-lid crystals is a struvite (magnesium ammonium phosphate) stone. Urease-producing organisms such as <i>Proteus</i> break urea down to ammonia and carbon dioxide. The ammonia alkalinizes the urine, and phosphate salts (struvite and carbonate apatite) precipitate rapidly.</p><p>These infection stones are uncommon (under 5% in most regions) but cause significant morbidity. Management is infection control, attention to the abnormal anatomy or reflux that predisposes to them, and often surgical removal, because the stone itself harbors bacteria.</p>",
-    "table": null,
+    "html": "<p>Each non-calcium stone has its own mechanism. <b>Struvite (infection) stones</b> form when <b>urease-producing organisms</b>, Proteus for example, break urea down to <b>ammonia and carbon dioxide</b>. The ammonia <b>alkalinizes the urine</b>, and phosphate salts (magnesium ammonium phosphate) precipitate. These stones often occur with <b>irregular anatomy or urinary reflux</b>, and management is infection control, often with surgical removal.</p><p>This woman self-catheterizes a neurogenic bladder, has recurrent infections, a urine pH of 8.0, and the prism-shaped struvite crystals on microscopy. An alkaline urine in an infected, abnormal urinary tract fits <b>bacterial urease</b> as the cause. Uric acid and cystine stones need acidic urine, so her pH alone argues against them.</p>",
+    "table": "<table><tr><th>Stone</th><th>Mechanism</th><th>Urine</th></tr><tr><td>Struvite</td><td>Urease splits urea to ammonia and carbon dioxide</td><td>Alkaline</td></tr><tr><td>Uric acid</td><td>Impaired ammoniagenesis in insulin resistance</td><td>Acidic</td></tr><tr><td>Cystine</td><td>Autosomal recessive tubular transport defect</td><td>Acidic favors it</td></tr><tr><td>Enteric calcium oxalate</td><td>Fat malabsorption frees oxalate for colonic absorption</td><td>pH not important</td></tr><tr><td>Calcium phosphate</td><td>Low citrate with alkaline urine (distal RTA)</td><td>Alkaline</td></tr></table>",
     "why": [
-     "Impaired ammoniagenesis and acidic urine cause uric acid stones, not stones in urine at pH 8.",
-     "Fat malabsorption causes enteric hyperoxaluria and calcium oxalate stones, which do not depend on pH.",
-     "Defective dibasic amino acid reabsorption is cystinuria, which forms hexagonal cystine stones in acidic urine.",
+     "Impaired ammoniagenesis acidifies the urine and causes uric acid stones, the opposite of her pH of 8.0.",
+     "Fat malabsorption raises oxalate absorption and causes calcium oxalate stones, with no link to infection or alkaline urine.",
+     "A tubular transport defect for dibasic amino acids causes cystine stones, which form in acidic urine and run in families.",
      "",
-     "Low citrate raises calcium stone risk but does not explain a branching stone in infected, alkaline urine."
+     "Low citrate removes inhibition of calcium stones, but it does not explain an infected tract with alkaline urine."
     ],
-    "takeaway": "Struvite stones come from urease-producing organisms (such as Proteus) that turn urea into ammonia, alkalinize the urine and form staghorn calculi; treatment is infection control and often surgery.",
+    "takeaway": "Urease-producing organisms such as Proteus split urea into ammonia, alkalinize the urine and precipitate struvite; treatment is infection control and often surgery.",
     "topic": "Struvite (infection) stones",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Impaired ammoniagenesis acidifies the urine and causes uric acid stones, the opposite of her pH of 8.0.",
+      "if_right": "an obese diabetic with a radiolucent stone and urine pH near 5"
+     },
+     {
+      "choice": 1,
+      "why": "Fat malabsorption raises oxalate absorption and causes calcium oxalate stones, with no link to infection or alkaline urine.",
+      "if_right": "a patient with ileal resection, greasy stools and high urine oxalate"
+     },
+     {
+      "choice": 2,
+      "why": "A tubular transport defect for dibasic amino acids causes cystine stones, which form in acidic urine and run in families.",
+      "if_right": "a young man with stones since childhood, an affected sibling and hexagonal crystals"
+     },
+     {
+      "choice": 4,
+      "why": "Low citrate removes inhibition of calcium stones, but it does not explain an infected tract with alkaline urine.",
+      "if_right": "a patient with distal RTA, low urine citrate and calcium phosphate stones"
+     }
+    ],
+    "objective": "Struvite (infection) stones: urease-producing organisms break urea into ammonia, alkalinize the urine and form magnesium ammonium phosphate stones.",
+    "slides": {
+     "stem": [
+      29,
+      32
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      19,
+      35,
+      18,
+      23
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w04-lec20/q02_stem.jpg",
    "labs": [
     [
      [
@@ -116,9 +199,9 @@
       "negative"
      ],
      [
-      "Nitrite",
-      "negative",
-      "negative"
+      "Serum calcium",
+      "9.4 mg/dL",
+      "8.5 to 10.5 mg/dL"
      ],
      [
       "Serum creatinine",
@@ -132,7 +215,7 @@
    "id": "renal-w04-lec20-q03",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 20 slides",
-   "stem": "A 19-year-old man has his fourth kidney stone since age 12. His older sister also forms stones; his parents do not. Stone analysis was never done. Urine microscopy on a first-morning specimen shows flat, hexagonal crystals.\n\n[[labs 0]]\n\nWhich long-term plan best addresses the cause of his stones?",
+   "stem": "A 19-year-old man has his fourth kidney stone since age 12. His older sister also forms stones; his parents do not. Stone analysis was never done.\n\n[[labs 0]]\n\nUrine microscopy of a first-morning specimen is shown.\n\nWhich long-term plan best addresses the cause of his stones?",
    "choices": [
     "Drink 3 to 4 L daily and take oral alkali to keep urine pH above 7.0",
     "Take a thiazide diuretic and restrict dietary sodium",
@@ -143,20 +226,61 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Hexagonal crystals, stones from childhood and an affected sibling with unaffected parents point to cystinuria, an autosomal recessive defect in the renal tubular transporter that reabsorbs cystine. Instead of excreting about 0.4% of the filtered load, these patients excrete close to all of it, so urine cystine becomes supersaturated and precipitates.</p><p>Cystine is poorly soluble, and solubility falls in acidic urine. Management therefore aims to dilute it (keep urine cystine below 250 mg/L, which usually means drinking 3 to 4 L a day) and to dissolve it by keeping urine pH above 7.0 with oral alkali. These stones often grow into staghorn calculi.</p>",
-    "table": null,
+    "html": "<p><b>Cystinuria</b> is an <b>autosomal recessive</b> defect in renal tubular transport, so filtered cystine is no longer reclaimed: urine cystine rises from about 0.4% of the filtered load to 100%. Cystine supersaturates and forms stones, sometimes staghorn calculi, and <b>urine microscopy can make the diagnosis</b> by showing the <b>hexagonal crystals</b>. Acidic urine favors cystine stones. Treatment aims at the two levers of solubility: keep the urine cystine <b>concentration under 250 mg/L</b>, which takes <b>3 to 4 L of fluid a day</b>, and keep urine <b>pH above 7.0 with oral alkali</b>.</p><p>This young man started forming stones at 12, his sister forms them but his parents do not (a recessive pattern), his calcium values are normal, and microscopy shows the six-sided cystine crystals. Very high fluid intake with alkali is the plan that targets his disease.</p>",
+    "table": "<table><tr><th>Stone</th><th>Urine pH that favors it</th><th>KUB</th><th>Key cause</th><th>Main treatment</th></tr><tr><td>Calcium oxalate</td><td>Not affected by pH</td><td>Radiopaque</td><td>Hypercalciuria, hyperoxaluria, low citrate, low volume</td><td>Fluids, normal calcium, less salt and meat, thiazide, potassium citrate</td></tr><tr><td>Calcium phosphate</td><td>Alkaline (above 6)</td><td>Radiopaque</td><td>Distal RTA, alkaline urine</td><td>As for calcium stones; caution with potassium citrate</td></tr><tr><td>Uric acid</td><td>Acidic</td><td>Radiolucent</td><td>Insulin resistance, impaired ammoniagenesis, purine diet</td><td>Potassium citrate (can dissolve), then xanthine oxidase inhibitor</td></tr><tr><td>Struvite</td><td>Alkaline</td><td>Radiopaque</td><td>Urease-producing organisms</td><td>Infection control, often surgery</td></tr><tr><td>Cystine</td><td>Acidic</td><td>Radiolucent group in this lecture</td><td>Autosomal recessive tubular transport defect</td><td>3 to 4 L fluid a day, alkali to pH over 7.0</td></tr></table>",
     "why": [
      "",
-     "Thiazides and salt restriction lower urinary calcium; his calcium excretion is normal and cystine is unaffected.",
-     "Calcium restriction is not recommended in any stone former and has no effect on cystine excretion.",
-     "Antibiotics and surgery are the plan for struvite infection stones, not a hereditary transport defect.",
-     "Xanthine oxidase inhibition and low purine intake target uric acid, not cystine."
+     "A thiazide with salt restriction lowers urine calcium, but his calcium is normal and the crystals are cystine.",
+     "Limiting dietary calcium is not recommended for any stone and does nothing for cystine solubility.",
+     "Antibiotics with surgery treat struvite stones from urease-producing infection, and his urine shows no infection.",
+     "A xanthine oxidase inhibitor with low purines targets uric acid, not cystine."
     ],
-    "takeaway": "Cystinuria is an autosomal recessive tubular transport defect seen as hexagonal crystals; treat with very high fluid intake (cystine below 250 mg/L) and urine alkalinization above pH 7.0.",
+    "takeaway": "Cystinuria is an autosomal recessive tubular transport defect seen as hexagonal crystals, treated by keeping urine cystine under 250 mg/L (3 to 4 L a day) and urine pH above 7.0.",
     "topic": "Cystinuria: management",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A thiazide with salt restriction lowers urine calcium, but his calcium is normal and the crystals are cystine.",
+      "if_right": "a calcium oxalate former with high urine calcium despite diet"
+     },
+     {
+      "choice": 2,
+      "why": "Limiting dietary calcium is not recommended for any stone and does nothing for cystine solubility.",
+      "if_right": "no stone type; normal dietary calcium is advised for calcium oxalate formers"
+     },
+     {
+      "choice": 3,
+      "why": "Antibiotics with surgery treat struvite stones from urease-producing infection, and his urine shows no infection.",
+      "if_right": "an alkaline urine with recurrent infections and struvite crystals"
+     },
+     {
+      "choice": 4,
+      "why": "A xanthine oxidase inhibitor with low purines targets uric acid, not cystine.",
+      "if_right": "an obese diabetic with a radiolucent stone and urine pH near 5"
+     }
+    ],
+    "objective": "Cystine stones: autosomal recessive tubular transport defect, diagnosed on urine microscopy, treated with 3 to 4 L of fluid a day and urine pH over 7.0.",
+    "slides": {
+     "stem": [
+      29,
+      18
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      32,
+      22,
+      32,
+      32
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w04-lec20/q03_stem.jpg",
    "labs": [
     [
      [
@@ -202,20 +326,67 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Dietary calcium binds oxalate in the gut. When he removed dairy, less calcium was available to bind oxalate, so more oxalate was absorbed and his urine oxalate rose from 38 to 56 mg/day, while urine calcium barely fell. Because oxalate is present in molar excess over calcium in these stones, urine oxalate matters a great deal.</p><p>In the randomized trial of men with idiopathic hypercalciuria and recurrent stones, a normal-calcium diet with reduced animal protein and salt led to fewer recurrences over 5 years than a low-calcium diet. Salt and animal protein raise urinary calcium, and animal protein also lowers urinary citrate, so the plan is about 2 dairy servings a day, less meat, less salt and more fluid.</p>",
+    "html": "<p>Calcium oxalate supersaturation is lowered by working on each urine player. <b>Urine calcium</b> falls with <b>less salt and less animal protein</b>, and with a thiazide if needed. <b>Urine oxalate</b> falls with about <b>2 dairy portions (900 mg) a day</b>, avoiding high oxalate foods such as green leafy vegetables and nuts, and avoiding high dose vitamin C, because <b>calcium in the diet binds oxalate</b> in the gut. Avoiding food calcium is not recommended. In the Borghi trial of men with idiopathic hypercalciuria, a <b>normal calcium, low animal protein, low salt</b> diet had fewer recurrences over 5 years than a low calcium diet.</p><p>This man cut out dairy and his urine oxalate rose from 38 to 56 while his calcium stayed high on a salty, meat-heavy diet. Restoring dietary calcium binds gut oxalate, and cutting salt and animal protein lowers urine calcium.</p>",
     "table": null,
     "why": [
-     "Staying calcium-free keeps oxalate absorption high, and extra protein raises calcium and lowers citrate in urine.",
-     "Spinach and nuts are high-oxalate foods, and without dietary calcium even more of that oxalate is absorbed.",
-     "Cutting protein and salt helps, but calcium restriction still raises oxalate absorption and did worse in the trial.",
-     "High-dose vitamin C is metabolized to oxalate and is on the list of things to avoid.",
+     "Without dairy, gut oxalate stays unbound, and extra protein raises urine calcium and lowers citrate.",
+     "Spinach and nuts are high oxalate foods, which raise urine oxalate further.",
+     "Cutting salt and meat helps, but staying off dairy keeps gut oxalate free and his oxalate high.",
+     "High dose vitamin C raises urine oxalate and is to be avoided.",
      ""
     ],
-    "takeaway": "Calcium oxalate stone formers should keep normal dietary calcium (it binds gut oxalate) and reduce animal protein and salt; a low-calcium diet raises oxalate absorption and recurrence.",
+    "takeaway": "Calcium oxalate stone formers should keep about 2 dairy portions a day to bind gut oxalate and cut salt and animal protein to lower urine calcium; a low calcium diet raises recurrence.",
     "topic": "Diet in calcium oxalate stone formers",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Without dairy, gut oxalate stays unbound, and extra protein raises urine calcium and lowers citrate.",
+      "if_right": "no stone patient; protein loading is the opposite of advice"
+     },
+     {
+      "choice": 1,
+      "why": "Spinach and nuts are high oxalate foods, which raise urine oxalate further.",
+      "if_right": "no stone patient; these foods are on the avoid list"
+     },
+     {
+      "choice": 2,
+      "why": "Cutting salt and meat helps, but staying off dairy keeps gut oxalate free and his oxalate high.",
+      "if_right": "the low calcium arm of the Borghi trial, which had more recurrences"
+     },
+     {
+      "choice": 3,
+      "why": "High dose vitamin C raises urine oxalate and is to be avoided.",
+      "if_right": "no stone patient; high dose vitamin C is on the avoid list"
+     }
+    ],
+    "objective": "Calcium oxalate stone formers should keep normal dietary calcium and reduce salt and animal protein; avoiding food calcium is not recommended.",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33,
+      37,
+      38
+     ],
+     "distractors": [
+      22,
+      22,
+      37,
+      33
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w04-lec20/q04_fig.jpg",
+     "slide": 38,
+     "caption": "Borghi trial: the normal calcium, low protein, low salt diet had fewer recurrences than the low calcium diet."
+    }
+   ],
    "labs": [
     [
      [
@@ -266,18 +437,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>She has hypercalciuria together with hypercalcemia and low serum phosphate. The evaluation of any stone patient begins with a search for systemic disease, and disorders of calcium metabolism come first. A high serum calcium with low phosphate points toward primary hyperparathyroidism, which must be excluded before treating the hypercalciuria as idiopathic.</p><p>Measuring parathyroid hormone is the next step. Thiazides raise serum calcium and would be the wrong move in hypercalcemia, and dietary calcium restriction is not recommended in stone formers.</p>",
+    "html": "<p>The basic evaluation of a stone patient begins with a search for <b>systemic disease</b>. Disorders of calcium metabolism that cause hypercalciuria include <b>hyperparathyroidism</b>, granulomatous disease with vitamin D-driven gut calcium absorption, and <b>idiopathic hypercalciuria</b>, the most common cause. Because a high urine calcium in stone formers <b>requires exclusion of primary hyperparathyroidism</b>, the chemistry panel and serum calcium come before treatment.</p><p>This woman has a high <b>serum calcium of 11.3</b> with a low phosphate, constipation, fatigue and hypercalciuria. Idiopathic hypercalciuria does not raise serum calcium, so this pattern points to the parathyroid. The next step is <b>serum PTH</b>; starting stone drugs first would treat the urine and miss the cause.</p>",
     "table": null,
     "why": [
-     "A thiazide reduces urinary calcium but raises serum calcium, and treating before excluding hyperparathyroidism misses the cause.",
+     "A thiazide treats idiopathic hypercalciuria, and starting it before excluding hyperparathyroidism skips the cause, while thiazides can also raise serum calcium.",
      "",
-     "Avoiding dietary calcium is not recommended and would not address a parathyroid cause.",
-     "KUB is used to follow known large calcium stones, but it does not identify the underlying cause.",
-     "Her citrate is normal, and alkali does not address the hypercalcemia."
+     "Avoiding food calcium is not recommended, and it does not address a high serum calcium.",
+     "KUB follow-up tracks stone size but does not diagnose the cause of hypercalcemia.",
+     "Potassium citrate treats low urinary citrate, and her citrate is normal."
     ],
-    "takeaway": "In a calcium stone former with hypercalciuria and hypercalcemia, exclude primary hyperparathyroidism (measure PTH) before calling the hypercalciuria idiopathic.",
+    "takeaway": "Hypercalcemia with hypercalciuria in a stone former calls for a PTH level to exclude primary hyperparathyroidism before labeling the hypercalciuria idiopathic.",
     "topic": "Evaluation for systemic disease: hyperparathyroidism",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A thiazide treats idiopathic hypercalciuria, and starting it before excluding hyperparathyroidism skips the cause, while thiazides can also raise serum calcium.",
+      "if_right": "a normocalcemic stone former with normal PTH and high urine calcium despite diet"
+     },
+     {
+      "choice": 2,
+      "why": "Avoiding food calcium is not recommended, and it does not address a high serum calcium.",
+      "if_right": "no stone patient; normal dietary calcium is advised"
+     },
+     {
+      "choice": 3,
+      "why": "KUB follow-up tracks stone size but does not diagnose the cause of hypercalcemia.",
+      "if_right": "a large radiopaque calcium stone being followed after treatment"
+     },
+     {
+      "choice": 4,
+      "why": "Potassium citrate treats low urinary citrate, and her citrate is normal.",
+      "if_right": "a calcium stone former with urine citrate below 320 mg/day"
+     }
+    ],
+    "objective": "Evaluate every stone patient for systemic disease; hypercalciuria needs primary hyperparathyroidism excluded before it is called idiopathic.",
+    "slides": {
+     "stem": [
+      25
+     ],
+     "answer": [
+      22,
+      30
+     ],
+     "distractors": [
+      32,
+      22,
+      26,
+      32
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -319,29 +530,68 @@
    "id": "renal-w04-lec20-q06",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 20 slides",
-   "stem": "A 36-year-old man comes to the emergency department with 3 hours of severe, colicky right flank pain radiating to the groin, with nausea. He cannot sit still. Temperature is 37.1 C (98.8 F), blood pressure 148/88 mm Hg, pulse 104/min. Urinalysis shows 30 red blood cells per high-power field (normal 0 to 3) and no leukocytes. He has never had a stone, and the stone composition is unknown.\n\nWhich imaging study best confirms the diagnosis and shows whether there is obstruction?",
+   "stem": "A 45-year-old man had right renal colic 6 months ago. Noncontrast CT then showed a 9-mm stone in the right renal pelvis that was clearly radiopaque, and a fragment he passed was calcium oxalate. He now drinks over 2.5 L a day, takes a thiazide and has changed his diet. He has no pain and his urinalysis shows no blood. His nephrologist wants a quick, low-dose study to track the size of the remaining stone at each visit over the next few years.\n\nWhich imaging study is best suited for this ongoing follow-up?",
    "choices": [
-    "Plain abdominal radiograph (KUB)",
-    "Contrast-enhanced CT of the abdomen and pelvis",
-    "Renal ultrasound with Doppler study",
     "Noncontrast CT with a stone protocol",
-    "Intravenous pyelogram with contrast"
+    "Plain abdominal radiograph (KUB)",
+    "Contrast-enhanced CT of the abdomen",
+    "Intravenous pyelogram with contrast",
+    "Renal ultrasound with Doppler study"
    ],
-   "answer": 3,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>For an acute presentation, noncontrast CT with a stone protocol is the best study. It has the highest sensitivity of any option, detects ureteral stones, shows obstruction (hydronephrosis), and sees stones of every composition, including radiolucent uric acid stones. Its main drawback is the highest radiation dose.</p><p>A KUB is quick with little radiation but is insensitive: it misses radiolucent stones and cannot show obstruction, so it is best for following known large calcium stones. Ultrasound avoids radiation and shows obstruction but has only moderate sensitivity, so it serves as a reasonable screening study.</p>",
-    "table": null,
+    "html": "<p>Each stone imaging study trades sensitivity against radiation. <b>Noncontrast stone-protocol CT</b> has the highest sensitivity and shows obstruction and ureteral stones, but carries the <b>highest radiation dose</b>, so it is best for the <b>acute presentation</b>. <b>KUB</b> is quick with a low dose but is insensitive, misses radiolucent stones and misses obstruction, which makes it <b>best for large calcium stones and ongoing follow-up</b>. Kidney <b>ultrasound</b> has no radiation and shows obstruction but has only moderate sensitivity, so it serves as <b>reasonable screening</b>.</p><p>This man is asymptomatic, with a known 9-mm <b>radiopaque calcium oxalate</b> stone that needs repeated measurement for years. A KUB sees a stone like this, is fast, and keeps the cumulative dose low, so it is the follow-up study of choice. CT would be reserved for a new acute episode.</p>",
+    "table": "<table><tr><th>Study</th><th>Pros</th><th>Cons</th><th>Best use</th></tr><tr><td>KUB</td><td>Quick, low radiation</td><td>Insensitive, misses radiolucent stones and obstruction</td><td>Large calcium stones, follow-up</td></tr><tr><td>Kidney ultrasound</td><td>No radiation, shows obstruction</td><td>Moderate sensitivity</td><td>Screening</td></tr><tr><td>Noncontrast stone-protocol CT</td><td>Highest sensitivity, shows obstruction and ureteral stones</td><td>Highest radiation</td><td>Acute presentation</td></tr></table>",
     "why": [
-     "KUB misses radiolucent stones and obstruction; it is best for follow-up of known large calcium stones.",
-     "Intravenous contrast is not part of the stone protocol and can obscure stones in the collecting system.",
-     "Ultrasound shows obstruction without radiation but has only moderate sensitivity, so it is a screening study.",
+     "CT has the highest radiation dose and is reserved for acute presentations, not years of serial follow-up.",
      "",
-     "An intravenous pyelogram is not among the recommended studies and adds a contrast load."
+     "Contrast is not needed to see stones, and CT adds a high radiation dose.",
+     "A contrast pyelogram is not among the recommended stone studies and adds contrast and radiation.",
+     "Ultrasound has only moderate sensitivity and is used as screening, while a radiopaque calcium stone is tracked well on KUB."
     ],
-    "takeaway": "Noncontrast stone-protocol CT is the best study for acute renal colic (highest sensitivity, shows ureteral stones and obstruction); KUB is for follow-up and ultrasound for radiation-free screening.",
+    "takeaway": "Noncontrast stone-protocol CT is for the acute presentation, KUB for following large radiopaque calcium stones at low dose, and ultrasound for radiation-free screening.",
     "topic": "Imaging choice in acute renal colic",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CT has the highest radiation dose and is reserved for acute presentations, not years of serial follow-up.",
+      "if_right": "a first episode of acute colic with unknown stone type and possible obstruction"
+     },
+     {
+      "choice": 2,
+      "why": "Contrast is not needed to see stones, and CT adds a high radiation dose.",
+      "if_right": "a question about a renal mass rather than a stone"
+     },
+     {
+      "choice": 3,
+      "why": "A contrast pyelogram is not among the recommended stone studies and adds contrast and radiation.",
+      "if_right": "no stone patient; noncontrast studies are the recommended options"
+     },
+     {
+      "choice": 4,
+      "why": "Ultrasound has only moderate sensitivity and is used as screening, while a radiopaque calcium stone is tracked well on KUB.",
+      "if_right": "a pregnant patient or a screening study where radiation must be avoided"
+     }
+    ],
+    "objective": "Choose stone imaging by setting: noncontrast stone-protocol CT for the acute presentation, KUB for large calcium stones and follow-up, ultrasound for radiation-free screening.",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      26,
+      26,
+      25,
+      26
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -360,20 +610,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>After ileal resection, fat is malabsorbed. Normally dietary calcium binds oxalate in the gut lumen as insoluble calcium oxalate, which leaves in the stool. When fatty acids stay in the lumen, they bind calcium instead (saponification), so oxalate is left free and soluble and is absorbed in the colon. Plasma oxalate rises, it is filtered, and urine oxalate climbs, typically into the 50 to 100 mg/day range seen in enteric hyperoxaluria.</p><p>Her chronic diarrhea also explains the low urine volume and low urine citrate, which add to stone risk. Treatment is high fluid intake, a low-oxalate diet and a high-calcium diet with meals so calcium can again act as an oxalate binder.</p>",
-    "table": null,
+    "html": "<p>Urine oxalate levels separate the hyperoxalurias: normal is about 40 mg/day, calcium oxalate stone formers about 50, <b>enteric hyperoxaluria 50 to 100</b>, and primary hyperoxaluria 100 to 200. In bowel disease or after intestinal resection, <b>fat malabsorption</b> leaves unabsorbed <b>fatty acids that bind luminal calcium</b>. Calcium normally binds oxalate in the gut, so with calcium tied up, <b>free oxalate is absorbed</b>, filtered and excreted, forming calcium oxalate stones. Treatment follows the mechanism: high fluids, a low oxalate diet, and a <b>high calcium diet that acts as an oxalate binder</b>.</p><p>This woman has Crohn disease with ileal resection, steatorrhea, a urine oxalate of 88 (enteric range), normal calcium and PTH, and low volume and citrate from her diarrhea. Her high oxalate comes from the gut, not the liver.</p>",
+    "table": "<table><tr><th>Group</th><th>Urine oxalate (mg/24 h)</th><th>Source of excess oxalate</th></tr><tr><td>Normal</td><td>about 40</td><td></td></tr><tr><td>Calcium oxalate stone formers</td><td>about 50</td><td>Diet, high oxalate foods, high dose vitamin C</td></tr><tr><td>Enteric hyperoxaluria</td><td>50 to 100</td><td>Gut absorption after fat malabsorption</td></tr><tr><td>Primary hyperoxaluria type 1</td><td>100 to 200</td><td>Liver: AGT defect turns glyoxylate into oxalate</td></tr></table>",
     "why": [
-     "A hepatic AGT defect is primary hyperoxaluria type 1, a pediatric disease with urine oxalate usually 100 to 200 mg/day.",
-     "Vitamin D excess (as in granulomatous disease) raises calcium absorption and urine calcium, which is normal here.",
+     "A hepatic peroxisomal enzyme defect is primary hyperoxaluria, a pediatric disease with oxalate of 100 to 200 and no bowel disease.",
+     "Excess vitamin D raises calcium absorption and urine calcium, and her calcium is normal.",
      "",
-     "Hepatic oxalate production is not driven by bile acid loss; the problem is increased gut absorption.",
-     "Urease splits urea into ammonia and forms struvite in urine; it does not make oxalate in the gut."
+     "Liver synthesis is not the source of oxalate in malabsorption; the gut absorbs it.",
+     "Urease-producing bacteria form ammonia and struvite in the urinary tract, not oxalate in the gut."
     ],
-    "takeaway": "In enteric hyperoxaluria, fat malabsorption lets fatty acids bind luminal calcium, so free oxalate is absorbed in the colon; dietary calcium acts as an oxalate binder.",
+    "takeaway": "In enteric hyperoxaluria, malabsorbed fatty acids bind gut calcium so free oxalate is absorbed; dietary calcium acts as an oxalate binder.",
     "topic": "Enteric hyperoxaluria: mechanism",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A hepatic peroxisomal enzyme defect is primary hyperoxaluria, a pediatric disease with oxalate of 100 to 200 and no bowel disease.",
+      "if_right": "a child with nephrocalcinosis, urine oxalate near 165 and early renal failure"
+     },
+     {
+      "choice": 1,
+      "why": "Excess vitamin D raises calcium absorption and urine calcium, and her calcium is normal.",
+      "if_right": "a patient with granulomatous disease, high urine calcium and calcium stones"
+     },
+     {
+      "choice": 3,
+      "why": "Liver synthesis is not the source of oxalate in malabsorption; the gut absorbs it.",
+      "if_right": "a genetic liver enzyme defect causing overproduction of oxalate"
+     },
+     {
+      "choice": 4,
+      "why": "Urease-producing bacteria form ammonia and struvite in the urinary tract, not oxalate in the gut.",
+      "if_right": "an infected urinary tract with alkaline urine and struvite stones"
+     }
+    ],
+    "objective": "Enteric hyperoxaluria: fat malabsorption after bowel disease or resection increases intestinal oxalate absorption; treat with fluids, low oxalate and high calcium diet.",
+    "slides": {
+     "stem": [
+      20,
+      35
+     ],
+     "answer": [
+      35,
+      30
+     ],
+     "distractors": [
+      20,
+      30,
+      20,
+      18
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w04-lec20/q07_fig.jpg",
+     "slide": 35,
+     "caption": "Enteric hyperoxaluria: fatty acids bind gut calcium, so oxalate is absorbed and reaches the urine."
+    }
+   ],
    "labs": [
     [
      [
@@ -419,18 +716,60 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A normal anion gap metabolic acidosis with hypokalemia, a urine pH that stays high despite systemic acidosis, nephrocalcinosis and an autoimmune trigger is distal renal tubular acidosis (RTA). The collecting duct cannot secrete acid, so the urine stays alkaline. Meanwhile the chronic acidosis (and the hypokalemia) increases proximal reabsorption of citrate, so urinary citrate falls.</p><p>Citrate is the most important natural inhibitor of stone formation, and an alkaline urine (pH above 6) is the setting in which calcium phosphate precipitates. Together these give the classic calcium phosphate stones and medullary calcification of distal RTA. Calcium oxalate, by contrast, is not affected by urine pH.</p>",
-    "table": null,
+    "html": "<p>Urine pH and citrate decide which stones form. <b>Citrate is the best natural inhibitor</b> of stone formation, and <b>distal renal tubular acidosis</b> is listed among the causes of low urinary citrate, along with diarrhea, hypokalemia and acetazolamide or topiramate. Distal RTA also leaves an inappropriately <b>alkaline urine</b>. Calcium phosphate forms when urine pH is <b>above 6</b>, while calcium oxalate is not affected by pH, and uric acid and cystine need acidic urine.</p><p>This woman has a normal anion gap metabolic acidosis (bicarbonate 16, chloride 112, gap 11), hypokalemia, a urine pH of 6.9 despite the acidosis, a citrate of 85, medullary calcifications and an 80% calcium phosphate stone. <b>Low citrate plus alkaline urine</b> is the combination behind her stones and nephrocalcinosis.</p>",
+    "table": "<table><tr><th>Urine pH</th><th>Favors</th><th>Not affected</th></tr><tr><td>Acidic</td><td>Uric acid, cystine</td><td>Calcium oxalate</td></tr><tr><td>Alkaline</td><td>Calcium phosphate, struvite</td><td>Calcium oxalate</td></tr></table>",
     "why": [
-     "Her urine is alkaline (pH 6.9 during acidosis), and acidic urine does not favor calcium phosphate.",
-     "Her citrate is very low, not high; citrate inhibits rather than promotes stone formation.",
+     "Calcium phosphate forms in alkaline urine, and her urine pH is high despite systemic acidosis.",
+     "Her citrate is 85, far below normal, so high citrate is wrong.",
      "",
-     "Her stone is calcium phosphate, and calcium oxalate formation is not pH dependent.",
-     "Uric acid needs persistently acidic urine, which distal RTA does not produce."
+     "Her stone is calcium phosphate, and calcium oxalate formation is not affected by pH.",
+     "Uric acid needs acidic urine and would be radiolucent, while her stone is radiopaque calcium phosphate."
     ],
-    "takeaway": "Distal RTA causes hypocitraturia and an inappropriately alkaline urine, the combination that produces calcium phosphate stones and nephrocalcinosis.",
+    "takeaway": "Distal RTA causes low urinary citrate with an inappropriately alkaline urine, the combination that produces calcium phosphate stones and nephrocalcinosis.",
     "topic": "Distal RTA, hypocitraturia and calcium phosphate stones",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Calcium phosphate forms in alkaline urine, and her urine pH is high despite systemic acidosis.",
+      "if_right": "a uric acid or cystine stone in a patient with low urine pH"
+     },
+     {
+      "choice": 1,
+      "why": "Her citrate is 85, far below normal, so high citrate is wrong.",
+      "if_right": "a patient on potassium citrate with high urine citrate and alkaline urine"
+     },
+     {
+      "choice": 3,
+      "why": "Her stone is calcium phosphate, and calcium oxalate formation is not affected by pH.",
+      "if_right": "a Crohn patient with high urine oxalate and a calcium oxalate stone"
+     },
+     {
+      "choice": 4,
+      "why": "Uric acid needs acidic urine and would be radiolucent, while her stone is radiopaque calcium phosphate.",
+      "if_right": "an obese diabetic with a radiolucent stone and urine pH near 5"
+     }
+    ],
+    "objective": "Distal renal tubular acidosis lowers urinary citrate and leaves an alkaline urine, the setting for calcium phosphate stones.",
+    "slides": {
+     "stem": [
+      28,
+      30
+     ],
+     "answer": [
+      23,
+      30,
+      22
+     ],
+     "distractors": [
+      22,
+      22,
+      28,
+      22
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -488,18 +827,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His only abnormality is high urinary calcium with normal serum calcium and parathyroid hormone, so primary hyperparathyroidism is excluded and this is idiopathic hypercalciuria, the most common cause of hypercalciuria in stone formers. Diet and fluid measures are already in place, so the next lever is a drug that lowers urinary calcium.</p><p>Thiazide diuretics reduce urinary calcium excretion and are used for calcium stones when blood pressure is not low; his hypertension makes this an even better fit. Potassium citrate is chosen when citrate is low, which his is not.</p>",
-    "table": null,
+    "html": "<p>Stone-specific therapy targets the abnormal urine value. For calcium-based stones the tools are the <b>stone diet</b>, <b>thiazide diuretics if blood pressure is not low</b> (they lower urinary calcium), <b>potassium citrate</b> to raise citrate, and a xanthine oxidase inhibitor only if there is hyperuricosuria. <b>Idiopathic hypercalciuria</b> is the most common cause of high urine calcium, but primary hyperparathyroidism and vitamin D excess must be excluded first.</p><p>This man has recurrent calcium oxalate stones despite good fluid intake, dairy, and less salt and meat. His serum calcium and PTH are normal, so hyperparathyroidism is excluded, and his only abnormal value is a <b>urine calcium of 360</b>; oxalate, citrate and pH are normal. His blood pressure of 146/90 also leaves room for a diuretic, making <b>hydrochlorothiazide</b> the drug that targets the abnormality.</p>",
+    "table": "<table><tr><th>Urine abnormality</th><th>Drug</th><th>Effect</th></tr><tr><td>High calcium</td><td>Thiazide (if BP allows)</td><td>Lowers urinary calcium</td></tr><tr><td>Low citrate</td><td>Potassium citrate</td><td>Raises citrate (and pH; caution with calcium phosphate)</td></tr><tr><td>High uric acid</td><td>Xanthine oxidase inhibitor</td><td>Lowers uric acid excretion</td></tr><tr><td>Primary hyperoxaluria type 1</td><td>Lumasiran</td><td>Silences glycolate oxidase</td></tr></table>",
     "why": [
-     "Potassium citrate raises urinary citrate, but his citrate is already normal and calcium is the problem.",
-     "A xanthine oxidase inhibitor is for hyperuricosuria or uric acid stones, which he does not have.",
-     "A loop diuretic increases urinary calcium excretion and would worsen his stones.",
-     "Lumasiran treats primary hyperoxaluria type 1 by silencing glycolate oxidase; his oxalate is normal.",
+     "Potassium citrate treats low urinary citrate, and his citrate is normal at 520.",
+     "Allopurinol is for hyperuricosuria, which he does not have.",
+     "A loop diuretic raises urine calcium, worsening the abnormality.",
+     "Lumasiran treats primary hyperoxaluria type 1, and his oxalate is normal.",
      ""
     ],
-    "takeaway": "For idiopathic hypercalciuria with recurrent calcium stones despite diet, a thiazide diuretic lowers urinary calcium (if blood pressure allows).",
+    "takeaway": "In recurrent calcium stones with hypercalciuria despite diet, and normal PTH, a thiazide diuretic lowers urinary calcium if blood pressure allows.",
     "topic": "Idiopathic hypercalciuria: drug therapy",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Potassium citrate treats low urinary citrate, and his citrate is normal at 520.",
+      "if_right": "a calcium stone former with urine citrate below 320 mg/day"
+     },
+     {
+      "choice": 1,
+      "why": "Allopurinol is for hyperuricosuria, which he does not have.",
+      "if_right": "a calcium stone former with high urine uric acid"
+     },
+     {
+      "choice": 2,
+      "why": "A loop diuretic raises urine calcium, worsening the abnormality.",
+      "if_right": "a hypercalcemic patient needing calcium excretion increased"
+     },
+     {
+      "choice": 3,
+      "why": "Lumasiran treats primary hyperoxaluria type 1, and his oxalate is normal.",
+      "if_right": "a child with an AGT defect and urine oxalate of 100 to 200"
+     }
+    ],
+    "objective": "For hypercalciuria with recurrent calcium stones despite diet, thiazide diuretics lower urinary calcium when blood pressure allows.",
+    "slides": {
+     "stem": [
+      30,
+      31
+     ],
+     "answer": [
+      32,
+      22
+     ],
+     "distractors": [
+      32,
+      32,
+      22,
+      20
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -557,18 +937,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A child with calcium oxalate stones, nephrocalcinosis, early loss of kidney function, no bowel disease and urine oxalate in the 100 to 200 mg/day range has primary hyperoxaluria type 1. A defect in the hepatic peroxisomal enzyme AGT means glyoxylate is not detoxified to glycine and is converted to oxalate instead. The liver overproduces oxalate, which deposits in the kidney and leads to early renal failure.</p><p>The old treatment was combined kidney and liver transplant. Lumasiran, a small interfering RNA, silences the gene for glycolate oxidase, the enzyme upstream that makes glyoxylate. With less glyoxylate, less oxalate is made.</p>",
+    "html": "<p>In <b>primary hyperoxaluria type 1</b>, a defect in the <b>hepatic peroxisomal enzyme AGT</b> means glyoxylate is not detoxified to glycine and is converted to <b>oxalate</b> instead. Urine oxalate runs <b>100 to 200 mg/day</b>, above the 50 to 100 of enteric hyperoxaluria. It presents mostly in children with <b>nephrocalcinosis</b> and oxalate deposition leading to early renal failure. Treatment used to be combined kidney and liver transplant; <b>lumasiran</b>, a small interfering RNA, <b>silences the gene for glycolate oxidase</b>, the enzyme upstream that makes glyoxylate, and prevents the disease.</p><p>This 6-year-old has nephrocalcinosis, a urine oxalate of 165, reduced kidney function, no bowel disease and a confirmed hepatic peroxisomal defect. Lumasiran does not fix AGT; it <b>shrinks the glyoxylate supply</b> so less oxalate forms.</p>",
     "table": null,
     "why": [
      "",
-     "The drug does not replace AGT; it works upstream by reducing glyoxylate production.",
-     "Binding gut oxalate with dietary calcium treats enteric hyperoxaluria; in this disease the oxalate is made in the liver.",
-     "The drug acts in the liver on oxalate production, not on renal handling of oxalate.",
-     "Raising citrate is the mechanism of potassium citrate, not of a small interfering RNA."
+     "Lumasiran silences a gene; it does not replace the defective AGT enzyme.",
+     "Binding gut oxalate helps enteric hyperoxaluria, but his oxalate comes from the liver.",
+     "The drug acts in the liver on oxalate production, not on tubular handling.",
+     "Raising citrate is the action of potassium citrate, not of an siRNA."
     ],
-    "takeaway": "Primary hyperoxaluria type 1 is a hepatic AGT defect that turns glyoxylate into oxalate (urine oxalate 100 to 200 mg/day, nephrocalcinosis, early renal failure); lumasiran silences glycolate oxidase.",
+    "takeaway": "Primary hyperoxaluria type 1 is a hepatic AGT defect that diverts glyoxylate to oxalate (100 to 200 mg/day, childhood nephrocalcinosis), and lumasiran silences glycolate oxidase to cut glyoxylate production.",
     "topic": "Primary hyperoxaluria type 1",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Lumasiran silences a gene; it does not replace the defective AGT enzyme.",
+      "if_right": "a therapy that restores AGT, such as the older liver transplant"
+     },
+     {
+      "choice": 2,
+      "why": "Binding gut oxalate helps enteric hyperoxaluria, but his oxalate comes from the liver.",
+      "if_right": "a Crohn patient with fat malabsorption, treated with a high calcium diet"
+     },
+     {
+      "choice": 3,
+      "why": "The drug acts in the liver on oxalate production, not on tubular handling.",
+      "if_right": "no stone patient; tubular oxalate handling is not a treatment target"
+     },
+     {
+      "choice": 4,
+      "why": "Raising citrate is the action of potassium citrate, not of an siRNA.",
+      "if_right": "a calcium stone former with low urine citrate"
+     }
+    ],
+    "objective": "Primary hyperoxaluria type 1: hepatic AGT defect turns glyoxylate into oxalate, causing childhood nephrocalcinosis and early renal failure; lumasiran silences glycolate oxidase.",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      36,
+      20,
+      22
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -616,18 +1035,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Her treatment worked on its targets: citrate is now normal and urinary calcium fell on the thiazide. But potassium citrate is an alkali, and her urine pH rose from 6.2 to 7.4. Calcium phosphate forms in the setting of an elevated urine pH (above 6), so the stone type shifted from calcium oxalate to calcium phosphate. That is why the lecture lists potassium citrate with a caution for calcium phosphate stones.</p><p>The tempting answers each miss one link. Thiazides lower, not raise, urinary calcium (and hers fell). An alkaline urine also suggests struvite, but the culture is sterile and the stone is hydroxyapatite, not magnesium ammonium phosphate. Calcium oxalate formation is not affected by urine pH, so alkalinization does not explain more oxalate stones.</p>",
-    "table": null,
+    "html": "<p><b>Citrate is the best natural inhibitor</b> of stone formation, and <b>potassium citrate</b> raises it, which is why it is used for calcium stones. But urine pH has different effects on different stones: <b>calcium oxalate is not affected by pH</b>, while <b>basic urine increases the risk of calcium phosphate</b> and infection stones, and calcium phosphate forms when pH is above 6. Potassium citrate therefore carries a stated <b>caution with calcium phosphate stones</b>. Thiazides, by contrast, lower urinary calcium.</p><p>On treatment this woman's citrate rose to 640 and her calcium fell to 150, both as intended, but her urine pH climbed to 7.4 with a sterile culture. Her new stone is 70% calcium phosphate, which defines a calcium phosphate stone. The alkali <b>raised urine pH into the phosphate-precipitating range</b>, shifting her stone type.</p>",
+    "table": "<table><tr><th>Treatment</th><th>Intended effect</th><th>Effect on urine pH</th><th>Stone risk it can raise</th></tr><tr><td>Potassium citrate</td><td>Raises citrate</td><td>Raises pH</td><td>Calcium phosphate</td></tr><tr><td>Thiazide</td><td>Lowers urinary calcium</td><td>No pH effect discussed</td><td>None</td></tr></table>",
     "why": [
-     "Thiazides reduce urinary calcium, and her 24-hour calcium actually fell from 230 to 150 mg/day.",
-     "Struvite needs a urease-producing infection; her culture is sterile and the stone is calcium phosphate.",
+     "Thiazides lower urinary calcium, and her calcium fell from 230 to 150.",
+     "Her culture shows no growth, so there is no urease-producing infection.",
      "",
-     "Citrate is the main inhibitor of stone formation; higher citrate does not itself form stones.",
-     "Calcium oxalate is not pH dependent, and the new stone is calcium phosphate, not oxalate."
+     "Citrate is an inhibitor of stone formation, not a component that precipitates.",
+     "Calcium oxalate formation is not affected by urine pH."
     ],
-    "takeaway": "Potassium citrate raises urinary citrate but also urine pH; an alkaline urine favors calcium phosphate stones, so use it with caution in calcium phosphate stone formers.",
+    "takeaway": "Potassium citrate raises urinary citrate but also urine pH, and an alkaline urine favors calcium phosphate stones, so it is used with caution in calcium phosphate formers.",
     "topic": "Potassium citrate and calcium phosphate stones",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Thiazides lower urinary calcium, and her calcium fell from 230 to 150.",
+      "if_right": "a patient on a loop diuretic with rising urine calcium"
+     },
+     {
+      "choice": 1,
+      "why": "Her culture shows no growth, so there is no urease-producing infection.",
+      "if_right": "an alkaline urine with a positive culture and struvite crystals"
+     },
+     {
+      "choice": 3,
+      "why": "Citrate is an inhibitor of stone formation, not a component that precipitates.",
+      "if_right": "no stone patient; citrate inhibits crystallization"
+     },
+     {
+      "choice": 4,
+      "why": "Calcium oxalate formation is not affected by urine pH.",
+      "if_right": "a high urine oxalate after bowel resection with a calcium oxalate stone"
+     }
+    ],
+    "objective": "Potassium citrate raises urinary citrate but also urine pH, so it is used with caution in calcium phosphate stone formers.",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      32,
+      22,
+      28
+     ],
+     "distractors": [
+      22,
+      18,
+      21,
+      22
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -675,20 +1135,68 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Stones invisible on KUB but seen on CT are radiolucent, which here means uric acid. The key lab is not the uric acid excretion, which is normal (480 mg/day), but the persistently low urine pH (5.1) with low urinary ammonium. Insulin resistance impairs ammoniagenesis in the proximal tubule, so less ammonia (NH3) is available to buffer secreted hydrogen ions as ammonium. More acid stays free, net acid is excreted as a lower urine pH, and at that pH urate is protonated to poorly soluble uric acid.</p><p>This is why uric acid stones are so common in diabetes and why they respond well to potassium citrate. The diet and family history of gout tempt toward overproduction, but his excretion is normal, his volume is adequate, and his citrate is normal.</p>",
+    "html": "<p>Uric acid solubility depends far more on <b>urine pH</b> than on how much uric acid is excreted. In <b>insulin resistance</b>, the kidney's <b>ammoniagenesis is impaired</b>, so hydrogen ion secreted into the tubular lumen is not trapped as ammonium (NH3 plus H+ to NH4+). Net acid excretion leaves as free acid, the urine stays <b>persistently acidic</b>, and uric acid precipitates. Low urine volume and a high purine diet add risk, but diabetes and obesity drive the acidic urine.</p><p>This man has diabetes and obesity, radiolucent stones (seen on CT, not KUB), a urine pH of 5.1, a <b>low urine ammonium</b> of 12, and <b>normal uric acid excretion</b>, volume and citrate. The finding that decides it is the low ammonium with a low pH: <b>unbuffered secreted acid</b>, not uric acid overproduction, explains his stones.</p>",
     "table": null,
     "why": [
-     "A high-purine diet raises uric acid excretion, but his 24-hour uric acid is normal; the pH is the problem.",
-     "His urinary citrate is normal, so loss of the main inhibitor does not explain these stones.",
-     "His urine volume is adequate, and calcium oxalate stones are radiopaque, so they would show on KUB.",
+     "His uric acid excretion is normal at 480, so diet has not pushed excretion above solubility.",
+     "His citrate is normal at 410.",
+     "His volume is adequate at 2.1 L and his stones are radiolucent, not calcium oxalate.",
      "",
-     "Overproduction would raise urinary uric acid well above normal, and his excretion is within range."
+     "Normal uric acid excretion argues against inherited urate overproduction."
     ],
-    "takeaway": "In insulin resistance and diabetes, impaired renal ammoniagenesis leaves urine persistently acidic, so uric acid precipitates even when uric acid excretion is normal.",
+    "takeaway": "In insulin resistance, impaired renal ammoniagenesis leaves secreted acid unbuffered, so the urine stays acidic and uric acid precipitates even with normal uric acid excretion.",
     "topic": "Uric acid stones: mechanism in insulin resistance",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His uric acid excretion is normal at 480, so diet has not pushed excretion above solubility.",
+      "if_right": "a patient with urine uric acid above 700 mg/day on a high purine diet"
+     },
+     {
+      "choice": 1,
+      "why": "His citrate is normal at 410.",
+      "if_right": "a calcium stone former with urine citrate below 320 mg/day"
+     },
+     {
+      "choice": 2,
+      "why": "His volume is adequate at 2.1 L and his stones are radiolucent, not calcium oxalate.",
+      "if_right": "a radiopaque calcium oxalate stone with urine volume near 1.3 L"
+     },
+     {
+      "choice": 4,
+      "why": "Normal uric acid excretion argues against inherited urate overproduction.",
+      "if_right": "a disorder of purine metabolism with very high urine uric acid"
+     }
+    ],
+    "objective": "Uric acid stones: acidic urine from impaired ammoniagenesis in insulin resistance, radiolucent, very responsive to potassium citrate.",
+    "slides": {
+     "stem": [
+      13,
+      19
+     ],
+     "answer": [
+      19,
+      18,
+      30
+     ],
+     "distractors": [
+      18,
+      22,
+      24,
+      30
+     ]
+    },
+    "deck": "20 Kidney Stones",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w04-lec20/q12_fig.jpg",
+     "slide": 19,
+     "caption": "Insulin resistance impairs ammoniagenesis, so secreted acid is not buffered and the urine stays acidic."
+    }
+   ],
    "labs": [
     [
      [

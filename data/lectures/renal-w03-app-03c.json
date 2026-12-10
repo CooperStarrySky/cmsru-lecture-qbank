@@ -20,18 +20,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Edema has a short list of organ system causes: the heart (heart failure), the liver (cirrhosis), the kidney (nephrotic syndrome) and the endocrine system (hypothyroidism). The workshop approach is to use the history, exam and labs to cross each one off. A normal jugular venous pressure and clear lungs argue against heart failure, the absence of a fluid wave and stigmata of liver disease argues against cirrhosis, and the lack of cold intolerance or fatigue with a normal thyroid-stimulating hormone argues against hypothyroidism.</p><p>What remains is the kidney. Foamy urine, protein above 3.5 g per day and a low serum albumin with edema define nephrotic syndrome. A bland urine with no blood and a normal creatinine points away from a nephritic process, which would show hematuria and often a rising creatinine.</p>",
-    "table": "<table><tr><th>System</th><th>Cause of edema</th><th>Finding that argues against it here</th></tr><tr><td>Cardiovascular</td><td>Heart failure</td><td>Normal jugular venous pressure, clear lungs</td></tr><tr><td>Gastrointestinal</td><td>Cirrhosis</td><td>No fluid wave</td></tr><tr><td>Endocrine</td><td>Hypothyroidism</td><td>No cold intolerance, normal TSH</td></tr><tr><td>Renal</td><td>Nephrotic syndrome</td><td>Supported: protein above 3.5 g/day</td></tr></table>",
+    "html": "<p>Bilateral edema has a <b>differential by organ system</b>: heart failure, decompensated cirrhosis, hypothyroidism and nephrotic syndrome. Each has a bedside test. Heart failure raises the <b>jugular venous pressure</b> and causes orthopnea, cirrhosis brings ascites with a fluid wave and stigmata of liver disease, and hypothyroidism brings cold intolerance and fatigue. Nephrotic syndrome is defined by <b>proteinuria above 3.5 g/day</b> with low serum albumin, and the patient often notices foamy urine.</p><p>Here the JVP is normal at 6 cm H2O, there is no fluid wave, the TSH is normal and she has no cold intolerance, so the three non-renal causes are each argued against. The decisive finding is the <b>4.6 g/day of protein with an albumin of 2.4 g/dL</b> and no hematuria, which is the nephrotic pattern rather than nephritic. The next step in an adult is a biopsy, because the cause (minimal change, FSGS, membranous, diabetic, paraprotein) decides treatment.</p>",
+    "table": "<table><tr><th>Cause of edema</th><th>Finding that supports it</th><th>Finding here</th></tr><tr><td>Acute decompensated heart failure</td><td>High JVP, orthopnea, dyspnea</td><td>JVP 6 cm, no orthopnea</td></tr><tr><td>Decompensated cirrhosis</td><td>Fluid wave, stigmata of liver disease</td><td>No fluid wave or spider angiomas</td></tr><tr><td>Hypothyroidism</td><td>Cold intolerance, fatigue, high TSH</td><td>Normal TSH, no symptoms</td></tr><tr><td>Nephrotic syndrome</td><td>Proteinuria above 3.5 g/day, low albumin</td><td>4.6 g/day, albumin 2.4</td></tr></table>",
     "why": [
-     "A normal jugular venous pressure, no orthopnea and clear lungs argue against heart failure.",
-     "No fluid wave or liver stigmata, and heavy proteinuria would not come from the liver.",
-     "No cold intolerance or fatigue, and the thyroid-stimulating hormone is normal.",
+     "Her JVP is normal, her lungs are clear and she denies orthopnea or dyspnea, which argues against volume overload from the heart.",
+     "She has no fluid wave or spider angiomas, so there is no sign of portal hypertension or liver failure.",
+     "Her TSH is normal and she has no cold intolerance or fatigue.",
      "",
-     "Nephritic syndrome shows hematuria; her urine has no blood and her creatinine is normal."
+     "Her urine has no blood and her creatinine is normal, so there is no nephritic picture of hematuria with a falling GFR."
     ],
-    "takeaway": "In a patient with edema, a normal jugular venous pressure, no ascites, normal thyroid function and proteinuria above 3.5 g/day point to nephrotic syndrome.",
+    "takeaway": "Edema with a normal JVP, no ascites, normal thyroid function and proteinuria above 3.5 g/day with low albumin is nephrotic syndrome.",
     "topic": "Approach to edema: nephrotic syndrome",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Her JVP is normal, her lungs are clear and she denies orthopnea or dyspnea, which argues against volume overload from the heart.",
+      "if_right": "an elevated JVP, orthopnea and crackles with only trace proteinuria"
+     },
+     {
+      "choice": 1,
+      "why": "She has no fluid wave or spider angiomas, so there is no sign of portal hypertension or liver failure.",
+      "if_right": "ascites with a fluid wave, spider angiomas and a low albumin with a bland urinalysis"
+     },
+     {
+      "choice": 2,
+      "why": "Her TSH is normal and she has no cold intolerance or fatigue.",
+      "if_right": "cold intolerance, fatigue and a high TSH with a normal urinalysis"
+     },
+     {
+      "choice": 4,
+      "why": "Her urine has no blood and her creatinine is normal, so there is no nephritic picture of hematuria with a falling GFR.",
+      "if_right": "hematuria with dysmorphic red cells, hypertension and a rising creatinine with sub-nephrotic proteinuria"
+     }
+    ],
+    "objective": "Use the history, exam and labs to narrow the differential of edema to nephrotic syndrome.",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -68,31 +107,81 @@
    "id": "renal-w03-app-03c-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03C slides",
-   "stem": "A 49-year-old man has 3 months of leg edema and foamy urine. He takes no medications and has no history of diabetes, hepatitis or cancer. Urinalysis shows 4+ protein and no blood. A kidney biopsy shows glomeruli with diffusely thickened capillary walls on light microscopy and small projections of basement membrane between deposits on silver stain. Immunofluorescence shows granular IgG along the capillary loops, and staining for the phospholipase A2 receptor is positive. Electron microscopy shows deposits on the outer (podocyte) side of the basement membrane.\n\n[[labs 0]]\n\nWhich of the following is the most likely diagnosis?",
+   "stem": "A 49-year-old man has 3 months of leg edema and foamy urine. He takes no medications and has no history of diabetes, lupus, hepatitis or cancer. Urinalysis shows 4+ protein and no blood. A kidney biopsy is performed. Light microscopy shows diffusely thickened capillary walls without hypercellularity, and the silver stain is shown. Immunofluorescence shows granular IgG along the capillary loops.\n\n[[labs 0]]\n\nAn autoantibody against which of the following is most likely responsible for his disease?",
    "choices": [
-    "Minimal change disease",
-    "Focal segmental glomerulosclerosis",
-    "IgA nephropathy",
-    "Diabetic nephropathy",
-    "Membranous nephropathy"
+    "Type IV collagen in the glomerular basement membrane",
+    "Myeloperoxidase in neutrophils",
+    "Double-stranded DNA",
+    "Phospholipase A2 receptor on podocytes",
+    "Cryoglobulins formed with hepatitis C antigens"
    ],
-   "answer": 4,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>This man has nephrotic syndrome, and the adult differential includes minimal change disease, focal segmental glomerulosclerosis, membranous nephropathy, diabetic nephropathy and paraprotein disease. The biopsy decides it. Thick capillary walls with silver-stained basement membrane spikes, granular IgG along the loops, and deposits on the subepithelial (podocyte) side of the basement membrane are the picture of membranous nephropathy.</p><p>Positive phospholipase A2 receptor staining clinches it: antibodies against this podocyte antigen form the subepithelial immune complexes in primary membranous nephropathy. The workshop key named subepithelial deposits and PLA2R staining as the two findings that make the diagnosis.</p>",
-    "table": "<table><tr><th>Disease</th><th>Light microscopy</th><th>Immunofluorescence</th><th>Electron microscopy</th></tr><tr><td>Membranous</td><td>Thick capillary walls, spikes on silver</td><td>Granular IgG, PLA2R positive</td><td>Subepithelial deposits</td></tr><tr><td>Minimal change</td><td>Normal</td><td>Negative</td><td>Foot process effacement</td></tr><tr><td>Diabetic</td><td>Nodular mesangial sclerosis</td><td>Linear nonspecific IgG</td><td>Thick basement membrane</td></tr></table>",
+    "html": "<p>Membranous nephropathy is a leading cause of <b>nephrotic syndrome in adults</b>. Immune complexes form on the outer surface of the basement membrane, under the podocytes, so light microscopy shows <b>diffusely thickened capillary walls without hypercellularity</b>. New basement membrane grows up between the deposits, and on a silver stain (which turns the membrane black) this looks like spikes and rings around pale gaps. Immunofluorescence shows <b>granular IgG along the capillary loops</b>, and electron microscopy shows <b>subepithelial deposits</b>. The primary form is autoimmune, with antibodies to the <b>phospholipase A2 receptor (PLA2R)</b> on podocytes, which can be stained on the biopsy.</p><p>This man is nephrotic with normal complement, no hematuria, no drugs and no history of lupus, hepatitis or cancer, so a secondary cause is unlikely and the thick, spiked loops with granular capillary-wall IgG point to primary membranous disease and anti-PLA2R.</p>",
+    "table": "<table><tr><th>Disease</th><th>Light microscopy</th><th>Immunofluorescence</th><th>Electron microscopy</th></tr><tr><td>Membranous nephropathy</td><td>Diffusely thick capillary walls, silver-stain spikes</td><td>Granular IgG along loops, PLA2R positive</td><td>Subepithelial deposits</td></tr><tr><td>IgA nephropathy</td><td>Mesangial expansion and hypercellularity</td><td>Dominant mesangial IgA</td><td>Mesangial deposits</td></tr><tr><td>Pauci-immune (ANCA) GN</td><td>Necrosis and crescents</td><td>Little or no immunoglobulin or complement</td><td>No deposits</td></tr><tr><td>Lupus nephritis</td><td>Varies by class</td><td>Full house (IgG, IgA, IgM, C3, C1q)</td><td>Deposits, site by class</td></tr><tr><td>Diabetic nephropathy</td><td>Thick basement membranes, PAS-positive mesangial nodules</td><td>No immune complexes</td><td>Thick basement membranes</td></tr></table>",
     "why": [
-     "Minimal change disease looks normal on light microscopy with negative immunofluorescence; only podocyte foot process effacement on electron microscopy.",
-     "Focal segmental glomerulosclerosis shows segmental scarring of some glomeruli without immune complex deposits.",
-     "IgA nephropathy shows mesangial IgA deposits and usually presents with hematuria.",
-     "Diabetic nephropathy shows nodular mesangial sclerosis in a patient with long-standing diabetes; he has none.",
-     ""
+     "Anti-GBM antibodies give linear IgG with crescents and a nephritic, rapidly progressive picture, not nephrotic syndrome with granular deposits.",
+     "ANCA disease is pauci-immune, so there would be no granular IgG and the presentation would be nephritic with crescents.",
+     "Lupus nephritis produces full-house staining with low complement, and he has normal C3 and C4 and no lupus features.",
+     "",
+     "Cryoglobulinemic GN needs hepatitis C or circulating cryoglobulins and typically low complement and hematuria, none of which he has."
     ],
-    "takeaway": "Subepithelial deposits with granular IgG and phospholipase A2 receptor staining identify primary membranous nephropathy as the cause of adult nephrotic syndrome.",
+    "takeaway": "Membranous nephropathy shows thick capillary loops with silver-stain spikes, granular capillary-wall IgG and subepithelial deposits; the primary form is anti-PLA2R autoimmunity.",
     "topic": "Membranous nephropathy: biopsy findings",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-GBM antibodies give linear IgG with crescents and a nephritic, rapidly progressive picture, not nephrotic syndrome with granular deposits.",
+      "if_right": "linear IgG along the basement membrane with crescents, hemoptysis and a rapidly rising creatinine"
+     },
+     {
+      "choice": 1,
+      "why": "ANCA disease is pauci-immune, so there would be no granular IgG and the presentation would be nephritic with crescents.",
+      "if_right": "crescentic glomerulonephritis with little or no immunoglobulin on immunofluorescence"
+     },
+     {
+      "choice": 2,
+      "why": "Lupus nephritis produces full-house staining with low complement, and he has normal C3 and C4 and no lupus features.",
+      "if_right": "full-house immunofluorescence with low C3 and C4 in a young woman with rash and arthritis"
+     },
+     {
+      "choice": 4,
+      "why": "Cryoglobulinemic GN needs hepatitis C or circulating cryoglobulins and typically low complement and hematuria, none of which he has.",
+      "if_right": "hematuria, low complement and positive hepatitis C serology with circulating cryoglobulins"
+     }
+    ],
+    "objective": "Identify membranous nephropathy on biopsy and its PLA2R autoantibody as a cause of adult nephrotic syndrome.",
+    "slides": {
+     "stem": [
+      3,
+      5,
+      6
+     ],
+     "answer": [
+      5,
+      6,
+      7
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      9
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03c/q02_fig.jpg",
+     "slide": 7,
+     "caption": "Electron microscopy: dark immune deposits sit on the outer, podocyte side of the basement membrane."
+    }
+   ],
+   "stem_image": "img/renal-w03-app-03c/q02_stem.jpg",
    "labs": [
     [
      [
@@ -114,6 +203,11 @@
       "Urine protein (24-hour)",
       "6,200 mg/day",
       "less than 150 mg/day"
+     ],
+     [
+      "C3 and C4",
+      "normal",
+      "C3 90 to 180, C4 10 to 40 mg/dL"
      ]
     ]
    ]
@@ -133,18 +227,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>His vasculitis is quiet (no hematuria, stable creatinine), so the protein still in the urine reflects scarred, hyperfiltering glomeruli rather than active inflammation. More immunosuppression is not the answer; lowering intraglomerular pressure is.</p><p>The workshop lists ACE inhibitors or angiotensin receptor blockers, SGLT2 inhibitors after the acute immunosuppressive phase is over, and nonsteroidal mineralocorticoid receptor antagonists. He is already on maximal losartan and his induction is complete, so an SGLT2 inhibitor is the next step. The goal is the lowest proteinuria reachable without hypotension, hyperkalemia or acute kidney injury.</p>",
+    "html": "<p>After induction controls glomerular inflammation, the remaining goal is to <b>reduce residual proteinuria</b>, because ongoing protein leak drives progressive scarring. The tools are layered: an <b>ACE inhibitor or ARB</b>, an <b>SGLT2 inhibitor added after the acute immunosuppressive phase</b> is complete, and a <b>nonsteroidal mineralocorticoid receptor antagonist</b>. The target is the lowest proteinuria achievable without hypotension, hyperkalemia or AKI.</p><p>This man finished induction 4 months ago, his hematuria has resolved and his creatinine is stable, so the disease is quiet, yet he still leaks 1.1 g/day on maximal losartan with a normal potassium. The next layer is an SGLT2 inhibitor. More immunosuppression is not indicated when the sediment is bland, because residual proteinuria here reflects scarring, not activity.</p>",
     "table": null,
     "why": [
-     "Steroid pulses treat active nephritis; his sediment is bland.",
+     "Pulse steroids treat active inflammation, and his sediment is bland with stable creatinine.",
      "",
-     "Plasma exchange is not used to treat residual proteinuria in quiet disease.",
-     "More immunosuppression does not fix proteinuria from scarred glomeruli and adds infection risk.",
-     "A thiazide lowers blood pressure but is not one of the antiproteinuric agents the workshop lists."
+     "Plasma exchange is a rescue for severe active disease, not a treatment of stable residual proteinuria.",
+     "Cyclophosphamide is an induction agent for active vasculitis, and his disease is in remission.",
+     "A thiazide lowers blood pressure and volume but is not one of the antiproteinuric layers, and his pressure is at goal."
     ],
-    "takeaway": "After induction for glomerulonephritis, residual proteinuria is treated with RAAS blockade, an SGLT2 inhibitor and a nonsteroidal mineralocorticoid receptor antagonist, aiming for the lowest tolerated level.",
+    "takeaway": "After induction, residual proteinuria is treated with maximal ACE inhibitor or ARB, then an SGLT2 inhibitor and a nonsteroidal MRA, to the lowest tolerated level.",
     "topic": "Residual proteinuria after induction",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Pulse steroids treat active inflammation, and his sediment is bland with stable creatinine.",
+      "if_right": "a relapse with new hematuria, red cell casts and a rising creatinine"
+     },
+     {
+      "choice": 2,
+      "why": "Plasma exchange is a rescue for severe active disease, not a treatment of stable residual proteinuria.",
+      "if_right": "active anti-GBM disease or severe crescentic disease with a rapidly rising creatinine"
+     },
+     {
+      "choice": 3,
+      "why": "Cyclophosphamide is an induction agent for active vasculitis, and his disease is in remission.",
+      "if_right": "new ANCA-associated crescentic GN needing induction"
+     },
+     {
+      "choice": 4,
+      "why": "A thiazide lowers blood pressure and volume but is not one of the antiproteinuric layers, and his pressure is at goal.",
+      "if_right": "uncontrolled hypertension with edema despite RAAS blockade"
+     }
+    ],
+    "objective": "Treat residual proteinuria after induction with RAAS blockade, an SGLT2 inhibitor and a nonsteroidal mineralocorticoid receptor antagonist, aiming for the lowest tolerated level.",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      8,
+      8,
+      8
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -181,31 +314,72 @@
    "id": "renal-w03-app-03c-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03C slides",
-   "stem": "A 33-year-old woman is referred for chronic kidney disease found during treatment of hypertension diagnosed 2 years ago. She has no rash, joint pain, hearing loss, sinus disease or hemoptysis. Blood pressure on lisinopril is 132/78 mm Hg. Urinalysis shows 2+ blood and 2+ protein. A kidney biopsy shows mesangial expansion and hypercellularity on light microscopy, and immunofluorescence shows dominant granular staining in the mesangium.\n\n[[labs 0]]\n\nWhich immunoglobulin is most likely seen in the mesangial deposits?",
+   "stem": "A 33-year-old woman is referred for chronic kidney disease found during treatment of hypertension diagnosed 2 years ago. She has no rash, joint pain, hearing loss, sinus disease or hemoptysis. Blood pressure on lisinopril is 132/78 mm Hg. Urinalysis shows 2+ blood and 2+ protein. A kidney biopsy shows mesangial expansion and hypercellularity on light microscopy without crescents. Immunofluorescence for the dominant deposit is shown.\n\n[[labs 0]]\n\nWhich of the following best describes the immunofluorescence finding in this patient?",
    "choices": [
-    "IgG in a linear pattern",
-    "IgM alone",
-    "IgA",
-    "IgE",
-    "IgG with C1q (full house)"
+    "Linear IgG along the glomerular basement membrane",
+    "Granular IgG along capillary loops with PLA2R staining",
+    "IgG, IgA, IgM, C3 and C1q all positive (full house)",
+    "Dominant IgA in the mesangium",
+    "Little or no immunoglobulin or complement"
    ],
-   "answer": 2,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria with proteinuria in a young adult with chronic kidney disease means a glomerular cause. Without extrarenal features (no rash, arthritis or systemic symptoms to suggest lupus, no hearing loss for collagen IV disease, no sinus or lung involvement for ANCA vasculitis) and with normal complement, IgA nephropathy is the leading diagnosis.</p><p>Mesangial expansion and hypercellularity with dominant mesangial deposits on immunofluorescence confirm it, and the deposited immunoglobulin is IgA. This is the most common primary glomerulonephritis and often surfaces this way, as hypertension and an abnormal urinalysis.</p>",
-    "table": null,
+    "html": "<p>A glomerular cause of CKD shows itself as <b>hematuria with proteinuria</b>. The differential is IgA nephropathy, lupus nephritis, collagen IV-related glomerulopathy, ANCA vasculitis and C3 GN, and each is sorted by extrarenal clues, complement and the biopsy. <b>IgA nephropathy</b> lacks extrarenal manifestations, keeps <b>normal complement</b>, and on biopsy shows <b>mesangial expansion and hypercellularity</b> with <b>dominant mesangial IgA</b> on immunofluorescence.</p><p>This woman has no rash or joint pain (against lupus), no hearing loss (against collagen IV disease), no sinus disease or hemoptysis (against ANCA) and normal C3 (against lupus and C3 GN). The image shows bright, clumped staining in the central stalks of the tuft, a mesangial pattern rather than a smooth line or capillary-loop beads, which fits dominant IgA. Recognizing it matters because management is RAAS titration toward proteinuria under 1 g/day, with immunosuppression options of its own.</p>",
+    "table": "<table><tr><th>Disease</th><th>Light microscopy</th><th>Immunofluorescence</th><th>Electron microscopy</th></tr><tr><td>Membranous nephropathy</td><td>Diffusely thick capillary walls, silver-stain spikes</td><td>Granular IgG along loops, PLA2R positive</td><td>Subepithelial deposits</td></tr><tr><td>IgA nephropathy</td><td>Mesangial expansion and hypercellularity</td><td>Dominant mesangial IgA</td><td>Mesangial deposits</td></tr><tr><td>Pauci-immune (ANCA) GN</td><td>Necrosis and crescents</td><td>Little or no immunoglobulin or complement</td><td>No deposits</td></tr><tr><td>Lupus nephritis</td><td>Varies by class</td><td>Full house (IgG, IgA, IgM, C3, C1q)</td><td>Deposits, site by class</td></tr><tr><td>Diabetic nephropathy</td><td>Thick basement membranes, PAS-positive mesangial nodules</td><td>No immune complexes</td><td>Thick basement membranes</td></tr></table>",
     "why": [
-     "Linear IgG along the basement membrane is anti-glomerular basement membrane disease.",
-     "Isolated IgM is not the dominant deposit in this classic pattern.",
+     "Linear capillary-wall IgG is anti-GBM disease, which presents with crescents and a rapidly rising creatinine, and the image shows clumped mesangial staining.",
+     "Capillary-loop granular IgG with PLA2R is membranous nephropathy, a nephrotic disease without hematuria or mesangial hypercellularity.",
+     "Full-house staining is lupus nephritis, which comes with low complement and systemic features she lacks.",
      "",
-     "IgE does not form glomerular deposits in this picture.",
-     "Full-house staining with C1q suggests lupus nephritis, and her complement is normal with no systemic features."
+     "Pauci-immune disease has empty immunofluorescence and necrotizing crescents, not mesangial deposits."
     ],
-    "takeaway": "Hematuria and proteinuria without extrarenal features, normal complement and mesangial deposits on biopsy point to IgA nephropathy.",
+    "takeaway": "Hematuria with proteinuria, no extrarenal features, normal complement and mesangial hypercellularity point to IgA nephropathy, confirmed by dominant mesangial IgA.",
     "topic": "IgA nephropathy: diagnosis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Linear capillary-wall IgG is anti-GBM disease, which presents with crescents and a rapidly rising creatinine, and the image shows clumped mesangial staining.",
+      "if_right": "a smooth ribbon of IgG along every capillary loop with crescents and hemoptysis"
+     },
+     {
+      "choice": 1,
+      "why": "Capillary-loop granular IgG with PLA2R is membranous nephropathy, a nephrotic disease without hematuria or mesangial hypercellularity.",
+      "if_right": "nephrotic syndrome with a bland sediment and thick, spiked capillary walls"
+     },
+     {
+      "choice": 2,
+      "why": "Full-house staining is lupus nephritis, which comes with low complement and systemic features she lacks.",
+      "if_right": "a young woman with malar rash, arthritis, anti-dsDNA and low C3 and C4"
+     },
+     {
+      "choice": 4,
+      "why": "Pauci-immune disease has empty immunofluorescence and necrotizing crescents, not mesangial deposits.",
+      "if_right": "necrotizing crescentic GN with sinus disease and positive ANCA"
+     }
+    ],
+    "objective": "Recognize IgA nephropathy by hematuria and proteinuria without extrarenal features, normal complement and dominant mesangial IgA.",
+    "slides": {
+     "stem": [
+      12,
+      13
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      11,
+      6,
+      11,
+      10
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w03-app-03c/q04_stem.jpg",
    "labs": [
     [
      [
@@ -251,18 +425,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The long-term drugs that lower proteinuria and protect the kidney are RAAS blockers (ACE inhibitors or angiotensin receptor blockers), SGLT2 inhibitors and mineralocorticoid receptor antagonists. Two of these, RAAS blockers and mineralocorticoid antagonists, reduce aldosterone effect at the collecting duct and so lower potassium secretion.</p><p>With a potassium of 5.6 mEq/L and reduced filtration, starting an ACE inhibitor now would push her potassium higher. The workshop answer is to hold the ACE inhibitor (and any mineralocorticoid antagonist) until her potassium and creatinine improve, then add it for proteinuria.</p>",
-    "table": null,
+    "html": "<p>Long-term kidney protection in glomerulonephritis rests on three antiproteinuric drugs: an <b>ACE inhibitor or ARB</b>, an <b>SGLT2 inhibitor</b>, and a <b>mineralocorticoid receptor antagonist</b>. Two of them, RAAS blockade and the MRA, reduce aldosterone effect in the collecting duct and so <b>raise serum potassium</b>. They are therefore held when the patient is already hyperkalemic and started once potassium allows.</p><p>This woman has a potassium of 5.6 with a creatinine of 2.9 from active class IV lupus nephritis. Of the choices, the ACE inhibitor is the antiproteinuric drug that would worsen her <b>hyperkalemia</b>, so it waits. The point clinically is timing: the drug is ideal long term, but starting it now risks a dangerous potassium rise.</p>",
+    "table": "<table><tr><th>Long-term antiproteinuric drug</th><th>Effect on potassium</th><th>Start now with K 5.6?</th></tr><tr><td>ACE inhibitor or ARB</td><td>Raises</td><td>No, hold</td></tr><tr><td>Mineralocorticoid receptor antagonist</td><td>Raises</td><td>No, hold</td></tr><tr><td>SGLT2 inhibitor</td><td>Not a hyperkalemia risk</td><td>Yes, once induction allows</td></tr></table>",
     "why": [
-     "Hydroxychloroquine is recommended in lupus and does not raise potassium.",
-     "A loop diuretic lowers potassium; it is not the drug to avoid.",
-     "SGLT2 inhibitors are on the workshop's long-term list and were not flagged for hyperkalemia.",
-     "A calcium channel blocker does not raise potassium.",
+     "Hydroxychloroquine is a lupus background drug, not a potassium-raising antiproteinuric agent.",
+     "A loop diuretic lowers potassium, so it would not worsen her hyperkalemia.",
+     "SGLT2 inhibitors are a long-term antiproteinuric option that does not raise potassium the way RAAS blockade does.",
+     "A dihydropyridine calcium channel blocker controls pressure without raising potassium.",
      ""
     ],
-    "takeaway": "Hold ACE inhibitors, ARBs and mineralocorticoid receptor antagonists in glomerulonephritis with hyperkalemia; start them once potassium allows.",
+    "takeaway": "ACE inhibitors, ARBs and MRAs raise potassium, so in a hyperkalemic patient with GN they are held until potassium allows.",
     "topic": "Lupus nephritis: antiproteinuric drugs and potassium",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hydroxychloroquine is a lupus background drug, not a potassium-raising antiproteinuric agent.",
+      "if_right": "a patient with class V lupus and low-level proteinuria, where hydroxychloroquine joins RAAS blockade"
+     },
+     {
+      "choice": 1,
+      "why": "A loop diuretic lowers potassium, so it would not worsen her hyperkalemia.",
+      "if_right": "a patient with hypokalemia and edema where a loop diuretic would deepen the potassium loss"
+     },
+     {
+      "choice": 2,
+      "why": "SGLT2 inhibitors are a long-term antiproteinuric option that does not raise potassium the way RAAS blockade does.",
+      "if_right": "a patient still in the acute immunosuppressive phase, when SGLT2 inhibitors are deferred"
+     },
+     {
+      "choice": 3,
+      "why": "A dihydropyridine calcium channel blocker controls pressure without raising potassium.",
+      "if_right": "a patient needing blood pressure control after RAAS blockade was stopped for hyperkalemia"
+     }
+    ],
+    "objective": "Hold ACE inhibitors, ARBs and mineralocorticoid receptor antagonists in glomerulonephritis with hyperkalemia; start them once potassium allows.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      11
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -299,31 +512,79 @@
    "id": "renal-w03-app-03c-q06",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03C slides",
-   "stem": "A 63-year-old man has had type 2 diabetes for 17 years, with a most recent hemoglobin A1c of 9.2% (4.0 to 5.6%). He also has hypertension, peripheral neuropathy and laser-treated retinopathy. Over 2 years his creatinine has risen slowly, and his urinalysis shows 3+ protein with no blood. Kidney biopsy shows thickened basement membranes and round, acellular, PAS-positive nodules in the mesangium of many glomeruli. Immunofluorescence shows no immune complex deposits.\n\n[[labs 0]]\n\nWhich of the following is the most likely diagnosis?",
+   "stem": "A 63-year-old man is evaluated for a slowly rising creatinine over 2 years. He has hypertension and coronary artery disease, and his hemoglobin A1c has been above 9% for more than a decade. Urinalysis shows 3+ protein and no blood. He takes no new medications. A kidney biopsy is performed; a periodic acid-Schiff-stained section is shown. Immunofluorescence shows no immune complex deposits, and electron microscopy shows uniformly thickened basement membranes.\n\n[[labs 0]]\n\nWhich of the following is the most likely diagnosis?",
    "choices": [
-    "Diabetic nodular glomerulosclerosis",
     "Membranous nephropathy",
-    "IgA nephropathy",
     "Focal segmental glomerulosclerosis",
+    "IgA nephropathy",
+    "Diabetic nodular glomerulosclerosis",
     "Pauci-immune crescentic glomerulonephritis"
    ],
-   "answer": 0,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Long-standing, poorly controlled diabetes with other microvascular damage (neuropathy and retinopathy) and slowly rising creatinine with heavy proteinuria and a bland sediment is the classic setting for diabetic kidney disease. Hypertensive nephrosclerosis and atherosclerotic renovascular disease are on the list too, but neither produces this biopsy.</p><p>Round, acellular, PAS-positive mesangial nodules with thick basement membranes are nodular diabetic glomerulosclerosis (Kimmelstiel-Wilson nodules), the workshop's final case diagnosis. The absence of immune deposits separates it from immune complex diseases.</p>",
-    "table": null,
+    "html": "<p>Long-standing, poorly controlled diabetes damages small vessels everywhere: <b>nephropathy, neuropathy and retinopathy</b> are its microvascular complications, and CVD, stroke and PVD its macrovascular ones. In the kidney the lesion is <b>diabetic glomerulosclerosis</b>: thickened basement membranes, mesangial expansion and, in advanced disease, <b>round, acellular, PAS-positive mesangial nodules</b>. Immunofluorescence shows <b>no immune complexes</b>, which separates it from the immune-complex GNs. It presents as slowly rising creatinine with heavy proteinuria and a bland sediment.</p><p>Here the PAS stain shows large, pink, acellular nodules in the mesangium with nuclei pushed to the edges, the immunofluorescence is negative and the basement membranes are uniformly thick, in a man with more than a decade of A1c above 9%. That is nodular diabetic glomerulosclerosis, and its presence signals that his other microvascular beds deserve screening too.</p>",
+    "table": "<table><tr><th>Disease</th><th>Light microscopy</th><th>Immunofluorescence</th><th>Electron microscopy</th></tr><tr><td>Membranous nephropathy</td><td>Diffusely thick capillary walls, silver-stain spikes</td><td>Granular IgG along loops, PLA2R positive</td><td>Subepithelial deposits</td></tr><tr><td>IgA nephropathy</td><td>Mesangial expansion and hypercellularity</td><td>Dominant mesangial IgA</td><td>Mesangial deposits</td></tr><tr><td>Pauci-immune (ANCA) GN</td><td>Necrosis and crescents</td><td>Little or no immunoglobulin or complement</td><td>No deposits</td></tr><tr><td>Lupus nephritis</td><td>Varies by class</td><td>Full house (IgG, IgA, IgM, C3, C1q)</td><td>Deposits, site by class</td></tr><tr><td>Diabetic nephropathy</td><td>Thick basement membranes, PAS-positive mesangial nodules</td><td>No immune complexes</td><td>Thick basement membranes</td></tr></table>",
     "why": [
+     "Membranous nephropathy shows granular capillary-wall IgG and subepithelial deposits, not acellular mesangial nodules with negative immunofluorescence.",
+     "FSGS scars only part of some glomeruli and does not form round PAS-positive nodules in many glomeruli.",
+     "IgA nephropathy has hematuria and dominant mesangial IgA, and his immunofluorescence is negative.",
      "",
-     "Membranous nephropathy shows subepithelial immune deposits with granular IgG, not acellular mesangial nodules.",
-     "IgA nephropathy shows mesangial IgA deposits and usually hematuria.",
-     "Focal segmental glomerulosclerosis shows segmental scars, not round mesangial nodules.",
-     "Pauci-immune disease shows necrosis and crescents with an active sediment."
+     "Pauci-immune GN is a rapidly progressive nephritic disease with necrosis and crescents, not a slow nephrotic picture with nodules."
     ],
-    "takeaway": "Nodular, PAS-positive mesangial sclerosis with thick basement membranes in a patient with long-standing diabetes is diabetic nephropathy.",
+    "takeaway": "Long-standing diabetes with nephrotic-range proteinuria, a bland sediment and PAS-positive acellular mesangial nodules with negative immunofluorescence is diabetic nodular glomerulosclerosis.",
     "topic": "Diabetic nodular glomerulosclerosis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Membranous nephropathy shows granular capillary-wall IgG and subepithelial deposits, not acellular mesangial nodules with negative immunofluorescence.",
+      "if_right": "thick spiked capillary walls with granular IgG and PLA2R staining"
+     },
+     {
+      "choice": 1,
+      "why": "FSGS scars only part of some glomeruli and does not form round PAS-positive nodules in many glomeruli.",
+      "if_right": "segmental sclerosis in some glomeruli with nephrotic syndrome and no nodules"
+     },
+     {
+      "choice": 2,
+      "why": "IgA nephropathy has hematuria and dominant mesangial IgA, and his immunofluorescence is negative.",
+      "if_right": "hematuria with mesangial hypercellularity and dominant mesangial IgA"
+     },
+     {
+      "choice": 4,
+      "why": "Pauci-immune GN is a rapidly progressive nephritic disease with necrosis and crescents, not a slow nephrotic picture with nodules.",
+      "if_right": "hemoptysis, red cell casts and crescents with a rapidly rising creatinine"
+     }
+    ],
+    "objective": "Recognize diabetic nodular glomerulosclerosis on biopsy in a patient with long-standing diabetes and nephrotic-range proteinuria.",
+    "slides": {
+     "stem": [
+      15,
+      16
+     ],
+     "answer": [
+      16,
+      17
+     ],
+     "distractors": [
+      5,
+      16,
+      14,
+      9
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03c/q06_fig.jpg",
+     "slide": 17,
+     "caption": "Electron microscopy in the same case: markedly thickened glomerular basement membranes."
+    }
+   ],
+   "stem_image": "img/renal-w03-app-03c/q06_stem.jpg",
    "labs": [
     [
      [
@@ -337,9 +598,19 @@
       "0.8 to 1.2 mg/dL"
      ],
      [
+      "Hemoglobin A1c",
+      "9.2%",
+      "4.0 to 5.6%"
+     ],
+     [
       "Urine protein (24-hour)",
       "6,800 mg/day",
       "less than 150 mg/day"
+     ],
+     [
+      "C3 and C4",
+      "normal",
+      "C3 90 to 180, C4 10 to 40 mg/dL"
      ]
     ]
    ]
@@ -359,18 +630,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Acute kidney injury is sorted into three buckets: prerenal, intrarenal and postrenal. He has no volume loss, so prerenal is unlikely. Intrarenal causes (worsening diabetic disease, acute tubular injury, interstitial nephritis) are possible, but trouble voiding, a full tender bladder and known prostatic enlargement point straight at outlet obstruction.</p><p>The workshop next step is a renal and bladder ultrasound to look for a distended bladder and hydronephrosis, along with repeat chemistry and a urinalysis. A spot protein ratio is misleading during acute kidney injury (falsely high), so quantification is done with a 24-hour collection once he is stable. A biopsy comes only after obstruction is excluded.</p>",
-    "table": null,
+    "html": "<p>Acute kidney injury is sorted into <b>three buckets</b>: prerenal (volume depletion, poor perfusion), intrarenal (worsening glomerular disease, acute tubular injury, interstitial nephritis) and <b>postrenal obstruction</b>. Obstruction is the bucket that is quickest to test and quickest to reverse, so a <b>renal and bladder ultrasound</b> comes first when the history suggests it. Glomerular tests are also misleading during AKI: a <b>spot protein-to-creatinine ratio is falsely elevated</b>, so a 24-hour collection is preferred later.</p><p>This man has BPH, 3 days of difficulty voiding and a full, tender lower abdomen, and his creatinine jumped from 1.4 to 4.9 with no vomiting, diarrhea or new drugs. Bladder outlet obstruction is the leading explanation, so ultrasound is the next step. His background diabetic kidney disease is real, but a biopsy or serologies before excluding obstruction would chase the wrong bucket.</p>",
+    "table": "<table><tr><th>AKI bucket</th><th>Clues</th><th>Here</th></tr><tr><td>Prerenal</td><td>Vomiting, diarrhea, low intake, hypotension</td><td>None reported</td></tr><tr><td>Intrarenal</td><td>Worsening diabetic disease, tubular injury, interstitial nephritis</td><td>Possible background, not the acute trigger</td></tr><tr><td>Postrenal</td><td>BPH, inability to void, suprapubic fullness</td><td>All present: ultrasound first</td></tr></table>",
     "why": [
-     "A biopsy is not done before ruling out a simple, reversible obstruction.",
-     "Serologies are for a nephritic picture; his urine had protein but no blood.",
-     "A spot ratio is falsely elevated during acute kidney injury and does not address the likely cause.",
+     "A biopsy is not done before excluding a reversible obstruction, and his history fits outlet obstruction.",
+     "His urine has no blood, so there is no nephritic picture to prompt ANCA or complement testing.",
+     "A spot protein-to-creatinine ratio is falsely elevated during AKI and does not address the likely obstruction.",
      "",
-     "He has no evidence of volume loss, and fluids do not relieve an obstruction."
+     "He has no history of volume loss and his JVP is normal, so a prerenal cause is unlikely."
     ],
-    "takeaway": "In acute kidney injury with voiding symptoms and prostatic enlargement, ultrasound for obstruction comes before any glomerular workup.",
+    "takeaway": "In AKI with BPH and inability to void, renal and bladder ultrasound for obstruction comes before glomerular testing.",
     "topic": "AKI on diabetic CKD: rule out obstruction",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A biopsy is not done before excluding a reversible obstruction, and his history fits outlet obstruction.",
+      "if_right": "heavy proteinuria in a patient whose ultrasound has already excluded obstruction"
+     },
+     {
+      "choice": 1,
+      "why": "His urine has no blood, so there is no nephritic picture to prompt ANCA or complement testing.",
+      "if_right": "hematuria with red cell casts and a rapidly rising creatinine"
+     },
+     {
+      "choice": 2,
+      "why": "A spot protein-to-creatinine ratio is falsely elevated during AKI and does not address the likely obstruction.",
+      "if_right": "stable kidney function where proteinuria needs quantifying"
+     },
+     {
+      "choice": 4,
+      "why": "He has no history of volume loss and his JVP is normal, so a prerenal cause is unlikely.",
+      "if_right": "vomiting or diarrhea with orthostatic hypotension and a low JVP"
+     }
+    ],
+    "objective": "In acute kidney injury with voiding symptoms and prostatic enlargement, ultrasound for obstruction comes before any glomerular workup.",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      15
+     ],
+     "distractors": [
+      15,
+      15,
+      15,
+      15
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -413,18 +723,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria with dysmorphic red cells, proteinuria and a creatinine that has climbed over weeks mean a nephritic syndrome with rapidly progressive kidney failure, and the ultrasound has removed obstruction from the differential. Hemoptysis adds a pulmonary-renal picture, with ANCA vasculitis, anti-glomerular basement membrane disease and lupus all on the list. Each of these destroys glomeruli by the day, so the workshop answer is to start pulse methylprednisolone (usually 500 to 1,000 mg daily for 3 days) while the biopsy and serologies are pending.</p><p>The more specific drug (rituximab or cyclophosphamide and avacopan for ANCA disease, mycophenolate for lupus) is chosen once the biopsy returns. Antiproteinuric therapy such as RAAS blockade and SGLT2 inhibitors comes later, after the acute immunosuppressive phase.</p>",
-    "table": null,
+    "html": "<p>Hematuria with dysmorphic red cells, proteinuria and a rising creatinine is a <b>nephritic syndrome until proven otherwise</b>. When the creatinine climbs over weeks, the differential (ANCA vasculitis, anti-GBM disease, lupus, IgA nephropathy or vasculitis, cryoglobulinemia, C3 GN) shares one threat: crescents can destroy glomeruli before the biopsy result returns. The workup is a renal ultrasound to exclude obstruction, serologies (ANCA, ANA, anti-dsDNA, C3/C4, cryoglobulins, hepatitis B/C, HIV) and a biopsy. Because every inflammatory cause on that list responds to steroids, treatment starts with <b>pulse methylprednisolone, usually 500 to 1000 mg daily for 3 days</b>, before the diagnosis is confirmed.</p><p>Here the creatinine went from 1.0 to 4.8 in four months, the urine is nephritic, the ultrasound excludes obstruction and the biopsy is 2 days away, so waiting risks permanent loss of nephrons. Disease-specific drugs (rituximab, avacopan, budesonide, mycophenolate) come <b>after the biopsy</b> names the disease.</p>",
+    "table": "<table><tr><th>Disease</th><th>Immunosuppression</th><th>Antiproteinuric therapy</th></tr><tr><td>Unknown rapidly progressive GN, biopsy pending</td><td>Pulse methylprednisolone (500 to 1000 mg for 3 days)</td><td>Not the priority</td></tr><tr><td>ANCA pauci-immune GN</td><td>Glucocorticoids with rituximab or cyclophosphamide, plus avacopan</td><td>ACE inhibitor or ARB, SGLT2 inhibitor after induction, nonsteroidal MRA</td></tr><tr><td>IgA nephropathy</td><td>Systemic steroids, targeted-release budesonide, sparsentan, iptacopan</td><td>Titrate ACE inhibitor toward proteinuria under 1 g/day, SGLT2 inhibitor after intensive phase</td></tr><tr><td>Lupus nephritis III/IV</td><td>Glucocorticoids plus mycophenolate (or alternatives)</td><td>ACE inhibitor/ARB, SGLT2 inhibitor, MRA once potassium allows</td></tr></table>",
     "why": [
      "",
-     "RAAS blockade treats residual proteinuria later; it will not stop crescent formation and can worsen acute kidney injury.",
-     "Targeted-release budesonide is an IgA nephropathy therapy and is too slow and narrow for a rapidly progressive pulmonary-renal syndrome.",
-     "SGLT2 inhibitors are added after the intensive immunosuppressive phase, not during active nephritis.",
-     "Waiting lets crescentic injury progress; empiric steroids are started before the biopsy result."
+     "Raising RAAS blockade lowers proteinuria over months but does nothing for active crescentic inflammation and may worsen his falling GFR.",
+     "Targeted-release budesonide is an IgA nephropathy therapy and cannot be chosen before the biopsy shows IgA.",
+     "SGLT2 inhibitors are added after the acute immunosuppressive phase, not as treatment of an active rapidly progressive GN.",
+     "Withholding treatment risks irreversible crescentic damage during the 2-day wait."
     ],
-    "takeaway": "In a rapidly progressive nephritic syndrome, start pulse methylprednisolone while the biopsy and serologies are pending.",
+    "takeaway": "A rapidly progressive nephritic syndrome gets pulse methylprednisolone while biopsy and serologies are pending; targeted drugs follow the biopsy.",
     "topic": "Rapidly progressive GN: empiric treatment before biopsy",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Raising RAAS blockade lowers proteinuria over months but does nothing for active crescentic inflammation and may worsen his falling GFR.",
+      "if_right": "residual proteinuria after induction is finished, with stable creatinine and potassium"
+     },
+     {
+      "choice": 2,
+      "why": "Targeted-release budesonide is an IgA nephropathy therapy and cannot be chosen before the biopsy shows IgA.",
+      "if_right": "biopsy-proven IgA nephropathy with persistent proteinuria"
+     },
+     {
+      "choice": 3,
+      "why": "SGLT2 inhibitors are added after the acute immunosuppressive phase, not as treatment of an active rapidly progressive GN.",
+      "if_right": "residual proteinuria after induction is complete"
+     },
+     {
+      "choice": 4,
+      "why": "Withholding treatment risks irreversible crescentic damage during the 2-day wait.",
+      "if_right": "a slowly progressive picture with stable creatinine and no active sediment"
+     }
+    ],
+    "objective": "Begin empiric pulse methylprednisolone for a rapidly progressive nephritic syndrome while the biopsy and serologies are pending.",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      12,
+      8,
+      8
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -472,20 +821,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A necrotizing crescentic glomerulonephritis with essentially no immune staining on immunofluorescence is pauci-immune glomerulonephritis, the kidney lesion of ANCA-associated vasculitis. The lack of deposits is the clue: lupus would show full-house immune complexes, IgA nephropathy mesangial IgA, and anti-glomerular basement membrane disease linear IgG. Sinus symptoms and hemoptysis fit the systemic vasculitis.</p><p>The workshop key for pauci-immune disease after the steroid pulse is glucocorticoids plus rituximab (or cyclophosphamide), with avacopan, an oral C5a receptor blocker that lets the steroid dose come down. Antiproteinuric therapy is added for any residual proteinuria once induction is complete.</p>",
-    "table": "<table><tr><th>Biopsy pattern</th><th>Disease</th><th>Induction</th></tr><tr><td>Pauci-immune crescents</td><td>ANCA vasculitis</td><td>Steroids + rituximab or cyclophosphamide, avacopan</td></tr><tr><td>Full-house immune complexes</td><td>Lupus nephritis III/IV</td><td>Steroids + mycophenolate (or other partner)</td></tr><tr><td>Mesangial IgA</td><td>IgA nephropathy</td><td>Steroids, targeted-release budesonide, sparsentan, iptacopan</td></tr></table>",
+    "html": "<p>Crescentic glomerulonephritis is sorted by its <b>immunofluorescence pattern</b>: linear IgG means anti-GBM disease, granular immune complexes mean lupus, IgA or cryoglobulin disease, and <b>little or no staining (pauci-immune)</b> means ANCA vasculitis. Pauci-immune disease also shows <b>no deposits on electron microscopy</b>. Its induction regimen is <b>glucocorticoids plus rituximab or cyclophosphamide, with avacopan</b>, a C5a receptor blocker that helps limit steroid exposure.</p><p>This woman has sinus disease, hemoptysis and a nephritic sediment with crescents in 60% of glomeruli, and the immunofluorescence and electron microscopy are empty, so this is pauci-immune GN. Pulse methylprednisolone was the bridge while the biopsy was pending; now the biopsy directs the next drugs. Lupus regimens (mycophenolate, calcineurin inhibitors) and IgA regimens (budesonide, sparsentan, iptacopan) are aimed at immune-complex diseases she does not have.</p>",
+    "table": "<table><tr><th>Disease</th><th>Immunosuppression</th><th>Antiproteinuric therapy</th></tr><tr><td>Unknown rapidly progressive GN, biopsy pending</td><td>Pulse methylprednisolone (500 to 1000 mg for 3 days)</td><td>Not the priority</td></tr><tr><td>ANCA pauci-immune GN</td><td>Glucocorticoids with rituximab or cyclophosphamide, plus avacopan</td><td>ACE inhibitor or ARB, SGLT2 inhibitor after induction, nonsteroidal MRA</td></tr><tr><td>IgA nephropathy</td><td>Systemic steroids, targeted-release budesonide, sparsentan, iptacopan</td><td>Titrate ACE inhibitor toward proteinuria under 1 g/day, SGLT2 inhibitor after intensive phase</td></tr><tr><td>Lupus nephritis III/IV</td><td>Glucocorticoids plus mycophenolate (or alternatives)</td><td>ACE inhibitor/ARB, SGLT2 inhibitor, MRA once potassium allows</td></tr></table>",
     "why": [
-     "Mycophenolate with a calcineurin inhibitor is a lupus nephritis regimen; this biopsy has no immune complexes.",
-     "Budesonide and sparsentan are IgA nephropathy therapies, and this biopsy has no IgA.",
+     "Mycophenolate with a calcineurin inhibitor is a class III/IV lupus nephritis regimen and needs immune-complex deposits.",
+     "Budesonide and sparsentan treat IgA nephropathy, which would show dominant mesangial IgA, not empty immunofluorescence.",
      "",
-     "RAAS blockade alone will not stop active necrotizing crescentic injury.",
-     "Iptacopan is an IgA nephropathy option, and SGLT2 inhibitors wait until after induction."
+     "RAAS blockade alone treats residual proteinuria and leaves active necrotizing crescentic disease untreated.",
+     "Iptacopan is an IgA nephropathy option and SGLT2 inhibitors come after induction; neither treats active ANCA vasculitis."
     ],
-    "takeaway": "Pauci-immune crescentic glomerulonephritis is treated with glucocorticoids plus rituximab or cyclophosphamide, with avacopan.",
+    "takeaway": "Pauci-immune (ANCA) crescentic GN is induced with glucocorticoids plus rituximab or cyclophosphamide, with avacopan.",
     "topic": "Pauci-immune GN: induction treatment",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Mycophenolate with a calcineurin inhibitor is a class III/IV lupus nephritis regimen and needs immune-complex deposits.",
+      "if_right": "full-house immunofluorescence with subendothelial deposits, low complement and anti-dsDNA"
+     },
+     {
+      "choice": 1,
+      "why": "Budesonide and sparsentan treat IgA nephropathy, which would show dominant mesangial IgA, not empty immunofluorescence.",
+      "if_right": "mesangial hypercellularity with dominant mesangial IgA and persistent proteinuria"
+     },
+     {
+      "choice": 3,
+      "why": "RAAS blockade alone treats residual proteinuria and leaves active necrotizing crescentic disease untreated.",
+      "if_right": "stable residual proteinuria months after induction therapy is complete"
+     },
+     {
+      "choice": 4,
+      "why": "Iptacopan is an IgA nephropathy option and SGLT2 inhibitors come after induction; neither treats active ANCA vasculitis.",
+      "if_right": "biopsy-proven IgA nephropathy after the intensive immunosuppressive phase"
+     }
+    ],
+    "objective": "Treat pauci-immune crescentic glomerulonephritis with glucocorticoids, rituximab or cyclophosphamide, and avacopan.",
+    "slides": {
+     "stem": [
+      9,
+      10
+     ],
+     "answer": [
+      10
+     ],
+     "distractors": [
+      11,
+      13,
+      8,
+      13
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03c/q09_fig.jpg",
+     "slide": 10,
+     "caption": "Case 2 periodic acid-Schiff and immunofluorescence panels: IgG, IgA, IgM, C1q and C3c are essentially negative, the pauci-immune pattern."
+    }
+   ]
   },
   {
    "id": "renal-w03-app-03c-q10",
@@ -502,18 +897,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The biopsy shows IgA nephropathy. Its management has two arms: immunosuppression (systemic steroids, targeted-release budesonide, sparsentan or iptacopan) and control of blood pressure and volume. In the second arm, the target is the protein in the urine, not only the pressure on the cuff.</p><p>The workshop answer is to increase the ACE inhibitor, titrating toward proteinuria under 1 g per day, because RAAS blockade lowers intraglomerular pressure and slows progression. His potassium and creatinine leave room to do so. An SGLT2 inhibitor is added on top of RAAS blockade after any intensive immunosuppression, not as a replacement for it.</p>",
-    "table": null,
+    "html": "<p>IgA nephropathy is managed on two tracks. <b>Immunosuppression</b> options are systemic steroids, targeted-release budesonide, sparsentan and iptacopan. The <b>blood pressure and proteinuria</b> track starts with RAAS blockade: the ACE inhibitor is <b>increased to target proteinuria under 1 g/day</b>, and an <b>SGLT2 inhibitor</b> is added after the intensive immunosuppression phase. Proteinuria, not blood pressure alone, is the dial, because it tracks the rate of progression.</p><p>This man takes only lisinopril 10 mg, has no side effects, a normal potassium, and 1.7 g/day of protein. Even though his pressure is close to goal, the proteinuria is above target, so the correct move is to uptitrate the ACE inhibitor. Swapping it for a calcium channel blocker or a diuretic would lose the antiproteinuric effect.</p>",
+    "table": "<table><tr><th>Disease</th><th>Immunosuppression</th><th>Antiproteinuric therapy</th></tr><tr><td>Unknown rapidly progressive GN, biopsy pending</td><td>Pulse methylprednisolone (500 to 1000 mg for 3 days)</td><td>Not the priority</td></tr><tr><td>ANCA pauci-immune GN</td><td>Glucocorticoids with rituximab or cyclophosphamide, plus avacopan</td><td>ACE inhibitor or ARB, SGLT2 inhibitor after induction, nonsteroidal MRA</td></tr><tr><td>IgA nephropathy</td><td>Systemic steroids, targeted-release budesonide, sparsentan, iptacopan</td><td>Titrate ACE inhibitor toward proteinuria under 1 g/day, SGLT2 inhibitor after intensive phase</td></tr><tr><td>Lupus nephritis III/IV</td><td>Glucocorticoids plus mycophenolate (or alternatives)</td><td>ACE inhibitor/ARB, SGLT2 inhibitor, MRA once potassium allows</td></tr></table>",
     "why": [
-     "Amlodipine lowers pressure but lacks the antiproteinuric effect of RAAS blockade, which is the core of therapy.",
+     "Amlodipine lowers pressure but lacks the antiproteinuric effect of RAAS blockade.",
      "",
-     "A loop diuretic does not target proteinuria and leaves RAAS blockade below its useful dose.",
-     "A blood pressure near goal is not enough; 1.7 g/day of protein is above the target.",
-     "SGLT2 inhibitors are added to RAAS blockade, not swapped for it."
+     "A loop diuretic treats volume overload; he has no edema and the dial is proteinuria, not volume.",
+     "Pressure near goal does not satisfy the proteinuria target; he leaks 1.7 g/day.",
+     "SGLT2 inhibitors are added to, not substituted for, RAAS blockade, and only after intensive immunosuppression."
     ],
-    "takeaway": "In IgA nephropathy, titrate the ACE inhibitor or ARB toward proteinuria under 1 g/day, adding an SGLT2 inhibitor after intensive immunosuppression.",
+    "takeaway": "In IgA nephropathy the ACE inhibitor or ARB is titrated to proteinuria under 1 g/day, with an SGLT2 inhibitor added after intensive immunosuppression.",
     "topic": "IgA nephropathy: blood pressure and proteinuria targets",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Amlodipine lowers pressure but lacks the antiproteinuric effect of RAAS blockade.",
+      "if_right": "an ACE inhibitor stopped for angioedema or hyperkalemia, needing another blood pressure agent"
+     },
+     {
+      "choice": 2,
+      "why": "A loop diuretic treats volume overload; he has no edema and the dial is proteinuria, not volume.",
+      "if_right": "edema and volume overload despite RAAS blockade"
+     },
+     {
+      "choice": 3,
+      "why": "Pressure near goal does not satisfy the proteinuria target; he leaks 1.7 g/day.",
+      "if_right": "proteinuria already under 1 g/day on a stable ACE inhibitor dose"
+     },
+     {
+      "choice": 4,
+      "why": "SGLT2 inhibitors are added to, not substituted for, RAAS blockade, and only after intensive immunosuppression.",
+      "if_right": "proteinuria still above target on maximal ACE inhibitor after the intensive phase"
+     }
+    ],
+    "objective": "In IgA nephropathy, titrate the ACE inhibitor or ARB toward proteinuria under 1 g/day, adding an SGLT2 inhibitor after intensive immunosuppression.",
+    "slides": {
+     "stem": [
+      12,
+      14
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      12,
+      12,
+      12,
+      12
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -556,20 +991,65 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Malar rash, arthritis, cytopenias, a high-titer antinuclear antibody, anti-double-stranded DNA and undetectable C3 and C4 make this lupus, and active sediment with a rising creatinine means lupus nephritis. Diffuse proliferation with subendothelial deposits is a proliferative class (III or IV), the class most likely to cause permanent damage.</p><p>The workshop key for class III/IV is glucocorticoids plus a partner: mycophenolate (an MPAA), mycophenolate with a calcineurin inhibitor, cyclophosphamide, or belimumab with cyclophosphamide. Of the choices, glucocorticoids with mycophenolate is the one on that list.</p>",
-    "table": "<table><tr><th>Class</th><th>Treatment in the workshop key</th></tr><tr><td>I/II, low proteinuria</td><td>Immunosuppression guided by extrarenal lupus</td></tr><tr><td>I/II, nephrotic</td><td>Look for lupus podocytopathy; treat like minimal change disease</td></tr><tr><td>III/IV</td><td>Glucocorticoids + mycophenolate, mycophenolate + calcineurin inhibitor, cyclophosphamide, or belimumab + cyclophosphamide</td></tr><tr><td>V, low proteinuria</td><td>RAAS blockade, BP control, hydroxychloroquine, extrarenal-guided immunosuppression</td></tr><tr><td>V, nephrotic</td><td>The above plus glucocorticoid with another immunosuppressant</td></tr></table>",
+    "html": "<p>Lupus nephritis is treated by <b>biopsy class</b>. Class I/II is mesangial disease, treated by extrarenal activity unless a podocytopathy causes nephrotic syndrome. <b>Class III/IV is proliferative</b>: endocapillary proliferation with <b>subendothelial deposits</b>, often with nephritic and nephrotic features. It is induced with <b>glucocorticoids plus mycophenolate</b>, or with a calcineurin inhibitor plus mycophenolate, cyclophosphamide, or belimumab plus cyclophosphamide. Class V (membranous) is treated by its level of proteinuria.</p><p>This young woman has malar rash, arthritis, cytopenias, a high-titer ANA, anti-dsDNA and undetectable C3 and C4, with a creatinine that rose from 0.6 to 2.7 and diffuse endocapillary proliferation with subendothelial deposits. That is proliferative class IV lupus nephritis, and of the choices only glucocorticoids with mycophenolate is a class III/IV induction regimen.</p>",
+    "table": "<table><tr><th>Lupus nephritis class</th><th>Proteinuria</th><th>Kidney treatment</th></tr><tr><td>Class I/II</td><td>Low level</td><td>Immunosuppression guided by extrarenal lupus</td></tr><tr><td>Class I/II</td><td>Nephrotic syndrome with podocytopathy</td><td>Treat as minimal change disease</td></tr><tr><td>Class III/IV</td><td>Any</td><td>Glucocorticoids plus mycophenolate, a calcineurin inhibitor with mycophenolate, cyclophosphamide, or belimumab with cyclophosphamide</td></tr><tr><td>Class V</td><td>Low level</td><td>RAAS blockade, blood pressure control, hydroxychloroquine, extrarenal-guided immunosuppression</td></tr><tr><td>Class V</td><td>Nephrotic range</td><td>Add glucocorticoid with a second immunosuppressant</td></tr></table>",
     "why": [
      "",
-     "Rituximab with avacopan is the ANCA vasculitis regimen; this is immune complex lupus nephritis.",
-     "Targeted-release budesonide is an IgA nephropathy therapy.",
-     "RAAS blockade and hydroxychloroquine alone fit class V with low-level proteinuria, not proliferative disease.",
-     "Treating as minimal change disease is for lupus podocytopathy in class I/II with nephrotic syndrome."
+     "Rituximab with avacopan is an ANCA vasculitis regimen, and her biopsy shows immune-complex deposits, not pauci-immune necrosis.",
+     "Budesonide alone is an IgA nephropathy therapy and does not control proliferative lupus.",
+     "RAAS blockade with hydroxychloroquine alone is for class V with low-level proteinuria, not active proliferative disease.",
+     "Minimal change dosing applies to class I/II lupus podocytopathy, not to proliferative lesions."
     ],
-    "takeaway": "Proliferative (class III/IV) lupus nephritis is treated with glucocorticoids plus mycophenolate, a calcineurin inhibitor combination, cyclophosphamide, or belimumab with cyclophosphamide.",
+    "takeaway": "Proliferative (class III/IV) lupus nephritis is induced with glucocorticoids plus mycophenolate or an accepted alternative, not with ANCA or IgA regimens.",
     "topic": "Lupus nephritis class III/IV: induction",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Rituximab with avacopan is an ANCA vasculitis regimen, and her biopsy shows immune-complex deposits, not pauci-immune necrosis.",
+      "if_right": "pauci-immune crescentic GN with positive ANCA"
+     },
+     {
+      "choice": 2,
+      "why": "Budesonide alone is an IgA nephropathy therapy and does not control proliferative lupus.",
+      "if_right": "biopsy-proven IgA nephropathy with persistent proteinuria"
+     },
+     {
+      "choice": 3,
+      "why": "RAAS blockade with hydroxychloroquine alone is for class V with low-level proteinuria, not active proliferative disease.",
+      "if_right": "class V lupus nephritis with low-level proteinuria and a normal creatinine"
+     },
+     {
+      "choice": 4,
+      "why": "Minimal change dosing applies to class I/II lupus podocytopathy, not to proliferative lesions.",
+      "if_right": "class I/II lupus nephritis with nephrotic syndrome and diffuse foot process effacement"
+     }
+    ],
+    "objective": "Treat proliferative (class III/IV) lupus nephritis with glucocorticoids plus mycophenolate, a calcineurin inhibitor with mycophenolate, cyclophosphamide, or belimumab with cyclophosphamide.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      10,
+      14,
+      11,
+      11
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03c/q11_fig.jpg",
+     "slide": 11,
+     "caption": "Full-house immunofluorescence (IgA, IgG, IgM, C3, C1q) in diffuse lupus nephritis."
+    }
+   ],
    "labs": [
     [
      [
@@ -630,18 +1110,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Subepithelial deposits with thick capillary walls and no proliferation in a patient with lupus is class V (membranous) lupus nephritis. Management depends on how much protein she is losing, and 900 mg per day with a normal albumin is low-level, not nephrotic-range.</p><p>For class V with low-level proteinuria, the workshop algorithm is RAAS blockade with blood pressure control, hydroxychloroquine, and immunosuppression guided by her extrarenal lupus. A glucocorticoid plus another immunosuppressant is added only if proteinuria reaches the nephrotic range or complications develop, and proteinuria is monitored over time.</p>",
-    "table": null,
+    "html": "<p>Class V lupus nephritis is <b>membranous lupus</b>: uniformly thick capillary walls from <b>subepithelial deposits</b>, without the endocapillary proliferation of class III/IV. Its management depends on the <b>level of proteinuria</b>. With low-level proteinuria the regimen is <b>RAAS blockade and blood pressure control</b>, immunosuppression guided by extrarenal lupus, and <b>hydroxychloroquine</b>. With nephrotic-range proteinuria a glucocorticoid plus a second agent (mycophenolate, cyclophosphamide, calcineurin inhibitor, rituximab or azathioprine) is added.</p><p>This woman has subepithelial deposits with no proliferative lesions, 900 mg/day of protein, normal albumin and creatinine, and her extrarenal lupus is mild. That is class V with low-level proteinuria, so the kidney plan is RAAS blockade, pressure control and hydroxychloroquine, with escalation only if proteinuria worsens or complications appear.</p>",
+    "table": "<table><tr><th>Lupus nephritis class</th><th>Proteinuria</th><th>Kidney treatment</th></tr><tr><td>Class I/II</td><td>Low level</td><td>Immunosuppression guided by extrarenal lupus</td></tr><tr><td>Class I/II</td><td>Nephrotic syndrome with podocytopathy</td><td>Treat as minimal change disease</td></tr><tr><td>Class III/IV</td><td>Any</td><td>Glucocorticoids plus mycophenolate, a calcineurin inhibitor with mycophenolate, cyclophosphamide, or belimumab with cyclophosphamide</td></tr><tr><td>Class V</td><td>Low level</td><td>RAAS blockade, blood pressure control, hydroxychloroquine, extrarenal-guided immunosuppression</td></tr><tr><td>Class V</td><td>Nephrotic range</td><td>Add glucocorticoid with a second immunosuppressant</td></tr></table>",
     "why": [
-     "Cyclophosphamide induction is for proliferative (III/IV) disease or nephrotic class V.",
-     "Belimumab with cyclophosphamide is a class III/IV regimen.",
+     "Glucocorticoids with cyclophosphamide are for proliferative class III/IV disease, and her biopsy shows no proliferation.",
+     "Belimumab with cyclophosphamide is another class III/IV induction regimen.",
      "",
-     "Rituximab with avacopan treats ANCA vasculitis, not membranous lupus.",
-     "Treating as minimal change disease applies to class I/II with nephrotic syndrome from lupus podocytopathy."
+     "Rituximab with avacopan treats ANCA vasculitis, a pauci-immune disease without subepithelial deposits.",
+     "Minimal change dosing is for class I/II podocytopathy with nephrotic syndrome, and she has only 900 mg/day."
     ],
-    "takeaway": "Class V lupus nephritis with low-level proteinuria is managed with RAAS blockade, blood pressure control, hydroxychloroquine and extrarenal-guided immunosuppression.",
+    "takeaway": "Class V (membranous) lupus nephritis with low-level proteinuria is managed with RAAS blockade, blood pressure control and hydroxychloroquine.",
     "topic": "Lupus nephritis class V with low-level proteinuria",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glucocorticoids with cyclophosphamide are for proliferative class III/IV disease, and her biopsy shows no proliferation.",
+      "if_right": "endocapillary proliferation with subendothelial deposits and a rising creatinine"
+     },
+     {
+      "choice": 1,
+      "why": "Belimumab with cyclophosphamide is another class III/IV induction regimen.",
+      "if_right": "class III/IV lupus nephritis needing induction"
+     },
+     {
+      "choice": 3,
+      "why": "Rituximab with avacopan treats ANCA vasculitis, a pauci-immune disease without subepithelial deposits.",
+      "if_right": "necrotizing crescentic GN with empty immunofluorescence and positive ANCA"
+     },
+     {
+      "choice": 4,
+      "why": "Minimal change dosing is for class I/II podocytopathy with nephrotic syndrome, and she has only 900 mg/day.",
+      "if_right": "class I/II lupus with nephrotic syndrome and diffuse foot process effacement"
+     }
+    ],
+    "objective": "Manage class V lupus nephritis with low-level proteinuria with RAAS blockade, blood pressure control, hydroxychloroquine and extrarenal-guided immunosuppression.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      10,
+      11
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -689,20 +1208,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hemoptysis with a rapidly progressive nephritic syndrome is a pulmonary-renal syndrome, and the first instinct is anti-glomerular basement membrane disease. But that disease leaves a fingerprint on the biopsy: bright linear IgG along every capillary loop. Here immunofluorescence is negative or trace for every immunoglobulin and complement and electron microscopy shows no deposits. Crescents and necrosis without immune deposits are pauci-immune glomerulonephritis.</p><p>Pauci-immune glomerulonephritis is the kidney lesion of ANCA-associated vasculitis, which also causes lung hemorrhage, so the expected serology is a positive ANCA. Lupus, IgA disease and cryoglobulinemia are all immune complex diseases and would light up the immunofluorescence. Treatment then follows the pauci-immune path: steroids with rituximab or cyclophosphamide, plus avacopan.</p>",
-    "table": null,
+    "html": "<p>Pulmonary-renal syndrome (hemoptysis with a nephritic kidney) has two classic causes: <b>anti-GBM disease</b> and <b>ANCA vasculitis</b>. The clinical picture cannot separate them; the <b>immunofluorescence</b> does. Anti-GBM disease lays a smooth, <b>linear ribbon of IgG</b> along the basement membrane, immune-complex diseases (lupus, IgA, cryoglobulins) give granular deposits, and ANCA disease is <b>pauci-immune</b>, with little or no immunoglobulin or complement and no deposits on electron microscopy.</p><p>This man has hemoptysis, red cell casts and crescents with fibrinoid necrosis, which tempts anti-GBM disease. But IgG, IgA, IgM, C3 and C1q are negative or trace and there are no deposits, so the lesion is pauci-immune and the expected serology is a <b>positive ANCA</b>. The distinction decides induction, since ANCA disease is treated with steroids, rituximab or cyclophosphamide, and avacopan.</p>",
+    "table": "<table><tr><th>Crescentic GN type</th><th>Immunofluorescence</th><th>Serology</th></tr><tr><td>Anti-GBM</td><td>Linear IgG</td><td>Anti-GBM antibody</td></tr><tr><td>Immune complex (lupus, IgA, cryoglobulin)</td><td>Granular deposits</td><td>Anti-dsDNA with low C3/C4; high IgA; cryoglobulins with hepatitis C</td></tr><tr><td>Pauci-immune</td><td>Negative or trace</td><td>ANCA</td></tr></table>",
     "why": [
-     "Anti-glomerular basement membrane disease would show linear IgG on immunofluorescence, which is negative here.",
+     "Anti-GBM disease would show linear IgG along the basement membrane, and his IgG is negative.",
      "",
-     "Lupus nephritis deposits immune complexes, so immunofluorescence would be full house, not negative.",
-     "IgA nephropathy and IgA vasculitis show mesangial IgA, which is absent here.",
-     "Cryoglobulinemic disease is immune complex mediated and would show deposits."
+     "Lupus nephritis gives full-house granular staining with low complement, not negative immunofluorescence.",
+     "IgA nephropathy would show dominant mesangial IgA, and his IgA staining is negative.",
+     "Cryoglobulinemic GN is an immune-complex disease with deposits, and his biopsy has none."
     ],
-    "takeaway": "Crescentic glomerulonephritis with negative immunofluorescence is pauci-immune and points to ANCA vasculitis, even when hemoptysis suggests anti-glomerular basement membrane disease.",
+    "takeaway": "Crescentic GN with negative immunofluorescence and no deposits is pauci-immune and points to ANCA vasculitis, even when hemoptysis suggests anti-GBM disease.",
     "topic": "Pulmonary-renal syndrome: reading the immunofluorescence",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-GBM disease would show linear IgG along the basement membrane, and his IgG is negative.",
+      "if_right": "bright linear IgG along every capillary loop in a patient with hemoptysis"
+     },
+     {
+      "choice": 2,
+      "why": "Lupus nephritis gives full-house granular staining with low complement, not negative immunofluorescence.",
+      "if_right": "full-house immunofluorescence with subendothelial deposits"
+     },
+     {
+      "choice": 3,
+      "why": "IgA nephropathy would show dominant mesangial IgA, and his IgA staining is negative.",
+      "if_right": "mesangial hypercellularity with dominant mesangial IgA"
+     },
+     {
+      "choice": 4,
+      "why": "Cryoglobulinemic GN is an immune-complex disease with deposits, and his biopsy has none.",
+      "if_right": "granular immune deposits with low complement and hepatitis C"
+     }
+    ],
+    "objective": "Classify crescentic glomerulonephritis by immunofluorescence; empty immunofluorescence is pauci-immune and points to ANCA vasculitis.",
+    "slides": {
+     "stem": [
+      9,
+      10
+     ],
+     "answer": [
+      10
+     ],
+     "distractors": [
+      11,
+      11,
+      14,
+      8
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03c/q13_fig.jpg",
+     "slide": 9,
+     "caption": "Case 2 biopsy: a glomerulus compressed by a cellular crescent with fibrinoid necrosis."
+    }
+   ],
    "labs": [
     [
      [
@@ -743,18 +1308,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Her serology is active (rising anti-double-stranded DNA, low C3), which pulls toward aggressive proliferative-type therapy. But treatment in lupus nephritis follows the biopsy class, and this biopsy shows only mesangial deposits: class II. Class II alone does not cause 7 g of protein a day, so something else is driving the nephrotic syndrome.</p><p>That something is on electron microscopy: diffuse foot process effacement, a lupus podocytopathy that behaves like minimal change disease. The workshop algorithm for class I/II with nephrotic syndrome is to look for podocytopathy on electron microscopy and treat it as minimal change disease with glucocorticoids. Cyclophosphamide-based regimens belong to class III/IV, and RAAS blockade with hydroxychloroquine alone fits low-level proteinuria.</p>",
-    "table": null,
+    "html": "<p>Class I/II lupus nephritis is <b>mesangial-only disease</b>, and by itself it causes little proteinuria; with low-level proteinuria, treatment is guided by extrarenal lupus. When a class I/II biopsy comes with <b>nephrotic syndrome</b>, the next question is whether a <b>lupus podocytopathy</b> is present, and electron microscopy answers it by showing <b>diffuse foot process effacement</b>. That lesion behaves like minimal change disease and is <b>treated as minimal change disease</b>, followed by maintenance with low-dose glucocorticoid and a second agent.</p><p>This woman has 7.4 g/day of protein, an albumin of 1.9, a normal creatinine and no hematuria, and her biopsy shows only mesangial deposits with diffuse effacement. Despite active serology, her kidney lesion is a podocytopathy, not proliferative or membranous lupus, so proliferative regimens would overtreat her.</p>",
+    "table": "<table><tr><th>Lupus nephritis class</th><th>Proteinuria</th><th>Kidney treatment</th></tr><tr><td>Class I/II</td><td>Low level</td><td>Immunosuppression guided by extrarenal lupus</td></tr><tr><td>Class I/II</td><td>Nephrotic syndrome with podocytopathy</td><td>Treat as minimal change disease</td></tr><tr><td>Class III/IV</td><td>Any</td><td>Glucocorticoids plus mycophenolate, a calcineurin inhibitor with mycophenolate, cyclophosphamide, or belimumab with cyclophosphamide</td></tr><tr><td>Class V</td><td>Low level</td><td>RAAS blockade, blood pressure control, hydroxychloroquine, extrarenal-guided immunosuppression</td></tr><tr><td>Class V</td><td>Nephrotic range</td><td>Add glucocorticoid with a second immunosuppressant</td></tr></table>",
     "why": [
-     "Cyclophosphamide induction is for proliferative class III/IV disease, which this biopsy does not show.",
-     "Belimumab with cyclophosphamide is also a class III/IV regimen.",
-     "RAAS blockade with hydroxychloroquine alone fits low-level proteinuria, not 7 g/day with a podocytopathy.",
+     "Glucocorticoids with cyclophosphamide treat proliferative class III/IV disease, and she has no endocapillary proliferation.",
+     "Belimumab with cyclophosphamide is a class III/IV induction regimen.",
+     "RAAS blockade and hydroxychloroquine alone fit low-level proteinuria, not nephrotic-range podocytopathy.",
      "",
-     "Rituximab with avacopan is the ANCA vasculitis regimen."
+     "Rituximab with avacopan treats ANCA vasculitis, a pauci-immune crescentic disease."
     ],
     "takeaway": "Class I/II lupus nephritis with nephrotic syndrome and diffuse foot process effacement is a lupus podocytopathy, treated like minimal change disease.",
     "topic": "Lupus nephritis class II with nephrotic syndrome",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glucocorticoids with cyclophosphamide treat proliferative class III/IV disease, and she has no endocapillary proliferation.",
+      "if_right": "endocapillary proliferation with subendothelial deposits"
+     },
+     {
+      "choice": 1,
+      "why": "Belimumab with cyclophosphamide is a class III/IV induction regimen.",
+      "if_right": "class III/IV lupus nephritis needing induction"
+     },
+     {
+      "choice": 2,
+      "why": "RAAS blockade and hydroxychloroquine alone fit low-level proteinuria, not nephrotic-range podocytopathy.",
+      "if_right": "class V lupus nephritis with low-level proteinuria"
+     },
+     {
+      "choice": 4,
+      "why": "Rituximab with avacopan treats ANCA vasculitis, a pauci-immune crescentic disease.",
+      "if_right": "pauci-immune crescentic GN with positive ANCA"
+     }
+    ],
+    "objective": "Treat class I/II lupus nephritis with nephrotic syndrome and diffuse foot process effacement (lupus podocytopathy) as minimal change disease.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      10
+     ]
+    },
+    "deck": "03C Glomerulonephritis",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

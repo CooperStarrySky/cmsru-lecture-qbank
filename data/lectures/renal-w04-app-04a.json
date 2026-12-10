@@ -20,18 +20,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Work it in order. The pH of 7.16 is acidemia, and the bicarbonate of 6 is low, so the primary process is a metabolic acidosis. The anion gap is sodium minus chloride minus bicarbonate: 134 minus 98 minus 6 equals 30, well above 10 to 12, so it is a high anion gap metabolic acidosis. Her glucose of 540 in type 1 diabetes makes diabetic ketoacidosis the cause, with ketoacids as the unmeasured anions.</p><p>Next, check compensation with Winter's formula: expected pCO2 equals 1.5 times bicarbonate plus 8, plus or minus 2, which is 1.5 x 6 + 8 = 17, range 15 to 19. Her pCO2 is 17, inside the range, so the lungs are compensating appropriately and there is no second respiratory disorder.</p>",
-    "table": "<table><tr><th>Step</th><th>Her values</th><th>Result</th></tr><tr><td>pH</td><td>7.12</td><td>Acidemia</td></tr><tr><td>Bicarbonate</td><td>6</td><td>Metabolic acidosis</td></tr><tr><td>Anion gap</td><td>134 - 98 - 6</td><td>30, high</td></tr><tr><td>Winter's</td><td>1.5 x 6 + 8 = 17 (15 to 19)</td><td>pCO2 17, appropriate</td></tr></table>",
+    "html": "<p>Acid-base analysis runs in a fixed order: read the pH, find the primary process from the bicarbonate and pCO2, calculate the <b>anion gap</b> (sodium minus chloride minus bicarbonate), then check compensation. For a metabolic acidosis, <b>Winter's formula</b> gives the expected pCO2: <b>1.5 x bicarbonate + 8, plus or minus 2</b>. A pCO2 inside that range means the lungs are compensating appropriately; above it means a concurrent respiratory acidosis, and below it a concurrent respiratory alkalosis.</p><p>Her pH of 7.16 with a bicarbonate of 6 is a metabolic acidosis, and her gap is 134 minus 98 minus 6, or <b>30</b>, well above 12. The expected pCO2 is 1.5 x 6 + 8 = 17, range 15 to 19, and hers is 17, so compensation is appropriate. With a glucose of 540 in type 1 diabetes, <b>diabetic ketoacidosis</b> is the cause.</p>",
+    "table": "<table><tr><th>Step</th><th>Question</th><th>Her values</th></tr><tr><td>1</td><td>Acidemia or alkalemia?</td><td>pH 7.16: acidemia</td></tr><tr><td>2</td><td>Primary process?</td><td>HCO3 6: metabolic acidosis</td></tr><tr><td>3</td><td>Anion gap?</td><td>134 - 98 - 6 = 30: high</td></tr><tr><td>4</td><td>Compensation?</td><td>Expected pCO2 15 to 19; actual 17: appropriate</td></tr></table>",
     "why": [
      "",
-     "A respiratory acidosis would leave pCO2 above 19; hers is 17.",
-     "The gap is 30, not normal.",
-     "A respiratory alkalosis would push pCO2 below 15.",
+     "A concurrent respiratory acidosis would put the pCO2 above 19; hers is 17.",
+     "Her anion gap is 30, not 10 to 12.",
+     "A concurrent respiratory alkalosis would push the pCO2 below 15.",
      "The pH is acidemic, so the primary process cannot be an alkalosis."
     ],
-    "takeaway": "Diabetic ketoacidosis causes a high anion gap metabolic acidosis; Winter's formula (1.5 x bicarbonate + 8, plus or minus 2) tests whether respiratory compensation is appropriate.",
+    "takeaway": "In a metabolic acidosis, calculate the anion gap and apply Winter's formula (1.5 x HCO3 + 8, plus or minus 2); a pCO2 within the range means appropriate compensation.",
     "topic": "DKA: anion gap and Winter's formula",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A concurrent respiratory acidosis would put the pCO2 above 19; hers is 17.",
+      "if_right": "the same labs with a pCO2 of 28 in a patient with opioid-induced hypoventilation"
+     },
+     {
+      "choice": 2,
+      "why": "Her anion gap is 30, not 10 to 12.",
+      "if_right": "a gap of 11 after weeks of watery diarrhea"
+     },
+     {
+      "choice": 3,
+      "why": "A concurrent respiratory alkalosis would push the pCO2 below 15.",
+      "if_right": "the same labs with a pCO2 of 10"
+     },
+     {
+      "choice": 4,
+      "why": "The pH is acidemic, so the primary process cannot be an alkalosis.",
+      "if_right": "a pH above 7.42 with a low pCO2 and a mildly low bicarbonate"
+     }
+    ],
+    "objective": "Identify a high anion gap metabolic acidosis and judge respiratory compensation with Winter's formula",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      4,
+      1,
+      4,
+      4
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -99,18 +138,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Deep, rapid breathing in diabetic ketoacidosis is Kussmaul respiration. The trigger is the acidemia itself: hydrogen ions stimulate the peripheral chemoreceptors (carotid and aortic bodies) and the central chemoreceptors, which increase alveolar ventilation. Blowing off carbon dioxide lowers pCO2 and pulls the pH back toward normal.</p><p>The compensation is incomplete, which is why his pH is still 7.18. His pO2 of 99 rules out hypoxemia as the drive, and a pCO2 of 19 (low, not high) shows he is hyperventilating rather than tiring.</p>",
+    "html": "<p>When a metabolic acidosis lowers arterial pH, the respiratory system compensates. <b>Acidemia acts on central and peripheral chemoreceptors</b>, which drive <b>alveolar hyperventilation</b> to lower the pCO2 and move pH back toward normal. The deep, rapid breathing this produces in severe metabolic acidosis is <b>Kussmaul respiration</b>. The compensation is always incomplete: it limits the fall in pH but never returns it to normal.</p><p>He ran out of insulin and has a glucose of 610, a bicarbonate of 7, a pH of 7.18 and fruity breath from ketones. His pO2 of 99 and saturation of 99% exclude hypoxemia as the drive, and his <b>low pCO2 of 19</b> shows he is blowing off CO2, not retaining it. Winter's formula predicts 18.5 plus or minus 2, so this hyperventilation is the expected compensation.</p>",
     "table": null,
     "why": [
-     "His pO2 is 99 mm Hg and saturation 99%, so there is no hypoxic drive.",
+     "His pO2 is 99, so hypoxemia is not driving his breathing.",
      "",
-     "Glucose does not directly drive ventilation; the acid does.",
-     "He has not received fluids yet, and the lungs show no sign of edema in this picture.",
-     "His pCO2 is low (19), the opposite of hypercapnia."
+     "Ventilation responds to hydrogen ion, not to glucose itself.",
+     "No fluids are mentioned and his oxygenation is normal, so pulmonary edema does not fit.",
+     "Hypercapnia means a high pCO2, but his is 19."
     ],
-    "takeaway": "Kussmaul respiration is the respiratory compensation for metabolic acidemia, driven by hydrogen ions acting on central and peripheral chemoreceptors.",
+    "takeaway": "Kussmaul respiration is the respiratory compensation for metabolic acidemia: hydrogen ions stimulate central and peripheral chemoreceptors to drive hyperventilation and lower pCO2.",
     "topic": "Kussmaul respiration",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His pO2 is 99, so hypoxemia is not driving his breathing.",
+      "if_right": "rapid breathing with a pO2 of 55 mm Hg from pneumonia"
+     },
+     {
+      "choice": 2,
+      "why": "Ventilation responds to hydrogen ion, not to glucose itself.",
+      "if_right": "a rise in ventilation with glucose alone at a normal arterial pH"
+     },
+     {
+      "choice": 3,
+      "why": "No fluids are mentioned and his oxygenation is normal, so pulmonary edema does not fit.",
+      "if_right": "crackles and falling oxygen saturation after several liters of intravenous saline"
+     },
+     {
+      "choice": 4,
+      "why": "Hypercapnia means a high pCO2, but his is 19.",
+      "if_right": "a pCO2 above the Winter's range in a tiring patient with metabolic acidosis"
+     }
+    ],
+    "objective": "Explain Kussmaul respiration as the respiratory compensation for metabolic acidemia",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      1,
+      1,
+      1,
+      4
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -163,18 +241,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The pH of 7.30 with a bicarbonate of 14 is a metabolic acidosis. The anion gap is 135 minus 110 minus 14, which equals 11: normal. Winter's formula predicts a pCO2 of 1.5 x 14 + 8 = 29 (27 to 31), and his is 29, so compensation is appropriate. The chloride has risen as bicarbonate fell, which is why the gap stays normal (a hyperchloremic acidosis).</p><p>Diarrhea is the cause. Intestinal fluid is rich in bicarbonate, so weeks of watery stool remove bicarbonate from the body without an equal loss of hydrogen ion. No new unmeasured anion is added, which separates this from lactic acidosis or ketoacidosis.</p>",
-    "table": null,
+    "html": "<p>A metabolic acidosis is either a gain of acid or a loss of bicarbonate, and the <b>anion gap</b> separates them. Added organic acids (lactate, ketoacids, toxic alcohols) bring unmeasured anions and raise the gap, while <b>lost bicarbonate is replaced by chloride</b>, so the gap stays normal. <b>Diarrhea causes a total body loss of bicarbonate without an equal loss of hydrogen ion</b>. Distal renal tubular acidosis also gives a normal gap but is set apart by a urine that cannot be acidified.</p><p>His gap is 135 minus 110 minus 14, or <b>11</b>, normal, after 2 weeks of 6 watery stools a day. His pCO2 of 29 falls inside the expected 27 to 31, so the respiratory response is appropriate. Despite his low blood pressure, the normal gap argues against lactic acidosis as the main process.</p>",
+    "table": "<table><tr><th>Normal anion gap acidosis</th><th>High anion gap acidosis</th></tr><tr><td>Diarrhea, including lactulose-induced (bicarbonate loss)</td><td>Ketoacidosis (diabetic, starvation)</td></tr><tr><td>Distal (type 1) renal tubular acidosis</td><td>Lactic acidosis (hypoperfusion)</td></tr><tr><td>Chloride-rich IV fluids</td><td>Toxic alcohols, uremia</td></tr></table>",
     "why": [
-     "Lactic acid would add an unmeasured anion and raise the gap; his gap is 11.",
-     "A collecting duct hydrogen ion defect is distal RTA; his history points to the gut, and kidneys are not the source here.",
+     "Lactic acid would raise the anion gap, and his gap is 11.",
+     "Impaired distal hydrogen secretion would leave an alkaline urine, and his history gives a clear gastrointestinal cause.",
      "",
      "Ketoacids would raise the anion gap.",
-     "His pCO2 is low, not high; the lungs are compensating, not retaining CO2."
+     "His pCO2 is low, not high, so there is no CO2 retention."
     ],
-    "takeaway": "Diarrhea causes a normal anion gap metabolic acidosis by loss of bicarbonate in stool without an equal loss of hydrogen ion.",
+    "takeaway": "Diarrhea causes a normal anion gap metabolic acidosis by losing bicarbonate in stool without an equal loss of hydrogen ion; chloride replaces the lost bicarbonate.",
     "topic": "Diarrhea: normal anion gap metabolic acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lactic acid would raise the anion gap, and his gap is 11.",
+      "if_right": "a gap above 20 in septic shock with a high lactate"
+     },
+     {
+      "choice": 1,
+      "why": "Impaired distal hydrogen secretion would leave an alkaline urine, and his history gives a clear gastrointestinal cause.",
+      "if_right": "a normal gap acidosis with recurrent stones and a urine pH above 7"
+     },
+     {
+      "choice": 3,
+      "why": "Ketoacids would raise the anion gap.",
+      "if_right": "a high gap acidosis in a malnourished patient who has not eaten for days"
+     },
+     {
+      "choice": 4,
+      "why": "His pCO2 is low, not high, so there is no CO2 retention.",
+      "if_right": "a pCO2 above the expected range after an opioid overdose"
+     }
+    ],
+    "objective": "Explain how diarrhea causes a normal anion gap metabolic acidosis",
+    "slides": {
+     "stem": [
+      1,
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      4,
+      3,
+      4,
+      4
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -237,18 +355,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypokalemia is not a bystander in metabolic alkalosis; it helps maintain it. In the proximal tubule, low potassium enhances the sodium-hydrogen exchanger, enhances the basolateral sodium-bicarbonate cotransporter, and increases ammonia and ammonium production. Each of these adds new bicarbonate to the blood or reclaims more of the filtered load.</p><p>In the cortical collecting duct, hypokalemia also increases the activity of the hydrogen-potassium ATPase in alpha-intercalated cells, which reabsorbs potassium in exchange for secreting hydrogen ion, generating still more bicarbonate. Correcting potassium removes these drives, which is why saline alone has not fully fixed his alkalosis.</p>",
-    "table": "<table><tr><th>Site</th><th>Effect of hypokalemia</th></tr><tr><td>Proximal tubule</td><td>More sodium-hydrogen exchange</td></tr><tr><td>Proximal tubule</td><td>More sodium-bicarbonate cotransport</td></tr><tr><td>Proximal tubule</td><td>More ammonia and ammonium production</td></tr><tr><td>Collecting duct alpha-intercalated cell</td><td>More hydrogen-potassium ATPase activity</td></tr></table>",
+    "html": "<p><b>Hypokalemia maintains a metabolic alkalosis</b> through four renal effects. In the proximal tubule it enhances the <b>sodium-hydrogen exchanger</b>, enhances the basolateral sodium-bicarbonate cotransporter and increases <b>ammonia (ammonium) production</b>. In alpha intercalated cells of the cortical collecting duct it increases <b>H-K ATPase</b> activity, which reabsorbs potassium in exchange for secreted hydrogen. Each effect adds hydrogen secretion or bicarbonate reclamation, so the kidney holds on to bicarbonate it would otherwise excrete.</p><p>Saline has restored his blood pressure, yet his bicarbonate stays at 33 with a potassium of 2.7. The persistent hypokalemia drives <b>proximal hydrogen secretion and ammoniagenesis</b>, which is why potassium replacement is needed to correct the alkalosis.</p>",
+    "table": "<table><tr><th>Site</th><th>Effect of hypokalemia</th><th>Result</th></tr><tr><td>Proximal tubule</td><td>More Na-H exchange</td><td>More hydrogen secreted</td></tr><tr><td>Proximal tubule</td><td>More Na-HCO3 cotransport</td><td>More bicarbonate returned to blood</td></tr><tr><td>Proximal tubule</td><td>More ammonia production</td><td>More acid excreted as ammonium</td></tr><tr><td>Alpha intercalated cell</td><td>More H-K ATPase</td><td>More hydrogen secreted</td></tr></table>",
     "why": [
-     "Suppressing distal hydrogen ion secretion would lower bicarbonate and help correct the alkalosis.",
-     "Hypokalemia increases, not inhibits, the alpha-intercalated hydrogen-potassium ATPase.",
-     "More beta-intercalated bicarbonate secretion would lower plasma bicarbonate.",
+     "Suppressing distal hydrogen secretion would lower bicarbonate, not keep it high.",
+     "Hypokalemia increases H-K ATPase activity; inhibiting it would reduce hydrogen secretion.",
+     "More bicarbonate secretion by beta intercalated cells would lower plasma bicarbonate.",
      "",
-     "Hypokalemia enhances, not reduces, proximal sodium-bicarbonate cotransport."
+     "Hypokalemia enhances proximal sodium-bicarbonate cotransport rather than reducing it."
     ],
-    "takeaway": "Hypokalemia maintains metabolic alkalosis by increasing proximal hydrogen ion secretion, bicarbonate transport and ammoniagenesis and collecting duct hydrogen-potassium ATPase activity.",
+    "takeaway": "Hypokalemia maintains metabolic alkalosis by increasing proximal Na-H exchange, sodium-bicarbonate transport and ammoniagenesis and collecting duct H-K ATPase activity.",
     "topic": "Hypokalemia maintains metabolic alkalosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Suppressing distal hydrogen secretion would lower bicarbonate, not keep it high.",
+      "if_right": "an alkalosis that starts to resolve as aldosterone falls with volume repletion"
+     },
+     {
+      "choice": 1,
+      "why": "Hypokalemia increases H-K ATPase activity; inhibiting it would reduce hydrogen secretion.",
+      "if_right": "a high potassium state turning down intercalated cell potassium reabsorption"
+     },
+     {
+      "choice": 2,
+      "why": "More bicarbonate secretion by beta intercalated cells would lower plasma bicarbonate.",
+      "if_right": "an alkalosis recovering once saline restores chloride delivery"
+     },
+     {
+      "choice": 4,
+      "why": "Hypokalemia enhances proximal sodium-bicarbonate cotransport rather than reducing it.",
+      "if_right": "proximal bicarbonate transport falling after potassium is fully replaced"
+     }
+    ],
+    "objective": "Explain how hypokalemia maintains a metabolic alkalosis",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -301,18 +458,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>She has a normal anion gap metabolic acidosis (gap 134 minus 109 minus 15 equals 10) from bicarbonate lost in diarrhea, with appropriate compensation (Winter's predicts 30.5, plus or minus 2). Diarrheal fluid also carries potassium, and weeks of it drain total body potassium directly. That stool loss is the dominant mechanism.</p><p>Hypovolemia does raise aldosterone, which can increase potassium secretion through ROMK channels in principal cells, and that is a fair second thought. It matters less here for two reasons: angiotensin II, high in volume depletion, blunts aldosterone's effect on ROMK, and in severe volume contraction very little sodium reaches ENaC in the distal nephron to drive secretion.</p>",
+    "html": "<p>Diarrhea can lower potassium by two routes. The main one is <b>direct loss of potassium in stool</b>. The second is renal: hypovolemia raises aldosterone, which could increase potassium secretion through ROMK in principal cells of the cortical collecting duct. That renal route is <b>blunted</b>, because <b>angiotensin II restrains aldosterone's effect on ROMK</b> and severe volume contraction leaves <b>little sodium delivered to ENaC</b> to drive secretion. Acidemia, if anything, pushes potassium out of cells rather than in.</p><p>After 3 weeks of profuse watery diarrhea she is orthostatic, with a BUN of 31, a creatinine of 1.3 and a normal gap metabolic acidosis (gap 10). Her potassium of 2.9 comes mainly from what she has lost in stool.</p>",
     "table": null,
     "why": [
-     "Acidemia tends to shift potassium out of cells, which would raise serum potassium, not lower it.",
-     "Aldosterone contributes, but angiotensin II blunts its effect on ROMK and distal sodium delivery is low, so it is the lesser mechanism.",
+     "An inorganic (normal gap) acidosis shifts potassium out of cells, not in.",
+     "Aldosterone-driven secretion is blunted by angiotensin II and low distal sodium delivery in her contracted state.",
      "",
-     "Volume contraction lowers, not raises, distal sodium delivery.",
-     "Poor intake alone rarely produces this degree of hypokalemia; the stool loss is the driver."
+     "Volume contraction lowers distal sodium delivery rather than raising it.",
+     "Low intake contributes little next to weeks of profuse stool losses."
     ],
-    "takeaway": "In diarrhea, hypokalemia comes mainly from potassium lost in stool; aldosterone-driven renal loss is blunted by angiotensin II and low distal sodium delivery.",
+    "takeaway": "In diarrhea, hypokalemia comes mainly from stool losses; aldosterone-driven renal loss is limited because angiotensin II blunts ROMK and distal sodium delivery is low.",
     "topic": "Diarrhea: mechanism of hypokalemia",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An inorganic (normal gap) acidosis shifts potassium out of cells, not in.",
+      "if_right": "hypokalemia from alkalemia, insulin or catecholamines shifting potassium into cells"
+     },
+     {
+      "choice": 1,
+      "why": "Aldosterone-driven secretion is blunted by angiotensin II and low distal sodium delivery in her contracted state.",
+      "if_right": "hypokalemia with hypertension and high aldosterone from an adrenal adenoma"
+     },
+     {
+      "choice": 3,
+      "why": "Volume contraction lowers distal sodium delivery rather than raising it.",
+      "if_right": "hypokalemia after starting a thiazide or loop diuretic"
+     },
+     {
+      "choice": 4,
+      "why": "Low intake contributes little next to weeks of profuse stool losses.",
+      "if_right": "a modest fall in potassium in a patient eating almost nothing with no gastrointestinal losses"
+     }
+    ],
+    "objective": "Explain the mechanism of hypokalemia in diarrhea",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      3,
+      2
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -380,18 +576,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The pH of 7.50 with a bicarbonate of 36 is a metabolic alkalosis. Expected compensation is a rise in pCO2 of 0.7 mm Hg for each 1 mEq/L rise in bicarbonate above 25: 40 + 0.7 x 11 = 47.7, and hers is 47, so compensation is appropriate. Nasogastric suction started it by removing gastric hydrogen ion as hydrochloric acid without an equal loss of bicarbonate.</p><p>Her kidneys should excrete the extra bicarbonate, but volume depletion stops them. Hypovolemia raises aldosterone, which stimulates the luminal hydrogen ATPase of alpha-intercalated cells in the collecting duct. Each hydrogen ion secreted regenerates a new bicarbonate that returns to the blood, so the alkalosis is maintained until volume (and chloride and potassium) are restored.</p>",
-    "table": null,
+    "html": "<p>A metabolic alkalosis needs a process that <b>generates</b> it and one that <b>maintains</b> it, because a normal kidney would otherwise excrete the extra bicarbonate. Nasogastric suction generates it by removing gastric hydrogen ion as HCl without an equal loss of bicarbonate. <b>Hypovolemia maintains it</b>: it triggers aldosterone, which stimulates the luminal <b>H-ATPase of alpha intercalated cells</b>, increasing distal hydrogen secretion and <b>regenerating bicarbonate</b>. Hypokalemia and a low urine chloride add to the maintenance.</p><p>On day 4 of suction she is hypotensive with dry membranes, a BUN of 40 and a bicarbonate of 36, and her pCO2 of 47 is the expected respiratory compensation. Her ongoing volume depletion keeps the alpha intercalated cells secreting acid, which is why restoring volume is central to correcting the alkalosis.</p>",
+    "table": "<table><tr><th>Factor</th><th>Role</th><th>Mechanism</th></tr><tr><td>Gastric HCl loss</td><td>Generation</td><td>Hydrogen lost without equal bicarbonate loss</td></tr><tr><td>Hypovolemia</td><td>Maintenance</td><td>Aldosterone stimulates alpha intercalated H-ATPase</td></tr><tr><td>Hypokalemia</td><td>Maintenance</td><td>More proximal Na-H exchange, bicarbonate transport and ammoniagenesis; more H-K ATPase</td></tr><tr><td>Low urine chloride</td><td>Maintenance</td><td>Beta intercalated cells cannot secrete bicarbonate</td></tr></table>",
     "why": [
-     "Beta-intercalated cell bicarbonate secretion would correct the alkalosis; it is impaired, not increased, in this state.",
-     "Hypovolemia increases proximal sodium-hydrogen exchange, which reclaims more bicarbonate.",
-     "Gastric fluid carries hydrogen ion and chloride, not bicarbonate.",
+     "Beta intercalated cells secrete bicarbonate and would correct the alkalosis, and low distal chloride impairs them here.",
+     "Hypovolemia and hypokalemia increase proximal sodium-hydrogen exchange rather than reduce it.",
+     "Gastric fluid carries hydrogen ion as HCl, so suction removes acid, not bicarbonate.",
      "",
-     "The higher pCO2 is respiratory compensation; it does not keep bicarbonate high."
+     "Her raised pCO2 is respiratory compensation and involves no renal process."
     ],
-    "takeaway": "Hypovolemia maintains a metabolic alkalosis because aldosterone stimulates the alpha-intercalated cell hydrogen ATPase, which regenerates bicarbonate.",
+    "takeaway": "Volume depletion maintains metabolic alkalosis because aldosterone stimulates the alpha intercalated cell H-ATPase, increasing distal hydrogen secretion and regenerating bicarbonate.",
     "topic": "Metabolic alkalosis: maintenance by hypovolemia",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Beta intercalated cells secrete bicarbonate and would correct the alkalosis, and low distal chloride impairs them here.",
+      "if_right": "a volume-replete patient excreting excess bicarbonate once chloride delivery is restored"
+     },
+     {
+      "choice": 1,
+      "why": "Hypovolemia and hypokalemia increase proximal sodium-hydrogen exchange rather than reduce it.",
+      "if_right": "a fall in proximal bicarbonate reclamation after volume and potassium are corrected"
+     },
+     {
+      "choice": 2,
+      "why": "Gastric fluid carries hydrogen ion as HCl, so suction removes acid, not bicarbonate.",
+      "if_right": "bicarbonate-rich losses from the lower gut causing a normal gap acidosis"
+     },
+     {
+      "choice": 4,
+      "why": "Her raised pCO2 is respiratory compensation and involves no renal process.",
+      "if_right": "an expected pCO2 near 48 when bicarbonate rises to 37 in metabolic alkalosis"
+     }
+    ],
+    "objective": "Explain how hypovolemia maintains a metabolic alkalosis",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -459,18 +694,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Vomiting removes hydrochloric acid, producing a metabolic alkalosis (pCO2 46 matches the expected 40 + 0.7 x 9 = 46.3) and volume depletion. In a volume-contracted state every segment that can reabsorb sodium does so avidly: proximal tubule, thick ascending limb, distal convoluted tubule and collecting duct. Chloride follows sodium, so almost none reaches the urine. The urine chloride is low.</p><p>That low chloride is also part of why the alkalosis persists. Beta-intercalated cells secrete bicarbonate through an apical chloride-bicarbonate exchanger, and with little chloride in the lumen they cannot dump the excess bicarbonate.</p>",
+    "html": "<p>In a volume-contracted patient, every segment that can reabsorb sodium and chloride (proximal tubule, thick ascending limb, distal tubule and collecting duct) does so avidly, so <b>very little chloride reaches the urine</b>. A <b>low urine chloride</b> therefore marks volume depletion in a metabolic alkalosis. It also helps sustain the alkalosis: beta intercalated cells secrete bicarbonate through an apical <b>chloride-bicarbonate exchanger</b>, and with little chloride delivered to it they cannot excrete the excess bicarbonate. Restoring chloride and volume reopens that route.</p><p>Repeated self-induced vomiting has removed gastric HCl, leaving her with a bicarbonate of 34, a potassium of 3.0 and signs of volume depletion. Expect a <b>low urine chloride</b> that reflects avid upstream reabsorption.</p>",
     "table": null,
     "why": [
-     "Aldosterone drives sodium reabsorption and hydrogen and potassium secretion, not net chloride wasting.",
-     "Chloride does not shift into cells with potassium to explain urine chloride.",
-     "The kidney conserves chloride when volume is low; it does not excrete it.",
-     "Respiratory compensation does not set urine chloride.",
+     "Aldosterone promotes sodium and chloride retention in volume depletion, not chloride secretion.",
+     "Chloride does not follow potassium into cells; the low urine chloride reflects renal reabsorption.",
+     "A volume-depleted kidney conserves chloride rather than excreting it.",
+     "Respiratory compensation does not set urine chloride, which reflects volume status.",
      ""
     ],
-    "takeaway": "In volume-depleted metabolic alkalosis, urine chloride is low because sodium chloride is reabsorbed avidly upstream, and low distal chloride impairs bicarbonate secretion by beta-intercalated cells.",
+    "takeaway": "In volume-depleted metabolic alkalosis, urine chloride is low because NaCl is reabsorbed avidly upstream, and low distal chloride stops beta intercalated cells from secreting bicarbonate.",
     "topic": "Metabolic alkalosis: urine chloride",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Aldosterone promotes sodium and chloride retention in volume depletion, not chloride secretion.",
+      "if_right": "a metabolic alkalosis in a volume-expanded patient with mineralocorticoid excess"
+     },
+     {
+      "choice": 1,
+      "why": "Chloride does not follow potassium into cells; the low urine chloride reflects renal reabsorption.",
+      "if_right": "potassium, not chloride, shifting into cells during alkalemia"
+     },
+     {
+      "choice": 2,
+      "why": "A volume-depleted kidney conserves chloride rather than excreting it.",
+      "if_right": "a volume-replete patient after saline excreting the extra chloride and bicarbonate"
+     },
+     {
+      "choice": 3,
+      "why": "Respiratory compensation does not set urine chloride, which reflects volume status.",
+      "if_right": "a pCO2 of 46 explained by appropriate respiratory compensation"
+     }
+    ],
+    "objective": "Predict the urine chloride in a volume-depleted metabolic alkalosis",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      3,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -528,18 +802,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The pH of 7.46 with a bicarbonate of 30 is a metabolic alkalosis, and pCO2 of 44 matches the expected rise (40 + 0.7 x 5 = 43.5). Unlike vomiting, she is hypertensive with edema: this is a hypervolemic metabolic alkalosis with hypokalemia.</p><p>One mechanism ties all three together: mineralocorticoid excess. Aldosterone (or another mineralocorticoid) drives sodium reabsorption through ENaC, which expands volume and raises pressure; it stimulates potassium secretion by principal cells; and it stimulates the hydrogen ATPase of alpha-intercalated cells, adding new bicarbonate. Causes include primary aldosteronism (bilateral adrenal hyperplasia or an aldosterone-secreting tumor), renal artery stenosis or fibromuscular dysplasia, a renin-secreting tumor, and apparent mineralocorticoid excess.</p>",
-    "table": null,
+    "html": "<p>When <b>hypertension, hypokalemia and metabolic alkalosis</b> occur together, think <b>mineralocorticoid excess</b>. The hormone increases sodium reabsorption through ENaC in principal cells, which expands volume and raises blood pressure, and the lumen-negative voltage drives potassium secretion. It also <b>stimulates the H-ATPase of alpha intercalated cells</b>, increasing distal hydrogen secretion and generating bicarbonate. Causes include primary aldosteronism, renal artery stenosis or fibromuscular dysplasia, a renin-secreting tumor and apparent mineralocorticoid excess.</p><p>She has hypertension resistant to three drugs, trace edema (<b>volume expanded</b>), potassium 3.2 and bicarbonate 30 with appropriate compensation (pCO2 44). Volume expansion rules out the gastric losses that cause the volume-depleted alkaloses, so mineralocorticoid excess unifies her findings.</p>",
+    "table": "<table><tr><th>Metabolic alkalosis</th><th>Volume</th><th>Blood pressure</th><th>Maintained by</th></tr><tr><td>Vomiting, nasogastric suction</td><td>Depleted</td><td>Low</td><td>Hypovolemia, hypokalemia, low urine chloride</td></tr><tr><td>Mineralocorticoid excess</td><td>Expanded</td><td>High</td><td>Direct stimulation of distal hydrogen and potassium secretion</td></tr></table>",
     "why": [
-     "Gastric losses cause hypovolemia and low blood pressure; she is hypertensive with edema.",
+     "Gastric losses cause volume depletion and low blood pressure, but she is hypertensive with edema.",
      "",
-     "An alpha-intercalated cell defect causes acidosis (distal RTA), not alkalosis.",
-     "Thick ascending limb blockade (as with loop diuretics or Bartter syndrome) lowers volume and pressure.",
-     "Alkali ingestion would not explain resistant hypertension with hypokalemia."
+     "Failed alpha intercalated hydrogen secretion causes acidosis, not alkalosis.",
+     "A thick ascending limb defect causes volume loss with low or normal pressure.",
+     "Alkali gain does not explain her hypertension or hypokalemia."
     ],
-    "takeaway": "Hypertension, hypokalemia and metabolic alkalosis together point to mineralocorticoid excess, which increases distal sodium reabsorption and hydrogen and potassium secretion.",
+    "takeaway": "Hypertension, hypokalemia and metabolic alkalosis point to mineralocorticoid excess, which increases distal sodium reabsorption and potassium and hydrogen secretion.",
     "topic": "Hypervolemic metabolic alkalosis: mineralocorticoid excess",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Gastric losses cause volume depletion and low blood pressure, but she is hypertensive with edema.",
+      "if_right": "hypotension, dry membranes and a low urine chloride after weeks of vomiting"
+     },
+     {
+      "choice": 2,
+      "why": "Failed alpha intercalated hydrogen secretion causes acidosis, not alkalosis.",
+      "if_right": "a normal gap acidosis with a urine pH above 7 and kidney stones"
+     },
+     {
+      "choice": 3,
+      "why": "A thick ascending limb defect causes volume loss with low or normal pressure.",
+      "if_right": "a child with hypokalemic alkalosis, low normal blood pressure and high renin"
+     },
+     {
+      "choice": 4,
+      "why": "Alkali gain does not explain her hypertension or hypokalemia.",
+      "if_right": "a metabolic alkalosis after large doses of sodium bicarbonate with no other findings"
+     }
+    ],
+    "objective": "Recognize mineralocorticoid excess from hypertension, hypokalemia and metabolic alkalosis",
+    "slides": {
+     "stem": [
+      2,
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      2,
+      3,
+      2,
+      2
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -596,29 +910,68 @@
    "id": "renal-w04-app-04a-q09",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 04A slides",
-   "stem": "A 45-year-old man has new hypertension and muscle cramps. He eats a large amount of black licorice candy every day. Blood pressure is 158/96 mm Hg.\n\n[[labs 0]]\n\n[[labs 1]]\n\nWhich of the following best explains his findings?",
+   "stem": "A 45-year-old man has new hypertension and muscle cramps. He takes no medications and denies vomiting or diarrhea. Blood pressure is 158/96 mm Hg.\n\n[[labs 0]]\n\nWhich of the following best explains his findings?",
    "choices": [
-    "An aldosterone-secreting adrenal tumor",
-    "A renin-secreting tumor of the kidney",
-    "Renal artery stenosis activating renin",
-    "Loss of hydrogen ion from occult vomiting",
-    "Inhibition of 11-beta-hydroxysteroid dehydrogenase type 2"
+    "An aldosterone-secreting tumor of the adrenal cortex",
+    "A renin-secreting tumor arising in the kidney cortex",
+    "Renal artery stenosis activating the renin system",
+    "Hydrogen ion loss from occult self-induced vomiting",
+    "Cortisol acting on the mineralocorticoid receptor"
    ],
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypertension with hypokalemia and metabolic alkalosis points to mineralocorticoid excess, so the next question is which hormone. Renin and aldosterone are both low, which rules out primary aldosteronism (aldosterone high) and renin-driven causes such as renal artery stenosis or a renin-secreting tumor (renin high).</p><p>When the picture looks like aldosterone excess but aldosterone is suppressed, think of apparent mineralocorticoid excess. Licorice inhibits 11-beta-hydroxysteroid dehydrogenase type 2, the enzyme that normally inactivates cortisol in collecting duct cells. Cortisol, present at far higher levels than aldosterone, then occupies the mineralocorticoid receptor and drives sodium retention, potassium loss and hydrogen ion secretion.</p>",
-    "table": null,
+    "html": "<p>Mineralocorticoid excess produces <b>hypertension, hypokalemia and metabolic alkalosis</b>, and <b>renin and aldosterone sort the causes</b>. Primary aldosteronism (an adrenal tumor or hyperplasia) gives high aldosterone with suppressed renin. Renal artery stenosis, fibromuscular dysplasia and renin-secreting tumors raise both. When <b>both renin and aldosterone are low</b>, something other than aldosterone is activating the receptor: in the <b>syndrome of apparent mineralocorticoid excess</b>, loss of 11-beta-hydroxysteroid dehydrogenase type 2 (inherited, inhibited by licorice, or overwhelmed by ACTH or cortisol excess) lets <b>cortisol act on the mineralocorticoid receptor</b>.</p><p>He has new hypertension, potassium 3.0 and bicarbonate 31 with appropriate compensation, and low renin with low aldosterone. Low aldosterone excludes an adrenal tumor, low renin excludes the renin-driven causes, and hypertension excludes occult vomiting. Asking about black licorice and looking for cortisol excess are the sensible next steps.</p>",
+    "table": "<table><tr><th>Cause</th><th>Renin</th><th>Aldosterone</th></tr><tr><td>Primary aldosteronism (adrenal tumor or hyperplasia)</td><td>Low</td><td>High</td></tr><tr><td>Renal artery stenosis, fibromuscular dysplasia, renin-secreting tumor</td><td>High</td><td>High</td></tr><tr><td>Apparent mineralocorticoid excess (11-beta-HSD2 loss, licorice, ACTH or cortisol excess)</td><td>Low</td><td>Low</td></tr></table>",
     "why": [
-     "An aldosterone-secreting tumor would raise aldosterone; his is low.",
-     "A renin-secreting tumor would raise renin and aldosterone.",
-     "Renal artery stenosis raises renin and aldosterone.",
+     "An aldosterone-secreting tumor would raise aldosterone, and his is low.",
+     "A renin-secreting tumor would raise both renin and aldosterone.",
+     "Renal artery stenosis raises renin and aldosterone, and both are low.",
      "Vomiting causes volume depletion and low blood pressure, not hypertension.",
      ""
     ],
-    "takeaway": "Hypertension, hypokalemia and metabolic alkalosis with low renin and low aldosterone suggest apparent mineralocorticoid excess, such as licorice inhibiting 11-beta-hydroxysteroid dehydrogenase type 2.",
+    "takeaway": "Hypertension, hypokalemia and metabolic alkalosis with low renin and low aldosterone indicate apparent mineralocorticoid excess, in which cortisol activates the mineralocorticoid receptor.",
     "topic": "Apparent mineralocorticoid excess",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An aldosterone-secreting tumor would raise aldosterone, and his is low.",
+      "if_right": "hypertension and hypokalemia with high aldosterone and low renin"
+     },
+     {
+      "choice": 1,
+      "why": "A renin-secreting tumor would raise both renin and aldosterone.",
+      "if_right": "hypertension and hypokalemia with high renin and high aldosterone in a young adult"
+     },
+     {
+      "choice": 2,
+      "why": "Renal artery stenosis raises renin and aldosterone, and both are low.",
+      "if_right": "a narrowed renal artery with high renin and aldosterone"
+     },
+     {
+      "choice": 3,
+      "why": "Vomiting causes volume depletion and low blood pressure, not hypertension.",
+      "if_right": "hypotension, dry membranes and a low urine chloride with metabolic alkalosis"
+     }
+    ],
+    "objective": "Distinguish the causes of mineralocorticoid excess by renin and aldosterone",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -652,13 +1005,6 @@
       "Arterial pCO2",
       "45 mm Hg",
       "38 to 42 mm Hg"
-     ]
-    ],
-    [
-     [
-      "Test",
-      "Result",
-      "Normal"
      ],
      [
       "Plasma renin activity",
@@ -688,18 +1034,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>She has a metabolic acidosis (pH 7.32, bicarbonate 15) with a normal anion gap (139 minus 114 minus 15 equals 10) and appropriate compensation (Winter's predicts 30.5, plus or minus 2). The key question is whether her kidneys are responding properly. In a metabolic acidosis, healthy kidneys excrete hydrogen ion and the urine pH falls low.</p><p>Her urine pH is 7.3, inappropriately high, so the kidney cannot acidify the urine. With hypokalemia and recurrent stones, this is distal (type 1) renal tubular acidosis: alpha-intercalated cells of the collecting duct fail to secrete hydrogen ion. There is no diarrhea to suggest a gastrointestinal loss, and the normal gap excludes an added organic acid.</p>",
-    "table": null,
+    "html": "<p>The kidney's normal response to a metabolic acidosis is to <b>excrete hydrogen ion</b>, which drives the urine pH down. A <b>normal anion gap acidosis with a high urine pH</b> therefore means the kidney cannot acidify the urine. In <b>distal (type 1) renal tubular acidosis</b>, alpha intercalated cells of the collecting duct fail to secrete hydrogen ion, so bicarbonate is not regenerated and the urine stays alkaline. Alkaline urine favors <b>calcium phosphate stones</b>, and hypokalemia commonly accompanies the disorder.</p><p>Her gap is 139 minus 114 minus 15, or 10, her compensation is appropriate (expected pCO2 28.5 to 32.5, actual 30), she has no gastrointestinal losses, and she has a family history of stones, recurrent bilateral stones and a <b>urine pH of 7.3</b> despite acidemia. That combination localizes the failure to distal hydrogen secretion.</p>",
+    "table": "<table><tr><th>Normal gap acidosis</th><th>Urine pH</th><th>Kidney response</th></tr><tr><td>Diarrhea (gastrointestinal bicarbonate loss)</td><td>Low (about 5)</td><td>Appropriate: hydrogen excreted</td></tr><tr><td>Distal (type 1) RTA</td><td>High (above 7)</td><td>Inappropriate: alpha intercalated cells cannot secrete hydrogen</td></tr></table>",
     "why": [
      "",
-     "Proximal (type 2) RTA lowers the bicarbonate threshold, but the distal nephron can still acidify urine once bicarbonate falls; it is not the classic stone former.",
-     "Aldosterone deficiency (type 4 RTA) causes hyperkalemia; her potassium is low.",
-     "She has no gastrointestinal losses, and with gut losses the kidney would make acidic urine.",
-     "An organic acid would raise the anion gap; hers is normal."
+     "With proximal bicarbonate wasting the distal nephron can still acidify the urine at steady state, unlike her persistently alkaline urine.",
+     "Aldosterone deficiency raises potassium, but hers is low at 3.2.",
+     "She has no diarrhea, and gastrointestinal bicarbonate loss would leave the urine acidic.",
+     "An unmeasured organic acid would raise the gap, and hers is 10."
     ],
-    "takeaway": "A normal anion gap metabolic acidosis with an inappropriately high urine pH, hypokalemia and stones points to distal (type 1) RTA, a failure of alpha-intercalated cell hydrogen ion secretion.",
+    "takeaway": "A normal anion gap metabolic acidosis with an inappropriately high urine pH, hypokalemia and calcium phosphate stones indicates distal (type 1) RTA, a failure of alpha intercalated cell hydrogen secretion.",
     "topic": "Distal (type 1) RTA: the urine pH clue",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "With proximal bicarbonate wasting the distal nephron can still acidify the urine at steady state, unlike her persistently alkaline urine.",
+      "if_right": "a normal gap acidosis with an acid urine at steady state that turns alkaline when bicarbonate is given"
+     },
+     {
+      "choice": 2,
+      "why": "Aldosterone deficiency raises potassium, but hers is low at 3.2.",
+      "if_right": "a normal gap acidosis with hyperkalemia and low aldosterone"
+     },
+     {
+      "choice": 3,
+      "why": "She has no diarrhea, and gastrointestinal bicarbonate loss would leave the urine acidic.",
+      "if_right": "a normal gap acidosis after weeks of watery diarrhea with a urine pH of 5"
+     },
+     {
+      "choice": 4,
+      "why": "An unmeasured organic acid would raise the gap, and hers is 10.",
+      "if_right": "a high gap acidosis from lactate in a hypotensive patient"
+     }
+    ],
+    "objective": "Recognize distal (type 1) renal tubular acidosis from the urine pH",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      3,
+      3,
+      1,
+      3
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -768,31 +1153,114 @@
    "id": "renal-w04-app-04a-q11",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 04A slides",
-   "stem": "A 30-year-old man is evaluated for recurrent kidney stones. He has a chronic normal anion gap metabolic acidosis with hypokalemia, and his urine pH stays above 7.0 on every measurement, even when his serum bicarbonate is 16 mEq/L (22 to 28 mEq/L). He has no gout, no family history of cystinuria and no history of urinary tract infections.\n\nWhich type of stone is he most likely to form?",
+   "stem": "A 30-year-old man is evaluated after passing his fourth kidney stone in 3 years. He has no diarrhea, no gout and no history of urinary tract infections, and he takes no medications.\n\n[[labs 0]]\n\nUse an anion gap of 10 to 12 mEq/L as normal.\n\nHis stones are most likely composed of which of the following?",
    "choices": [
     "Uric acid",
     "Cystine",
     "Calcium phosphate",
-    "Calcium oxalate from bowel disease",
-    "Xanthine"
+    "Calcium oxalate",
+    "Magnesium ammonium phosphate"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A normal anion gap acidosis with a urine pH that never falls, even when the blood is acidic, is distal (type 1) renal tubular acidosis: the collecting duct cannot secrete hydrogen ion, so the urine stays alkaline.</p><p>Calcium phosphate is far less soluble in alkaline urine, so persistently alkaline urine favors calcium phosphate stones. That is why recurrent calcium phosphate stones are a classic complication of distal RTA. Uric acid and cystine stones form in acidic urine, the opposite of his.</p>",
+    "html": "<p>Urine pH helps decide which crystals precipitate. In <b>distal (type 1) renal tubular acidosis</b>, alpha intercalated cells cannot secrete hydrogen ion, so the urine stays <b>alkaline even during systemic acidemia</b>. <b>Calcium phosphate stones form in alkaline urine</b>, which is why recurrent calcium phosphate stones are a hallmark of the disorder. Stones that need an acid urine, such as uric acid, are the opposite pattern.</p><p>He has a normal gap metabolic acidosis (140 minus 114 minus 16 is 10) with appropriate compensation (expected pCO2 30 to 34), hypokalemia, no gastrointestinal losses and a <b>urine pH persistently above 7</b> despite a bicarbonate of 16. That pattern points to distal RTA, so his recurrent stones are most likely calcium phosphate.</p>",
     "table": null,
     "why": [
-     "Uric acid stones form in persistently acidic urine.",
-     "Cystine stones form in acidic urine in cystinuria, which he has no history of.",
+     "Uric acid stones form in acidic urine, and his urine pH stays above 7.",
+     "Cystine stones reflect an inherited amino acid transport defect that does not explain his acidosis or alkaline urine.",
      "",
-     "Enteric hyperoxaluria needs fat malabsorption from bowel disease, which he does not have.",
-     "Xanthine stones are rare and unrelated to an acidification defect."
+     "Calcium oxalate is not the stone that a persistently alkaline urine in distal RTA favors.",
+     "Struvite stones need a urease-producing infection, and he has had no urinary tract infections."
     ],
-    "takeaway": "Distal RTA keeps the urine alkaline, which favors calcium phosphate stones.",
+    "takeaway": "Distal RTA keeps the urine alkaline during acidemia, which favors calcium phosphate stones.",
     "topic": "Distal RTA: stone composition",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Uric acid stones form in acidic urine, and his urine pH stays above 7.",
+      "if_right": "recurrent stones in a patient with gout and a persistently acidic urine"
+     },
+     {
+      "choice": 1,
+      "why": "Cystine stones reflect an inherited amino acid transport defect that does not explain his acidosis or alkaline urine.",
+      "if_right": "a child with recurrent stones and a family history of cystinuria"
+     },
+     {
+      "choice": 3,
+      "why": "Calcium oxalate is not the stone that a persistently alkaline urine in distal RTA favors.",
+      "if_right": "recurrent stones in a patient with fat malabsorption from bowel disease"
+     },
+     {
+      "choice": 4,
+      "why": "Struvite stones need a urease-producing infection, and he has had no urinary tract infections.",
+      "if_right": "large branching stones in a patient with recurrent urease-positive urinary infections"
+     }
+    ],
+    "objective": "Predict the stone type that forms in distal renal tubular acidosis",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "140 mEq/L",
+      "136 to 144 mEq/L"
+     ],
+     [
+      "Potassium",
+      "3.1 mEq/L",
+      "3.5 to 5.0 mEq/L"
+     ],
+     [
+      "Chloride",
+      "114 mEq/L",
+      "101 to 111 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "16 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Arterial pH",
+      "7.33",
+      "7.38 to 7.42"
+     ],
+     [
+      "Arterial pCO2",
+      "31 mm Hg",
+      "38 to 42 mm Hg"
+     ],
+     [
+      "Urine pH (three samples)",
+      "7.2 to 7.5",
+      "4.5 to 8.0"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w04-app-04a-q12",
@@ -809,18 +1277,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The pH of 7.06 with a bicarbonate of 11 is a metabolic acidosis, and the anion gap is 145 minus 102 minus 11, which equals 32: high. Lactic acidosis from hypotension, uremia, ketoacidosis from starvation and toxic alcohols are all candidates in this man. Winter's formula predicts a pCO2 of 1.5 x 11 + 8 = 24.5 (about 22 to 27).</p><p>His pCO2 is 40. A \"normal\" number here is far too high for the acidosis, which means a second process: a respiratory acidosis. Pinpoint pupils and a respiratory rate of 6 point to opioid-induced respiratory depression; pneumonia or aspiration could add to it. The lungs that should be blowing off carbon dioxide are failing to, which is why the pH is so low.</p>",
-    "table": null,
+    "html": "<p>Winter's formula predicts the pCO2 the lungs should reach in a metabolic acidosis: <b>expected pCO2 = 1.5 x bicarbonate + 8, plus or minus 2</b>. A measured pCO2 <b>above the expected range</b> means the patient is not ventilating enough, a <b>concurrent respiratory acidosis</b>, even if the number sits in the normal range. A pCO2 below the range means a concurrent respiratory alkalosis. Applying the formula every time is the only way to catch a mixed disorder hiding behind a normal-looking value.</p><p>His gap is 145 minus 102 minus 11, or <b>32</b>, a high gap metabolic acidosis, with lactate from hypotension, uremia, toxic alcohols and starvation ketoacids all candidates. The expected pCO2 is 1.5 x 11 + 8 = 24.5, range 22.5 to 26.5, but his is <b>40</b>. Pinpoint pupils, track marks and a respiratory rate of 6 point to opioid-induced hypoventilation as the respiratory acidosis.</p>",
+    "table": "<table><tr><th>Measured pCO2 versus Winter's range</th><th>Interpretation</th></tr><tr><td>Within range</td><td>Appropriate respiratory compensation</td></tr><tr><td>Above range</td><td>Concurrent respiratory acidosis</td></tr><tr><td>Below range</td><td>Concurrent respiratory alkalosis</td></tr></table>",
     "why": [
-     "Appropriate compensation would bring pCO2 to about 22 to 27; his is 40.",
-     "A respiratory alkalosis would push pCO2 below the expected range, not above it.",
-     "The gap is 32, so this is not a normal anion gap acidosis.",
-     "Bicarbonate of 11 cannot be compensation for an acute respiratory acidosis with a normal pCO2; the primary process is metabolic.",
+     "Appropriate compensation would bring the pCO2 to about 22 to 27, not 40.",
+     "A respiratory alkalosis would push the pCO2 below 22, but his is 40.",
+     "His anion gap is 32, not normal.",
+     "A bicarbonate of 11 cannot be compensation for a respiratory acidosis with a pCO2 of 40.",
      ""
     ],
-    "takeaway": "A pCO2 above the Winter's range in a metabolic acidosis means a concurrent respiratory acidosis, such as opioid-induced hypoventilation, even when the pCO2 looks normal.",
+    "takeaway": "A pCO2 above the Winter's range in a metabolic acidosis signals a concurrent respiratory acidosis (such as opioid hypoventilation), even when the pCO2 looks normal.",
     "topic": "Mixed disorder: metabolic acidosis with respiratory acidosis",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Appropriate compensation would bring the pCO2 to about 22 to 27, not 40.",
+      "if_right": "the same metabolic labs with a pCO2 of 24"
+     },
+     {
+      "choice": 1,
+      "why": "A respiratory alkalosis would push the pCO2 below 22, but his is 40.",
+      "if_right": "a pCO2 of 15 in a patient who is also hyperventilating"
+     },
+     {
+      "choice": 2,
+      "why": "His anion gap is 32, not normal.",
+      "if_right": "a gap of 11 with a pCO2 above the Winter's range"
+     },
+     {
+      "choice": 3,
+      "why": "A bicarbonate of 11 cannot be compensation for a respiratory acidosis with a pCO2 of 40.",
+      "if_right": "a pCO2 well above 42 with a raised bicarbonate"
+     }
+    ],
+    "objective": "Detect a concurrent respiratory acidosis in a metabolic acidosis using Winter's formula",
+    "slides": {
+     "stem": [
+      3,
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      1,
+      4,
+      1,
+      4
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -893,18 +1401,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A normal pH is tempting, but a bicarbonate of 13 and a pCO2 of 22 are both far from normal, so something is going on. The anion gap is 129 minus 105 minus 13, which equals 11, normal. Test each single-disorder explanation. If this were only a metabolic acidosis, Winter's formula predicts a pCO2 of 1.5 x 13 + 8 = 27.5 (25.5 to 29.5); his 22 is lower, so there is also a respiratory alkalosis. If it were only a chronic respiratory alkalosis, bicarbonate should fall about 5 mEq/L per 10 mm Hg drop in pCO2, to about 15; his 13 is lower still.</p><p>Compensation never fully returns the pH to normal, so a normal pH with abnormal bicarbonate and pCO2 signals two opposing disorders. The history explains both: lactulose-induced diarrhea causes the normal gap metabolic acidosis, and cirrhosis drives chronic hyperventilation (in part through progesterone buildup stimulating the respiratory center), causing the respiratory alkalosis.</p>",
-    "table": null,
+    "html": "<p>Compensation for a primary acid-base disorder moves the pH toward normal but <b>never fully normalizes it</b>. A <b>normal pH with clearly abnormal bicarbonate and pCO2</b> therefore signals a <b>mixed disorder</b>, two primary processes pulling the pH in opposite directions. Test each candidate: for a metabolic acidosis, Winter's formula gives the expected pCO2; for a chronic respiratory alkalosis, bicarbonate falls about 5 mEq/L for every 10 mm Hg drop in pCO2. When neither prediction matches, both processes are present.</p><p>His gap is 129 minus 105 minus 13, or 11, normal. Winter's predicts a pCO2 of 27.5 plus or minus 2, but his is <b>22</b>, too low, so a respiratory alkalosis is also present; a chronic respiratory alkalosis alone would leave the bicarbonate near 15 to 16, higher than his 13. <b>Lactulose-driven diarrhea</b> explains the normal gap acidosis, and cirrhosis drives chronic hyperventilation.</p>",
+    "table": "<table><tr><th>Primary disorder</th><th>Expected compensation</th></tr><tr><td>Metabolic acidosis</td><td>pCO2 = 1.5 x HCO3 + 8, plus or minus 2</td></tr><tr><td>Metabolic alkalosis</td><td>pCO2 rises 0.7 mm Hg per 1 mEq/L rise in HCO3 above 25</td></tr><tr><td>Chronic respiratory alkalosis</td><td>HCO3 falls 5 mEq/L per 10 mm Hg fall in pCO2</td></tr></table>",
     "why": [
-     "A normal pH with bicarbonate 13 and pCO2 22 means two disorders cancelling, not none.",
-     "For a pure metabolic acidosis the pCO2 should be 25.5 to 29.5; 22 is too low, and compensation would not normalize the pH.",
-     "Pure chronic respiratory alkalosis would leave bicarbonate near 15 and the pH still alkaline.",
+     "A normal pH with a bicarbonate of 13 and a pCO2 of 22 means two disorders are offsetting each other.",
+     "Appropriate compensation would leave the pCO2 near 26 to 30 and the pH still acidemic.",
+     "Compensation for a chronic respiratory alkalosis would not lower bicarbonate to 13 or fully normalize the pH.",
      "",
-     "The gap is 11, which is normal."
+     "His anion gap is 11, which is normal."
     ],
-    "takeaway": "A normal pH with clearly abnormal bicarbonate and pCO2 signals a mixed disorder, because compensation never fully normalizes pH; in cirrhosis on lactulose this is a normal gap metabolic acidosis plus respiratory alkalosis.",
+    "takeaway": "A normal pH with clearly abnormal bicarbonate and pCO2 means a mixed disorder, because compensation never fully normalizes pH; in cirrhosis on lactulose this is a normal gap metabolic acidosis plus respiratory alkalosis.",
     "topic": "Mixed disorder hidden by a normal pH",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A normal pH with a bicarbonate of 13 and a pCO2 of 22 means two disorders are offsetting each other.",
+      "if_right": "a pH of 7.40 with a bicarbonate of 24 and a pCO2 of 40"
+     },
+     {
+      "choice": 1,
+      "why": "Appropriate compensation would leave the pCO2 near 26 to 30 and the pH still acidemic.",
+      "if_right": "a pCO2 of 28 with a pH of 7.30 after lactulose-induced diarrhea"
+     },
+     {
+      "choice": 2,
+      "why": "Compensation for a chronic respiratory alkalosis would not lower bicarbonate to 13 or fully normalize the pH.",
+      "if_right": "a pCO2 of 24 with a bicarbonate near 17 and a mildly alkalemic pH"
+     },
+     {
+      "choice": 4,
+      "why": "His anion gap is 11, which is normal.",
+      "if_right": "the same blood gas with a gap above 20 from lactic acidosis in sepsis"
+     }
+    ],
+    "objective": "Recognize a mixed acid-base disorder when the pH is normal",
+    "slides": {
+     "stem": [
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -977,18 +1524,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>She has a metabolic acidosis (pH 7.32, bicarbonate 15) with a normal anion gap (137 minus 112 minus 15 equals 10) and appropriate compensation (Winter's predicts 30.5, plus or minus 2). Hypokalemia and a past kidney stone pull strongly toward distal RTA. The deciding clue is the urine pH: in a metabolic acidosis the kidney should excrete hydrogen ion and acidify the urine, and her urine pH of 5.0 shows it is doing exactly that.</p><p>Kidneys that can acidify the urine are not the cause, so the bicarbonate is being lost elsewhere: the gut. In a thin young woman who denies diarrhea, hidden laxative use produces bicarbonate-rich stool losses and potassium losses, the same mechanism as any diarrhea.</p>",
+    "html": "<p>A <b>normal anion gap metabolic acidosis</b> has two main sources: bicarbonate lost from the gut and distal renal tubular acidosis. The <b>urine pH separates them</b>. When the kidney is healthy, acidemia drives hydrogen secretion and the <b>urine pH falls to about 5</b>; in distal RTA, alpha intercalated cells cannot secrete hydrogen and the urine stays above 7. An appropriately acid urine therefore points to an extrarenal cause, and in a patient who denies diarrhea, <b>hidden gastrointestinal bicarbonate loss</b> has to be considered.</p><p>She is very thin, training for a competition, denies diarrhea and vomiting, and has a gap of 137 minus 112 minus 15, or 10, with appropriate compensation (expected 28.5 to 32.5). Her <b>urine pH of 5.0</b> shows normal acidification, which excludes distal RTA despite her stone, and laxative-induced stool bicarbonate loss explains both the acidosis and the low potassium.</p>",
     "table": null,
     "why": [
      "",
-     "Distal RTA would leave the urine pH inappropriately high (above about 5.5); hers is 5.0.",
-     "Primary aldosteronism causes hypertension and metabolic alkalosis, not acidosis.",
-     "Vomiting causes metabolic alkalosis, not acidosis.",
-     "Starvation ketoacidosis would raise the anion gap; hers is normal."
+     "Distal RTA keeps the urine pH above 7, but hers is 5.0.",
+     "Primary aldosteronism causes metabolic alkalosis with hypertension, not acidosis.",
+     "Vomiting removes gastric acid and causes alkalosis, but she is acidemic.",
+     "Starvation ketoacidosis raises the anion gap, and hers is 10."
     ],
-    "takeaway": "In a normal gap metabolic acidosis, an appropriately low urine pH shows the kidney is acidifying normally, pointing to gastrointestinal bicarbonate loss rather than distal RTA.",
+    "takeaway": "In a normal gap metabolic acidosis, an appropriately low urine pH shows the kidney is acidifying normally, pointing to gastrointestinal bicarbonate loss (such as hidden laxative use) rather than distal RTA.",
     "topic": "Normal gap acidosis: is the kidney responding?",
-    "subject": "Acid-Base"
+    "subject": "Acid-Base",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Distal RTA keeps the urine pH above 7, but hers is 5.0.",
+      "if_right": "the same labs with a urine pH of 7.4 and recurrent calcium phosphate stones"
+     },
+     {
+      "choice": 2,
+      "why": "Primary aldosteronism causes metabolic alkalosis with hypertension, not acidosis.",
+      "if_right": "resistant hypertension with hypokalemia and a bicarbonate of 30"
+     },
+     {
+      "choice": 3,
+      "why": "Vomiting removes gastric acid and causes alkalosis, but she is acidemic.",
+      "if_right": "hypokalemia with a bicarbonate of 34, a low urine chloride and enamel erosion"
+     },
+     {
+      "choice": 4,
+      "why": "Starvation ketoacidosis raises the anion gap, and hers is 10.",
+      "if_right": "a high gap acidosis with ketones in a patient who has stopped eating"
+     }
+    ],
+    "objective": "Use the urine pH to separate gastrointestinal bicarbonate loss from distal RTA in a normal gap acidosis",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3,
+      1
+     ],
+     "distractors": [
+      3,
+      3,
+      2,
+      4
+     ]
+    },
+    "deck": "04A Acid-Base Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

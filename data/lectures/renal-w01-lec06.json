@@ -271,18 +271,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>His plasma osmolarity is high, but sodium and glucose are normal, so the extra osmoles are urea. A solute moves water across a cell membrane only if the membrane keeps it on one side. Urea crosses cell membranes readily, so it raises the osmolarity of both compartments equally and creates no gradient for water. It counts toward osmolarity but not toward tonicity (effective osmolarity).</p><p>So his cells neither shrink nor swell. Contrast this with sodium chloride or glucose (in a person with poorly controlled diabetes), which stay in the extracellular fluid, pull water out of cells and shrink them. Cell volume, especially in the brain inside a rigid skull, follows tonicity, not total osmolarity.</p>",
-    "table": "<table><tr><th>Solute added to ECF</th><th>Crosses cell membrane?</th><th>Effect on cell volume</th></tr><tr><td>Sodium chloride</td><td>No</td><td>Cells shrink</td></tr><tr><td>Glucose (insulin deficiency)</td><td>No</td><td>Cells shrink</td></tr><tr><td>Urea</td><td>Yes</td><td>No change</td></tr><tr><td>Pure water</td><td>Yes</td><td>Cells swell</td></tr></table>",
+    "html": "<p>Water moves across a cell membrane only in response to an <b>effective osmole</b>, a solute held on one side of the membrane, and effective osmolarity is called <b>tonicity</b>. Sodium, and glucose in uncontrolled diabetes, are confined to the ECF, so adding them pulls water out of cells and shrinks them. <b>Urea crosses cell membranes freely</b>, so it raises the osmolarity of the ICF and ECF equally and creates no gradient for water. Measured osmolarity can therefore be high while tonicity is normal.</p><p>Here the sodium (140) and glucose (92) are normal, and the high measured osmolarity of 336 comes almost entirely from a <b>BUN of 142</b>. Because urea is an ineffective osmole, his <b>tonicity is normal and brain cell volume is unchanged</b>, which fits his intact mental status. A high osmolarity from uremia does not carry the brain shrinkage risk of true hypernatremia.</p>",
+    "table": "<table><tr><th>Solute added to ECF</th><th>Effective osmole?</th><th>ECF volume</th><th>Cell volume</th></tr><tr><td>Sodium chloride</td><td>Yes</td><td>Up</td><td>Down</td></tr><tr><td>Glucose (uncontrolled diabetes)</td><td>Yes</td><td>Up</td><td>Down</td></tr><tr><td>Urea</td><td>No</td><td>No change</td><td>No change</td></tr><tr><td>Pure water</td><td>Not a solute</td><td>Up</td><td>Up</td></tr></table>",
     "why": [
-     "Water would enter cells only if extracellular tonicity fell; his tonicity is normal.",
-     "This would be true for an effective osmole such as sodium or glucose, not urea.",
+     "Water enters cells only when ECF tonicity falls, and his sodium is normal.",
+     "A high measured osmolarity shrinks cells only when the solute is effective, and urea is not.",
      "",
-     "Urea is not confined to the extracellular fluid; that is what makes it ineffective.",
-     "Urea equilibrates across the membrane rather than accumulating on one side."
+     "Urea is not confined to the ECF; it equilibrates across cell membranes.",
+     "Urea distributes on both sides of the membrane, not only inside cells."
     ],
-    "takeaway": "Only effective osmoles (solutes restricted to one side of the membrane) move water and change cell volume; urea raises osmolarity without changing tonicity.",
+    "takeaway": "Urea raises measured osmolarity but not tonicity because it crosses cell membranes, so uremia alone does not change cell volume.",
     "topic": "Effective osmoles (tonicity)",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Water enters cells only when ECF tonicity falls, and his sodium is normal.",
+      "if_right": "a patient whose plasma sodium fell to 120 mEq/L after drinking large amounts of water"
+     },
+     {
+      "choice": 1,
+      "why": "A high measured osmolarity shrinks cells only when the solute is effective, and urea is not.",
+      "if_right": "a patient with a plasma osmolarity of 336 from a sodium of 160 mEq/L"
+     },
+     {
+      "choice": 3,
+      "why": "Urea is not confined to the ECF; it equilibrates across cell membranes.",
+      "if_right": "a patient with a glucose of 900 mg/dL in uncontrolled diabetes"
+     },
+     {
+      "choice": 4,
+      "why": "Urea distributes on both sides of the membrane, not only inside cells.",
+      "if_right": "cells that accumulated organic osmolytes during chronic hypernatremia"
+     }
+    ],
+    "objective": "Relate changes in ECF osmolarity to changes in cell volume",
+    "slides": {
+     "stem": [
+      7,
+      14
+     ],
+     "answer": [
+      14,
+      15
+     ],
+     "distractors": [
+      16,
+      8,
+      11,
+      47
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -330,18 +371,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Her sodium is low, yet her measured osmolarity is high, so this is hypertonic hyponatremia, not hypotonic. Glucose at 920 mg/dL is an effective osmole in a patient without insulin action: it stays in the extracellular fluid and pulls water out of cells. That water dilutes the extracellular sodium, so the sodium falls even though the extracellular fluid is hypertonic.</p><p>The consequence for the cells is the opposite of what the sodium suggests: her cells are shrunken, not swollen. Treating the sodium as if this were water excess (for example, restricting water) would miss the problem; correcting the glucose lets water move back into cells and the sodium rises on its own.</p>",
-    "table": null,
+    "html": "<p>Plasma sodium usually tracks tonicity, but <b>hyperglycemia is the exception</b>. Without insulin, glucose is restricted to the ECF, so at high concentration it acts as an effective osmole and draws water out of cells. That water dilutes the ECF sodium, producing <b>hypertonic hyponatremia</b>: the sodium is low, yet plasma osmolarity is high and cells are shrunken. True hypotonic hyponatremia, by contrast, has a low measured osmolarity.</p><p>Here the <b>glucose of 920</b> with a <b>measured osmolarity of 320</b> shows the ECF is hypertonic, so the sodium of 126 reflects water pulled out of cells rather than water retained by vasopressin or sodium lost in urine. Normal triglycerides argue against a measurement artifact. Treating the hyperglycemia, not restricting water, corrects the sodium.</p>",
+    "table": "<table><tr><th>Plasma osmolarity</th><th>Category</th><th>Example</th></tr><tr><td>280 to 295</td><td>Pseudohyponatremia</td><td>Measurement artifact</td></tr><tr><td>Over 295</td><td>Hypertonic hyponatremia</td><td>Severe hyperglycemia</td></tr><tr><td>Under 280</td><td>Hypotonic hyponatremia</td><td>Polydipsia, volume depletion, edema states, SIAD, thiazides</td></tr></table>",
     "why": [
      "",
-     "Inappropriate antidiuresis causes hypotonic hyponatremia, but her plasma osmolarity is high.",
-     "Sodium loss in excess of water would lower osmolarity, not raise it to 320.",
-     "Pseudohyponatremia from lipid shows a normal measured osmolarity, and her triglycerides are normal.",
-     "Potassium and sodium shifts do not explain a hypertonic plasma with low sodium."
+     "Vasopressin excess retains water and produces a low, not high, measured osmolarity.",
+     "Renal sodium loss would make the plasma hypotonic, but her osmolarity is 320.",
+     "Lipid displacement gives a normal measured osmolarity, and her triglycerides are normal.",
+     "Glucose without insulin moves water, not sodium, across cell membranes."
     ],
-    "takeaway": "Hyperglycemia causes hypertonic hyponatremia by drawing water out of cells; the extracellular fluid is hypertonic and cells shrink despite the low sodium.",
+    "takeaway": "Hyperglycemia lowers plasma sodium by drawing water out of cells, giving hyponatremia with a high measured osmolarity and shrunken cells.",
     "topic": "Hypertonic hyponatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Vasopressin excess retains water and produces a low, not high, measured osmolarity.",
+      "if_right": "a euvolemic smoker with sodium 124, plasma osmolarity 258 and urine osmolarity 610"
+     },
+     {
+      "choice": 2,
+      "why": "Renal sodium loss would make the plasma hypotonic, but her osmolarity is 320.",
+      "if_right": "a patient on a thiazide with hypotonic hyponatremia and a high urine sodium"
+     },
+     {
+      "choice": 3,
+      "why": "Lipid displacement gives a normal measured osmolarity, and her triglycerides are normal.",
+      "if_right": "very high triglycerides, a low sodium and a normal measured osmolarity (pseudohyponatremia)"
+     },
+     {
+      "choice": 4,
+      "why": "Glucose without insulin moves water, not sodium, across cell membranes.",
+      "if_right": "potassium leaving cells in exchange for hydrogen during a normal anion gap acidosis"
+     }
+    ],
+    "objective": "Relate changes in ECF osmolarity to changes in cell volume",
+    "slides": {
+     "stem": [
+      11,
+      64
+     ],
+     "answer": [
+      64,
+      65
+     ],
+     "distractors": [
+      63,
+      65,
+      65,
+      64
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -394,20 +476,66 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Water deprivation raised his plasma osmolarity above 300 mOsm/L, a strong stimulus for vasopressin (antidiuretic hormone), yet his urine stayed dilute. Something between the stimulus and the urine is broken. Giving exogenous vasopressin (desmopressin) bypasses the hypothalamus and posterior pituitary, and his urine osmolarity jumped from 120 to 510 mOsm/L. His kidney responds normally to the hormone, so the hormone itself was missing: central diabetes insipidus.</p><p>In nephrogenic diabetes insipidus the collecting duct cannot respond (V2 receptor or aquaporin-2 defect), so the urine stays dilute even after desmopressin. A thirst defect would cause hypernatremia with a concentrated urine, not polyuria with dilute urine.</p>",
-    "table": "<table><tr><th>Condition</th><th>Urine after water deprivation</th><th>Urine after desmopressin</th></tr><tr><td>Normal</td><td>Concentrated (above 600)</td><td>Little further change</td></tr><tr><td>Central diabetes insipidus</td><td>Dilute</td><td>Concentrates</td></tr><tr><td>Nephrogenic diabetes insipidus</td><td>Dilute</td><td>Stays dilute</td></tr></table>",
+    "html": "<p>The <b>water deprivation test</b> separates the causes of a dilute urine. Normally, withholding water raises plasma osmolarity, vasopressin rises, and the urine concentrates above 600 mOsm/L. If the urine stays dilute despite rising plasma osmolarity, exogenous vasopressin (desmopressin) is given: <b>urine that concentrates after desmopressin means central DI</b>, a failure to produce vasopressin, while urine that stays dilute means nephrogenic DI, a kidney that cannot respond. Day to day, thirst-driven drinking keeps such a patient's sodium near normal.</p><p>Here deprivation pushed his plasma osmolarity to 304, but his urine rose only to 120, so his own vasopressin was not acting. After desmopressin his <b>urine jumped to 510</b>, proving that the V2 receptors, aquaporin-2 channels and medullary gradient all work. The defect is therefore in the <b>hypothalamic neurons that make and release vasopressin</b>, which is why replacing the hormone corrects his urine concentration.</p>",
+    "table": "<table><tr><th>Condition</th><th>After water deprivation</th><th>After desmopressin</th></tr><tr><td>Normal</td><td>Concentrated (over 600)</td><td>No further rise</td></tr><tr><td>Central DI</td><td>Stays dilute</td><td>Concentrates</td></tr><tr><td>Nephrogenic DI</td><td>Stays dilute</td><td>Stays dilute</td></tr><tr><td>Adipsia or no access to water</td><td>Concentrated</td><td>No further rise</td></tr></table>",
     "why": [
-     "A V2 receptor defect is nephrogenic diabetes insipidus, which would not respond to desmopressin.",
-     "Loss of the medullary gradient would blunt the response to desmopressin, but his urine concentrated well.",
-     "A thirst defect causes hypernatremia with concentrated urine, not polyuria with dilute urine.",
+     "A V2 receptor defect is nephrogenic DI, and the urine would not concentrate after desmopressin.",
+     "A thick ascending limb defect blunts the medullary gradient, so desmopressin could not raise urine to 510.",
+     "Impaired thirst lowers intake but leaves vasopressin intact, so urine would concentrate with deprivation.",
      "",
-     "An aquaporin-2 defect is nephrogenic and would not respond to desmopressin."
+     "An aquaporin-2 defect is nephrogenic and prevents any response to desmopressin."
     ],
-    "takeaway": "In the water deprivation test, urine that stays dilute with deprivation but concentrates after desmopressin indicates central diabetes insipidus.",
+    "takeaway": "Urine that stays dilute with water deprivation but concentrates after desmopressin localizes the defect to vasopressin production (central DI).",
     "topic": "Water deprivation test",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A V2 receptor defect is nephrogenic DI, and the urine would not concentrate after desmopressin.",
+      "if_right": "urine osmolarity that stays near 120 mOsm/L after desmopressin"
+     },
+     {
+      "choice": 1,
+      "why": "A thick ascending limb defect blunts the medullary gradient, so desmopressin could not raise urine to 510.",
+      "if_right": "a patient on high-dose furosemide whose urine stays near isotonic despite high vasopressin"
+     },
+     {
+      "choice": 2,
+      "why": "Impaired thirst lowers intake but leaves vasopressin intact, so urine would concentrate with deprivation.",
+      "if_right": "hypernatremia with a concentrated urine in a patient who never feels thirsty (adipsia)"
+     },
+     {
+      "choice": 4,
+      "why": "An aquaporin-2 defect is nephrogenic and prevents any response to desmopressin.",
+      "if_right": "urine that stays dilute both after water deprivation and after desmopressin"
+     }
+    ],
+    "objective": "Predict the clinical consequences of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      43,
+      40
+     ],
+     "distractors": [
+      43,
+      32,
+      40,
+      30
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w01-lec06/q10_fig.jpg",
+     "slide": 43,
+     "caption": "Water deprivation, then desmopressin: urine rises in central DI and stays flat in nephrogenic DI"
+    }
+   ],
    "labs": [
     [
      [
@@ -448,18 +576,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>She has lost water through fever, rapid breathing and skin (insensible losses), and she could not drink to replace it because of dementia. Her hypothalamus, sensing the high plasma sodium, should release plenty of vasopressin, and her kidneys should respond by inserting aquaporin-2 channels and reabsorbing water against the concentrated medullary interstitium.</p><p>So the expected urine is small in volume and highly concentrated. The defect is on the intake side of water balance (impaired access to water), not the renal side. Hypernatremia with a dilute urine instead points to diabetes insipidus, central or nephrogenic.</p>",
+    "html": "<p>Hypernatremia from a pure water deficit has four causes, and the <b>urine osmolarity sorts them</b>. When vasopressin is missing (central DI) or the kidney ignores it (nephrogenic DI), the urine is dilute. When thirst fails (adipsia) or the person <b>cannot reach water</b>, the hypothalamus and kidney work normally: the rising sodium releases vasopressin, aquaporin-2 channels insert, and the kidney makes a <b>small volume of concentrated urine</b>. The hypernatremia persists only because intake does not replace ongoing losses.</p><p>She has advanced dementia, cannot ask for water, and has fever and tachypnea, which raise insensible losses from skin and lungs. Her vasopressin response is intact, so her urine should approach the <b>top of the concentrating range</b>, far above her plasma. Her water deficit has to be replaced, at a rate that respects the brain's adaptation.</p>",
     "table": null,
     "why": [
-     "Dilute urine that concentrates after desmopressin is central diabetes insipidus, not loss of water access.",
+     "Urine that rises after desmopressin is central DI, and nothing suggests her vasopressin release has failed.",
      "",
-     "Dilute urine unresponsive to desmopressin is nephrogenic diabetes insipidus.",
-     "Isosthenuric urine implies a lost medullary gradient, which nothing here suggests.",
-     "Maximally dilute urine is the response to water excess, the opposite of her state."
+     "Dilute urine unresponsive to desmopressin is nephrogenic DI, a kidney defect she does not have.",
+     "Isotonic urine would mean the kidney is neither concentrating nor diluting, which does not fit an intact vasopressin axis.",
+     "A large dilute urine means water is being lost by the kidney, the opposite of an appropriate response."
     ],
-    "takeaway": "Hypernatremia from inadequate water intake (adipsia or impaired access) produces a concentrated urine because vasopressin and the kidney work normally.",
+    "takeaway": "Hypernatremia from inadequate intake (adipsia or no access to water) produces a small volume of maximally concentrated urine because vasopressin and the kidney work normally.",
     "topic": "Hypernatremia from impaired access to water",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Urine that rises after desmopressin is central DI, and nothing suggests her vasopressin release has failed.",
+      "if_right": "a hypernatremic patient after pituitary surgery whose dilute urine concentrates after desmopressin"
+     },
+     {
+      "choice": 2,
+      "why": "Dilute urine unresponsive to desmopressin is nephrogenic DI, a kidney defect she does not have.",
+      "if_right": "hypernatremia with a dilute urine that stays unchanged after desmopressin"
+     },
+     {
+      "choice": 3,
+      "why": "Isotonic urine would mean the kidney is neither concentrating nor diluting, which does not fit an intact vasopressin axis.",
+      "if_right": "a patient on a loop diuretic whose medullary gradient has collapsed"
+     },
+     {
+      "choice": 4,
+      "why": "A large dilute urine means water is being lost by the kidney, the opposite of an appropriate response.",
+      "if_right": "a patient with diabetes insipidus who has lost access to water"
+     }
+    ],
+    "objective": "Predict the clinical consequences of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      40,
+      23
+     ],
+     "answer": [
+      40,
+      39
+     ],
+     "distractors": [
+      43,
+      43,
+      33,
+      40
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -502,18 +671,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>He gained sodium without a matching amount of water, the third syndrome of hypernatremia (gain of sodium). Sodium is an effective osmole confined to the ECF, so it raises ECF tonicity and draws water out of cells. The ICF shrinks, and the water that left the cells, plus the sodium load itself, expands the ECF. His crackles, distended neck veins and edema are the ECF expansion.</p><p>Compare the other two syndromes. Pure water loss (diabetes insipidus) shrinks both compartments in proportion, so the ECF looks near normal clinically. Loss of water in excess of sodium (diarrhea, sweat) contracts the ECF. In every hypernatremic state the cells are shrunken; the ECF volume is what tells the causes apart.</p>",
-    "table": "<table><tr><th>Cause of hypernatremia</th><th>Example</th><th>ECF volume</th></tr><tr><td>Pure water loss</td><td>Diabetes insipidus</td><td>Clinically normal</td></tr><tr><td>Water loss greater than sodium loss</td><td>Diarrhea</td><td>Decreased</td></tr><tr><td>Sodium gain</td><td>Hypertonic sodium, seawater</td><td>Increased</td></tr></table>",
+    "html": "<p>Hypernatremia can arise three ways, and <b>ECF volume tells them apart</b>. Pure water loss, as in diabetes insipidus, leaves ECF volume about normal; loss of water in excess of sodium, as in diarrhea, contracts it; and <b>gain of sodium</b> expands it. In every case the ECF is hypertonic, so water leaves cells and <b>cell volume falls</b>. With sodium gain, the water moving out of cells adds to the sodium-driven expansion of the ECF.</p><p>He received many ampules of <b>hypertonic sodium bicarbonate</b> and no other fluid, and he now has crackles, jugular venous distention and leg edema, the signs of an expanded ECF. His sodium of 157 means the ECF is hypertonic, so his cells have shrunk. Recognizing sodium gain matters because the picture is volume overload, not dehydration, even though the sodium is high.</p>",
+    "table": "<table><tr><th>Cause of hypernatremia</th><th>Example</th><th>ECF volume</th><th>Cell volume</th></tr><tr><td>Pure water loss</td><td>Diabetes insipidus</td><td>Normal</td><td>Down</td></tr><tr><td>Water loss greater than sodium loss</td><td>Diarrhea</td><td>Down</td><td>Down</td></tr><tr><td>Sodium gain</td><td>Hypertonic sodium, sea water</td><td>Up</td><td>Down</td></tr></table>",
     "why": [
-     "Both compartments shrink with water loss, not with a sodium load.",
-     "A clinically normal ECF fits pure water loss, but he has edema and venous distention.",
-     "A contracted ECF fits loss of water in excess of sodium, the opposite of his exam.",
-     "Hypertonicity pulls water out of cells, so the ICF cannot be increased.",
+     "Both compartments shrink when water loss exceeds sodium loss, but his exam shows an expanded ECF.",
+     "A normal ECF with shrunken cells is pure water loss, which would not cause edema and crackles.",
+     "A hypertonic ECF always draws water from cells, so ICF volume cannot stay normal.",
+     "Cells swell only when the ECF becomes hypotonic, and his sodium is 157.",
      ""
     ],
-    "takeaway": "Hypernatremia from sodium gain expands the ECF while shrinking cells; the ECF volume distinguishes sodium gain from water loss.",
+    "takeaway": "Sodium gain causes hypernatremia with an expanded ECF and shrunken cells; ECF volume separates it from pure water loss (normal) and water loss exceeding sodium (contracted).",
     "topic": "Syndromes of hypernatremia: ECF and ICF volume",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Both compartments shrink when water loss exceeds sodium loss, but his exam shows an expanded ECF.",
+      "if_right": "hypernatremia after days of diarrhea with dry mucous membranes and orthostatic hypotension"
+     },
+     {
+      "choice": 1,
+      "why": "A normal ECF with shrunken cells is pure water loss, which would not cause edema and crackles.",
+      "if_right": "hypernatremia from untreated diabetes insipidus without signs of volume change"
+     },
+     {
+      "choice": 2,
+      "why": "A hypertonic ECF always draws water from cells, so ICF volume cannot stay normal.",
+      "if_right": "isotonic fluid loss, such as hemorrhage, with a normal sodium"
+     },
+     {
+      "choice": 3,
+      "why": "Cells swell only when the ECF becomes hypotonic, and his sodium is 157.",
+      "if_right": "hyponatremia from drinking large amounts of water"
+     }
+    ],
+    "objective": "Predict the effect of total body water balance on ECF osmolarity",
+    "slides": {
+     "stem": [
+      45
+     ],
+     "answer": [
+      45,
+      8
+     ],
+     "distractors": [
+      45,
+      45,
+      8,
+      16
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -554,18 +763,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Vasopressin inserts aquaporin-2 channels in the collecting duct, but the channels only let water move down a gradient. That gradient is the hyperosmotic medullary interstitium, built by the loop of Henle: the thick ascending limb pumps sodium chloride out through the sodium-potassium-2-chloride cotransporter (NKCC2) while staying impermeable to water. Countercurrent multiplication then stacks this effect into a gradient up to about 1200 mOsm/L at the papilla.</p><p>Furosemide blocks NKCC2, so the interstitium stays near plasma osmolarity. Even with high vasopressin and open water channels, collecting duct fluid can only equilibrate to roughly 300 mOsm/L. His hormone and receptors are fine; the driving force is missing.</p>",
-    "table": null,
+    "html": "<p>Vasopressin makes the collecting duct permeable to water by inserting <b>aquaporin-2</b>, but water still moves only down a gradient into a <b>concentrated medullary interstitium</b>. The loop of Henle builds that gradient by <b>separating solute from water transport</b>: the descending limb lets water out, and the <b>thick ascending limb reabsorbs NaCl through NKCC2 without water</b>. Countercurrent multiplication then raises interstitial osmolarity toward 1200 mOsm/L at the papilla, helped by urea recycling and preserved by the vasa recta. Without that gradient, collecting duct fluid can only equilibrate with a near-isotonic interstitium.</p><p>Overnight he is mildly hyperosmolar and his vasopressin is high, so the hormone signal is intact, yet his urine reaches only 320. Furosemide blocks NKCC2 in the thick ascending limb, which <b>collapses the medullary gradient</b> and caps urine osmolarity near that of plasma. Loop diuretics therefore impair concentrating ability even when vasopressin is maximal.</p>",
+    "table": "<table><tr><th>Segment</th><th>Water permeability</th><th>Salt transport</th><th>Role in concentration</th></tr><tr><td>Proximal tubule</td><td>High</td><td>Isotonic reabsorption</td><td>No effect on final osmolarity</td></tr><tr><td>Descending limb</td><td>Some</td><td>Little</td><td>Water leaves into the concentrated medulla</td></tr><tr><td>Thick ascending limb</td><td>None</td><td>NaCl through NKCC2</td><td>Builds the gradient; dilutes filtrate to about 150</td></tr><tr><td>Distal tubule</td><td>None</td><td>NaCl</td><td>Dilutes to about 50</td></tr><tr><td>Collecting duct</td><td>Only with vasopressin (aquaporin-2)</td><td>Urea reabsorbed in inner medulla</td><td>Water reabsorbed down the gradient</td></tr></table>",
     "why": [
-     "His vasopressin level is high, so release is not the problem.",
-     "Nothing suggests a receptor defect, and his urine is near isotonic rather than dilute.",
+     "His plasma vasopressin is high, so release is not suppressed.",
+     "Loss of V2 receptors would leave the urine dilute rather than near isotonic, and furosemide does not act on principal cells.",
      "",
-     "Proximal water reabsorption is isotonic and does not set the urine concentration.",
-     "The vasa recta preserve the gradient by countercurrent exchange; they do not build or dissipate it here."
+     "Proximal water reabsorption is isotonic and cannot change the final urine concentration.",
+     "The vasa recta remove water from the medulla by countercurrent exchange; they do not add it."
     ],
-    "takeaway": "The thick ascending limb reabsorbs salt without water to build the medullary gradient; blocking it limits urine concentration even when vasopressin is high.",
+    "takeaway": "The thick ascending limb reabsorbs NaCl without water to build the medullary gradient, so blocking NKCC2 limits urine concentration even when vasopressin is high.",
     "topic": "Loop of Henle and the medullary gradient",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His plasma vasopressin is high, so release is not suppressed.",
+      "if_right": "a patient with central diabetes insipidus and a low plasma vasopressin"
+     },
+     {
+      "choice": 1,
+      "why": "Loss of V2 receptors would leave the urine dilute rather than near isotonic, and furosemide does not act on principal cells.",
+      "if_right": "inherited nephrogenic DI with urine under 150 mOsm/L despite high vasopressin"
+     },
+     {
+      "choice": 3,
+      "why": "Proximal water reabsorption is isotonic and cannot change the final urine concentration.",
+      "if_right": "a segment reabsorbing water without solute, which happens only in the collecting duct under vasopressin"
+     },
+     {
+      "choice": 4,
+      "why": "The vasa recta remove water from the medulla by countercurrent exchange; they do not add it.",
+      "if_right": "medullary blood flow high enough to wash out the interstitial gradient"
+     }
+    ],
+    "objective": "Describe the physiology of water homeostasis",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      31,
+      32,
+      33
+     ],
+     "distractors": [
+      43,
+      30,
+      31,
+      35
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -575,27 +825,67 @@
    "source_ref": "Written from the 2026-27 Lecture 06 slides",
    "stem": "A 52-year-old man is brought in for confusion. For months he has drunk about 5 liters of beer a day and eaten very little food. Blood pressure is 128/80 mm Hg without orthostatic change; he has no edema.\n\n[[labs 0]]\n\nWhich of the following best explains why his kidneys did not excrete the water he drank?",
    "choices": [
-    "Vasopressin is released in response to low effective arterial volume",
-    "His daily solute excretion is too small to carry out the water he drinks",
-    "A tumor is secreting vasopressin independent of osmotic stimuli",
-    "His collecting ducts have stopped responding to vasopressin",
-    "His thick ascending limb cannot dilute the tubular fluid"
+    "Vasopressin released in response to low effective arterial volume",
+    "Too little solute excreted to carry out the water he drinks",
+    "A tumor secreting vasopressin independent of osmotic stimuli",
+    "Collecting ducts that have stopped responding to vasopressin",
+    "A thick ascending limb that cannot dilute the tubular fluid"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>His urine osmolarity of 65 mOsm/L shows his kidneys are diluting nearly maximally, so vasopressin is suppressed and the diluting segments work. The problem is the ceiling on water excretion: urine must carry solute, so the maximum volume of urine per day equals daily solute excretion divided by the minimum urine osmolarity. With a normal diet (about 900 mOsm/day) that ceiling is around 18 liters, hard to exceed.</p><p>Beer supplies water but almost no electrolytes or protein. If his solute excretion is only about 250 mOsm/day, the ceiling falls to about 5 liters, and drinking more than that dilutes his plasma. This is beer potomania: hyponatremia from low solute intake and high water intake, with a minimally concentrated urine.</p>",
-    "table": null,
+    "html": "<p>All hyponatremia comes from <b>water intake exceeding water elimination</b>, and the kidney's ceiling on water excretion is set by solute. The rule is <b>maximum water excretion = daily solute excretion / minimum urine osmolarity</b>. On a normal diet of about 900 mOsm a day, 900 divided by 50 gives about 18 L a day, which is very hard to overwhelm. If solute intake falls to a small fraction of that, the same minimum urine osmolarity carries out only a few liters, and ordinary drinking exceeds it.</p><p>He drinks about 5 L of beer and eats almost nothing, so he takes in water with very little salt or protein. His urine osmolarity of 65 shows vasopressin is <b>appropriately suppressed</b> and the diluting segments work; he simply lacks the <b>solute to carry the water out</b>. This is beer potomania, and the near-minimal urine osmolarity separates it from vasopressin-driven causes, which make a concentrated urine.</p>",
+    "table": "<table><tr><th>Cause of hyponatremia</th><th>Urine osmolarity</th><th>ECF volume</th></tr><tr><td>Primary polydipsia, beer potomania</td><td>Under 100 (near 50)</td><td>Normal</td></tr><tr><td>Volume depletion</td><td>Over 100</td><td>Decreased</td></tr><tr><td>Edema states (heart failure, cirrhosis)</td><td>Over 100</td><td>Increased</td></tr><tr><td>SIAD, hypothyroidism, adrenal insufficiency, thiazides</td><td>Over 100</td><td>Normal</td></tr></table>",
     "why": [
-     "Baroreceptor-driven vasopressin would make the urine concentrated, not 65 mOsm/L.",
+     "Baroreceptor-driven vasopressin would concentrate the urine, but his is 65 and he is not orthostatic.",
      "",
-     "Ectopic vasopressin would produce a concentrated urine.",
-     "Unresponsive collecting ducts cause polyuria and hypernatremia, not hyponatremia.",
-     "His urine is maximally dilute, so the diluting segments are working."
+     "A vasopressin-secreting tumor causes SIAD with a concentrated urine, not 65.",
+     "Collecting duct resistance causes water loss with hypernatremia, not water retention.",
+     "A urine osmolarity of 65 shows his diluting segments are working."
     ],
-    "takeaway": "Maximum water excretion equals daily solute excretion divided by minimum urine osmolarity; very low solute intake lets ordinary water intake cause hyponatremia with a dilute urine.",
+    "takeaway": "Maximum water excretion equals daily solute excretion divided by minimum urine osmolarity (about 50), so very low solute intake lets ordinary water intake cause hyponatremia with a maximally dilute urine.",
     "topic": "Beer potomania: maximum water excretion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Baroreceptor-driven vasopressin would concentrate the urine, but his is 65 and he is not orthostatic.",
+      "if_right": "hypotension, dry mucous membranes, urine osmolarity 540 and urine sodium under 10"
+     },
+     {
+      "choice": 2,
+      "why": "A vasopressin-secreting tumor causes SIAD with a concentrated urine, not 65.",
+      "if_right": "a smoker with a lung mass, urine osmolarity 610 and urine sodium 68"
+     },
+     {
+      "choice": 3,
+      "why": "Collecting duct resistance causes water loss with hypernatremia, not water retention.",
+      "if_right": "a hypernatremic patient with dilute urine that does not rise after desmopressin"
+     },
+     {
+      "choice": 4,
+      "why": "A urine osmolarity of 65 shows his diluting segments are working.",
+      "if_right": "a patient on a loop diuretic whose urine cannot be diluted below plasma"
+     }
+    ],
+    "objective": "Predict the effect of total body water balance on ECF osmolarity",
+    "slides": {
+     "stem": [
+      57
+     ],
+     "answer": [
+      56,
+      57
+     ],
+     "distractors": [
+      61,
+      63,
+      40,
+      54
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -634,7 +924,7 @@
    "source_ref": "Written from the 2026-27 Lecture 06 slides",
    "stem": "A 66-year-old man with a 50-pack-year smoking history has 2 months of cough and weight loss. Chest imaging shows a central lung mass with mediastinal lymph nodes. Blood pressure is 134/82 mm Hg without orthostatic change, mucous membranes are moist, and there is no edema. Thyroid and adrenal function are normal, and he takes no medications.\n\n[[labs 0]]\n\nWhich mechanism best explains his hyponatremia?",
    "choices": [
-    "Vasopressin secreted independently of both plasma tonicity and blood volume",
+    "Vasopressin secretion unrelated to tonicity or blood volume",
     "Vasopressin released by baroreceptors sensing low effective arterial volume",
     "Water intake greater than the maximum renal water excretion",
     "Collecting duct resistance to the action of vasopressin",
@@ -643,18 +933,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>His plasma is hypotonic, which should switch vasopressin off and produce a dilute urine. Instead his urine is concentrated. The only other physiologic trigger for vasopressin is low blood volume or pressure, but he is euvolemic, with a high urine sodium that shows no salt avidity. His vasopressin is therefore inappropriate to both physiologic stimuli: the syndrome of inappropriate antidiuresis (SIAD).</p><p>A central lung mass in a heavy smoker suggests small cell carcinoma, a neuroendocrine tumor that can make vasopressin. The retained water causes mild, subclinical volume expansion, which is why urine sodium is high, distinguishing SIAD from volume depletion or edematous states, where urine sodium is low.</p>",
+    "html": "<p>The <b>syndrome of inappropriate antidiuresis</b> (SIAD) is a high vasopressin level that is <b>inappropriate to both physiologic stimuli</b>: tonicity is low, so the osmotic signal should be off, and volume is normal, so the baroreceptor signal should be off too. The result is hypotonic hyponatremia with a <b>urine osmolarity higher than the low plasma calls for</b>, often with a high urine sodium from subtle volume expansion. Causes include nausea, pain, intracranial and intrathoracic disease, many drugs, and tumors that make vasopressin, classically <b>small cell carcinoma of the lung</b>.</p><p>He has a plasma osmolarity of 258 (hypotonic), no orthostasis, moist membranes and no edema (euvolemic), normal thyroid and adrenal function, a urine osmolarity of 610 and a <b>urine sodium of 68</b>. A central lung mass in a heavy smoker supplies the source. Excluding volume depletion, edema states, hypothyroidism and adrenal insufficiency first is what makes the diagnosis secure.</p>",
     "table": null,
     "why": [
      "",
-     "Baroreceptor-driven vasopressin comes with volume depletion or edema and a low urine sodium; he is euvolemic with a high urine sodium.",
-     "Overwhelming water excretion (primary polydipsia) gives a maximally dilute urine, not 610 mOsm/L.",
-     "Collecting duct resistance to vasopressin causes dilute urine and water loss, not retention.",
-     "His plasma osmolarity is low, so there is no extra effective osmole."
+     "Baroreceptor-driven vasopressin needs low effective volume, and he is euvolemic with a high urine sodium.",
+     "Overwhelming water excretion leaves the urine maximally dilute, but his is 610.",
+     "Collecting duct resistance prevents water retention and causes dilute urine with hypernatremia.",
+     "An effective osmole would raise plasma osmolarity, but his is low at 258."
     ],
-    "takeaway": "SIAD is hypotonic hyponatremia with an inappropriately concentrated urine in a euvolemic patient, often with high urine sodium; small cell lung carcinoma is a classic cause.",
+    "takeaway": "SIAD is euvolemic hypotonic hyponatremia with an inappropriately concentrated urine and often a high urine sodium; small cell lung carcinoma is a classic cause.",
     "topic": "Syndrome of inappropriate antidiuresis",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Baroreceptor-driven vasopressin needs low effective volume, and he is euvolemic with a high urine sodium.",
+      "if_right": "orthostatic hypotension, dry mucous membranes and a urine sodium under 10"
+     },
+     {
+      "choice": 2,
+      "why": "Overwhelming water excretion leaves the urine maximally dilute, but his is 610.",
+      "if_right": "a heavy beer drinker eating little food with a urine osmolarity of 65"
+     },
+     {
+      "choice": 3,
+      "why": "Collecting duct resistance prevents water retention and causes dilute urine with hypernatremia.",
+      "if_right": "hypernatremia with dilute urine that does not respond to desmopressin"
+     },
+     {
+      "choice": 4,
+      "why": "An effective osmole would raise plasma osmolarity, but his is low at 258.",
+      "if_right": "hyponatremia with a glucose of 900 mg/dL and a high measured osmolarity"
+     }
+    ],
+    "objective": "Predict the clinical consequences of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      63,
+      65
+     ],
+     "answer": [
+      62,
+      63
+     ],
+     "distractors": [
+      61,
+      57,
+      40,
+      64
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -702,18 +1033,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Her sodium fell over hours, so her brain cells have not had time to adapt; water moved into them along the osmotic gradient, and she now has cerebral edema causing seizures. Symptoms of hyponatremia scale with both its severity and its speed, and hyponatremia with seizures or coma is a medical emergency.</p><p>Hypertonic (3%) saline raises plasma tonicity quickly enough to pull water out of the swollen neurons and lower intracranial pressure. Fluid restriction and V2 blockers act over many hours, and isotonic saline adds little effective osmolarity relative to her plasma. Because the hyponatremia is acute, the risk of osmotic demyelination from a modest rapid rise is low, while delay risks herniation.</p>",
+    "html": "<p>Symptoms of hyponatremia come from <b>cerebral edema</b> and altered neuron metabolism, and they scale with both the <b>severity and the speed</b> of the fall in sodium. Water enters brain cells, and the rigid skull turns that swelling into raised intracranial pressure, which can progress to herniation. Cells adapt by extruding electrolytes within minutes and organic osmolytes over days, but an acute fall leaves no time for the slower step. <b>Hyponatremia with signs and symptoms is a medical emergency</b>, and <b>hypertonic (3%) saline</b> is the agent that shrinks swollen neurons.</p><p>Her sodium was normal 2 days ago and fell to 118 during a race in which she drank water at every station, so this is acute, and she is now vomiting, confused and seizing. Fluid restriction or a vaptan works over many hours, far too slowly for a seizing brain, and isotonic saline is aimed at volume rather than at swollen neurons. Hypertonic saline is the immediate treatment.</p>",
     "table": null,
     "why": [
-     "Fluid restriction is far too slow for active seizures from cerebral edema.",
-     "A V2 blocker acts over hours and is not used for emergent treatment.",
+     "Fluid restriction lowers water balance slowly and cannot reverse brain swelling during a seizure.",
+     "A vaptan works through the kidney over many hours, too slowly for active seizures.",
      "",
-     "Isotonic saline raises tonicity too little and too slowly to treat seizures.",
-     "Waiting risks worsening cerebral edema and herniation."
+     "Isotonic saline treats volume depletion and does not quickly shrink swollen neurons.",
+     "Seizures from acute hyponatremia are an emergency, so waiting is unsafe."
     ],
-    "takeaway": "Acute hyponatremia with severe neurologic symptoms is an emergency treated with hypertonic saline to shrink swollen brain cells.",
+    "takeaway": "Acute symptomatic hyponatremia (confusion, seizure) is a medical emergency treated with hypertonic saline to shrink swollen brain cells.",
     "topic": "Treatment of symptomatic hyponatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fluid restriction lowers water balance slowly and cannot reverse brain swelling during a seizure.",
+      "if_right": "an asymptomatic euvolemic patient with chronic mild hyponatremia from SIAD"
+     },
+     {
+      "choice": 1,
+      "why": "A vaptan works through the kidney over many hours, too slowly for active seizures.",
+      "if_right": "a patient with chronic SIAD whose sodium stays low despite fluid restriction"
+     },
+     {
+      "choice": 3,
+      "why": "Isotonic saline treats volume depletion and does not quickly shrink swollen neurons.",
+      "if_right": "an orthostatic, alert patient with hyponatremia after vomiting and a urine sodium under 10"
+     },
+     {
+      "choice": 4,
+      "why": "Seizures from acute hyponatremia are an emergency, so waiting is unsafe.",
+      "if_right": "a mild, asymptomatic, chronic low sodium found on routine labs"
+     }
+    ],
+    "objective": "Apply knowledge of cell volume regulation to treatment of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      66,
+      67
+     ],
+     "answer": [
+      68,
+      71
+     ],
+     "distractors": [
+      71,
+      72,
+      71,
+      68
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -745,31 +1117,94 @@
    "id": "renal-w01-lec06-q17",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 06 slides",
-   "stem": "A 60-year-old woman has chronic hyponatremia from the syndrome of inappropriate antidiuresis with no identifiable cause. Despite fluid restriction her sodium stays at 126 mEq/L (normal 135 to 145 mEq/L). She is started on tolvaptan. Over the next day her urine output rises and her urine osmolarity falls from 580 to 150 mOsm/L, while her urine sodium excretion changes little.\n\nWhich change in her collecting duct principal cells best explains this response?",
+   "stem": "A 60-year-old woman has chronic hyponatremia from the syndrome of inappropriate antidiuresis with no identifiable cause. Despite fluid restriction her sodium stays low, so she starts a new oral medication. Over the next day her urine output rises while her daily urine sodium excretion changes little. Her plasma vasopressin level, high before treatment, is unchanged.\n\n[[labs 0]]\n\nWhich of the following best describes the action of the new medication?",
    "choices": [
-    "Fewer epithelial sodium channels open in the apical membrane",
-    "Fewer aquaporin-2 channels inserted in the apical membrane",
-    "More urea transported into the medullary interstitium",
-    "Less vasopressin delivered to the cells from the posterior pituitary",
-    "Loss of the medullary gradient from blocked salt transport"
+    "Blocks the sodium-potassium-chloride cotransporter in the thick ascending limb",
+    "Inhibits vasopressin release from the posterior pituitary",
+    "Blocks the sodium-chloride cotransporter of the distal convoluted tubule",
+    "Blocks the epithelial sodium channel of collecting duct principal cells",
+    "Blocks vasopressin type 2 receptors on principal cells"
    ],
-   "answer": 1,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Tolvaptan is a vasopressin type 2 (V2) receptor blocker. Vasopressin normally binds the V2 receptor on the basolateral membrane of principal cells and triggers insertion of aquaporin-2 water channels into the apical membrane. Blocking the receptor leaves her vasopressin level unchanged but prevents that insertion, so the collecting duct becomes largely impermeable to water.</p><p>Dilute fluid leaving the distal tubule then passes through and is excreted, a water diuresis (aquaresis) with little change in sodium excretion. Her free water excretion raises the plasma sodium, which is why vaptans are one option alongside water restriction and saline.</p>",
+    "html": "<p>Vasopressin acts through the <b>V2 receptor</b> on the basolateral membrane of collecting duct principal cells, which signals insertion of <b>aquaporin-2</b> channels into the apical membrane. <b>V2 receptor blockers</b> (vaptans such as tolvaptan and conivaptan) prevent that insertion, so the collecting duct stays impermeable to water. The result is an <b>aquaresis</b>: water is excreted without extra sodium, urine osmolarity falls and plasma sodium rises. Diuretics acting on NKCC2, the distal NaCl cotransporter or ENaC also raise urine output, but they do it by adding sodium to the urine.</p><p>Her urine osmolarity fell from 580 to 150 while her <b>urine sodium excretion barely changed</b>, a water-only loss. Her plasma vasopressin stayed high, so the drug blocks the hormone at its receptor rather than its release. This is why a vaptan is used in SIAD when fluid restriction fails.</p>",
     "table": null,
     "why": [
-     "Epithelial sodium channel blockade would raise sodium excretion, which changed little.",
-     "",
-     "More medullary urea would favor concentration, the opposite of her response.",
-     "Tolvaptan acts at the receptor; vasopressin secretion is unchanged.",
-     "Blocking salt transport in the loop would also raise sodium excretion."
+     "A loop diuretic would sharply increase urine sodium excretion, and hers changed little.",
+     "Her plasma vasopressin stayed high, so release was not inhibited.",
+     "A thiazide raises urine sodium and impairs urine dilution, which tends to lower plasma sodium.",
+     "Blocking ENaC causes sodium loss in the urine, not a water-only diuresis.",
+     ""
     ],
-    "takeaway": "V2 receptor blockers (vaptans) prevent aquaporin-2 insertion in principal cells, causing an aquaresis that raises plasma sodium.",
+    "takeaway": "V2 receptor blockers (vaptans) prevent aquaporin-2 insertion in principal cells, causing water excretion without sodium (aquaresis) that raises plasma sodium.",
     "topic": "Vasopressin type 2 receptor blockers",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A loop diuretic would sharply increase urine sodium excretion, and hers changed little.",
+      "if_right": "a rise in urine output with a large increase in urine sodium and a near-isotonic urine"
+     },
+     {
+      "choice": 1,
+      "why": "Her plasma vasopressin stayed high, so release was not inhibited.",
+      "if_right": "a fall in plasma vasopressin accompanying the rise in urine output"
+     },
+     {
+      "choice": 2,
+      "why": "A thiazide raises urine sodium and impairs urine dilution, which tends to lower plasma sodium.",
+      "if_right": "an older patient whose sodium fell after starting a diuretic acting on the distal tubule"
+     },
+     {
+      "choice": 3,
+      "why": "Blocking ENaC causes sodium loss in the urine, not a water-only diuresis.",
+      "if_right": "a rise in urine sodium and plasma potassium after starting a potassium-sparing diuretic"
+     }
+    ],
+    "objective": "Apply knowledge of cell volume regulation to treatment of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      62,
+      71
+     ],
+     "answer": [
+      72,
+      30
+     ],
+     "distractors": [
+      32,
+      72,
+      65,
+      30
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Before",
+      "Day 2",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "126 mEq/L",
+      "131 mEq/L",
+      "135 to 145 mEq/L"
+     ],
+     [
+      "Urine osmolarity",
+      "580 mOsm/L",
+      "150 mOsm/L",
+      "50 to 1200 mOsm/L"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w01-lec06-q18",
@@ -780,24 +1215,64 @@
     "Swelling of brain tissue raised pressure inside the skull",
     "Overly rapid correction damaged myelin in the pons",
     "Water entering brain cells ruptured small arteries",
-    "Shrinking brain tissue pulled on veins that bridge to the dura",
+    "Brain shrinkage put traction on bridging veins",
     "Accumulated organic osmolytes injured the vessel walls"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Severe hypernatremia makes the ECF hypertonic, and water leaves brain cells, so the brain shrinks inside the rigid skull. As it pulls away from the dura, it stretches the bridging veins that cross the subdural space. If the shrinkage is severe these veins tear, producing a subdural hematoma, as in this patient.</p><p>The mirror image is hypotonicity: brain swelling inside the calvarium raises intracranial pressure and can lead to transtentorial herniation. The changes in cell volume matter most in the brain precisely because the skull constrains its size.</p>",
-    "table": null,
+    "html": "<p>Changes in cell volume matter most in the brain, which sits inside a <b>rigid skull</b>. In <b>hypotonic</b> states water enters brain cells, and the swelling becomes raised intracranial pressure that can cause transtentorial herniation. In <b>hypertonic</b> states water leaves brain cells and the brain <b>shrinks away from the skull</b>. That shrinkage puts traction on the <b>bridging veins</b> that cross to the dura, and if severe they tear, producing a <b>subdural hematoma</b>.</p><p>After a week-long heat wave alone, his sodium is 174 and his plasma osmolarity 360, so his brain cells have lost water. With no trauma, the thin subdural collection is the expected vascular complication of a shrunken brain. His cells have also begun gaining osmoles, so his correction still has to be gradual.</p>",
+    "table": "<table><tr><th>ECF state</th><th>Brain cells</th><th>Structural risk</th></tr><tr><td>Hypotonic (hyponatremia)</td><td>Swell</td><td>Raised intracranial pressure, herniation</td></tr><tr><td>Hypertonic (hypernatremia)</td><td>Shrink</td><td>Traction on bridging veins, subdural hematoma</td></tr></table>",
     "why": [
-     "Brain swelling occurs with hypotonicity; he is markedly hypertonic.",
-     "He has not been treated yet, and demyelination follows correction of hyponatremia.",
-     "Water leaves, not enters, brain cells in hypernatremia.",
+     "Raised intracranial pressure from swelling occurs with hyponatremia, and his ECF is hypertonic.",
+     "Demyelination follows rapid correction of chronic hyponatremia, and he has not been treated yet.",
+     "Water leaves brain cells in hypernatremia; it does not enter them.",
      "",
-     "Osmolyte accumulation is a protective adaptation that restores cell volume."
+     "Organic osmolytes protect cell volume; they do not damage vessels."
     ],
-    "takeaway": "Severe hypernatremia shrinks the brain, which can tear bridging veins and cause subdural hematoma; hyponatremia swells it and can cause herniation.",
+    "takeaway": "Severe hypernatremia shrinks the brain and can tear bridging veins (subdural hematoma), while hyponatremia swells it and can cause herniation.",
     "topic": "Brain shrinkage in hypernatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Raised intracranial pressure from swelling occurs with hyponatremia, and his ECF is hypertonic.",
+      "if_right": "a seizing patient with acute hyponatremia and signs of herniation"
+     },
+     {
+      "choice": 1,
+      "why": "Demyelination follows rapid correction of chronic hyponatremia, and he has not been treated yet.",
+      "if_right": "quadriparesis 3 days after chronic hyponatremia was corrected by 20 mEq/L in a day"
+     },
+     {
+      "choice": 2,
+      "why": "Water leaves brain cells in hypernatremia; it does not enter them.",
+      "if_right": "cerebral edema after free water lowered a chronically high sodium too fast"
+     },
+     {
+      "choice": 4,
+      "why": "Organic osmolytes protect cell volume; they do not damage vessels.",
+      "if_right": "cells restoring their volume over days of hypernatremia, the reason correction must be slow"
+     }
+    ],
+    "objective": "Predict the clinical consequences of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      19,
+      41
+     ],
+     "answer": [
+      19
+     ],
+     "distractors": [
+      20,
+      75,
+      20,
+      47
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -816,18 +1291,61 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>His diarrhea caused hypernatremia, which shrank his brain cells. Over hours to days, shrunken cells defend their volume: first they take up sodium and potassium salts, then small organic molecules (taurine, glutamate, myo-inositol), the so-called idiogenic osmoles. Water follows these solutes back in, so cell volume returns close to normal while the plasma is still hypertonic.</p><p>When the plasma sodium is then dropped fast, those accumulated osmoles stay inside the cells, so water rushes in and the cells swell. In the brain, swelling inside the skull means cerebral edema and seizures. That is why the rate of correcting hypernatremia must account for this adaptation, and why giving water should be gradual.</p>",
+    "html": "<p>Cells defend their volume against <b>ECF hypertonicity</b> by <b>regulatory volume increase</b>. Within minutes, shrunken cells take up sodium and potassium, and over hours to days they accumulate small organic molecules (idiogenic osmoles such as taurine, glutamate and myo-inositol). These added osmoles draw water back in and restore brain cell volume nearly to normal. If the ECF sodium is then lowered quickly, the loaded cells are suddenly hypertonic to their surroundings, water rushes in, and <b>cerebral edema</b> follows.</p><p>This infant had hypernatremia for days, long enough for his brain cells to gain osmoles. A large volume of free water dropped his sodium by <b>22 mEq/L in 4 hours</b>, faster than those osmoles could be shed, and the seizure reflects brain swelling. That is why correction of hypernatremia must <b>account for cell volume adaptation</b> and proceed slowly.</p>",
     "table": null,
     "why": [
      "",
-     "Cells gain, not lose, organic osmolytes during hypernatremia; losing them is the adaptation to hyponatremia.",
-     "Osmotic demyelination follows overly rapid correction of chronic hyponatremia, not hypernatremia.",
-     "Bridging vein tears come from brain shrinkage during hypernatremia, not swelling during correction.",
-     "His glucose is normal, so hypoglycemia does not explain the seizure."
+     "Shedding organic osmolytes is the adaptation to hyponatremia, not to hypernatremia.",
+     "Demyelination follows overly rapid correction of chronic hyponatremia, not lowering of a high sodium.",
+     "Bridging veins tear when the brain is shrunken at the height of hypernatremia, not after correction.",
+     "His glucose of 110 is normal, so low blood glucose does not explain the seizure."
     ],
-    "takeaway": "Cells adapt to hypernatremia by accumulating osmoles; correcting hypernatremia too quickly drives water into those cells and causes cerebral edema.",
+    "takeaway": "Brain cells adapt to chronic hypernatremia by accumulating osmoles, so lowering the sodium too quickly drives water into them and causes cerebral edema.",
     "topic": "Correction of hypernatremia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Shedding organic osmolytes is the adaptation to hyponatremia, not to hypernatremia.",
+      "if_right": "a patient with chronic hyponatremia whose sodium rose rapidly and who later developed quadriparesis"
+     },
+     {
+      "choice": 2,
+      "why": "Demyelination follows overly rapid correction of chronic hyponatremia, not lowering of a high sodium.",
+      "if_right": "a patient whose chronic hyponatremia was corrected by 20 mEq/L in a day, with deficits days later"
+     },
+     {
+      "choice": 3,
+      "why": "Bridging veins tear when the brain is shrunken at the height of hypernatremia, not after correction.",
+      "if_right": "an older adult found after a heat wave with sodium 174 and a subdural hematoma"
+     },
+     {
+      "choice": 4,
+      "why": "His glucose of 110 is normal, so low blood glucose does not explain the seizure.",
+      "if_right": "a seizure with a measured glucose well below the normal range"
+     }
+    ],
+    "objective": "Apply knowledge of cell volume regulation to treatment of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      46,
+      45
+     ],
+     "answer": [
+      47,
+      48,
+      49,
+      50
+     ],
+     "distractors": [
+      74,
+      75,
+      19,
+      46
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -846,18 +1364,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Her vasopressin release is appropriate and desmopressin adds nothing, so the hormone and its receptor work. What is missing is part of the medullary gradient. Filtered urea becomes concentrated as water is removed along the nephron; in the inner medullary collecting duct, vasopressin lets urea move into the interstitium, where it adds substantially to the high osmolarity, and it is recycled back into the descending limb of the loop.</p><p>With almost no protein intake, little urea is made (her blood urea nitrogen is low), so this recycling contributes little. The inner medulla is less concentrated, and the collecting duct fluid can only equilibrate to that lower ceiling, even with all the water channels open.</p>",
+    "html": "<p>The medullary gradient has two contributors: NaCl pumped out by the thick ascending limb and <b>urea recycling</b>. Filtered urea becomes highly concentrated as water is reabsorbed along the nephron, and under vasopressin it is <b>reabsorbed from the medullary collecting duct into the interstitium</b>, then transported back into the descending limb and recycled. That urea supplies much of the osmolarity of the <b>inner medulla</b>, which sets the ceiling on urine concentration. With little dietary protein, little urea is made, the inner medulla is less concentrated, and maximal urine osmolarity falls.</p><p>Her vasopressin rises appropriately, desmopressin adds nothing, and the thick ascending limb works, so the hormone, receptor, channel and salt pump are intact. The deciding clue is a <b>BUN of 4</b> after months without protein: there is too little urea to recycle, and her urine tops out at 610 instead of about 1200. This is a shortage of substrate, not a hormone or receptor problem.</p>",
     "table": null,
     "why": [
-     "Aquaporin-2 insertion follows vasopressin, which is high and effective here.",
-     "Her vasopressin rose appropriately with deprivation.",
-     "Normal receptors are implied because the urine still concentrated to 610 with vasopressin present.",
-     "Distal tubule salt reabsorption dilutes the filtrate; it does not limit the medullary gradient.",
+     "Too few aquaporin-2 channels is nephrogenic DI, which would leave the urine dilute rather than at 610.",
+     "Her vasopressin rises appropriately, and desmopressin does not raise her urine further.",
+     "Loss of V2 receptors blocks the response to vasopressin and would keep the urine dilute.",
+     "Distal NaCl reabsorption dilutes tubular fluid; it does not set the medullary gradient.",
      ""
     ],
-    "takeaway": "Urea recycling into the inner medulla adds to the concentrating gradient; low urea production (low protein intake) lowers maximal urine osmolarity.",
+    "takeaway": "Urea recycling into the inner medulla adds to the concentrating gradient, so low protein intake (low BUN) lowers maximal urine osmolarity even with normal vasopressin.",
     "topic": "Urea recycling",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Too few aquaporin-2 channels is nephrogenic DI, which would leave the urine dilute rather than at 610.",
+      "if_right": "urine osmolarity under 150 that does not rise after desmopressin"
+     },
+     {
+      "choice": 1,
+      "why": "Her vasopressin rises appropriately, and desmopressin does not raise her urine further.",
+      "if_right": "urine that rises sharply after desmopressin following water deprivation"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of V2 receptors blocks the response to vasopressin and would keep the urine dilute.",
+      "if_right": "dilute urine despite high vasopressin and no response to desmopressin"
+     },
+     {
+      "choice": 3,
+      "why": "Distal NaCl reabsorption dilutes tubular fluid; it does not set the medullary gradient.",
+      "if_right": "tubular fluid diluted from 150 to 50 mOsm/L along the distal tubule when vasopressin is absent"
+     }
+    ],
+    "objective": "Describe the physiology of water homeostasis",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      30,
+      28,
+      30,
+      54
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -876,18 +1433,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Her plasma is hypotonic, yet her urine is concentrated, so vasopressin is active. The stimulus is not osmotic (her low osmolarity should shut it off) but her volume depletion: low blood volume and pressure stimulate vasopressin through baroreceptors, and that stimulus overrides osmotic control. Her low urine sodium shows the renin-angiotensin-aldosterone system is also active. While vasopressin is high, the tap water she drinks is retained.</p><p>Isotonic saline restores her ECF volume, turns off the baroreceptor signal and lets vasopressin fall, after which her kidneys excrete the excess water. Because that water diuresis can come quickly, her sodium needs close monitoring so it does not rise too fast.</p>",
-    "table": null,
+    "html": "<p>Vasopressin has two physiologic stimuli, plasma tonicity and blood volume or pressure, and the <b>baroreceptor stimulus dominates</b>. A volume-depleted or hypotensive patient keeps vasopressin high regardless of plasma sodium, so the water she drinks is retained and hyponatremia develops. The urine is <b>concentrated</b> because of vasopressin, and the <b>urine sodium is low</b> because the renin-angiotensin-aldosterone system is holding on to salt. <b>Isotonic saline</b> expands the ECF, removes the baroreceptor signal and lets vasopressin fall so the excess water is excreted.</p><p>She lost salt and water through vomiting and diarrhea, replaced it with tap water, and is now orthostatic with dry mucous membranes, a urine osmolarity of 540 and a urine sodium of 8. That profile points to <b>baroreceptor-driven vasopressin</b>. She is alert, so nothing calls for hypertonic saline; restoring her volume removes the cause.</p>",
+    "table": "<table><tr><th>Treatment</th><th>How it raises sodium</th><th>Best fit</th></tr><tr><td>Water restriction</td><td>Negative water balance</td><td>SIAD, edema states</td></tr><tr><td>Isotonic saline</td><td>Expands ECF and turns off baroreceptor vasopressin</td><td>Volume depletion</td></tr><tr><td>Hypertonic (3%) saline</td><td>Shrinks swollen neurons quickly</td><td>Severe symptoms (seizure, coma)</td></tr><tr><td>V2 receptor blocker</td><td>Blocks aquaporin-2 insertion, causing water loss</td><td>SIAD</td></tr></table>",
     "why": [
-     "Fluid restriction leaves the volume depletion, and the vasopressin stimulus, in place.",
-     "A V2 blocker would worsen her volume depletion and does not treat the cause.",
-     "Hypertonic saline is for severe symptoms from cerebral edema; she is alert and only volume depleted.",
+     "Fluid restriction suits SIAD but leaves her volume deficit, and the vasopressin stimulus, in place.",
+     "A vaptan causes water loss and would worsen her hypotension without correcting the volume deficit.",
+     "Hypertonic saline is reserved for severe neurologic symptoms, and she is alert.",
      "",
-     "More water is the source of the hyponatremia while vasopressin is high."
+     "More free water adds to the water she is already retaining under vasopressin."
     ],
-    "takeaway": "Volume depletion stimulates vasopressin through baroreceptors, overriding osmotic control; isotonic saline restores volume and turns off the stimulus.",
+    "takeaway": "Volume depletion drives vasopressin through baroreceptors regardless of tonicity, so hypovolemic hyponatremia (concentrated urine, low urine sodium) is treated with isotonic saline.",
     "topic": "Hyponatremia from volume depletion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fluid restriction suits SIAD but leaves her volume deficit, and the vasopressin stimulus, in place.",
+      "if_right": "a euvolemic patient with SIAD, urine osmolarity 610 and urine sodium 68"
+     },
+     {
+      "choice": 1,
+      "why": "A vaptan causes water loss and would worsen her hypotension without correcting the volume deficit.",
+      "if_right": "a euvolemic patient with chronic SIAD whose sodium stays low despite fluid restriction"
+     },
+     {
+      "choice": 2,
+      "why": "Hypertonic saline is reserved for severe neurologic symptoms, and she is alert.",
+      "if_right": "acute hyponatremia with seizures or coma"
+     },
+     {
+      "choice": 4,
+      "why": "More free water adds to the water she is already retaining under vasopressin.",
+      "if_right": "hypernatremia from impaired access to water"
+     }
+    ],
+    "objective": "Apply knowledge of cell volume regulation to treatment of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      61,
+      65
+     ],
+     "answer": [
+      71,
+      61
+     ],
+     "distractors": [
+      71,
+      72,
+      71,
+      39
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -935,18 +1533,61 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His hyponatremia was chronic, so his brain cells had adapted. Within minutes of hypotonicity cells extrude electrolytes (acute regulatory volume decrease), and over the following days they extrude organic osmolytes such as glutamate, taurine and myo-inositol (chronic regulatory volume decrease). Water follows, and cell volume returns close to normal at a low plasma sodium.</p><p>A rise of 20 mEq/L in a day made his plasma suddenly hypertonic relative to those depleted cells, so they shrank. Rebuilding organic osmolytes takes days, and during that delay neurologic injury occurs: osmotic demyelination syndrome. It typically appears days after correction and may be permanent, which is why the rate of correcting chronic hyponatremia is limited.</p>",
-    "table": null,
+    "html": "<p>Brain cells adapt to <b>chronic hyponatremia</b> by <b>regulatory volume decrease</b>: within minutes they extrude electrolytes, and over the following days they shed organic osmolytes such as glutamate, taurine and myo-inositol, bringing swollen cells back near normal volume. Once those osmolytes are gone, the cells are vulnerable to a rapid rise in ECF sodium, which makes the ECF hypertonic to them, so water leaves and they shrink. The opposite adaptation, <b>regulatory volume increase, is delayed by up to 5 days</b>. During that window neurons are damaged, producing <b>osmotic demyelination syndrome</b>, which can appear days after correction and may be permanent.</p><p>He had a week of heavy drinking with little food, long enough to adapt, and his sodium rose by <b>20 mEq/L in 24 hours</b>. Three days later he has slurred speech, trouble swallowing and weakness of all four limbs, the delayed picture of osmotic demyelination.</p>",
+    "table": "<table><tr><th>Chronic disorder</th><th>Cell adaptation</th><th>Danger of rapid correction</th></tr><tr><td>Hypernatremia</td><td>Gains Na and K, then organic osmolytes (regulatory volume increase)</td><td>Cells swell: cerebral edema</td></tr><tr><td>Hyponatremia</td><td>Loses electrolytes, then organic osmolytes (regulatory volume decrease)</td><td>Cells shrink, and regaining osmolytes takes up to 5 days: osmotic demyelination</td></tr></table>",
     "why": [
-     "Accumulating osmoles is the adaptation to hypernatremia; correction of hyponatremia shrinks cells.",
-     "Sodium is an effective osmole kept outside cells; raising it pulls water out.",
-     "His sodium had risen to 128 and his confusion cleared, so ongoing swelling does not fit.",
-     "A nutritional cause is possible in this setting, but the timing after rapid sodium correction fits demyelination.",
+     "Accumulating osmoles is the adaptation to hypernatremia; after chronic hyponatremia his cells had lost osmoles.",
+     "Sodium does not simply enter cells and swell them; his cells shrank as the ECF became hypertonic to them.",
+     "His sodium rose to 128 and his confusion cleared, so ongoing hyponatremia does not explain new deficits.",
+     "The deficits follow the timing of a rapid correction, not a problem with glucose use.",
      ""
     ],
-    "takeaway": "Overly rapid correction of chronic hyponatremia shrinks brain cells that have shed organic osmolytes, causing osmotic demyelination syndrome days later.",
+    "takeaway": "Overly rapid correction of chronic hyponatremia shrinks brain cells that have shed organic osmolytes, causing osmotic demyelination days later.",
     "topic": "Osmotic demyelination syndrome",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Accumulating osmoles is the adaptation to hypernatremia; after chronic hyponatremia his cells had lost osmoles.",
+      "if_right": "an infant with days of hypernatremia given free water quickly who then seizes"
+     },
+     {
+      "choice": 1,
+      "why": "Sodium does not simply enter cells and swell them; his cells shrank as the ECF became hypertonic to them.",
+      "if_right": "brain swelling as water enters cells while the ECF sodium is falling"
+     },
+     {
+      "choice": 2,
+      "why": "His sodium rose to 128 and his confusion cleared, so ongoing hyponatremia does not explain new deficits.",
+      "if_right": "worsening confusion as the sodium keeps falling"
+     },
+     {
+      "choice": 3,
+      "why": "The deficits follow the timing of a rapid correction, not a problem with glucose use.",
+      "if_right": "deficits present on arrival that do not track the rate of sodium correction"
+     }
+    ],
+    "objective": "Apply knowledge of cell volume regulation to treatment of disorders of water homeostasis",
+    "slides": {
+     "stem": [
+      75
+     ],
+     "answer": [
+      69,
+      70,
+      73,
+      74,
+      75
+     ],
+     "distractors": [
+      48,
+      20,
+      67,
+      75
+     ]
+    },
+    "deck": "06 Water Homeostasis and Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

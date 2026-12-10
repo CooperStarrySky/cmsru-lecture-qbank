@@ -9,29 +9,68 @@
    "id": "renal-w03-app-03a-q01",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03A slides",
-   "stem": "A 29-year-old woman with type 1 diabetes is brought in confused after running out of insulin 4 days ago. She kept taking lisinopril. She has had marked thirst and frequent urination. She is hypotensive and tachycardic with dry mucous membranes and a fruity breath odor. Electrocardiogram shows peaked T waves.\n\n[[labs 0]]\n\nWhich set of factors best accounts for her hyperkalemia?",
+   "stem": "A 29-year-old woman with type 1 diabetes is brought in confused after running out of insulin 4 days ago. She kept taking lisinopril. She has had marked thirst and frequent urination. She is hypotensive and tachycardic with dry mucous membranes and a fruity breath odor. Electrocardiogram shows peaked T waves.\n\n[[labs 0]]\n\nBesides insulin deficiency, which factor is raising her plasma potassium by moving potassium out of cells rather than by reducing its excretion?",
    "choices": [
-    "Excess dietary potassium, beta-adrenergic stimulation and high aldosterone",
-    "Gastrointestinal potassium loss, metabolic alkalosis and high urine flow",
-    "Insulin deficiency, hyperglycemia, reduced kidney function and ACE inhibition",
-    "High insulin levels, low plasma osmolality and increased distal sodium delivery",
-    "Excess thyroid hormone, catecholamine surge and loop diuretic use"
+    "Lisinopril lowering aldosterone production",
+    "Acute kidney injury lowering potassium clearance",
+    "Volume contraction lowering distal tubular flow",
+    "Hyperglycemia raising plasma osmolarity",
+    "Tachycardia from beta-adrenergic stimulation"
    ],
-   "answer": 2,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Several mechanisms stack up. Without insulin, the sodium-potassium ATPase is less active, so potassium shifts out of cells. A glucose of 710 raises plasma osmolality, which draws water out of cells and carries potassium with it (convective movement). Her rising creatinine shows acute kidney injury, which reduces renal potassium clearance, and the ACE inhibitor lowers angiotensin II and therefore aldosterone, further reducing potassium secretion.</p><p>Her total body potassium is actually low after days of osmotic diuresis, even though the plasma level is high. That mismatch is why her potassium will fall sharply once insulin is given.</p>",
-    "table": null,
+    "html": "<p>Plasma potassium rises in two ways: potassium <b>shifts out of cells</b>, or the kidney <b>fails to excrete</b> it. In diabetic ketoacidosis both happen. On the shift side, <b>insulin deficiency</b> removes the stimulus for the Na-K ATPase, and <b>hyperglycemia raises plasma osmolarity</b>, pulling water out of cells and dragging potassium with it (convective movement). On the excretion side, <b>acute kidney injury</b> lowers renal clearance and the <b>ACE inhibitor lowers aldosterone</b>, reducing secretion in the principal cells. Her glucose of 710 mg/dL is the factor that moves potassium out of cells; lisinopril and the rising creatinine act on excretion instead. Because much of the high plasma potassium is a shift, total body potassium is actually depleted, which matters as soon as insulin is started.</p>",
+    "table": "<table><tr><th>Factor in this patient</th><th>Type</th><th>How it raises plasma K</th></tr><tr><td>Insulin deficiency</td><td>Shift</td><td>Less Na-K ATPase activity</td></tr><tr><td>Hyperglycemia</td><td>Shift</td><td>High osmolarity drags K out of cells with water</td></tr><tr><td>Acute kidney injury</td><td>Excretion</td><td>Lower renal clearance</td></tr><tr><td>ACE inhibitor</td><td>Excretion</td><td>Less aldosterone, less principal cell secretion</td></tr></table>",
     "why": [
-     "She has eaten little, beta stimulation moves potassium into cells, and her ACE inhibitor lowers aldosterone.",
-     "These would lower plasma potassium, and she has a metabolic acidosis, not alkalosis.",
+     "The ACE inhibitor does contribute, but by lowering aldosterone and therefore renal secretion, not by moving potassium out of cells.",
+     "Kidney injury raises potassium by lowering excretion, not by a shift.",
+     "Lower distal flow reduces secretion through BK channels, an excretion effect, not a shift out of cells.",
      "",
-     "High insulin and low osmolality move potassium into cells; she has the opposite on both counts.",
-     "Thyroid hormone and catecholamines push potassium into cells, and a loop diuretic increases potassium loss."
+     "Beta-adrenergic stimulation moves potassium into cells, the opposite direction, which is why albuterol treats hyperkalemia."
     ],
-    "takeaway": "Hyperkalemia in DKA comes from insulin deficiency and hyperosmolality shifting potassium out of cells, plus reduced renal excretion (kidney injury, ACE inhibitor lowering aldosterone).",
+    "takeaway": "Hyperkalemia in diabetic ketoacidosis combines shifts out of cells (insulin deficiency, hyperosmolality from hyperglycemia) with reduced excretion (kidney injury, ACE inhibitor lowering aldosterone).",
     "topic": "Hyperkalemia in diabetic ketoacidosis",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The ACE inhibitor does contribute, but by lowering aldosterone and therefore renal secretion, not by moving potassium out of cells.",
+      "if_right": "a hyperkalemic patient on lisinopril with normal glucose and normal kidney function"
+     },
+     {
+      "choice": 1,
+      "why": "Kidney injury raises potassium by lowering excretion, not by a shift.",
+      "if_right": "a hyperkalemic patient with a rising creatinine, normal glucose and no ACE inhibitor"
+     },
+     {
+      "choice": 2,
+      "why": "Lower distal flow reduces secretion through BK channels, an excretion effect, not a shift out of cells.",
+      "if_right": "a volume-depleted patient whose potassium falls once saline restores distal flow"
+     },
+     {
+      "choice": 4,
+      "why": "Beta-adrenergic stimulation moves potassium into cells, the opposite direction, which is why albuterol treats hyperkalemia.",
+      "if_right": "a hyperkalemic patient whose potassium falls after nebulized albuterol"
+     }
+    ],
+    "objective": "Explain the causes of hyperkalemia in diabetic ketoacidosis and how insulin and saline correct it",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -44,7 +83,7 @@
      [
       "Sodium",
       "130 mEq/L",
-      "135 to 145 mEq/L"
+      "136 to 144 mEq/L"
      ],
      [
       "Potassium",
@@ -54,7 +93,7 @@
      [
       "Chloride",
       "99 mEq/L",
-      "98 to 107 mEq/L"
+      "101 to 111 mEq/L"
      ],
      [
       "Bicarbonate",
@@ -69,12 +108,12 @@
      [
       "Creatinine",
       "1.7 mg/dL",
-      "0.6 to 1.2 mg/dL"
+      "0.8 to 1.2 mg/dL"
      ],
      [
       "Glucose",
       "710 mg/dL",
-      "70 to 100 mg/dL"
+      "64 to 100 mg/dL"
      ]
     ]
    ]
@@ -94,18 +133,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Insulin deficiency is driving his potassium out of cells, so restoring insulin is the quickest and most specific fix. Insulin stimulates the sodium-potassium ATPase in muscle and liver, which pumps potassium into cells within minutes, lowering plasma potassium without changing total body potassium.</p><p>Because his total body potassium is depleted from days of osmotic diuresis, this shift can overshoot. Potassium must be monitored closely once insulin begins, and replaced as it falls.</p>",
-    "table": null,
+    "html": "<p>Hyperkalemia treatment has three aims: stabilize the heart, <b>shift potassium into cells</b>, and remove potassium from the body. In diabetic ketoacidosis the specific and fastest fix is <b>insulin</b>, because insulin deficiency is a main reason potassium left the cells. Insulin <b>stimulates the Na-K ATPase</b>, which pumps potassium into cells within minutes, while renal removal takes hours and needs urine flow. Calcium protects the heart but does not lower potassium, and diuretics act through the kidney. This patient has peaked T waves and a missing insulin dose, so intravenous insulin both treats the ketoacidosis and lowers the potassium. Because the potassium moves into cells rather than leaving the body, it must be monitored closely once insulin runs.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
      "",
-     "Calcium protects the heart by restoring the threshold gap, but it does not lower plasma potassium.",
-     "Spironolactone blocks the mineralocorticoid receptor and would reduce potassium secretion, raising potassium.",
-     "Insulin is the right drug, but it works by shifting potassium into cells, not by renal secretion.",
-     "Diuretics act slowly here, and he is volume depleted; the specific fix is insulin."
+     "Calcium raises the threshold potential to protect the heart; it does not bind potassium or lower its plasma level.",
+     "Spironolactone blocks the mineralocorticoid receptor and reduces potassium secretion, which would raise potassium.",
+     "Insulin lowers potassium by shifting it into cells, not by renal secretion through ROMK.",
+     "A loop diuretic acts slowly through the kidney and does not correct the cause, insulin deficiency."
     ],
-    "takeaway": "Insulin is the fastest specific treatment for hyperkalemia in DKA; it stimulates the sodium-potassium ATPase and shifts potassium into cells.",
+    "takeaway": "Insulin is the fastest specific treatment for hyperkalemia in diabetic ketoacidosis; it stimulates the Na-K ATPase and shifts potassium into cells without removing it from the body.",
     "topic": "Insulin as treatment of hyperkalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Calcium raises the threshold potential to protect the heart; it does not bind potassium or lower its plasma level.",
+      "if_right": "a widening QRS where the first goal is to stabilize the cardiac membrane"
+     },
+     {
+      "choice": 2,
+      "why": "Spironolactone blocks the mineralocorticoid receptor and reduces potassium secretion, which would raise potassium.",
+      "if_right": "a hypertensive, hypokalemic patient with mineralocorticoid excess"
+     },
+     {
+      "choice": 3,
+      "why": "Insulin lowers potassium by shifting it into cells, not by renal secretion through ROMK.",
+      "if_right": "aldosterone acting on principal cells to increase ROMK secretion"
+     },
+     {
+      "choice": 4,
+      "why": "A loop diuretic acts slowly through the kidney and does not correct the cause, insulin deficiency.",
+      "if_right": "a volume-overloaded hyperkalemic patient who still makes urine"
+     }
+    ],
+    "objective": "Explain the causes of hyperkalemia in diabetic ketoacidosis and how insulin and saline correct it",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      2,
+      3,
+      1,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -124,18 +202,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Resting membrane potential depends mostly on potassium leaving cells down its gradient. When extracellular potassium rises, that gradient shrinks and the resting potential becomes less negative, closer to threshold. A small rise can make cells more excitable, but sustained depolarization inactivates voltage-gated sodium channels.</p><p>Inactivated sodium channels cannot open to generate action potentials, so muscle cannot fire and becomes weak. The same process in the heart produces the electrocardiographic changes of hyperkalemia.</p>",
+    "html": "<p>The resting membrane potential of muscle depends on the potassium gradient, so <b>hyperkalemia depolarizes the membrane</b>, moving the resting potential closer to threshold. That first makes cells more excitable, but <b>persistent depolarization inactivates voltage-gated sodium channels</b>, which stay closed until the membrane repolarizes. With sodium channels unavailable, new <b>action potentials cannot be generated</b>, and the muscle becomes weak despite a resting potential near threshold. Her potassium of 7.6 after a potassium chloride overdose and her inability to lift her arms fit this mechanism. The same depolarization drives the dangerous cardiac changes, which is why the ECG is urgent.</p>",
     "table": null,
     "why": [
-     "Hyperpolarization is the effect of hypokalemia, not hyperkalemia.",
-     "The weakness is a muscle membrane effect, not a failure of acetylcholine release.",
-     "Hyperkalemia does not act through troponin.",
+     "Hyperkalemia depolarizes the membrane toward threshold; hyperpolarization is the effect of low potassium.",
+     "The weakness comes from inactivated muscle sodium channels, not from blocked acetylcholine release.",
+     "Troponin regulation is unchanged; the problem is failure to fire action potentials.",
      "",
-     "Cell swelling and rupture are not the mechanism of weakness in hyperkalemia."
+     "Potassium does not lyse muscle; excess potassium alters the membrane potential."
     ],
-    "takeaway": "Hyperkalemia depolarizes the resting membrane potential; sustained depolarization inactivates voltage-gated sodium channels and prevents action potentials, causing weakness.",
+    "takeaway": "Hyperkalemia depolarizes the resting membrane potential; sustained depolarization inactivates voltage-gated sodium channels, so action potentials fail and muscle becomes weak.",
     "topic": "Why hyperkalemia causes weakness",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hyperkalemia depolarizes the membrane toward threshold; hyperpolarization is the effect of low potassium.",
+      "if_right": "a hypokalemic patient with U waves on the electrocardiogram"
+     },
+     {
+      "choice": 1,
+      "why": "The weakness comes from inactivated muscle sodium channels, not from blocked acetylcholine release.",
+      "if_right": "a disorder of transmitter release at the neuromuscular junction with normal potassium"
+     },
+     {
+      "choice": 2,
+      "why": "Troponin regulation is unchanged; the problem is failure to fire action potentials.",
+      "if_right": "skeletal muscle lacking calcium for troponin binding"
+     },
+     {
+      "choice": 4,
+      "why": "Potassium does not lyse muscle; excess potassium alters the membrane potential.",
+      "if_right": "cell lysis releasing potassium, as in tumor lysis after chemotherapy"
+     }
+    ],
+    "objective": "Explain why severe hyperkalemia causes weakness and ECG changes and how emergency treatments act",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -154,18 +271,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Hyperkalemia moves the resting membrane potential up (less negative) toward the threshold potential, which destabilizes cardiac cells. Calcium raises the threshold potential by stabilizing voltage-gated sodium and potassium channels. That restores the distance between resting and threshold potentials, so the heart is less likely to fire chaotically.</p><p>Calcium does not move or remove potassium, which is why his potassium is unchanged. It buys time while insulin, a beta agonist and potassium removal do the work of lowering the level.</p>",
-    "table": null,
+    "html": "<p>Hyperkalemia raises the resting membrane potential toward the threshold potential, shrinking the gap the cell must cross to fire and making the heart prone to arrhythmia. <b>Intravenous calcium raises the threshold potential</b> by stabilizing voltage-gated sodium and potassium channels. That <b>restores the distance between resting and threshold potential</b> without changing the resting potential itself. Calcium therefore <b>does not lower plasma potassium</b>, which is why his QRS narrowed within minutes while the repeat potassium was unchanged. It buys time, and shift therapy (insulin, beta agonist) and removal must follow to actually lower potassium.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
      "",
-     "Shifting potassium into cells is what insulin and beta agonists do; his potassium did not change.",
-     "Calcium does not bind potassium; the measured potassium is unchanged.",
-     "Calcium acts on the threshold potential, not the resting potential.",
-     "Calcium has no meaningful effect on renal potassium secretion here."
+     "Driving potassium into cells through the Na-K ATPase is how insulin and beta agonists work, and his potassium did not fall.",
+     "Calcium does not bind potassium; the unchanged repeat potassium shows plasma potassium was not lowered.",
+     "Calcium leaves the resting potential where it is and moves the threshold instead.",
+     "Calcium has no renal action on potassium secretion."
     ],
-    "takeaway": "Intravenous calcium protects the heart in hyperkalemia by raising the threshold potential, restoring the gap from the resting potential; it does not lower plasma potassium.",
+    "takeaway": "Intravenous calcium protects the heart in hyperkalemia by raising the threshold potential, restoring its gap from the depolarized resting potential; it does not lower plasma potassium.",
     "topic": "Mechanism of intravenous calcium",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Driving potassium into cells through the Na-K ATPase is how insulin and beta agonists work, and his potassium did not fall.",
+      "if_right": "a falling potassium after insulin with glucose or nebulized albuterol"
+     },
+     {
+      "choice": 2,
+      "why": "Calcium does not bind potassium; the unchanged repeat potassium shows plasma potassium was not lowered.",
+      "if_right": "a measured potassium that fell right after the drug was given"
+     },
+     {
+      "choice": 3,
+      "why": "Calcium leaves the resting potential where it is and moves the threshold instead.",
+      "if_right": "a treatment that lowered plasma potassium and repolarized the resting membrane"
+     },
+     {
+      "choice": 4,
+      "why": "Calcium has no renal action on potassium secretion.",
+      "if_right": "saline or a diuretic given to a patient who still makes urine"
+     }
+    ],
+    "objective": "Explain why severe hyperkalemia causes weakness and ECG changes and how emergency treatments act",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -173,29 +329,68 @@
    "id": "renal-w03-app-03a-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03A slides",
-   "stem": "A 58-year-old woman has a potassium of 7.2 mEq/L (3.5 to 5.0 mEq/L) with peaked T waves after an overdose of potassium supplements. She has received intravenous calcium. The team now wants a second treatment that will rapidly lower plasma potassium by moving it into cells, in addition to insulin with glucose.\n\nWhich treatment works by that mechanism?",
+   "stem": "A 58-year-old woman has a potassium of 7.2 mEq/L (3.5 to 5.0 mEq/L) with peaked T waves after an overdose of potassium supplements. She has received intravenous calcium, and she has made almost no urine since arrival. She is then given nebulized albuterol, and 30 minutes later her potassium is 6.4 mEq/L, while her urine output is still near zero.\n\nWhich mechanism best explains the fall in her potassium?",
    "choices": [
-    "Intravenous calcium chloride",
-    "Spironolactone",
-    "Hydrochlorothiazide",
-    "Hemodialysis",
-    "Inhaled albuterol"
+    "Raised threshold potential that stabilizes cardiac cell membranes",
+    "Faster tubular flow that opens BK channels in the collecting duct",
+    "Stimulated sodium-potassium ATPase moving potassium into cells",
+    "More sodium reaching ENaC, driving secretion through ROMK",
+    "Calcium binding potassium in plasma and lowering its free level"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Two emergency treatments redistribute potassium into cells: insulin and beta-2 adrenergic agonists such as albuterol. Both stimulate the sodium-potassium ATPase in skeletal muscle, pulling potassium out of the plasma within minutes.</p><p>Redistribution is temporary and does not change total body potassium, so it must be followed by removal (renal excretion or dialysis). Calcium only stabilizes the heart, and diuretics and dialysis remove potassium rather than shift it.</p>",
-    "table": null,
+    "html": "<p>Emergency treatment of hyperkalemia works at three levels: <b>calcium stabilizes the heart</b> without lowering potassium, <b>shift therapy moves potassium into cells</b>, and removal (renal excretion or dialysis) takes it out of the body. The two shift agents are <b>insulin and beta agonists</b>, and both act by <b>stimulating the Na-K ATPase</b>. Albuterol is a beta agonist, so it lowers plasma potassium within minutes by moving it into cells. In this patient the potassium fell after albuterol while <b>urine output stayed near zero</b>, so nothing left her body; the renal mechanisms are ruled out, and calcium does not change the potassium level. The effect is temporary, because the potassium is still inside the body and will need removal.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
-     "Calcium stabilizes the cardiac membrane and does not shift potassium.",
-     "Spironolactone reduces potassium secretion and would raise potassium.",
-     "A thiazide increases renal potassium loss slowly; it does not shift potassium into cells.",
-     "Dialysis removes potassium from the body rather than shifting it into cells.",
-     ""
+     "Raising the threshold potential is how calcium protects the heart, and it does not lower plasma potassium.",
+     "BK channel secretion needs urine flow, and her output is near zero.",
+     "",
+     "ENaC-driven ROMK secretion is renal excretion, which needs urine, and she is not making any.",
+     "Calcium does not bind potassium, and albuterol contains no calcium."
     ],
-    "takeaway": "Insulin and beta-2 agonists such as albuterol shift potassium into cells by stimulating the sodium-potassium ATPase; the effect is temporary.",
+    "takeaway": "Insulin and beta-2 agonists such as albuterol lower plasma potassium by stimulating the Na-K ATPase to shift it into cells; the effect is temporary because nothing is removed.",
     "topic": "Shifting potassium into cells",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Raising the threshold potential is how calcium protects the heart, and it does not lower plasma potassium.",
+      "if_right": "a narrowing QRS within minutes of calcium with an unchanged potassium level"
+     },
+     {
+      "choice": 1,
+      "why": "BK channel secretion needs urine flow, and her output is near zero.",
+      "if_right": "a patient whose potassium falls after saline raises urine flow"
+     },
+     {
+      "choice": 3,
+      "why": "ENaC-driven ROMK secretion is renal excretion, which needs urine, and she is not making any.",
+      "if_right": "volume expansion delivering more sodium to principal cells in a patient with urine output"
+     },
+     {
+      "choice": 4,
+      "why": "Calcium does not bind potassium, and albuterol contains no calcium.",
+      "if_right": "a measured potassium that fell right after calcium, which does not happen"
+     }
+    ],
+    "objective": "Explain why severe hyperkalemia causes weakness and ECG changes and how emergency treatments act",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      1,
+      3,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -203,61 +398,202 @@
    "id": "renal-w03-app-03a-q06",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03A slides",
-   "stem": "A 19-year-old woman has recurrent muscle cramps and weakness. She takes no medications, and repeated urine drug and diuretic screens are negative. Blood pressure is 102/64 mm Hg. Plasma potassium is 2.8 mEq/L (3.5 to 5.0 mEq/L), bicarbonate 31 mEq/L (22 to 28 mEq/L) and magnesium 1.2 mg/dL (1.7 to 2.2 mg/dL). Her laboratory picture looks exactly like chronic thiazide use.\n\nWhich disorder is most likely?",
+   "stem": "A 19-year-old woman has recurrent muscle cramps and weakness. She takes no medications, and repeated urine screens for diuretics are negative. Blood pressure is 102/64 mm Hg. An older brother has the same laboratory pattern.\n\n[[labs 0]]\n\nWhich diagnosis is most likely?",
    "choices": [
-    "Primary hyperaldosteronism",
-    "Syndrome of apparent mineralocorticoid excess",
-    "Bartter syndrome",
-    "Gitelman syndrome",
-    "Hyperkalemic periodic paralysis"
+    "Bartter syndrome, which mimics chronic loop diuretic use",
+    "Apparent mineralocorticoid excess from an enzyme defect",
+    "Primary aldosterone excess from an adrenal source",
+    "Surreptitious thiazide use that the screens missed",
+    "Gitelman syndrome, which mimics chronic thiazide use"
    ],
-   "answer": 3,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypokalemia, metabolic alkalosis and low magnesium with normal to low blood pressure and no diuretic use suggest an inherited defect in a diuretic-sensitive transporter. Gitelman syndrome affects the thiazide-sensitive sodium chloride cotransporter of the distal convoluted tubule, so it mimics chronic thiazide use, including hypomagnesemia.</p><p>Bartter syndrome affects the thick ascending limb transporter that loop diuretics block, so it mimics chronic loop diuretic use. Both raise distal sodium delivery and aldosterone, which drive potassium secretion, but neither causes hypertension.</p>",
-    "table": null,
+    "html": "<p>Hypokalemia with metabolic alkalosis is sorted first by <b>blood pressure</b>. With <b>hypertension</b>, the cause is excess mineralocorticoid action: aldosterone or cortisol excess, or apparent mineralocorticoid excess. With <b>low or normal pressure</b>, the cause is gut or urinary loss, and when diuretics are excluded two inherited disorders mimic them: <b>Gitelman syndrome mimics chronic thiazide use</b> and Bartter syndrome mimics chronic loop diuretic use. <b>Hypomagnesemia</b> is the electrolyte that accompanies the thiazide pattern and worsens potassium loss through ROMK. Her low-normal pressure removes the mineralocorticoid choices, repeated negative screens and an affected brother point to an inherited disorder, and her low magnesium matches the thiazide picture, so the diagnosis is Gitelman syndrome. Recognizing it spares her a workup for hidden drug use and guides lifelong potassium and magnesium replacement.</p>",
+    "table": "<table><tr><th>Condition</th><th>Blood pressure</th><th>Renin and aldosterone</th><th>Key clue</th></tr><tr><td>Thiazide abuse or Gitelman syndrome</td><td>Low or normal</td><td>High (volume contraction)</td><td>High urine chloride; hypomagnesemia</td></tr><tr><td>Loop diuretic use or Bartter syndrome</td><td>Low or normal</td><td>High</td><td>Mimics chronic loop diuretic</td></tr><tr><td>Primary aldosterone or cortisol excess</td><td>High</td><td>Aldosterone high</td><td>Mineralocorticoid action on principal cells</td></tr><tr><td>Apparent mineralocorticoid excess (licorice)</td><td>High</td><td>Both suppressed</td><td>11-beta-HSD2 inhibited, cortisol hits the receptor</td></tr></table>",
     "why": [
-     "Hyperaldosteronism causes hypertension, and her pressure is low normal.",
-     "Apparent mineralocorticoid excess causes hypertension with suppressed renin and aldosterone.",
-     "Bartter syndrome mimics loop diuretics, not thiazides.",
-     "",
-     "Periodic paralysis causes episodic shifts, and this one raises potassium."
+     "Bartter syndrome mimics a loop diuretic, while her hypomagnesemia matches the thiazide pattern.",
+     "Apparent mineralocorticoid excess causes hypertension, and her pressure is low-normal.",
+     "Aldosterone excess raises blood pressure, which she does not have.",
+     "Repeated screens are negative and her brother has the same pattern, which points to an inherited cause.",
+     ""
     ],
-    "takeaway": "Gitelman syndrome mimics chronic thiazide use (with hypomagnesemia); Bartter syndrome mimics chronic loop diuretic use; neither causes hypertension.",
+    "takeaway": "Normotensive hypokalemic alkalosis without diuretics is an inherited mimic: Gitelman syndrome mimics thiazides (with hypomagnesemia), Bartter syndrome mimics loop diuretics, and mineralocorticoid excess raises blood pressure.",
     "topic": "Genetic mimics of diuretic use",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bartter syndrome mimics a loop diuretic, while her hypomagnesemia matches the thiazide pattern.",
+      "if_right": "a familial hypokalemic alkalosis that matches chronic loop diuretic use"
+     },
+     {
+      "choice": 1,
+      "why": "Apparent mineralocorticoid excess causes hypertension, and her pressure is low-normal.",
+      "if_right": "hypertension with hypokalemia and suppressed renin and aldosterone"
+     },
+     {
+      "choice": 2,
+      "why": "Aldosterone excess raises blood pressure, which she does not have.",
+      "if_right": "a hypertensive man with hypokalemia and metabolic alkalosis on no medications"
+     },
+     {
+      "choice": 3,
+      "why": "Repeated screens are negative and her brother has the same pattern, which points to an inherited cause.",
+      "if_right": "a high urine chloride in a patient with a family member's thiazide available"
+     }
+    ],
+    "objective": "Explain the mechanisms of hypokalemia from diuretic abuse and the disorders that mimic it",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      4,
+      3,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Sodium",
+      "137 mEq/L",
+      "136 to 144 mEq/L"
+     ],
+     [
+      "Potassium",
+      "2.8 mEq/L",
+      "3.5 to 5.0 mEq/L"
+     ],
+     [
+      "Chloride",
+      "95 mEq/L",
+      "101 to 111 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "31 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Magnesium",
+      "1.2 mg/dL",
+      "1.7 to 2.2 mg/dL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w03-app-03a-q07",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03A slides",
-   "stem": "A 30-year-old woman with type 1 diabetes is admitted with diabetic ketoacidosis after running out of insulin. On arrival she has hyperkalemia with peaked T waves and a markedly elevated glucose. She receives intravenous fluids and a continuous insulin infusion. Six hours later she reports new generalized weakness and her electrocardiogram now shows flattened T waves.\n\nWhich abnormalities is she now most at risk for?",
+   "stem": "A 30-year-old woman with type 1 diabetes is admitted after running out of insulin. She is volume depleted, and her electrocardiogram shows peaked T waves. The team is about to start intravenous fluids and a continuous insulin infusion and is writing orders for electrolyte monitoring.\n\n[[labs 0]]\n\nWhich pair of abnormalities should the team most anticipate over the next several hours?",
    "choices": [
-    "Hyperkalemia and hypercalcemia",
-    "Hypernatremia and hypermagnesemia",
-    "Hyperphosphatemia and hyperkalemia",
-    "Hyponatremia and hypercalcemia",
+    "Hyperkalemia and hypophosphatemia",
+    "Hypokalemia and hyperphosphatemia",
+    "Hyperkalemia and hyperphosphatemia",
+    "Hypokalemia with phosphate unchanged",
     "Hypokalemia and hypophosphatemia"
    ],
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>In DKA the plasma potassium is high on arrival, but total body potassium is depleted because the osmotic diuresis has been flushing potassium out in the urine for days. Insulin stimulates the sodium-potassium ATPase and moves potassium back into cells, and with the body's stores already low, the plasma level can fall below normal. New weakness and flattened T waves fit hypokalemia.</p><p>Insulin also drives phosphate into cells along with glucose, so hypophosphatemia can appear at the same time. Both are anticipated, monitored and replaced during DKA treatment.</p>",
+    "html": "<p>In diabetic ketoacidosis the <b>plasma potassium is high while total body potassium is low</b>: insulin deficiency and hyperosmolality shift potassium out of cells, and the osmotic diuresis carries it into the urine. <b>Insulin stimulates the Na-K ATPase</b> and drives potassium back into cells, and as glucose enters cells it carries <b>phosphate</b> in with it. Fluids also restore distal flow and renal potassium excretion. The result is that the hyperkalemia corrects quickly and then overshoots into <b>hypokalemia and hypophosphatemia</b> unless both are monitored and replaced. Her potassium of 6.0 and normal phosphate on arrival are therefore not reassuring; they reflect the shift, not body stores. Missing this turn can cause new weakness and flattened T waves within hours of starting insulin.</p>",
     "table": null,
     "why": [
-     "Insulin lowers potassium; her new findings point the other way.",
-     "Neither follows from insulin, and the change in her findings is from potassium.",
-     "Insulin moves phosphate and potassium into cells, lowering both.",
-     "Neither is the expected effect of insulin therapy here.",
+     "Insulin moves potassium into cells, so the hyperkalemia should correct and overshoot, not persist.",
+     "Insulin drives phosphate into cells too, so phosphate falls rather than rises.",
+     "Both values move into cells with insulin, so neither stays high.",
+     "Phosphate also shifts into cells with insulin, so leaving it out misses the second risk.",
      ""
     ],
-    "takeaway": "Treating DKA with insulin shifts potassium and phosphate into cells and can cause hypokalemia and hypophosphatemia, because total body potassium is depleted.",
+    "takeaway": "Treating diabetic ketoacidosis with insulin shifts potassium and phosphate into cells, and because total body potassium is depleted, hypokalemia and hypophosphatemia follow unless monitored.",
     "topic": "Electrolyte risk after insulin",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Insulin moves potassium into cells, so the hyperkalemia should correct and overshoot, not persist.",
+      "if_right": "insulin withheld in a patient with anuric kidney failure"
+     },
+     {
+      "choice": 1,
+      "why": "Insulin drives phosphate into cells too, so phosphate falls rather than rises.",
+      "if_right": "cell lysis after chemotherapy releasing phosphate along with potassium"
+     },
+     {
+      "choice": 2,
+      "why": "Both values move into cells with insulin, so neither stays high.",
+      "if_right": "tumor lysis syndrome with acute kidney injury after induction chemotherapy"
+     },
+     {
+      "choice": 3,
+      "why": "Phosphate also shifts into cells with insulin, so leaving it out misses the second risk.",
+      "if_right": "a hyperkalemic patient given albuterol alone, where only the potassium shift is taught"
+     }
+    ],
+    "objective": "Explain the causes of hyperkalemia in diabetic ketoacidosis and how insulin and saline correct it",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1
+     ],
+     "distractors": [
+      3,
+      3,
+      3,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Potassium",
+      "6.0 mEq/L",
+      "3.5 to 5.0 mEq/L"
+     ],
+     [
+      "Bicarbonate",
+      "9 mEq/L",
+      "22 to 28 mEq/L"
+     ],
+     [
+      "Glucose",
+      "650 mg/dL",
+      "64 to 100 mg/dL"
+     ],
+     [
+      "Phosphorus",
+      "4.2 mg/dL",
+      "2.7 to 4.6 mg/dL"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w03-app-03a-q08",
@@ -274,18 +610,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Potassium secretion in the cortical collecting duct depends on sodium entering principal cells through ENaC. That sodium entry makes the lumen more negative, which drives potassium out through ROMK channels into the urine. Volume depletion has left little sodium reaching this segment; saline increases distal sodium delivery, providing substrate for ENaC, and the aldosterone already present enhances the effect.</p><p>Saline also raises tubular flow, which stimulates potassium secretion through flow-activated BK (maxi-K) channels and keeps luminal potassium low so secretion continues. Both effects raise urinary potassium excretion.</p>",
-    "table": null,
+    "html": "<p>Potassium secretion in the cortical collecting duct depends on two delivery factors. First, <b>distal sodium delivery</b>: sodium entering principal cells through <b>ENaC</b> makes the lumen negative and drives potassium out through <b>ROMK</b>, and <b>aldosterone</b> amplifies this by increasing ENaC and ROMK open probability. Second, <b>tubular flow</b>: faster flow stimulates secretion through <b>BK (maxi-K) channels</b> of the intercalated cells. In volume contraction aldosterone is already high, but low flow and little distal sodium limit secretion. Saline supplies both missing pieces, so with aldosterone still present his urinary potassium excretion rises. This is the same reasoning that makes saline first-line in tumor lysis syndrome.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
-     "Aldosterone falls only gradually, and the increased distal sodium delivery and flow dominate.",
+     "Aldosterone does not fall instantly, and even as volume returns the higher sodium delivery and flow dominate.",
      "",
-     "Lower luminal potassium from higher flow actually favors more secretion.",
-     "Distal sodium delivery, flow and aldosterone all change potassium excretion.",
-     "ROMK-mediated secretion occurs in the cortical collecting duct, not the proximal tubule."
+     "Higher flow and sodium delivery increase total potassium excreted even if each milliliter is more dilute.",
+     "Potassium excretion also depends on distal sodium delivery, flow and aldosterone, not plasma potassium alone.",
+     "Potassium secretion occurs in the cortical collecting duct, and saline acts by delivery and flow, not by opening proximal ROMK."
     ],
-    "takeaway": "Saline increases urinary potassium excretion by raising distal sodium delivery to ENaC (especially with aldosterone present) and by raising flow that activates BK channels.",
+    "takeaway": "Saline increases urinary potassium excretion by raising distal sodium delivery to ENaC (amplified by aldosterone) and tubular flow that activates BK channels.",
     "topic": "Saline and urinary potassium excretion",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Aldosterone does not fall instantly, and even as volume returns the higher sodium delivery and flow dominate.",
+      "if_right": "a euvolemic patient with no aldosterone stimulus given saline"
+     },
+     {
+      "choice": 2,
+      "why": "Higher flow and sodium delivery increase total potassium excreted even if each milliliter is more dilute.",
+      "if_right": "a patient with fixed potassium secretion in whom extra water only dilutes the urine"
+     },
+     {
+      "choice": 3,
+      "why": "Potassium excretion also depends on distal sodium delivery, flow and aldosterone, not plasma potassium alone.",
+      "if_right": "a patient with fixed distal delivery and flow in whom only plasma potassium changed"
+     },
+     {
+      "choice": 4,
+      "why": "Potassium secretion occurs in the cortical collecting duct, and saline acts by delivery and flow, not by opening proximal ROMK.",
+      "if_right": "a drug acting directly on collecting duct potassium channels"
+     }
+    ],
+    "objective": "Explain the causes of hyperkalemia in diabetic ketoacidosis and how insulin and saline correct it",
+    "slides": {
+     "stem": [
+      1
+     ],
+     "answer": [
+      1,
+      3
+     ],
+     "distractors": [
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -304,18 +680,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hyperkalemia changes the electrocardiogram in a predictable order. Early on, repolarization speeds up, giving narrow peaked T waves and a short QT interval, which is what he already has. As potassium rises further and conduction slows, the QRS widens.</p><p>Eventually the wide QRS merges with the T wave into a sine wave pattern, which signals imminent ventricular fibrillation or asystole. Any widening of the QRS calls for immediate treatment.</p>",
-    "table": null,
+    "html": "<p>Hyperkalemia changes the electrocardiogram in a predictable order as potassium rises. The <b>early</b> signs are <b>narrow, peaked T waves</b> and a <b>shortened QT interval</b>. Later, conduction slows and the <b>QRS widens</b>; as it widens further it <b>merges with the T wave into a sine wave</b>, and the terminal rhythm is <b>ventricular fibrillation</b>. This man's first tracing shows only the early pattern, and because he is anuric his potassium will keep climbing. The finding that would mark the most advanced stage short of arrest is a sine wave from QRS widening, which signals imminent ventricular fibrillation and demands immediate treatment.</p>",
+    "table": "<table><tr><th>Stage</th><th>Electrocardiogram</th></tr><tr><td>Early</td><td>Narrow, peaked T waves; shortened QT</td></tr><tr><td>Later</td><td>Widened QRS</td></tr><tr><td>Late</td><td>Sine wave (QRS merges with T)</td></tr><tr><td>Terminal</td><td>Ventricular fibrillation</td></tr><tr><td>Contrast: hypokalemia</td><td>Prominent U waves</td></tr></table>",
     "why": [
-     "U waves and flattened T waves are signs of hypokalemia.",
-     "ST depression and a long QT are not the hyperkalemia sequence.",
+     "Prominent U waves with flattened T waves are the pattern of hypokalemia, not advancing hyperkalemia.",
+     "ST depression with a long QT does not belong to the hyperkalemia sequence, which shortens the QT.",
      "",
-     "Peaked T waves are an early manifestation, already present.",
-     "A short QT is an early change, and the advanced picture is conduction slowing, not tachycardia."
+     "Taller, narrower peaked T waves are still the early stage, already present on his first tracing.",
+     "A short QT is an early hyperkalemic sign, not the most advanced."
     ],
-    "takeaway": "Hyperkalemia progresses from peaked T waves and a short QT (early) to QRS widening, a sine wave and then ventricular fibrillation (late).",
+    "takeaway": "Hyperkalemia progresses on the electrocardiogram from peaked T waves and a short QT (early) to QRS widening, a sine wave and then ventricular fibrillation (late).",
     "topic": "Electrocardiogram progression in hyperkalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Prominent U waves with flattened T waves are the pattern of hypokalemia, not advancing hyperkalemia.",
+      "if_right": "a thin patient abusing a thiazide with potassium of 2.1 and U waves"
+     },
+     {
+      "choice": 1,
+      "why": "ST depression with a long QT does not belong to the hyperkalemia sequence, which shortens the QT.",
+      "if_right": "a patient with low rather than high potassium"
+     },
+     {
+      "choice": 3,
+      "why": "Taller, narrower peaked T waves are still the early stage, already present on his first tracing.",
+      "if_right": "the earliest electrocardiographic sign of hyperkalemia"
+     },
+     {
+      "choice": 4,
+      "why": "A short QT is an early hyperkalemic sign, not the most advanced.",
+      "if_right": "an early hyperkalemia tracing before the QRS widens"
+     }
+    ],
+    "objective": "Explain why severe hyperkalemia causes weakness and ECG changes and how emergency treatments act",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -334,18 +749,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypokalemia with metabolic alkalosis and low blood pressure points to potassium loss without a hypertensive cause. A high urine chloride argues against vomiting (which leaves urine chloride low) and suggests diuretic use, here likely her mother's thiazide. Thiazides block sodium chloride reabsorption in the distal convoluted tubule, so more sodium reaches the principal cells of the cortical collecting duct, providing substrate for ENaC; the lumen becomes more negative and potassium is secreted through ROMK.</p><p>At the same time the volume contraction stimulates aldosterone, which increases the open probability of ENaC and amplifies secretion. Higher urine flow adds potassium loss through BK channels, and diuretic-induced magnesium loss can increase ROMK-mediated loss further.</p>",
-    "table": null,
+    "html": "<p>Total body potassium is lost through the <b>gut</b> (diarrhea, laxatives, vomiting) or the <b>urine</b> (diuretics, salt-wasting nephropathy), and a <b>high urine chloride</b> separates diuretic use from vomiting. A thiazide causes hypokalemia several ways: it <b>raises distal sodium delivery</b> to the principal cells, giving ENaC more sodium and driving ROMK secretion; the resulting <b>volume contraction raises aldosterone</b>, which increases ENaC open probability further; higher flow increases secretion through BK channels; and hypomagnesemia removes a brake on ROMK. She is thin, hypotensive, alkalotic and hypokalemic with normal enamel, denies vomiting and has a high urine chloride, with a thiazide available at home. The dominant mechanism is more sodium reaching principal cells while aldosterone is high. Recognizing hidden diuretic use matters because the potassium will keep falling until the drug stops.</p>",
+    "table": "<table><tr><th>Condition</th><th>Blood pressure</th><th>Renin and aldosterone</th><th>Key clue</th></tr><tr><td>Thiazide abuse or Gitelman syndrome</td><td>Low or normal</td><td>High (volume contraction)</td><td>High urine chloride; hypomagnesemia</td></tr><tr><td>Loop diuretic use or Bartter syndrome</td><td>Low or normal</td><td>High</td><td>Mimics chronic loop diuretic</td></tr><tr><td>Primary aldosterone or cortisol excess</td><td>High</td><td>Aldosterone high</td><td>Mineralocorticoid action on principal cells</td></tr><tr><td>Apparent mineralocorticoid excess (licorice)</td><td>High</td><td>Both suppressed</td><td>11-beta-HSD2 inhibited, cortisol hits the receptor</td></tr></table>",
     "why": [
-     "She denies vomiting, her enamel is normal, and her high urine chloride argues against it.",
+     "Gastric losses lower urine chloride, but hers is high, and her enamel is normal.",
      "",
-     "Thiazides increase distal sodium delivery, not reduce it.",
-     "Her potassium loss is renal from a diuretic, not a transcellular shift.",
-     "Her aldosterone is high from volume contraction, not suppressed."
+     "A thiazide increases, not reduces, sodium delivery to the principal cells.",
+     "Insulin shifts lower potassium transiently, but they do not explain hypotension, alkalosis and a high urine chloride.",
+     "She is volume contracted, so aldosterone is high, not suppressed."
     ],
-    "takeaway": "Thiazide abuse causes hypokalemia through increased distal sodium delivery to ENaC, aldosterone from volume contraction, higher flow through BK channels and hypomagnesemia; a high urine chloride suggests diuretic use rather than vomiting.",
+    "takeaway": "Thiazide abuse causes hypokalemia mainly by raising distal sodium delivery to ENaC while volume contraction raises aldosterone, with added BK flow and hypomagnesemia; a high urine chloride points to diuretics rather than vomiting.",
     "topic": "Surreptitious diuretic use and hypokalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Gastric losses lower urine chloride, but hers is high, and her enamel is normal.",
+      "if_right": "a bulimic patient with dental erosions and low urine chloride"
+     },
+     {
+      "choice": 2,
+      "why": "A thiazide increases, not reduces, sodium delivery to the principal cells.",
+      "if_right": "a hyperkalemic patient with low distal sodium delivery from volume depletion and kidney injury"
+     },
+     {
+      "choice": 3,
+      "why": "Insulin shifts lower potassium transiently, but they do not explain hypotension, alkalosis and a high urine chloride.",
+      "if_right": "an insulin infusion started for diabetic ketoacidosis"
+     },
+     {
+      "choice": 4,
+      "why": "She is volume contracted, so aldosterone is high, not suppressed.",
+      "if_right": "licorice ingestion with hypertension and suppressed renin and aldosterone"
+     }
+    ],
+    "objective": "Explain the mechanisms of hypokalemia from diuretic abuse and the disorders that mimic it",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      1,
+      1,
+      4
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -398,18 +852,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Diuretics cause magnesium loss, and hypomagnesemia is particularly likely in a patient abusing a thiazide. Intracellular magnesium normally limits potassium flow out through ROMK channels in the cortical collecting duct. When magnesium is low, that restraint is lost and potassium keeps leaking into the urine.</p><p>So hypokalemia stays refractory to potassium replacement until magnesium is also replaced. Checking and correcting magnesium is a standard step whenever hypokalemia does not respond as expected.</p>",
+    "html": "<p>Diuretic abuse lowers potassium by more distal sodium delivery, higher aldosterone and higher flow through BK channels, and it often causes <b>hypomagnesemia</b>. Magnesium normally restrains potassium secretion through <b>ROMK</b> in the principal cells. When magnesium is low, that <b>brake on ROMK is removed</b>, and potassium keeps leaking into the urine even after the diuretic stops. Potassium replacement then fails until <b>magnesium is replaced</b>. Her potassium barely rises after 2 days of potassium chloride and her urine potassium stays high, which is the pattern of renal wasting driven by low magnesium. Checking and replacing magnesium is the step that makes the hypokalemia correctable.</p>",
     "table": null,
     "why": [
      "",
-     "Calcium is not the electrolyte that sustains renal potassium wasting here.",
-     "Low phosphate does not drive renal potassium loss in this way.",
-     "Thiazide abuse causes low, not high, magnesium.",
-     "Thiazides tend to raise calcium modestly, but that does not explain ongoing potassium loss."
+     "Calcium acts on the cardiac threshold potential, not on renal potassium secretion.",
+     "Low phosphate is a consequence of insulin treatment in ketoacidosis and does not drive renal potassium wasting.",
+     "BK channel secretion depends on tubular flow, and high magnesium would not cause renal potassium loss.",
+     "Blocking ENaC reduces potassium secretion, the opposite of her persistent loss."
     ],
-    "takeaway": "Hypomagnesemia increases potassium loss through ROMK and makes hypokalemia refractory until magnesium is replaced; it is common with diuretic use.",
+    "takeaway": "Hypomagnesemia releases the brake on ROMK, so renal potassium loss continues and hypokalemia stays refractory until magnesium is replaced; it is common with diuretic use.",
     "topic": "Hypomagnesemia and refractory hypokalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Calcium acts on the cardiac threshold potential, not on renal potassium secretion.",
+      "if_right": "a hyperkalemic heart where intravenous calcium raises the threshold potential"
+     },
+     {
+      "choice": 2,
+      "why": "Low phosphate is a consequence of insulin treatment in ketoacidosis and does not drive renal potassium wasting.",
+      "if_right": "insulin treatment of diabetic ketoacidosis driving phosphate into cells"
+     },
+     {
+      "choice": 3,
+      "why": "BK channel secretion depends on tubular flow, and high magnesium would not cause renal potassium loss.",
+      "if_right": "high urine flow after saline increasing BK channel secretion"
+     },
+     {
+      "choice": 4,
+      "why": "Blocking ENaC reduces potassium secretion, the opposite of her persistent loss.",
+      "if_right": "an ENaC blocker lowering urinary potassium in mineralocorticoid excess"
+     }
+    ],
+    "objective": "Explain the mechanisms of hypokalemia from diuretic abuse and the disorders that mimic it",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      1,
+      1,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -419,27 +912,66 @@
    "source_ref": "Written from the 2026-27 Session 03A slides",
    "stem": "A 42-year-old man has intermittent leg weakness. He takes no medications. Blood pressure is 172/82 mm Hg on several visits.\n\n[[labs 0]]\n\nWhich diuretic class would best treat his hypertension, and why?",
    "choices": [
-    "Thiazide, because it lowers blood pressure most in hypertension",
-    "Loop diuretic, because the strongest natriuresis offsets aldosterone",
-    "Carbonic anhydrase inhibitor, because it corrects the metabolic alkalosis",
-    "Osmotic diuretic, because it removes water without affecting potassium",
-    "Potassium-sparing, because it blocks the mineralocorticoid receptor or ENaC directly"
+    "Thiazide, because it is the usual first choice in hypertension",
+    "Loop, because its strong natriuresis outweighs the excess hormone effect",
+    "Potassium-sparing, because it blocks the hormone at the collecting duct",
+    "Carbonic anhydrase inhibitor, because it corrects the alkalosis",
+    "Osmotic, because it removes water without changing potassium"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypertension with hypokalemia and metabolic alkalosis suggests mineralocorticoid excess (aldosterone, or cortisol acting like it). Mineralocorticoid activity raises the open probability of ENaC and ROMK in principal cells of the cortical collecting duct, increasing sodium reabsorption and potassium secretion.</p><p>Potassium-sparing diuretics block that step directly, either at the mineralocorticoid receptor (spironolactone) or at ENaC (amiloride), lowering sodium reabsorption and potassium secretion together. Every other diuretic class acts upstream and delivers more sodium to the principal cells, which, with mineralocorticoid excess present, increases potassium secretion and worsens the hypokalemia.</p>",
-    "table": null,
+    "html": "<p>Hypertension with hypokalemia and metabolic alkalosis in a man on no medications points to <b>excess mineralocorticoid action</b>, from aldosterone or cortisol excess. The hormone increases the <b>open probability of ENaC and ROMK</b> in principal cells of the cortical collecting duct, so sodium is retained and potassium is secreted. <b>Potassium-sparing diuretics</b> block the mineralocorticoid receptor or ENaC directly, which lowers sodium reabsorption and potassium secretion at the same step and treats both the pressure and the hypokalemia. Every other class acts upstream and <b>raises distal sodium delivery</b> to the principal cells, giving ENaC more sodium and driving even more potassium out. That is why a thiazide or loop diuretic would make his potassium of 2.6 worse.</p>",
+    "table": "<table><tr><th>Diuretic class</th><th>Effect on distal sodium delivery</th><th>Effect on potassium in mineralocorticoid excess</th></tr><tr><td>Potassium-sparing (receptor or ENaC blocker)</td><td>Acts at the principal cell itself</td><td>Reduces secretion</td></tr><tr><td>Thiazide</td><td>Increases</td><td>Worsens loss</td></tr><tr><td>Loop</td><td>Increases</td><td>Worsens loss</td></tr></table>",
     "why": [
      "A thiazide raises distal sodium delivery and would worsen his hypokalemia.",
-     "A loop diuretic delivers even more sodium to the principal cells and increases potassium loss.",
-     "Carbonic anhydrase inhibitors increase distal sodium delivery and potassium loss.",
-     "Osmotic diuretics raise distal flow and sodium delivery, which increases potassium secretion.",
-     ""
+     "Loop diuretics also raise distal sodium delivery and increase potassium secretion.",
+     "",
+     "Acting upstream of the collecting duct, it raises distal sodium delivery and potassium loss and does not treat the cause.",
+     "An osmotic diuretic also increases distal delivery and flow, so it does not spare potassium."
     ],
-    "takeaway": "In mineralocorticoid excess, potassium-sparing diuretics (MR or ENaC blockers) treat hypertension and hypokalemia; other classes raise distal sodium delivery and worsen potassium loss.",
+    "takeaway": "In mineralocorticoid excess, potassium-sparing diuretics (receptor or ENaC blockers) treat hypertension and hypokalemia together; other classes raise distal sodium delivery and worsen potassium loss.",
     "topic": "Diuretic choice in mineralocorticoid excess",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A thiazide raises distal sodium delivery and would worsen his hypokalemia.",
+      "if_right": "hypertension with a normal potassium and no sign of mineralocorticoid excess"
+     },
+     {
+      "choice": 1,
+      "why": "Loop diuretics also raise distal sodium delivery and increase potassium secretion.",
+      "if_right": "a volume-overloaded patient needing strong natriuresis with normal potassium"
+     },
+     {
+      "choice": 3,
+      "why": "Acting upstream of the collecting duct, it raises distal sodium delivery and potassium loss and does not treat the cause.",
+      "if_right": "a patient needing a diuretic that acts in the proximal tubule"
+     },
+     {
+      "choice": 4,
+      "why": "An osmotic diuretic also increases distal delivery and flow, so it does not spare potassium.",
+      "if_right": "a patient needing rapid water removal with no potassium problem"
+     }
+    ],
+    "objective": "Explain renal potassium loss from mineralocorticoid excess, including apparent mineralocorticoid excess, and its treatment",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      3,
+      3,
+      3,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -452,7 +984,7 @@
      [
       "Sodium",
       "142 mEq/L",
-      "135 to 145 mEq/L"
+      "136 to 144 mEq/L"
      ],
      [
       "Potassium",
@@ -462,7 +994,7 @@
      [
       "Chloride",
       "98 mEq/L",
-      "98 to 107 mEq/L"
+      "101 to 111 mEq/L"
      ],
      [
       "Bicarbonate",
@@ -487,18 +1019,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Rising potassium, phosphorus, uric acid and creatinine 2 days into chemotherapy for an aggressive lymphoma is tumor lysis syndrome. Potassium that was sequestered inside tumor cells floods the extracellular fluid when the cells die, and the acute kidney injury that accompanies tumor lysis reduces renal potassium clearance.</p><p>Intravenous volume expansion is first-line. It raises glomerular filtration and distal sodium delivery to ENaC in the principal cells, so more potassium is secreted through ROMK, and the higher tubular flow activates BK (maxi-K) channels to secrete more potassium. If the kidney injury progresses to anuria, these strategies cannot work and dialysis is needed.</p>",
-    "table": null,
+    "html": "<p>Most body potassium sits inside cells, so <b>rapid cell death releases it into the extracellular fluid</b>. In <b>tumor lysis syndrome</b>, chemotherapy lyses a large, fast-growing tumor, adding potassium, phosphate and uric acid at once, and the resulting <b>acute kidney injury reduces renal clearance</b> of the potassium load. Intravenous saline helps in two renal ways: it raises filtration and <b>distal sodium delivery to ENaC</b>, which drives potassium out through ROMK, and it raises <b>tubular flow, which activates BK channels</b>. This man's lymphoma, the timing 2 days after chemotherapy, high phosphate and uric acid and rising creatinine fit lysis plus kidney injury. If the kidneys become anuric, saline can no longer work and dialysis is required.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
-     "Nothing suggests high intake, and dilution is not how saline lowers potassium here.",
+     "His potassium came from lysed tumor cells, and saline works by renal excretion, not dilution.",
      "",
-     "Chemotherapy has not caused insulin deficiency, and the labs show cell lysis.",
-     "Adrenal failure would not explain the high phosphorus and uric acid after chemotherapy.",
-     "He has a metabolic acidosis, not alkalosis."
+     "Chemotherapy did not cause insulin deficiency, and saline does not restore insulin.",
+     "Nothing points to adrenal disease, and saline does not replace a hormone.",
+     "He has a metabolic acidosis, not alkalosis, and alkalosis would lower potassium."
     ],
-    "takeaway": "In tumor lysis syndrome, hyperkalemia comes from lysed cells plus acute kidney injury; saline helps by increasing distal sodium delivery (ENaC/ROMK) and tubular flow (BK channels), and anuria requires dialysis.",
+    "takeaway": "In tumor lysis syndrome, hyperkalemia comes from lysed cells plus acute kidney injury; saline helps by raising distal sodium delivery (ENaC to ROMK) and tubular flow (BK channels), and anuria requires dialysis.",
     "topic": "Tumor lysis syndrome",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His potassium came from lysed tumor cells, and saline works by renal excretion, not dilution.",
+      "if_right": "a potassium chloride overdose in a patient with normal kidneys"
+     },
+     {
+      "choice": 2,
+      "why": "Chemotherapy did not cause insulin deficiency, and saline does not restore insulin.",
+      "if_right": "a diabetic who stopped insulin, with high glucose and ketoacidosis"
+     },
+     {
+      "choice": 3,
+      "why": "Nothing points to adrenal disease, and saline does not replace a hormone.",
+      "if_right": "an ACE inhibitor lowering aldosterone in a hyperkalemic patient"
+     },
+     {
+      "choice": 4,
+      "why": "He has a metabolic acidosis, not alkalosis, and alkalosis would lower potassium.",
+      "if_right": "hypokalemia with metabolic alkalosis after diuretic abuse"
+     }
+    ],
+    "objective": "Explain the source of hyperkalemia in tumor lysis syndrome and how saline and dialysis correct it",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      2,
+      1,
+      1,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -561,18 +1132,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Cortisol binds the mineralocorticoid receptor with high affinity and circulates at far higher levels than aldosterone. Principal cells of the cortical collecting duct normally protect the receptor with 11-beta-hydroxysteroid dehydrogenase type 2, which converts cortisol to cortisone, a weak receptor ligand. Glycyrrhetinic acid in black licorice inhibits this enzyme, so cortisol occupies the receptor and acts like aldosterone, increasing ENaC and ROMK activity, sodium reabsorption and potassium secretion.</p><p>The result is the syndrome of apparent mineralocorticoid excess: hypertension, hypokalemia and metabolic alkalosis. Renin and aldosterone are suppressed because the volume expansion directly suppresses them, and hypokalemia further inhibits aldosterone secretion.</p>",
-    "table": null,
+    "html": "<p>Cortisol binds the mineralocorticoid receptor with high affinity, so principal cells protect the receptor with <b>11-beta-hydroxysteroid dehydrogenase type 2</b>, which converts cortisol to cortisone, a weak ligand. <b>Glycyrrhetinic acid in black licorice inhibits this enzyme</b>. Cortisol then reaches and activates the receptor, increasing <b>ENaC and ROMK</b> activity just as aldosterone would: sodium is retained, blood pressure rises and potassium is lost. The <b>volume expansion suppresses renin and aldosterone</b>, and hypokalemia further inhibits aldosterone, which is what separates this <b>apparent mineralocorticoid excess</b> from true aldosterone excess. His daily licorice, hypertension, hypokalemic alkalosis and suppressed renin and aldosterone fit this exactly, and stopping the licorice reverses it.</p>",
+    "table": "<table><tr><th>Condition</th><th>Blood pressure</th><th>Renin and aldosterone</th><th>Key clue</th></tr><tr><td>Thiazide abuse or Gitelman syndrome</td><td>Low or normal</td><td>High (volume contraction)</td><td>High urine chloride; hypomagnesemia</td></tr><tr><td>Loop diuretic use or Bartter syndrome</td><td>Low or normal</td><td>High</td><td>Mimics chronic loop diuretic</td></tr><tr><td>Primary aldosterone or cortisol excess</td><td>High</td><td>Aldosterone high</td><td>Mineralocorticoid action on principal cells</td></tr><tr><td>Apparent mineralocorticoid excess (licorice)</td><td>High</td><td>Both suppressed</td><td>11-beta-HSD2 inhibited, cortisol hits the receptor</td></tr></table>",
     "why": [
-     "His aldosterone is suppressed, so the adrenal is not making more.",
-     "Blocking the thiazide-sensitive transporter would cause low or normal blood pressure, not hypertension.",
-     "His renin is suppressed, not activated.",
+     "Stimulating aldosterone synthesis would raise plasma aldosterone, but his is suppressed.",
+     "Blocking the thiazide-sensitive transporter would lower blood pressure, not raise it.",
+     "Renin is suppressed, not activated.",
      "",
-     "Cortisol is not converted to aldosterone; it activates the receptor itself when the enzyme is blocked."
+     "Principal cells convert cortisol to cortisone, not to aldosterone, and his aldosterone is low."
     ],
-    "takeaway": "Licorice (glycyrrhetinic acid) inhibits 11-beta-hydroxysteroid dehydrogenase 2, letting cortisol activate the mineralocorticoid receptor: hypertension, hypokalemia and suppressed renin and aldosterone (apparent mineralocorticoid excess).",
+    "takeaway": "Licorice (glycyrrhetinic acid) inhibits 11-beta-hydroxysteroid dehydrogenase type 2, letting cortisol activate the mineralocorticoid receptor: hypertension, hypokalemia and suppressed renin and aldosterone.",
     "topic": "Apparent mineralocorticoid excess from licorice",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Stimulating aldosterone synthesis would raise plasma aldosterone, but his is suppressed.",
+      "if_right": "hypertension and hypokalemia with a high plasma aldosterone"
+     },
+     {
+      "choice": 1,
+      "why": "Blocking the thiazide-sensitive transporter would lower blood pressure, not raise it.",
+      "if_right": "hidden thiazide use with low blood pressure and a high urine chloride"
+     },
+     {
+      "choice": 2,
+      "why": "Renin is suppressed, not activated.",
+      "if_right": "high renin and aldosterone from volume contraction"
+     },
+     {
+      "choice": 4,
+      "why": "Principal cells convert cortisol to cortisone, not to aldosterone, and his aldosterone is low.",
+      "if_right": "true aldosterone excess with a high plasma aldosterone level"
+     }
+    ],
+    "objective": "Explain renal potassium loss from mineralocorticoid excess, including apparent mineralocorticoid excess, and its treatment",
+    "slides": {
+     "stem": [
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      3,
+      2,
+      1,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -620,18 +1230,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Calcium raises the threshold potential, restoring the distance between the depolarized resting potential and threshold, so the narrowing QRS shows it did its job. It never lowers plasma potassium, so an unchanged level one hour later is expected rather than a failure, and his weakness persists because the resting potential is still depolarized.</p><p>Calcium only buys time. His potassium must be shifted into cells with insulin (with glucose) or a beta-2 agonist, and then removed from the body, because redistribution is temporary and he has swallowed a large potassium load. Repeating calcium alone leaves the underlying problem untreated.</p>",
-    "table": null,
+    "html": "<p>Hyperkalemia raises the resting membrane potential toward threshold, so emergency care is layered. <b>Calcium raises the threshold potential</b>, restoring the gap between resting and threshold potentials within minutes; it protects the heart but <b>does not lower plasma potassium</b>. <b>Shift therapy</b> (insulin, beta agonist) then lowers plasma potassium by moving it into cells through the Na-K ATPase, and <b>removal</b> by renal excretion or dialysis takes it out of the body. Here the QRS narrowed within 5 minutes, which is exactly what calcium is meant to do, and the unchanged potassium is expected. The error is treating calcium as the only therapy: a second dose cannot lower potassium, so shift and removal therapy must start now.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
-     "Calcium never shifts potassium into cells; that is the action of insulin and beta agonists.",
-     "Calcium is not meant to change the resting potential, so a persistent depolarization does not show failure.",
+     "Calcium never shifts potassium into cells; that is the job of insulin and beta agonists.",
+     "A still-depolarized resting potential is expected after calcium, which works by moving the threshold, not the resting potential.",
      "",
-     "Calcium does not bind potassium and does not lower the level at any time point.",
+     "Calcium does not bind potassium at any time scale.",
      "Calcium does not release potassium from bone or raise plasma potassium."
     ],
-    "takeaway": "Calcium stabilizes the heart in hyperkalemia by raising threshold but does not lower potassium; shift therapy (insulin, beta agonist) and potassium removal must follow.",
+    "takeaway": "Calcium stabilizes the heart in hyperkalemia by raising threshold but does not lower potassium, so shift therapy (insulin, beta agonist) and potassium removal must follow.",
     "topic": "What calcium does and does not do in hyperkalemia",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Calcium never shifts potassium into cells; that is the job of insulin and beta agonists.",
+      "if_right": "insulin with glucose or albuterol given, with no fall in potassium after an hour"
+     },
+     {
+      "choice": 1,
+      "why": "A still-depolarized resting potential is expected after calcium, which works by moving the threshold, not the resting potential.",
+      "if_right": "a QRS that stayed wide after calcium was given"
+     },
+     {
+      "choice": 3,
+      "why": "Calcium does not bind potassium at any time scale.",
+      "if_right": "a removal therapy judged after several hours"
+     },
+     {
+      "choice": 4,
+      "why": "Calcium does not release potassium from bone or raise plasma potassium.",
+      "if_right": "cell lysis after chemotherapy releasing intracellular potassium"
+     }
+    ],
+    "objective": "Explain why severe hyperkalemia causes weakness and ECG changes and how emergency treatments act",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -650,18 +1299,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Insulin and albuterol only shift potassium into cells; the effect wears off within hours and total body potassium does not change, which is why her level rebounded. Meanwhile tumor cells keep releasing potassium. Lasting control requires removing potassium from the body.</p><p>Normally the kidney does that, and saline helps by raising distal sodium delivery to ENaC and flow through BK channels. Those strategies need urine flow, and she is anuric despite adequate volume, so saline and diuretics cannot work and further saline risks overload. When the kidney cannot excrete potassium, dialysis is required.</p>",
-    "table": null,
+    "html": "<p>Hyperkalemia therapies differ in whether they need the kidney. <b>Shift therapies</b> (insulin, beta agonists) lower plasma potassium within minutes but are <b>temporary</b>, because the potassium stays in the body and drifts back out. Renal removal by <b>saline or diuretics</b> works only if there is <b>urine flow</b>, since it relies on distal sodium delivery to ENaC and flow through BK channels. When the kidneys are anuric, the only way to remove potassium is <b>dialysis</b>. This patient has made no urine despite 3 L of saline, her potassium rebounded from 6.5 to 7.2 after the shift agents, and ongoing tumor lysis keeps adding potassium, so she needs dialysis now.</p>",
+    "table": "<table><tr><th>Goal</th><th>Treatment</th><th>Mechanism</th><th>Lowers plasma K?</th></tr><tr><td>Stabilize the heart</td><td>IV calcium</td><td>Raises threshold potential, restoring its gap from the resting potential</td><td>No</td></tr><tr><td>Shift into cells</td><td>Insulin; beta agonist (albuterol)</td><td>Stimulate the Na-K ATPase</td><td>Yes, temporarily</td></tr><tr><td>Remove from body</td><td>IV saline (with urine flow)</td><td>More distal Na to ENaC drives ROMK secretion; faster flow opens BK channels</td><td>Yes, needs urine</td></tr><tr><td>Remove from body</td><td>Dialysis</td><td>Clears K without the kidney</td><td>Yes, works in anuria</td></tr></table>",
     "why": [
-     "Saline works through urine flow and distal delivery, which an anuric kidney cannot provide, and more fluid risks overload.",
+     "More saline cannot raise potassium excretion when there is no urine, and it risks volume overload.",
      "",
-     "A loop diuretic needs a functioning, filtering kidney to raise flow; she is anuric.",
-     "Repeated shifting does not remove potassium and will not keep pace with ongoing release.",
-     "Spironolactone would reduce potassium secretion and raise potassium."
+     "A loop diuretic also needs functioning kidneys and urine flow, which she does not have.",
+     "Shift therapy only buys time, and her rebound shows potassium is still accumulating.",
+     "Spironolactone reduces potassium secretion and would raise potassium."
     ],
-    "takeaway": "Shift therapies for hyperkalemia are temporary; saline and diuretics need urine flow, so hyperkalemia with anuric kidney failure requires dialysis.",
+    "takeaway": "Shift therapies for hyperkalemia are temporary, and saline and diuretics need urine flow, so hyperkalemia with anuric kidney failure requires dialysis.",
     "topic": "Hyperkalemia with anuria",
-    "subject": "Fluids and Electrolytes"
+    "subject": "Fluids and Electrolytes",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "More saline cannot raise potassium excretion when there is no urine, and it risks volume overload.",
+      "if_right": "a tumor lysis patient who is still making urine"
+     },
+     {
+      "choice": 2,
+      "why": "A loop diuretic also needs functioning kidneys and urine flow, which she does not have.",
+      "if_right": "a volume-overloaded hyperkalemic patient with preserved urine output"
+     },
+     {
+      "choice": 3,
+      "why": "Shift therapy only buys time, and her rebound shows potassium is still accumulating.",
+      "if_right": "a transient rise in a patient whose urine flow is expected to recover soon"
+     },
+     {
+      "choice": 4,
+      "why": "Spironolactone reduces potassium secretion and would raise potassium.",
+      "if_right": "hypertension and hypokalemia from mineralocorticoid excess"
+     }
+    ],
+    "objective": "Explain the source of hyperkalemia in tumor lysis syndrome and how saline and dialysis correct it",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3
+     ],
+     "distractors": [
+      3,
+      1,
+      2,
+      3
+     ]
+    },
+    "deck": "03A Potassium Disorders",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

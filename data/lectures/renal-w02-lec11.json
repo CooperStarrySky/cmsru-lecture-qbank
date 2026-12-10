@@ -13,25 +13,65 @@
    "choices": [
     "Stop lisinopril and start losartan",
     "Stop lisinopril and start aliskiren",
-    "Stop lisinopril and start amlodipine in its place",
     "Continue lisinopril and add eplerenone",
-    "Continue lisinopril and add amiloride"
+    "Continue lisinopril and add amiloride",
+    "Stop lisinopril and start amlodipine"
    ],
-   "answer": 2,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>His rising potassium is driven by the ACE inhibitor: less angiotensin II means less aldosterone, so the collecting duct secretes less potassium. Diet changes have already failed, so the drug causing it should go, and the replacement has to lower blood pressure without touching the renin-angiotensin-aldosterone system (RAAS).</p><p>A dihydropyridine calcium channel blocker such as amlodipine lowers blood pressure by reducing calcium entry into vascular smooth muscle and has no effect on aldosterone or potassium handling. Its main side effects are edema and constipation. Every other choice either blocks the same axis at a different step (losartan, aliskiren) or adds a second potassium-sparing drug.</p>",
+    "html": "<p>Every drug that lowers angiotensin II or aldosterone effect raises potassium, because aldosterone drives potassium secretion in the collecting duct. <b>ACE inhibitors, ARBs and renin antagonists all list hyperkalemia</b>, and so do the <b>potassium-sparing diuretics</b> (spironolactone, eplerenone, amiloride, triamterene). When hyperkalemia from an ACE inhibitor worsens despite diet changes, the fix is to <b>leave the RAAS entirely</b>, not to move to another step of it.</p><p>A <b>dihydropyridine calcium channel blocker</b> such as amlodipine lowers pressure by reducing calcium entry into vascular smooth muscle and has <b>no effect on potassium</b>; its side effects are edema and constipation. This man's potassium has risen from 5.4 to 6.1 on lisinopril with stable creatinine, so swapping lisinopril for amlodipine keeps his pressure controlled and lets potassium fall.</p>",
     "table": "<table><tr><th>Class</th><th>Effect on potassium</th></tr><tr><td>ACE inhibitor, ARB, renin antagonist</td><td>Raises (less aldosterone)</td></tr><tr><td>Spironolactone, eplerenone, amiloride, triamterene</td><td>Raises</td></tr><tr><td>Loop and thiazide diuretics</td><td>Lowers</td></tr><tr><td>Calcium channel blockers</td><td>Neutral</td></tr></table>",
     "why": [
-     "An angiotensin receptor blocker also lowers aldosterone effect and carries the same hyperkalemia warning as an ACE inhibitor.",
-     "A renin antagonist blocks the same axis upstream and also causes hyperkalemia.",
-     "",
-     "Adding a mineralocorticoid receptor antagonist would push potassium even higher.",
-     "Amiloride blocks ENaC and reduces potassium secretion, worsening hyperkalemia."
+     "An ARB blocks the same axis and carries the same hyperkalemia warning.",
+     "A renin antagonist blocks the axis upstream and also causes hyperkalemia.",
+     "Adding a mineralocorticoid receptor antagonist would push potassium higher still.",
+     "Amiloride blocks ENaC and reduces potassium secretion, worsening hyperkalemia.",
+     ""
     ],
-    "takeaway": "When an ACE inhibitor causes hyperkalemia, switch to a class outside the RAAS, such as a dihydropyridine calcium channel blocker, rather than another RAAS blocker.",
+    "takeaway": "When an ACE inhibitor causes hyperkalemia, switch to a non-RAAS class such as a dihydropyridine calcium channel blocker, not another RAAS blocker or potassium-sparing diuretic.",
     "topic": "RAS blockers and hyperkalemia",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An ARB blocks the same axis and carries the same hyperkalemia warning.",
+      "if_right": "an ACE inhibitor cough in a patient with normal potassium"
+     },
+     {
+      "choice": 1,
+      "why": "A renin antagonist blocks the axis upstream and also causes hyperkalemia.",
+      "if_right": "a normokalemic patient who needs renin inhibition after intolerance of ACE inhibitors and ARBs"
+     },
+     {
+      "choice": 2,
+      "why": "Adding a mineralocorticoid receptor antagonist would push potassium higher still.",
+      "if_right": "resistant hypertension with hypokalemia from primary aldosteronism"
+     },
+     {
+      "choice": 3,
+      "why": "Amiloride blocks ENaC and reduces potassium secretion, worsening hyperkalemia.",
+      "if_right": "hypokalemia on a thiazide needing a potassium-sparing partner"
+     }
+    ],
+    "objective": "Define the major side effects and contraindications to various HTN medication classes",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      8,
+      9
+     ],
+     "distractors": [
+      9,
+      9,
+      8,
+      8
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -74,20 +114,65 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Sodium restriction on top of a diuretic and sweat losses has contracted her extracellular volume: orthostatic hypotension, a postural pulse rise, weight loss and a high BUN. Lower pressure at the afferent arteriole and less sodium chloride at the macula densa both stimulate renin release from the juxtaglomerular cells.</p><p>Renin converts angiotensinogen to angiotensin I, ACE converts it to angiotensin II, and angiotensin II stimulates aldosterone from the adrenal cortex, so every step of the cascade rises together. The higher aldosterone also helps explain her low potassium, since the distal nephron secretes more potassium as it reclaims sodium.</p>",
+    "html": "<p>The RAAS defends extracellular volume. A <b>decrease in renal perfusion</b> at the juxtaglomerular apparatus releases <b>renin</b>, which converts angiotensinogen to angiotensin I; <b>ACE</b> on pulmonary and renal endothelium converts it to <b>angiotensin II</b>, which constricts arterioles, raises tubular sodium reabsorption and stimulates <b>aldosterone</b> from the adrenal cortex. Restored volume and perfusion then feed back to suppress renin.</p><p>A very low sodium diet on top of a thiazide and sweat losses has contracted her volume: orthostatic hypotension, a postural pulse rise, 4 kg weight loss and a high BUN. With renin as the rate-limiting step, <b>every downstream hormone rises together</b>. The higher aldosterone also helps explain her low potassium, since the distal nephron secretes more potassium as it reclaims sodium.</p>",
     "table": null,
     "why": [
      "",
-     "This pattern fits volume expansion or a high salt intake, the opposite of her state.",
+     "All three falling is the pattern of volume expansion, the opposite of her state.",
      "Angiotensin II cannot rise when renin, the rate-limiting step, falls.",
-     "Rising angiotensin II stimulates aldosterone; it would not fall without an adrenal or drug cause.",
-     "With ACE working normally, more renin produces more angiotensin II, not less."
+     "Rising angiotensin II stimulates aldosterone, so aldosterone falls only with an adrenal block.",
+     "With ACE working normally, more renin makes more angiotensin II."
     ],
-    "takeaway": "Extracellular volume depletion raises renin, angiotensin II and aldosterone together.",
+    "takeaway": "Extracellular volume depletion raises renin, angiotensin II and aldosterone together; a discordant step means a drug or adrenal lesion is interrupting the cascade.",
     "topic": "RAAS response to volume depletion",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "All three falling is the pattern of volume expansion, the opposite of her state.",
+      "if_right": "a high salt intake that expands volume and suppresses renin"
+     },
+     {
+      "choice": 2,
+      "why": "Angiotensin II cannot rise when renin, the rate-limiting step, falls.",
+      "if_right": "a patient receiving infused angiotensin II while high pressure suppresses renin"
+     },
+     {
+      "choice": 3,
+      "why": "Rising angiotensin II stimulates aldosterone, so aldosterone falls only with an adrenal block.",
+      "if_right": "volume depletion in a patient taking an aldosterone synthase inhibitor"
+     },
+     {
+      "choice": 4,
+      "why": "With ACE working normally, more renin makes more angiotensin II.",
+      "if_right": "volume depletion in a patient taking an ACE inhibitor"
+     }
+    ],
+    "objective": "Review the role of the Renin-Angiotensin-Aldosterone System (RAAS) in blood pressure regulation",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      6,
+      9,
+      9
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w02-lec11/q02_fig.jpg",
+     "slide": 6,
+     "caption": "The RAAS cascade from renin to angiotensin II and aldosterone"
+    }
+   ],
    "labs": [
     [
      [
@@ -133,18 +218,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A twice-daily antihypertensive that caused dry mouth and fatigue, followed by severe hypertension, tachycardia and sweating within a day or two of stopping it, is the picture of clonidine withdrawal. Clonidine is a central alpha-2 agonist: it activates alpha-2 receptors in the central nervous system and reduces sympathetic outflow.</p><p>When the drug stops suddenly, that brake is released and sympathetic outflow surges, producing rebound hypertension with catecholamine-type symptoms. The slides list rebound hypertension specifically for clonidine among the sympatholytics, which is why it is tapered rather than stopped.</p>",
-    "table": null,
+    "html": "<p>The sympatholytics lower pressure by different routes: beta-blockers, alpha-1 blockers, combined blockers, and the <b>central alpha-2 agonists</b> (clonidine, methyldopa, guanabenz), which <b>activate alpha-2 receptors in the CNS and reduce sympathetic outflow</b>. Their side effects follow from that central action: <b>dry mouth</b>, orthostasis, sexual dysfunction, <b>fatigue</b> and, specific to clonidine, <b>rebound hypertension</b>.</p><p>This man ran out of a twice-daily pill that gave him dry mouth and fatigue, and within two days he has a pressure of 212/122 with tachycardia, sweating and tremor. Losing the central brake on sympathetic outflow lets catecholamine drive surge, which is clonidine withdrawal. That is why clonidine is tapered rather than stopped abruptly.</p>",
+    "table": "<table><tr><th>Sympatholytic</th><th>Signature side effects</th></tr><tr><td>Beta-blocker</td><td>Fatigue, bradycardia, bronchospasm</td></tr><tr><td>Alpha-1 blocker</td><td>Orthostasis</td></tr><tr><td>Alpha plus beta blocker</td><td>Fatigue, orthostasis</td></tr><tr><td>Central alpha-2 agonist</td><td>Dry mouth, orthostasis, sexual dysfunction, fatigue, rebound hypertension (clonidine)</td></tr></table>",
     "why": [
-     "Beta-blocker withdrawal can raise heart rate, but dry mouth and this rebound picture point to a central alpha-2 agonist.",
+     "Beta-blockers cause fatigue and bradycardia but not dry mouth, and rebound is listed for clonidine.",
      "",
-     "Alpha-1 blockers cause orthostasis, not dry mouth, and are not known for rebound hypertension.",
-     "Potassium channel opening is minoxidil, whose side effects are hirsutism and pericardial effusion.",
-     "Missing an ACE inhibitor dose does not produce an adrenergic surge with sweating and tremor."
+     "Alpha-1 blockers cause orthostasis, not dry mouth, and are not linked to rebound.",
+     "Potassium channel opening is minoxidil, known for hirsutism and pericardial effusion.",
+     "Missing an ACE inhibitor does not produce an adrenergic surge with sweating and tremor."
     ],
-    "takeaway": "Clonidine reduces central sympathetic outflow through alpha-2 receptors, and abrupt withdrawal causes rebound hypertension.",
+    "takeaway": "Clonidine reduces central sympathetic outflow through alpha-2 receptors, causes dry mouth and fatigue, and abrupt withdrawal causes rebound hypertension.",
     "topic": "Central alpha-2 agonists",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Beta-blockers cause fatigue and bradycardia but not dry mouth, and rebound is listed for clonidine.",
+      "if_right": "a patient whose blocker caused bradycardia and bronchospasm"
+     },
+     {
+      "choice": 2,
+      "why": "Alpha-1 blockers cause orthostasis, not dry mouth, and are not linked to rebound.",
+      "if_right": "a patient with dizziness on standing after starting terazosin"
+     },
+     {
+      "choice": 3,
+      "why": "Potassium channel opening is minoxidil, known for hirsutism and pericardial effusion.",
+      "if_right": "new facial hair growth and a pericardial effusion on an oral vasodilator"
+     },
+     {
+      "choice": 4,
+      "why": "Missing an ACE inhibitor does not produce an adrenergic surge with sweating and tremor.",
+      "if_right": "a dry cough that began after starting an antihypertensive"
+     }
+    ],
+    "objective": "Describe the non-RAAS classes of medications",
+    "slides": {
+     "stem": [
+      10
+     ],
+     "answer": [
+      10
+     ],
+     "distractors": [
+      10,
+      10,
+      11,
+      9
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -152,29 +276,68 @@
    "id": "renal-w02-lec11-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 11 slides",
-   "stem": "A 44-year-old man with type 1 diabetes and diabetic kidney disease comes to the emergency department because his lips and tongue have swollen over the past 3 hours. He has no itching, hives or new foods, and he is speaking clearly without stridor or shortness of breath. Blood pressure is 158/92 mm Hg. Urinalysis shows 1+ protein. He takes verapamil, chlorthalidone and enalapril, all for more than a year.\n\nWhich is the most appropriate next step in management?",
+   "stem": "A 44-year-old man with type 1 diabetes and diabetic kidney disease returns to clinic 2 months after an emergency visit for painless swelling of his lips and tongue, without hives or itching, that resolved after his enalapril was stopped. He now takes amlodipine only. Blood pressure is 154/92 mm Hg, potassium is 4.6 mEq/L (3.5 to 5.0 mEq/L), and urinalysis shows 1+ protein. His physician plans to add a second antihypertensive.\n\nWhich agent would put him at risk of the same reaction?",
    "choices": [
-    "Stop verapamil and observe him",
-    "Stop chlorthalidone and observe him",
-    "Continue all medications and observe him",
-    "Stop enalapril and observe him",
-    "Stop enalapril and start candesartan before he leaves"
+    "Aliskiren",
+    "Chlorthalidone",
+    "Metoprolol",
+    "Hydralazine",
+    "Clonidine"
    ],
-   "answer": 3,
+   "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Swelling of the lips and tongue without urticaria or itching in a patient on an ACE inhibitor is angioedema, a listed side effect of ACE inhibitors. It can appear even after years on the drug. His airway is currently intact, so the priority is to remove the cause and watch him for progression.</p><p>The slides list angioedema for ACE inhibitors, angiotensin receptor blockers and renin antagonists alike, so restarting him on an angiotensin receptor blocker before he leaves would keep him exposed to the same risk. Neither the calcium channel blocker nor the diuretic carries that risk.</p>",
-    "table": null,
+    "html": "<p>Painless swelling of the lips and tongue without urticaria in a patient on an ACE inhibitor is <b>angioedema</b>, a listed side effect of ACE inhibitors. The key point is that the warning is shared across the class of <b>RAS blockers</b>: <b>ACE inhibitors, ARBs and the renin antagonist aliskiren</b> all list angioedema, alongside hyperkalemia, teratogenicity and a fall in GFR.</p><p>His proteinuria makes a RAS-acting drug tempting, but after angioedema on enalapril, <b>aliskiren carries the same risk</b>. The safe second agents come from outside the RAS: a thiazide-type diuretic (hypokalemia, hyponatremia, hypercalcemia), a beta-blocker (fatigue, bradycardia), hydralazine (tachycardia, headache) or clonidine (dry mouth, rebound hypertension). None of those lists angioedema.</p>",
+    "table": "<table><tr><th>Class</th><th>Example</th><th>Side effects</th></tr><tr><td>ACE inhibitor</td><td>Lisinopril, enalapril, ramipril</td><td>Cough, hyperkalemia, angioedema, teratogenicity, lower GFR (worse with volume depletion)</td></tr><tr><td>ARB</td><td>Losartan, valsartan, candesartan</td><td>Hyperkalemia, angioedema, teratogenicity, lower GFR</td></tr><tr><td>Renin antagonist</td><td>Aliskiren</td><td>Hyperkalemia, angioedema, teratogenicity, lower GFR</td></tr><tr><td>Aldosterone synthase inhibitor</td><td>Baxdrostat</td><td>Modest hyperkalemia</td></tr></table>",
     "why": [
-     "Verapamil causes constipation, edema and bradycardia, not angioedema.",
-     "Thiazide-type diuretics cause electrolyte changes, not angioedema.",
-     "Continuing the ACE inhibitor leaves the cause in place and risks airway compromise.",
      "",
-     "Angiotensin receptor blockers also carry an angioedema warning, so switching right away keeps the risk."
+     "Thiazide-type diuretics cause electrolyte changes, not angioedema.",
+     "Beta-blockers cause fatigue, bradycardia and bronchospasm, not angioedema.",
+     "Hydralazine causes tachycardia, headache and rarely a lupus-like reaction, not angioedema.",
+     "Clonidine causes dry mouth, fatigue and rebound hypertension, not angioedema."
     ],
-    "takeaway": "Angioedema on an ACE inhibitor means stopping it; ARBs and renin antagonists carry the same warning.",
+    "takeaway": "Angioedema is a shared warning for ACE inhibitors, ARBs and renin antagonists, so after ACE inhibitor angioedema all RAS blockers are avoided.",
     "topic": "ACE inhibitor angioedema",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Thiazide-type diuretics cause electrolyte changes, not angioedema.",
+      "if_right": "a patient who developed hyponatremia or hypercalcemia on his regimen"
+     },
+     {
+      "choice": 2,
+      "why": "Beta-blockers cause fatigue, bradycardia and bronchospasm, not angioedema.",
+      "if_right": "a patient with asthma who wheezes after a new antihypertensive"
+     },
+     {
+      "choice": 3,
+      "why": "Hydralazine causes tachycardia, headache and rarely a lupus-like reaction, not angioedema.",
+      "if_right": "a patient with joint pain and rash after months on a direct arterial vasodilator"
+     },
+     {
+      "choice": 4,
+      "why": "Clonidine causes dry mouth, fatigue and rebound hypertension, not angioedema.",
+      "if_right": "severe hypertension with sweating 2 days after running out of a twice-daily pill"
+     }
+    ],
+    "objective": "Define the major side effects and contraindications to various HTN medication classes",
+    "slides": {
+     "stem": [
+      19
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      8,
+      10,
+      11,
+      10
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -193,18 +356,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Ramipril is an ACE inhibitor, and every drug that blocks the renin-angiotensin system (ACE inhibitors, angiotensin receptor blockers and renin antagonists) is teratogenic. A woman planning pregnancy should come off it before conception rather than after a positive test.</p><p>Her blood pressure is above goal, so she still needs treatment. Methyldopa, a central alpha-2 agonist that reduces sympathetic outflow, is the classic replacement because it does not act on the renin-angiotensin system. Swapping to losartan or aliskiren only trades one teratogenic RAS blocker for another.</p>",
-    "table": null,
+    "html": "<p>All three <b>RAS blockers</b> (ACE inhibitors, ARBs and the renin antagonist aliskiren) list <b>teratogenicity</b> as a side effect, so a woman planning pregnancy should come off them <b>before conception</b>, not after a positive test. Switching within the class only trades one teratogen for another.</p><p>Her blood pressure of 146/94 is above goal, so stopping without a replacement leaves her untreated. <b>Methyldopa</b>, a <b>central alpha-2 agonist</b> that reduces sympathetic outflow, works outside the renin-angiotensin system and is the replacement. Her proteinuria makes a RAS blocker tempting, but pregnancy plans outrank that benefit.</p>",
+    "table": "<table><tr><th>Class</th><th>Example</th><th>Side effects</th></tr><tr><td>ACE inhibitor</td><td>Lisinopril, enalapril, ramipril</td><td>Cough, hyperkalemia, angioedema, teratogenicity, lower GFR (worse with volume depletion)</td></tr><tr><td>ARB</td><td>Losartan, valsartan, candesartan</td><td>Hyperkalemia, angioedema, teratogenicity, lower GFR</td></tr><tr><td>Renin antagonist</td><td>Aliskiren</td><td>Hyperkalemia, angioedema, teratogenicity, lower GFR</td></tr><tr><td>Aldosterone synthase inhibitor</td><td>Baxdrostat</td><td>Modest hyperkalemia</td></tr></table>",
     "why": [
-     "Losartan is an angiotensin receptor blocker and carries the same teratogenicity warning.",
+     "Losartan is an ARB and carries the same teratogenicity warning.",
      "Adding a thiazide leaves the teratogenic ACE inhibitor in place.",
      "Aliskiren blocks the same system and is also teratogenic.",
-     "Her pressure is 146/94 mm Hg, so stopping treatment without a replacement leaves her hypertension uncontrolled.",
+     "Her pressure is 146/94, so stopping without a replacement leaves her hypertension untreated.",
      ""
     ],
-    "takeaway": "ACE inhibitors, ARBs and renin antagonists are teratogenic; switch to a non-RAS agent such as methyldopa before conception.",
+    "takeaway": "ACE inhibitors, ARBs and renin antagonists are teratogenic; before conception switch to a non-RAS agent such as methyldopa.",
     "topic": "Antihypertensives before pregnancy",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Losartan is an ARB and carries the same teratogenicity warning.",
+      "if_right": "ACE inhibitor cough in a patient with no plans for pregnancy"
+     },
+     {
+      "choice": 1,
+      "why": "Adding a thiazide leaves the teratogenic ACE inhibitor in place.",
+      "if_right": "a man with uncontrolled pressure on ramipril and normal electrolytes"
+     },
+     {
+      "choice": 2,
+      "why": "Aliskiren blocks the same system and is also teratogenic.",
+      "if_right": "a man with hypertension and proteinuria who cannot take ACE inhibitors or ARBs"
+     },
+     {
+      "choice": 3,
+      "why": "Her pressure is 146/94, so stopping without a replacement leaves her hypertension untreated.",
+      "if_right": "a woman whose pressure is at goal without medication"
+     }
+    ],
+    "objective": "Define the major side effects and contraindications to various HTN medication classes",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      9,
+      10
+     ],
+     "distractors": [
+      9,
+      8,
+      9,
+      12
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -223,18 +426,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>New hair growth (hirsutism) and a pericardial effusion in a patient on an oral vasodilator for resistant hypertension identify minoxidil. Minoxidil dilates arterioles by opening potassium channels in vascular smooth muscle, which hyperpolarizes the cells and relaxes them.</p><p>Because it is such a strong arterial dilator, it is paired with a beta-blocker to blunt reflex tachycardia and a diuretic to counter fluid retention, the same combination this patient takes. Hirsutism is its common side effect and pericardial effusion its serious one.</p>",
-    "table": null,
+    "html": "<p>The vasodilators are told apart by mechanism and signature side effect. <b>Hydralazine</b> causes direct arterial vasodilation (tachycardia, headache, rarely a lupus-like reaction); <b>nitroglycerin</b> is converted to nitric oxide (headache, tolerance); <b>nitroprusside</b> is IV only and increases nitric oxide release (cyanide buildup); and <b>minoxidil</b> causes arterial vasodilation via <b>smooth muscle potassium channels</b>. Endothelin antagonists such as aprocitentan block ET1 binding and cause fluid retention.</p><p>This man has new coarse hair on his face and arms and a pericardial effusion four months into an oral vasodilator for resistant hypertension. <b>Hirsutism (common) and pericardial effusion</b> are minoxidil's signature pair, so the mechanism is potassium channel opening. He takes it with a beta-blocker and a loop diuretic, which counter the reflex tachycardia and fluid retention a strong arterial dilator produces.</p>",
+    "table": "<table><tr><th>Vasodilator</th><th>Mechanism</th><th>Signature side effect</th></tr><tr><td>Hydralazine</td><td>Direct arterial vasodilation</td><td>Tachycardia, headache, lupus-like reaction</td></tr><tr><td>Nitroglycerin</td><td>Converted to nitric oxide</td><td>Headache, tolerance</td></tr><tr><td>Minoxidil</td><td>Smooth muscle potassium channels</td><td>Hirsutism, pericardial effusion</td></tr><tr><td>Nitroprusside (IV)</td><td>Increases nitric oxide release</td><td>Cyanide buildup</td></tr><tr><td>Aprocitentan</td><td>Blocks ET1 binding</td><td>Fluid retention</td></tr></table>",
     "why": [
-     "Conversion to nitric oxide is nitroglycerin, whose side effects are headache and tolerance.",
-     "That is hydralazine, which causes tachycardia, headache and rarely a lupus-like reaction, not hirsutism.",
+     "Conversion to nitric oxide is nitroglycerin, which causes headache and tolerance.",
+     "Direct dilation with a lupus-like reaction is hydralazine, which does not cause hirsutism.",
      "",
-     "Nitroprusside is intravenous only, and its toxicity is cyanide buildup.",
-     "Endothelin antagonists such as aprocitentan cause fluid retention, not hirsutism."
+     "Nitroprusside is given only intravenously and its toxicity is cyanide buildup.",
+     "Endothelin antagonists cause fluid retention, not hirsutism or effusion."
     ],
     "takeaway": "Minoxidil dilates arterioles by opening smooth muscle potassium channels; hirsutism and pericardial effusion are its signature side effects.",
     "topic": "Direct vasodilators",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Conversion to nitric oxide is nitroglycerin, which causes headache and tolerance.",
+      "if_right": "headache and loss of effect with continued use of an oral vasodilator"
+     },
+     {
+      "choice": 1,
+      "why": "Direct dilation with a lupus-like reaction is hydralazine, which does not cause hirsutism.",
+      "if_right": "joint pain, rash and tachycardia on a direct arterial vasodilator"
+     },
+     {
+      "choice": 3,
+      "why": "Nitroprusside is given only intravenously and its toxicity is cyanide buildup.",
+      "if_right": "an ICU patient on an IV vasodilator who develops cyanide toxicity"
+     },
+     {
+      "choice": 4,
+      "why": "Endothelin antagonists cause fluid retention, not hirsutism or effusion.",
+      "if_right": "edema after adding aprocitentan for resistant hypertension"
+     }
+    ],
+    "objective": "Describe the non-RAAS classes of medications",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      11
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -253,18 +495,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>His blood pressure is high because he is volume overloaded (weight gain, crackles, jugular venous distension, edema), so the drug he needs removes sodium and water. With an eGFR of 18 that means a loop diuretic: blocking the Na-K-2Cl cotransporter in the thick ascending limb produces a strong natriuresis, and loop diuretics also increase calcium excretion, which helps his high calcium.</p><p>A thiazide would raise his calcium further (thiazides cause hypercalcemia) and works poorly as the sole diuretic at this level of kidney function. A beta-blocker does nothing for volume and can worsen bronchospasm in obstructive airway disease. Spironolactone would add to his already high potassium in advanced kidney disease.</p>",
-    "table": null,
+    "html": "<p>Sustained hypertension comes from <b>increased vascular resistance</b> or <b>inappropriately high sodium reabsorption</b>, and a volume-overloaded patient needs a drug that removes sodium and water. <b>Loop diuretics</b> inhibit the Na-K-2Cl cotransporter in the thick ascending limb, and their side effects are hypokalemia, hyperuricemia and ototoxicity at high dose. <b>Thiazides</b> inhibit Na-Cl transport in the distal tubule and list <b>hypercalcemia</b> among their side effects.</p><p>This man is overloaded (weight gain, crackles, jugular venous distension, edema) with an eGFR of 18, a calcium of 11.2 and obstructive lung disease. Furosemide removes the volume and also promotes calcium excretion, while a thiazide would raise his calcium. <b>Beta-blockers can cause bronchospasm</b> and do not remove fluid, an alpha-1 blocker causes orthostasis without treating volume, and <b>spironolactone causes hyperkalemia</b> on top of his potassium of 5.1.</p>",
+    "table": "<table><tr><th>Drug</th><th>Site</th><th>Key side effects</th></tr><tr><td>Loop (furosemide)</td><td>Na-K-2Cl, thick ascending limb</td><td>Hypokalemia, hyperuricemia, ototoxicity</td></tr><tr><td>Thiazide (HCTZ)</td><td>Na-Cl, distal tubule</td><td>Hypokalemia, hyponatremia, hypercalcemia</td></tr><tr><td>Spironolactone</td><td>Mineralocorticoid receptor</td><td>Hyperkalemia, gynecomastia</td></tr><tr><td>Beta-blocker</td><td>Beta receptors</td><td>Fatigue, bradycardia, bronchospasm</td></tr><tr><td>Alpha-1 blocker (terazosin)</td><td>Alpha-1 receptors</td><td>Orthostasis</td></tr></table>",
     "why": [
-     "A thiazide raises serum calcium, which is already high, and is weak at this level of kidney function.",
-     "A beta-blocker does not remove fluid and can provoke bronchospasm in obstructive lung disease.",
+     "A thiazide raises serum calcium, which is already high.",
+     "A beta-blocker removes no fluid and can cause bronchospasm in obstructive airway disease.",
      "An alpha-1 blocker lowers resistance but does not treat volume overload and causes orthostasis.",
      "",
-     "A potassium-sparing diuretic would worsen hyperkalemia in stage 4 chronic kidney disease."
+     "A potassium-sparing diuretic would worsen his high potassium in stage 4 CKD."
     ],
-    "takeaway": "In volume-overloaded hypertension with advanced CKD and hypercalcemia, add a loop diuretic rather than a thiazide.",
+    "takeaway": "In volume-overloaded hypertension with advanced CKD and hypercalcemia, add a loop diuretic; thiazides raise calcium, beta-blockers risk bronchospasm and spironolactone raises potassium.",
     "topic": "Choosing a diuretic in advanced CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A thiazide raises serum calcium, which is already high.",
+      "if_right": "a volume-overloaded hypertensive with normal calcium and preserved kidney function"
+     },
+     {
+      "choice": 1,
+      "why": "A beta-blocker removes no fluid and can cause bronchospasm in obstructive airway disease.",
+      "if_right": "hypertension after myocardial infarction with no lung disease or volume overload"
+     },
+     {
+      "choice": 2,
+      "why": "An alpha-1 blocker lowers resistance but does not treat volume overload and causes orthostasis.",
+      "if_right": "a hypertensive man with urinary hesitancy and no volume overload"
+     },
+     {
+      "choice": 4,
+      "why": "A potassium-sparing diuretic would worsen his high potassium in stage 4 CKD.",
+      "if_right": "resistant hypertension with hypokalemia from aldosterone excess"
+     }
+    ],
+    "objective": "Define the major side effects and contraindications to various HTN medication classes",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      10,
+      10,
+      8
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -312,18 +593,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Resistant hypertension with hypokalemia and metabolic alkalosis, an adrenal nodule, and a dramatic response to a mineralocorticoid receptor blocker point to an aldosterone-secreting adenoma. The adenoma makes aldosterone independently of renin, so aldosterone is high.</p><p>The extra aldosterone drives sodium reabsorption through ENaC in the collecting duct, expanding volume and raising pressure at the juxtaglomerular apparatus, which suppresses renin. Low renin with high aldosterone is therefore the signature of a primary adrenal source, and the same aldosterone effect explains her potassium and hydrogen ion losses.</p>",
-    "table": null,
+    "html": "<p>Blood pressure stays high through <b>increased systemic vascular resistance</b> or <b>inappropriately high urine sodium reabsorption</b>. Aldosterone is the clearest example of the second: acting on the mineralocorticoid receptor in the collecting tubule, it increases sodium reabsorption and potassium secretion, expanding volume. When the adrenal makes aldosterone on its own, the expanded volume restores perfusion at the juxtaglomerular apparatus and <b>suppresses renin</b>.</p><p>This woman has resistant hypertension, <b>hypokalemia</b> with alkalosis, a <b>single adrenal nodule</b>, and a striking response to <b>spironolactone</b>, which competes for the mineralocorticoid receptor. That combination means excess aldosterone from an autonomous source, so the hormone pattern is <b>high aldosterone with low renin</b>. High renin with high aldosterone would instead mean the kidney is driving the adrenal.</p>",
+    "table": "<table><tr><th>State</th><th>Renin</th><th>Aldosterone</th></tr><tr><td>Primary aldosterone excess (adrenal nodule)</td><td>Low</td><td>High</td></tr><tr><td>Volume depletion</td><td>High</td><td>High</td></tr><tr><td>Volume expansion from salt</td><td>Low</td><td>Low</td></tr><tr><td>ACE inhibitor</td><td>High</td><td>Low</td></tr></table>",
     "why": [
-     "High renin with high aldosterone is secondary aldosteronism, as with volume depletion, not an autonomous adrenal source.",
-     "High renin with low aldosterone fits blockade of aldosterone production, not an aldosterone-secreting nodule.",
+     "High renin with high aldosterone is a renin-driven state, not an autonomous adrenal source.",
+     "High renin with low aldosterone means aldosterone production is blocked, which cannot cause hypokalemia.",
      "",
-     "Low aldosterone could not explain hypokalemia and a response to spironolactone.",
-     "Catecholamine excess would not explain hypokalemia that resolves with an aldosterone receptor blocker."
+     "Low aldosterone cannot explain hypokalemia or a dramatic response to spironolactone.",
+     "Catecholamine excess would not produce hypokalemia that responds to a mineralocorticoid receptor blocker."
     ],
-    "takeaway": "Primary aldosteronism produces high aldosterone with suppressed renin, hypokalemia and hypertension that responds to spironolactone.",
+    "takeaway": "Autonomous aldosterone excess causes hypertension through high sodium reabsorption, with hypokalemia, suppressed renin and a strong response to spironolactone.",
     "topic": "Primary aldosteronism",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "High renin with high aldosterone is a renin-driven state, not an autonomous adrenal source.",
+      "if_right": "a volume-depleted patient with orthostasis after a low-salt diet and diuretic"
+     },
+     {
+      "choice": 1,
+      "why": "High renin with low aldosterone means aldosterone production is blocked, which cannot cause hypokalemia.",
+      "if_right": "a patient taking an ACE inhibitor or aldosterone synthase inhibitor"
+     },
+     {
+      "choice": 3,
+      "why": "Low aldosterone cannot explain hypokalemia or a dramatic response to spironolactone.",
+      "if_right": "a patient with suppressed renin and aldosterone from a high salt intake"
+     },
+     {
+      "choice": 4,
+      "why": "Catecholamine excess would not produce hypokalemia that responds to a mineralocorticoid receptor blocker.",
+      "if_right": "episodic headache, sweating and palpitations with paroxysmal hypertension"
+     }
+    ],
+    "objective": "Review mechanisms leading to sustained elevations in blood pressure",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      5,
+      8
+     ],
+     "distractors": [
+      6,
+      9,
+      8,
+      18
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -366,18 +687,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>When volume is low, angiotensin II keeps glomerular filtration going by constricting the efferent arteriole, which holds glomerular capillary pressure up even as renal blood flow falls. An angiotensin receptor blocker removes that support, so filtration pressure and GFR drop.</p><p>That is why the slides list a reduction in GFR for every RAS blocker and note that it is worse with volume depletion. Her diarrhea, poor intake and thiazide all contracted her volume, and the creatinine rise with high potassium followed. Holding the drug and restoring volume is the fix.</p>",
+    "html": "<p>Every RAS blocker lists a <b>reduction in GFR</b>, and that effect is <b>worse with volume depletion</b>. The reason is glomerular hemodynamics: when renal blood flow falls, <b>angiotensin II preferentially constricts the efferent arteriole</b>, holding glomerular capillary pressure and filtration up. Blocking angiotensin II removes that support exactly when the kidney needs it most.</p><p>She takes valsartan and a thiazide, then loses volume to four days of diarrhea with poor intake: orthostasis, dry mucosa, a <b>urine sodium of 8</b>. Her creatinine more than doubled and potassium rose, both expected from RAS blockade in a volume-depleted patient. Holding the ARB and the diuretic and restoring volume is the fix.</p>",
     "table": null,
     "why": [
-     "Her problem is volume depletion with RAS blockade; thiazide-related calcium changes do not explain an acute fall in GFR here.",
+     "Thiazide calcium effects do not explain an acute GFR fall in a volume-depleted patient on an ARB.",
      "",
-     "Angiotensin II constricts the efferent arteriole; it is not the afferent dilator that keeps GFR up.",
-     "The GFR fall is hemodynamic, not a direct toxic injury to the tubules.",
-     "Valsartan reduces aldosterone effect; it does not increase it."
+     "Angiotensin II preferentially constricts the efferent arteriole; it is not the afferent dilator.",
+     "The GFR fall is hemodynamic and reverses with volume, not a direct tubular injury.",
+     "Valsartan reduces aldosterone effect rather than increasing it."
     ],
-    "takeaway": "RAS blockers lower GFR by removing angiotensin II efferent constriction, an effect magnified by volume depletion.",
+    "takeaway": "RAS blockers lower GFR by removing angiotensin II constriction of the efferent arteriole, an effect magnified by volume depletion.",
     "topic": "RAS blockers and GFR in volume depletion",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Thiazide calcium effects do not explain an acute GFR fall in a volume-depleted patient on an ARB.",
+      "if_right": "a patient on a thiazide whose only new finding is a high serum calcium"
+     },
+     {
+      "choice": 2,
+      "why": "Angiotensin II preferentially constricts the efferent arteriole; it is not the afferent dilator.",
+      "if_right": "loss of afferent dilating prostaglandins, as with NSAIDs in volume depletion"
+     },
+     {
+      "choice": 3,
+      "why": "The GFR fall is hemodynamic and reverses with volume, not a direct tubular injury.",
+      "if_right": "acute kidney injury with muddy brown casts and a high urine sodium"
+     },
+     {
+      "choice": 4,
+      "why": "Valsartan reduces aldosterone effect rather than increasing it.",
+      "if_right": "volume depletion without RAS blockade, where aldosterone rises appropriately"
+     }
+    ],
+    "objective": "Define the major side effects and contraindications to various HTN medication classes",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      8,
+      9,
+      9,
+      6
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -425,18 +785,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Read the cascade one step at a time. Renin activity rose, which happens whenever the drug lowers blood pressure or interrupts angiotensin II feedback on the juxtaglomerular cells, so that alone does not pick the drug. The decisive pair is angiotensin I up with angiotensin II down: the substrate piles up while the product falls, which places the block at the conversion of angiotensin I to angiotensin II, the action of an ACE inhibitor. Less angiotensin II then means less aldosterone and higher potassium.</p><p>The missing cough is the red herring; cough is common with ACE inhibitors but its absence does not rule one out. An angiotensin receptor blocker or aldosterone synthase inhibitor leaves angiotensin II high, spironolactone raises aldosterone, and a renin antagonist lowers angiotensin I.</p>",
+    "html": "<p>Drugs that act on the RAAS can be placed by reading the cascade like a pipeline: the hormone just above a block accumulates and the one just below falls. <b>Renin</b> converts angiotensinogen to angiotensin I, <b>ACE</b> converts angiotensin I to angiotensin II, angiotensin II acts on its receptor and stimulates <b>aldosterone</b>, and aldosterone acts on the mineralocorticoid receptor. Renin rises with almost any of these drugs once feedback is lost, so renin alone does not identify the drug.</p><p>The decisive pair here is <b>angiotensin I up with angiotensin II down</b>, which puts the block at the <b>conversion of Ang I to Ang II</b>, the ACE inhibitor's site. Less angiotensin II means less aldosterone and higher potassium, both present. The <b>absence of cough is the red herring</b>: cough is a listed side effect, but not having it does not rule an ACE inhibitor out.</p>",
     "table": "<table><tr><th>Drug</th><th>Renin</th><th>Ang I</th><th>Ang II</th><th>Aldosterone</th></tr><tr><td>ACE inhibitor</td><td>Up</td><td>Up</td><td>Down</td><td>Down</td></tr><tr><td>ARB</td><td>Up</td><td>Up</td><td>Up</td><td>Down</td></tr><tr><td>Renin antagonist</td><td>Activity down</td><td>Down</td><td>Down</td><td>Down</td></tr><tr><td>Aldosterone synthase inhibitor</td><td>Up</td><td>Up</td><td>Up</td><td>Down</td></tr><tr><td>Spironolactone</td><td>Up</td><td>Up</td><td>Up</td><td>Up</td></tr></table>",
     "why": [
-     "An angiotensin receptor blocker removes feedback on renin, so angiotensin II rises rather than falls.",
-     "A renin antagonist lowers the production of angiotensin I, so angiotensin I would fall, not rise.",
-     "Blocking the mineralocorticoid receptor raises renin, angiotensin II and aldosterone.",
-     "Blocking aldosterone production lowers aldosterone, but upstream angiotensin II would rise, not fall.",
+     "An ARB blocks the receptor, so angiotensin II accumulates rather than falls.",
+     "A renin antagonist lowers angiotensin I production, so angiotensin I would fall.",
+     "Blocking the mineralocorticoid receptor raises aldosterone and every upstream hormone.",
+     "An aldosterone synthase inhibitor lowers aldosterone but leaves angiotensin II high.",
      ""
     ],
-    "takeaway": "The level at which angiotensin I accumulates and angiotensin II falls identifies an ACE inhibitor among drugs that act on the RAAS.",
+    "takeaway": "An ACE inhibitor is identified by angiotensin I accumulating while angiotensin II and aldosterone fall; ARBs and aldosterone synthase inhibitors leave angiotensin II high.",
     "topic": "Where in the RAAS a drug acts",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An ARB blocks the receptor, so angiotensin II accumulates rather than falls.",
+      "if_right": "renin, angiotensin I and angiotensin II all rising with aldosterone falling"
+     },
+     {
+      "choice": 1,
+      "why": "A renin antagonist lowers angiotensin I production, so angiotensin I would fall.",
+      "if_right": "angiotensin I and angiotensin II both falling with low aldosterone"
+     },
+     {
+      "choice": 2,
+      "why": "Blocking the mineralocorticoid receptor raises aldosterone and every upstream hormone.",
+      "if_right": "renin, angiotensin II and aldosterone all rising with higher potassium"
+     },
+     {
+      "choice": 3,
+      "why": "An aldosterone synthase inhibitor lowers aldosterone but leaves angiotensin II high.",
+      "if_right": "aldosterone falling while angiotensin I and II both rise"
+     }
+    ],
+    "objective": "Describe sites in the RAAS targeted by various classes of medications",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9,
+      6
+     ],
+     "distractors": [
+      9,
+      9,
+      8,
+      9
+     ]
+    },
+    "deck": "11 Hypertension II",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

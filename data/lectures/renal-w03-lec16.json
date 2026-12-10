@@ -20,18 +20,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Acute kidney injury (AKI) is an abrupt fall in glomerular filtration rate with buildup of nitrogenous waste. The KDIGO system stages it by whichever criterion is worse: the rise in creatinine over baseline, or the drop in urine output over time. His creatinine went from 1.1 to 2.5 mg/dL, about 2.3 times baseline, which falls in the stage 2 band (2.0 to 2.9 times baseline).</p><p>His urine output of 0.4 mL/kg/hr for 14 hours also matches stage 2 (below 0.5 mL/kg/hr for more than 12 hours). Stage 3 would need creatinine 3 times baseline or above 4.0 mg/dL, urine output below 0.3 mL/kg/hr for 24 hours, anuria for 12 hours, or the start of kidney replacement therapy.</p>",
-    "table": "<table><tr><th>KDIGO stage</th><th>Creatinine</th><th>Urine output</th></tr><tr><td>1</td><td>1.5 to 1.9 times baseline or rise over 0.3 mg/dL</td><td>Under 0.5 mL/kg/hr for over 6 hours</td></tr><tr><td>2</td><td>2.0 to 2.9 times baseline</td><td>Under 0.5 mL/kg/hr for over 12 hours</td></tr><tr><td>3</td><td>3 times baseline, over 4.0 mg/dL, or dialysis started</td><td>Under 0.3 mL/kg/hr for 24 hours or anuria for 12 hours</td></tr></table>",
+    "html": "<p>Acute kidney injury is an abrupt fall in GFR with buildup of nitrogenous waste, and <b>KDIGO</b> stages it by whichever criterion is worse: the <b>creatinine ratio to baseline</b> or the <b>depth and duration of low urine output</b>. Stage 1 is 1.5 to 1.9 times baseline or a rise over 0.3 mg/dL, or urine under 0.5 mL/kg/hr for more than 6 hours. <b>Stage 2</b> is <b>2.0 to 2.9 times baseline</b> or urine under 0.5 mL/kg/hr for <b>more than 12 hours</b>. Stage 3 is 3.0 times baseline, creatinine over 4.0 mg/dL or starting kidney replacement therapy, or urine under 0.3 mL/kg/hr for over 24 hours or anuria for over 12 hours. This man's creatinine is 2.5 against a baseline of 1.1, a ratio of 2.3, and he has had 0.4 mL/kg/hr for 14 hours; both criteria land in stage 2. Staging matters because even mild AKI raises later CKD risk and long-term mortality.</p>",
+    "table": "<table><tr><th>KDIGO stage</th><th>Creatinine</th><th>Urine output</th></tr><tr><td>1</td><td>1.5 to 1.9 times baseline or rise over 0.3 mg/dL</td><td>Under 0.5 mL/kg/hr for over 6 h</td></tr><tr><td>2</td><td>2.0 to 2.9 times baseline</td><td>Under 0.5 mL/kg/hr for over 12 h</td></tr><tr><td>3</td><td>3.0 times baseline, over 4.0 mg/dL, or RRT started</td><td>Under 0.3 mL/kg/hr for over 24 h, or anuria over 12 h</td></tr></table>",
     "why": [
-     "A rise over 0.3 mg/dL qualifies for stage 1, but staging uses the worst criterion, and his ratio is higher.",
+     "A rise over 0.3 mg/dL does meet stage 1, but staging uses the worse criterion, and his ratio of 2.3 is stage 2.",
      "",
-     "Under 0.5 mL/kg/hr for 12 hours is stage 2; stage 3 by urine needs under 0.3 mL/kg/hr for 24 hours or anuria.",
-     "Stage 3 by creatinine needs 3 times baseline or a value above 4.0 mg/dL, not just above 2.0.",
-     "Oliguria (under 400 mL per day) is not required for AKI; his creatinine rise alone defines it."
+     "Under 0.5 mL/kg/hr for over 12 hours is the stage 2 urine criterion; stage 3 needs under 0.3 for 24 hours or anuria.",
+     "Stage 3 by creatinine needs 3.0 times baseline or a value over 4.0 mg/dL; 2.5 mg/dL is neither, and shock does not change the threshold.",
+     "Oliguria (under 400 mL/day) is not required for AKI; his creatinine more than doubled, which defines AKI on its own."
     ],
-    "takeaway": "KDIGO stages AKI by the worse of the creatinine ratio to baseline or the duration and degree of low urine output.",
+    "takeaway": "KDIGO stages AKI by the worse of the creatinine ratio to baseline or the duration and degree of low urine output; 2.0 to 2.9 times baseline is stage 2.",
     "topic": "KDIGO staging of AKI",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A rise over 0.3 mg/dL does meet stage 1, but staging uses the worse criterion, and his ratio of 2.3 is stage 2.",
+      "if_right": "creatinine 1.1 rising to 1.5 mg/dL within 48 hours"
+     },
+     {
+      "choice": 2,
+      "why": "Under 0.5 mL/kg/hr for over 12 hours is the stage 2 urine criterion; stage 3 needs under 0.3 for 24 hours or anuria.",
+      "if_right": "urine under 0.3 mL/kg/hr for more than 24 hours"
+     },
+     {
+      "choice": 3,
+      "why": "Stage 3 by creatinine needs 3.0 times baseline or a value over 4.0 mg/dL; 2.5 mg/dL is neither, and shock does not change the threshold.",
+      "if_right": "creatinine 1.1 rising to 4.2 mg/dL"
+     },
+     {
+      "choice": 4,
+      "why": "Oliguria (under 400 mL/day) is not required for AKI; his creatinine more than doubled, which defines AKI on its own.",
+      "if_right": "a stable creatinine with normal urine output"
+     }
+    ],
+    "objective": "Define acute kidney injury",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      5,
+      5,
+      5,
+      5
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -74,20 +113,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Her orthostatic hypotension, dry mucous membranes, bland urine and fractional excretion of sodium below 1% point to prerenal AKI from true volume loss. When renal perfusion falls, the kidney defends glomerular filtration rate (GFR) two ways: the afferent arteriole dilates (prostaglandins, tubuloglomerular feedback) and angiotensin II constricts the efferent arteriole, which keeps glomerular capillary hydrostatic pressure up.</p><p>Lisinopril, an angiotensin-converting enzyme (ACE) inhibitor, blocks angiotensin II formation, so the efferent arteriole cannot constrict. Blood leaves the glomerulus too easily, glomerular capillary pressure falls, and GFR drops more than the volume loss alone would cause.</p>",
-    "table": null,
+    "html": "<p>Glomerular filtration depends on <b>glomerular capillary hydrostatic pressure</b>, which sits between two resistances, the afferent and efferent arterioles. In true hypovolemia, the kidney defends GFR in two ways: <b>prostaglandins and tubuloglomerular feedback dilate the afferent arteriole</b>, and <b>angiotensin II constricts the efferent arteriole</b>, propping up pressure inside the glomerulus. An <b>ACE inhibitor or ARB</b> removes the angiotensin II effect, so the efferent arteriole relaxes and glomerular pressure falls exactly when perfusion is already low. This woman has diarrhea, orthostatic hypotension, dry membranes, a BUN to creatinine ratio over 20, a FeNa of 0.4% and a bland sediment, which is prerenal AKI. Her lisinopril took away efferent constriction, which is why prerenal treatment includes holding antihypertensives along with replacing fluid.</p>",
+    "table": "<table><tr><th>Setting</th><th>Afferent arteriole</th><th>Efferent arteriole</th><th>Glomerular pressure</th></tr><tr><td>Volume depletion, normal response</td><td>Dilates (prostaglandins, tubuloglomerular feedback)</td><td>Constricts (angiotensin II)</td><td>Defended</td></tr><tr><td>Plus ACE inhibitor or ARB</td><td>Dilates</td><td>Cannot constrict</td><td>Falls</td></tr><tr><td>Plus NSAID or calcineurin inhibitor</td><td>Cannot dilate</td><td>Constricts</td><td>Falls</td></tr><tr><td>Plus both</td><td>Cannot dilate</td><td>Cannot constrict</td><td>Falls steeply</td></tr></table>",
     "why": [
      "",
-     "ACE inhibitors do not constrict the afferent arteriole; their effect is on the efferent side.",
-     "Loss of afferent prostaglandin dilation is how NSAIDs and calcineurin inhibitors worsen prerenal AKI.",
-     "Tubular toxicity (acute tubular necrosis) would raise the fractional excretion of sodium and give casts.",
-     "Interstitial nephritis gives white cells and white cell casts in the urine, not a bland sediment."
+     "Afferent constriction is not what lisinopril does; failure of afferent dilation is the NSAID and calcineurin inhibitor mechanism.",
+     "Loss of prostaglandin-mediated afferent dilation follows NSAIDs, not ACE inhibitors.",
+     "Direct proximal tubular toxicity would produce granular casts and a FeNa over 2%; her FeNa is 0.4% with a bland sediment.",
+     "Interstitial inflammation would show white cells or white cell casts, and lisinopril is not on the listed AIN drug causes."
     ],
     "takeaway": "In hypovolemia, angiotensin II efferent constriction maintains GFR, so ACE inhibitors and ARBs worsen prerenal AKI by removing it.",
     "topic": "Prerenal AKI with an ACE inhibitor",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Afferent constriction is not what lisinopril does; failure of afferent dilation is the NSAID and calcineurin inhibitor mechanism.",
+      "if_right": "a dehydrated patient taking ibuprofen or tacrolimus"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of prostaglandin-mediated afferent dilation follows NSAIDs, not ACE inhibitors.",
+      "if_right": "volume depletion while taking naproxen for joint pain"
+     },
+     {
+      "choice": 3,
+      "why": "Direct proximal tubular toxicity would produce granular casts and a FeNa over 2%; her FeNa is 0.4% with a bland sediment.",
+      "if_right": "rising creatinine with muddy brown casts after aminoglycoside therapy"
+     },
+     {
+      "choice": 4,
+      "why": "Interstitial inflammation would show white cells or white cell casts, and lisinopril is not on the listed AIN drug causes.",
+      "if_right": "fever, rash, eosinophilia and white cell casts after starting a PPI"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      10,
+      37
+     ],
+     "answer": [
+      11,
+      12
+     ],
+     "distractors": [
+      13,
+      13,
+      21,
+      28
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec16/q02_fig.jpg",
+     "slide": 12,
+     "caption": "In volume depletion, angiotensin II constricts the efferent arteriole to hold glomerular pressure; an ACE inhibitor or ARB removes that support."
+    }
+   ],
    "labs": [
     [
      [
@@ -128,18 +214,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Prolonged hypotension followed by muddy brown casts, tubular epithelial cells and a fractional excretion of sodium above 2% is ischemic acute tubular necrosis (ATN). Damaged proximal tubular cells reabsorb less sodium, so more sodium reaches the macula densa. The macula densa reads this as too much filtration and, through adenosine, constricts the afferent arteriole (tubuloglomerular feedback), lowering glomerular capillary pressure.</p><p>Two other mechanisms keep GFR down in ATN: sloughed cells and casts obstruct the tubule and raise hydrostatic pressure in Bowman's space, and filtrate leaks back through the damaged epithelium. Restoring blood pressure does not reverse any of these until the tubules heal.</p>",
-    "table": null,
+    "html": "<p>In <b>acute tubular necrosis</b>, GFR stays low even after perfusion is restored, through three mechanisms. First, damaged proximal cells absorb less sodium, so <b>more sodium reaches the macula densa</b>, which signals through adenosine to <b>constrict the afferent arteriole</b> (tubuloglomerular feedback). Second, sloughed cells and casts <b>obstruct the tubule</b>, raising pressure in Bowman's space and opposing filtration. Third, filtrate <b>leaks back</b> through the damaged epithelium. This woman had prolonged intraoperative hypotension and now has muddy brown granular casts, tubular epithelial cells, a urine sodium of 58 and a FeNa of 3.4%, which is ischemic ATN. Her normal blood pressure does not fix GFR because high distal sodium delivery keeps the afferent arteriole clamped down.</p>",
+    "table": "<table><tr><th>Mechanism in ATN</th><th>Effect on filtration</th></tr><tr><td>Less proximal sodium reabsorption, more sodium at macula densa</td><td>Adenosine-mediated afferent constriction</td></tr><tr><td>Casts and debris obstruct the tubule</td><td>Bowman's space pressure rises</td></tr><tr><td>Backflow through damaged epithelium</td><td>Filtrate returns to the blood</td></tr></table>",
     "why": [
      "",
-     "Efferent constriction by angiotensin II supports glomerular pressure; it does not lower it.",
-     "Lower capillary oncotic pressure would favor filtration, and ATN does not cause heavy proteinuria.",
-     "Immune complex deposition describes glomerular disease, which gives red cell casts, not muddy brown casts.",
-     "Afferent dilation would raise glomerular pressure; in ATN Bowman's pressure rises from tubular obstruction instead."
+     "Angiotensin II efferent constriction actually supports glomerular pressure in prerenal states; it does not lower GFR in ATN.",
+     "Low plasma oncotic pressure would favor filtration, and nothing suggests nephrotic protein loss.",
+     "Immune complex deposition belongs to glomerulonephritis with red cell casts, not ischemic tubular injury.",
+     "Afferent dilation would raise glomerular pressure and filtration; in ATN the afferent arteriole constricts."
     ],
-    "takeaway": "In ATN, GFR stays low from tubuloglomerular feedback afferent constriction, tubular obstruction by casts, and backleak of filtrate.",
+    "takeaway": "In ATN, GFR stays low from tubuloglomerular feedback afferent constriction (high distal sodium), tubular obstruction by casts, and backleak of filtrate.",
     "topic": "Why GFR falls in acute tubular necrosis",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Angiotensin II efferent constriction actually supports glomerular pressure in prerenal states; it does not lower GFR in ATN.",
+      "if_right": "a hypovolemic patient whose GFR is maintained until an ACE inhibitor is started"
+     },
+     {
+      "choice": 2,
+      "why": "Low plasma oncotic pressure would favor filtration, and nothing suggests nephrotic protein loss.",
+      "if_right": "a nephrotic patient with heavy proteinuria and low albumin"
+     },
+     {
+      "choice": 3,
+      "why": "Immune complex deposition belongs to glomerulonephritis with red cell casts, not ischemic tubular injury.",
+      "if_right": "nephritic syndrome with red cell casts and dysmorphic red cells"
+     },
+     {
+      "choice": 4,
+      "why": "Afferent dilation would raise glomerular pressure and filtration; in ATN the afferent arteriole constricts.",
+      "if_right": "the normal compensatory response to early volume depletion"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      24,
+      37
+     ],
+     "answer": [
+      18,
+      16
+     ],
+     "distractors": [
+      11,
+      8,
+      25,
+      11
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -182,18 +309,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Granular (muddy brown) casts and renal tubular epithelial cells in the urine mean acute tubular necrosis (ATN). With stable blood pressure and no contrast, the likely cause is toxic ATN from gentamicin. Aminoglycosides are taken up by the S1 and S2 segments of the proximal tubule, where they cause mitochondrial dysfunction, inhibit protein synthesis and sodium-potassium transport, and lead to focal necrosis and apoptosis.</p><p>Toxic ATN from aminoglycosides is often non-oliguric and appears after several days of exposure. Treatment is to stop the offending agent and give supportive care. Ampicillin, a beta-lactam, can cause acute interstitial nephritis, but that would bring white cells or white cell casts, often with eosinophilia, fever or rash.</p>",
-    "table": null,
+    "html": "<p>Toxic ATN comes from drugs and endogenous pigments that injure tubular cells directly. <b>Aminoglycosides</b> are <b>taken up by the S1 and S2 segments of the proximal tubule</b>, where they cause focal necrosis and apoptosis, de-differentiation, Na/K transport inhibition, mitochondrial dysfunction and blocked protein synthesis. Platins enter through organic cation transporter 1 and the copper transporter, and amphotericin, contrast, heme pigment and myoglobin are other toxic causes. ATN shows <b>granular (muddy brown) casts</b> and <b>renal tubular epithelial cells</b> on microscopy. This man's creatinine rose over 8 days of gentamicin with stable blood pressure, no contrast, no rash, normal eosinophils, no white cells and granular casts with tubular cells. That is <b>aminoglycoside toxic ATN</b>, and the treatment is to stop the offending agent.</p>",
+    "table": "<table><tr><th>Urine sediment</th><th>Localizes to</th><th>Examples</th></tr><tr><td>Red cell casts, dysmorphic red cells</td><td>Glomerulus</td><td>Post-infectious GN, lupus, anti-GBM, IgA</td></tr><tr><td>White cell casts, leukocytes</td><td>Interstitium</td><td>Drug AIN (PPIs, beta lactams, NSAIDs, allopurinol)</td></tr><tr><td>Muddy brown granular casts, tubular epithelial cells and casts</td><td>Tubules (ATN)</td><td>Ischemia, aminoglycosides, contrast, pigment</td></tr><tr><td>Bland</td><td>Prerenal or postrenal</td><td>Hypovolemia, obstruction</td></tr></table>",
     "why": [
-     "Interstitial nephritis from the beta-lactam would show white cells or white cell casts, not tubular cell casts.",
-     "Crystal obstruction is not the mechanism this lecture gives for aminoglycoside injury.",
-     "Loss of prostaglandin-driven afferent dilation is the NSAID mechanism in prerenal AKI.",
-     "Infection-related glomerulonephritis would give red cells, red cell casts and protein in the urine.",
+     "Allergic interstitial nephritis would bring white cells or white cell casts, often with eosinophilia; he has neither.",
+     "Crystal precipitation is not the aminoglycoside mechanism, and the sediment shows granular casts, not crystals.",
+     "Loss of afferent dilation causes prerenal AKI with a bland sediment, not granular casts and tubular cells.",
+     "Infection-related glomerulonephritis would show red cell casts and dysmorphic red cells.",
      ""
     ],
     "takeaway": "Aminoglycosides cause toxic ATN through uptake into S1 and S2 proximal tubular cells, recognized by granular casts and tubular epithelial cells.",
     "topic": "Aminoglycoside nephrotoxicity",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Allergic interstitial nephritis would bring white cells or white cell casts, often with eosinophilia; he has neither.",
+      "if_right": "a rash, eosinophilia and white cell casts after starting a beta lactam"
+     },
+     {
+      "choice": 1,
+      "why": "Crystal precipitation is not the aminoglycoside mechanism, and the sediment shows granular casts, not crystals.",
+      "if_right": "a drug whose crystals deposit in the tubule lumen"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of afferent dilation causes prerenal AKI with a bland sediment, not granular casts and tubular cells.",
+      "if_right": "an NSAID taken during volume depletion with a FeNa under 1%"
+     },
+     {
+      "choice": 3,
+      "why": "Infection-related glomerulonephritis would show red cell casts and dysmorphic red cells.",
+      "if_right": "red cell casts and proteinuria during endocarditis"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      15,
+      24
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      31,
+      15,
+      13,
+      26
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -223,7 +390,7 @@
    "id": "renal-w03-lec16-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 16 slides",
-   "stem": "A 52-year-old woman was started on omeprazole 3 weeks ago for reflux. She now has low-grade fevers and a diffuse itchy maculopapular rash. She takes no other medications. Blood pressure is 128/76 mm Hg.\n\n[[labs 0]]\n\nUrinalysis shows leukocytes with white blood cell casts, trace protein and no red cell casts.\n\nWhich is the most appropriate next step in management?",
+   "stem": "A 52-year-old woman was started on omeprazole 3 weeks ago for reflux. She now feels tired and is urinating normally. She has no fever, rash, flank pain or dysuria, and takes no other medications. Blood pressure is 128/76 mm Hg. Urine culture is negative. Her urine sediment is shown; no red cells or red cell casts are seen.\n\n[[labs 0]]\n\nWhich is the most appropriate next step in management?",
    "choices": [
     "Stop the medication and consider immunosuppression",
     "Begin intravenous fluids to restore kidney perfusion",
@@ -234,20 +401,62 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Fever, a drug rash and eosinophilia after starting a new drug, with white blood cell casts in the urine, is acute interstitial nephritis (AIN), an allergic reaction in the renal interstitium. Proton pump inhibitors are a classic cause, along with beta-lactams, NSAIDs, allopurinol and PDL1 inhibitor chemotherapy. The full triad is uncommon in real life, so the medication list and the white cell casts carry the diagnosis.</p><p>Treatment is to stop the offending agent, and immunosuppression (steroids) may be added. Fluids treat prerenal AKI, a catheter treats obstruction, and dialysis replaces function without treating the cause.</p>",
-    "table": null,
+    "html": "<p><b>Acute interstitial nephritis</b> is an allergic reaction in the renal interstitium, classically with the triad of <b>fevers, drug rash and eosinophilia</b>, but in real life patients <b>rarely present with the triad</b>. Its causes are medications (NSAIDs, beta lactams, PD-L1 inhibitors, <b>PPIs</b>, allopurinol), systemic diseases (Sjogren's, sarcoid, lupus), infections and lead. The diagnosis rests on the history, the medication list, and a urinalysis with leukocytes and <b>white blood cell casts</b>. This woman has no fever, rash or eosinophilia, but her creatinine tripled 3 weeks after starting omeprazole, her culture is negative, and the sediment shows a cast packed with white cells. Treatment of AIN is to <b>stop the offending agent</b> and add <b>immunosuppression</b> if needed; waiting for the triad would let the injury continue.</p>",
+    "table": "<table><tr><th>Urine sediment</th><th>Localizes to</th><th>Examples</th></tr><tr><td>Red cell casts, dysmorphic red cells</td><td>Glomerulus</td><td>Post-infectious GN, lupus, anti-GBM, IgA</td></tr><tr><td>White cell casts, leukocytes</td><td>Interstitium</td><td>Drug AIN (PPIs, beta lactams, NSAIDs, allopurinol)</td></tr><tr><td>Muddy brown granular casts, tubular epithelial cells and casts</td><td>Tubules (ATN)</td><td>Ischemia, aminoglycosides, contrast, pigment</td></tr><tr><td>Bland</td><td>Prerenal or postrenal</td><td>Hypovolemia, obstruction</td></tr></table>",
     "why": [
      "",
-     "Fluids treat prerenal AKI; she is not volume depleted and her urine is active, not bland.",
-     "A catheter and ultrasound address obstruction, which does not explain the rash, eosinophilia or white cell casts.",
-     "White cell casts can occur with infection, but the drug timing, rash and eosinophilia point to an allergic cause.",
-     "Dialysis is for urgent indications and does not treat the underlying cause of kidney damage."
+     "Fluids treat prerenal AKI, which has a bland sediment; a white cell cast localizes injury to the interstitium.",
+     "Catheter and ultrasound address postrenal obstruction, but she is urinating normally and the sediment points to the interstitium.",
+     "Pyelonephritis would bring fever, flank pain and a positive culture; hers is negative and she has a new causative drug.",
+     "Dialysis replaces kidney function but does not treat the cause, and she has no AEIOU indication."
     ],
-    "takeaway": "Drug-induced AIN (fever, rash, eosinophilia, white cell casts) is treated by stopping the offending drug and adding immunosuppression if needed.",
+    "takeaway": "Drug-induced AIN often lacks the fever, rash and eosinophilia triad; white cell casts after a new drug such as a PPI mean stopping the drug and adding immunosuppression if needed.",
     "topic": "Acute interstitial nephritis",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Fluids treat prerenal AKI, which has a bland sediment; a white cell cast localizes injury to the interstitium.",
+      "if_right": "orthostatic hypotension, a FeNa under 1% and a bland urinalysis"
+     },
+     {
+      "choice": 2,
+      "why": "Catheter and ultrasound address postrenal obstruction, but she is urinating normally and the sediment points to the interstitium.",
+      "if_right": "a large post-void bladder volume or hydronephrosis on ultrasound"
+     },
+     {
+      "choice": 3,
+      "why": "Pyelonephritis would bring fever, flank pain and a positive culture; hers is negative and she has a new causative drug.",
+      "if_right": "fever, flank pain, dysuria and a positive urine culture with white cell casts"
+     },
+     {
+      "choice": 4,
+      "why": "Dialysis replaces kidney function but does not treat the cause, and she has no AEIOU indication.",
+      "if_right": "refractory hyperkalemia, acidosis or uremic symptoms despite medical treatment"
+     }
+    ],
+    "objective": "Provide basic treatment for acute kidney injury",
+    "slides": {
+     "stem": [
+      28,
+      31
+     ],
+     "answer": [
+      46,
+      28
+     ],
+     "distractors": [
+      45,
+      45,
+      28,
+      47
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w03-lec16/q05_stem.jpg",
    "labs": [
     [
      [
@@ -262,8 +471,13 @@
      ],
      [
       "Eosinophils",
-      "9%",
+      "3%",
       "1% to 4%"
+     ],
+     [
+      "Urine protein to creatinine ratio",
+      "0.3 g/g",
+      "Below 0.2 g/g"
      ]
     ]
    ]
@@ -272,31 +486,80 @@
    "id": "renal-w03-lec16-q06",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 16 slides",
-   "stem": "A 19-year-old man presents with cola-colored urine and facial puffiness 2 weeks after a sore throat. Blood pressure is 158/96 mm Hg. He takes no medications.\n\n[[labs 0]]\n\nWhich urine microscopy finding would most specifically localize his kidney injury?",
+   "stem": "A 19-year-old man took ibuprofen 400 mg several times daily for 5 days for a sore throat. Two weeks later he notices cola-colored urine, facial puffiness and decreased urination. He has no fever or rash. Blood pressure is 158/96 mm Hg and pulse 78/min. His urine sediment is shown.\n\n[[labs 0]]\n\nWhich site of injury does the sediment indicate?",
    "choices": [
-    "Muddy brown granular casts with tubular cells",
-    "White blood cell casts with free leukocytes",
-    "Renal tubular epithelial cell casts and debris",
-    "Red blood cell casts and dysmorphic red cells",
-    "Hyaline casts with no cells or debris in them"
+    "Renal tubules, from ischemic or toxic acute tubular necrosis",
+    "Renal interstitium, from an allergic reaction to the NSAID",
+    "Renal microvasculature, from a thrombotic microangiopathy",
+    "Glomerulus, from a nephritic glomerulonephritis",
+    "No intrinsic site; loss of afferent dilation from the NSAID"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria, hypertension, edema and proteinuria after a sore throat is a nephritic syndrome from post-infectious glomerulonephritis, an intrinsic glomerular cause of AKI. The lecture's glomerular workup is an elevated urine protein to creatinine ratio and a urinalysis with blood or protein.</p><p>Red blood cell casts and dysmorphic red cells mean the red cells passed through an inflamed glomerulus and were molded inside the tubule, so they place the injury in the glomerulus. Casts are highly specific but not sensitive, so their absence does not rule a cause out. Note that not every glomerular disease lowers GFR: minimal change disease, for example, should not cause AKI.</p>",
-    "table": null,
+    "html": "<p>Intrinsic AKI is sorted by compartment: <b>tubules</b>, <b>glomerulus</b>, <b>interstitium</b> and <b>vasculature</b>, and the urine sediment is the fastest way to tell them apart. Casts have <b>high specificity but low sensitivity</b>: muddy brown granular casts and tubular epithelial cells mean ATN, white cell casts mean interstitial nephritis, and <b>red blood cell casts with dysmorphic red cells</b> mean a <b>glomerular</b> lesion. Glomerular causes include nephritic syndromes such as post-infectious GN, lupus, anti-GBM and IgA nephropathy, which bring blood and protein on urinalysis. This young man has cola urine, puffiness, hypertension and 1.6 g/g of proteinuria two weeks after a sore throat, and the sediment shows a cast made of red cells. The ibuprofen is a distractor: it could cause prerenal AKI or AIN, but neither produces red cell casts.</p>",
+    "table": "<table><tr><th>Urine sediment</th><th>Localizes to</th><th>Examples</th></tr><tr><td>Red cell casts, dysmorphic red cells</td><td>Glomerulus</td><td>Post-infectious GN, lupus, anti-GBM, IgA</td></tr><tr><td>White cell casts, leukocytes</td><td>Interstitium</td><td>Drug AIN (PPIs, beta lactams, NSAIDs, allopurinol)</td></tr><tr><td>Muddy brown granular casts, tubular epithelial cells and casts</td><td>Tubules (ATN)</td><td>Ischemia, aminoglycosides, contrast, pigment</td></tr><tr><td>Bland</td><td>Prerenal or postrenal</td><td>Hypovolemia, obstruction</td></tr></table>",
     "why": [
-     "Muddy brown casts localize the injury to the tubules (acute tubular necrosis).",
-     "White cell casts localize the injury to the interstitium (interstitial nephritis).",
-     "Tubular epithelial cell casts also point to acute tubular necrosis.",
+     "ATN produces muddy brown granular casts and tubular epithelial cells, not a cast of red cells.",
+     "NSAID-induced AIN would show white cells and white cell casts, not red cell casts with hypertension and proteinuria.",
+     "A thrombotic microangiopathy would be diagnosed with ADAMTS13 testing and hemolysis findings, not by red cell casts after a sore throat.",
      "",
-     "Hyaline casts without cells do not localize injury to any one part of the kidney."
+     "NSAID loss of afferent dilation causes prerenal AKI with a bland sediment and low FeNa, not red cell casts."
     ],
     "takeaway": "Red cell casts and dysmorphic red cells localize intrinsic AKI to the glomerulus, as in nephritic syndromes like post-infectious glomerulonephritis.",
     "topic": "Glomerular causes of intrinsic AKI",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ATN produces muddy brown granular casts and tubular epithelial cells, not a cast of red cells.",
+      "if_right": "muddy brown granular casts after prolonged hypotension or aminoglycosides"
+     },
+     {
+      "choice": 1,
+      "why": "NSAID-induced AIN would show white cells and white cell casts, not red cell casts with hypertension and proteinuria.",
+      "if_right": "white cell casts and leukocytes weeks after starting an NSAID"
+     },
+     {
+      "choice": 2,
+      "why": "A thrombotic microangiopathy would be diagnosed with ADAMTS13 testing and hemolysis findings, not by red cell casts after a sore throat.",
+      "if_right": "AKI with schistocytes, low platelets and low ADAMTS13 activity"
+     },
+     {
+      "choice": 4,
+      "why": "NSAID loss of afferent dilation causes prerenal AKI with a bland sediment and low FeNa, not red cell casts.",
+      "if_right": "a volume-depleted runner on ibuprofen with a bland urinalysis and FeNa under 1%"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      25,
+      26
+     ],
+     "answer": [
+      26,
+      27,
+      25
+     ],
+     "distractors": [
+      24,
+      31,
+      33,
+      13
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec16/q06_fig.jpg",
+     "slide": 32,
+     "caption": "Casts localize intrinsic AKI: tubular epithelial cell, red cell, granular (muddy brown) and white cell casts."
+    }
+   ],
+   "stem_image": "img/renal-w03-lec16/q06_stem.jpg",
    "labs": [
     [
      [
@@ -313,6 +576,11 @@
       "Urine protein to creatinine ratio",
       "1.6 g/g",
       "Below 0.2 g/g"
+     ],
+     [
+      "Eosinophils",
+      "2%",
+      "1% to 4%"
      ]
     ]
    ]
@@ -332,18 +600,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Years of obstructive voiding symptoms, an enlarged prostate, a distended bladder and a post-void volume over 1 liter mean postrenal AKI from bladder outlet obstruction by benign prostatic hyperplasia (BPH). Back-pressure from the obstruction lowers glomerular filtration, and an ultrasound would typically show hydronephrosis.</p><p>Treatment of postrenal AKI is to relieve the obstruction, and for an obstruction at the prostate or urethra a bladder catheter does that directly. Nephrostomy tubes are for obstruction above the bladder, such as at the ureters. The fractional excretion of sodium has no utility in obstruction.</p>",
+    "html": "<p><b>Postrenal AKI</b> is obstruction anywhere from the kidney to the urethra: stones, casts, cancer, neurogenic bladder, clots, external compression, retroperitoneal fibrosis, strictures, a malfunctioning Foley, and at the prostate <b>BPH</b>. It is diagnosed with CT, ultrasound of the kidneys, ureters and bladder, a <b>bladder scan</b> or MRI. Treatment is to <b>relieve the obstruction</b> at its level: remove a stone, <b>place a Foley catheter</b>, operate, or place percutaneous nephrostomy tubes for obstruction above the bladder. This man has years of weak stream and nocturia, an enlarged prostate, a dull distended lower abdomen, a cold medicine started days ago, and 1,100 mL in the bladder after voiding. The obstruction is at the bladder outlet, so a bladder catheter relieves it, and the creatinine and potassium should fall once urine drains.</p>",
     "table": null,
     "why": [
-     "The fractional excretion of sodium has no utility in obstruction and would delay treatment.",
-     "Fluids treat prerenal AKI; he is not volume depleted and has a full bladder.",
-     "Nephrostomy tubes bypass obstruction above the bladder; his blockage is at the bladder outlet.",
-     "His potassium is only mildly raised and should fall once the obstruction is relieved; it is not refractory.",
+     "FeNa has no utility in obstruction, and the bladder scan has already made the diagnosis.",
+     "A fluid bolus treats prerenal AKI; it adds volume behind a blocked outlet without relieving it.",
+     "Nephrostomy tubes drain obstruction above the bladder; a bladder outlet blockage is relieved from below.",
+     "Dialysis is for hyperkalemia refractory to medical management; his potassium of 5.4 should fall once the obstruction is relieved.",
      ""
     ],
-    "takeaway": "Postrenal AKI is treated by relieving the obstruction; bladder outlet obstruction from BPH is relieved with a bladder catheter.",
+    "takeaway": "Postrenal AKI is treated by relieving the obstruction at its level; bladder outlet obstruction from BPH is relieved with a bladder catheter.",
     "topic": "Postrenal AKI from obstruction",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "FeNa has no utility in obstruction, and the bladder scan has already made the diagnosis.",
+      "if_right": "an oliguric patient with no obstruction where prerenal and ATN must be separated"
+     },
+     {
+      "choice": 1,
+      "why": "A fluid bolus treats prerenal AKI; it adds volume behind a blocked outlet without relieving it.",
+      "if_right": "orthostatic hypotension, dry membranes and a FeNa under 1%"
+     },
+     {
+      "choice": 2,
+      "why": "Nephrostomy tubes drain obstruction above the bladder; a bladder outlet blockage is relieved from below.",
+      "if_right": "bilateral hydronephrosis from ureteral obstruction by stones or cancer"
+     },
+     {
+      "choice": 3,
+      "why": "Dialysis is for hyperkalemia refractory to medical management; his potassium of 5.4 should fall once the obstruction is relieved.",
+      "if_right": "a potassium that stays dangerously high despite medical treatment"
+     }
+    ],
+    "objective": "Provide basic treatment for acute kidney injury",
+    "slides": {
+     "stem": [
+      39,
+      41
+     ],
+     "answer": [
+      45
+     ],
+     "distractors": [
+      37,
+      45,
+      45,
+      49
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -386,18 +694,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Her creatinine nearly tripled in 3 days, which is acute kidney injury. Gabapentin is cleared by the kidney, so when filtration falls the same dose she has tolerated for years builds up and causes sedation, ataxia and confusion. The lecture lists altered drug handling in AKI, with vancomycin, gabapentin, morphine and metformin as examples, and notes it can lead to toxicity.</p><p>Uremic encephalopathy is possible in AKI, but a BUN of 41 mg/dL is only modestly raised, and the timing matches drug accumulation. Doses of renally cleared drugs need to be adjusted or held whenever GFR drops.</p>",
+    "html": "<p>AKI does more than raise creatinine; it causes volume overload, hyperkalemia, metabolic acidosis, hyperphosphatemia, uremia and <b>alterations in drug handling</b>. Drugs cleared by the kidney, such as <b>vancomycin, gabapentin, morphine and metformin</b>, <b>accumulate when GFR falls</b> and can reach toxic levels on an unchanged dose. Uremia, by contrast, reflects toxin buildup measured by BUN and usually brings asterixis, pericarditis or bleeding at much higher BUN levels. This woman took the same gabapentin dose safely for 2 years, then became drowsy, unsteady and confused as her creatinine nearly tripled during hospitalization, with a normal head CT, normal glucose and a BUN of only 41. The best explanation is <b>gabapentin accumulation</b> from reduced clearance, and the fix is to adjust or hold renally cleared drugs as GFR changes.</p>",
     "table": null,
     "why": [
-     "Uremic encephalopathy usually comes with a much higher BUN and other uremic signs.",
-     "No potassium value suggests hyperkalemia, and it causes weakness and arrhythmias rather than sedation.",
+     "Uremic encephalopathy is possible in AKI, but a BUN of 41 is far lower than the levels that cause it, and she is on a renally cleared sedating drug.",
+     "No potassium value suggests hyperkalemia, and hyperkalemia shows up as arrhythmia rather than drowsiness and ataxia.",
      "",
-     "Her glucose is normal on both days.",
-     "AKI tends to cause metabolic acidosis, not alkalosis, and alkalosis would not explain sedation."
+     "Her glucose is 110 mg/dL on day 3, which excludes hypoglycemia.",
+     "AKI causes metabolic acidosis, not alkalosis, and acid-base disturbance does not explain these symptoms."
     ],
     "takeaway": "AKI alters drug handling, so renally cleared drugs such as gabapentin, vancomycin, morphine and metformin can accumulate to toxic levels.",
     "topic": "Drug handling in AKI",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Uremic encephalopathy is possible in AKI, but a BUN of 41 is far lower than the levels that cause it, and she is on a renally cleared sedating drug.",
+      "if_right": "a BUN over 120 with asterixis and a pericardial rub"
+     },
+     {
+      "choice": 1,
+      "why": "No potassium value suggests hyperkalemia, and hyperkalemia shows up as arrhythmia rather than drowsiness and ataxia.",
+      "if_right": "a potassium of 7.0 with peaked T waves after days of oliguria"
+     },
+     {
+      "choice": 3,
+      "why": "Her glucose is 110 mg/dL on day 3, which excludes hypoglycemia.",
+      "if_right": "a diabetic on insulin whose glucose falls to 40 mg/dL as GFR declines"
+     },
+     {
+      "choice": 4,
+      "why": "AKI causes metabolic acidosis, not alkalosis, and acid-base disturbance does not explain these symptoms.",
+      "if_right": "vomiting with loss of gastric acid and a high bicarbonate"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      44
+     ],
+     "answer": [
+      44
+     ],
+     "distractors": [
+      43,
+      43,
+      44,
+      43
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -444,20 +791,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A bland urinalysis, a fractional excretion of sodium below 1% and clinical volume depletion make this prerenal AKI, and a normal creatine kinase argues against rhabdomyolysis. In a volume-depleted state the afferent arteriole dilates through prostaglandins and tubuloglomerular feedback to keep glomerular filtration up. Ibuprofen, a nonsteroidal anti-inflammatory drug (NSAID), blocks prostaglandin synthesis, so the afferent arteriole cannot dilate and glomerular pressure falls.</p><p>Calcineurin inhibitors (tacrolimus, cyclosporine) act on the same side of the glomerulus: they constrict the afferent arteriole and blunt its compensatory dilation. Angiotensin receptor blockers also worsen prerenal AKI, but by removing efferent constriction, which is a different arteriole.</p>",
-    "table": null,
+    "html": "<p>When renal perfusion falls, the kidney keeps GFR up by <b>dilating the afferent arteriole</b> through prostaglandins and tubuloglomerular feedback and by <b>constricting the efferent arteriole</b> through angiotensin II. Drugs that disable one of these arms convert compensated volume depletion into prerenal AKI. <b>NSAIDs and calcineurin inhibitors</b> act on the <b>afferent side</b>, preventing the dilation; ACE inhibitors and ARBs act on the <b>efferent side</b>, preventing the constriction. This runner is volume depleted (tachycardic, soft pressure), has a normal CK, a bland urinalysis and a FeNa of 0.5%, so his AKI is prerenal and ibuprofen is the drug blunting afferent dilation. The drug sharing that same arteriolar mechanism is <b>tacrolimus</b>, the calcineurin inhibitor.</p>",
+    "table": "<table><tr><th>Setting</th><th>Afferent arteriole</th><th>Efferent arteriole</th><th>Glomerular pressure</th></tr><tr><td>Volume depletion, normal response</td><td>Dilates (prostaglandins, tubuloglomerular feedback)</td><td>Constricts (angiotensin II)</td><td>Defended</td></tr><tr><td>Plus ACE inhibitor or ARB</td><td>Dilates</td><td>Cannot constrict</td><td>Falls</td></tr><tr><td>Plus NSAID or calcineurin inhibitor</td><td>Cannot dilate</td><td>Constricts</td><td>Falls</td></tr><tr><td>Plus both</td><td>Cannot dilate</td><td>Cannot constrict</td><td>Falls steeply</td></tr></table>",
     "why": [
-     "Losartan worsens prerenal AKI by removing angiotensin II constriction of the efferent arteriole, not the afferent.",
-     "Gentamicin causes toxic acute tubular necrosis by uptake into proximal tubular cells, not arteriolar narrowing.",
+     "Losartan does worsen prerenal AKI, but through loss of efferent constriction, a different arteriole from ibuprofen.",
+     "Gentamicin causes toxic ATN through uptake into proximal tubular cells, not through arteriolar tone.",
      "",
-     "Proton pump inhibitors cause acute interstitial nephritis, an allergic interstitial injury.",
-     "Over-diuresis causes prerenal AKI by volume loss, not by changing afferent arteriolar tone."
+     "Omeprazole injures the kidney through allergic interstitial nephritis, not arteriolar tone.",
+     "Furosemide worsens volume depletion, but it has no direct effect on afferent dilation."
     ],
     "takeaway": "NSAIDs and calcineurin inhibitors worsen prerenal AKI by preventing afferent arteriolar dilation, while ACE inhibitors and ARBs act on the efferent arteriole.",
     "topic": "NSAIDs in prerenal states",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Losartan does worsen prerenal AKI, but through loss of efferent constriction, a different arteriole from ibuprofen.",
+      "if_right": "a question asking which drug removes angiotensin II efferent constriction"
+     },
+     {
+      "choice": 1,
+      "why": "Gentamicin causes toxic ATN through uptake into proximal tubular cells, not through arteriolar tone.",
+      "if_right": "granular casts and tubular cells after a week of aminoglycoside therapy"
+     },
+     {
+      "choice": 3,
+      "why": "Omeprazole injures the kidney through allergic interstitial nephritis, not arteriolar tone.",
+      "if_right": "fever, rash, eosinophilia and white cell casts weeks after starting a PPI"
+     },
+     {
+      "choice": 4,
+      "why": "Furosemide worsens volume depletion, but it has no direct effect on afferent dilation.",
+      "if_right": "over-diuresis causing true volume depletion in heart failure"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      10,
+      37
+     ],
+     "answer": [
+      13
+     ],
+     "distractors": [
+      12,
+      21,
+      28,
+      10
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec16/q09_fig.jpg",
+     "slide": 13,
+     "caption": "NSAIDs and calcineurin inhibitors block afferent dilation by prostaglandins and tubuloglomerular feedback."
+    }
+   ],
    "labs": [
     [
      [
@@ -498,18 +891,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The fractional excretion of sodium (FeNa) asks whether the kidney can still hold on to sodium. FeNa = (urine Na / serum Na) divided by (urine creatinine / serum creatinine) = (10/140) / (140/2.8) = 0.071 / 50, about 0.14%. A value below 1% means the tubules are working and avidly reabsorbing sodium, which is what happens when renin, angiotensin II and aldosterone respond to low renal perfusion. He is oliguric, the group in whom the test is validated, and he has no diuretic or contrast exposure to distort it.</p><p>So this is prerenal AKI from volume loss, and the treatment is to restore perfusion with fluids. The small post-void bladder volume argues against obstruction. A FeNa above 2% would instead suggest tubular damage, where the kidney cannot hold on to sodium.</p>",
-    "table": null,
+    "html": "<p>The <b>fractional excretion of sodium</b> asks whether the tubules can still reabsorb sodium, and it equals (urine sodium / serum sodium) divided by (urine creatinine / serum creatinine). A value <b>under 1%</b> means the tubules are holding sodium, which is the expected response to <b>decreased perfusion</b>; over 2% means tubular damage. The test is validated in <b>oliguric patients</b>, is falsely raised by diuretics and falsely lowered by aminoglycosides or contrast, and has no use in obstruction. Here (10/140) divided by (140/2.8) gives about 0.14%, in an oliguric man with vomiting, hypotension and tachycardia who takes no diuretics and had no contrast, and a bladder scan of 40 mL rules out outlet obstruction. That is <b>prerenal AKI</b>, and prerenal treatment is to <b>restore perfusion</b> with <b>isotonic fluid</b>.</p>",
+    "table": "<table><tr><th>FeNa</th><th>Meaning</th><th>Caveats</th></tr><tr><td>Under 1%</td><td>Tubules reabsorbing sodium: low kidney perfusion</td><td>Aminoglycosides and IV contrast can give a falsely low urine sodium</td></tr><tr><td>Over 2%</td><td>Tubules cannot hold sodium: tubular damage</td><td>Diuretics falsely raise urine sodium</td></tr><tr><td>Any value</td><td>Validated only in oliguric patients</td><td>No utility in obstruction</td></tr></table>",
     "why": [
-     "Dialysis replaces function when there is an urgent indication; it does not treat the cause, and he has none here.",
-     "A bladder scan with only 40 mL argues against outlet obstruction, and FeNa has no role in obstruction anyway.",
-     "Interstitial nephritis would follow a drug exposure and show white cells in the urine.",
-     "A diuretic would worsen volume depletion and does not restore kidney perfusion.",
+     "Dialysis replaces kidney function but does not treat the cause, and he has no AEIOU indication.",
+     "A bladder scan of 40 mL shows no retained urine, so there is no outlet obstruction to relieve.",
+     "Steroids are for interstitial nephritis, which would show white cells or white cell casts; he takes no drugs and his FeNa points to low perfusion.",
+     "Furosemide would worsen his volume depletion; diuretics are stopped in prerenal AKI.",
      ""
     ],
     "takeaway": "A FeNa below 1% in an oliguric patient means intact tubular sodium reabsorption, consistent with prerenal AKI treated by restoring perfusion.",
     "topic": "Fractional excretion of sodium",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Dialysis replaces kidney function but does not treat the cause, and he has no AEIOU indication.",
+      "if_right": "refractory hyperkalemia or uremic pericarditis despite medical treatment"
+     },
+     {
+      "choice": 1,
+      "why": "A bladder scan of 40 mL shows no retained urine, so there is no outlet obstruction to relieve.",
+      "if_right": "a post-void bladder scan over 1,000 mL in a man with BPH"
+     },
+     {
+      "choice": 2,
+      "why": "Steroids are for interstitial nephritis, which would show white cells or white cell casts; he takes no drugs and his FeNa points to low perfusion.",
+      "if_right": "fever, rash, eosinophilia and white cell casts after starting a beta lactam"
+     },
+     {
+      "choice": 3,
+      "why": "Furosemide would worsen his volume depletion; diuretics are stopped in prerenal AKI.",
+      "if_right": "volume overload with pulmonary edema in established AKI"
+     }
+    ],
+    "objective": "Provide basic treatment for acute kidney injury",
+    "slides": {
+     "stem": [
+      37,
+      10
+     ],
+     "answer": [
+      37,
+      45
+     ],
+     "distractors": [
+      47,
+      45,
+      46,
+      45
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -546,7 +980,7 @@
    "id": "renal-w03-lec16-q11",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 16 slides",
-   "stem": "An 81-year-old woman is found on her kitchen floor after lying there for about 2 days following a fall. She is confused. Her thighs are tender. Urine is dark brown. Dipstick is strongly positive for blood, but microscopy shows only 0 to 2 red cells per high-power field, with muddy brown granular casts.\n\n[[labs 0]]\n\nWhich test is most likely to confirm the cause of her kidney injury?",
+   "stem": "An 81-year-old woman is found on her kitchen floor after lying there for about 2 days following a fall. She is confused. Her thighs are tender. Urine is dark brown. Dipstick is strongly positive for blood, but microscopy shows only 0 to 2 red cells per high-power field. Her urine sediment is shown.\n\n[[labs 0]]\n\nWhich test is most likely to confirm the cause of her kidney injury?",
    "choices": [
     "ADAMTS13 activity level",
     "Serum complement C3 level",
@@ -557,20 +991,61 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A dipstick strongly positive for blood with almost no red cells on microscopy means a heme pigment is in the urine without intact red cells. With muddy brown casts, the kidney injury is acute tubular necrosis (ATN). Her normal haptoglobin argues against hemolysis as the pigment source, and a prolonged lie on the floor with tender muscles points to muscle breakdown (rhabdomyolysis) releasing myoglobin.</p><p>The lecture's workup of toxic ATN ties each cause to a test: hemolysis to lactate dehydrogenase and haptoglobin, rhabdomyolysis to an elevated creatine kinase, sepsis to blood cultures. A markedly raised creatine kinase would confirm the cause here.</p>",
+    "html": "<p>Intrinsic AKI is localized by the urine sediment, and <b>muddy brown granular casts</b> place the injury in the <b>tubules</b> as acute tubular necrosis. Once ATN is recognized, the workup asks which cause: the history (antibiotics, contrast), <b>hemolysis</b> (LDH, haptoglobin), <b>rhabdomyolysis</b> (<b>elevated CK</b>) or <b>sepsis</b> (positive blood cultures). Heme pigment and myoglobin are both toxic causes of ATN, and both turn the dipstick positive for blood without red cells under the microscope. This woman lay on the floor for 2 days, has tender thighs, hyperkalemia, dark urine with a <b>heme-positive dipstick but almost no red cells</b>, and a normal haptoglobin that argues against hemolysis. The sediment shows granular casts, so the test that confirms pigment ATN from muscle breakdown is the serum creatine kinase.</p>",
     "table": null,
     "why": [
-     "ADAMTS13 testing is for thrombotic thrombocytopenic purpura, a microvascular cause of AKI with hemolysis.",
-     "Low C3 supports atheroembolic disease, a vascular cause after vessel instrumentation.",
+     "ADAMTS13 is checked for TTP, a thrombotic microangiopathy, which would bring hemolysis with a low haptoglobin and low platelets.",
+     "A decreased C3 supports atheroembolic AKI, which follows vascular instrumentation, not a long lie on the floor.",
      "",
-     "A protein to creatinine ratio screens for glomerular disease, which shows dysmorphic red cells and red cell casts.",
-     "Eosinophilia supports allergic interstitial nephritis, which shows white cells and white cell casts."
+     "A protein to creatinine ratio points to glomerular disease, which would show red cell casts or proteinuria, not granular casts after a fall.",
+     "Eosinophilia supports drug-induced interstitial nephritis or atheroemboli; she has no new drug and the sediment shows tubular casts."
     ],
-    "takeaway": "Heme-positive dipstick without red cells plus muddy brown casts suggests pigment ATN; an elevated creatine kinase identifies rhabdomyolysis as the cause.",
+    "takeaway": "A heme-positive dipstick without red cells plus muddy brown casts means pigment ATN; an elevated creatine kinase identifies rhabdomyolysis as the cause.",
     "topic": "Heme pigment ATN from muscle breakdown",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ADAMTS13 is checked for TTP, a thrombotic microangiopathy, which would bring hemolysis with a low haptoglobin and low platelets.",
+      "if_right": "AKI with anemia, schistocytes, low platelets and a low haptoglobin"
+     },
+     {
+      "choice": 1,
+      "why": "A decreased C3 supports atheroembolic AKI, which follows vascular instrumentation, not a long lie on the floor.",
+      "if_right": "rising creatinine and blue toes weeks after cardiac catheterization"
+     },
+     {
+      "choice": 3,
+      "why": "A protein to creatinine ratio points to glomerular disease, which would show red cell casts or proteinuria, not granular casts after a fall.",
+      "if_right": "nephritic or nephrotic syndrome with blood or protein on urinalysis"
+     },
+     {
+      "choice": 4,
+      "why": "Eosinophilia supports drug-induced interstitial nephritis or atheroemboli; she has no new drug and the sediment shows tubular casts.",
+      "if_right": "fever, rash and white cell casts after starting omeprazole"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      15,
+      24
+     ],
+     "answer": [
+      24
+     ],
+     "distractors": [
+      33,
+      33,
+      25,
+      28
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w03-lec16/q11_stem.jpg",
    "labs": [
     [
      [
@@ -611,18 +1086,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Kidney function that worsens over weeks after a catheter procedure in a patient with diffuse atherosclerosis, with mottled toes despite intact pulses, is atheroembolic disease: cholesterol fragments dislodged by the catheter lodge in small renal and skin arteries. It is a vascular cause of intrinsic AKI. The eosinophilia is a red herring for interstitial nephritis, but there is no new drug and the skin finding is ischemic, not a drug rash.</p><p>The lecture ties atheroemboli to a decreased C3 level, because the cholesterol crystals activate complement. ADAMTS13 testing belongs to thrombotic thrombocytopenic purpura, which would bring low platelets and hemolysis; imaging is used for aortic or renal artery dissection.</p>",
-    "table": null,
+    "html": "<p>Vascular causes of intrinsic AKI split into <b>microvascular</b> (scleroderma renal crisis, TTP, HUS and aHUS, malignant hypertension, <b>atheroemboli</b>, vasculitis) and macrovascular (aortic or renal artery dissection, renal vein thrombosis). Each has a lab clue: imaging for dissection, <b>ADAMTS13 for TTP</b>, and a <b>decreased C3 for atheroemboli</b>. Atheroemboli follow <b>vascular instrumentation</b> in patients with atherosclerosis, and the creatinine climbs over weeks rather than hours. This man has diabetes, hypertension and a long smoking history, had a femoral catheterization 3 weeks ago, and now has painful purple mottling of the feet with intact pulses, eosinophilia and a slowly rising creatinine. That is atheroembolic AKI, and a low C3 is the supportive finding.</p>",
+    "table": "<table><tr><th>Vascular cause</th><th>Supporting test</th></tr><tr><td>Atheroemboli</td><td>Decreased C3</td></tr><tr><td>TTP</td><td>Low ADAMTS13 activity</td></tr><tr><td>Aortic or renal artery dissection</td><td>Imaging</td></tr></table>",
     "why": [
-     "Low ADAMTS13 activity supports thrombotic thrombocytopenic purpura, which would bring thrombocytopenia.",
+     "Low ADAMTS13 identifies TTP, which would bring thrombocytopenia and hemolysis; his platelets are normal.",
      "",
-     "An elevated creatine kinase points to rhabdomyolysis and pigment ATN.",
-     "Positive blood cultures support septic ATN, and he has no fever.",
-     "A low FeNa supports prerenal AKI, which does not explain the toe lesions or the slow course after the procedure."
+     "An elevated CK identifies rhabdomyolysis, which would follow a crush or long lie with dark urine, not catheterization and toe mottling.",
+     "Positive cultures support septic ATN; he has no fever and the clinical picture points to emboli.",
+     "A FeNa under 1% indicates low perfusion; it would not identify the embolic cause."
     ],
-    "takeaway": "Atheroembolic AKI follows vascular instrumentation in atherosclerotic patients and is supported by a decreased C3.",
+    "takeaway": "Atheroembolic AKI follows vascular instrumentation in atherosclerotic patients, rises over weeks, and is supported by a decreased C3.",
     "topic": "Vascular causes of intrinsic AKI",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low ADAMTS13 identifies TTP, which would bring thrombocytopenia and hemolysis; his platelets are normal.",
+      "if_right": "AKI with schistocytes, low platelets, fever and confusion"
+     },
+     {
+      "choice": 2,
+      "why": "An elevated CK identifies rhabdomyolysis, which would follow a crush or long lie with dark urine, not catheterization and toe mottling.",
+      "if_right": "dark urine with a heme-positive dipstick and no red cells after a long lie"
+     },
+     {
+      "choice": 3,
+      "why": "Positive cultures support septic ATN; he has no fever and the clinical picture points to emboli.",
+      "if_right": "fever, hypotension and granular casts in an ICU patient"
+     },
+     {
+      "choice": 4,
+      "why": "A FeNa under 1% indicates low perfusion; it would not identify the embolic cause.",
+      "if_right": "a hypovolemic patient with a bland sediment and orthostasis"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33
+     ],
+     "distractors": [
+      33,
+      24,
+      24,
+      37
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -665,18 +1179,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Confusion, asterixis (the flapping tremor) and a pericardial friction rub with a very high blood urea nitrogen are signs of uremia: the buildup of toxins the kidney normally clears, for which BUN is the measured surrogate. Azotemia means only a lab rise in BUN; uremia means that buildup is causing symptoms.</p><p>The lecture's indications to start dialysis are AEIOU: Acidosis, Electrolytes (potassium, calcium) refractory to medical management, Intoxications (lithium, metformin, salicylates), Overload of volume, and Uremia. His potassium and acidosis are mild, he has no edema or oxygen need, and there is no ingestion, so uremia is the indication. Dialysis replaces kidney function but does not speed renal recovery.</p>",
-    "table": null,
+    "html": "<p>When treating the cause of AKI is not enough, <b>dialysis replaces kidney function</b> by removing fluid, toxins and electrolytes, but it <b>does not treat the underlying cause</b> or increase the chance of renal recovery. It is started for problems <b>refractory to medical management</b>, remembered as <b>AEIOU</b>: acidosis, electrolytes (potassium, calcium), intoxications (lithium, metformin, salicylates), volume overload and <b>uremia</b>. Uremia is the buildup of toxins the kidney clears, measured by BUN as a surrogate, and its signs are <b>altered mental status, pericarditis, asterixis</b>, nausea, a metallic taste and bleeding. This man has a BUN of 128 with confusion, asterixis and a pericardial friction rub, while his potassium, bicarbonate and pH are only mildly off and he has no edema or respiratory distress. Uremic encephalopathy and pericarditis are the indication to start dialysis now.</p>",
+    "table": "<table><tr><th>AEIOU</th><th>Indication when refractory to medical management</th></tr><tr><td>A</td><td>Acidosis</td></tr><tr><td>E</td><td>Electrolytes: potassium, calcium</td></tr><tr><td>I</td><td>Intoxications: lithium, metformin, salicylates</td></tr><tr><td>O</td><td>Volume overload</td></tr><tr><td>U</td><td>Uremia: altered mental status, pericarditis, asterixis</td></tr></table>",
     "why": [
-     "A potassium of 5.2 mEq/L is only mildly raised and has not failed medical treatment.",
-     "A pH of 7.33 with a bicarbonate of 19 mEq/L is mild acidosis, not a dialysis indication on its own.",
-     "He has no edema and breathes comfortably on room air, so volume is not the problem.",
+     "His potassium is 5.2, only mildly high and not refractory to treatment.",
+     "A pH of 7.33 with bicarbonate 19 is mild acidosis, not severe or refractory.",
+     "He breathes comfortably on room air with no edema, so there is no volume overload.",
      "",
-     "There is no history of lithium, metformin or salicylate ingestion."
+     "Nothing in the history points to a lithium, metformin or salicylate ingestion."
     ],
     "takeaway": "Uremic symptoms (altered mental status, asterixis, pericarditis) are an AEIOU indication for dialysis, which replaces function but does not hasten recovery.",
     "topic": "Indications for dialysis (AEIOU)",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His potassium is 5.2, only mildly high and not refractory to treatment.",
+      "if_right": "potassium of 7.0 with ECG changes despite medical treatment"
+     },
+     {
+      "choice": 1,
+      "why": "A pH of 7.33 with bicarbonate 19 is mild acidosis, not severe or refractory.",
+      "if_right": "pH 7.08 with bicarbonate 8 despite bicarbonate therapy"
+     },
+     {
+      "choice": 2,
+      "why": "He breathes comfortably on room air with no edema, so there is no volume overload.",
+      "if_right": "pulmonary edema and hypoxemia despite high-dose diuretics"
+     },
+     {
+      "choice": 4,
+      "why": "Nothing in the history points to a lithium, metformin or salicylate ingestion.",
+      "if_right": "a lithium overdose with neurologic toxicity and AKI"
+     }
+    ],
+    "objective": "Identify general indications for kidney replacement therapy",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      49,
+      43
+     ],
+     "distractors": [
+      49,
+      49,
+      49,
+      49
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -724,18 +1278,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Read in isolation, a fractional excretion of sodium (FeNa) of 2.8% suggests tubular damage. But FeNa only works when the kidney is free to show how much sodium it wants to keep. Furosemide blocks sodium reabsorption in the loop of Henle, so a recent dose pushes sodium into the urine and falsely elevates FeNa even when the tubules are healthy and the kidney is underperfused.</p><p>Everything else points to prerenal AKI from true volume loss: orthostatic hypotension, flat neck veins, dry mucous membranes, oliguria and a bland urinalysis with no muddy brown casts. A small bladder volume rules out obstruction, where FeNa has no utility anyway. The right move is to hold the diuretic and restore perfusion.</p>",
-    "table": "<table><tr><th>Situation</th><th>Effect on FeNa</th></tr><tr><td>Recent diuretic</td><td>Falsely elevated</td></tr><tr><td>Aminoglycosides, IV contrast</td><td>Can be falsely low despite tubular injury</td></tr><tr><td>Non-oliguric patient</td><td>Not validated</td></tr><tr><td>Obstruction</td><td>No utility</td></tr></table>",
+    "html": "<p>The <b>FeNa</b> asks whether the tubules can reabsorb sodium: <b>under 1%</b> points to low perfusion and <b>over 2%</b> to tubular damage. It has caveats that decide many cases. It is validated only in oliguric patients, it has no utility in obstruction, aminoglycosides and contrast falsely lower urine sodium, and <b>diuretics falsely elevate urine sodium</b>. So a FeNa must be read against the <b>volume exam and the sediment</b>. This man is volume depleted by every bedside measure (orthostatic hypotension, tachycardia, flat neck veins, dry membranes) after vomiting and diarrhea, his urinalysis is bland with no casts, and his bladder scan is 30 mL. His FeNa of 2.8% reflects the furosemide he took 3 hours earlier, so this is <b>prerenal AKI</b> needing fluids and a held diuretic, not ATN.</p>",
+    "table": "<table><tr><th>FeNa</th><th>Meaning</th><th>Caveats</th></tr><tr><td>Under 1%</td><td>Tubules reabsorbing sodium: low kidney perfusion</td><td>Aminoglycosides and IV contrast can give a falsely low urine sodium</td></tr><tr><td>Over 2%</td><td>Tubules cannot hold sodium: tubular damage</td><td>Diuretics falsely raise urine sodium</td></tr><tr><td>Any value</td><td>Validated only in oliguric patients</td><td>No utility in obstruction</td></tr></table>",
     "why": [
-     "A high FeNa suggests tubular damage only without a diuretic; here the bland sediment and volume loss fit prerenal AKI.",
-     "Toxic ATN would need a nephrotoxin and usually tubular cell or granular casts; the FeNa is distorted by furosemide.",
-     "His bladder holds only 30 mL, and FeNa has no utility in obstruction.",
+     "Ischemic ATN would show muddy brown granular casts and tubular cells; his sediment is bland and his FeNa is distorted by furosemide.",
+     "A high FeNa means tubular injury only without diuretics, and no nephrotoxin or casts are present.",
+     "FeNa has no utility in obstruction, and a 30 mL bladder scan excludes outlet obstruction.",
      "",
-     "Interstitial nephritis would show white cells or white cell casts with fever, rash or eosinophilia, none of which he has."
+     "Allergic interstitial nephritis would bring white cells or white cell casts; his urinalysis is bland."
     ],
     "takeaway": "Diuretics falsely elevate urine sodium and FeNa, so a high FeNa after furosemide does not exclude prerenal AKI; read it with the volume exam and sediment.",
     "topic": "Limits of the fractional excretion of sodium",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ischemic ATN would show muddy brown granular casts and tubular cells; his sediment is bland and his FeNa is distorted by furosemide.",
+      "if_right": "prolonged hypotension followed by granular casts and a high FeNa without diuretics"
+     },
+     {
+      "choice": 1,
+      "why": "A high FeNa means tubular injury only without diuretics, and no nephrotoxin or casts are present.",
+      "if_right": "granular casts after aminoglycoside therapy with no recent diuretic"
+     },
+     {
+      "choice": 2,
+      "why": "FeNa has no utility in obstruction, and a 30 mL bladder scan excludes outlet obstruction.",
+      "if_right": "a bladder scan over 1,000 mL in a man with BPH"
+     },
+     {
+      "choice": 4,
+      "why": "Allergic interstitial nephritis would bring white cells or white cell casts; his urinalysis is bland.",
+      "if_right": "fever, rash, eosinophilia and white cell casts after a new drug"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      37,
+      10
+     ],
+     "answer": [
+      37
+     ],
+     "distractors": [
+      24,
+      15,
+      37,
+      28
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -773,18 +1367,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Low blood pressure, a bland urinalysis and a FeNa below 1% make this prerenal AKI from volume depletion (heat, poor intake, a thiazide). A healthy kidney defends filtration in this state with two levers: prostaglandins and tubuloglomerular feedback dilate the afferent arteriole to let more blood in, and angiotensin II constricts the efferent arteriole to hold pressure inside the glomerulus.</p><p>She has disabled both levers at once. Naproxen blocks prostaglandins, so the afferent arteriole cannot dilate; losartan blocks angiotensin II, so the efferent arteriole cannot constrict. Glomerular capillary pressure collapses and filtration falls far more than volume loss alone would cause. Naproxen can also cause interstitial nephritis, but there are no white cells, rash or eosinophilia here.</p>",
-    "table": null,
+    "html": "<p>In volume depletion, the kidney defends glomerular capillary pressure with two arterioles. <b>Prostaglandins and tubuloglomerular feedback dilate the afferent arteriole</b>, letting more blood in, while <b>angiotensin II constricts the efferent arteriole</b>, holding pressure inside the glomerulus. <b>NSAIDs</b> (and calcineurin inhibitors) disable the afferent defense, and <b>ACE inhibitors or ARBs</b> disable the efferent defense. A volume-depleted person on neither drug keeps both defenses, and one drug removes one of them. This woman is volume depleted after a hot week, takes losartan and a thiazide, and added naproxen; her bland sediment, normal eosinophils and FeNa of 0.6% mark prerenal AKI. With <b>both defenses removed</b>, the afferent arteriole stays constricted and the efferent arteriole cannot constrict, so filtration falls far more steeply than in simple dehydration.</p>",
+    "table": "<table><tr><th>Setting</th><th>Afferent arteriole</th><th>Efferent arteriole</th><th>Glomerular pressure</th></tr><tr><td>Volume depletion, normal response</td><td>Dilates (prostaglandins, tubuloglomerular feedback)</td><td>Constricts (angiotensin II)</td><td>Defended</td></tr><tr><td>Plus ACE inhibitor or ARB</td><td>Dilates</td><td>Cannot constrict</td><td>Falls</td></tr><tr><td>Plus NSAID or calcineurin inhibitor</td><td>Cannot dilate</td><td>Constricts</td><td>Falls</td></tr><tr><td>Plus both</td><td>Cannot dilate</td><td>Cannot constrict</td><td>Falls steeply</td></tr></table>",
     "why": [
-     "This describes the normal compensation, only weaker; her drugs block each lever rather than partly weakening it.",
+     "This describes the normal compensatory response with weaker efferent tone, but naproxen prevents afferent dilation entirely.",
      "",
-     "Feedback afferent constriction after tubular sodium loss is the ATN mechanism, and her FeNa is low with no casts.",
-     "Efferent constriction is angiotensin II's job, which losartan blocks, so the efferent arteriole cannot constrict strongly.",
-     "Interstitial nephritis would bring white cells or white cell casts, and none are present."
+     "Afferent constriction from tubular sodium loss is the ATN mechanism, which needs granular casts and a high FeNa; hers is 0.6% with a bland sediment.",
+     "Losartan prevents angiotensin II from constricting the efferent arteriole, so it cannot constrict strongly here.",
+     "Interstitial inflammation would show white cells or white cell casts and often eosinophilia; she has neither."
     ],
     "takeaway": "In volume depletion, NSAIDs block afferent dilation and ACE inhibitors or ARBs block efferent constriction; together they remove both defenses of glomerular pressure.",
     "topic": "Combined arteriolar effects in prerenal AKI",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "This describes the normal compensatory response with weaker efferent tone, but naproxen prevents afferent dilation entirely.",
+      "if_right": "a volume-depleted patient taking only an ARB, whose afferent arteriole still dilates"
+     },
+     {
+      "choice": 2,
+      "why": "Afferent constriction from tubular sodium loss is the ATN mechanism, which needs granular casts and a high FeNa; hers is 0.6% with a bland sediment.",
+      "if_right": "muddy brown casts and a FeNa over 2% after prolonged hypotension"
+     },
+     {
+      "choice": 3,
+      "why": "Losartan prevents angiotensin II from constricting the efferent arteriole, so it cannot constrict strongly here.",
+      "if_right": "a volume-depleted patient taking only an NSAID, whose angiotensin II response is intact"
+     },
+     {
+      "choice": 4,
+      "why": "Interstitial inflammation would show white cells or white cell casts and often eosinophilia; she has neither.",
+      "if_right": "fever, rash and white cell casts after starting an NSAID"
+     }
+    ],
+    "objective": "Systematically diagnose acute kidney injury",
+    "slides": {
+     "stem": [
+      10,
+      37
+     ],
+     "answer": [
+      11,
+      12,
+      13
+     ],
+     "distractors": [
+      12,
+      18,
+      12,
+      28
+     ]
+    },
+    "deck": "16 Acute Renal Failure",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

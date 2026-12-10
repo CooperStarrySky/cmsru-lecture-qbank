@@ -20,18 +20,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A young child with pure nephrotic syndrome (heavy proteinuria, low albumin, edema, no hematuria, normal blood pressure and normal complement) most likely has minimal change disease, which accounts for about 90% of primary nephrotic syndrome in children.</p><p>The name describes the biopsy: glomeruli look normal on light microscopy, and the only lesion is diffuse loss (effacement) of podocyte foot processes on electron microscopy. It responds very well to corticosteroids in children, less robustly in adults, so children are usually treated without a biopsy.</p>",
-    "table": null,
+    "html": "<p>The cause of nephrotic syndrome depends heavily on age: <b>minimal change disease accounts for about 90% of primary nephrotic syndrome in children</b>, while membranous nephropathy and FSGS dominate in adults. Minimal change disease is a cellular, podocyte-directed injury, so it causes heavy proteinuria without hematuria and leaves no immune deposits. On biopsy the glomeruli look <b>normal by light microscopy</b>, and the only lesion is <b>diffuse loss of podocyte foot processes on electron microscopy</b>. This 4-year-old has pure nephrotic syndrome: 4.6 g of protein, albumin of 1.8, edema, oval fat bodies, normal blood pressure, normal creatinine, no blood and a <b>normal C3</b>. Nothing points to an immune complex or nephritic process, so the expected biopsy is normal light microscopy with effaced foot processes.</p><p>The response to corticosteroids is excellent in children and less robust in adults.</p>",
+    "table": "<table><tr><th></th><th>Minimal change</th><th>Membranous</th><th>FSGS</th></tr><tr><td>Typical patient</td><td>Children (90% of pediatric cases)</td><td>Adults, male, over 40, white</td><td>Adults of African descent, often APOL1</td></tr><tr><td>Light microscopy</td><td>Normal</td><td>Diffuse GBM thickening, spikes on silver stain</td><td>Focal, segmental sclerosis</td></tr><tr><td>Electron microscopy</td><td>Diffuse foot process loss</td><td>Subepithelial deposits</td><td>Diffuse foot process fusion</td></tr><tr><td>Immunofluorescence</td><td>Negative</td><td>Granular IgG, C3</td><td>Negative</td></tr><tr><td>Secondary causes</td><td>NSAIDs, Hodgkin lymphoma</td><td>SLE, HBV, solid tumors, NSAIDs, gold, penicillamine, captopril</td><td>Reduced renal mass, HIV, COVID-19, bisphosphonates, anabolic steroids</td></tr></table>",
     "why": [
      "",
-     "This is membranous nephropathy, which is rare in children and the leading adult cause.",
-     "This is FSGS, which shows scarring on light microscopy and is less common in young children.",
-     "This is post-infectious glomerulonephritis, a nephritic disease with low C3.",
-     "This is IgA nephropathy, which presents with hematuria rather than pure nephrotic syndrome."
+     "Membranous nephropathy is the leading adult cause and is rare in young children.",
+     "FSGS is uncommon in children and is the APOL1-associated lesion of adults of African descent.",
+     "Humps with neutrophils are post-infectious GN, a nephritic disease with hematuria and low C3.",
+     "IgA nephropathy presents with hematuria, which this child does not have."
     ],
-    "takeaway": "Minimal change disease, the leading cause of nephrotic syndrome in children, shows normal light microscopy and diffuse podocyte foot process effacement on electron microscopy.",
+    "takeaway": "In a child with pure nephrotic syndrome and normal complement, expect minimal change disease: normal light microscopy and diffuse foot process effacement on electron microscopy.",
     "topic": "Minimal change disease",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Membranous nephropathy is the leading adult cause and is rare in young children.",
+      "if_right": "a 60-year-old man with nephrotic syndrome and anti-PLA2R antibodies"
+     },
+     {
+      "choice": 2,
+      "why": "FSGS is uncommon in children and is the APOL1-associated lesion of adults of African descent.",
+      "if_right": "an adult of African descent with hypertension, heavy proteinuria and a family history of dialysis"
+     },
+     {
+      "choice": 3,
+      "why": "Humps with neutrophils are post-infectious GN, a nephritic disease with hematuria and low C3.",
+      "if_right": "a child with cola-colored urine, hypertension and low C3 weeks after pharyngitis"
+     },
+     {
+      "choice": 4,
+      "why": "IgA nephropathy presents with hematuria, which this child does not have.",
+      "if_right": "a young man with visible hematuria days after an upper respiratory infection"
+     }
+    ],
+    "objective": "Minimal change disease is the most frequent cause of nephrotic syndrome in children, with normal glomerular structure on light microscopy and diffuse loss of podocyte foot processes on electron microscopy.",
+    "slides": {
+     "stem": [
+      27,
+      28
+     ],
+     "answer": [
+      28,
+      29
+     ],
+     "distractors": [
+      30,
+      39,
+      47,
+      65
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -68,7 +109,7 @@
    "id": "renal-w03-lec14-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 14 slides",
-   "stem": "A 62-year-old white man has 2 months of progressive leg edema. He takes no medications. Urinalysis shows 4+ protein and no red blood cells. Kidney biopsy shows diffusely thickened capillary loops without hypercellularity; a silver stain shows spikes of basement membrane, and immunofluorescence shows granular IgG and C3 along the capillary walls.\n\n[[labs 0]]\n\nWhich serum antibody is most likely elevated, and where are the deposits located on electron microscopy?",
+   "stem": "A 62-year-old white man has 2 months of progressive leg edema. He takes no medications and has no history of lupus, hepatitis or cancer. Urinalysis shows 4+ protein and no red blood cells. A silver stain of his kidney biopsy is shown; there is no hypercellularity, and immunofluorescence shows granular IgG and C3 along the capillary walls.\n\n[[labs 0]]\n\nWhich serum antibody is most likely elevated, and where are the deposits located on electron microscopy?",
    "choices": [
     "Anti-streptolysin O; subepithelial humps",
     "Anti-GBM; linear along the basement membrane",
@@ -79,20 +120,62 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>An older white man with pure nephrotic syndrome, thick capillary loops without hypercellularity, silver stain spikes and granular IgG and C3 has membranous nephropathy, the most common cause of nephrotic syndrome in adults of non-sub-Saharan African descent. Complement is normal.</p><p>Most cases are idiopathic, and the most common antibody is anti-phospholipase A2 receptor (anti-PLA2R). Deposits sit in the subepithelial space on the outer aspect of the GBM; new basement membrane grows up between them, which is the spike pattern on silver stain.</p>",
-    "table": null,
+    "html": "<p><b>Membranous nephropathy</b> is the most common cause of nephrotic syndrome in adults of non-sub-Saharan African descent, classically a <b>white man over 40</b>. It is usually idiopathic, and the most common antibody is <b>anti-PLA2R</b>, directed at a receptor on the podocyte. Immune deposits form on the <b>outer (subepithelial) aspect of the GBM</b>; new basement membrane grows up between them, producing <b>spikes on silver stain</b>, with diffuse GBM thickening, no hypercellularity and granular IgG and C3. Because the deposits are outside the GBM, the disease is non-inflammatory: nephrotic, no hematuria, normal complement. This man has 9 g of protein, normal C3 and C4, no secondary cause, and a silver stain showing projections of basement membrane along the capillary loops.</p><p>About a third of patients remit on their own, a third respond to immunosuppression and a third progress to advanced CKD.</p>",
+    "table": "<table><tr><th>Disease</th><th>Immunofluorescence</th><th>Electron microscopy</th><th>Complement</th></tr><tr><td>Anti-GBM</td><td>Linear IgG</td><td>No discrete deposits</td><td>Normal</td></tr><tr><td>Post-infectious GN</td><td>Granular IgG, C3</td><td>Subepithelial humps</td><td>Low</td></tr><tr><td>Proliferative lupus</td><td>Full house</td><td>Subendothelial, mesangial</td><td>Low</td></tr><tr><td>IgA nephropathy</td><td>Mesangial IgA</td><td>Mesangial deposits</td><td>Normal</td></tr><tr><td>MPGN</td><td>Granular Ig and C3, or C3</td><td>Subendothelial, subepithelial, mesangial; tram-tracking</td><td>Low</td></tr><tr><td>Pauci-immune (GPA, MPA, EGPA)</td><td>Little or none</td><td>No deposits</td><td>Normal</td></tr></table>",
     "why": [
-     "ASO with humps is post-infectious glomerulonephritis, a nephritic disease with low complement.",
-     "Linear anti-GBM staining is Goodpasture disease, which presents as RPGN, not nephrotic syndrome.",
+     "ASO with humps marks post-infectious GN, a nephritic disease with hematuria, neutrophils and low C3.",
+     "Anti-GBM gives linear IgG and RPGN with hematuria, not granular staining and pure nephrotic syndrome.",
      "",
-     "Anti-dsDNA with subendothelial deposits is proliferative lupus nephritis, which lowers complement.",
-     "Anti-MPO pauci-immune disease is a nephritic vasculitis without granular IgG deposits."
+     "Anti-dsDNA with subendothelial deposits is proliferative lupus, which is nephritic and lowers complement.",
+     "MPO-ANCA disease is pauci-immune and nephritic, while his biopsy shows granular IgG and C3."
     ],
-    "takeaway": "Idiopathic membranous nephropathy is usually anti-PLA2R positive, with subepithelial deposits, GBM spikes, and normal complement.",
+    "takeaway": "Idiopathic membranous nephropathy is anti-PLA2R positive with subepithelial deposits, silver-stain spikes and normal complement.",
     "topic": "Membranous nephropathy",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ASO with humps marks post-infectious GN, a nephritic disease with hematuria, neutrophils and low C3.",
+      "if_right": "an adolescent with red cell casts and low C3 three weeks after pharyngitis"
+     },
+     {
+      "choice": 1,
+      "why": "Anti-GBM gives linear IgG and RPGN with hematuria, not granular staining and pure nephrotic syndrome.",
+      "if_right": "a smoker with hemoptysis, a rapidly rising creatinine and linear IgG"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-dsDNA with subendothelial deposits is proliferative lupus, which is nephritic and lowers complement.",
+      "if_right": "a young woman with SLE, red cell casts, low C3 and C4 and full house staining"
+     },
+     {
+      "choice": 4,
+      "why": "MPO-ANCA disease is pauci-immune and nephritic, while his biopsy shows granular IgG and C3.",
+      "if_right": "an older adult on hydralazine with necrotizing crescentic GN and little immune staining"
+     }
+    ],
+    "objective": "Membranous nephropathy is usually idiopathic with anti-PLA2R antibody, and shows GBM spikes and subepithelial electron dense deposits on the outer aspect of the GBM.",
+    "slides": {
+     "stem": [
+      31,
+      34
+     ],
+     "answer": [
+      30,
+      31
+     ],
+     "distractors": [
+      47,
+      44,
+      52,
+      62
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w03-lec14/q02_stem.jpg",
    "labs": [
     [
      [
@@ -127,31 +210,73 @@
    "id": "renal-w03-lec14-q03",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 14 slides",
-   "stem": "A 32-year-old African American woman has hypertension and rapidly worsening leg edema. Blood pressure is 156/98 mm Hg. Urinalysis shows 4+ protein and trace blood. Her mother required dialysis in her forties. Biopsy shows sclerosis of part of the capillary tuft in some, but not all, glomeruli, with diffuse foot process fusion on electron microscopy.\n\n[[labs 0]]\n\nWhich statement about her disease is most accurate?",
+   "stem": "A 32-year-old African American woman has hypertension and rapidly worsening leg edema. Blood pressure is 156/98 mm Hg. Urinalysis shows 4+ protein and trace blood. Her mother required dialysis in her forties. A representative glomerulus from her kidney biopsy is shown; several other glomeruli on the core look normal, and electron microscopy shows diffuse foot process fusion.\n\n[[labs 0]]\n\nWhich statement about her disease is most accurate?",
    "choices": [
-    "APOL1 variants are common, and it may resist glucocorticoids",
     "It is typically anti-PLA2R positive and one third remit without treatment",
     "It is most often triggered by NSAIDs and responds rapidly to steroids",
+    "APOL1 variants are common, and it may resist glucocorticoids",
     "It is caused by antibodies to the alpha 3 chain of type IV collagen",
     "It reflects alternative pathway complement dysregulation with low C3"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Focal (some glomeruli) and segmental (part of a tuft) sclerosis with foot process fusion is focal segmental glomerulosclerosis (FSGS). It is a histologic lesion rather than one disease, and it causes about half of idiopathic nephrotic syndrome in patients of African descent, often familial with genetic variants such as APOL1, NPHS1 and NPHS2.</p><p>These genetic forms tend to have heavier proteinuria and can resist standard glucocorticoid treatment. About 30% of FSGS recurs in a transplanted kidney. Her negative HIV test removes HIV-associated nephropathy as the secondary cause here.</p>",
-    "table": null,
+    "html": "<p><b>Focal segmental glomerulosclerosis</b> is a histologic lesion rather than one disease: some glomeruli (focal) show sclerosis of part of the tuft (segmental), with <b>diffuse foot process fusion</b> on electron microscopy. It causes about <b>half of idiopathic nephrotic syndrome in people of African descent</b>, where it is typically familial, most often from <b>APOL1 variants</b>, carries a higher degree of proteinuria, and can be <b>resistant to glucocorticoids</b>. Secondary forms follow reduced renal mass, HIV, COVID-19, bisphosphonates and anabolic steroids, and about 30% recur in a transplanted kidney. This woman has 10.5 g of albuminuria with hypertension, a mother on dialysis in her forties, a negative HIV test, and a biopsy where one segment of the tuft is scarred while other glomeruli are spared.</p><p>The family history matters: familial, APOL1-related FSGS tends to carry heavier proteinuria and can resist standard glucocorticoid treatment.</p>",
+    "table": "<table><tr><th></th><th>Minimal change</th><th>Membranous</th><th>FSGS</th></tr><tr><td>Typical patient</td><td>Children (90% of pediatric cases)</td><td>Adults, male, over 40, white</td><td>Adults of African descent, often APOL1</td></tr><tr><td>Light microscopy</td><td>Normal</td><td>Diffuse GBM thickening, spikes on silver stain</td><td>Focal, segmental sclerosis</td></tr><tr><td>Electron microscopy</td><td>Diffuse foot process loss</td><td>Subepithelial deposits</td><td>Diffuse foot process fusion</td></tr><tr><td>Immunofluorescence</td><td>Negative</td><td>Granular IgG, C3</td><td>Negative</td></tr><tr><td>Secondary causes</td><td>NSAIDs, Hodgkin lymphoma</td><td>SLE, HBV, solid tumors, NSAIDs, gold, penicillamine, captopril</td><td>Reduced renal mass, HIV, COVID-19, bisphosphonates, anabolic steroids</td></tr></table>",
     "why": [
+     "Anti-PLA2R and the rule of thirds describe membranous nephropathy, which thickens loops diffusely rather than scarring segments.",
+     "NSAID triggers and a brisk steroid response describe minimal change disease, which has normal light microscopy.",
      "",
-     "Anti-PLA2R and the rule of thirds describe membranous nephropathy.",
-     "NSAIDs and a brisk steroid response describe minimal change disease.",
-     "Alpha 3 type IV collagen antibodies cause anti-GBM disease, a nephritic syndrome.",
-     "Alternative pathway dysregulation is complement-mediated MPGN."
+     "Antibodies to type IV collagen cause anti-GBM disease, with linear IgG and RPGN rather than nephrotic syndrome.",
+     "Alternative pathway dysregulation is complement-mediated MPGN, which shows tram-tracking and low C3, not segmental sclerosis."
     ],
-    "takeaway": "FSGS causes half of idiopathic nephrotic syndrome in patients of African descent, is often APOL1-related, and can be glucocorticoid resistant.",
+    "takeaway": "FSGS causes half of idiopathic nephrotic syndrome in patients of African descent, is often APOL1-related and familial, and can be glucocorticoid resistant.",
     "topic": "Focal segmental glomerulosclerosis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-PLA2R and the rule of thirds describe membranous nephropathy, which thickens loops diffusely rather than scarring segments.",
+      "if_right": "an older white man with nephrotic syndrome, GBM spikes and subepithelial deposits"
+     },
+     {
+      "choice": 1,
+      "why": "NSAID triggers and a brisk steroid response describe minimal change disease, which has normal light microscopy.",
+      "if_right": "a child or NSAID user with nephrotic syndrome and a normal light microscopy biopsy"
+     },
+     {
+      "choice": 3,
+      "why": "Antibodies to type IV collagen cause anti-GBM disease, with linear IgG and RPGN rather than nephrotic syndrome.",
+      "if_right": "a smoker with hemoptysis, red cell casts and linear IgG staining"
+     },
+     {
+      "choice": 4,
+      "why": "Alternative pathway dysregulation is complement-mediated MPGN, which shows tram-tracking and low C3, not segmental sclerosis.",
+      "if_right": "a patient with tram-tracking, low C3, normal C4 and no infection or autoimmune trigger"
+     }
+    ],
+    "objective": "FSGS accounts for 50% of idiopathic nephrotic syndrome in African individuals, is typically familial (APOL1, NPHS1, NPHS2) and can be resistant to glucocorticoid treatment.",
+    "slides": {
+     "stem": [
+      39,
+      40,
+      41
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      30,
+      28,
+      44,
+      70
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w03-lec14/q03_stem.jpg",
    "labs": [
     [
      [
@@ -181,31 +306,72 @@
    "id": "renal-w03-lec14-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 14 slides",
-   "stem": "A 62-year-old man who smokes cigarettes has 3 weeks of worsening fatigue, dark reddish urine and coughing up blood. Urine microscopy shows dysmorphic red cells and red cell casts. Chest radiograph shows bilateral patchy alveolar opacities. Kidney biopsy shows crescents in most glomeruli.\n\n[[labs 0]]\n\nWhich immunofluorescence pattern and antibody target are most likely?",
+   "stem": "A 62-year-old man who smokes cigarettes has 3 weeks of worsening fatigue, dark reddish urine and coughing up blood. He has no sinus or nasal symptoms. Urine microscopy shows dysmorphic red cells and red cell casts, and a chest radiograph shows bilateral patchy alveolar opacities. Immunofluorescence for IgG on his kidney biopsy is shown.\n\n[[labs 0]]\n\nWhich pairing of antibody target and serum complement is most likely?",
    "choices": [
-    "Granular IgG and C3; streptococcal antigen",
-    "Linear IgG; alpha 3 chain of type IV collagen",
-    "Full house staining; double-stranded DNA",
-    "Little or no staining; proteinase 3",
-    "Mesangial IgA; galactose-deficient IgA1"
+    "Streptococcal antigen in complexes; low C3",
+    "Proteinase 3 on neutrophils; normal complement",
+    "Double-stranded DNA; low C3 and C4",
+    "Alpha 3 chain of type IV collagen; normal complement",
+    "Phospholipase A2 receptor on podocytes; normal complement"
    ],
-   "answer": 1,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Alveolar hemorrhage plus rapidly progressive glomerulonephritis (creatinine tripled in 2 months, crescents) is a pulmonary-renal syndrome. With normal complement and a smoking history, which makes the pulmonary hemorrhage more likely, the best fit is anti-GBM disease (Goodpasture syndrome).</p><p>Circulating IgG targets an antigen in the GBM, the alpha 3 chain of type IV collagen. Because the antigen is laid out evenly along the membrane, immunofluorescence shows a smooth linear IgG pattern. A plasma anti-GBM antibody assay confirms it. Complement is normal, unlike the immune complex diseases.</p>",
-    "table": null,
+    "html": "<p>Immunofluorescence pattern sorts the causes of RPGN. <b>Linear IgG</b> tracing the basement membrane means antibody bound to a <b>normal GBM antigen, the alpha 3 chain of type IV collagen</b>: anti-GBM disease. <b>Granular</b> staining means immune complexes (post-infectious, lupus, IgA, MPGN), and <b>little or no staining</b> means pauci-immune ANCA vasculitis. Anti-GBM disease can present as Goodpasture's pulmonary renal syndrome, with alveolar hemorrhage that is more likely in smokers. Because the antibody binds a fixed structure rather than forming circulating complexes, <b>complement levels stay normal</b>. This smoker has hemoptysis, alveolar opacities, a creatinine that tripled in 2 months, red cell casts, and a smooth ribbon of IgG outlining the loops.</p><p>A plasma anti-GBM antibody assay confirms the diagnosis and should be sent urgently.</p>",
+    "table": "<table><tr><th>Disease</th><th>Immunofluorescence</th><th>Electron microscopy</th><th>Complement</th></tr><tr><td>Anti-GBM</td><td>Linear IgG</td><td>No discrete deposits</td><td>Normal</td></tr><tr><td>Post-infectious GN</td><td>Granular IgG, C3</td><td>Subepithelial humps</td><td>Low</td></tr><tr><td>Proliferative lupus</td><td>Full house</td><td>Subendothelial, mesangial</td><td>Low</td></tr><tr><td>IgA nephropathy</td><td>Mesangial IgA</td><td>Mesangial deposits</td><td>Normal</td></tr><tr><td>MPGN</td><td>Granular Ig and C3, or C3</td><td>Subendothelial, subepithelial, mesangial; tram-tracking</td><td>Low</td></tr><tr><td>Pauci-immune (GPA, MPA, EGPA)</td><td>Little or none</td><td>No deposits</td><td>Normal</td></tr></table>",
     "why": [
-     "Granular deposits against a pathogen describe post-infectious GN, which lowers complement.",
+     "Streptococcal complexes give granular, lumpy staining and low C3 after pharyngitis, not a smooth linear pattern.",
+     "PR3-ANCA disease is pauci-immune, so the biopsy would show little or no IgG, and he has no sinus or nasal disease.",
+     "Anti-dsDNA complexes give granular full house staining with low C3 and C4 in a patient with lupus.",
      "",
-     "Full house staining is lupus nephritis, which lowers complement.",
-     "Pauci-immune staining with PR3 is granulomatosis with polyangiitis, a look-alike pulmonary-renal syndrome but not linear IgG.",
-     "Mesangial IgA is IgA nephropathy, which rarely causes alveolar hemorrhage."
+     "Anti-PLA2R causes nephrotic membranous disease with granular IgG, not RPGN with linear staining."
     ],
-    "takeaway": "Anti-GBM disease is IgG against the alpha 3 chain of type IV collagen, with linear immunofluorescence, normal complement, and pulmonary hemorrhage more likely in smokers.",
+    "takeaway": "Anti-GBM disease is IgG against the alpha 3 chain of type IV collagen, giving linear immunofluorescence with normal complement, and pulmonary hemorrhage is more likely in smokers.",
     "topic": "Anti-GBM disease",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Streptococcal complexes give granular, lumpy staining and low C3 after pharyngitis, not a smooth linear pattern.",
+      "if_right": "an adolescent with hematuria, low C3 and elevated ASO three weeks after a sore throat"
+     },
+     {
+      "choice": 1,
+      "why": "PR3-ANCA disease is pauci-immune, so the biopsy would show little or no IgG, and he has no sinus or nasal disease.",
+      "if_right": "an older adult with nasal crusting, cavitating lung nodules and pauci-immune crescentic GN"
+     },
+     {
+      "choice": 2,
+      "why": "Anti-dsDNA complexes give granular full house staining with low C3 and C4 in a patient with lupus.",
+      "if_right": "a young woman with SLE, red cell casts, low complement and full house staining"
+     },
+     {
+      "choice": 4,
+      "why": "Anti-PLA2R causes nephrotic membranous disease with granular IgG, not RPGN with linear staining.",
+      "if_right": "an older man with nephrotic syndrome, GBM spikes and subepithelial deposits"
+     }
+    ],
+    "objective": "Anti-GBM disease is caused by circulating IgG against the alpha 3 chain of type IV collagen, with linear IgG staining of the GBM on immunofluorescence.",
+    "slides": {
+     "stem": [
+      44,
+      45
+     ],
+     "answer": [
+      44
+     ],
+     "distractors": [
+      47,
+      61,
+      52,
+      30
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
+   "stem_image": "img/renal-w03-lec14/q04_stem.jpg",
    "labs": [
     [
      [
@@ -214,24 +380,14 @@
       "Normal"
      ],
      [
-      "Serum creatinine (now)",
-      "4.2 mg/dL",
-      "0.7 to 1.3 mg/dL"
-     ],
-     [
       "Serum creatinine (2 months ago)",
       "1.3 mg/dL",
       "0.7 to 1.3 mg/dL"
      ],
      [
-      "C3",
-      "130 mg/dL",
-      "90 to 180 mg/dL"
-     ],
-     [
-      "C4",
-      "28 mg/dL",
-      "10 to 40 mg/dL"
+      "Serum creatinine (now)",
+      "4.2 mg/dL",
+      "0.7 to 1.3 mg/dL"
      ]
     ]
    ]
@@ -240,31 +396,79 @@
    "id": "renal-w03-lec14-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 14 slides",
-   "stem": "A 15-year-old boy has painless dark urine and puffy eyelids. Three weeks ago he had a severe sore throat with fever that resolved on its own. Blood pressure is 146/92 mm Hg. Urine microscopy shows dysmorphic red cells and red cell casts.\n\n[[labs 0]]\n\nWhich electron microscopy finding is most characteristic of his disease?",
+   "stem": "A 15-year-old boy has painless dark urine and puffy eyelids. Three weeks ago he had a severe sore throat with fever that resolved on its own. Blood pressure is 146/92 mm Hg. Urine microscopy shows dysmorphic red cells and red cell casts. Light microscopy of his kidney biopsy is shown.\n\n[[labs 0]]\n\nWhich electron microscopy finding is most characteristic of his disease?",
    "choices": [
     "Effacement of foot processes with no deposits",
     "Reduplication of the GBM with tram-tracking",
+    "Large dome-shaped subepithelial humps",
     "Subendothelial deposits with full house staining",
-    "Thin GBM with splitting of the lamina densa",
-    "Large dome-shaped subepithelial humps"
+    "Electron dense deposits confined to the mesangium"
    ],
-   "answer": 4,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria with red cell casts, hypertension and edema 2 to 4 weeks after pharyngitis, a positive anti-streptolysin O (ASO) titer and low C3 define post-streptococcal (post-infectious) glomerulonephritis. Circulating immune complexes against the streptococcal antigen deposit in the glomerulus and activate complement, which is consumed.</p><p>Light microscopy shows diffuse proliferative and exudative GN with neutrophils; immunofluorescence shows granular C3 and IgG; electron microscopy shows the characteristic large dome-shaped subepithelial deposits called humps.</p>",
-    "table": null,
+    "html": "<p><b>Post-streptococcal (post-infectious) GN</b> is caused by circulating immune complexes against a pathogen, classically group A strep, and is most common in children 5 to 12 and adults over 60. It follows pharyngitis after a <b>2 to 4 week latency</b>, which separates it from IgA nephropathy, where hematuria comes during or days after the infection. The biopsy shows <b>diffuse proliferative and exudative GN</b> with neutrophils, granular IgG and C3, and the pathognomonic electron microscopy finding is <b>large dome-shaped subepithelial humps</b>. Complement is consumed, so C3 is low, and ASO is positive. This boy has a nephritic picture 3 weeks after a sore throat, a C3 of 38, and glomeruli on light microscopy packed with cells.</p><p>It remains the most common cause of acute GN worldwide, particularly in developing countries.</p>",
+    "table": "<table><tr><th></th><th>IgA nephropathy</th><th>Post-infectious GN</th></tr><tr><td>Timing after URI</td><td>Days (synpharyngitic)</td><td>2 to 4 weeks</td></tr><tr><td>Complement</td><td>Normal</td><td>Low C3</td></tr><tr><td>Deposits</td><td>Mesangial IgA</td><td>Subepithelial humps, granular C3 and IgG</td></tr></table>",
     "why": [
-     "Foot process effacement without deposits is minimal change disease, a nephrotic disease.",
-     "Tram-tracking is MPGN.",
-     "Subendothelial full house deposits are proliferative lupus nephritis.",
-     "A thin, split GBM is not taught as part of post-infectious GN.",
-     ""
+     "Foot process effacement without deposits is minimal change disease, which is nephrotic without hematuria or low C3.",
+     "Tram-tracking is MPGN, which also lowers complement but follows chronic infection or autoimmune disease, not a recent sore throat.",
+     "",
+     "Subendothelial full house deposits are proliferative lupus, which needs SLE with anti-dsDNA and low C4 as well as C3.",
+     "Mesangial deposits alone are IgA nephropathy, which has normal C3 and hematuria within days of the infection."
     ],
-    "takeaway": "Post-streptococcal GN follows pharyngitis by 2 to 4 weeks, with positive ASO, low C3, and subepithelial humps on electron microscopy.",
+    "takeaway": "Post-streptococcal GN follows pharyngitis by 2 to 4 weeks with low C3, diffuse proliferative GN and large subepithelial humps on electron microscopy.",
     "topic": "Post-streptococcal glomerulonephritis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Foot process effacement without deposits is minimal change disease, which is nephrotic without hematuria or low C3.",
+      "if_right": "a young child with pure nephrotic syndrome and normal light microscopy"
+     },
+     {
+      "choice": 1,
+      "why": "Tram-tracking is MPGN, which also lowers complement but follows chronic infection or autoimmune disease, not a recent sore throat.",
+      "if_right": "an adult with untreated hepatitis C, low C3 and C4 and a double-contour GBM"
+     },
+     {
+      "choice": 3,
+      "why": "Subendothelial full house deposits are proliferative lupus, which needs SLE with anti-dsDNA and low C4 as well as C3.",
+      "if_right": "a young woman with SLE, anti-dsDNA, low C3 and C4 and red cell casts"
+     },
+     {
+      "choice": 4,
+      "why": "Mesangial deposits alone are IgA nephropathy, which has normal C3 and hematuria within days of the infection.",
+      "if_right": "a young man with visible hematuria two days into a cold and normal complement"
+     }
+    ],
+    "objective": "Post-strep GN follows pharyngitis by 2 to 4 weeks, shows diffuse proliferative/exudative GN, granular IgG and C3, large dome-shaped subepithelial humps on electron microscopy, positive ASO and hypocomplementemia.",
+    "slides": {
+     "stem": [
+      47,
+      20
+     ],
+     "answer": [
+      47,
+      50
+     ],
+     "distractors": [
+      28,
+      70,
+      52,
+      65
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec14/q05_fig.jpg",
+     "slide": 50,
+     "caption": "Electron dense subepithelial hump (arrow) on the outer side of the basement membrane in post-infectious GN."
+    }
+   ],
+   "stem_image": "img/renal-w03-lec14/q05_stem.jpg",
    "labs": [
     [
      [
@@ -286,11 +490,6 @@
       "C3",
       "38 mg/dL",
       "90 to 180 mg/dL"
-     ],
-     [
-      "Anti-streptolysin O",
-      "Elevated",
-      "Negative or low"
      ]
     ]
    ]
@@ -310,18 +509,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>She has a nephritic picture (hematuria with casts, hypertension, rising creatinine) with proliferative GN in more than 50% of glomeruli. That is class IV, diffuse proliferative lupus nephritis; class III is the same process in fewer than 50% of glomeruli.</p><p>In proliferative lupus nephritis, anti-DNA immune complexes deposit in the mesangium and the subendothelial space, where they are exposed to the circulation and act as chemoattractants for inflammatory cells. Immunofluorescence is full house (IgG, IgM, IgA, C3, C1q), and complement activation lowers C3 and C4.</p>",
-    "table": null,
+    "html": "<p>Lupus nephritis is classed by biopsy, and the class follows from <b>how many glomeruli proliferate and where the deposits sit</b>. Mesangial deposits give mild disease (classes I and II). <b>Subendothelial deposits</b> sit on the blood side of the GBM, act as chemoattractants for inflammatory cells, and produce the nephritic proliferative classes: <b>class III if under 50%</b> of glomeruli are affected and <b>class IV if over 50%</b>. Subepithelial deposits give class V, membranous, which is nephrotic, and class VI is global sclerosis of over 90% of glomeruli. Proliferative lupus forms anti-DNA immune complexes, stains <b>full house</b> (IgG, IgM, IgA, C3, C1q) and lowers complement. This patient has a nephritic picture, low C3 and C4, high-titer anti-dsDNA, full house staining, and proliferation in 70% of glomeruli.</p><p>Classes III and IV carry the highest risk of progression and are more frequent and severe in patients of African and Hispanic background.</p>",
+    "table": "<table><tr><th>Class</th><th>Light microscopy</th><th>Deposits</th><th>Clinical</th></tr><tr><td>I</td><td>Minimal mesangial</td><td>Few mesangial</td><td>Clinically normal</td></tr><tr><td>II</td><td>Mesangial proliferation</td><td>Mesangial, some subepithelial or subendothelial</td><td>Microscopic hematuria, mild proteinuria</td></tr><tr><td>III</td><td>Proliferative, under 50% of glomeruli</td><td>Subendothelial</td><td>Nephritic</td></tr><tr><td>IV</td><td>Proliferative, over 50% of glomeruli</td><td>Subendothelial</td><td>Nephritic</td></tr><tr><td>V</td><td>Thickened capillaries</td><td>Subepithelial</td><td>Nephrotic</td></tr><tr><td>VI</td><td>Global sclerosis over 90%</td><td>Not the issue</td><td>Advanced kidney disease</td></tr></table>",
     "why": [
-     "Class II gives microscopic hematuria and mild proteinuria, not this degree of nephritis.",
-     "Class III is focal (under 50% of glomeruli) and its deposits are subendothelial.",
-     "Class V is membranous lupus with nephrotic-range proteinuria and subepithelial deposits.",
+     "Class II is mesangial with mild hematuria, not proliferation in 70% of glomeruli with a nephritic picture.",
+     "Class III involves under 50% of glomeruli and has subendothelial, not subepithelial, deposits.",
+     "Class V is membranous and nephrotic, without the proliferation and red cell casts she has.",
      "",
-     "Class VI is global sclerosis of more than 90% of glomeruli with advanced disease."
+     "Class VI is global sclerosis of over 90% of glomeruli, not active proliferation with low complement."
     ],
-    "takeaway": "Class IV lupus nephritis is diffuse (over 50%) proliferative GN with subendothelial deposits, full house staining and low complement.",
+    "takeaway": "Class IV lupus nephritis is proliferative GN in over 50% of glomeruli with subendothelial deposits, full house staining and low complement.",
     "topic": "Proliferative lupus nephritis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Class II is mesangial with mild hematuria, not proliferation in 70% of glomeruli with a nephritic picture.",
+      "if_right": "a lupus patient with microscopic hematuria, mild proteinuria and mesangial expansion only"
+     },
+     {
+      "choice": 1,
+      "why": "Class III involves under 50% of glomeruli and has subendothelial, not subepithelial, deposits.",
+      "if_right": "a lupus patient with proliferative GN in 30% of glomeruli"
+     },
+     {
+      "choice": 2,
+      "why": "Class V is membranous and nephrotic, without the proliferation and red cell casts she has.",
+      "if_right": "a lupus patient with nephrotic syndrome, no hematuria and thickened capillary walls"
+     },
+     {
+      "choice": 4,
+      "why": "Class VI is global sclerosis of over 90% of glomeruli, not active proliferation with low complement.",
+      "if_right": "a lupus patient with advanced CKD and globally sclerosed glomeruli"
+     }
+    ],
+    "objective": "RPS/ISN morphology classification of lupus nephritis (classes I to VI), based on kidney biopsy findings.",
+    "slides": {
+     "stem": [
+      51,
+      52
+     ],
+     "answer": [
+      51
+     ],
+     "distractors": [
+      51,
+      51,
+      51,
+      51
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -374,18 +613,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Palpable purpura on the buttocks and legs with a normal platelet count, abdominal pain, vomiting and intestinal bleeding in a young child is Henoch-Schonlein purpura, an IgA-associated vasculitis most often seen at ages 3 to 8.</p><p>About 30% of children have renal involvement, and the kidney lesion is IgA nephropathy: mesangial IgA deposits that trigger glomerulonephritis. Complement is normal, unlike the immune complex diseases that consume it.</p>",
-    "table": null,
+    "html": "<p><b>Henoch-Schonlein purpura</b> is an <b>IgA-associated vasculitis</b>, the systemic counterpart of IgA nephropathy, seen most often in <b>children 3 to 8 years old</b>. It presents with abdominal pain, vomiting and intestinal bleeding, and a <b>purpuric rash on the buttocks and legs</b>. About 30% of children have kidney involvement, and that involvement is <b>IgA nephropathy</b>: galactose-deficient IgA complexes with IgG depositing in the mesangium. Complement is normal, and platelets are normal, so the purpura is from vasculitis rather than thrombocytopenia. This 6-year-old has crampy abdominal pain, occult GI bleeding, nonblanching purpura in the classic distribution after a cold, a normal platelet count, hematuria and a normal C3.</p><p>A normal platelet count is what makes this a vasculitis rather than a bleeding disorder.</p>",
+    "table": "<table><tr><th>Disease</th><th>Immunofluorescence</th><th>Electron microscopy</th><th>Complement</th></tr><tr><td>Anti-GBM</td><td>Linear IgG</td><td>No discrete deposits</td><td>Normal</td></tr><tr><td>Post-infectious GN</td><td>Granular IgG, C3</td><td>Subepithelial humps</td><td>Low</td></tr><tr><td>Proliferative lupus</td><td>Full house</td><td>Subendothelial, mesangial</td><td>Low</td></tr><tr><td>IgA nephropathy</td><td>Mesangial IgA</td><td>Mesangial deposits</td><td>Normal</td></tr><tr><td>MPGN</td><td>Granular Ig and C3, or C3</td><td>Subendothelial, subepithelial, mesangial; tram-tracking</td><td>Low</td></tr><tr><td>Pauci-immune (GPA, MPA, EGPA)</td><td>Little or none</td><td>No deposits</td><td>Normal</td></tr></table>",
     "why": [
      "",
-     "Linear IgG is anti-GBM disease.",
-     "Subepithelial humps are post-infectious GN, which lowers C3 and has no purpura.",
-     "Full house deposits are lupus nephritis.",
-     "Pauci-immune crescents are ANCA vasculitis, which affects older adults."
+     "Linear IgG is anti-GBM disease, which causes RPGN and lung hemorrhage, not purpura with abdominal pain in a child.",
+     "Humps with C3 are post-infectious GN, which lowers C3 and has no purpuric rash or gut involvement.",
+     "Full house subendothelial deposits are proliferative lupus, which lowers complement in a patient with SLE.",
+     "Pauci-immune crescents are ANCA vasculitis, mostly in older adults, and lack IgA deposits."
     ],
-    "takeaway": "Henoch-Schonlein purpura is an IgA vasculitis of young children whose kidney involvement is IgA nephropathy.",
+    "takeaway": "Henoch-Schonlein purpura is IgA vasculitis of young children with buttock and leg purpura, abdominal pain and GI bleeding, and its kidney lesion is IgA nephropathy.",
     "topic": "Henoch-Schonlein purpura",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Linear IgG is anti-GBM disease, which causes RPGN and lung hemorrhage, not purpura with abdominal pain in a child.",
+      "if_right": "a smoker with hemoptysis and a creatinine that tripled in two months"
+     },
+     {
+      "choice": 2,
+      "why": "Humps with C3 are post-infectious GN, which lowers C3 and has no purpuric rash or gut involvement.",
+      "if_right": "an adolescent with low C3 and red cell casts three weeks after pharyngitis"
+     },
+     {
+      "choice": 3,
+      "why": "Full house subendothelial deposits are proliferative lupus, which lowers complement in a patient with SLE.",
+      "if_right": "a young woman with SLE, anti-dsDNA and low C3 and C4"
+     },
+     {
+      "choice": 4,
+      "why": "Pauci-immune crescents are ANCA vasculitis, mostly in older adults, and lack IgA deposits.",
+      "if_right": "an older adult on hydralazine with P-ANCA and crescentic GN"
+     }
+    ],
+    "objective": "Henoch-Schonlein purpura is an IgA-associated vasculitis of children 3 to 8 years old, with abdominal pain, vomiting, intestinal bleeding and purpura on the buttocks and legs; 30% have renal manifestations (IgA nephropathy).",
+    "slides": {
+     "stem": [
+      69
+     ],
+     "answer": [
+      69,
+      65
+     ],
+     "distractors": [
+      44,
+      47,
+      52,
+      57
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -404,18 +683,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Constitutional symptoms with nasal crusting, sinusitis, oral ulcers and lung disease, plus pauci-immune crescentic GN with normal complement, is granulomatosis with polyangiitis (GPA). It occurs in older adults, is far more common in white patients, and has no sex predominance.</p><p>GPA is distinguished by granuloma formation and about 90% are C-ANCA positive, typically with anti-proteinase 3 (PR3) antibodies. Microscopic polyangiitis shares the systemic and lung features but lacks the upper airway disease and granulomas and is P-ANCA (MPO).</p>",
-    "table": null,
+    "html": "<p>The ANCA vasculitides share a pauci-immune, necrotizing, crescentic GN with normal complement, and are told apart by the organs involved and the antibody. <b>Granulomatosis with polyangiitis</b> involves the <b>upper airway</b> (nasal crusting, sinusitis, oral and nasal ulcers) and the tracheopulmonary tree (cough, hemoptysis), forms <b>granulomas</b>, is far more common in white patients, and is about 90% <b>C-ANCA with anti-PR3</b>. Microscopic polyangiitis lacks granulomas and is P-ANCA, and EGPA brings asthma and eosinophilia. This woman has bloody nasal crusting, sinus pain, oral ulcers, hemoptysis, <b>cavitating lung nodules</b>, crescentic GN with little immune staining and normal complement.</p><p>Upper airway disease plus a pauci-immune GN should prompt an ANCA panel before the biopsy result is back.</p>",
+    "table": "<table><tr><th></th><th>GPA</th><th>MPA</th><th>EGPA</th></tr><tr><td>Clues</td><td>Nasal, oral and airway inflammation</td><td>Hydralazine, PTU, levamisole-laced cocaine</td><td>Asthma, allergic rhinitis, eosinophilia, leukotriene modifiers</td></tr><tr><td>Granulomas</td><td>Yes</td><td>No (necrotizing vasculitis)</td><td>Yes</td></tr><tr><td>ANCA</td><td>90% C-ANCA, anti-PR3</td><td>90% P-ANCA, anti-MPO</td><td>50% both, anti-PR3 and anti-MPO</td></tr></table>",
     "why": [
-     "P-ANCA (MPO) without granulomas is microscopic polyangiitis, which spares the upper airway.",
+     "MPO-ANCA without granulomas is microscopic polyangiitis, which lacks the nasal and sinus disease and cavitating nodules she has.",
      "",
-     "Anti-GBM disease gives linear staining, not a pauci-immune biopsy.",
-     "Asthma and eosinophilia point to eosinophilic granulomatosis with polyangiitis.",
-     "Full house staining is lupus nephritis, which lowers complement."
+     "Anti-GBM disease stains linear IgG, while her biopsy shows little immune staining.",
+     "Asthma with eosinophilia is EGPA, and she has neither.",
+     "Anti-dsDNA with full house staining is lupus nephritis, which lowers complement and is not pauci-immune."
     ],
-    "takeaway": "Granulomatosis with polyangiitis combines upper airway and lung disease with pauci-immune GN, granulomas, and C-ANCA (anti-PR3).",
+    "takeaway": "Granulomatosis with polyangiitis combines upper airway and lung disease with pauci-immune GN, granulomas and C-ANCA (anti-PR3).",
     "topic": "Granulomatosis with polyangiitis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "MPO-ANCA without granulomas is microscopic polyangiitis, which lacks the nasal and sinus disease and cavitating nodules she has.",
+      "if_right": "an older adult on hydralazine with purpura and pauci-immune GN but no sinus disease"
+     },
+     {
+      "choice": 2,
+      "why": "Anti-GBM disease stains linear IgG, while her biopsy shows little immune staining.",
+      "if_right": "a smoker with hemoptysis and linear IgG along the GBM"
+     },
+     {
+      "choice": 3,
+      "why": "Asthma with eosinophilia is EGPA, and she has neither.",
+      "if_right": "a woman with adult-onset asthma, allergic rhinitis and eosinophils over 2,000"
+     },
+     {
+      "choice": 4,
+      "why": "Anti-dsDNA with full house staining is lupus nephritis, which lowers complement and is not pauci-immune.",
+      "if_right": "a young woman with SLE, low C3 and C4 and subendothelial deposits"
+     }
+    ],
+    "objective": "Granulomatosis with polyangiitis: nasal or oral inflammation and tracheopulmonary disease, granuloma formation, 90% C-ANCA positive (anti-PR3).",
+    "slides": {
+     "stem": [
+      61
+     ],
+     "answer": [
+      61
+     ],
+     "distractors": [
+      62,
+      44,
+      63,
+      52
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -434,18 +752,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A crescentic GN with little immunoglobulin or complement on immunofluorescence and normal C3 is pauci-immune, an ANCA-associated vasculitis. Asthma, allergic rhinitis and peripheral eosinophilia, with an association to leukotriene modifying agents, define eosinophilic granulomatosis with polyangiitis (EGPA).</p><p>The slides list granuloma formation in EGPA and note that about half of patients are positive for both C-ANCA and P-ANCA (anti-proteinase 3 and anti-myeloperoxidase). Granulomatosis with polyangiitis shares granulomas but is typically C-ANCA (anti-PR3); microscopic polyangiitis is necrotizing vasculitis without granulomas and typically P-ANCA (anti-MPO).</p>",
+    "html": "<p><b>Eosinophilic granulomatosis with polyangiitis</b> is the ANCA vasculitis of the <b>allergic patient</b>: allergic rhinitis, asthma and <b>peripheral eosinophilia</b>, with a mean age of about 40. It forms <b>granulomas</b>, is associated with <b>leukotriene modifying agents</b>, and about half of patients are <b>positive for both C-ANCA and P-ANCA</b> (anti-PR3 and anti-MPO). Like the other ANCA vasculitides it causes a necrotizing, crescentic, pauci-immune GN with normal complement. This woman has adult-onset asthma, long-standing allergic rhinitis, a leukotriene modifier started last year, eosinophils of 2,400, purpura, and a necrotizing crescentic GN with scant immune staining and a normal C3.</p><p>New purpura and a nephritic sediment in an asthmatic with eosinophilia should raise this diagnosis rather than a drug rash.</p>",
     "table": "<table><tr><th></th><th>GPA</th><th>MPA</th><th>EGPA</th></tr><tr><td>Clues</td><td>Nasal, oral and airway inflammation</td><td>Hydralazine, PTU, levamisole-laced cocaine</td><td>Asthma, allergic rhinitis, eosinophilia, leukotriene modifiers</td></tr><tr><td>Granulomas</td><td>Yes</td><td>No (necrotizing vasculitis)</td><td>Yes</td></tr><tr><td>ANCA</td><td>90% C-ANCA, anti-PR3</td><td>90% P-ANCA, anti-MPO</td><td>50% both, anti-PR3 and anti-MPO</td></tr></table>",
     "why": [
-     "Anti-GBM disease gives linear IgG, which is not pauci-immune, and has no link to asthma or eosinophilia.",
+     "Anti-GBM disease stains linear IgG, while her biopsy shows scant immune staining.",
      "",
-     "Necrotizing vasculitis without granulomas with P-ANCA is microscopic polyangiitis, not the asthma and eosinophilia picture.",
-     "Full house staining with anti-dsDNA is lupus nephritis, an immune complex GN with low complement.",
-     "Mesangial IgA after an infection is IgA nephropathy, an immune complex disease, not pauci-immune."
+     "Necrotizing vasculitis without granulomas and MPO alone is microscopic polyangiitis, which lacks asthma and eosinophilia.",
+     "Full house staining with anti-dsDNA is lupus nephritis, which lowers complement and is not pauci-immune.",
+     "Mesangial IgA after a URI is IgA nephropathy, which has prominent IgA staining rather than a pauci-immune biopsy."
     ],
-    "takeaway": "EGPA is the pauci-immune vasculitis with asthma, allergic rhinitis and eosinophilia, granulomas, and C-ANCA and P-ANCA both positive in about half.",
+    "takeaway": "EGPA is the pauci-immune vasculitis with asthma, allergic rhinitis and eosinophilia, forming granulomas, linked to leukotriene modifiers, and both C-ANCA and P-ANCA positive in about half.",
     "topic": "Eosinophilic granulomatosis with polyangiitis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-GBM disease stains linear IgG, while her biopsy shows scant immune staining.",
+      "if_right": "a smoker with hemoptysis and linear IgG along the GBM"
+     },
+     {
+      "choice": 2,
+      "why": "Necrotizing vasculitis without granulomas and MPO alone is microscopic polyangiitis, which lacks asthma and eosinophilia.",
+      "if_right": "an older adult on hydralazine with purpura and pauci-immune GN"
+     },
+     {
+      "choice": 3,
+      "why": "Full house staining with anti-dsDNA is lupus nephritis, which lowers complement and is not pauci-immune.",
+      "if_right": "a young woman with SLE, low C3 and C4 and subendothelial deposits"
+     },
+     {
+      "choice": 4,
+      "why": "Mesangial IgA after a URI is IgA nephropathy, which has prominent IgA staining rather than a pauci-immune biopsy.",
+      "if_right": "a young man with visible hematuria two days into a cold"
+     }
+    ],
+    "objective": "Eosinophilic granulomatosis with polyangiitis: allergic rhinitis, asthma, peripheral eosinophilia, association with leukotriene modifying agents, granuloma formation, 50% both C- and P-ANCA positive.",
+    "slides": {
+     "stem": [
+      63
+     ],
+     "answer": [
+      63
+     ],
+     "distractors": [
+      44,
+      62,
+      52,
+      65
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -488,18 +845,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Lytic bone lesions, anemia, high calcium, a monoclonal spike and clonal plasma cells are multiple myeloma. The slides list multiple myeloma under overflow of filtered protein: the plasma cells make so many immunoglobulin light chains that the filtered load overwhelms the tubules and the excess appears in the urine.</p><p>The glomerulus itself looks normal and has no immune deposits, which is the clue that the protein is arriving in excess rather than leaking through a damaged barrier. Myeloma can also cause glomerular deposition disorders (light chain deposition disease, amyloidosis), but those would show deposits on the biopsy.</p>",
-    "table": null,
+    "html": "<p>Not all proteinuria comes from a damaged filter. In <b>overflow proteinuria</b>, the glomerulus is structurally normal, but the plasma carries so much small protein that the <b>filtered load exceeds what the tubules reabsorb</b>. The prototype is <b>multiple myeloma</b>, where clonal plasma cells make excess <b>immunoglobulin light chains</b>. Light chains also cause deposition disorders, but those leave material visible on biopsy, whereas overflow leaves the glomerulus normal. This man has lytic lesions, anemia, hypercalcemia, a monoclonal spike and clonal plasma cells, and 3.1 g of protein with a biopsy that shows <b>normal glomeruli and no immune deposits</b>.</p><p>A heavy proteinuria with a normal biopsy should prompt a search for a circulating monoclonal protein.</p>",
+    "table": "<table><tr><th>Mechanism of proteinuria</th><th>Glomerular structure</th><th>Example</th></tr><tr><td>Podocyte injury, cellular</td><td>Normal LM, foot process effacement</td><td>Minimal change disease</td></tr><tr><td>Podocyte injury, humoral</td><td>Thick loops, subepithelial deposits</td><td>Membranous nephropathy</td></tr><tr><td>Deposition</td><td>Deposited material</td><td>Amyloidosis, light chain deposition disease</td></tr><tr><td>Overflow</td><td>Normal</td><td>Multiple myeloma light chains</td></tr></table>",
     "why": [
-     "Anti-PLA2R membranous nephropathy shows subepithelial IgG and C3 deposits, absent here.",
-     "Immune complex GN shows immunoglobulin and complement deposits and usually a nephritic urine.",
-     "Mononuclear cell podocyte injury (minimal change disease) does not explain myeloma's plasma cell product in the urine.",
+     "Anti-PLA2R membranous disease leaves granular IgG and subepithelial deposits, and his immunofluorescence is negative.",
+     "Immune complexes leave deposits on immunofluorescence and cause inflammation, while his glomeruli are normal with no deposits.",
+     "Cellular podocyte injury would show foot process effacement, and his marrow findings explain the protein without it.",
      "",
-     "Hyaline sclerosis is FSGS; his light microscopy is normal."
+     "Hyaline sclerosis after nephron loss is secondary FSGS, which would show segmental scarring on light microscopy."
     ],
-    "takeaway": "Multiple myeloma causes overflow proteinuria: excess filtered immunoglobulin light chains spill into the urine through a structurally normal glomerulus.",
+    "takeaway": "Multiple myeloma causes overflow proteinuria: filtered light chains exceed tubular reabsorption and spill into the urine through structurally normal glomeruli.",
     "topic": "Overflow proteinuria: immunoglobulin light chains",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-PLA2R membranous disease leaves granular IgG and subepithelial deposits, and his immunofluorescence is negative.",
+      "if_right": "an older man with nephrotic syndrome, GBM spikes and anti-PLA2R antibody"
+     },
+     {
+      "choice": 1,
+      "why": "Immune complexes leave deposits on immunofluorescence and cause inflammation, while his glomeruli are normal with no deposits.",
+      "if_right": "a patient with low complement, red cell casts and granular deposits"
+     },
+     {
+      "choice": 2,
+      "why": "Cellular podocyte injury would show foot process effacement, and his marrow findings explain the protein without it.",
+      "if_right": "a child with pure nephrotic syndrome and diffuse foot process effacement"
+     },
+     {
+      "choice": 4,
+      "why": "Hyaline sclerosis after nephron loss is secondary FSGS, which would show segmental scarring on light microscopy.",
+      "if_right": "a patient with a prior nephrectomy and segmental sclerosis on biopsy"
+     }
+    ],
+    "objective": "Multiple myeloma causes overflow of filtered protein (immunoglobulin light chains).",
+    "slides": {
+     "stem": [
+      42
+     ],
+     "answer": [
+      42
+     ],
+     "distractors": [
+      30,
+      9,
+      28,
+      39
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -538,27 +934,66 @@
    "source_ref": "Written from the 2026-27 Lecture 14 slides",
    "stem": "A 26-year-old woman has 2 weeks of facial and leg edema. For 3 months she has had night sweats, intermittent fevers, a 6-kg weight loss and itching. Exam shows a nontender, rubbery supraclavicular lymph node. Urinalysis shows 4+ protein and no blood. A 24-hour urine collection contains 7.8 g of protein (normal less than 0.15 g), and serum albumin is 2.0 g/dL (3.5 to 5.0 g/dL).\n\nWhich kidney biopsy finding is most likely?",
    "choices": [
-    "Linear IgG staining along the GBM",
-    "Mesangial and subendothelial full house deposits",
-    "Tram-track GBM reduplication on silver stain",
-    "Large subepithelial humps with neutrophils",
-    "Normal light microscopy with effaced foot processes"
+    "Subepithelial deposits with basement membrane spikes",
+    "Linear IgG staining along the basement membrane",
+    "Segmental sclerosis with diffuse foot process fusion",
+    "Normal light microscopy with effaced foot processes",
+    "Large subepithelial humps with neutrophils"
    ],
-   "answer": 4,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Night sweats, fever, weight loss, pruritus and a rubbery supraclavicular node point to Hodgkin lymphoma. Her kidney picture is pure nephrotic syndrome (heavy proteinuria, low albumin, no blood).</p><p>The slides tie minimal change disease to two secondary causes: NSAIDs and Hodgkin lymphoma. Minimal change disease is a cellular-immunity, non-inflammatory podocytopathy, so the biopsy shows normal glomeruli on light microscopy with diffuse foot process effacement on electron microscopy. Solid tumors, in contrast, are linked to membranous nephropathy.</p>",
-    "table": null,
+    "html": "<p>Several nephrotic lesions have <b>secondary causes that pair with specific triggers</b>, and the pairing is often what decides a question. <b>Minimal change disease</b> is related to <b>NSAIDs and Hodgkin lymphoma</b>. Membranous nephropathy is related to solid tumors, SLE, hepatitis B, syphilis and certain drugs. FSGS follows reduced renal mass, HIV, COVID-19, bisphosphonates and anabolic steroids. This young woman has B symptoms (fevers, night sweats, weight loss), pruritus and a <b>rubbery supraclavicular node</b>, the picture of Hodgkin lymphoma, plus pure nephrotic syndrome with 7.8 g of protein and no blood. A lymphoma, not a solid tumor, makes minimal change disease the expected lesion: <b>normal light microscopy</b> with effaced foot processes.</p><p>Nephrotic syndrome in a young adult with B symptoms should prompt a search for lymphoma.</p>",
+    "table": "<table><tr><th></th><th>Minimal change</th><th>Membranous</th><th>FSGS</th></tr><tr><td>Typical patient</td><td>Children (90% of pediatric cases)</td><td>Adults, male, over 40, white</td><td>Adults of African descent, often APOL1</td></tr><tr><td>Light microscopy</td><td>Normal</td><td>Diffuse GBM thickening, spikes on silver stain</td><td>Focal, segmental sclerosis</td></tr><tr><td>Electron microscopy</td><td>Diffuse foot process loss</td><td>Subepithelial deposits</td><td>Diffuse foot process fusion</td></tr><tr><td>Immunofluorescence</td><td>Negative</td><td>Granular IgG, C3</td><td>Negative</td></tr><tr><td>Secondary causes</td><td>NSAIDs, Hodgkin lymphoma</td><td>SLE, HBV, solid tumors, NSAIDs, gold, penicillamine, captopril</td><td>Reduced renal mass, HIV, COVID-19, bisphosphonates, anabolic steroids</td></tr></table>",
     "why": [
-     "Linear IgG is anti-GBM disease, a nephritic, rapidly progressive picture.",
-     "Full house deposits are lupus nephritis, which is not suggested here.",
-     "Tram-tracking is MPGN, linked to monoclonal gammopathy but usually with hematuria and low complement.",
-     "Subepithelial humps are post-infectious glomerulonephritis, a nephritic syndrome.",
-     ""
+     "Subepithelial deposits with spikes are membranous nephropathy, the lesion paired with solid tumors rather than Hodgkin lymphoma.",
+     "Linear IgG is anti-GBM disease, which causes RPGN with hematuria rather than pure nephrotic syndrome.",
+     "Segmental sclerosis is FSGS, linked to reduced renal mass, HIV and anabolic steroids rather than lymphoma.",
+     "",
+     "Humps with neutrophils are post-infectious GN, a nephritic disease with hematuria and low C3."
     ],
-    "takeaway": "Hodgkin lymphoma and NSAIDs are secondary causes of minimal change disease.",
+    "takeaway": "Hodgkin lymphoma and NSAIDs cause minimal change disease, whereas solid tumors cause membranous nephropathy.",
     "topic": "Minimal change disease: secondary causes",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Subepithelial deposits with spikes are membranous nephropathy, the lesion paired with solid tumors rather than Hodgkin lymphoma.",
+      "if_right": "a 68-year-old smoker with a lung mass and nephrotic syndrome"
+     },
+     {
+      "choice": 1,
+      "why": "Linear IgG is anti-GBM disease, which causes RPGN with hematuria rather than pure nephrotic syndrome.",
+      "if_right": "a young smoker with hemoptysis and a rapidly rising creatinine"
+     },
+     {
+      "choice": 2,
+      "why": "Segmental sclerosis is FSGS, linked to reduced renal mass, HIV and anabolic steroids rather than lymphoma.",
+      "if_right": "a bodybuilder using anabolic steroids with nephrotic-range proteinuria"
+     },
+     {
+      "choice": 4,
+      "why": "Humps with neutrophils are post-infectious GN, a nephritic disease with hematuria and low C3.",
+      "if_right": "an adolescent with cola-colored urine and low C3 three weeks after a sore throat"
+     }
+    ],
+    "objective": "Minimal change disease is related to NSAIDs and Hodgkin lymphoma.",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      28
+     ],
+     "distractors": [
+      30,
+      44,
+      39,
+      47
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -577,18 +1012,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Nephrotic syndrome with normal complement, thick capillary loops and subepithelial deposits is membranous nephropathy. In this patient the likely trigger is the lung mass: the slides list solid tumor malignancy among the secondary causes, with SLE, hepatitis B, syphilis, thyroiditis, NSAIDs, gold, penicillamine and captopril.</p><p>The distinction matters because the paired lesion for lymphoma is different: Hodgkin lymphoma goes with minimal change disease, while solid tumors go with membranous nephropathy. An older adult with new membranous nephropathy deserves an age-appropriate search for cancer.</p>",
-    "table": null,
+    "html": "<p>Membranous nephropathy is usually idiopathic, but it also has <b>secondary causes</b>: SLE, hepatitis B, syphilis, thyroiditis, <b>solid tumors</b>, NSAIDs, gold, penicillamine and captopril. The biopsy looks the same either way: thickened capillary loops with <b>subepithelial deposits</b>, so the clinical context decides whether to search for a cause. Malignancy pairs differently by type: <b>solid tumors with membranous</b>, Hodgkin lymphoma with minimal change disease. This 68-year-old has heavy proteinuria (8.4 g), no hematuria, normal complement, weight loss, a heavy smoking history and a <b>spiculated lung mass</b>. With subepithelial deposits on biopsy, the unifying diagnosis is membranous nephropathy secondary to his tumor.</p><p>An older adult with new membranous nephropathy and red flags such as weight loss deserves an age-appropriate cancer search.</p>",
+    "table": "<table><tr><th></th><th>Minimal change</th><th>Membranous</th><th>FSGS</th></tr><tr><td>Typical patient</td><td>Children (90% of pediatric cases)</td><td>Adults, male, over 40, white</td><td>Adults of African descent, often APOL1</td></tr><tr><td>Light microscopy</td><td>Normal</td><td>Diffuse GBM thickening, spikes on silver stain</td><td>Focal, segmental sclerosis</td></tr><tr><td>Electron microscopy</td><td>Diffuse foot process loss</td><td>Subepithelial deposits</td><td>Diffuse foot process fusion</td></tr><tr><td>Immunofluorescence</td><td>Negative</td><td>Granular IgG, C3</td><td>Negative</td></tr><tr><td>Secondary causes</td><td>NSAIDs, Hodgkin lymphoma</td><td>SLE, HBV, solid tumors, NSAIDs, gold, penicillamine, captopril</td><td>Reduced renal mass, HIV, COVID-19, bisphosphonates, anabolic steroids</td></tr></table>",
     "why": [
-     "Minimal change disease is linked to Hodgkin lymphoma and would show no deposits.",
-     "Pauci-immune vasculitis is nephritic, with hematuria, and has no immune deposits.",
-     "FSGS would show segmental scarring, not diffuse subepithelial deposits.",
+     "Minimal change disease pairs with Hodgkin lymphoma and shows no deposits, while his biopsy shows subepithelial deposits.",
+     "Pauci-immune vasculitis is nephritic with crescents and no deposits, not nephrotic with subepithelial deposits.",
+     "FSGS follows reduced nephron mass such as nephrectomy or obesity, not weight loss, and shows sclerosis rather than deposits.",
      "",
-     "IgA nephropathy shows mesangial deposits and usually hematuria."
+     "IgA nephropathy deposits in the mesangium and usually presents with hematuria, which he lacks."
     ],
-    "takeaway": "Solid tumors (and SLE, hepatitis B, NSAIDs) are secondary causes of membranous nephropathy, while Hodgkin lymphoma pairs with minimal change disease.",
+    "takeaway": "Solid tumors are a secondary cause of membranous nephropathy, while Hodgkin lymphoma is a secondary cause of minimal change disease.",
     "topic": "Membranous nephropathy: secondary causes",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Minimal change disease pairs with Hodgkin lymphoma and shows no deposits, while his biopsy shows subepithelial deposits.",
+      "if_right": "a young adult with B symptoms, a rubbery node and normal light microscopy"
+     },
+     {
+      "choice": 1,
+      "why": "Pauci-immune vasculitis is nephritic with crescents and no deposits, not nephrotic with subepithelial deposits.",
+      "if_right": "an older adult with sinus disease, red cell casts and C-ANCA"
+     },
+     {
+      "choice": 2,
+      "why": "FSGS follows reduced nephron mass such as nephrectomy or obesity, not weight loss, and shows sclerosis rather than deposits.",
+      "if_right": "a patient with a prior nephrectomy and segmental sclerosis on biopsy"
+     },
+     {
+      "choice": 4,
+      "why": "IgA nephropathy deposits in the mesangium and usually presents with hematuria, which he lacks.",
+      "if_right": "a young man with visible hematuria during an upper respiratory infection"
+     }
+    ],
+    "objective": "Membranous nephropathy is related to secondary causes: SLE, HBV, syphilis, thyroiditis, malignancies (solid tumor), NSAIDs, gold, penicillamine and captopril.",
+    "slides": {
+     "stem": [
+      30,
+      31
+     ],
+     "answer": [
+      30
+     ],
+     "distractors": [
+      28,
+      57,
+      39,
+      65
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -607,18 +1082,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Two features point to secondary FSGS. First, anabolic steroids are named on the slides as a secondary cause. Second, after nephrectomy his remaining kidney mass is reduced, and the slides list reduced relative renal mass (obesity, nephrectomy, reflux nephropathy, renal agenesis, prematurity, CKD) as a cause: the remaining glomeruli hyperfilter and adapt by scarring.</p><p>The biopsy therefore shows glomerular capillary sclerosis that is focal and segmental on light microscopy with foot process fusion on electron microscopy. Bisphosphonates, HIV and COVID-19 are other secondary causes.</p>",
-    "table": null,
+    "html": "<p>FSGS can be an <b>adaptive response</b> rather than a primary podocyte disease. When nephron mass falls, the remaining glomeruli hyperfilter and scar, so <b>reduced relative renal mass</b> (obesity, nephrectomy, reflux nephropathy, renal agenesis, low birthweight, CKD) is a classic secondary cause. Other secondary causes are HIV-associated nephropathy, COVID-19 podocytopathy, <b>bisphosphonates and anabolic steroids</b>. The lesion is the same as primary FSGS: <b>focal, segmental sclerosis</b> on light microscopy with diffuse foot process fusion on electron microscopy. This bodybuilder has two separate secondary causes, years of injected androgens and a single kidney after donation, along with nephrotic-range proteinuria, hypertension, no red cell casts and normal complement.</p><p>Secondary FSGS has no biomarker that separates it from the primary form, so the history (drugs, nephron mass, infections) is what identifies it.</p>",
+    "table": "<table><tr><th></th><th>Minimal change</th><th>Membranous</th><th>FSGS</th></tr><tr><td>Typical patient</td><td>Children (90% of pediatric cases)</td><td>Adults, male, over 40, white</td><td>Adults of African descent, often APOL1</td></tr><tr><td>Light microscopy</td><td>Normal</td><td>Diffuse GBM thickening, spikes on silver stain</td><td>Focal, segmental sclerosis</td></tr><tr><td>Electron microscopy</td><td>Diffuse foot process loss</td><td>Subepithelial deposits</td><td>Diffuse foot process fusion</td></tr><tr><td>Immunofluorescence</td><td>Negative</td><td>Granular IgG, C3</td><td>Negative</td></tr><tr><td>Secondary causes</td><td>NSAIDs, Hodgkin lymphoma</td><td>SLE, HBV, solid tumors, NSAIDs, gold, penicillamine, captopril</td><td>Reduced renal mass, HIV, COVID-19, bisphosphonates, anabolic steroids</td></tr></table>",
     "why": [
-     "Subepithelial deposits with spikes are membranous nephropathy, not an adaptive lesion.",
-     "Mesangial IgA is IgA nephropathy, which usually presents with hematuria.",
-     "Crescents with linear IgG are anti-GBM disease, a rapidly progressive nephritic picture.",
+     "Subepithelial deposits with spikes are membranous nephropathy, whose secondary causes are SLE, hepatitis B, solid tumors and drugs such as gold, not androgens or nephrectomy.",
+     "Mesangial IgA disease usually presents with hematuria after an upper respiratory infection, not nephrotic syndrome after androgen use.",
+     "Crescents with linear IgG are anti-GBM disease, which causes RPGN with red cell casts, absent here.",
      "",
-     "Light chain deposition is a deposition disorder linked to plasma cell disease, not to these exposures."
+     "Light chain deposition is a deposition disorder of monoclonal gammopathy, and he has no monoclonal protein."
     ],
-    "takeaway": "Secondary FSGS follows reduced renal mass (including nephrectomy and obesity), anabolic steroids, bisphosphonates, HIV and COVID-19.",
+    "takeaway": "Reduced renal mass (including nephrectomy and obesity), anabolic steroids, bisphosphonates, HIV and COVID-19 cause secondary FSGS.",
     "topic": "FSGS: secondary causes",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Subepithelial deposits with spikes are membranous nephropathy, whose secondary causes are SLE, hepatitis B, solid tumors and drugs such as gold, not androgens or nephrectomy.",
+      "if_right": "an older man with a lung mass and nephrotic syndrome"
+     },
+     {
+      "choice": 1,
+      "why": "Mesangial IgA disease usually presents with hematuria after an upper respiratory infection, not nephrotic syndrome after androgen use.",
+      "if_right": "a young man with visible hematuria during a cold"
+     },
+     {
+      "choice": 2,
+      "why": "Crescents with linear IgG are anti-GBM disease, which causes RPGN with red cell casts, absent here.",
+      "if_right": "a smoker with hemoptysis and a creatinine that tripled in two months"
+     },
+     {
+      "choice": 4,
+      "why": "Light chain deposition is a deposition disorder of monoclonal gammopathy, and he has no monoclonal protein.",
+      "if_right": "an older adult with a monoclonal spike, anemia and lytic bone lesions"
+     }
+    ],
+    "objective": "FSGS is related to secondary causes: reduced relative renal mass (obesity, nephrectomy, reflux nephropathy, renal agenesis, low birthweight, CKD), HIVAN, COVID-19, bisphosphonates and anabolic steroids.",
+    "slides": {
+     "stem": [
+      39
+     ],
+     "answer": [
+      39,
+      40
+     ],
+     "distractors": [
+      31,
+      65,
+      44,
+      42
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -637,18 +1152,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hematuria that starts within days of an upper respiratory infection (synpharyngitic), recurs with each infection, and comes with normal complement in a young man is IgA nephropathy, the most common primary GN in developed countries. The short latency is the key contrast with post-infectious GN, which appears 2 to 4 weeks after the infection and lowers C3.</p><p>The mechanism is impaired galactosylation of serum IgA. The abnormal IgA self-aggregates and forms complexes with IgG that deposit in the mesangium and trigger glomerulonephritis.</p>",
+    "html": "<p><b>IgA nephropathy</b> is the most common primary GN in developed countries, peaking in the second and third decades with a male predominance in North America. Its mechanism starts with <b>impaired galactosylation of serum IgA</b>; the abnormal IgA self-aggregates and forms complexes with IgG that <b>deposit in the mesangium</b> and cause GN. About half of episodes accompany an upper respiratory infection, giving <b>synpharyngitic hematuria</b> within days, not weeks. Most patients have microscopic or visible hematuria with mild proteinuria, and complement stays normal. This young man has cola-colored urine <b>2 days into a URI</b>, a prior identical episode with a cold, normal creatinine, normal C3 and C4, and mild proteinuria.</p><p>Recurrent hematuria with colds is the history to elicit, and IgA nephropathy is also associated with liver disease and celiac disease.</p>",
     "table": "<table><tr><th></th><th>IgA nephropathy</th><th>Post-infectious GN</th></tr><tr><td>Timing after URI</td><td>Days (synpharyngitic)</td><td>2 to 4 weeks</td></tr><tr><td>Complement</td><td>Normal</td><td>Low C3</td></tr><tr><td>Deposits</td><td>Mesangial IgA</td><td>Subepithelial humps, granular C3 and IgG</td></tr></table>",
     "why": [
-     "Streptococcal immune complexes cause post-infectious GN, which has a 2 to 4 week latency and low C3.",
+     "Streptococcal complexes cause hematuria 2 to 4 weeks after infection with low C3, while his began within 2 days with normal complement.",
      "",
-     "Anti-GBM disease causes RPGN, not brief recurrent hematuria with normal function.",
-     "ANCA vasculitis causes a rapidly progressive pauci-immune GN with systemic symptoms.",
-     "Anti-PLA2R causes membranous nephropathy, which is nephrotic and lacks hematuria."
+     "Anti-GBM antibody causes RPGN with a rising creatinine and often hemoptysis, while his creatinine is normal.",
+     "ANCA vasculitis gives necrotizing crescentic GN with systemic symptoms and kidney failure, not recurrent self-limited hematuria.",
+     "Anti-PLA2R causes nephrotic membranous disease without hematuria."
     ],
-    "takeaway": "IgA nephropathy causes synpharyngitic hematuria with normal complement, from galactose-deficient IgA complexes depositing in the mesangium.",
+    "takeaway": "IgA nephropathy causes synpharyngitic hematuria with normal complement, from galactose-deficient IgA forming complexes with IgG that deposit in the mesangium.",
     "topic": "IgA nephropathy versus post-infectious GN",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Streptococcal complexes cause hematuria 2 to 4 weeks after infection with low C3, while his began within 2 days with normal complement.",
+      "if_right": "an adolescent with hematuria and low C3 three weeks after a sore throat"
+     },
+     {
+      "choice": 2,
+      "why": "Anti-GBM antibody causes RPGN with a rising creatinine and often hemoptysis, while his creatinine is normal.",
+      "if_right": "a smoker with hemoptysis and a creatinine that tripled in two months"
+     },
+     {
+      "choice": 3,
+      "why": "ANCA vasculitis gives necrotizing crescentic GN with systemic symptoms and kidney failure, not recurrent self-limited hematuria.",
+      "if_right": "an older adult with sinus disease, cavitating nodules and a rising creatinine"
+     },
+     {
+      "choice": 4,
+      "why": "Anti-PLA2R causes nephrotic membranous disease without hematuria.",
+      "if_right": "an older man with 9 g of proteinuria and GBM spikes"
+     }
+    ],
+    "objective": "IgA nephropathy: synpharyngitic hematuria; impaired galactosylation of IgA leads to self-aggregation and complexes with IgG that deposit in the mesangium.",
+    "slides": {
+     "stem": [
+      65
+     ],
+     "answer": [
+      65
+     ],
+     "distractors": [
+      47,
+      44,
+      57,
+      30
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -658,27 +1212,67 @@
    "source_ref": "Written from the 2026-27 Lecture 14 slides",
    "stem": "A 41-year-old man who injects drugs has 10 days of fever and new edema. He is febrile to 39.2 C (102.6 F), has a new holosystolic murmur at the left lower sternal border, and blood cultures grow Staphylococcus aureus. Urine shows dysmorphic red cells and red cell casts.\n\n[[labs 0]]\n\nWhich feature best distinguishes his glomerulonephritis from post-streptococcal glomerulonephritis?",
    "choices": [
-    "The glomerulonephritis occurs during the active infection rather than weeks after it",
-    "The biopsy shows linear rather than granular IgG along the basement membrane",
-    "Complement levels stay normal rather than falling during the illness",
-    "The deposits are pauci-immune rather than immune complex mediated",
-    "Subepithelial humps are absent and replaced by subendothelial deposits"
+    "The biopsy shows linear rather than granular IgG along the GBM",
+    "Complement levels stay normal rather than falling",
+    "It arises during the active infection, not weeks after it",
+    "The deposits are pauci-immune rather than immune complex",
+    "Subendothelial deposits replace the subepithelial humps"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Fever, a new tricuspid murmur and <i>S. aureus</i> bacteremia in a person who injects drugs indicate endocarditis. Nephritic urine with low C3 during that infection is staphylococcus-associated glomerulonephritis, seen mostly in developed countries in adults with diabetes, alcohol use, injection drug use or cancer.</p><p>Biopsy and labs look almost identical to post-streptococcal GN: diffuse proliferative and exudative GN, granular C3 and IgG, subepithelial humps and hypocomplementemia. The difference is timing. Staphylococcal GN occurs with a concurrent infection, while post-streptococcal GN appears 2 to 4 weeks after the infection has resolved.</p>",
-    "table": null,
+    "html": "<p><b>Staphylococcus-associated GN</b> and post-streptococcal GN are both immune complex diseases against a pathogen, and on biopsy they look alike: diffuse proliferative and exudative GN with neutrophils, <b>granular IgG and C3</b>, large <b>subepithelial humps</b>, and hypocomplementemia. What separates them is <b>timing and setting</b>. Post-streptococcal GN follows pharyngitis after a 2 to 4 week latency, mostly in children. Staphylococcal GN occurs <b>with a concurrent infection</b> such as endocarditis, cellulitis, skin ulcers or osteomyelitis, in adults with risks such as diabetes, alcoholism, IV drug use or cancer. This man who injects drugs has active <i>S. aureus</i> bacteremia with a new murmur, a nephritic sediment, low C3 and a negative ASO while the infection is still under way.</p><p>Asking whether the infection is still active is the fastest way to tell the two apart at the bedside.</p>",
+    "table": "<table><tr><th></th><th>Post-streptococcal GN</th><th>Staphylococcus-associated GN</th></tr><tr><td>Timing</td><td>2 to 4 weeks after pharyngitis</td><td>During the active infection</td></tr><tr><td>Typical patient</td><td>Children 5 to 12, adults over 60</td><td>Adults with diabetes, alcoholism, IV drug use, cancer</td></tr><tr><td>Infection</td><td>Group A strep pharyngitis</td><td>Endocarditis, cellulitis, skin ulcers, osteomyelitis</td></tr><tr><td>Biopsy</td><td>Granular IgG and C3, subepithelial humps</td><td>Granular IgG and C3, subepithelial humps</td></tr><tr><td>Complement</td><td>Low</td><td>Low</td></tr></table>",
     "why": [
+     "Both diseases are immune complex mediated with granular staining; linear IgG would mean anti-GBM disease.",
+     "His C3 is low, and both infection-related GNs consume complement.",
      "",
-     "Linear IgG is anti-GBM disease; both infection-related forms are granular.",
-     "Both forms lower complement, as his C3 shows.",
-     "Both are immune complex diseases, not pauci-immune.",
-     "Subepithelial humps are seen in both forms."
+     "Both diseases deposit immune complexes; pauci-immune GN is the ANCA vasculitides.",
+     "Both diseases share subepithelial humps; subendothelial deposits are typical of proliferative lupus."
     ],
-    "takeaway": "Staphylococcus-associated GN mirrors post-streptococcal GN (humps, low C3) but occurs during a concurrent infection such as endocarditis.",
+    "takeaway": "Staphylococcus-associated GN mirrors post-streptococcal GN on biopsy and in low C3, but it occurs during a concurrent infection such as endocarditis rather than weeks later.",
     "topic": "Staphylococcus-associated glomerulonephritis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Both diseases are immune complex mediated with granular staining; linear IgG would mean anti-GBM disease.",
+      "if_right": "a smoker with hemoptysis, RPGN and linear IgG along the GBM"
+     },
+     {
+      "choice": 1,
+      "why": "His C3 is low, and both infection-related GNs consume complement.",
+      "if_right": "a patient with normal complement and hematuria during a cold, pointing to IgA nephropathy"
+     },
+     {
+      "choice": 3,
+      "why": "Both diseases deposit immune complexes; pauci-immune GN is the ANCA vasculitides.",
+      "if_right": "an older adult on hydralazine with crescentic GN and little immune staining"
+     },
+     {
+      "choice": 4,
+      "why": "Both diseases share subepithelial humps; subendothelial deposits are typical of proliferative lupus.",
+      "if_right": "a young woman with SLE, anti-dsDNA and full house subendothelial deposits"
+     }
+    ],
+    "objective": "Staphylococcus-associated GN occurs with a concurrent infection (endocarditis, cellulitis and skin ulcers, osteomyelitis) and otherwise mirrors post-infectious GN.",
+    "slides": {
+     "stem": [
+      48
+     ],
+     "answer": [
+      48,
+      47
+     ],
+     "distractors": [
+      44,
+      48,
+      57,
+      52
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -726,18 +1320,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Crescentic, necrotizing GN with little or no immune staining and normal complement is pauci-immune (ANCA-associated) GN. Among the three ANCA vasculitides, the absence of upper airway disease argues against granulomatosis with polyangiitis, and the absence of asthma and eosinophilia argues against eosinophilic granulomatosis with polyangiitis.</p><p>That leaves microscopic polyangiitis, which the slides associate with hydralazine, propylthiouracil and levamisole-laced cocaine and describe as a necrotizing vasculitis, about 90% P-ANCA positive with anti-myeloperoxidase (MPO) antibodies.</p>",
-    "table": null,
+    "html": "<p>The <b>pauci-immune</b> GNs are the ANCA-associated vasculitides: necrotizing, crescentic GN with <b>little or no immunoglobulin or complement</b> on immunofluorescence and normal serum complement. All three share fatigue, fever, weight loss, arthralgias and purpura; the extra clues separate them. Granulomatosis with polyangiitis adds nasal, oral and airway inflammation with granulomas and C-ANCA. EGPA adds asthma, allergic rhinitis and eosinophilia. <b>Microscopic polyangiitis</b> has no granulomas, is about 90% <b>P-ANCA (anti-MPO)</b>, and is associated with <b>hydralazine</b>, PTU and levamisole-laced cocaine. This man on hydralazine has constitutional symptoms, purpura, RPGN, normal complement and a pauci-immune biopsy, with no sinus disease or asthma.</p><p>Hydralazine is a trap here because it also causes drug-induced lupus, but the pauci-immune biopsy and normal complement point to ANCA vasculitis instead.</p>",
+    "table": "<table><tr><th></th><th>GPA</th><th>MPA</th><th>EGPA</th></tr><tr><td>Clues</td><td>Nasal, oral and airway inflammation</td><td>Hydralazine, PTU, levamisole-laced cocaine</td><td>Asthma, allergic rhinitis, eosinophilia, leukotriene modifiers</td></tr><tr><td>Granulomas</td><td>Yes</td><td>No (necrotizing vasculitis)</td><td>Yes</td></tr><tr><td>ANCA</td><td>90% C-ANCA, anti-PR3</td><td>90% P-ANCA, anti-MPO</td><td>50% both, anti-PR3 and anti-MPO</td></tr></table>",
     "why": [
-     "C-ANCA (PR3) is typical of granulomatosis with polyangiitis, which involves the nose and sinuses.",
-     "Anti-GBM disease gives linear IgG staining, not a pauci-immune biopsy.",
+     "PR3-ANCA is the GPA pattern, and he has no nasal, sinus or airway disease.",
+     "Anti-GBM disease stains linear IgG, while his biopsy shows little or no immune staining.",
      "",
-     "Anti-histone antibodies mark drug-induced lupus, which shows immune complex deposits, not pauci-immune GN.",
-     "Mixed ANCA with eosinophilia describes eosinophilic granulomatosis with polyangiitis."
+     "Drug-induced lupus forms immune complexes that would stain on immunofluorescence, unlike his pauci-immune biopsy.",
+     "Dual ANCA with eosinophilia is EGPA, which needs asthma and allergic rhinitis."
     ],
-    "takeaway": "Microscopic polyangiitis is a pauci-immune necrotizing vasculitis, P-ANCA (anti-MPO) positive, associated with hydralazine, PTU and levamisole-laced cocaine.",
+    "takeaway": "Microscopic polyangiitis is a pauci-immune necrotizing vasculitis without granulomas, usually P-ANCA (anti-MPO), and linked to hydralazine, PTU and levamisole-laced cocaine.",
     "topic": "Microscopic polyangiitis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "PR3-ANCA is the GPA pattern, and he has no nasal, sinus or airway disease.",
+      "if_right": "an older adult with nasal crusting, sinusitis and cavitating lung nodules"
+     },
+     {
+      "choice": 1,
+      "why": "Anti-GBM disease stains linear IgG, while his biopsy shows little or no immune staining.",
+      "if_right": "a smoker with hemoptysis and linear IgG along the GBM"
+     },
+     {
+      "choice": 3,
+      "why": "Drug-induced lupus forms immune complexes that would stain on immunofluorescence, unlike his pauci-immune biopsy.",
+      "if_right": "a patient on procainamide with arthralgias, ANA and subendothelial immune deposits"
+     },
+     {
+      "choice": 4,
+      "why": "Dual ANCA with eosinophilia is EGPA, which needs asthma and allergic rhinitis.",
+      "if_right": "a woman with adult-onset asthma, eosinophilia and a leukotriene modifier"
+     }
+    ],
+    "objective": "Microscopic polyangiitis is a necrotizing vasculitis, 90% P-ANCA positive (anti-MPO), associated with hydralazine, PTU and levamisole-laced cocaine.",
+    "slides": {
+     "stem": [
+      62
+     ],
+     "answer": [
+      62
+     ],
+     "distractors": [
+      61,
+      44,
+      52,
+      63
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -756,20 +1389,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A double-contour (tram-track) GBM, mesangial proliferation and deposits in all three locations are membranoproliferative GN (MPGN), a pattern of injury secondary to a non-renal disease. Chronic hepatitis C is a classic trigger, along with hepatitis B, monoclonal gammopathy and autoimmune disease such as SLE.</p><p>Her C4 is low as well as C3. A low C4 means activation of the classical (or lectin) pathway, which fits immune-complex mediated MPGN: complexes activate the classical cascade and complement is consumed in the glomerular inflammation. In complement-mediated MPGN the alternative pathway is the driver, so C3 falls while C4 is usually preserved.</p>",
-    "table": null,
+    "html": "<p>Low serum complement in GN means <b>consumption</b>: complement is activated as part of glomerular inflammation and used up faster than it is made. Which component falls points to the pathway. <b>Low C4 means the classical (or lectin) pathway</b>, which immune complexes trigger; <b>low C3 alone means the alternative pathway</b>. The immune complex GNs that lower complement are post-infectious GN, staphylococcal GN, lupus nephritis, MPGN and cryoglobulinemic GN. <b>Immune complex MPGN</b> follows chronic infection (hepatitis B and C, parasites), monoclonal gammopathy or autoimmune disease, and shows mesangial proliferation, tram-tracking and deposits in subendothelial, subepithelial and mesangial sites. This woman with untreated hepatitis C has exactly that biopsy, a nephritic sediment, and <b>both C3 and C4 low</b>, the signature of classical pathway consumption by viral immune complexes.</p><p>A low C4 is the clue that separates immune complex MPGN from the complement-mediated form.</p>",
+    "table": "<table><tr><th>Pattern</th><th>Pathway</th><th>Example</th></tr><tr><td>Low C3 and low C4</td><td>Classical (or lectin), immune complexes</td><td>Lupus nephritis, immune complex MPGN, cryoglobulinemic GN</td></tr><tr><td>Low C3, normal C4</td><td>Alternative</td><td>Complement-mediated MPGN; post-infectious GN</td></tr><tr><td>Normal C3 and C4</td><td>None consumed</td><td>IgA nephropathy, anti-GBM, pauci-immune GN, membranous</td></tr></table>",
     "why": [
-     "Hypocomplementemia in GN reflects consumption, not urinary loss.",
-     "Inherited deficiency is not how the slides explain MPGN hypocomplementemia.",
-     "Alternative pathway disease would lower C3 but spare C4; her C4 is low.",
-     "The slides explain low complement by consumption in the glomerulus, not reduced synthesis.",
+     "Complement falls from consumption in the glomerulus, not urinary loss, and her proteinuria is not nephrotic range.",
+     "Her deposits come from a known chronic infection, and an inherited deficiency would not explain viral immune complexes.",
+     "Alternative pathway disease lowers C3 with a normal C4 and has no immune complex trigger; her C4 is low and she has hepatitis C.",
+     "Low complement in GN reflects activation and consumption, not reduced synthesis.",
      ""
     ],
-    "takeaway": "Immune-complex MPGN (hepatitis C, hepatitis B, monoclonal gammopathy, SLE) shows tram-tracking and low C3 and C4 from classical pathway consumption.",
+    "takeaway": "Immune complex MPGN (hepatitis C or B, monoclonal gammopathy, autoimmune disease) shows tram-tracking and low C3 and C4 from classical pathway consumption.",
     "topic": "Membranoproliferative GN",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Complement falls from consumption in the glomerulus, not urinary loss, and her proteinuria is not nephrotic range.",
+      "if_right": "a question asking why antithrombin falls in nephrotic syndrome"
+     },
+     {
+      "choice": 1,
+      "why": "Her deposits come from a known chronic infection, and an inherited deficiency would not explain viral immune complexes.",
+      "if_right": "a question asking which deficiency predisposes to recurrent infection rather than GN"
+     },
+     {
+      "choice": 2,
+      "why": "Alternative pathway disease lowers C3 with a normal C4 and has no immune complex trigger; her C4 is low and she has hepatitis C.",
+      "if_right": "a young patient with MPGN, low C3, normal C4 and no infection or autoimmune disease"
+     },
+     {
+      "choice": 3,
+      "why": "Low complement in GN reflects activation and consumption, not reduced synthesis.",
+      "if_right": "a question asking about synthetic function in advanced cirrhosis"
+     }
+    ],
+    "objective": "Hypocomplementemia results from activation and consumption of complement: low C4 reflects the classical or lectin pathway, low C3 the alternative pathway.",
+    "slides": {
+     "stem": [
+      70
+     ],
+     "answer": [
+      74,
+      70
+     ],
+     "distractors": [
+      7,
+      74,
+      70,
+      74
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec14/q17_fig.jpg",
+     "slide": 73,
+     "caption": "Complement pathways: C4 is consumed by the classical and lectin pathways, C3 by the alternative pathway and amplification loop."
+    }
+   ],
    "labs": [
     [
      [
@@ -820,18 +1499,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A positive ANA with arthralgias, fever and a proliferative GN with subendothelial deposits is lupus nephritis. In a man on procainamide, the slides' list of drugs that cause drug-induced lupus nephritis applies: minocycline, hydralazine, isoniazid and procainamide.</p><p>The serology separates drug-induced from idiopathic lupus. Drug-induced lupus nephritis has anti-histone antibodies present and anti-double-stranded DNA (dsDNA) antibodies absent. Idiopathic proliferative lupus nephritis is ANA positive with anti-Smith and anti-dsDNA antibodies present.</p>",
-    "table": null,
+    "html": "<p>Proliferative lupus nephritis is an <b>anti-DNA immune complex</b> disease: ANA, anti-Smith and anti-dsDNA are present, deposits sit in the mesangium and subendothelial space, staining is full house and complement is consumed. A <b>drug-induced form</b> follows <b>minocycline, hydralazine, isoniazid or procainamide</b>, and its serology differs in one decisive way: <b>anti-histone antibodies are present and anti-dsDNA is absent</b>. The biopsy can look like idiopathic proliferative lupus, so the drug history and serology make the distinction. This man has taken procainamide for 2 years and now has arthralgias, fever, new hypertension, a nephritic sediment, a strongly positive ANA, and proliferative GN with subendothelial deposits.</p><p>An anti-histone positive, anti-dsDNA negative panel in a patient on one of these drugs points to the medication as the cause.</p>",
+    "table": "<table><tr><th></th><th>Idiopathic proliferative lupus</th><th>Drug-induced lupus</th></tr><tr><td>Trigger</td><td>None</td><td>Minocycline, hydralazine, isoniazid, procainamide</td></tr><tr><td>ANA</td><td>Positive</td><td>Positive</td></tr><tr><td>Anti-dsDNA</td><td>Present</td><td>Absent</td></tr><tr><td>Anti-histone</td><td>Not the marker</td><td>Present</td></tr><tr><td>Anti-Smith</td><td>Positive</td><td>Not the marker</td></tr></table>",
     "why": [
-     "Anti-dsDNA positive with anti-histone negative is the pattern of idiopathic lupus, not drug-induced disease.",
-     "Anti-dsDNA and anti-Smith together point to idiopathic systemic lupus erythematosus.",
+     "Anti-dsDNA without anti-histone is the idiopathic SLE pattern, which ignores his 2 years of procainamide.",
+     "Anti-dsDNA with anti-Smith marks idiopathic SLE, while drug-induced lupus lacks anti-dsDNA.",
      "",
-     "Anti-PLA2R marks idiopathic membranous nephropathy, a nephrotic disease without proliferation.",
-     "Drug-associated P-ANCA (hydralazine, PTU) causes microscopic polyangiitis, which is pauci-immune and lacks subendothelial deposits."
+     "Anti-PLA2R marks membranous nephropathy, which is nephrotic, while he has proliferative GN with a nephritic sediment.",
+     "P-ANCA disease is pauci-immune, while his biopsy shows subendothelial immune deposits."
     ],
     "takeaway": "Drug-induced lupus nephritis (minocycline, hydralazine, isoniazid, procainamide) is anti-histone positive and anti-dsDNA negative.",
     "topic": "Drug-induced lupus nephritis",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-dsDNA without anti-histone is the idiopathic SLE pattern, which ignores his 2 years of procainamide.",
+      "if_right": "a young woman with no drug exposure and lupus nephritis"
+     },
+     {
+      "choice": 1,
+      "why": "Anti-dsDNA with anti-Smith marks idiopathic SLE, while drug-induced lupus lacks anti-dsDNA.",
+      "if_right": "a young Hispanic woman with SLE, full house staining and low complement"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-PLA2R marks membranous nephropathy, which is nephrotic, while he has proliferative GN with a nephritic sediment.",
+      "if_right": "an older man with nephrotic syndrome and GBM spikes"
+     },
+     {
+      "choice": 4,
+      "why": "P-ANCA disease is pauci-immune, while his biopsy shows subendothelial immune deposits.",
+      "if_right": "a patient on hydralazine with crescentic GN and little immune staining"
+     }
+    ],
+    "objective": "Drug-induced lupus nephritis (minocycline, hydralazine, isoniazid, procainamide): anti-histone antibody present, anti-dsDNA antibody absent.",
+    "slides": {
+     "stem": [
+      52
+     ],
+     "answer": [
+      52
+     ],
+     "distractors": [
+      52,
+      52,
+      30,
+      62
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -874,18 +1592,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Tram-tracking with mesangial proliferation and deposits in all three locations is a membranoproliferative GN (MPGN) pattern. The slides split MPGN into two types by complement pathway: immune-complex mediated MPGN (infection, monoclonal gammopathy, autoimmune disease) activates the classical pathway, while complement-mediated MPGN reflects dysregulation and activation of the alternative pathway.</p><p>His labs separate them. A low C4 signals classical or lectin pathway activation; a low C3 signals alternative pathway activation. His C3 is very low with a normal C4, and every screen for an immune-complex trigger (hepatitis B and C, a monoclonal protein, ANA) is negative. The sore throat is a red herring: ASO is negative, and post-streptococcal GN shows diffuse proliferation with humps, not tram-tracking.</p>",
-    "table": null,
+    "html": "<p><b>MPGN is a pattern of injury</b>, not one disease: mesangial proliferation, tram-tracking of the GBM, and deposits in subendothelial, subepithelial and mesangial sites, with hypocomplementemia in both of its types. The types are defined by the complement pathway. <b>Immune complex MPGN</b> activates the <b>classical pathway</b>, so C4 falls, and it follows hepatitis B or C, chronic infection, monoclonal gammopathy or autoimmune disease. <b>Complement-mediated MPGN</b> comes from dysregulated activation of the <b>alternative pathway</b>, which consumes C3 while sparing C4. This young man has the MPGN pattern with a <b>C3 of 28 and a normal C4</b>, and every immune complex trigger was checked and is negative: hepatitis serologies, SPEP and ANA. The sore throat is a lure; ASO is negative and post-streptococcal GN would give humps, not tram-tracking.</p><p>Telling the two apart directs the workup toward complement regulation instead of a hidden infection or clone.</p>",
+    "table": "<table><tr><th></th><th>Immune complex MPGN</th><th>Complement-mediated MPGN</th></tr><tr><td>Pathway</td><td>Classical</td><td>Alternative</td></tr><tr><td>C3</td><td>Low</td><td>Low</td></tr><tr><td>C4</td><td>Low</td><td>Normal</td></tr><tr><td>Triggers</td><td>HBV, HCV, chronic infection, monoclonal gammopathy, SLE, Sjogren's, RA</td><td>Complement dysregulation, no external trigger</td></tr><tr><td>Biopsy</td><td>Tram-tracking, mesangial proliferation, deposits in three sites</td><td>Same pattern</td></tr></table>",
     "why": [
-     "The sore throat tempts this, but ASO is negative and the biopsy is tram-tracking, not diffuse proliferation with humps.",
-     "A monoclonal protein would drive classical pathway activation and lower C4; electrophoresis is negative.",
+     "Post-streptococcal GN gives humps without tram-tracking, and his ASO is negative.",
+     "A monoclonal protein would activate the classical pathway and lower C4, and his SPEP is negative.",
      "",
-     "IgA nephropathy has normal complement and mesangial IgA, not tram-tracking.",
-     "Anti-GBM disease has normal complement and linear IgG, not deposits in three locations."
+     "IgA nephropathy deposits in the mesangium without tram-tracking and keeps complement normal.",
+     "Anti-GBM antibody gives linear IgG with normal complement, not an MPGN pattern with low C3."
     ],
-    "takeaway": "In MPGN, a low C4 points to immune-complex (classical pathway) disease, while low C3 with normal C4 and no trigger points to complement-mediated (alternative pathway) disease.",
+    "takeaway": "In MPGN, low C4 points to immune complex (classical pathway) disease, while low C3 with normal C4 and no trigger points to complement-mediated (alternative pathway) disease.",
     "topic": "Hypocomplementemia: classical versus alternative pathway",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Post-streptococcal GN gives humps without tram-tracking, and his ASO is negative.",
+      "if_right": "an adolescent with positive ASO, low C3 and subepithelial humps after pharyngitis"
+     },
+     {
+      "choice": 1,
+      "why": "A monoclonal protein would activate the classical pathway and lower C4, and his SPEP is negative.",
+      "if_right": "an older adult with an M-spike on SPEP, MPGN and low C3 and C4"
+     },
+     {
+      "choice": 3,
+      "why": "IgA nephropathy deposits in the mesangium without tram-tracking and keeps complement normal.",
+      "if_right": "a young man with visible hematuria during a cold and normal complement"
+     },
+     {
+      "choice": 4,
+      "why": "Anti-GBM antibody gives linear IgG with normal complement, not an MPGN pattern with low C3.",
+      "if_right": "a smoker with hemoptysis, RPGN and linear IgG"
+     }
+    ],
+    "objective": "MPGN has two major types based on complement pathway activation: immune-complex mediated (classical pathway) and complement-mediated (alternative pathway).",
+    "slides": {
+     "stem": [
+      70
+     ],
+     "answer": [
+      70,
+      74
+     ],
+     "distractors": [
+      47,
+      70,
+      65,
+      44
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -933,18 +1691,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Her kidney picture is purely nephrotic: heavy proteinuria, low albumin, edema and hyperlipidemia, with no hematuria, casts, hypertension or loss of function. The high anti-dsDNA tempts toward proliferative disease, but proliferative lupus nephritis (classes III and IV) is nephritic, because its subendothelial deposits sit on the circulation side of the GBM and recruit inflammatory cells.</p><p>A nephrotic presentation instead matches class V (membranous) lupus nephritis: deposits in the subepithelial space injure the podocyte without drawing in inflammatory cells, so the capillary walls thicken and protein leaks without blood. SLE is also listed as a secondary cause of membranous nephropathy for the same reason.</p>",
-    "table": null,
+    "html": "<p>In lupus nephritis the <b>site of the deposit predicts the syndrome</b>, the same rule that governs primary glomerular disease. <b>Subendothelial</b> deposits sit on the blood side of the GBM, attract inflammatory cells, and give the nephritic proliferative classes III and IV. <b>Subepithelial</b> deposits sit outside the GBM, insulated from the circulation, and give <b>class V, membranous lupus nephritis</b>: nephrotic-range proteinuria, thickened capillary walls and little inflammation. SLE is also listed among the secondary causes of membranous nephropathy. This woman with SLE has 6.2 g of protein, an albumin of 2.1, hyperlipidemia, normal blood pressure and creatinine, and <b>no red cells or casts</b>. A high anti-dsDNA confirms lupus but cannot pick the class; the urine does.</p><p>Matching the class to the urine guides treatment, since membranous and proliferative lupus are managed differently.</p>",
+    "table": "<table><tr><th>Class</th><th>Light microscopy</th><th>Deposits</th><th>Clinical</th></tr><tr><td>I</td><td>Minimal mesangial</td><td>Few mesangial</td><td>Clinically normal</td></tr><tr><td>II</td><td>Mesangial proliferation</td><td>Mesangial, some subepithelial or subendothelial</td><td>Microscopic hematuria, mild proteinuria</td></tr><tr><td>III</td><td>Proliferative, under 50% of glomeruli</td><td>Subendothelial</td><td>Nephritic</td></tr><tr><td>IV</td><td>Proliferative, over 50% of glomeruli</td><td>Subendothelial</td><td>Nephritic</td></tr><tr><td>V</td><td>Thickened capillaries</td><td>Subepithelial</td><td>Nephrotic</td></tr><tr><td>VI</td><td>Global sclerosis over 90%</td><td>Not the issue</td><td>Advanced kidney disease</td></tr></table>",
     "why": [
-     "Class IV is diffuse proliferative and nephritic, with hematuria, hypertension and rising creatinine.",
-     "Class III is focal proliferative and also nephritic.",
-     "Class II gives microscopic hematuria and mild proteinuria, not nephrotic syndrome.",
-     "Class VI is advanced sclerosing disease with failing kidney function, not normal creatinine.",
+     "Diffuse proliferation with subendothelial deposits is class IV, which is nephritic with hematuria, casts and usually low complement.",
+     "Focal proliferation with subendothelial deposits is class III, also nephritic with hematuria.",
+     "Mesangial class II gives microscopic hematuria and mild proteinuria, not nephrotic syndrome.",
+     "Class VI is global sclerosis with advanced kidney disease, while her creatinine is normal.",
      ""
     ],
-    "takeaway": "Class V (membranous) lupus nephritis presents as nephrotic syndrome from subepithelial deposits, unlike the nephritic proliferative classes III and IV.",
+    "takeaway": "Class V (membranous) lupus nephritis presents as nephrotic syndrome from subepithelial deposits, unlike the nephritic proliferative classes III and IV with subendothelial deposits.",
     "topic": "Lupus nephritis class V",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Diffuse proliferation with subendothelial deposits is class IV, which is nephritic with hematuria, casts and usually low complement.",
+      "if_right": "a lupus patient with red cell casts, hypertension and proliferation in over half of glomeruli"
+     },
+     {
+      "choice": 1,
+      "why": "Focal proliferation with subendothelial deposits is class III, also nephritic with hematuria.",
+      "if_right": "a lupus patient with red cell casts and proliferation in under half of glomeruli"
+     },
+     {
+      "choice": 2,
+      "why": "Mesangial class II gives microscopic hematuria and mild proteinuria, not nephrotic syndrome.",
+      "if_right": "a lupus patient with microscopic hematuria and protein under 1 g a day"
+     },
+     {
+      "choice": 3,
+      "why": "Class VI is global sclerosis with advanced kidney disease, while her creatinine is normal.",
+      "if_right": "a lupus patient with a long history and end-stage kidney disease"
+     }
+    ],
+    "objective": "Lupus nephritis class V (membranous nephropathy): proteinuria, usually nephrotic range, with thickened glomerular capillaries and subepithelial immune deposits.",
+    "slides": {
+     "stem": [
+      51
+     ],
+     "answer": [
+      51
+     ],
+     "distractors": [
+      51,
+      51,
+      51,
+      51
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

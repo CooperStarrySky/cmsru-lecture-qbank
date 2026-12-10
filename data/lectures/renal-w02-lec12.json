@@ -20,18 +20,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Prevention of acute mountain sickness, paresthesias and drowsiness point to acetazolamide, the prototype carbonic anhydrase inhibitor. Carbonic anhydrase in the proximal convoluted tubule is required to reclaim filtered bicarbonate: in the lumen it turns carbonic acid into carbon dioxide, and inside the cell it re-forms it so bicarbonate can cross to the interstitium.</p><p>Blocking it lets bicarbonate escape into the urine, so serum bicarbonate falls and chloride rises, a normal anion gap metabolic acidosis, the adverse effect that limits its use as a diuretic. Extra sodium reaching the collecting tubule is partly reclaimed in exchange for potassium, which explains her mild hypokalemia.</p>",
-    "table": null,
+    "html": "<p>Proximal tubule cells express <b>carbonic anhydrase</b> both on the luminal surface and inside the cell, and the enzyme is required to reclaim filtered bicarbonate: it dehydrates carbonic acid to CO2 in the lumen and reforms it inside the cell for transport to the interstitium. <b>Acetazolamide</b> blocks this step, so <b>bicarbonate stays in the lumen</b> and is lost in the urine, and the fall in intracellular H+ also slows NHE3 and sodium reabsorption. The result is a <b>hyperchloremic metabolic acidosis</b>. The extra sodium reaching the collecting tubule is partly reabsorbed, which makes the lumen more negative and enhances K+ secretion, a mild <b>potassium wasting</b>. Drowsiness and paresthesias are its CNS effects.</p><p>This trekker took the drug to prevent acute mountain sickness (it lowers CSF production), and her low bicarbonate with high chloride, low potassium, tingling and drowsiness are its expected effects.</p>",
+    "table": "<table><tr><th>Class</th><th>Site and target</th><th>Calcium</th><th>Potassium and acid-base</th></tr><tr><td>Carbonic anhydrase inhibitor (acetazolamide)</td><td>PCT, carbonic anhydrase</td><td>Hypercalciuria (stones)</td><td>Hypokalemia, metabolic acidosis</td></tr><tr><td>Loop (furosemide, ethacrynic acid)</td><td>TAL, NKCC2</td><td>Urinary loss (also Mg)</td><td>Hypokalemic metabolic alkalosis</td></tr><tr><td>Thiazide (hydrochlorothiazide)</td><td>DCT, NCC</td><td>Retained, can cause hypercalcemia</td><td>Hypokalemia, hypomagnesemia</td></tr><tr><td>Potassium-sparing (spironolactone, amiloride)</td><td>Collecting tubule, aldosterone receptor or ENaC</td><td>Not a main effect</td><td>Hyperkalemia, metabolic acidosis</td></tr></table>",
     "why": [
-     "Loop diuretics cause a hypokalemic metabolic alkalosis, not a low bicarbonate.",
+     "NKCC2 blockade by a loop diuretic causes a hypokalemic metabolic alkalosis, not a low bicarbonate.",
      "",
-     "More hydrogen ion secretion would raise serum bicarbonate, the opposite of her labs.",
-     "Aldosterone antagonism causes acidosis but with hyperkalemia, and it is not used for altitude sickness.",
-     "Carbonic anhydrase inhibitors increase ammonia reabsorption, which is why they are avoided in liver failure."
+     "Increased hydrogen ion secretion would raise serum bicarbonate, the opposite of her acidosis.",
+     "Aldosterone blockade causes hyperkalemia with acidosis, but her potassium is low.",
+     "Carbonic anhydrase inhibition increases ammonia reabsorption, and that change raises blood ammonia rather than lowering bicarbonate."
     ],
     "takeaway": "Acetazolamide blocks proximal tubule bicarbonate reclamation, producing a hyperchloremic metabolic acidosis with mild potassium wasting.",
     "topic": "Carbonic anhydrase inhibitors: acid-base effect",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NKCC2 blockade by a loop diuretic causes a hypokalemic metabolic alkalosis, not a low bicarbonate.",
+      "if_right": "a heart failure patient on furosemide with bicarbonate 34 and low potassium"
+     },
+     {
+      "choice": 2,
+      "why": "Increased hydrogen ion secretion would raise serum bicarbonate, the opposite of her acidosis.",
+      "if_right": "a volume-depleted patient on a loop diuretic with metabolic alkalosis from aldosterone"
+     },
+     {
+      "choice": 3,
+      "why": "Aldosterone blockade causes hyperkalemia with acidosis, but her potassium is low.",
+      "if_right": "a patient on spironolactone with potassium 6.0 and a mild metabolic acidosis"
+     },
+     {
+      "choice": 4,
+      "why": "Carbonic anhydrase inhibition increases ammonia reabsorption, and that change raises blood ammonia rather than lowering bicarbonate.",
+      "if_right": "a cirrhotic patient who becomes encephalopathic after starting acetazolamide"
+     }
+    ],
+    "objective": "Understand the relationship between the physiology of renal tubule transport systems and the mechanism of action of drugs that increase urine production",
+    "slides": {
+     "stem": [
+      10,
+      11
+     ],
+     "answer": [
+      9,
+      11
+     ],
+     "distractors": [
+      13,
+      20,
+      33,
+      11
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -79,18 +120,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Loop diuretics cause a hypokalemic metabolic alkalosis: more sodium reaching the collecting system enhances potassium and hydrogen ion secretion, and the contracted volume raises aldosterone. The usual treatment for this kind of alkalosis is saline, but he is still volume overloaded with heart failure, so giving fluid is contraindicated.</p><p>A carbonic anhydrase inhibitor solves both problems. Acetazolamide blocks proximal bicarbonate reabsorption, so bicarbonate leaves in the urine and the alkalosis corrects, and it produces some sodium and water loss as well. The slides name metabolic alkalosis in patients who cannot receive intravascular fluid, such as heart failure, as its first indication.</p>",
-    "table": null,
+    "html": "<p>Loop diuretics cause a <b>hypokalemic metabolic alkalosis</b>: more sodium reaches the collecting system, where K+ and H+ secretion rise, and the volume loss stimulates aldosterone. The usual fix for a contraction alkalosis is saline, but that is <b>contraindicated when intravascular fluid replacement would worsen edema</b>, as in heart failure. <b>Acetazolamide</b> treats the alkalosis in that setting by blocking proximal bicarbonate reabsorption, so bicarbonate is excreted. It also adds a <b>modest natriuresis</b>, so diuresis continues.</p><p>This man is still volume overloaded after 5 days of furosemide, with a bicarbonate of 36, low chloride and an arterial pH of 7.51, so acetazolamide corrects the pH while he keeps losing fluid.</p>",
+    "table": "<table><tr><th>Class</th><th>Site and target</th><th>Calcium</th><th>Potassium and acid-base</th></tr><tr><td>Carbonic anhydrase inhibitor (acetazolamide)</td><td>PCT, carbonic anhydrase</td><td>Hypercalciuria (stones)</td><td>Hypokalemia, metabolic acidosis</td></tr><tr><td>Loop (furosemide, ethacrynic acid)</td><td>TAL, NKCC2</td><td>Urinary loss (also Mg)</td><td>Hypokalemic metabolic alkalosis</td></tr><tr><td>Thiazide (hydrochlorothiazide)</td><td>DCT, NCC</td><td>Retained, can cause hypercalcemia</td><td>Hypokalemia, hypomagnesemia</td></tr><tr><td>Potassium-sparing (spironolactone, amiloride)</td><td>Collecting tubule, aldosterone receptor or ENaC</td><td>Not a main effect</td><td>Hyperkalemia, metabolic acidosis</td></tr></table>",
     "why": [
-     "Saline corrects contraction alkalosis but would worsen his volume overload.",
-     "A thiazide also causes hypokalemia and metabolic alkalosis.",
+     "Saline would correct a chloride-depleted alkalosis but add volume to a patient who is still edematous with crackles.",
+     "A thiazide adds sodium delivery to the collecting duct and worsens the potassium and hydrogen ion loss.",
      "",
-     "Tolvaptan increases free water excretion but does not correct metabolic alkalosis.",
-     "Mannitol expands extracellular volume before diuresis and can cause pulmonary edema in heart failure."
+     "Tolvaptan excretes free water and treats hyponatremia; it does not correct a metabolic alkalosis.",
+     "Mannitol expands extracellular volume before it causes diuresis and can precipitate pulmonary edema in heart failure."
     ],
-    "takeaway": "Acetazolamide treats metabolic alkalosis when saline is contraindicated, such as in heart failure after loop diuresis.",
+    "takeaway": "Acetazolamide treats metabolic alkalosis when saline is contraindicated, as in heart failure after loop diuresis.",
     "topic": "Carbonic anhydrase inhibitors: metabolic alkalosis",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Saline would correct a chloride-depleted alkalosis but add volume to a patient who is still edematous with crackles.",
+      "if_right": "a vomiting patient with metabolic alkalosis, low urine chloride and dry mucous membranes"
+     },
+     {
+      "choice": 1,
+      "why": "A thiazide adds sodium delivery to the collecting duct and worsens the potassium and hydrogen ion loss.",
+      "if_right": "a loop-resistant edematous patient with normal acid-base status needing augmented diuresis"
+     },
+     {
+      "choice": 3,
+      "why": "Tolvaptan excretes free water and treats hyponatremia; it does not correct a metabolic alkalosis.",
+      "if_right": "a heart failure patient with sodium 124 despite fluid restriction"
+     },
+     {
+      "choice": 4,
+      "why": "Mannitol expands extracellular volume before it causes diuresis and can precipitate pulmonary edema in heart failure.",
+      "if_right": "a patient with raised intracranial pressure and no heart disease"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      10
+     ],
+     "distractors": [
+      10,
+      27,
+      43,
+      38
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -138,18 +218,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Furosemide does two things that NSAIDs undo. Part of its effect comes from inducing COX enzymes in the thick ascending limb, macula densa and distal tubule; the resulting PGE2 and PGI2 inhibit sodium reabsorption, dilate the afferent arteriole and increase renal blood flow and GFR. Ibuprofen blocks that prostaglandin synthesis.</p><p>Second, loop diuretics reach NKCC2 from the lumen, after filtration and secretion by organic anion transporters in the proximal tubule. NSAIDs compete for those transporters, so less furosemide reaches its target. Less natriuresis, shown by his falling urine sodium, means fluid reaccumulates.</p>",
+    "html": "<p>Loop diuretics reach NKCC2 from the lumen, so they must be filtered and <b>secreted by organic anion transporters</b> (OAT) in the proximal tubule. They also have a secondary action: they induce COX1 and COX2 in the TAL, macula densa and DCT, and the resulting <b>PGE2 and PGI2</b> inhibit tubular Na+ reabsorption, dilate the afferent arteriole and raise renal blood flow and GFR. <b>NSAIDs blunt loop diuretics</b> in two ways: they <b>block prostaglandin synthesis</b>, and they <b>compete for OAT secretion</b>, so less drug reaches its site.</p><p>This man was stable on furosemide until ibuprofen was added, and his urine sodium fell from 90 to 18 on the same dose while weight and edema rose. Stopping the NSAID is usually the best way to restore the diuretic response.</p>",
     "table": null,
     "why": [
-     "Furosemide is mostly not cleared by hepatic CYP enzymes, and ibuprofen is not an inducer.",
+     "Furosemide is cleared mainly by the kidney with little hepatic metabolism, and ibuprofen is not an enzyme inducer.",
      "",
-     "There is no evidence that NSAIDs upregulate NKCC2; the loss is in drug delivery and prostaglandins.",
-     "NSAIDs do not bind furosemide in the gut.",
-     "The slides attribute the interaction to prostaglandins and organic anion transport, not to aldosterone."
+     "NSAIDs do not upregulate NKCC2; they reduce drug delivery and prostaglandin-mediated natriuresis.",
+     "Ibuprofen does not bind furosemide in the gut, and absorption problems would not depend on starting an NSAID.",
+     "Raised aldosterone would add potassium loss, but the decisive change here is lost drug delivery and prostaglandin effect."
     ],
-    "takeaway": "NSAIDs blunt loop diuretics by blocking prostaglandin synthesis and competing for organic anion transporter secretion into the tubule lumen.",
+    "takeaway": "NSAIDs blunt loop diuretics by blocking prostaglandin synthesis and competing for proximal organic anion transporter secretion into the tubule lumen.",
     "topic": "Loop diuretics: NSAID interaction",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Furosemide is cleared mainly by the kidney with little hepatic metabolism, and ibuprofen is not an enzyme inducer.",
+      "if_right": "a CYP-metabolized loop diuretic given with a drug that induces hepatic CYP enzymes"
+     },
+     {
+      "choice": 2,
+      "why": "NSAIDs do not upregulate NKCC2; they reduce drug delivery and prostaglandin-mediated natriuresis.",
+      "if_right": "a drug that increased NKCC2 expression and made the TAL more avid for sodium"
+     },
+     {
+      "choice": 3,
+      "why": "Ibuprofen does not bind furosemide in the gut, and absorption problems would not depend on starting an NSAID.",
+      "if_right": "a binding resin taken at the same time as the oral diuretic"
+     },
+     {
+      "choice": 4,
+      "why": "Raised aldosterone would add potassium loss, but the decisive change here is lost drug delivery and prostaglandin effect.",
+      "if_right": "a patient with secondary aldosteronism from heart failure needing spironolactone"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      16,
+      17
+     ],
+     "distractors": [
+      18,
+      13,
+      17,
+      29
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -179,26 +299,66 @@
    "stem": "A 61-year-old woman with metastatic breast cancer is admitted with confusion, constipation and polyuria. She is given several liters of intravenous normal saline over the first 12 hours, after which she is euvolemic with good urine output, but her calcium remains high.\n\n[[labs 0]]\n\nWhich diuretic is most appropriate to add, and why?",
    "choices": [
     "Hydrochlorothiazide, because blocking NCC increases calcium excretion",
-    "Acetazolamide, because urinary alkalinization dissolves calcium salts",
+    "Acetazolamide, because alkaline urine keeps calcium salts dissolved",
     "Spironolactone, because aldosterone blockade promotes calcium loss",
     "Mannitol, because osmotic diuresis increases calcium filtration",
-    "Furosemide, because blocking NKCC2 removes the drive for paracellular calcium reabsorption"
+    "Furosemide, because NKCC2 blockade removes the calcium driving force"
    ],
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>After volume repletion, a loop diuretic is the diuretic for acute hypercalcemia. Blocking NKCC2 in the thick ascending limb collapses the lumen-positive voltage that normally drives calcium between the cells into the blood, so calcium stays in the urine and the serum level falls.</p><p>A thiazide does the opposite. Blocking NCC in the distal convoluted tubule lowers intracellular sodium, which speeds the basolateral sodium-calcium exchanger and increases calcium reabsorption; that is why thiazides cause hypercalcemia and are used to prevent calcium stones.</p>",
-    "table": null,
+    "html": "<p>Calcium is reabsorbed in the <b>thick ascending limb</b> paracellularly, driven by the lumen-positive voltage that NKCC2 and ROMK recycling create. <b>Loop diuretics</b> collapse that voltage, so they <b>reduce Ca2+ reabsorption, promote calcium diuresis</b> and lower blood calcium, which makes them a treatment for <b>acute hypercalcemia</b> once volume is restored. <b>Thiazides</b> do the opposite: blocking NCC lowers cell sodium, speeds basolateral Na+/Ca2+ exchange and <b>increases calcium reabsorption</b>, so they can cause hypercalcemia.</p><p>This woman's calcium remains 14.1 after saline has made her euvolemic with good urine output, so adding furosemide is the step that pushes calcium out. Giving it before volume repletion would worsen the dehydration that hypercalcemia causes.</p>",
+    "table": "<table><tr><th>Class</th><th>Site and target</th><th>Calcium</th><th>Potassium and acid-base</th></tr><tr><td>Carbonic anhydrase inhibitor (acetazolamide)</td><td>PCT, carbonic anhydrase</td><td>Hypercalciuria (stones)</td><td>Hypokalemia, metabolic acidosis</td></tr><tr><td>Loop (furosemide, ethacrynic acid)</td><td>TAL, NKCC2</td><td>Urinary loss (also Mg)</td><td>Hypokalemic metabolic alkalosis</td></tr><tr><td>Thiazide (hydrochlorothiazide)</td><td>DCT, NCC</td><td>Retained, can cause hypercalcemia</td><td>Hypokalemia, hypomagnesemia</td></tr><tr><td>Potassium-sparing (spironolactone, amiloride)</td><td>Collecting tubule, aldosterone receptor or ENaC</td><td>Not a main effect</td><td>Hyperkalemia, metabolic acidosis</td></tr></table>",
     "why": [
-     "Thiazides decrease calcium excretion and would raise her calcium further.",
-     "Carbonic anhydrase inhibitors cause hypercalciuria but calcium salts are less soluble in alkaline urine, and they are not used here.",
-     "Spironolactone acts on sodium and potassium in the collecting duct, not calcium handling.",
-     "Mannitol is used for intracranial and intraocular pressure, not hypercalcemia.",
+     "Blocking NCC lowers calcium excretion, so a thiazide would raise her serum calcium further.",
+     "Acetazolamide causes hypercalciuria with stones and does not lower serum calcium usefully.",
+     "Aldosterone blockade spares potassium; it does not meaningfully increase calcium loss.",
+     "Mannitol does not target calcium handling and expands volume before diuresis.",
      ""
     ],
-    "takeaway": "Loop diuretics increase calcium excretion and treat acute hypercalcemia; thiazides reduce calcium excretion.",
+    "takeaway": "Loop diuretics increase calcium excretion and treat acute hypercalcemia after volume repletion; thiazides reduce calcium excretion.",
     "topic": "Loop versus thiazide in hypercalcemia",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Blocking NCC lowers calcium excretion, so a thiazide would raise her serum calcium further.",
+      "if_right": "a recurrent calcium stone former with high urine calcium and normal serum calcium"
+     },
+     {
+      "choice": 1,
+      "why": "Acetazolamide causes hypercalciuria with stones and does not lower serum calcium usefully.",
+      "if_right": "a patient with cystine or uric acid stones who needs urinary alkalinization"
+     },
+     {
+      "choice": 2,
+      "why": "Aldosterone blockade spares potassium; it does not meaningfully increase calcium loss.",
+      "if_right": "a patient with hyperaldosteronism and hypokalemia"
+     },
+     {
+      "choice": 3,
+      "why": "Mannitol does not target calcium handling and expands volume before diuresis.",
+      "if_right": "a patient with raised intracranial pressure after head trauma"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      19
+     ],
+     "answer": [
+      19,
+      14
+     ],
+     "distractors": [
+      23,
+      11,
+      30,
+      37
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -241,20 +401,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A thiazide such as hydrochlorothiazide or chlorthalidone is used to prevent calcium stones in hypercalciuria. Thiazides block the sodium-chloride cotransporter (NCC) on the luminal membrane of the distal convoluted tubule.</p><p>With less sodium entering, intracellular sodium falls, and the basolateral sodium-calcium exchanger runs faster to restore it, pulling more calcium out of the cell into the blood and drawing more calcium in from the lumen. Urinary calcium falls, which prevents stones but can raise serum calcium.</p>",
-    "table": null,
+    "html": "<p><b>Thiazides</b> block the <b>NCC</b> cotransporter on the luminal membrane of the distal convoluted tubule. With less Na+ entering, <b>intracellular sodium falls</b>, and the basolateral <b>Na+/Ca2+ exchanger</b> speeds up to restore it, pulling calcium out of the cell into the blood. That drives more apical calcium entry, so <b>calcium reabsorption increases</b> and urinary calcium drops. This is why thiazides are used for <b>calcium salt kidney stones</b>, and also why they can cause hypercalcemia.</p><p>This man forms calcium oxalate stones with high urine calcium and normal serum calcium and PTH, the patient for whom a thiazide lowers stone risk. A loop diuretic would do the opposite and increase urinary calcium.</p>",
+    "table": "<table><tr><th>Class</th><th>Site and target</th><th>Calcium</th><th>Potassium and acid-base</th></tr><tr><td>Carbonic anhydrase inhibitor (acetazolamide)</td><td>PCT, carbonic anhydrase</td><td>Hypercalciuria (stones)</td><td>Hypokalemia, metabolic acidosis</td></tr><tr><td>Loop (furosemide, ethacrynic acid)</td><td>TAL, NKCC2</td><td>Urinary loss (also Mg)</td><td>Hypokalemic metabolic alkalosis</td></tr><tr><td>Thiazide (hydrochlorothiazide)</td><td>DCT, NCC</td><td>Retained, can cause hypercalcemia</td><td>Hypokalemia, hypomagnesemia</td></tr><tr><td>Potassium-sparing (spironolactone, amiloride)</td><td>Collecting tubule, aldosterone receptor or ENaC</td><td>Not a main effect</td><td>Hyperkalemia, metabolic acidosis</td></tr></table>",
     "why": [
-     "Blocking NKCC2 is the loop diuretic action, which increases urinary calcium.",
+     "NKCC2 blockade collapses the TAL voltage and increases urinary calcium, the opposite of the goal.",
      "Carbonic anhydrase inhibition causes hypercalciuria and promotes calcium stones.",
      "",
-     "ENaC blockers are potassium-sparing diuretics and are not used to lower urinary calcium; triamterene can even cause stones.",
-     "Vaptans increase free water excretion and do not reduce urinary calcium."
+     "ENaC blockers spare potassium in the collecting duct and are not used to lower urine calcium.",
+     "ADH antagonism increases free water excretion and has no calcium-sparing action."
     ],
-    "takeaway": "Thiazides block NCC in the distal convoluted tubule, increasing calcium reabsorption, which prevents calcium stones and can cause hypercalcemia.",
+    "takeaway": "Thiazides block NCC in the DCT; lower cell sodium speeds basolateral Na+/Ca2+ exchange, increasing calcium reabsorption, which prevents calcium stones and can cause hypercalcemia.",
     "topic": "Thiazides and calcium stones",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NKCC2 blockade collapses the TAL voltage and increases urinary calcium, the opposite of the goal.",
+      "if_right": "a patient with acute hypercalcemia who is euvolemic after saline"
+     },
+     {
+      "choice": 1,
+      "why": "Carbonic anhydrase inhibition causes hypercalciuria and promotes calcium stones.",
+      "if_right": "a patient with uric acid or cystine stones who needs urinary alkalinization"
+     },
+     {
+      "choice": 3,
+      "why": "ENaC blockers spare potassium in the collecting duct and are not used to lower urine calcium.",
+      "if_right": "an edematous patient with hypokalemia who needs a potassium-sparing drug"
+     },
+     {
+      "choice": 4,
+      "why": "ADH antagonism increases free water excretion and has no calcium-sparing action.",
+      "if_right": "a patient with SIADH and hyponatremia despite fluid restriction"
+     }
+    ],
+    "objective": "Understand the relationship between the physiology of renal tubule transport systems and the mechanism of action of drugs that increase urine production",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      23,
+      26
+     ],
+     "distractors": [
+      14,
+      11,
+      30,
+      42
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w02-lec12/q05_fig.jpg",
+     "slide": 23,
+     "caption": "Distal convoluted tubule: NCC blocked, lower cell sodium speeds basolateral Na+/Ca2+ exchange and calcium is reabsorbed."
+    }
+   ],
    "labs": [
     [
      [
@@ -290,18 +496,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Thiazides are secreted into the proximal tubule lumen by organic anion transporters, the same pathway that secretes uric acid. The drug competes with urate for that secretory system, so less urate is excreted and serum urate rises, enough here to precipitate gout.</p><p>Mild volume contraction also increases proximal reabsorption, adding to the effect. His rising glucose is a separate thiazide adverse effect (decreased insulin release and tissue glucose use), and the low potassium comes from more sodium reaching the late distal tubule, where it is exchanged for potassium.</p>",
+    "html": "<p>Thiazides reach their target after secretion into the proximal tubule by <b>organic anion transporters</b>, the same system that secretes <b>uric acid</b>, loop diuretics and NSAIDs. Because they <b>compete with urate for secretion</b>, urate is retained and serum levels rise, which can <b>precipitate gout</b>. Thiazides also cause <b>hyperglycemia</b> (decreased insulin release and tissue glucose use), hypokalemia, hypomagnesemia, hypercalcemia and hyperlipidemia. Loop diuretics raise urate by a different route, increased proximal reabsorption during hypovolemia.</p><p>This man's urate rose from 6.8 to 9.4 and his glucose from 96 to 118 within two months of starting hydrochlorothiazide, ending in an attack of podagra with negatively birefringent crystals.</p>",
     "table": null,
     "why": [
-     "Thiazide hyperglycemia comes from reduced insulin release, but that is not how urate rises.",
-     "Thiazides do not stimulate xanthine oxidase.",
-     "Thiazides mildly contract volume; they do not raise GFR or filtered urate.",
-     "Urate is handled in the proximal tubule, not secreted in the collecting duct in response to potassium.",
+     "Thiazides do reduce insulin release, but that explains the high glucose, not increased purine production.",
+     "Thiazides do not stimulate xanthine oxidase; the defect is reduced renal secretion of urate.",
+     "Thiazides lower blood volume and do not raise GFR or urate filtration.",
+     "Urate is secreted proximally, not in the collecting duct, and his potassium is only mildly low.",
      ""
     ],
-    "takeaway": "Thiazides raise serum urate by competing for proximal tubule organic anion secretion and can precipitate gout; they also cause hyperglycemia.",
+    "takeaway": "Thiazides raise serum urate by competing with it for proximal organic anion secretion and can precipitate gout; they also cause hyperglycemia.",
     "topic": "Thiazides: metabolic adverse effects",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Thiazides do reduce insulin release, but that explains the high glucose, not increased purine production.",
+      "if_right": "a patient on a thiazide whose fasting glucose rises and who develops glycosuria"
+     },
+     {
+      "choice": 1,
+      "why": "Thiazides do not stimulate xanthine oxidase; the defect is reduced renal secretion of urate.",
+      "if_right": "a patient with increased urate production from rapid cell turnover"
+     },
+     {
+      "choice": 2,
+      "why": "Thiazides lower blood volume and do not raise GFR or urate filtration.",
+      "if_right": "a drug that increased renal blood flow and GFR"
+     },
+     {
+      "choice": 3,
+      "why": "Urate is secreted proximally, not in the collecting duct, and his potassium is only mildly low.",
+      "if_right": "a loop diuretic that raised urate through volume contraction and increased proximal reabsorption"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      27
+     ],
+     "answer": [
+      24,
+      27
+     ],
+     "distractors": [
+      27,
+      27,
+      26,
+      27
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -344,18 +590,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Gynecomastia on spironolactone comes from off-target action at androgen and progesterone receptors, which share homology with the aldosterone receptor. Eplerenone is a competitive mineralocorticoid receptor antagonist with greater selectivity for that receptor and less activity at androgen and progesterone receptors, so it keeps the aldosterone blockade with fewer adverse effects.</p><p>Eplerenone also has its own heart failure evidence: it improves myocardial perfusion after myocardial infarction with heart failure and lowers mortality. The trade-off is that it is metabolized by CYP3A4, so CYP3A4 inhibitors raise its levels.</p>",
-    "table": null,
+    "html": "<p><b>Spironolactone and eplerenone</b> are competitive antagonists of the aldosterone (mineralocorticoid) receptor, while <b>amiloride and triamterene</b> directly block ENaC. Spironolactone causes <b>gynecomastia</b> through off-target action on <b>androgen and progestin receptors</b>, which share homology with the aldosterone receptor. <b>Eplerenone</b> has <b>greater selectivity for the mineralocorticoid receptor</b>, is less active on androgen and progesterone receptors and has fewer adverse effects. In MI patients with heart failure it improves myocardial perfusion and lowers mortality. Its catch is <b>CYP3A4 metabolism</b>, so CYP3A4 inhibitors raise its levels.</p><p>This man needs continued mineralocorticoid blockade for heart failure after MI but developed painful gynecomastia on spironolactone, so eplerenone keeps the benefit while removing the off-target effect.</p>",
+    "table": "<table><tr><th>Drug</th><th>Action</th><th>Key point</th></tr><tr><td>Spironolactone</td><td>Aldosterone receptor antagonist</td><td>Gynecomastia (androgen, progestin receptors)</td></tr><tr><td>Eplerenone</td><td>Aldosterone receptor antagonist</td><td>More selective; CYP3A4 metabolism</td></tr><tr><td>Amiloride</td><td>ENaC blocker</td><td>Not metabolized, excreted unchanged</td></tr><tr><td>Triamterene</td><td>ENaC blocker</td><td>Hepatic metabolism, active metabolite</td></tr></table>",
     "why": [
      "",
      "Amiloride blocks ENaC directly; it is not an aldosterone receptor antagonist.",
-     "Triamterene is a potassium-sparing ENaC blocker that reduces potassium secretion.",
-     "Eplerenone is metabolized by CYP3A4; amiloride is the one excreted unchanged.",
-     "Thiazides block NCC and do not antagonize aldosterone."
+     "Triamterene still reduces potassium secretion and can cause hyperkalemia; it is also not a receptor antagonist.",
+     "Eplerenone is metabolized by CYP3A4; being excreted unchanged describes amiloride.",
+     "Hydrochlorothiazide blocks NCC and does not antagonize aldosterone or provide the heart failure benefit."
     ],
     "takeaway": "Eplerenone is a more selective mineralocorticoid receptor antagonist than spironolactone and causes less gynecomastia.",
     "topic": "Spironolactone versus eplerenone",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Amiloride blocks ENaC directly; it is not an aldosterone receptor antagonist.",
+      "if_right": "a patient needing potassium sparing without receptor blockade and with liver disease"
+     },
+     {
+      "choice": 2,
+      "why": "Triamterene still reduces potassium secretion and can cause hyperkalemia; it is also not a receptor antagonist.",
+      "if_right": "a patient with liver disease whose ENaC blocker accumulates because its active metabolite is not cleared"
+     },
+     {
+      "choice": 3,
+      "why": "Eplerenone is metabolized by CYP3A4; being excreted unchanged describes amiloride.",
+      "if_right": "amiloride, chosen in liver disease because it is excreted unchanged in urine"
+     },
+     {
+      "choice": 4,
+      "why": "Hydrochlorothiazide blocks NCC and does not antagonize aldosterone or provide the heart failure benefit.",
+      "if_right": "a patient with calcium stones and hypercalciuria"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      31
+     ],
+     "distractors": [
+      30,
+      31,
+      31,
+      23
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -374,18 +659,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Mannitol is the prototype osmotic diuretic, given intravenously to pull water out of cells and lower intracranial or intraocular pressure. Because it distributes rapidly in the extracellular fluid, it first draws water out of cells into the extracellular space, expanding volume and diluting sodium before the kidney has time to excrete it.</p><p>In a patient with heart failure, that sudden expansion can tip him into pulmonary edema, which is why the slides list extracellular volume expansion with hyponatremia as its first adverse effect. Hypernatremia comes later, with excessive use, from loss of solute-free water.</p>",
-    "table": null,
+    "html": "<p>An <b>osmotic diuretic</b> such as <b>mannitol</b> is filtered at the glomerulus but not reabsorbed, so it holds water in the proximal tubule and descending limb. Given intravenously it <b>distributes rapidly in the extracellular fluid</b> and pulls water out of cells, which is how it lowers intracranial and intraocular pressure. That same shift causes <b>extracellular volume expansion</b> and <b>dilutional hyponatremia before diuresis begins</b>. In a patient with <b>heart failure</b>, the sudden rise in volume can precipitate <b>pulmonary edema</b>.</p><p>This man with reduced ejection fraction got a rapid mannitol infusion for raised intracranial pressure and, within 30 minutes and before urine output rose, developed pulmonary edema while his sodium fell from 139 to 133.</p>",
+    "table": "<table><tr><th>Mannitol effect</th><th>Mechanism</th><th>Setting</th></tr><tr><td>Volume expansion, hyponatremia</td><td>Water drawn from cells before diuresis</td><td>Early; pulmonary edema in heart failure</td></tr><tr><td>Hypernatremia, dehydration</td><td>Loss of solute-free water</td><td>Excessive use</td></tr><tr><td>Hyperkalemia</td><td>Rising cell K+ as water leaves cells</td><td>Repeated dosing</td></tr><tr><td>Hyponatremia with high osmolality</td><td>Retained mannitol extracts cell water</td><td>Severe renal impairment</td></tr></table>",
     "why": [
-     "Hypernatremia from free water loss happens later with excessive use; his sodium fell.",
-     "Mannitol does not depress cardiac contractility.",
+     "Free water loss with hypernatremia comes later with excessive use, but his sodium fell.",
+     "Mannitol has no direct negative inotropic action; the edema is from volume expansion.",
      "",
-     "V2 blockade is the vaptan mechanism, not mannitol's.",
-     "Carbonic anhydrase inhibition is the acetazolamide mechanism."
+     "Mannitol does not act on V2 receptors, which mediate water reabsorption in collecting tubules.",
+     "Mannitol does not inhibit carbonic anhydrase, and acidosis would not cause sudden pulmonary edema."
     ],
     "takeaway": "Mannitol expands extracellular volume and lowers sodium before it causes diuresis, which can precipitate pulmonary edema in heart failure.",
     "topic": "Osmotic diuretics: mannitol",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Free water loss with hypernatremia comes later with excessive use, but his sodium fell.",
+      "if_right": "a patient after days of repeated mannitol with sodium 152 and dehydration"
+     },
+     {
+      "choice": 1,
+      "why": "Mannitol has no direct negative inotropic action; the edema is from volume expansion.",
+      "if_right": "a drug that depressed myocardial contractility and lowered cardiac output"
+     },
+     {
+      "choice": 3,
+      "why": "Mannitol does not act on V2 receptors, which mediate water reabsorption in collecting tubules.",
+      "if_right": "a vaptan that blocks V2 receptors to increase free water excretion"
+     },
+     {
+      "choice": 4,
+      "why": "Mannitol does not inhibit carbonic anhydrase, and acidosis would not cause sudden pulmonary edema.",
+      "if_right": "a patient on acetazolamide with a hyperchloremic metabolic acidosis"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of drugs that directly promote water excretion",
+    "slides": {
+     "stem": [
+      37
+     ],
+     "answer": [
+      38
+     ],
+     "distractors": [
+      38,
+      38,
+      42,
+      11
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -423,18 +747,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>An oral glaucoma drug that cuts aqueous humor production is a carbonic anhydrase inhibitor. By blocking bicarbonate reclamation, it makes the urine alkaline. Ammonia is normally trapped in acidic tubular fluid as ammonium and excreted; in alkaline urine more stays as ammonia, which crosses back into the blood.</p><p>The slides list hyperammonemia and hepatic encephalopathy as contraindications for exactly this reason: carbonic anhydrase inhibitors increase ammonia reabsorption and decrease ammonium excretion. In a cirrhotic liver that cannot clear the extra ammonia, encephalopathy follows.</p>",
+    "html": "<p>Normally the kidney excretes acid by trapping ammonia in acidic urine as <b>ammonium</b>, which cannot diffuse back. <b>Carbonic anhydrase inhibitors</b> leave bicarbonate in the tubule and <b>alkalinize the urine</b>, so less NH3 is protonated and trapped. More ammonia is <b>reabsorbed</b> and less NH4+ is excreted, which raises blood ammonia. For that reason these drugs are <b>contraindicated in hyperammonemia and hepatic encephalopathy</b>. Oral carbonic anhydrase inhibitors are used in glaucoma because they decrease aqueous humor production and intraocular pressure.</p><p>This man with cirrhosis started such a glaucoma drug and developed asterixis, a high ammonia, a low bicarbonate and an alkaline urine with no other trigger, which is the drug's renal handling of ammonia unmasking encephalopathy.</p>",
     "table": null,
     "why": [
      "",
-     "The problem is less ammonium excretion, not less ammonia production.",
-     "Hypokalemia can worsen encephalopathy, but the slides tie this contraindication to ammonia handling in alkaline urine.",
-     "Carbonic anhydrase inhibitors are weak diuretics and do not cause this through hepatic blood flow.",
-     "Urea recycling in the medulla is an ADH effect, unrelated to this drug."
+     "The drug does not cut ammonia production; the problem is that alkaline urine fails to trap the ammonia that is made.",
+     "Carbonic anhydrase inhibitors cause only mild potassium wasting, and his ammonia rise is explained by the alkaline urine.",
+     "There is no sign of volume contraction, and this drug is a weak diuretic.",
+     "Urea reabsorption in the inner medulla is an ADH effect that concentrates urine; it does not raise blood ammonia."
     ],
-    "takeaway": "Carbonic anhydrase inhibitors alkalinize the urine, reduce ammonium trapping and are contraindicated in hepatic encephalopathy.",
+    "takeaway": "Carbonic anhydrase inhibitors alkalinize the urine, increase ammonia reabsorption and reduce ammonium excretion, so they are contraindicated in hepatic encephalopathy.",
     "topic": "Carbonic anhydrase inhibitors: contraindication",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The drug does not cut ammonia production; the problem is that alkaline urine fails to trap the ammonia that is made.",
+      "if_right": "a drug that suppressed proximal tubule ammoniagenesis and lowered blood ammonia"
+     },
+     {
+      "choice": 2,
+      "why": "Carbonic anhydrase inhibitors cause only mild potassium wasting, and his ammonia rise is explained by the alkaline urine.",
+      "if_right": "marked hypokalemia from a loop diuretic in a cirrhotic patient"
+     },
+     {
+      "choice": 3,
+      "why": "There is no sign of volume contraction, and this drug is a weak diuretic.",
+      "if_right": "a cirrhotic patient overdiuresed with a loop diuretic who becomes hypotensive"
+     },
+     {
+      "choice": 4,
+      "why": "Urea reabsorption in the inner medulla is an ADH effect that concentrates urine; it does not raise blood ammonia.",
+      "if_right": "a patient given desmopressin whose medullary urea and urine osmolality rise"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      10
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      10,
+      40
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -477,20 +840,66 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>In the thick ascending limb, the Na-K-2Cl cotransporter (NKCC2) brings potassium into the cell, and that potassium leaks back into the lumen through ROMK channels. This recycling makes the lumen positive, and the positive charge pushes calcium and magnesium between the cells into the blood.</p><p>Furosemide blocks NKCC2, so less potassium enters, less recycles through ROMK, the lumen-positive potential collapses and calcium and magnesium stay in the urine. That is why loop diuretics cause hypomagnesemia and urinary calcium loss, the same effect used to treat acute hypercalcemia.</p>",
+    "html": "<p>In the thick ascending limb, <b>NKCC2</b> brings Na+, K+ and 2 Cl- into the cell, and the K+ leaks back into the lumen through <b>ROMK</b>. That recycling creates a <b>lumen-positive potential</b>, the electrochemical force that drives <b>paracellular Mg2+ and Ca2+ reabsorption</b> between cells. A loop diuretic blocks NKCC2, so less K+ recycles, the positive voltage collapses, and Mg2+ and Ca2+ are lost in the urine along with K+. The magnesium and calcium losses are therefore indirect, secondary effects of the primary NKCC2 blockade.</p><p>This woman on high-dose furosemide has low magnesium, low potassium and high urine calcium with PVCs, each explained by <b>loss of the voltage</b> rather than by a magnesium channel. Hypomagnesemia also makes hypokalemia harder to correct, so both are replaced together.</p>",
     "table": null,
     "why": [
-     "Loop diuretics affect magnesium indirectly, through the transepithelial voltage, not by blocking a magnesium channel.",
-     "The problem is loss of the driving force for reabsorption, not a new backleak.",
-     "Increased sodium-calcium exchange is the thiazide mechanism in the distal convoluted tubule and lowers urine calcium.",
+     "Furosemide acts on NKCC2; magnesium crosses the TAL paracellularly, not through a drug-blocked apical channel.",
+     "Magnesium normally moves from lumen to blood here; the loss comes from a missing drive, not a new backleak.",
+     "Upregulated sodium-calcium exchange is the thiazide effect in the DCT, and it retains calcium rather than losing it.",
      "",
-     "ENaC is in the collecting duct and is blocked by amiloride, not furosemide."
+     "ENaC lives in the collecting tubule and its blockers spare potassium; it does not set the TAL voltage."
     ],
-    "takeaway": "Loop diuretics abolish the lumen-positive potential in the thick ascending limb, causing urinary magnesium and calcium loss.",
+    "takeaway": "Loop diuretics block NKCC2, which reduces K+ recycling through ROMK, abolishes the lumen-positive voltage and causes urinary magnesium and calcium loss.",
     "topic": "Loop diuretics: magnesium and calcium wasting",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Furosemide acts on NKCC2; magnesium crosses the TAL paracellularly, not through a drug-blocked apical channel.",
+      "if_right": "a drug that directly inhibited an apical magnesium channel in the distal tubule"
+     },
+     {
+      "choice": 1,
+      "why": "Magnesium normally moves from lumen to blood here; the loss comes from a missing drive, not a new backleak.",
+      "if_right": "a tight junction defect that let reabsorbed magnesium leak back into the lumen"
+     },
+     {
+      "choice": 2,
+      "why": "Upregulated sodium-calcium exchange is the thiazide effect in the DCT, and it retains calcium rather than losing it.",
+      "if_right": "a patient on hydrochlorothiazide with low urine calcium and high-normal serum calcium"
+     },
+     {
+      "choice": 4,
+      "why": "ENaC lives in the collecting tubule and its blockers spare potassium; it does not set the TAL voltage.",
+      "if_right": "a patient on amiloride with hyperkalemia and a less negative collecting duct lumen"
+     }
+    ],
+    "objective": "Understand the relationship between the physiology of renal tubule transport systems and the mechanism of action of drugs that increase urine production",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      12,
+      14
+     ],
+     "distractors": [
+      14,
+      12,
+      23,
+      30
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w02-lec12/q10_fig.jpg",
+     "slide": 14,
+     "caption": "Thick ascending limb: the X marks show NKCC2 blocked, K+ recycling through ROMK reduced and the lumen-positive drive for Mg and Ca lost."
+    }
+   ],
    "labs": [
     [
      [
@@ -525,31 +934,90 @@
    "id": "renal-w02-lec12-q11",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 12 slides",
-   "stem": "A 74-year-old man with heart failure and pulmonary edema needs a loop diuretic. He developed a severe rash with eosinophilia the last time he took a sulfonamide antibiotic, so his team chooses the one loop diuretic that lacks a sulfonamide group. He is also receiving intravenous gentamicin for a gram-negative infection, and his creatinine is 1.9 mg/dL (normal 0.7 to 1.3).\n\nWhich adverse effect most warrants close monitoring with this choice?",
+   "stem": "A 74-year-old man with heart failure and pulmonary edema needs a loop diuretic. The last time he took a sulfonamide antibiotic he developed a severe rash with eosinophilia, so his team picks the loop diuretic best suited to that history. He is also receiving intravenous gentamicin for a gram-negative infection.\n\n[[labs 0]]\n\nCompared with furosemide, the chosen drug carries the greatest added risk of which adverse effect?",
    "choices": [
+    "Hypomagnesemia",
+    "Hyperuricemia",
+    "Hypokalemic metabolic alkalosis",
     "Hearing loss",
-    "Hypercalcemia",
-    "Gynecomastia",
-    "Hyperkalemia",
-    "Hepatotoxicity"
+    "Rash with interstitial nephritis"
    ],
-   "answer": 0,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Most loop diuretics are sulfonamides, which explains their allergic reactions (rash, eosinophilia, interstitial nephritis). Ethacrynic acid has no sulfonamide group, so it is the loop diuretic chosen for a patient with a sulfonamide allergy.</p><p>The trade-off is ototoxicity. Loop diuretics cause dose-related, usually reversible hearing loss by disturbing the electrolyte environment of the cochlea, and ethacrynic acid is the worst offender. Risk is higher with reduced kidney function and with other ototoxic drugs such as aminoglycosides, and this patient has both.</p>",
-    "table": null,
+    "html": "<p>Most loop diuretics (furosemide, bumetanide, torsemide) carry a <b>sulfonamide group</b>, and their allergic reactions are skin rash, eosinophilia and interstitial nephritis. <b>Ethacrynic acid</b> is the loop diuretic that <b>lacks the sulfonamide</b>, so it is chosen when a patient has a sulfonamide allergy. Every loop diuretic shares the class effects of hypokalemic metabolic alkalosis, hyperuricemia and hypomagnesemia, because those follow from blocking NKCC2. <b>Ototoxicity</b> is a dose-related, usually reversible hearing loss from electrolyte imbalance in the cochlea, and ethacrynic acid is the <b>worst offender</b>. The risk rises with <b>reduced renal function</b> and other ototoxic drugs such as <b>aminoglycosides</b>.</p><p>This man needs the non-sulfonamide drug, has a creatinine of 1.9 and is on gentamicin, so hearing loss is the effect to monitor most closely.</p>",
+    "table": "<table><tr><th>Effect</th><th>Furosemide</th><th>Ethacrynic acid</th></tr><tr><td>Sulfonamide group</td><td>Yes</td><td>No</td></tr><tr><td>Sulfa-type allergy (rash, eosinophilia, interstitial nephritis)</td><td>Possible</td><td>Avoided</td></tr><tr><td>Ototoxicity</td><td>Yes</td><td>Worst offender</td></tr><tr><td>Hypokalemic alkalosis, hyperuricemia, hypomagnesemia</td><td>Class effects</td><td>Class effects</td></tr></table>",
     "why": [
+     "Hypomagnesemia follows NKCC2 blockade and is shared by every loop diuretic.",
+     "Hyperuricemia comes from volume contraction with every loop diuretic, not specifically from ethacrynic acid.",
+     "Hypokalemic metabolic alkalosis is a class effect from increased distal sodium delivery and aldosterone.",
      "",
-     "Loop diuretics lower serum calcium; hypercalcemia is a thiazide effect.",
-     "Gynecomastia is a spironolactone effect from androgen and progestin receptor binding.",
-     "Loop diuretics cause hypokalemia, not hyperkalemia.",
-     "Hepatotoxicity is listed for tolvaptan, not for loop diuretics."
+     "Rash with interstitial nephritis is the sulfonamide-type reaction that choosing the non-sulfonamide drug avoids."
     ],
-    "takeaway": "Ethacrynic acid is the non-sulfonamide loop diuretic and the most ototoxic, especially with kidney impairment and aminoglycosides.",
+    "takeaway": "Ethacrynic acid is the non-sulfonamide loop diuretic used in sulfa allergy and is the most ototoxic, especially with reduced renal function or aminoglycosides.",
     "topic": "Loop diuretics: ethacrynic acid and ototoxicity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hypomagnesemia follows NKCC2 blockade and is shared by every loop diuretic.",
+      "if_right": "a patient on furosemide with cramps, PVCs and a magnesium of 1.2"
+     },
+     {
+      "choice": 1,
+      "why": "Hyperuricemia comes from volume contraction with every loop diuretic, not specifically from ethacrynic acid.",
+      "if_right": "a gouty patient on any loop diuretic who becomes volume depleted"
+     },
+     {
+      "choice": 2,
+      "why": "Hypokalemic metabolic alkalosis is a class effect from increased distal sodium delivery and aldosterone.",
+      "if_right": "any patient on high-dose loop therapy with bicarbonate 34 and low potassium"
+     },
+     {
+      "choice": 4,
+      "why": "Rash with interstitial nephritis is the sulfonamide-type reaction that choosing the non-sulfonamide drug avoids.",
+      "if_right": "a sulfa-allergic patient given furosemide who develops rash and eosinophilia"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      17,
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      20,
+      20,
+      20
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Creatinine",
+      "1.9 mg/dL",
+      "0.7 to 1.3 mg/dL"
+     ],
+     [
+      "Potassium",
+      "3.9 mEq/L",
+      "3.5 to 5.0 mEq/L"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w02-lec12-q12",
@@ -557,27 +1025,66 @@
    "source_ref": "Written from the 2026-27 Lecture 12 slides",
    "stem": "A 46-year-old woman with bipolar disorder on long-term lithium has polyuria of about 6 L/day and constant thirst. Water deprivation fails to concentrate her urine, and desmopressin produces no change. Her psychiatrist wants to keep lithium. A diuretic is added, and her urine output falls to 3 L/day.\n\n[[labs 0]]\n\nWhich mechanism best explains how the added drug reduced her urine volume?",
    "choices": [
-    "It restores the response of collecting duct V2 receptors to ADH",
-    "It increases urea transporter insertion to raise medullary osmolarity",
-    "Mild volume depletion increases proximal sodium and water reabsorption, so less fluid reaches the distal nephron",
-    "It blocks NKCC2 and makes the medulla more hypertonic",
-    "It antagonizes aldosterone so less sodium is retained in the collecting duct"
+    "It restores the response of collecting duct V2 receptors to ADH, so AQP2 is inserted again",
+    "It increases urea transporter insertion in the collecting duct to raise medullary osmolarity",
+    "Mild volume depletion increases proximal reabsorption, so less fluid reaches distal segments",
+    "It blocks NKCC2 in the thick ascending limb and makes the medulla more hypertonic",
+    "It antagonizes aldosterone so that less sodium is retained in the collecting duct"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Lithium has caused nephrogenic diabetes insipidus: the collecting duct does not respond to ADH, so urine stays dilute even with desmopressin. The drug that paradoxically lowers urine volume here is a thiazide.</p><p>By blocking NCC, the thiazide increases urinary sodium excretion and mildly shrinks extracellular volume. The body compensates by reabsorbing more sodium and water in the proximal tubule, so less filtrate reaches the distal nephron and collecting duct, and with less water arriving there, less water can be lost as urine. The collecting duct still ignores ADH; the thiazide simply delivers less fluid to it.</p>",
+    "html": "<p>In nephrogenic diabetes insipidus the collecting duct does not respond to ADH, so a large volume of dilute urine is lost. Lithium has vaptan-like effects, reducing ADH-induced cAMP. <b>Thiazides</b> reduce urine volume here not by touching ADH signaling but by causing <b>mild hypovolemia</b>: increased urinary Na+ excretion shrinks the extracellular fluid. The body compensates with <b>increased proximal sodium and water reabsorption</b>, so <b>less water reaches the distal nephron and collecting duct</b>, and less is lost as urine.</p><p>This woman's polyuria did not respond to desmopressin (urine osmolality 120 to 128), and her output fell from 6 to 3 L/day once the diuretic was added, which fits the proximal compensation mechanism.</p>",
     "table": null,
     "why": [
-     "The thiazide does not fix the lithium-damaged ADH response in the collecting duct.",
-     "Urea transporter insertion is an ADH action and requires a working ADH response.",
+     "The thiazide does not repair V2 signaling; her collecting ducts remain unresponsive to ADH.",
+     "Urea transporter insertion is an ADH effect, and ADH signaling is what fails in her collecting ducts.",
      "",
-     "Blocking NKCC2 is a loop diuretic action, and it reduces medullary hypertonicity rather than increasing it.",
-     "Aldosterone antagonism would not lower urine output in diabetes insipidus."
+     "Blocking NKCC2 is the loop diuretic action, and it reduces medullary hypertonicity rather than raising it.",
+     "Aldosterone antagonism acts in the collecting tubule and would not reduce the volume of dilute urine delivered there."
     ],
-    "takeaway": "Thiazides reduce urine volume in diabetes insipidus by inducing mild hypovolemia and increasing proximal reabsorption, so less water reaches the distal nephron.",
+    "takeaway": "Thiazides reduce urine volume in diabetes insipidus by inducing mild hypovolemia that increases proximal reabsorption, so less water reaches the distal nephron.",
     "topic": "Thiazides in diabetes insipidus",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The thiazide does not repair V2 signaling; her collecting ducts remain unresponsive to ADH.",
+      "if_right": "a drug that reversed lithium's block of ADH-induced cAMP in principal cells"
+     },
+     {
+      "choice": 1,
+      "why": "Urea transporter insertion is an ADH effect, and ADH signaling is what fails in her collecting ducts.",
+      "if_right": "a patient given desmopressin whose medullary osmolarity and urine osmolality rise"
+     },
+     {
+      "choice": 3,
+      "why": "Blocking NKCC2 is the loop diuretic action, and it reduces medullary hypertonicity rather than raising it.",
+      "if_right": "a patient on furosemide whose kidneys cannot concentrate urine"
+     },
+     {
+      "choice": 4,
+      "why": "Aldosterone antagonism acts in the collecting tubule and would not reduce the volume of dilute urine delivered there.",
+      "if_right": "a patient with hyperaldosteronism needing a potassium-sparing diuretic"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      42,
+      40,
+      13,
+      30
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -620,18 +1127,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Amiloride directly inhibits ENaC on the luminal membrane of collecting duct principal cells. Sodium entry through ENaC is what makes the lumen negative, and that negative voltage pulls potassium out of principal cells and supports hydrogen ion secretion. Block ENaC and both secretions fall: potassium accumulates and a metabolic acidosis develops.</p><p>The slides list hyperkalemia and metabolic acidosis as the adverse effects of potassium-sparing diuretics, with risk increased by kidney disease and by drugs that inhibit renin, such as beta-blockers. Chronic renal insufficiency is a contraindication. This patient has all three risk factors, plus an ACE inhibitor.</p>",
-    "table": null,
+    "html": "<p>In collecting tubule principal cells, Na+ entering through <b>ENaC</b> makes the lumen negative, and that <b>lumen-negative voltage drives K+ secretion</b>, with H+ secretion running in parallel. <b>Amiloride and triamterene</b> block ENaC directly, and aldosterone antagonists reduce its expression, so K+ and H+ secretion fall, producing <b>hyperkalemia</b> and <b>metabolic acidosis</b>. The risk rises with <b>renal disease</b> and with drugs that inhibit renin, such as <b>beta blockers</b> and NSAIDs, and pairing with a thiazide lowers it.</p><p>This man has stage 4 CKD and takes metoprolol and lisinopril, and two weeks of amiloride raised his potassium to 6.6 with peaked T waves and a hyperchloremic acidosis. Chronic renal insufficiency is a listed contraindication for these drugs.</p>",
+    "table": "<table><tr><th>Class</th><th>Site and target</th><th>Calcium</th><th>Potassium and acid-base</th></tr><tr><td>Carbonic anhydrase inhibitor (acetazolamide)</td><td>PCT, carbonic anhydrase</td><td>Hypercalciuria (stones)</td><td>Hypokalemia, metabolic acidosis</td></tr><tr><td>Loop (furosemide, ethacrynic acid)</td><td>TAL, NKCC2</td><td>Urinary loss (also Mg)</td><td>Hypokalemic metabolic alkalosis</td></tr><tr><td>Thiazide (hydrochlorothiazide)</td><td>DCT, NCC</td><td>Retained, can cause hypercalcemia</td><td>Hypokalemia, hypomagnesemia</td></tr><tr><td>Potassium-sparing (spironolactone, amiloride)</td><td>Collecting tubule, aldosterone receptor or ENaC</td><td>Not a main effect</td><td>Hyperkalemia, metabolic acidosis</td></tr></table>",
     "why": [
-     "NKCC2 inhibition is the loop diuretic action and causes hypokalemic metabolic alkalosis.",
+     "NKCC2 blockade wastes potassium and causes alkalosis, the opposite of his findings.",
      "",
-     "Hyperosmolar potassium shift is a mannitol effect, not an amiloride effect.",
-     "Carbonic anhydrase inhibition causes acidosis but with hypokalemia, not hyperkalemia.",
-     "V2 activation increases water reabsorption and does not explain hyperkalemia."
+     "Hyperosmolar potassium shifts follow mannitol, not an ENaC blocker, and do not cause acidosis.",
+     "Carbonic anhydrase inhibition gives acidosis but wastes potassium rather than retaining it.",
+     "V2 activation inserts aquaporins and concentrates urine; it does not raise potassium."
     ],
     "takeaway": "ENaC blockers and aldosterone antagonists reduce potassium and hydrogen ion secretion, causing hyperkalemia and metabolic acidosis, especially in CKD or with renin-lowering drugs.",
     "topic": "Potassium-sparing diuretics: hyperkalemia and acidosis",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NKCC2 blockade wastes potassium and causes alkalosis, the opposite of his findings.",
+      "if_right": "a patient on furosemide with low potassium and high bicarbonate"
+     },
+     {
+      "choice": 2,
+      "why": "Hyperosmolar potassium shifts follow mannitol, not an ENaC blocker, and do not cause acidosis.",
+      "if_right": "a patient given repeated mannitol whose potassium rises as water leaves cells"
+     },
+     {
+      "choice": 3,
+      "why": "Carbonic anhydrase inhibition gives acidosis but wastes potassium rather than retaining it.",
+      "if_right": "a trekker on acetazolamide with low bicarbonate and potassium 3.3"
+     },
+     {
+      "choice": 4,
+      "why": "V2 activation inserts aquaporins and concentrates urine; it does not raise potassium.",
+      "if_right": "a patient given desmopressin whose urine becomes concentrated"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of diuretic drugs",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      29,
+      33
+     ],
+     "distractors": [
+      14,
+      38,
+      11,
+      39
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -668,29 +1215,68 @@
    "id": "renal-w02-lec12-q14",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 12 slides",
-   "stem": "A 68-year-old man with small cell lung cancer has persistent hyponatremia. He is euvolemic, and 4 weeks of fluid restriction to 1 L/day have not helped. His oncologist starts an oral drug that raises his sodium to 134 mEq/L over the following days.\n\n[[labs 0]]\n\nWhich laboratory value most needs regular monitoring while he takes this drug?",
+   "stem": "A 68-year-old man with small cell lung cancer has persistent hyponatremia. He is euvolemic, and 4 weeks of fluid restriction to 1 L/day have not helped. His oncologist starts an oral drug that blocks only V2 receptors, and his sodium rises to 134 mEq/L over the following days.\n\n[[labs 0]]\n\nWhich laboratory test tracks the adverse effect that this drug has and the other drug of its class does not?",
    "choices": [
-    "Serum calcium, for thiazide-like hypercalcemia",
-    "Serum magnesium, for loss of the loop voltage",
-    "Serum uric acid, for competition at organic anion transporters",
-    "Liver enzymes, for hepatotoxicity",
-    "Serum bicarbonate, for proximal bicarbonate wasting"
+    "Serum sodium",
+    "Serum potassium",
+    "Serum uric acid",
+    "Liver enzymes",
+    "Serum magnesium"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Low serum osmolality with inappropriately concentrated urine in a euvolemic patient with lung cancer is SIADH. When water restriction fails, a vaptan is used. Tolvaptan, the oral and V2-selective agent, blocks ADH at collecting duct V2 receptors, so cAMP and protein kinase A no longer insert AQP2 channels and free water is excreted.</p><p>Tolvaptan's distinctive adverse effect is hepatotoxicity, listed on the slides for tolvaptan only, so liver enzymes are monitored. Its other risks follow from the mechanism: thirst, hypovolemia and hypernatremia if too much free water is lost. Conivaptan, which also blocks V1a, is intravenous only.</p>",
-    "table": null,
+    "html": "<p>ADH acts on <b>V2 receptors</b> in collecting tubule principal cells, raising cAMP and activating protein kinase A, which inserts AQP2 water channels. <b>Vaptans</b> block this step, so the tubule stays impermeable and <b>free water excretion increases</b>; they treat hyponatremia, and in <b>SIADH</b> they are useful when water restriction fails. <b>Conivaptan</b> is intravenous only and blocks V1a and V2, while <b>tolvaptan</b> is oral and <b>V2 selective</b>. Both share thirst, hypovolemia, hypernatremia and hyperkalemia in renal impairment, but <b>hepatotoxicity is tolvaptan only</b>.</p><p>This man has SIADH (low serum osmolality, inappropriately concentrated urine, urine sodium 48, euvolemia) unresponsive to fluid restriction and was given an oral V2-selective drug, tolvaptan, so liver enzymes are what separate its monitoring from conivaptan's.</p>",
+    "table": "<table><tr><th>Feature</th><th>Conivaptan</th><th>Tolvaptan</th></tr><tr><td>Receptors</td><td>V1a and V2</td><td>V2 selective</td></tr><tr><td>Route</td><td>Intravenous only</td><td>Oral</td></tr><tr><td>Contraindicated below</td><td>CrCl 30 mL/min</td><td>CrCl 10 mL/min</td></tr><tr><td>Shared adverse effects</td><td>Thirst, hypovolemia, hypernatremia, hyperkalemia in renal impairment</td><td>Same</td></tr><tr><td>Hepatotoxicity</td><td>No</td><td>Yes</td></tr></table>",
     "why": [
-     "Hypercalcemia is a thiazide effect from increased distal calcium reabsorption.",
-     "Hypomagnesemia is a loop diuretic effect.",
-     "Hyperuricemia from organic anion competition is a thiazide and loop diuretic effect.",
+     "Hypernatremia is a class effect of both vaptans, so sodium monitoring does not single out this drug.",
+     "Hyperkalemia occurs with both vaptans and mainly in renal impairment, which he does not have.",
+     "Uric acid is followed with thiazides, which compete with urate for organic anion secretion.",
      "",
-     "Bicarbonate wasting is the carbonic anhydrase inhibitor effect."
+     "Magnesium loss follows loop and thiazide diuretics, not vaptans."
     ],
-    "takeaway": "Tolvaptan, an oral V2-selective vaptan, treats SIADH when water restriction fails and requires monitoring for hepatotoxicity and hypernatremia.",
+    "takeaway": "Tolvaptan, the oral V2-selective vaptan, treats SIADH when water restriction fails and uniquely carries hepatotoxicity, while hypernatremia is shared with conivaptan.",
     "topic": "Vaptans in SIADH",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hypernatremia is a class effect of both vaptans, so sodium monitoring does not single out this drug.",
+      "if_right": "a patient on either vaptan whose sodium climbs too fast with thirst and hypovolemia"
+     },
+     {
+      "choice": 1,
+      "why": "Hyperkalemia occurs with both vaptans and mainly in renal impairment, which he does not have.",
+      "if_right": "a vaptan given to a patient with reduced renal function"
+     },
+     {
+      "choice": 2,
+      "why": "Uric acid is followed with thiazides, which compete with urate for organic anion secretion.",
+      "if_right": "a patient started on hydrochlorothiazide who develops podagra"
+     },
+     {
+      "choice": 4,
+      "why": "Magnesium loss follows loop and thiazide diuretics, not vaptans.",
+      "if_right": "a patient on high-dose furosemide with cramps and PVCs"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of drugs that directly promote water excretion",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      44
+     ],
+     "distractors": [
+      44,
+      44,
+      27,
+      20
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -719,6 +1305,11 @@
       "Urine sodium",
       "48 mEq/L",
       "varies with intake"
+     ],
+     [
+      "Creatinine",
+      "0.9 mg/dL",
+      "0.7 to 1.3 mg/dL"
      ]
     ]
    ]
@@ -738,18 +1329,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypokalemia, metabolic alkalosis and low magnesium fit both loop and thiazide diuretics, so those findings alone cannot separate them; the low magnesium is the red herring that tempts toward a loop diuretic. The decisive clue is calcium: her urine calcium is low and her serum calcium is high. A loop diuretic does the opposite, wasting calcium in the urine.</p><p>Blocking NCC in the distal convoluted tubule lowers intracellular sodium, speeding the basolateral sodium-calcium exchanger and increasing calcium reabsorption. Thiazides also deplete magnesium by depolarizing distal cells, and they cause hyponatremia, all seen here. This is the same picture as Gitelman syndrome, caused by mutations in the gene encoding NCC.</p>",
-    "table": "<table><tr><th>Finding</th><th>Loop</th><th>Thiazide</th></tr><tr><td>Potassium</td><td>Low</td><td>Low</td></tr><tr><td>Acid-base</td><td>Alkalosis</td><td>Alkalosis</td></tr><tr><td>Magnesium</td><td>Low</td><td>Low</td></tr><tr><td>Urine calcium</td><td>High</td><td>Low</td></tr><tr><td>Serum calcium</td><td>Low or normal</td><td>Can be high</td></tr></table>",
+    "html": "<p>Loop diuretics and thiazides both cause <b>hypokalemia, metabolic alkalosis and hypomagnesemia</b>, because each sends more sodium to the collecting system and stimulates aldosterone. <b>Calcium separates them</b>. Loop diuretics collapse the lumen-positive voltage in the thick ascending limb and <b>increase urinary calcium</b>. Thiazides block <b>NCC</b> in the distal convoluted tubule; lower cell sodium speeds basolateral Na+/Ca2+ exchange, so <b>calcium reabsorption rises</b>, urine calcium falls and serum calcium can climb. Gitelman syndrome, caused by mutations in the gene for NCC, is the inherited mirror of thiazide use.</p><p>This woman has low potassium, high bicarbonate and low magnesium, which fit either class, but her serum calcium is high and her urine calcium is low, which points to a thiazide.</p>",
+    "table": "<table><tr><th>Class</th><th>Site and target</th><th>Calcium</th><th>Potassium and acid-base</th></tr><tr><td>Carbonic anhydrase inhibitor (acetazolamide)</td><td>PCT, carbonic anhydrase</td><td>Hypercalciuria (stones)</td><td>Hypokalemia, metabolic acidosis</td></tr><tr><td>Loop (furosemide, ethacrynic acid)</td><td>TAL, NKCC2</td><td>Urinary loss (also Mg)</td><td>Hypokalemic metabolic alkalosis</td></tr><tr><td>Thiazide (hydrochlorothiazide)</td><td>DCT, NCC</td><td>Retained, can cause hypercalcemia</td><td>Hypokalemia, hypomagnesemia</td></tr><tr><td>Potassium-sparing (spironolactone, amiloride)</td><td>Collecting tubule, aldosterone receptor or ENaC</td><td>Not a main effect</td><td>Hyperkalemia, metabolic acidosis</td></tr></table>",
     "why": [
-     "Loop diuretics share the hypokalemia, alkalosis and low magnesium but increase urine calcium, the opposite of her finding.",
-     "Carbonic anhydrase inhibitors cause metabolic acidosis and hypercalciuria.",
+     "NKCC2 blockade raises urinary calcium, while hers is low and her serum calcium is high.",
+     "Carbonic anhydrase inhibition causes metabolic acidosis, not her alkalosis.",
      "",
-     "ENaC blockers cause hyperkalemia and acidosis.",
-     "Mineralocorticoid receptor antagonists cause hyperkalemia and acidosis."
+     "ENaC blockade retains potassium and causes acidosis, the opposite of her pattern.",
+     "Mineralocorticoid receptor blockade also retains potassium and acid."
     ],
     "takeaway": "Urine calcium separates the two hypokalemic diuretics: loops raise it, thiazides lower it.",
     "topic": "Identifying a diuretic from its electrolyte picture",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NKCC2 blockade raises urinary calcium, while hers is low and her serum calcium is high.",
+      "if_right": "the same hypokalemic alkalosis with high 24-hour urine calcium"
+     },
+     {
+      "choice": 1,
+      "why": "Carbonic anhydrase inhibition causes metabolic acidosis, not her alkalosis.",
+      "if_right": "hypokalemia with a low bicarbonate and hyperchloremia"
+     },
+     {
+      "choice": 3,
+      "why": "ENaC blockade retains potassium and causes acidosis, the opposite of her pattern.",
+      "if_right": "hyperkalemia and metabolic acidosis in a patient with CKD"
+     },
+     {
+      "choice": 4,
+      "why": "Mineralocorticoid receptor blockade also retains potassium and acid.",
+      "if_right": "hyperkalemia with gynecomastia in a man on a potassium-sparing drug"
+     }
+    ],
+    "objective": "Understand the relationship between the physiology of renal tubule transport systems and the mechanism of action of drugs that increase urine production",
+    "slides": {
+     "stem": [
+      27
+     ],
+     "answer": [
+      22,
+      23
+     ],
+     "distractors": [
+      14,
+      11,
+      33,
+      33
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -807,18 +1438,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Normally mannitol is filtered and excreted, taking water with it, and excessive use causes hypernatremia from solute-free water loss. This patient cannot excrete it. The mannitol stays in the extracellular fluid, raising measured osmolality, and keeps pulling water out of cells, which dilutes the sodium that is there: low sodium with high osmolality.</p><p>The same water shift concentrates potassium inside cells, so potassium moves out and serum potassium rises. The red herring is the usual teaching that mannitol overuse causes hypernatremia; that requires a kidney that excretes it. The slides note this hyponatremia specifically in severe renal impairment.</p>",
+    "html": "<p><b>Mannitol</b> is filtered but not reabsorbed, so it normally leaves the body in the urine. In <b>severe renal impairment</b> it <b>cannot be excreted</b> and is <b>retained intravascularly</b>, where it acts as an effective osmole. It <b>extracts water from cells</b>, which dilutes serum sodium and produces <b>hyponatremia with a high measured osmolality</b>. As water leaves cells, intracellular K+ concentration rises and K+ moves out, causing <b>hyperkalemia</b>.</p><p>This anuric dialysis patient received repeated mannitol, and his sodium fell from 138 to 124 while measured osmolality rose to 312 and potassium rose to 5.9. Hypernatremia from loss of free water is the effect in a patient who can still make urine, which he cannot.</p>",
     "table": null,
     "why": [
-     "He makes almost no urine, so there is no osmotic diuresis to remove sodium.",
+     "He makes almost no urine, so there is no osmotic diuresis to carry sodium out.",
      "",
-     "ADH excess would lower serum osmolality, but his measured osmolality is high.",
-     "Free water loss raises sodium; that happens when mannitol is excreted by working kidneys.",
-     "Sodium does not shift into cells for potassium; potassium leaves cells because water extraction concentrates it."
+     "ADH-driven water retention would lower osmolality, but his measured osmolality is high.",
+     "Free water loss raises sodium, and it requires urine output that he does not have.",
+     "His potassium rose because water left cells and raised intracellular K+, not through a sodium-for-potassium swap."
     ],
     "takeaway": "In severe renal impairment, retained mannitol extracts water from cells, causing hyponatremia with high osmolality and hyperkalemia.",
     "topic": "Mannitol in severe renal impairment",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "He makes almost no urine, so there is no osmotic diuresis to carry sodium out.",
+      "if_right": "a patient with normal kidneys given mannitol who passes large volumes of urine"
+     },
+     {
+      "choice": 2,
+      "why": "ADH-driven water retention would lower osmolality, but his measured osmolality is high.",
+      "if_right": "hyponatremia with low serum osmolality and concentrated urine in SIADH"
+     },
+     {
+      "choice": 3,
+      "why": "Free water loss raises sodium, and it requires urine output that he does not have.",
+      "if_right": "a patient with intact kidneys after excessive mannitol with sodium 152"
+     },
+     {
+      "choice": 4,
+      "why": "His potassium rose because water left cells and raised intracellular K+, not through a sodium-for-potassium swap.",
+      "if_right": "a drug that activated cellular sodium entry in exchange for potassium release"
+     }
+    ],
+    "objective": "Learn the therapeutic and adverse effects of drugs that directly promote water excretion",
+    "slides": {
+     "stem": [
+      38
+     ],
+     "answer": [
+      38
+     ],
+     "distractors": [
+      35,
+      40,
+      38,
+      38
+     ]
+    },
+    "deck": "12 Pharmacology Tubular Function",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [

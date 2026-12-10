@@ -20,18 +20,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Chronic kidney disease (CKD) is kidney damage lasting more than 90 days, regardless of cause, and damage is measured two ways: a filtration marker (creatinine or cystatin C, giving the estimated GFR) and urine protein (a marker of nephron damage). Either one is enough. An estimated GFR under 60 mL/min/1.73 m<sup>2</sup> <em>or</em> a urine albumin-to-creatinine ratio (ACR) above 30 mg/g for more than 3 months defines CKD.</p><p>Her ACR has been 110 to 125 mg/g on two samples 4 months apart, which is A2 albuminuria (30 to 300 mg/g, formerly called microalbuminuria). A2 albuminuria is below the level a dipstick detects (dipstick turns positive in the A3 range, above 300 mg/g), so a negative dipstick does not exclude it. Albuminuria at this level already raises cardiovascular risk, mortality and the risk of CKD progression, which is the reason to identify it early.</p>",
+    "html": "<p>CKD is defined as <b>kidney damage lasting more than 3 months</b>, regardless of cause, and it is detected two ways: a <b>decreased GFR (below 60 mL/min/1.73 m2)</b> or a marker of damage, most often <b>albuminuria with an albumin-to-creatinine ratio of 30 mg/g or more</b>. Either alone is enough. The 30 mg/g threshold is three times normal excretion and is tied to higher cardiovascular risk, mortality and progression. Albuminuria of 30 to 300 mg/g is <b>A2 (formerly microalbuminuria)</b> and is usually <b>missed by the dipstick</b>, which turns positive only at A3, above 300 mg/g.</p><p>This woman's eGFR of 84 is above the GFR cutoff, but her ACR is 110 and 125 mg/g on first-morning samples four months apart. Persistent A2 albuminuria for more than 3 months meets the definition, and the negative dipstick is expected at this level. Finding CKD this early matters because early intervention improves cardiovascular and mortality outcomes.</p>",
     "table": "<table><tr><th>Albuminuria category</th><th>Albumin-to-creatinine ratio</th><th>Dipstick</th></tr><tr><td>A1 (normal to mildly increased)</td><td>&lt;30 mg/g</td><td>Negative</td></tr><tr><td>A2 (formerly microalbuminuria)</td><td>30 to 300 mg/g</td><td>Usually negative</td></tr><tr><td>A3 (overt proteinuria)</td><td>&gt;300 mg/g</td><td>Positive</td></tr></table>",
     "why": [
-     "A normal-range GFR does not exclude CKD; persistent albuminuria above 30 mg/g alone meets the definition.",
-     "Dipstick detects overt (A3) proteinuria above about 300 mg/g, so it misses A2 albuminuria like hers.",
+     "An eGFR above 60 does not exclude CKD when albuminuria persists beyond 3 months.",
+     "The dipstick detects only overt A3 proteinuria above 300 mg/g and misses A2 albuminuria.",
      "",
-     "The finding has persisted for 4 months in a well patient with a stable creatinine, which is chronic, not acute.",
-     "GFR below 60 is only one of two criteria; albuminuria is the other, and either is sufficient."
+     "Two abnormal samples four months apart are chronic, not acute, and her creatinine is stable.",
+     "Albuminuria alone defines CKD; a GFR below 60 is only one of the two criteria."
     ],
-    "takeaway": "CKD is an estimated GFR below 60 or a urine albumin-to-creatinine ratio above 30 mg/g for more than 3 months; A2 albuminuria is missed by the dipstick.",
+    "takeaway": "CKD is an eGFR under 60 or an ACR of 30 mg/g or more for more than 3 months; A2 albuminuria (30 to 300 mg/g) is missed by the dipstick.",
     "topic": "Definition of CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An eGFR above 60 does not exclude CKD when albuminuria persists beyond 3 months.",
+      "if_right": "a normal eGFR with an ACR under 30 mg/g on repeat testing"
+     },
+     {
+      "choice": 1,
+      "why": "The dipstick detects only overt A3 proteinuria above 300 mg/g and misses A2 albuminuria.",
+      "if_right": "an ACR under 30 mg/g, so no marker of kidney damage is present"
+     },
+     {
+      "choice": 3,
+      "why": "Two abnormal samples four months apart are chronic, not acute, and her creatinine is stable.",
+      "if_right": "an abrupt creatinine rise over days after a hypotensive or toxic insult"
+     },
+     {
+      "choice": 4,
+      "why": "Albuminuria alone defines CKD; a GFR below 60 is only one of the two criteria.",
+      "if_right": "normal urine albumin with an eGFR persistently under 60 for 3 months"
+     }
+    ],
+    "objective": "Define CKD by estimated GFR and albuminuria persisting for more than 3 months",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      4,
+      5,
+      17
+     ],
+     "distractors": [
+      5,
+      13,
+      3,
+      17
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -79,18 +120,60 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Creatinine comes mainly from muscle, so serum creatinine reflects creatinine generation as well as GFR. Large muscle mass and high protein intake both raise creatinine generation and therefore serum creatinine without any loss of filtration, so a creatinine-based equation underestimates his GFR. Tubular secretion of creatinine is another non-GFR determinant.</p><p>Cystatin C is not made by muscle, so its non-GFR determinants are different (thyroid disease, high-dose corticosteroids, and possibly obesity, diabetes and inflammation). The most accurate estimate uses both creatinine and cystatin C, which is the right test when muscle mass makes creatinine unreliable. Repeating the same marker does not remove the muscle-mass bias.</p>",
-    "table": null,
+    "html": "<p>Serum creatinine reflects <b>creatinine generation divided by GFR</b>, so anything that changes generation moves the level without any change in filtration. The main source is <b>muscle</b>, and large muscle mass and high protein intake both raise creatinine; tubular secretion adds further non-GFR error. Cystatin C has non-GFR determinants of its own (thyroid disease, high-dose corticosteroids, obesity, diabetes, inflammation), but they are different ones. That is why the <b>most accurate estimate uses both serum creatinine and cystatin C</b>.</p><p>This bodybuilder eats 250 g of protein a day, has a bland urinalysis and a normal ACR, and his only abnormal value is a creatinine of 1.5. The likely explanation is <b>high creatinine generation, not low GFR</b>, so a second marker that does not depend on muscle is needed. Labeling him with CKD from a creatinine-only eGFR would be an error.</p>",
+    "table": "<table><tr><th>Marker</th><th>Non-GFR determinants</th></tr><tr><td>Creatinine</td><td>Muscle mass, protein intake, tubular secretion</td></tr><tr><td>Cystatin C</td><td>Thyroid disease, high-dose corticosteroids, obesity, diabetes, inflammation</td></tr><tr><td>Both together</td><td>Errors partly cancel, so the combined equation is most accurate</td></tr></table>",
     "why": [
-     "A repeat creatinine carries the same muscle-mass bias and will stay high.",
-     "Cockcroft-Gault still uses serum creatinine (plus weight), so it does not escape the muscle and diet effect.",
-     "Urine protein measures nephron damage, not GFR, and his albuminuria is already normal.",
-     "A 24-hour urine protein collection is the gold standard for proteinuria, not for estimating GFR.",
+     "A repeat creatinine carries the same muscle and protein bias and would read about the same.",
+     "Cockcroft-Gault still depends on serum creatinine, so his high muscle mass biases it too.",
+     "A protein-to-creatinine ratio measures kidney damage, not GFR, and his ACR is already normal.",
+     "A 24-hour protein collection quantifies proteinuria, not filtration, and is cumbersome and error prone.",
      ""
     ],
-    "takeaway": "Muscle mass and protein intake raise serum creatinine independent of GFR; the creatinine plus cystatin C equation gives the most accurate GFR estimate.",
+    "takeaway": "Muscle mass and protein intake raise serum creatinine independent of GFR, so the creatinine plus cystatin C equation gives the most accurate GFR estimate.",
     "topic": "Non-GFR determinants of creatinine",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A repeat creatinine carries the same muscle and protein bias and would read about the same.",
+      "if_right": "a single unexpected creatinine that may be a laboratory error in a man of average build"
+     },
+     {
+      "choice": 1,
+      "why": "Cockcroft-Gault still depends on serum creatinine, so his high muscle mass biases it too.",
+      "if_right": "drug dosing in a patient of average build whose creatinine reflects filtration"
+     },
+     {
+      "choice": 2,
+      "why": "A protein-to-creatinine ratio measures kidney damage, not GFR, and his ACR is already normal.",
+      "if_right": "suspected heavy proteinuria that needs quantifying on a spot sample"
+     },
+     {
+      "choice": 3,
+      "why": "A 24-hour protein collection quantifies proteinuria, not filtration, and is cumbersome and error prone.",
+      "if_right": "precise quantification of heavy proteinuria when spot ratios are unreliable"
+     }
+    ],
+    "objective": "Explain the non-GFR determinants of creatinine and cystatin C and choose the most accurate GFR estimate",
+    "slides": {
+     "stem": [
+      7,
+      8
+     ],
+     "answer": [
+      17,
+      6,
+      8
+     ],
+     "distractors": [
+      7,
+      6,
+      13,
+      13
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -133,18 +216,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Because GFR is roughly inversely proportional to serum creatinine, each doubling of creatinine halves the GFR. The curve is flat at the top: going from 1.0 to 2.0 mg/dL drops GFR from 100 to 50 mL/min, a loss of 50 mL/min from a creatinine change of only 1 mg/dL. Further along, the curve is steep: going from 4.0 to 6.0 mg/dL moves GFR only from 25 to about 17 mL/min.</p><p>The clinical lesson is that an early, small rise in creatinine signals a large loss of filtration, while late in CKD large creatinine swings reflect small absolute GFR changes. A rise from 1.0 to 2.0 mg/dL should never be dismissed as minor.</p>",
-    "table": null,
+    "html": "<p>At steady state serum creatinine is roughly generation divided by GFR, so <b>GFR and creatinine are inversely related</b>: <b>each doubling of creatinine halves GFR</b>. The curve behaves very differently at its two ends. Between a GFR of 100 and 50, <b>small changes in creatinine reflect large losses of GFR</b>; a rise from 1.0 to 2.0 mg/dL costs 50 mL/min. At low GFR the curve is steep, so <b>large rises in creatinine reflect small absolute losses</b>; a rise from 4.0 to 8.0 mg/dL costs only 12.5 mL/min.</p><p>Using GFR equal to 100 divided by creatinine, 1.0 to 2.0 is a loss of 50 mL/min, while 3.0 to 5.0 is about 13, 4.0 to 6.0 about 8, 5.0 to 8.0 is 7.5, and 6.0 to 9.0 about 5.6. The smallest creatinine change is the largest loss of filtration. That is why an early, modest creatinine rise deserves attention even when the number looks only slightly abnormal.</p>",
+    "table": "<table><tr><th>Serum creatinine (mg/dL)</th><th>GFR (mL/min)</th><th>GFR lost from previous step</th></tr><tr><td>1.0</td><td>100</td><td>None</td></tr><tr><td>2.0</td><td>50</td><td>50</td></tr><tr><td>4.0</td><td>25</td><td>25</td></tr><tr><td>8.0</td><td>12.5</td><td>12.5</td></tr></table>",
     "why": [
-     "4.0 to 6.0 mg/dL is GFR about 25 to 17 mL/min, a loss of about 8 mL/min.",
+     "GFR falls from 25 to about 16.7 mL/min, a loss of only about 8 mL/min.",
      "",
-     "6.0 to 9.0 mg/dL is GFR about 17 to 11 mL/min, a loss of about 6 mL/min.",
-     "3.0 to 5.0 mg/dL is GFR about 33 to 20 mL/min, a loss of about 13 mL/min.",
-     "5.0 to 8.0 mg/dL is GFR 20 to about 12.5 mL/min, a loss of about 7.5 mL/min."
+     "GFR falls from about 16.7 to 11.1 mL/min, about 5.6 mL/min, despite the largest creatinine rise.",
+     "GFR falls from about 33 to 20 mL/min, a loss of about 13 mL/min.",
+     "GFR falls from 20 to 12.5 mL/min, a loss of 7.5 mL/min."
     ],
-    "takeaway": "Creatinine and GFR are inversely related: a small early rise in creatinine means a large loss of GFR, while late large rises mean small absolute losses.",
+    "takeaway": "Because GFR is inversely proportional to creatinine, a small early rise (1.0 to 2.0) loses far more GFR than a large late rise (4.0 to 8.0).",
     "topic": "Creatinine-GFR relationship",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "GFR falls from 25 to about 16.7 mL/min, a loss of only about 8 mL/min.",
+      "if_right": "the same 2.0 mg/dL rise starting near 1.0 mg/dL, where GFR losses are large"
+     },
+     {
+      "choice": 2,
+      "why": "GFR falls from about 16.7 to 11.1 mL/min, about 5.6 mL/min, despite the largest creatinine rise.",
+      "if_right": "patients ranked by absolute rise in creatinine rather than by GFR lost"
+     },
+     {
+      "choice": 3,
+      "why": "GFR falls from about 33 to 20 mL/min, a loss of about 13 mL/min.",
+      "if_right": "a starting creatinine near 1.0 mg/dL on the flat part of the curve"
+     },
+     {
+      "choice": 4,
+      "why": "GFR falls from 20 to 12.5 mL/min, a loss of 7.5 mL/min.",
+      "if_right": "patients ranked by absolute rise in creatinine, where it ties for the largest"
+     }
+    ],
+    "objective": "Describe the inverse relationship between serum creatinine and GFR",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      11
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -152,31 +274,77 @@
    "id": "renal-w02-lec09-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 09 slides",
-   "stem": "A 58-year-old man with diabetic kidney disease is started on dapagliflozin. In an experimental model of his condition, single-nephron GFR is high before treatment. After the drug, more sodium and chloride reach the macula densa, and single-nephron GFR falls toward normal while systemic blood pressure changes only slightly.\n\nWhich change most directly explains the fall in single-nephron GFR?",
+   "stem": "A 58-year-old man with diabetic kidney disease is started on dapagliflozin. In an experimental model of his condition, single-nephron GFR is high before treatment. After the drug, more sodium chloride reaches the distal nephron, and single-nephron GFR falls toward normal while systemic blood pressure changes only slightly. The fall in single-nephron GFR disappears when tubuloglomerular feedback is blocked.\n\nWhich change most directly explains the fall in single-nephron GFR?",
    "choices": [
-    "Dilation of the efferent arteriole",
+    "Constriction of the afferent arteriole",
+    "Constriction of the efferent arteriole",
     "Inhibition of renin release from the juxtaglomerular cells",
-    "Reduced glucose in the filtrate",
-    "Contraction of the mesangial cells",
-    "Constriction of the afferent arteriole"
+    "Reduced glucose concentration in the filtrate",
+    "Contraction of the mesangial cells"
    ],
-   "answer": 4,
+   "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>In diabetes, glucose and sodium are reabsorbed together in the proximal tubule by SGLT2, so less sodium chloride reaches the macula densa. The macula densa reads that as low flow, tubuloglomerular feedback is inhibited, and the afferent arteriole dilates. Afferent dilation raises intraglomerular pressure (P<sub>GC</sub>) and drives hyperfiltration.</p><p>SGLT2 inhibitors block that proximal reabsorption, so more sodium chloride reaches the macula densa, feedback is restored, and the afferent arteriole regains its tone (constricts). P<sub>GC</sub> and single-nephron GFR fall, which slows CKD progression. The lecture lists SGLT2 inhibitors under both increased afferent and decreased efferent resistance, but the tubuloglomerular feedback signal described here acts on the afferent side.</p>",
+    "html": "<p>In diabetic kidney disease, single-nephron GFR is high partly because the afferent arteriole is <b>abnormally dilated</b>. One driver is <b>inhibited tubuloglomerular feedback</b>: when less sodium chloride reaches the macula densa, the macula densa signals the afferent arteriole to relax. <b>SGLT2 inhibitors</b> block sodium-glucose reabsorption upstream, so <b>more sodium chloride reaches the macula densa</b>, feedback is restored, the <b>afferent arteriole constricts</b>, and Pgc and single-nephron GFR fall. That is why SGLT2 inhibitors slow progression by <b>restoring normal afferent arteriolar tone</b>.</p><p>Here the fall in single-nephron GFR follows increased distal sodium chloride delivery and vanishes when tubuloglomerular feedback is blocked, so it runs through the feedback loop, whose effector is the afferent arteriole. Systemic pressure barely changes, so the effect is local and hemodynamic.</p>",
     "table": null,
     "why": [
-     "Efferent dilation is the main action of ACE inhibitors and ARBs; the macula densa signal acts on the afferent arteriole.",
-     "Lower renin is not the event described; restored feedback to the afferent arteriole is.",
-     "Glucose in the filtrate actually rises with SGLT2 blockade, and it is not what lowers GFR.",
-     "Mesangial contraction is not the mechanism taught for SGLT2 inhibitors.",
-     ""
+     "",
+     "Efferent constriction raises Pgc and single-nephron GFR; it is the angiotensin II effect that hyperfiltration uses.",
+     "Less renin would lower angiotensin II and relax the efferent arteriole, which is not a feedback-dependent effect.",
+     "Less glucose in the filtrate does not by itself change arteriolar tone, and the effect depends on tubuloglomerular feedback.",
+     "Mesangial contraction is not the effector of tubuloglomerular feedback."
     ],
     "takeaway": "SGLT2 inhibitors increase sodium chloride delivery to the macula densa, restoring tubuloglomerular feedback and afferent tone, which lowers intraglomerular pressure.",
     "topic": "SGLT2 inhibitor mechanism of renoprotection",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Efferent constriction raises Pgc and single-nephron GFR; it is the angiotensin II effect that hyperfiltration uses.",
+      "if_right": "hyperfiltration in remnant nephrons driven by angiotensin II"
+     },
+     {
+      "choice": 2,
+      "why": "Less renin would lower angiotensin II and relax the efferent arteriole, which is not a feedback-dependent effect.",
+      "if_right": "a fall in Pgc that persists with tubuloglomerular feedback blocked, through less angiotensin II"
+     },
+     {
+      "choice": 3,
+      "why": "Less glucose in the filtrate does not by itself change arteriolar tone, and the effect depends on tubuloglomerular feedback.",
+      "if_right": "glycosuria measured as the urinary effect of an SGLT2 inhibitor"
+     },
+     {
+      "choice": 4,
+      "why": "Mesangial contraction is not the effector of tubuloglomerular feedback.",
+      "if_right": "a fall in filtration with no change in arteriolar tone"
+     }
+    ],
+    "objective": "Explain how SGLT2 inhibitors lower intraglomerular pressure by restoring afferent arteriolar tone",
+    "slides": {
+     "stem": [
+      24
+     ],
+     "answer": [
+      23,
+      24
+     ],
+     "distractors": [
+      23,
+      23,
+      24,
+      19
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w02-lec09/q04_fig.jpg",
+     "slide": 23,
+     "caption": "What raises intraglomerular pressure, and how SGLT2 inhibitors and ACE inhibitors or ARBs lower it."
+    }
+   ]
   },
   {
    "id": "renal-w02-lec09-q05",
@@ -193,18 +361,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>At steady state, output equals input, so both brothers excrete about 150 mEq of sodium a day, whatever their GFR. What differs is the filtered load: filtered sodium equals GFR times plasma sodium, so with one fifth of the GFR he filters about one fifth as much sodium. To excrete the same 150 mEq from a smaller filtered load, his remaining nephrons must reabsorb a smaller fraction, so the fractional excretion of sodium (FENa) rises (from about 0.6% at normal GFR to about 3% at 25 mL/min).</p><p>This adaptation comes from reduced sodium reabsorption in the thick ascending limb and distal nephron. It has little reserve, so a large sodium load easily overwhelms it, which is why patients with advanced CKD retain salt and water after a salty meal.</p>",
-    "table": null,
+    "html": "<p>At steady state, daily sodium excretion equals daily intake, whatever the GFR. The filtered load is <b>GFR times plasma sodium</b>, so as GFR falls the filtered load shrinks. To keep excreting the same 150 mEq a day, the remaining nephrons must excrete a larger share of what they filter: the <b>fractional excretion of sodium rises</b>, through reduced reabsorption in the thick ascending limb and distal nephron. At a GFR of 180 L/day FENa is about 0.6%; at 36 L/day (25 mL/min) it is about <b>3%</b>. The cost is <b>little reserve</b>, so a large sodium load easily overwhelms the system.</p><p>This man and his brother eat the same 150 mEq of sodium and both are at steady state, so both excrete about <b>150 mEq a day</b>. With a GFR one fifth of normal, his filtered load is about 5,040 mEq versus 25,200, so his FENa must be about five times higher.</p>",
+    "table": "<table><tr><th>GFR (L/day)</th><th>Filtered sodium (mEq/day)</th><th>Excreted (mEq/day)</th><th>FENa</th></tr><tr><td>180</td><td>25,200</td><td>150</td><td>0.6%</td></tr><tr><td>117</td><td>16,380</td><td>150</td><td>0.9%</td></tr><tr><td>59</td><td>8,316</td><td>150</td><td>1.8%</td></tr><tr><td>36</td><td>5,040</td><td>150</td><td>3.0%</td></tr><tr><td>18</td><td>2,520</td><td>150</td><td>5.9%</td></tr></table>",
     "why": [
-     "He must excrete what he eats, so daily excretion cannot be lower at steady state, and FENa has to change.",
-     "With a smaller filtered load, the same excretion requires a higher, not lower, fractional excretion.",
+     "With the same intake at steady state, daily excretion cannot be lower without sodium accumulating, and his weight is stable.",
+     "The same excretion from a smaller filtered load requires a higher, not lower, fractional excretion.",
      "",
-     "Excretion matches intake; it is not higher than his brother's on the same diet.",
-     "Excreting less than he eats would cause progressive sodium retention, not a steady state."
+     "Excretion matches intake, so it is not higher than his brother's on the same diet.",
+     "Lower excretion would mean sodium retention, and a lower fractional excretion would worsen it."
     ],
-    "takeaway": "In CKD, sodium balance is kept by raising FENa so that the same daily excretion comes from a smaller filtered load, with little reserve for a large sodium load.",
+    "takeaway": "In CKD, sodium balance is kept by raising FENa so the same daily excretion comes from a smaller filtered load, leaving little reserve for a large sodium load.",
     "topic": "Sodium balance in CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "With the same intake at steady state, daily excretion cannot be lower without sodium accumulating, and his weight is stable.",
+      "if_right": "weight gain and edema after a large sodium load overwhelms a low GFR"
+     },
+     {
+      "choice": 1,
+      "why": "The same excretion from a smaller filtered load requires a higher, not lower, fractional excretion.",
+      "if_right": "a person with normal GFR conserving sodium on a very low sodium intake"
+     },
+     {
+      "choice": 3,
+      "why": "Excretion matches intake, so it is not higher than his brother's on the same diet.",
+      "if_right": "a CKD patient who eats more sodium than his brother"
+     },
+     {
+      "choice": 4,
+      "why": "Lower excretion would mean sodium retention, and a lower fractional excretion would worsen it.",
+      "if_right": "a volume-depleted patient retaining sodium avidly"
+     }
+    ],
+    "objective": "Explain how sodium balance is maintained in CKD by raising the fractional excretion of sodium",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29,
+      18
+     ],
+     "distractors": [
+      29,
+      29,
+      29,
+      29
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -223,18 +431,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Falling GFR is associated with metabolic acidosis and a falling bicarbonate. Distal acidification is preserved in CKD, so the urine can still be acidified to a pH near 5.0, as hers is. The main cause is that ammonium production by the surviving nephrons, although increased per nephron, becomes inadequate for the daily acid load as nephron number falls, so hydrogen ions are retained.</p><p>Early on the acidosis has a normal anion gap, because hydrogen is retained while the accompanying organic anions are still excreted, so chloride rises instead. With advanced CKD the anions are retained too and an anion gap appears. Treatment is oral base (sodium bicarbonate) or a more plant-based diet, since sulfur-containing amino acids in animal protein are metabolized to sulfuric acid.</p>",
-    "table": null,
+    "html": "<p>CKD causes metabolic acidosis because the kidney can no longer excrete the daily acid load. <b>Distal acidification is preserved</b>, so urine pH can still fall to about 5.0; the main problem is that <b>ammonium production by the surviving nephrons becomes inadequate</b> as GFR falls. Early on the acidosis has a <b>normal anion gap</b>, because hydrogen ion is retained while its organic anion is still excreted. In advanced CKD both are retained, and it becomes an <b>anion gap acidosis</b>. Acidosis can speed loss of kidney function and is treated with oral sodium bicarbonate or a vegetarian diet.</p><p>Her bicarbonate of 18 with a gap of 9 and a high chloride is a non-gap acidosis at an eGFR of 32, and a <b>urine pH of 5.1</b> shows that distal hydrogen secretion works. Without diarrhea, the gut is not the source. What remains is too little ammonium to carry the acid out.</p>",
+    "table": "<table><tr><th>Stage of CKD</th><th>Hydrogen ion</th><th>Organic anion</th><th>Anion gap</th></tr><tr><td>Earlier CKD</td><td>Retained</td><td>Excreted</td><td>Normal (chloride rises)</td></tr><tr><td>Advanced CKD</td><td>Retained</td><td>Retained</td><td>Elevated</td></tr></table><p>In both stages distal acidification is preserved (urine pH can reach 5.0); the defect is too little ammonium production.</p>",
     "why": [
-     "Distal acidification is preserved in CKD, and her urine pH of 5.1 shows hydrogen secretion works.",
-     "Proximal bicarbonate wasting is not the mechanism taught for CKD acidosis.",
-     "Anion retention produces an anion gap, which appears only in advanced CKD; her gap is normal.",
+     "Failed distal hydrogen secretion would keep urine pH high, but hers is 5.1.",
+     "Proximal bicarbonate wasting is not the mechanism of CKD acidosis.",
+     "Retaining sulfate and phosphate creates an anion gap, which develops only in advanced CKD; her gap is normal.",
      "",
-     "She has no diarrhea, and her acidosis is explained by her kidney disease."
+     "She has no diarrhea, so gastrointestinal bicarbonate loss is not the cause."
     ],
-    "takeaway": "CKD acidosis comes from inadequate total ammonium production with preserved distal acidification; it starts as a normal anion gap acidosis and becomes anion gap acidosis in advanced disease.",
+    "takeaway": "CKD acidosis comes from inadequate ammonium production with preserved distal acidification; it is non-gap early and becomes an anion gap acidosis in advanced CKD.",
     "topic": "Metabolic acidosis of CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Failed distal hydrogen secretion would keep urine pH high, but hers is 5.1.",
+      "if_right": "a non-gap acidosis in which the urine cannot be acidified to 5.0"
+     },
+     {
+      "choice": 1,
+      "why": "Proximal bicarbonate wasting is not the mechanism of CKD acidosis.",
+      "if_right": "proximal tubular dysfunction with bicarbonaturia and a normal GFR"
+     },
+     {
+      "choice": 2,
+      "why": "Retaining sulfate and phosphate creates an anion gap, which develops only in advanced CKD; her gap is normal.",
+      "if_right": "an anion gap acidosis at an eGFR near 10"
+     },
+     {
+      "choice": 4,
+      "why": "She has no diarrhea, so gastrointestinal bicarbonate loss is not the cause.",
+      "if_right": "a non-gap acidosis with profuse diarrhea and normal kidney function"
+     }
+    ],
+    "objective": "Explain the mechanism of metabolic acidosis in CKD and why it changes from normal gap to anion gap",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32
+     ],
+     "distractors": [
+      32,
+      32,
+      32,
+      32
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -292,20 +539,65 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>CKD causes both a concentrating and a diluting defect, and the concentrating defect appears earlier and is more prominent. With few nephrons, each carrying a high solute load, the kidney cannot build or use a concentrated medullary gradient, so urine osmolality becomes fixed near plasma osmolality, about 300 mOsm/kg. This is isosthenuria.</p><p>Because the defect lies in the kidney and not in vasopressin supply, giving desmopressin does not raise urine osmolality. The inability to concentrate is why patients with CKD complain of thirst and nocturia.</p>",
+    "html": "<p>CKD impairs both the <b>concentrating and the diluting ability</b> of the kidney, and the <b>concentrating defect appears earlier and is more prominent</b>. As GFR falls, the maximal urine osmolality reached with vasopressin drops from about 1,200 toward 300 mOsm/kg, while the most dilute urine without vasopressin rises toward 300. Near end-stage disease the two meet at <b>isosthenuria</b>, a urine osmolality fixed at that of plasma, about 300 mOsm/kg. Because the defect lies in the failing kidney, <b>giving vasopressin does not help</b>.</p><p>This man at an eGFR of 20 has nocturia and thirst, the common complaints of the concentrating defect. With a fixed urine osmolality, water restriction leaves the urine near 300 and desmopressin cannot raise it. A rise after desmopressin would instead mean that vasopressin itself was missing.</p>",
     "table": null,
     "why": [
      "",
-     "Concentrating to 900 would be a normal response, which advanced CKD loses.",
-     "A low value that rises with desmopressin is the pattern of central diabetes insipidus, where the kidney responds.",
-     "Maximal concentration near 1,100 to 1,200 requires a working medullary gradient.",
-     "Fixed maximally dilute urine is the opposite extreme; CKD also limits dilution, so urine sits near isotonic."
+     "Concentrating to 900 shows a largely intact concentrating ability, which a GFR of 20 does not allow.",
+     "A rise after desmopressin means vasopressin was missing and the kidney still responds.",
+     "Near-maximal concentration requires healthy kidneys and adequate vasopressin.",
+     "Urine of 60 mOsm/kg after water restriction is maximally dilute, which CKD also prevents."
     ],
-    "takeaway": "CKD causes isosthenuria, urine fixed near plasma osmolality that does not respond to vasopressin, producing thirst and nocturia.",
+    "takeaway": "CKD causes isosthenuria, urine fixed near plasma osmolality (about 300 mOsm/kg) that does not respond to vasopressin, producing thirst and nocturia.",
     "topic": "Concentrating defect and isosthenuria",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Concentrating to 900 shows a largely intact concentrating ability, which a GFR of 20 does not allow.",
+      "if_right": "early CKD or healthy kidneys with near-normal concentrating ability"
+     },
+     {
+      "choice": 2,
+      "why": "A rise after desmopressin means vasopressin was missing and the kidney still responds.",
+      "if_right": "a patient with no vasopressin production, as after hypophysectomy"
+     },
+     {
+      "choice": 3,
+      "why": "Near-maximal concentration requires healthy kidneys and adequate vasopressin.",
+      "if_right": "a healthy person after overnight water restriction"
+     },
+     {
+      "choice": 4,
+      "why": "Urine of 60 mOsm/kg after water restriction is maximally dilute, which CKD also prevents.",
+      "if_right": "a person drinking large volumes of water with intact diluting ability"
+     }
+    ],
+    "objective": "Describe the concentrating and diluting defects of CKD and isosthenuria",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33
+     ],
+     "distractors": [
+      33,
+      33,
+      33,
+      33
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w02-lec09/q07_fig.jpg",
+     "slide": 33,
+     "caption": "As GFR falls, maximal and minimal urine osmolality converge on about 300 mOsm/kg (isosthenuria)."
+    }
+   ]
   },
   {
    "id": "renal-w02-lec09-q08",
@@ -322,48 +614,137 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Type IV collagen is the major component of the glomerular basement membrane (GBM), built from alpha chains coded by six genes. Mutations in these genes cause Alport syndrome. The X-linked form (COL4A5) is the most severe in males, who are hemizygous: hematuria progressing to end-stage kidney disease, sensorineural hearing loss and ocular abnormalities. Biopsy shows thinning and basket-weave lamellation of the GBM, eventually with focal sclerosis.</p><p>His pedigree fits X-linked inheritance: an affected maternal uncle with early dialysis, a heterozygous carrier mother with hematuria only, and no father-to-son pattern. Females with one X-linked mutation are usually milder than males.</p>",
-    "table": null,
+    "html": "<p>Type IV collagen, the main component of the GBM, is built from alpha chains encoded by six genes on three chromosomes, so its mutations follow different inheritance patterns. <b>X-linked Alport syndrome (COL4A5)</b> accounts for half of Alport-related ESKD and is <b>more severe in males</b>, who are hemizygous, while heterozygous females are milder. It brings <b>sensorineural hearing loss</b> and eye abnormalities, with <b>anterior lenticonus</b> being pathognomonic. On electron microscopy the GBM is thin in places and <b>split and laminated in a basket-weave pattern</b>, eventually with focal sclerosis. Autosomal forms involve COL4A3 and COL4A4: two mutated copies cause Alport syndrome, while most people with one have only hematuria.</p><p>Here an affected young man, a mildly affected mother and an affected maternal uncle form an X-linked pedigree, and the deafness, abnormal anterior lens and basket-weave GBM make it Alport syndrome. Disease reaching a son and a brother through a mildly affected woman is the X-linked signature.</p>",
+    "table": "<table><tr><th>Form</th><th>Gene</th><th>Mutated copies</th><th>Phenotype</th></tr><tr><td>X-linked Alport, male</td><td>COL4A5</td><td>One (hemizygous)</td><td>Severe: hematuria to ESKD, sensorineural deafness, eye findings, basket-weave GBM</td></tr><tr><td>X-linked Alport, female</td><td>COL4A5</td><td>One (heterozygous)</td><td>Milder</td></tr><tr><td>Autosomal recessive Alport</td><td>COL4A3 or COL4A4</td><td>Two</td><td>Alport syndrome</td></tr><tr><td>Autosomal heterozygous (thin basement membrane)</td><td>COL4A3 or COL4A4</td><td>One</td><td>Mostly isolated hematuria, thin GBM, no progression</td></tr></table>",
     "why": [
-     "Autosomal recessive Alport is severe, but his pedigree (affected maternal uncle, carrier mother) points to the X chromosome.",
-     "One mutated COL4A3 allele usually causes isolated hematuria with thin basement membranes and no hearing or eye findings.",
+     "Two mutated COL4A3/COL4A4 copies cause autosomal recessive Alport syndrome, which would not follow the maternal line to affected males.",
+     "One mutated autosomal allele usually causes only hematuria with a thin GBM, not deafness, lens changes and ESKD in relatives.",
      "",
-     "APOL1 risk variants cause podocyte injury without hearing loss, lens changes or basket-weave GBM.",
-     "Mitochondrial inheritance passes only from the mother to all children; his sister is unaffected."
+     "APOL1 variants cause podocyte injury with FSGS, not a split GBM with deafness and lens defects.",
+     "Mitochondrial inheritance would pass from a mother to all her children, and the GBM lesion is a type IV collagen defect."
     ],
-    "takeaway": "X-linked Alport syndrome (COL4A5) is most severe in males: hematuria progressing to ESKD, sensorineural hearing loss, eye abnormalities and a basket-weave GBM.",
+    "takeaway": "X-linked Alport syndrome (COL4A5) is most severe in males: hematuria progressing to ESKD, sensorineural hearing loss, anterior lenticonus and a split, basket-weave GBM.",
     "topic": "X-linked Alport syndrome",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Two mutated COL4A3/COL4A4 copies cause autosomal recessive Alport syndrome, which would not follow the maternal line to affected males.",
+      "if_right": "affected siblings of either sex whose healthy parents each carry one mutation"
+     },
+     {
+      "choice": 1,
+      "why": "One mutated autosomal allele usually causes only hematuria with a thin GBM, not deafness, lens changes and ESKD in relatives.",
+      "if_right": "isolated microscopic hematuria with a uniformly thin GBM and father-to-son transmission"
+     },
+     {
+      "choice": 3,
+      "why": "APOL1 variants cause podocyte injury with FSGS, not a split GBM with deafness and lens defects.",
+      "if_right": "FSGS with proteinuria in a Black patient whose hypertension was blamed for years"
+     },
+     {
+      "choice": 4,
+      "why": "Mitochondrial inheritance would pass from a mother to all her children, and the GBM lesion is a type IV collagen defect.",
+      "if_right": "disease transmitted from an affected mother to every one of her children"
+     }
+    ],
+    "objective": "Recognize X-linked Alport syndrome by its inheritance, extrarenal features and GBM pathology",
+    "slides": {
+     "stem": [
+      45,
+      46,
+      47
+     ],
+     "answer": [
+      44,
+      47
+     ],
+     "distractors": [
+      44,
+      44,
+      48,
+      43
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w02-lec09/q08_fig.jpg",
+     "slide": 46,
+     "caption": "Electron microscopy: normal GBM, uniformly thin GBM, and the split, laminated basket-weave GBM of Alport syndrome."
+    }
+   ]
   },
   {
    "id": "renal-w02-lec09-q09",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 09 slides",
-   "stem": "A 34-year-old woman has microscopic hematuria on a work physical. She has no hearing or vision problems. Her father and her 8-year-old son also have microscopic hematuria with normal kidney function. Blood pressure is 116/72 mm Hg. Genetic testing finds one mutated COL4A4 allele. Biopsy electron microscopy shows a uniformly thin glomerular basement membrane.\n\n[[labs 0]]\n\nWhich course is most likely for her kidney disease?",
+   "stem": "A 34-year-old woman has microscopic hematuria on a work physical. She has no hearing or vision problems. Her father and her 30-year-old brother also have microscopic hematuria with normal kidney function, and no relative has needed dialysis. Blood pressure is 116/72 mm Hg. Kidney biopsy electron microscopy shows a uniformly thin glomerular basement membrane without splitting or lamination.\n\n[[labs 0]]\n\nWhich course is most likely for her kidney disease?",
    "choices": [
     "Progression to end-stage kidney disease by middle age",
+    "Persistent hematuria with stable kidney function",
     "Development of nephrotic syndrome within a decade",
     "Onset of sensorineural hearing loss before age 40",
-    "Rapidly progressive glomerulonephritis with crescents",
-    "Persistent hematuria without progressive kidney disease"
+    "Rapidly progressive glomerulonephritis with crescents"
    ],
-   "answer": 4,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Autosomal type IV collagen mutations (COL4A3 or COL4A4) are about 20 times more common than the X-linked form. Recessive disease needs two mutated genes; dominant disease needs one. Most people with only one mutated autosomal gene (heterozygous, often called thin basement membrane disease) have hematuria and thin basement membranes only, with no hearing or eye findings, and most do not develop end-stage kidney disease.</p><p>Her picture fits: dominant-looking transmission (father, her, her son), isolated hematuria, normal creatinine and no albuminuria. This is a common cause of asymptomatic hematuria, and the expected course is persistent, nonprogressive hematuria with monitoring.</p>",
-    "table": null,
+    "html": "<p>Mutations in type IV collagen produce a spectrum. <b>Autosomal mutations (COL4A3, COL4A4) are about 20 times more common</b> than X-linked ones, and most carriers have <b>one mutated copy</b>. These heterozygous individuals usually have <b>isolated hematuria with a thin basement membrane</b>, no hearing or eye findings, and <b>no progressive kidney disease</b>, making this a common cause of asymptomatic hematuria. By contrast, X-linked disease in males and autosomal disease with two mutated copies produce Alport syndrome, with a split, basket-weave GBM, deafness and progression to ESKD.</p><p>Here hematuria passes from her father to her brother, and <b>father-to-son transmission excludes X-linked inheritance</b>. With normal creatinine and ACR, no extrarenal findings, no dialysis in the family and a <b>uniformly thin GBM without lamination</b>, she fits heterozygous autosomal disease. The expected course is persistent hematuria.</p>",
+    "table": "<table><tr><th>Form</th><th>Gene</th><th>Mutated copies</th><th>Phenotype</th></tr><tr><td>X-linked Alport, male</td><td>COL4A5</td><td>One (hemizygous)</td><td>Severe: hematuria to ESKD, sensorineural deafness, eye findings, basket-weave GBM</td></tr><tr><td>X-linked Alport, female</td><td>COL4A5</td><td>One (heterozygous)</td><td>Milder</td></tr><tr><td>Autosomal recessive Alport</td><td>COL4A3 or COL4A4</td><td>Two</td><td>Alport syndrome</td></tr><tr><td>Autosomal heterozygous (thin basement membrane)</td><td>COL4A3 or COL4A4</td><td>One</td><td>Mostly isolated hematuria, thin GBM, no progression</td></tr></table>",
     "why": [
-     "Progression to end-stage disease is typical of X-linked males and autosomal recessive Alport, not most heterozygotes.",
-     "Heavy proteinuria is not the pattern of a single mutated type IV collagen allele.",
-     "Hearing and eye findings belong to X-linked and recessive Alport, not to most heterozygous carriers.",
-     "Crescentic glomerulonephritis is not part of the type IV collagen spectrum taught here.",
-     ""
+     "Progression to ESKD belongs to Alport syndrome, and her thin, unlaminated GBM, normal function and family course point away from it.",
+     "",
+     "A thin basement membrane causes hematuria, not nephrotic-range proteinuria, and her ACR is normal.",
+     "Hearing loss goes with Alport syndrome; heterozygous autosomal carriers have no associated features.",
+     "Crescentic glomerulonephritis is an inflammatory process unrelated to a heritable thin GBM."
     ],
-    "takeaway": "One mutated autosomal type IV collagen allele usually causes isolated hematuria with thin basement membranes and no progressive kidney disease.",
+    "takeaway": "One mutated autosomal type IV collagen allele (COL4A3 or COL4A4) usually causes isolated hematuria with a thin GBM and no progressive kidney disease.",
     "topic": "Heterozygous type IV collagen disease (thin basement membrane)",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Progression to ESKD belongs to Alport syndrome, and her thin, unlaminated GBM, normal function and family course point away from it.",
+      "if_right": "a young man with an X-linked pedigree, deafness and a basket-weave GBM"
+     },
+     {
+      "choice": 2,
+      "why": "A thin basement membrane causes hematuria, not nephrotic-range proteinuria, and her ACR is normal.",
+      "if_right": "heavy proteinuria with edema and podocyte injury on biopsy"
+     },
+     {
+      "choice": 3,
+      "why": "Hearing loss goes with Alport syndrome; heterozygous autosomal carriers have no associated features.",
+      "if_right": "an X-linked COL4A5 mutation in a male"
+     },
+     {
+      "choice": 4,
+      "why": "Crescentic glomerulonephritis is an inflammatory process unrelated to a heritable thin GBM.",
+      "if_right": "a rapidly rising creatinine with hematuria and crescents on biopsy"
+     }
+    ],
+    "objective": "Predict the course of heterozygous autosomal type IV collagen disease (thin basement membrane)",
+    "slides": {
+     "stem": [
+      46,
+      47
+     ],
+     "answer": [
+      44,
+      47
+     ],
+     "distractors": [
+      44,
+      52,
+      45,
+      41
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -395,7 +776,7 @@
    "id": "renal-w02-lec09-q10",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 09 slides",
-   "stem": "A 57-year-old woman has slowly progressive proteinuria and a rising creatinine over 8 years. She has had retinal laser treatment. Kidney biopsy shows enlarged glomeruli, diffusely thickened glomerular basement membranes on electron microscopy, round acellular nodules of mesangial matrix, and hyaline thickening of both the afferent and the efferent arterioles. Immunofluorescence shows no immune deposits.\n\nWhich additional laboratory finding is most likely?",
+   "stem": "A 57-year-old woman has slowly progressive proteinuria and a rising creatinine over 8 years. She has had retinal laser treatment. A kidney biopsy specimen (hematoxylin and eosin) is shown. Both the afferent and the efferent arterioles show hyaline thickening, electron microscopy shows diffusely thickened glomerular basement membranes, and immunofluorescence shows no immune deposits.\n\nWhich additional laboratory finding is most likely?",
    "choices": [
     "Antibodies against the glomerular basement membrane",
     "Low serum C3 and C4 complement levels",
@@ -406,20 +787,63 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The biopsy describes diabetic glomerulosclerosis: glomerulomegaly (an early feature), thickening of basement membranes, mesangial matrix accumulation that may form nodules (the nodular Kimmelstiel-Wilson form), tubular atrophy and hyalinosis of both afferent and efferent arterioles. Early changes can be subtle on light microscopy and clearer on electron microscopy.</p><p>Her retinal laser treatment points to the same long-standing hyperglycemia, so an elevated hemoglobin A1c is expected. Diabetic glomerulosclerosis is the leading cause of end-stage kidney disease in adults (about 44%), and most of the excess cardiovascular mortality in diabetes is driven by diabetic kidney disease.</p>",
+    "html": "<p>Diabetic glomerulosclerosis has a recognizable set of findings. <b>Glomerulomegaly</b> is an early feature, the <b>GBM thickens</b> (best seen on electron microscopy), and <b>mesangial matrix accumulates</b>, either diffusely or as round acellular <b>Kimmelstiel-Wilson nodules</b>. The arterioles show <b>hyalinosis of both the afferent and the efferent vessel</b>, along with tubular atrophy and arteriosclerosis. Immunofluorescence shows no immune deposits, which separates it from immune complex and anti-GBM disease. Proteinuria has long been its hallmark, although the pathology can be present before proteinuria appears.</p><p>The biopsy shows an enlarged glomerulus with nodular expansion of the mesangium, and the thick GBM, two-sided arteriolar hyalinosis and negative immunofluorescence complete the picture. Her retinal laser treatment points to long-standing diabetes with retinopathy, so a <b>high hemoglobin A1c</b> is the expected companion finding.</p>",
     "table": null,
     "why": [
-     "Anti-GBM disease gives linear immune staining and crescents, not nodules and arteriolar hyalinosis with no deposits.",
-     "Low complement points to an immune complex disease, but immunofluorescence shows no immune deposits.",
-     "APOL1 disease gives podocyte injury and FSGS, not nodular mesangial sclerosis with hyalinosis of both arterioles.",
+     "Anti-GBM disease shows linear immune staining and a rapid course, not negative immunofluorescence after 8 years.",
+     "Low C3 and C4 accompany immune complex disease, which would show deposits on immunofluorescence.",
+     "APOL1 disease appears as FSGS with podocyte injury, not nodular mesangial expansion with two-sided arteriolar hyalinosis.",
      "",
-     "Poststreptococcal disease is an immune complex nephritis with deposits, not a slow nodular sclerosis."
+     "A positive antistreptolysin O titer goes with postinfectious glomerulonephritis, an immune complex disease with deposits."
     ],
-    "takeaway": "Diabetic glomerulosclerosis shows glomerulomegaly, thick GBM, mesangial expansion with Kimmelstiel-Wilson nodules and hyalinosis of both afferent and efferent arterioles.",
+    "takeaway": "Diabetic glomerulosclerosis shows glomerulomegaly, a thick GBM, mesangial expansion with Kimmelstiel-Wilson nodules and hyalinosis of both afferent and efferent arterioles, with negative immunofluorescence.",
     "topic": "Pathology of diabetic kidney disease",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-GBM disease shows linear immune staining and a rapid course, not negative immunofluorescence after 8 years.",
+      "if_right": "linear IgG along the GBM with rapidly progressive glomerulonephritis"
+     },
+     {
+      "choice": 1,
+      "why": "Low C3 and C4 accompany immune complex disease, which would show deposits on immunofluorescence.",
+      "if_right": "hematuria with granular immune deposits on immunofluorescence in lupus nephritis"
+     },
+     {
+      "choice": 2,
+      "why": "APOL1 disease appears as FSGS with podocyte injury, not nodular mesangial expansion with two-sided arteriolar hyalinosis.",
+      "if_right": "FSGS in a Black patient whose kidney disease was labeled hypertensive"
+     },
+     {
+      "choice": 4,
+      "why": "A positive antistreptolysin O titer goes with postinfectious glomerulonephritis, an immune complex disease with deposits.",
+      "if_right": "hematuria weeks after a streptococcal infection with immune deposits on biopsy"
+     }
+    ],
+    "objective": "Recognize the morphologic findings of diabetic glomerulosclerosis",
+    "slides": {
+     "stem": [
+      53,
+      54,
+      55
+     ],
+     "answer": [
+      53,
+      52
+     ],
+     "distractors": [
+      35,
+      35,
+      48,
+      35
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w02-lec09/q10_stem.jpg"
   },
   {
    "id": "renal-w02-lec09-q11",
@@ -436,18 +860,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Diabetic kidney disease management rests on four pillars: an ACE inhibitor or ARB (lisinopril, losartan, olmesartan), an SGLT2 inhibitor (empagliflozin, dapagliflozin), a GLP-1 receptor agonist (semaglutide), and a nonsteroidal mineralocorticoid receptor antagonist (finerenone). He is already on the first three, and he still has A3 albuminuria with an acceptable potassium.</p><p>The missing pillar is finerenone. The first two pillars work partly by lowering intraglomerular pressure, which is why they slow CKD progression; adding a second RAAS blocker of the same pillar (an ARB on top of an ACE inhibitor) is not part of the regimen.</p>",
-    "table": null,
+    "html": "<p>Diabetic kidney disease is managed with <b>four pillars</b>: an <b>ACE inhibitor or ARB</b> (lisinopril, losartan, olmesartan), an <b>SGLT2 inhibitor</b> (empagliflozin, dapagliflozin), a <b>GLP-1 receptor agonist</b> (semaglutide), and the <b>nonsteroidal mineralocorticoid receptor antagonist finerenone</b>. ACE inhibitors, ARBs and SGLT2 inhibitors lower intraglomerular pressure, the mechanism that slows progression in any CKD. Together the four make up the recommended kidney-protective regimen, and they are chosen for kidney protection, not just for glucose or blood pressure targets.</p><p>This man already takes maximum-dose lisinopril, empagliflozin and semaglutide, so three pillars are in place, and his albuminuria persists at 460 mg/g with a potassium of 4.4. The missing pillar is <b>finerenone</b>. His blood pressure and A1c are at goal, so a drug added only for those numbers would not complete the regimen.</p>",
+    "table": "<table><tr><th>Pillar</th><th>Examples</th></tr><tr><td>ACE inhibitor or ARB</td><td>Lisinopril, losartan, olmesartan</td></tr><tr><td>SGLT2 inhibitor</td><td>Empagliflozin, dapagliflozin</td></tr><tr><td>GLP-1 receptor agonist</td><td>Semaglutide</td></tr><tr><td>Nonsteroidal mineralocorticoid receptor antagonist</td><td>Finerenone</td></tr></table>",
     "why": [
-     "An ARB belongs to the same pillar as his ACE inhibitor; the regimen uses one or the other, not both.",
-     "His blood pressure is already controlled, and amlodipine is not one of the four pillars.",
+     "Adding an ARB to an ACE inhibitor doubles one pillar instead of completing the four.",
+     "Amlodipine lowers blood pressure, which is already at goal, and is not one of the four pillars.",
      "",
-     "Pioglitazone is a glucose-lowering drug, not one of the four kidney-protective pillars.",
-     "He has no volume overload, and a loop diuretic does not slow diabetic kidney disease."
+     "Pioglitazone lowers glucose, his A1c is at goal, and it is not a kidney-protective pillar.",
+     "Furosemide treats volume overload, which he does not have, and does not slow diabetic kidney disease."
     ],
     "takeaway": "The four pillars of diabetic kidney disease are an ACE inhibitor or ARB, an SGLT2 inhibitor, a GLP-1 receptor agonist and the nonsteroidal MRA finerenone.",
     "topic": "Four pillars of diabetic kidney disease management",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Adding an ARB to an ACE inhibitor doubles one pillar instead of completing the four.",
+      "if_right": "a patient not yet taking any ACE inhibitor or ARB"
+     },
+     {
+      "choice": 1,
+      "why": "Amlodipine lowers blood pressure, which is already at goal, and is not one of the four pillars.",
+      "if_right": "blood pressure still above goal after all four pillars are in place"
+     },
+     {
+      "choice": 3,
+      "why": "Pioglitazone lowers glucose, his A1c is at goal, and it is not a kidney-protective pillar.",
+      "if_right": "uncontrolled hyperglycemia needing another glucose-lowering drug"
+     },
+     {
+      "choice": 4,
+      "why": "Furosemide treats volume overload, which he does not have, and does not slow diabetic kidney disease.",
+      "if_right": "edema or pulmonary congestion in advanced CKD"
+     }
+    ],
+    "objective": "Name the four pillars of diabetic kidney disease management",
+    "slides": {
+     "stem": [
+      59
+     ],
+     "answer": [
+      59
+     ],
+     "distractors": [
+      59,
+      59,
+      59,
+      59
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -479,7 +942,7 @@
    "id": "renal-w02-lec09-q12",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 09 slides",
-   "stem": "A 49-year-old woman with an estimated GFR of 11 mL/min/1.73 m2 (normal >90) who has not followed her diet or medications reports bone pain. Hand radiographs show resorption of bone beneath the periosteum of the distal finger tufts. Imaging of the jaw shows a lytic lesion that biopsy calls a brown tumor (osteitis fibrosa cystica).\n\nWhich set of laboratory values is most likely?",
+   "stem": "A 49-year-old woman with an estimated glomerular filtration rate of 11 mL/min/1.73 m2 (normal above 90) who has not followed her diet or medications reports bone pain. A radiograph of her fingers is shown. A radiograph of her leg shows a well-defined lytic lesion in the proximal tibia.\n\nWhich set of laboratory values is most likely?",
    "choices": [
     "Calcium high, phosphorus low, PTH high, calcitriol high",
     "Calcium high, phosphorus high, PTH low, calcitriol high",
@@ -490,20 +953,61 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Subperiosteal resorption of the distal tufts and brown tumors are skeletal signs of severe hyperparathyroidism. In advanced CKD the later events of the mineral and bone disorder have arrived: phosphate rises because too few nephrons remain to excrete it, calcitriol is low (FGF-23 suppression and loss of kidney mass), calcium falls, and PTH climbs higher as the glands become resistant to the PTH-lowering effects of FGF-23 and calcitriol.</p><p>So the expected panel is low calcium, high phosphorus, high PTH and low calcitriol. High PTH with high calcium and low phosphate would instead suggest primary hyperparathyroidism.</p>",
-    "table": null,
+    "html": "<p>As CKD advances, the hormonal changes of CKD-mineral and bone disorder become overt. Failing filtration <b>retains phosphate</b>, renal 1-alpha-hydroxylase activity falls so <b>calcitriol is low</b>, and low calcitriol plus phosphate retention <b>lower serum calcium</b>. All three stimulate the parathyroid glands, which by now resist the restraint of FGF-23 and calcitriol, so <b>PTH rises markedly</b>. That PTH excess drives bone resorption, seen on imaging as <b>subperiosteal resorption of the distal phalangeal tufts</b> and lytic <b>brown tumors (osteitis fibrosa cystica)</b>.</p><p>The radiograph shows erosion of the tufts at the fingertips, and the lytic tibial lesion is a brown tumor; at an eGFR of 11 with poor adherence to diet and medications, this is <b>secondary hyperparathyroidism of CKD</b>. The matching labs are low calcium, high phosphorus, high PTH and low calcitriol.</p>",
+    "table": "<table><tr><th>Finding</th><th>Early CKD</th><th>Advanced CKD</th></tr><tr><td>FGF-23</td><td>High (first change)</td><td>High, glands resistant</td></tr><tr><td>Calcitriol</td><td>Low</td><td>Low</td></tr><tr><td>PTH</td><td>Mildly high</td><td>Markedly high</td></tr><tr><td>Phosphate</td><td>Normal</td><td>High</td></tr><tr><td>Calcium</td><td>Normal</td><td>Low</td></tr><tr><td>Bone</td><td>None yet</td><td>Subperiosteal resorption, brown tumors</td></tr></table>",
     "why": [
-     "High calcium, low phosphate and high calcitriol with high PTH is the primary hyperparathyroidism pattern, not CKD.",
-     "Low PTH with high calcitriol and calcium describes vitamin D excess, which would not produce brown tumors.",
-     "A normal panel does not fit radiographic signs of severe hyperparathyroidism.",
-     "Low phosphate with high calcitriol does not fit a GFR of 11, where phosphate is retained and calcitriol is low.",
+     "High calcium with low phosphorus and high calcitriol is primary hyperparathyroidism with working kidneys.",
+     "Low PTH with high calcium and calcitriol is calcitriol excess, which would not cause PTH-driven bone resorption.",
+     "Normal minerals and PTH would not produce subperiosteal resorption and brown tumors.",
+     "Low phosphorus and high calcitriol are the opposite of advanced CKD, which retains phosphate and loses calcitriol.",
      ""
     ],
-    "takeaway": "Advanced CKD-MBD shows low calcium, high phosphate, low calcitriol and high PTH, with subperiosteal resorption and brown tumors on imaging.",
+    "takeaway": "Advanced CKD-MBD shows low calcium, high phosphate, low calcitriol and high PTH, with subperiosteal resorption of the distal tufts and brown tumors on imaging.",
     "topic": "Secondary hyperparathyroidism in advanced CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "High calcium with low phosphorus and high calcitriol is primary hyperparathyroidism with working kidneys.",
+      "if_right": "a parathyroid adenoma with normal kidney function"
+     },
+     {
+      "choice": 1,
+      "why": "Low PTH with high calcium and calcitriol is calcitriol excess, which would not cause PTH-driven bone resorption.",
+      "if_right": "hypercalcemia from granulomatous disease such as sarcoidosis"
+     },
+     {
+      "choice": 2,
+      "why": "Normal minerals and PTH would not produce subperiosteal resorption and brown tumors.",
+      "if_right": "a person with normal kidney function and no parathyroid disease"
+     },
+     {
+      "choice": 3,
+      "why": "Low phosphorus and high calcitriol are the opposite of advanced CKD, which retains phosphate and loses calcitriol.",
+      "if_right": "hypocalcemia from poor intake with intact kidneys raising calcitriol under PTH"
+     }
+    ],
+    "objective": "Recognize the laboratory and radiographic findings of advanced CKD-mineral and bone disorder",
+    "slides": {
+     "stem": [
+      65
+     ],
+     "answer": [
+      64,
+      65
+     ],
+     "distractors": [
+      61,
+      64,
+      61,
+      64
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w02-lec09/q12_stem.jpg"
   },
   {
    "id": "renal-w02-lec09-q13",
@@ -520,20 +1024,65 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Erythropoietin (EPO), made by specialized cells in the kidney, is the main hormone driving red cell production. Normally hypoxia stabilizes hypoxia-inducible factor (HIF) proteins, HIF raises EPO, and EPO keeps erythroid precursors alive in the marrow. That gives a steep inverse relationship: as hemoglobin falls, EPO should climb far above normal.</p><p>As GFR declines, that relationship is progressively lost. His EPO of 14 mU/mL sits in the normal range despite a hemoglobin of 9.1, which is inappropriately low for his degree of anemia. Iron studies are adequate, the anemia is normocytic and the reticulocyte response is poor, which all fit anemia of CKD, present in about half of patients with GFR below 30.</p>",
+    "html": "<p><b>Erythropoietin</b>, made by specialized cells in the kidney, is the main hormone driving marrow red cell production. Normally EPO and hemoglobin have a <b>steep inverse relationship</b>: as hemoglobin falls, EPO rises sharply. In CKD that response is <b>progressively lost as GFR declines</b>, so in advanced stages a low hemoglobin comes with an EPO that barely rises. The result is a <b>normocytic, hypoproliferative anemia</b>, and its prevalence climbs from about 4% at normal GFR to about half of patients with a GFR below 30.</p><p>This man has an eGFR of 22, a hemoglobin of 9.1 with a normal MCV, a <b>low reticulocyte count</b> and normal iron studies. His <b>EPO of 14 is within the normal range</b>, which is inappropriately low for a hemoglobin this low. The anemia comes from a kidney that no longer answers anemia with more EPO.</p>",
     "table": null,
     "why": [
-     "Ferritin and transferrin saturation are normal and the cells are normocytic, so iron deficiency is unlikely.",
+     "Ferritin 210 and transferrin saturation 28% are normal, so iron stores are adequate.",
      "",
-     "His EPO is not elevated; the problem is too little EPO for the degree of anemia.",
-     "Hemolysis would raise the reticulocyte count, which is low.",
-     "B12 deficiency causes a macrocytic anemia, and his MCV is normal."
+     "His EPO is in the normal range, not markedly elevated, so the marrow is not resisting a high EPO.",
+     "Hemolysis would raise the reticulocyte count, but his is low.",
+     "B12 deficiency gives a macrocytic anemia, and his MCV is 88."
     ],
-    "takeaway": "Anemia of CKD is normocytic and hypoproliferative because EPO fails to rise appropriately as GFR declines.",
+    "takeaway": "Anemia of CKD is normocytic and hypoproliferative because EPO fails to rise appropriately as hemoglobin falls once GFR declines.",
     "topic": "Anemia of CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ferritin 210 and transferrin saturation 28% are normal, so iron stores are adequate.",
+      "if_right": "low ferritin and low transferrin saturation with small red cells"
+     },
+     {
+      "choice": 2,
+      "why": "His EPO is in the normal range, not markedly elevated, so the marrow is not resisting a high EPO.",
+      "if_right": "anemia with a very high EPO level and normal iron stores"
+     },
+     {
+      "choice": 3,
+      "why": "Hemolysis would raise the reticulocyte count, but his is low.",
+      "if_right": "anemia with a high reticulocyte count and signs of red cell destruction"
+     },
+     {
+      "choice": 4,
+      "why": "B12 deficiency gives a macrocytic anemia, and his MCV is 88.",
+      "if_right": "anemia with an MCV well above 100 fL"
+     }
+    ],
+    "objective": "Explain why the anemia of CKD is normocytic and hypoproliferative",
+    "slides": {
+     "stem": [
+      61
+     ],
+     "answer": [
+      67
+     ],
+     "distractors": [
+      66,
+      67,
+      67,
+      67
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w02-lec09/q13_fig.jpg",
+     "slide": 67,
+     "caption": "The steep inverse relationship between hemoglobin and EPO flattens as CKD stage advances."
+    }
+   ],
    "labs": [
     [
      [
@@ -589,18 +1138,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Every GFR equation assumes a steady state, where creatinine production equals creatinine excretion and the blood value is not changing. When GFR falls abruptly, filtration drops but production continues, so creatinine accumulates day by day (a positive balance) until it reaches a new, higher plateau where filtered load again equals production. Until then the serum value lags behind the true fall in GFR.</p><p>He is anuric, so his true GFR is near zero, yet his creatinine is only partway up its climb. Plugging a rising, non-steady-state creatinine into an equation overestimates GFR. The formulas should never be used while values are changing.</p>",
+    "html": "<p>Every GFR equation assumes a <b>steady state</b>, in which creatinine production equals excretion and the blood level is not changing. When GFR falls abruptly, production continues while little is filtered, so the level <b>climbs day by day</b> until a new steady state is reached. Until then, plugging the current value into an equation <b>overestimates the true GFR</b>, because the level has not yet caught up with the loss of filtration. The same caution applies to every nephrology formula, whether for GFR, acid-base or electrolytes.</p><p>This man has been <b>anuric for 18 hours</b>, and his creatinine has gone from 1.0 last month to 1.3 on admission and 2.1 today, so it is still rising. An anuric kidney filters almost nothing, so his actual GFR is near zero, far below the reported 34. Dosing drugs or judging recovery by that number would mislead.</p>",
     "table": null,
     "why": [
      "",
-     "Adjusting for age does not fix a non-steady-state input; the equation needs a stable creatinine.",
-     "Nothing in the case suggests higher production, and the error from a rising creatinine runs the other way.",
-     "Being filtered and not reabsorbed makes creatinine a useful marker only once it has reached steady state.",
-     "No cystatin C was measured, and the key problem is the rising creatinine, not a falling marker."
+     "Adjusting for age does not fix the error introduced when creatinine is still rising.",
+     "A rising creatinine with anuria means filtration is lower than reported, not higher.",
+     "Creatinine being filtered and not reabsorbed makes it a usable marker only at steady state.",
+     "Cystatin C is another filtration marker and would also be rising, not falling, as GFR collapses."
     ],
-    "takeaway": "GFR equations require a steady state; during an abrupt fall in GFR creatinine lags, so the estimate overstates true filtration.",
+    "takeaway": "GFR equations require a steady state; when GFR falls abruptly creatinine lags, so an equation applied to a rising creatinine overstates true filtration.",
     "topic": "Steady state and GFR estimation",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Adjusting for age does not fix the error introduced when creatinine is still rising.",
+      "if_right": "a stable creatinine measured repeatedly over weeks in an older outpatient"
+     },
+     {
+      "choice": 2,
+      "why": "A rising creatinine with anuria means filtration is lower than reported, not higher.",
+      "if_right": "a creatinine falling during recovery, when the estimate understates GFR"
+     },
+     {
+      "choice": 3,
+      "why": "Creatinine being filtered and not reabsorbed makes it a usable marker only at steady state.",
+      "if_right": "a creatinine unchanged across several measurements"
+     },
+     {
+      "choice": 4,
+      "why": "Cystatin C is another filtration marker and would also be rising, not falling, as GFR collapses.",
+      "if_right": "a steady-state patient in whom cystatin C is added for accuracy"
+     }
+    ],
+    "objective": "Explain why GFR estimating equations require a steady state",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      3,
+      28,
+      17
+     ],
+     "distractors": [
+      6,
+      28,
+      7,
+      8
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -643,18 +1233,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>When nephrons are lost (here from nephrectomy, with obesity adding to the load), each remaining nephron raises its single-nephron GFR to keep solute and water balance, the intact nephron hypothesis. The increase comes mainly from a higher intraglomerular hydrostatic pressure (P<sub>GC</sub>), produced by afferent arteriolar dilation together with efferent arteriolar constriction. Glomeruli hypertrophy and hyperfilter.</p><p>The cost is mechanical. Hypertrophied glomeruli at high pressure and flow put shear stress on podocytes, which are anchored to the basement membrane by their foot processes. Podocytes cannot proliferate or be replaced, so detached podocytes are lost for good, leading to proteinuria, progressive sclerosis and further nephron loss. Reducing P<sub>GC</sub> is the basis of modern CKD management.</p>",
-    "table": null,
+    "html": "<p>When nephrons are lost, the survivors raise their <b>single-nephron GFR</b>, a process called <b>hyperfiltration</b>. The rise comes mainly from higher <b>intraglomerular hydrostatic pressure (Pgc)</b>, produced by <b>afferent vasodilation and efferent vasoconstriction</b>. That keeps total GFR up for a while, but the hypertrophied glomeruli subject their podocytes to greater <b>shear stress</b>. Podocytes cannot proliferate or be replaced, so as they <b>detach from the GBM</b> they are lost for good, leading to sclerosis and further nephron loss. Lowering Pgc is the basis of modern CKD treatment.</p><p>This man has one kidney after donation and has since developed obesity (BMI 38), a recognized amplifier of risk after nephrectomy. His rising creatinine and heavy albuminuria without diabetes fit hyperfiltration injury in a reduced nephron mass. The process is pressure-driven podocyte loss, not an immune or diabetic lesion.</p>",
+    "table": "<table><tr><th>Arteriolar change</th><th>Effect on Pgc</th><th>Example</th></tr><tr><td>Afferent dilation</td><td>Raises</td><td>Hyperfiltration; inhibited tubuloglomerular feedback</td></tr><tr><td>Efferent constriction</td><td>Raises</td><td>Angiotensin II</td></tr><tr><td>Afferent constriction</td><td>Lowers</td><td>SGLT2 inhibitor (restored feedback)</td></tr><tr><td>Efferent dilation</td><td>Lowers</td><td>ACE inhibitor, ARB, SGLT2 inhibitor</td></tr></table>",
     "why": [
-     "This is the opposite pattern; afferent constriction with efferent dilation lowers PGC and is protective.",
-     "Nothing suggests an immune complex disease; his injury follows reduced nephron mass and obesity.",
-     "Podocytes cannot proliferate; their problem is detachment and loss.",
+     "Afferent constriction and efferent dilation lower Pgc; that is the protective direction therapy aims for, not the injury.",
+     "Nothing suggests immune complex disease, and the injury in a remnant kidney is hemodynamic.",
+     "Podocytes cannot proliferate; they are lost by detachment.",
      "",
-     "Nodular mesangial expansion is a diabetic finding, and his A1c is normal."
+     "Kimmelstiel-Wilson nodules are diabetic, and his A1c is normal."
     ],
-    "takeaway": "Remnant nephrons hyperfilter by raising intraglomerular pressure (afferent dilation, efferent constriction), which detaches irreplaceable podocytes and drives progressive sclerosis.",
+    "takeaway": "Remnant nephrons hyperfilter by raising Pgc through afferent dilation and efferent constriction, which detaches irreplaceable podocytes and drives progressive sclerosis.",
     "topic": "Hyperfiltration and podocyte loss",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Afferent constriction and efferent dilation lower Pgc; that is the protective direction therapy aims for, not the injury.",
+      "if_right": "the hemodynamic effect of an SGLT2 inhibitor combined with an ACE inhibitor"
+     },
+     {
+      "choice": 1,
+      "why": "Nothing suggests immune complex disease, and the injury in a remnant kidney is hemodynamic.",
+      "if_right": "hematuria with low complement and granular immune deposits on biopsy"
+     },
+     {
+      "choice": 2,
+      "why": "Podocytes cannot proliferate; they are lost by detachment.",
+      "if_right": "epithelial proliferation filling Bowman space in a crescentic glomerulonephritis"
+     },
+     {
+      "choice": 4,
+      "why": "Kimmelstiel-Wilson nodules are diabetic, and his A1c is normal.",
+      "if_right": "long-standing diabetes with retinopathy and nodular mesangial expansion"
+     }
+    ],
+    "objective": "Explain how hyperfiltration in remnant nephrons leads to podocyte loss and progressive sclerosis",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      19,
+      22
+     ],
+     "distractors": [
+      23,
+      35,
+      22,
+      53
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -697,18 +1327,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>ACE inhibitors and ARBs dilate the efferent arteriole, and SGLT2 inhibitors restore afferent tone, so both lower intraglomerular pressure (P<sub>GC</sub>). Lowering P<sub>GC</sub> protects the remaining nephrons from hyperfiltration injury, but it also lowers GFR. A modest early rise in creatinine is therefore the expected sign that the drugs are working, not kidney injury.</p><p>Her estimated GFR fell about 17% (36 to 30), within the up to 30% reduction that is accepted before backing off therapy. Her albuminuria fell, potassium is acceptable and she is not volume depleted. The right move is to continue both drugs and monitor.</p>",
+    "html": "<p>Therapies that protect the kidney do so by <b>lowering intraglomerular pressure (Pgc)</b>. ACE inhibitors and ARBs decrease efferent resistance, and SGLT2 inhibitors increase afferent resistance and also reduce efferent resistance. Lower Pgc reduces podocyte stress and slows progression, but it also <b>lowers GFR by design</b>, seen as a small creatinine rise soon after starting treatment. This is the nephrologist's conundrum, and the rule is to accept <b>as much as a 30% reduction in GFR</b> before backing off therapy.</p><p>Her eGFR fell from 36 to 30, about a <b>17% drop</b>, well inside that limit. Albuminuria fell from 900 to 520 mg/g, potassium is acceptable and she has no volume depletion, all signs the drugs are working. The right move is to <b>continue both and recheck</b>; stopping them would trade a small, expected dip for faster progression.</p>",
     "table": null,
     "why": [
      "",
-     "Stopping the ACE inhibitor gives up a renoprotective drug for an expected, acceptable creatinine change.",
-     "Stopping both throws away the protection; the creatinine rise is the intended hemodynamic effect.",
-     "An ARB lowers PGC the same way and would cause the same creatinine change.",
-     "Adding another potassium-raising drug is not the response to an expected dip, and potassium is already 4.8."
+     "The lisinopril dip is the intended hemodynamic effect and is under 30%, so stopping it gives up protection.",
+     "Stopping both abandons two pillars of protection for an expected, acceptable fall in GFR.",
+     "An ARB lowers Pgc the same way and would cause the same expected dip, so switching gains nothing.",
+     "Adding spironolactone is not the next step, and blocking aldosterone on top of an ACE inhibitor in CKD invites hyperkalemia."
     ],
-    "takeaway": "Drugs that lower intraglomerular pressure lower GFR; up to about a 30% fall is accepted before backing off therapy.",
+    "takeaway": "Drugs that lower Pgc (ACE inhibitors, ARBs, SGLT2 inhibitors) lower GFR by design; a fall of up to about 30% is accepted before backing off therapy.",
     "topic": "Accepting a GFR dip with RAAS and SGLT2 blockade",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The lisinopril dip is the intended hemodynamic effect and is under 30%, so stopping it gives up protection.",
+      "if_right": "a GFR fall of more than 30% or a dangerous potassium after starting lisinopril"
+     },
+     {
+      "choice": 2,
+      "why": "Stopping both abandons two pillars of protection for an expected, acceptable fall in GFR.",
+      "if_right": "volume depletion with orthostasis and a creatinine rise well over 30%"
+     },
+     {
+      "choice": 3,
+      "why": "An ARB lowers Pgc the same way and would cause the same expected dip, so switching gains nothing.",
+      "if_right": "an ACE inhibitor stopped for a drug-specific side effect unrelated to kidney function"
+     },
+     {
+      "choice": 4,
+      "why": "Adding spironolactone is not the next step, and blocking aldosterone on top of an ACE inhibitor in CKD invites hyperkalemia.",
+      "if_right": "persistent albuminuria on a stable regimen with normal potassium, where finerenone is added"
+     }
+    ],
+    "objective": "Explain why a modest fall in GFR is accepted when therapy lowers intraglomerular pressure",
+    "slides": {
+     "stem": [
+      59,
+      23
+     ],
+     "answer": [
+      25,
+      23
+     ],
+     "distractors": [
+      25,
+      25,
+      23,
+      30
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -761,18 +1432,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>As GFR falls, the remaining nephrons increase potassium secretion in the aldosterone-sensitive distal nephron (distal convoluted tubule and cortical collecting duct), so much that secreted potassium can exceed the filtered amount 2 to 3 fold. Because of this adaptation, serum potassium usually stays normal until GFR falls below about 10 to 15 mL/min, unless intake is excessive or something interferes with aldosterone production or responsiveness.</p><p>His GFR of 40 is stable and his potassium was normal for years. What changed is spironolactone, a mineralocorticoid receptor antagonist added on top of an ACE inhibitor, which removes the aldosterone drive that the remnant nephrons depend on to secrete potassium. That is the expected cause of hyperkalemia at this level of GFR.</p>",
+    "html": "<p>As GFR falls, the remaining nephrons keep potassium in balance by increasing secretion in the <b>aldosterone-sensitive distal nephron</b>, the DCT and cortical collecting duct, where secreted potassium can exceed the filtered amount two- to threefold. Because of this adaptation, serum potassium usually <b>stays normal until GFR falls below about 10 to 15 mL/min</b>. Hyperkalemia at a higher GFR suggests <b>excessive dietary potassium</b> or a problem with <b>aldosterone production or responsiveness</b>. The adaptation is fragile, since a potassium load takes much longer to clear and anything that blocks the distal secretory machinery tips the balance quickly.</p><p>This man has a stable GFR of 40, an unchanged diet and creatinine, and a normal potassium on lisinopril for years. The new variable is spironolactone, which <b>blocks aldosterone action</b> on top of an ACE inhibitor that lowers aldosterone production. That removes the adaptation the remnant nephrons depend on, giving a potassium of 6.4 with peaked T waves.</p>",
     "table": null,
     "why": [
-     "At a GFR of 40, remnant nephrons normally secrete enough potassium; this alone rarely raises it above normal until GFR is below 10 to 15.",
+     "His nephron number has not changed and kept potassium normal for years at a GFR of 40.",
      "",
-     "Filtered potassium contributes little; potassium balance in CKD depends on distal secretion.",
-     "His bicarbonate is normal, so there is no acidosis to shift potassium out of cells.",
-     "More sodium delivery to the epithelial sodium channel would promote, not reduce, potassium secretion."
+     "Potassium balance in CKD depends on distal secretion, not filtration, and his GFR is unchanged.",
+     "His bicarbonate is normal at 22, so no acidosis is driving a shift out of cells.",
+     "More sodium delivery to ENaC increases potassium secretion and lowers potassium."
     ],
-    "takeaway": "Remnant nephrons keep potassium normal until GFR is below about 10 to 15 mL/min by increasing aldosterone-driven distal secretion; hyperkalemia earlier suggests a problem with aldosterone production or action.",
+    "takeaway": "Remnant nephrons keep potassium normal until GFR is below about 10 to 15 mL/min through aldosterone-driven distal secretion; hyperkalemia earlier suggests excess intake or impaired aldosterone production or action.",
     "topic": "Potassium balance in CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His nephron number has not changed and kept potassium normal for years at a GFR of 40.",
+      "if_right": "a GFR below 10 to 15 mL/min with a normal diet and no new drugs"
+     },
+     {
+      "choice": 2,
+      "why": "Potassium balance in CKD depends on distal secretion, not filtration, and his GFR is unchanged.",
+      "if_right": "a new fall in GFR to below 10 to 15 mL/min"
+     },
+     {
+      "choice": 3,
+      "why": "His bicarbonate is normal at 22, so no acidosis is driving a shift out of cells.",
+      "if_right": "hyperkalemia accompanying a new metabolic acidosis in advanced CKD"
+     },
+     {
+      "choice": 4,
+      "why": "More sodium delivery to ENaC increases potassium secretion and lowers potassium.",
+      "if_right": "hypokalemia from increased distal sodium delivery"
+     }
+    ],
+    "objective": "Explain how potassium balance is maintained in CKD and when hyperkalemia should prompt a search for an aldosterone problem",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      30,
+      31
+     ],
+     "distractors": [
+      31,
+      30,
+      32,
+      30
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -820,18 +1531,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>APOL1 is an innate immune protein that kills trypanosomes. The G1 and G2 variants arose because they restored killing of resistant trypanosome subspecies, but carrying two of them (G1/G1, G2/G2 or G1/G2) raises the risk of kidney disease. About 13 to 15% of people in the US who identify as African American carry two risk alleles. APOL1 is abundant in podocytes, and the injury is podocyte specific, often appearing as FSGS that was long labeled hypertensive kidney disease.</p><p>APOL1 is not required for normal kidney function, and most people with the high-risk genotype never develop disease; about 20% do. That incomplete penetrance means a second hit (for example an infection such as COVID) is needed. The variants act as a gain of function, unusual for a recessive disorder, not a loss of the protein.</p>",
+    "html": "<p><b>APOL1</b> is an innate immune protein that kills trypanosomes. The <b>G1 and G2 variants</b> restored protection against trypanosome subspecies that had become resistant, and about 13 to 15% of people who identify as African American carry two risk alleles (G1/G1, G2/G2 or G1/G2). APOL1 is abundant in <b>podocytes</b>, and the variants act by <b>gain of function</b>, unusual for a recessive disorder, causing podocyte-specific injury that often appears as FSGS. APOL1 is <b>not required for normal kidney function</b>, and most people with the risk genotype never develop disease: <b>only about 20% do</b>, so a <b>second hit</b>, such as a viral infection like COVID, is needed.</p><p>These brothers share the same high-risk genotype, yet only one has FSGS and failing kidneys. Incomplete penetrance with a required second hit explains the difference. Kidney disease labeled hypertensive in a Black patient may in fact be APOL1-associated glomerulosclerosis.</p>",
     "table": null,
     "why": [
-     "The stem states the brother has the same G1/G2 genotype, so he carries two risk variants.",
+     "The brother has the same G1/G2 genotype, so he carries two risk variants, not one.",
      "",
-     "The risk variants act as a gain of function, not loss of the protein.",
-     "APOL1 is not required for normal kidney function; most people with the risk genotype stay well.",
-     "The injury from APOL1 risk variants is podocyte specific, not tubular."
+     "The variants are gain of function, and APOL1 is not needed for normal kidney function.",
+     "APOL1 is not required for normal kidney function, so its level does not determine health.",
+     "APOL1 injury is podocyte specific, not tubular."
     ],
-    "takeaway": "Two APOL1 risk variants cause gain-of-function podocyte injury with incomplete penetrance (about 20%), so a second hit is needed for disease.",
+    "takeaway": "Two APOL1 risk variants cause gain-of-function podocyte injury (often FSGS) with incomplete penetrance (about 20%), so a second hit is needed for disease.",
     "topic": "APOL1 kidney risk variants",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The brother has the same G1/G2 genotype, so he carries two risk variants, not one.",
+      "if_right": "a brother carrying only one APOL1 risk variant"
+     },
+     {
+      "choice": 2,
+      "why": "The variants are gain of function, and APOL1 is not needed for normal kidney function.",
+      "if_right": "a loss-of-function variant in a protein that the kidney requires"
+     },
+     {
+      "choice": 3,
+      "why": "APOL1 is not required for normal kidney function, so its level does not determine health.",
+      "if_right": "a protein essential to filtration whose deficiency causes disease in proportion to its loss"
+     },
+     {
+      "choice": 4,
+      "why": "APOL1 injury is podocyte specific, not tubular.",
+      "if_right": "a tubulointerstitial disease that differs in tubular expression between relatives"
+     }
+    ],
+    "objective": "Explain how APOL1 risk variants cause kidney disease with incomplete penetrance",
+    "slides": {
+     "stem": [
+      48,
+      50
+     ],
+     "answer": [
+      48,
+      51
+     ],
+     "distractors": [
+      48,
+      51,
+      48,
+      48
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -869,18 +1621,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>In early CKD the first change aims to keep serum phosphate normal. Fibroblast growth factor 23 (FGF-23) rises, acting with klotho to reduce proximal phosphate transporters (more phosphate excreted) and to inhibit 1-alpha-hydroxylase while stimulating 24-hydroxylase. The result is a fall in 1,25-dihydroxyvitamin D, and the low calcitriol lets parathyroid hormone (PTH) rise, which also promotes phosphate excretion.</p><p>That is why his phosphate and calcium are still normal while PTH is already up: the hormones are paying for normal phosphate. Only later does phosphate climb, calcium fall and the glands become resistant to the PTH-lowering effects of FGF-23 and calcitriol. Dietary phosphorus restriction can prevent these hormonal changes until advanced CKD.</p>",
-    "table": null,
+    "html": "<p>CKD-mineral and bone disorder unfolds in order. The <b>earliest event is a rise in FGF-23</b>, which keeps serum phosphate normal by increasing renal phosphate excretion as filtering mass shrinks. FGF-23 also reduces calcitriol production, so <b>1,25-dihydroxyvitamin D falls</b>, and losing calcitriol's restraint lets <b>PTH rise</b>. Only later does <b>phosphate climb and calcium fall</b>, which further stimulates PTH, and in advanced disease the glands become resistant to the PTH-lowering effects of FGF-23 and calcitriol. Dietary phosphorus restriction can delay these hormonal changes until advanced CKD.</p><p>At an eGFR of 48 this man has normal calcium and phosphorus but a high FGF-23, a low calcitriol and a mildly high PTH. With phosphate and calcium still normal, neither can be the starting signal; the sequence began with <b>FGF-23</b>.</p>",
+    "table": "<table><tr><th>Finding</th><th>Early CKD</th><th>Advanced CKD</th></tr><tr><td>FGF-23</td><td>High (first change)</td><td>High, glands resistant</td></tr><tr><td>Calcitriol</td><td>Low</td><td>Low</td></tr><tr><td>PTH</td><td>Mildly high</td><td>Markedly high</td></tr><tr><td>Phosphate</td><td>Normal</td><td>High</td></tr><tr><td>Calcium</td><td>Normal</td><td>Low</td></tr><tr><td>Bone</td><td>None yet</td><td>Subperiosteal resorption, brown tumors</td></tr></table>",
     "why": [
      "",
-     "His phosphate is still normal; hyperphosphatemia is a later event.",
-     "His calcium is normal; falling calcium is also a later event.",
-     "Parathyroid resistance to calcitriol and FGF-23 develops late, not at the start.",
-     "His calcitriol is low, not high, so it is not driving phosphate absorption."
+     "His phosphorus is still normal at 4.0, because FGF-23 has been holding it there; hyperphosphatemia comes later.",
+     "His calcium is normal at 9.3, so hypocalcemia cannot be driving PTH yet.",
+     "Gland resistance develops late, in advanced CKD, and does not start the sequence.",
+     "Calcitriol is low, not excessive, so it cannot be raising intestinal phosphate absorption."
     ],
     "takeaway": "In early CKD, FGF-23 rises first to keep phosphate normal, lowering calcitriol and raising PTH; hyperphosphatemia and hypocalcemia come later.",
     "topic": "Early CKD mineral and bone disorder",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "His phosphorus is still normal at 4.0, because FGF-23 has been holding it there; hyperphosphatemia comes later.",
+      "if_right": "advanced CKD with a phosphorus above 4.5 mg/dL and a rising PTH"
+     },
+     {
+      "choice": 2,
+      "why": "His calcium is normal at 9.3, so hypocalcemia cannot be driving PTH yet.",
+      "if_right": "advanced CKD with low calcium, high phosphate and high PTH"
+     },
+     {
+      "choice": 3,
+      "why": "Gland resistance develops late, in advanced CKD, and does not start the sequence.",
+      "if_right": "long-standing advanced CKD with PTH rising despite vitamin D therapy"
+     },
+     {
+      "choice": 4,
+      "why": "Calcitriol is low, not excessive, so it cannot be raising intestinal phosphate absorption.",
+      "if_right": "hyperphosphatemia from vitamin D toxicity"
+     }
+    ],
+    "objective": "Describe the sequence of hormonal changes in CKD-mineral and bone disorder",
+    "slides": {
+     "stem": [
+      64,
+      61
+     ],
+     "answer": [
+      64,
+      63
+     ],
+     "distractors": [
+      64,
+      64,
+      64,
+      63
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -933,18 +1726,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>CKD acidosis comes from inadequate ammonium production by the shrinking nephron mass, with distal acidification preserved (her urine pH of 5.0 shows the tubules can still secrete hydrogen). In earlier CKD the kidney still excretes the organic anions that accompany dietary acid (such as sulfate from sulfur-containing amino acids and phosphate), so only hydrogen is retained, chloride rises, and the gap stays normal. That was her picture three years ago.</p><p>In advanced CKD the anions are retained as well, because filtration is too low to clear them, so unmeasured anions accumulate and an anion gap appears. Her lactate is normal and ketones are negative, so the metformin on her list is a distraction: the gap is explained by the progression of her kidney disease itself.</p>",
-    "table": null,
+    "html": "<p>The acidosis of CKD changes character as GFR falls. Throughout, <b>distal acidification is preserved</b> and the core problem is <b>inadequate ammonium production</b>, so the daily acid load is not fully excreted. In earlier CKD the hydrogen ion is retained but its <b>organic anion is still excreted</b>, so the anion gap stays normal and chloride rises to take its place. In <b>advanced CKD</b> the kidney can no longer excrete those anions either, so <b>both the hydrogen ion and its anion are retained</b>, and an <b>anion gap acidosis</b> appears.</p><p>Three years ago, at an eGFR of 34, she had a non-gap acidosis; now, at an eGFR of 10, her gap is 19. A normal lactate and negative ketones exclude metformin-associated lactic acidosis and ketoacidosis, and a urine pH of 5.0 shows distal acidification still works. What changed is the kidney's ability to excrete the anions.</p>",
+    "table": "<table><tr><th>Stage of CKD</th><th>Hydrogen ion</th><th>Organic anion</th><th>Anion gap</th></tr><tr><td>Earlier CKD</td><td>Retained</td><td>Excreted</td><td>Normal (chloride rises)</td></tr><tr><td>Advanced CKD</td><td>Retained</td><td>Retained</td><td>Elevated</td></tr></table><p>In both stages distal acidification is preserved (urine pH can reach 5.0); the defect is too little ammonium production.</p>",
     "why": [
-     "Her lactate is normal and she stopped metformin, so lactic acid does not explain the gap.",
-     "Her urine pH of 5.0 shows distal hydrogen secretion is intact, which is preserved in CKD.",
-     "Proximal bicarbonate loss would give a normal anion gap acidosis, not a gap.",
+     "Her lactate is normal at 1.1, so lactic acid is not the unmeasured anion, and she stopped metformin a year ago.",
+     "Distal hydrogen secretion is intact, since her urine pH is 5.0.",
+     "Proximal bicarbonate wasting causes a non-gap acidosis and does not explain a new anion gap.",
      "",
-     "Retaining acid while excreting the anion is the normal anion gap acidosis of earlier CKD, her picture three years ago."
+     "Retaining acid while still excreting its anion is the non-gap pattern she had three years ago."
     ],
-    "takeaway": "CKD acidosis starts with a normal anion gap (acid retained, anions excreted) and becomes an anion gap acidosis in advanced CKD, when the anions are retained too.",
+    "takeaway": "CKD acidosis starts as a normal anion gap acidosis (acid retained, anions excreted) and becomes an anion gap acidosis in advanced CKD, when the anions are retained too.",
     "topic": "Anion gap acidosis in advanced CKD",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Her lactate is normal at 1.1, so lactic acid is not the unmeasured anion, and she stopped metformin a year ago.",
+      "if_right": "an anion gap acidosis with high lactate in a patient still taking metformin with poor kidney function"
+     },
+     {
+      "choice": 1,
+      "why": "Distal hydrogen secretion is intact, since her urine pH is 5.0.",
+      "if_right": "a non-gap acidosis with urine that cannot be acidified to 5.0"
+     },
+     {
+      "choice": 2,
+      "why": "Proximal bicarbonate wasting causes a non-gap acidosis and does not explain a new anion gap.",
+      "if_right": "a non-gap acidosis from proximal tubular bicarbonaturia"
+     },
+     {
+      "choice": 4,
+      "why": "Retaining acid while still excreting its anion is the non-gap pattern she had three years ago.",
+      "if_right": "CKD at an eGFR near 30 with a normal anion gap and a high chloride"
+     }
+    ],
+    "objective": "Explain why the acidosis of CKD becomes an anion gap acidosis in advanced disease",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32
+     ],
+     "distractors": [
+      32,
+      32,
+      32,
+      32
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -1012,18 +1844,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Filtered creatinine equals GFR times plasma creatinine. Immediately after donation, he filters only 108 L/day times 10 mg/L, or 1,080 mg/day, while still producing 1,800 mg/day. That is a non-steady state with a positive balance of 720 mg/day, so plasma creatinine rises day by day.</p><p>It keeps rising until filtration again equals production: 108 L/day times plasma creatinine equals 1,800 mg/day, so plasma creatinine settles at about 16.7 mg/L (1.67 mg/dL). At the new steady state, the amount filtered and excreted is again 1,800 mg/day, unchanged from before. The higher plasma level is exactly what restores balance with fewer nephrons; this is why the body can stay in balance even at a very low GFR, and why a stable creatinine does not mean the GFR is normal.</p>",
-    "table": null,
+    "html": "<p>The amount of a solute filtered each day equals <b>GFR times its plasma concentration</b>. For creatinine, which is neither secreted nor reabsorbed, the amount filtered is also the amount excreted, and at steady state <b>excretion must equal production</b>. When GFR falls, the filtered amount drops below production, creatinine accumulates, and the plasma level rises. It keeps rising until <b>GFR times the new plasma concentration again equals production</b>, restoring steady state with the same daily excretion and a higher plasma level.</p><p>For this donor, production stays at 1,800 mg/day, so at the new steady state 1,800 mg is filtered and excreted. Plasma creatinine must be <b>1,800 divided by 108 L/day, about 16.7 mg/L</b>. The 1,080 mg figure is only the transient filtered load just after donation, before the plasma level climbs, when he is not in steady state.</p>",
+    "table": "<table><tr><th>Time</th><th>GFR (L/day)</th><th>Plasma creatinine (mg/L)</th><th>Filtered and excreted (mg/day)</th></tr><tr><td>Before donation</td><td>180</td><td>10</td><td>1,800</td></tr><tr><td>Just after donation</td><td>108</td><td>10</td><td>1,080 (positive balance)</td></tr><tr><td>New steady state</td><td>108</td><td>16.7</td><td>1,800</td></tr></table>",
     "why": [
      "",
-     "1,080 mg/day is the transient filtered load right after donation, before plasma creatinine has risen; at steady state filtration must equal production.",
-     "Plasma creatinine cannot stay at 10 mg/L, because filtering 1,080 mg/day against 1,800 mg/day of production leaves a daily surplus.",
-     "A 40% rise in plasma creatinine assumes a linear relationship; because GFR and creatinine are inversely related, it must rise by a factor of 1.67.",
-     "3,000 mg/day multiplies the new plasma value by the old GFR; filtration cannot exceed production at steady state."
+     "1,080 mg/day is the filtered load just after donation at the old plasma level; at steady state filtration again matches production.",
+     "Plasma creatinine cannot stay at 10 mg/L, because filtering 1,080 mg against 1,800 mg of production leaves a positive balance.",
+     "These values describe a point partway through the rise, when filtration is still below production.",
+     "Filtered creatinine cannot exceed daily production of 1,800 mg at steady state."
     ],
-    "takeaway": "After a fall in GFR, plasma creatinine rises until the filtered load again equals production, so at the new steady state the amount excreted is unchanged and only the plasma level is higher.",
+    "takeaway": "After a fall in GFR, plasma creatinine rises until the filtered load again equals production, so at the new steady state excretion is unchanged and only the plasma level is higher.",
     "topic": "Restoring steady state after loss of GFR",
-    "subject": "Kidney Disease"
+    "subject": "Kidney Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "1,080 mg/day is the filtered load just after donation at the old plasma level; at steady state filtration again matches production.",
+      "if_right": "the first day after donation, before plasma creatinine has risen"
+     },
+     {
+      "choice": 2,
+      "why": "Plasma creatinine cannot stay at 10 mg/L, because filtering 1,080 mg against 1,800 mg of production leaves a positive balance.",
+      "if_right": "the non-steady-state moment immediately after donation"
+     },
+     {
+      "choice": 3,
+      "why": "These values describe a point partway through the rise, when filtration is still below production.",
+      "if_right": "a time point partway through the rise, before steady state is restored"
+     },
+     {
+      "choice": 4,
+      "why": "Filtered creatinine cannot exceed daily production of 1,800 mg at steady state.",
+      "if_right": "daily production rising to 3,000 mg with a plasma level near 27.8 mg/L"
+     }
+    ],
+    "objective": "Apply steady-state solute balance to predict plasma creatinine after a fall in GFR",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      28
+     ],
+     "distractors": [
+      28,
+      28,
+      28,
+      28
+     ]
+    },
+    "deck": "09 Chronic Kidney Disease",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

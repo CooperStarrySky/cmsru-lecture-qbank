@@ -20,20 +20,68 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Acetylcholine (or carbachol) acting on the M3 receptor activates a Gq protein and phospholipase C. Phospholipase C hydrolyzes membrane phospholipid into IP3 and DAG; IP3 releases calcium from the sarcoplasmic reticulum. M3 activation also opens L-type calcium channels, so contraction normally uses both calcium sources.</p><p>Nifedipine removes the L-type influx, leaving IP3-mediated release from internal stores, which is why blocking phospholipase C abolishes the rest. In either case calcium binds calmodulin, the calcium-calmodulin complex activates myosin light chain kinase, and phosphorylated myosin interacts with actin.</p>",
+    "html": "<p>Acetylcholine contracts the detrusor mainly through the <b>M3 receptor</b>, which raises intracellular calcium from <b>two sources</b>. M3 couples to a G protein that activates <b>phospholipase C</b>, which splits membrane phospholipid into <b>IP3 and DAG</b>; IP3 releases calcium from the <b>sarcoplasmic reticulum</b>. M3 activation also brings calcium in through <b>L-type calcium channels</b>. Either way, calcium binds calmodulin, the complex activates myosin light chain kinase, and phosphorylated myosin cycles on actin. In this organ bath, nifedipine removed only the L-type influx and left 60% of the force, and blocking phospholipase C abolished the rest, so the surviving contraction ran on IP3-released calcium from internal stores. This dual calcium supply is why blocking one channel type only partly relaxes the bladder.</p>",
     "table": null,
     "why": [
-     "P2X1 is the receptor for ATP, not for a muscarinic agonist, and phospholipase C inhibition would not block it.",
-     "Caveolae are signaling and mechanosensing microdomains; they are not the pathway carbachol uses.",
-     "Rapid calcium release triggered through T tubules is the skeletal muscle mechanism.",
+     "P2X1 channels open in response to ATP, and the strips were stimulated with a muscarinic agonist whose remaining force depended on phospholipase C.",
+     "Caveolae act as mechanosensors and signaling sites, and the contraction here was agonist-driven and phospholipase C dependent.",
+     "Ryanodine release after T-tubule depolarization is the skeletal muscle pathway; detrusor uses receptor- and voltage-operated channels and stores.",
      "",
-     "Troponin and tropomyosin regulation belongs to skeletal muscle; smooth muscle is regulated by myosin phosphorylation."
+     "Troponin and tropomyosin regulate skeletal muscle; detrusor contraction is switched on by myosin phosphorylation."
     ],
-    "takeaway": "M3 stimulation contracts the detrusor through both L-type calcium influx and phospholipase C/IP3 release of sarcoplasmic reticulum calcium.",
+    "takeaway": "M3 stimulation contracts the detrusor through both L-type calcium influx and phospholipase C/IP3 release of sarcoplasmic reticulum calcium, so blocking either source only partly reduces force.",
     "topic": "M3 receptor signaling in detrusor contraction",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "P2X1 channels open in response to ATP, and the strips were stimulated with a muscarinic agonist whose remaining force depended on phospholipase C.",
+      "if_right": "a strip contracted by ATP or nerve stimulation that persists after atropine"
+     },
+     {
+      "choice": 1,
+      "why": "Caveolae act as mechanosensors and signaling sites, and the contraction here was agonist-driven and phospholipase C dependent.",
+      "if_right": "a contraction triggered by stretching the strip rather than by a drug"
+     },
+     {
+      "choice": 2,
+      "why": "Ryanodine release after T-tubule depolarization is the skeletal muscle pathway; detrusor uses receptor- and voltage-operated channels and stores.",
+      "if_right": "calcium release in skeletal muscle after T-tubule depolarization"
+     },
+     {
+      "choice": 4,
+      "why": "Troponin and tropomyosin regulate skeletal muscle; detrusor contraction is switched on by myosin phosphorylation.",
+      "if_right": "skeletal muscle contraction triggered by calcium binding troponin"
+     }
+    ],
+    "objective": "Delineate the molecular mechanisms regulating detrusor contractility and experimental techniques used to study in vitro bladder function",
+    "slides": {
+     "stem": [
+      37,
+      21
+     ],
+     "answer": [
+      21,
+      22,
+      38
+     ],
+     "distractors": [
+      42,
+      15,
+      14,
+      14
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec22/q01_fig.jpg",
+     "slide": 21,
+     "caption": "M3 signaling in the detrusor: L-type calcium entry and PLC/IP3 release raise calcium for MLC kinase, while RhoA/Rho-kinase and PKC inhibit MLC phosphatase"
+    }
+   ]
   },
   {
    "id": "renal-w05-lec22-q02",
@@ -50,18 +98,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>In skeletal muscle, contraction is turned on by disinhibition: calcium binds troponin, which moves tropomyosin off the myosin binding sites. Smooth muscle such as the detrusor has no sarcomere pattern and is regulated on the myosin side instead. The experiment shows that actin can activate myosin ATPase only when the myosin regulatory light chain is phosphorylated, and that troponin plays no role.</p><p>In the cell, calcium binds calmodulin, the complex activates myosin light chain kinase, and phosphorylated myosin cycles on actin. Myosin light chain phosphatase removes the phosphate and produces relaxation.</p>",
-    "table": null,
+    "html": "<p>Skeletal and smooth muscle use the same sliding filaments but different switches. In <b>skeletal muscle</b>, contraction works by <b>disinhibition</b>: calcium binds troponin, which moves tropomyosin off the myosin binding sites on actin. <b>Detrusor smooth muscle</b> has no sarcomere pattern and is regulated on the myosin side: calcium binds calmodulin, the complex activates <b>myosin light chain kinase</b>, and <b>phosphorylated myosin</b> is what allows actin to activate myosin ATPase. <b>Myosin light chain phosphatase</b> removes the phosphate and produces relaxation. In this experiment ATPase activity tracked the fraction of phosphorylated myosin in a straight line and adding troponin and tropomyosin changed nothing, so phosphorylation is the switch. That is why drugs and signals that change kinase or phosphatase activity set detrusor tone.</p>",
+    "table": "<table><tr><th>Property</th><th>Skeletal muscle</th><th>Detrusor smooth muscle</th></tr><tr><td>Structure</td><td>Sarcomeres, striations, many nuclei</td><td>No sarcomeres, spindle shaped, one nucleus, dense bodies</td></tr><tr><td>Switch for contraction</td><td>Calcium on troponin disinhibits tropomyosin</td><td>Myosin light chain phosphorylation by MLC kinase</td></tr><tr><td>Calcium source</td><td>Rapid influx via T tubules</td><td>Voltage- and receptor-operated channels, internal stores</td></tr><tr><td>Innervation</td><td>Somatic</td><td>Autonomic</td></tr><tr><td>Contraction</td><td>Phasic, rapid</td><td>Mostly tonic, latch state, low energy cost</td></tr></table>",
     "why": [
      "",
-     "Calcium binding troponin and moving tropomyosin is the skeletal muscle switch, and adding troponin changed nothing here.",
-     "Smooth muscle has no sarcomere pattern; it uses dense bodies and intermediate filaments instead.",
-     "The phosphatase removes the phosphate from myosin and causes relaxation, not contraction.",
-     "Rapid calcium influx through T tubules is a skeletal muscle feature; smooth muscle uses voltage- and receptor-operated channels and internal stores."
+     "Adding troponin and tropomyosin did not change ATPase activity, so the troponin switch is not operating.",
+     "Detrusor has no sarcomere pattern, and the experiment tested phosphorylation, not filament alignment.",
+     "Myosin light chain phosphatase removes the phosphate and relaxes the muscle, the opposite of what raised ATPase activity.",
+     "Rapid T-tubule calcium entry belongs to skeletal muscle, and the experiment used purified proteins with no membranes."
     ],
-    "takeaway": "Detrusor smooth muscle is regulated by myosin light chain phosphorylation (calcium-calmodulin activates MLCK), unlike skeletal muscle, which is regulated by troponin and tropomyosin.",
+    "takeaway": "Detrusor smooth muscle is switched on by myosin light chain phosphorylation (calcium-calmodulin activates MLC kinase) and off by MLC phosphatase, unlike skeletal muscle, which is regulated by troponin and tropomyosin.",
     "topic": "Smooth versus skeletal muscle regulation",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Adding troponin and tropomyosin did not change ATPase activity, so the troponin switch is not operating.",
+      "if_right": "skeletal muscle, where calcium on troponin moves tropomyosin away"
+     },
+     {
+      "choice": 2,
+      "why": "Detrusor has no sarcomere pattern, and the experiment tested phosphorylation, not filament alignment.",
+      "if_right": "a striated skeletal muscle with a sarcomere pattern"
+     },
+     {
+      "choice": 3,
+      "why": "Myosin light chain phosphatase removes the phosphate and relaxes the muscle, the opposite of what raised ATPase activity.",
+      "if_right": "an experiment showing relaxation as myosin is dephosphorylated"
+     },
+     {
+      "choice": 4,
+      "why": "Rapid T-tubule calcium entry belongs to skeletal muscle, and the experiment used purified proteins with no membranes.",
+      "if_right": "skeletal muscle with rapid calcium influx through T tubules"
+     }
+    ],
+    "objective": "Contrast the distinctive roles of smooth muscle and skeletal muscle in bladder function",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      18,
+      20
+     ],
+     "distractors": [
+      14,
+      14,
+      18,
+      14
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -80,50 +168,142 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Testosterone enters prostatic stromal cells, where type 2 5-alpha-reductase converts it to dihydrotestosterone (DHT). DHT binds the androgen receptor in stromal cells and also diffuses to nearby epithelial cells, and in both it acts in the nucleus to increase growth factor production (such as KGF, EGF and IGFs). These growth factors act in a paracrine way on the epithelium. DHT is also made peripherally by type 1 and type 2 5-alpha-reductase.</p><p>In the normal prostate, growth factors that promote proliferation are balanced by TGF-beta and others that promote cell death. In hyperplasia that balance tips toward proliferation, and estrogens may promote it further.</p>",
+    "html": "<p>Prostate growth is under <b>androgen control with a stromal relay</b>. Testosterone enters prostatic stromal cells, where <b>type 2 5-alpha-reductase</b> converts it to <b>dihydrotestosterone (DHT)</b>. DHT binds the androgen receptor in stromal cells and also reaches neighboring epithelial cells, and in both it acts in the nucleus to increase <b>growth factors</b> such as KGF, EGF and IGFs, which act in a <b>paracrine</b> way on the epithelium. In the normal prostate these proliferative signals are balanced by TGF-beta and others that favor cell death; in hyperplasia the <b>balance tips toward proliferation</b>, and estrogens may promote it. His tissue shows the enzyme concentrated in stroma beside proliferating epithelium, which fits stromal DHT production driving growth factor release. This is the reason blocking 5-alpha-reductase shrinks the gland.</p>",
     "table": null,
     "why": [
-     "The enzyme in the stroma here is 5-alpha-reductase, which makes dihydrotestosterone, not estradiol.",
-     "Androgen receptor activation increases, not decreases, growth factor production.",
-     "TGF-beta is on the cell death side of the balance, not the main proliferative signal.",
-     "The conversion runs one way, from testosterone to the more potent dihydrotestosterone.",
+     "Estrogens may promote hyperplasia, but the enzyme in the stem makes DHT, and the growth stimulus starts in the stroma.",
+     "Androgen receptor activation increases growth factor production rather than lowering it.",
+     "TGF-beta favors cell death in the balance, not stromal division.",
+     "Type 2 5-alpha-reductase converts testosterone to DHT, not the reverse.",
      ""
     ],
-    "takeaway": "In BPH, stromal type 2 5-alpha-reductase converts testosterone to DHT, which acts through androgen receptors to increase growth factors that drive stromal and epithelial proliferation.",
+    "takeaway": "In BPH, stromal type 2 5-alpha-reductase converts testosterone to DHT, which acts through androgen receptors to increase growth factors (KGF, EGF, IGFs) that drive stromal and epithelial proliferation.",
     "topic": "Hormonal control of prostate growth in BPH",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Estrogens may promote hyperplasia, but the enzyme in the stem makes DHT, and the growth stimulus starts in the stroma.",
+      "if_right": "estrogen promoting proliferation in an imbalanced, hyperplastic gland"
+     },
+     {
+      "choice": 1,
+      "why": "Androgen receptor activation increases growth factor production rather than lowering it.",
+      "if_right": "androgen withdrawal reducing growth factors and shrinking the gland"
+     },
+     {
+      "choice": 2,
+      "why": "TGF-beta favors cell death in the balance, not stromal division.",
+      "if_right": "the normal balance in which TGF-beta restrains proliferation"
+     },
+     {
+      "choice": 3,
+      "why": "Type 2 5-alpha-reductase converts testosterone to DHT, not the reverse.",
+      "if_right": "testosterone acting directly on epithelial androgen receptors without conversion"
+     }
+    ],
+    "objective": "Describe the mechanisms responsible for benign prostatic hyperplasia (BPH) and the effect of BPH on bladder function",
+    "slides": {
+     "stem": [
+      30,
+      32
+     ],
+     "answer": [
+      32,
+      33
+     ],
+     "distractors": [
+      33,
+      32,
+      33,
+      32
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec22/q03_fig.jpg",
+     "slide": 32,
+     "caption": "In the prostate, stromal type 2 5-alpha-reductase makes DHT, which acts on androgen receptors in stromal and epithelial cells to raise growth factors"
+    }
+   ]
   },
   {
    "id": "renal-w05-lec22-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 22 slides",
-   "stem": "Researchers model the bladder as a sphere using the Laplace relationship, in which wall tension depends on intravesical pressure, bladder radius and wall thickness. Two bladders are filled until each reaches the same intravesical pressure of 20 cm H2O (normal filling pressure is below about 15 to 20 cm H2O). Bladder A has a normal radius and a normal wall thickness. Bladder B has the same radius, but its wall is twice as thick because of detrusor hypertrophy.\n\nCompared with bladder A, how does wall tension in bladder B change?",
+   "stem": "Researchers model the bladder as a sphere using the Laplace relationship, in which wall tension depends on intravesical pressure, radius and wall thickness. Two bladders are compared at the same intravesical pressure of 20 cm H2O. Bladder A is normal. Bladder B comes from a patient with long-standing outlet obstruction whose bladder has decompensated: it is dilated to twice the normal radius, and its wall has thinned to half the normal thickness.\n\nCompared with bladder A, what is the wall tension in bladder B?",
    "choices": [
-    "It is doubled, because a thicker wall must stretch more",
-    "It is unchanged, because pressure and radius are the same",
-    "It is halved, because tension varies inversely with thickness",
-    "It is quadrupled, because tension rises with thickness squared",
-    "It is halved, because pressure falls when the wall thickens"
+    "Unchanged, because the two pressures are equal",
+    "Doubled, because only the larger radius counts",
+    "Quadrupled, because radius and thinning each double it",
+    "Halved, because a thinner wall bears less load",
+    "Quartered, because a dilated wall stretches more easily"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The Laplace law for the bladder is T = P x R / 2d, where T is wall tension, P is intravesical pressure, R is radius and d is wall thickness. Tension rises with pressure and radius and falls as the wall gets thicker. With pressure and radius held equal, doubling wall thickness halves the tension on each part of the wall.</p><p>This is why a hypertrophied, thick-walled detrusor (as in outlet obstruction) spreads the load and why a dilated, thin-walled bladder at the same pressure experiences much higher wall tension. Keeping intravesical pressure low during storage protects the bladder wall and the upper tracts.</p>",
+    "html": "<p>The Laplace law for the bladder is <b>T = P x R / 2d</b>, where T is wall tension, P intravesical pressure, R radius and d wall thickness. <b>Tension rises in proportion to pressure and radius</b> and <b>falls in proportion to wall thickness</b>, so each variable acts independently. In bladder B the pressure is unchanged, the radius is doubled (tension times 2), and the wall is half as thick (tension times 2 again), giving <b>four times the wall tension</b>. A thick, hypertrophied wall spreads the load, whereas a dilated, thin wall at the same pressure concentrates it. This is why low-pressure storage is a core bladder function: it protects the wall and the upper tracts.</p>",
     "table": null,
     "why": [
-     "Thickness is in the denominator, so a thicker wall lowers tension rather than raising it.",
-     "Wall thickness is part of the relationship, so tension does change even at equal pressure and radius.",
+     "Equal pressure is only one term; radius and wall thickness both changed.",
+     "Thinning of the wall doubles tension again on top of the larger radius.",
      "",
-     "Tension is inversely, not directly, related to thickness, and the relationship is not squared.",
-     "The question fixes pressure at the same value in both bladders; the change comes from thickness alone."
+     "Tension varies inversely with thickness, so a thinner wall carries more tension, not less.",
+     "Stretchability is not a term in the equation, and both changes raise tension."
     ],
-    "takeaway": "By the Laplace law (T = P x R / 2d), bladder wall tension rises with pressure and radius and falls as wall thickness increases.",
+    "takeaway": "By the Laplace law (T = P x R / 2d), bladder wall tension rises with pressure and radius and falls as wall thickness increases, so a dilated, thin-walled bladder bears far more tension at the same pressure.",
     "topic": "Laplace law and wall tension",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Equal pressure is only one term; radius and wall thickness both changed.",
+      "if_right": "two bladders of the same radius and wall thickness at the same pressure"
+     },
+     {
+      "choice": 1,
+      "why": "Thinning of the wall doubles tension again on top of the larger radius.",
+      "if_right": "a dilated bladder at twice the radius with a normal wall thickness"
+     },
+     {
+      "choice": 3,
+      "why": "Tension varies inversely with thickness, so a thinner wall carries more tension, not less.",
+      "if_right": "a bladder of normal radius whose wall doubled in thickness from hypertrophy"
+     },
+     {
+      "choice": 4,
+      "why": "Stretchability is not a term in the equation, and both changes raise tension.",
+      "if_right": "a bladder with half the radius and twice the wall thickness"
+     }
+    ],
+    "objective": "Describe the basic anatomy and function of the urinary bladder and urethra",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      12,
+      12,
+      12,
+      12
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec22/q04_fig.jpg",
+     "slide": 12,
+     "caption": "Laplace law for the bladder: T = P x R / 2d, where d is wall thickness"
+    }
+   ]
   },
   {
    "id": "renal-w05-lec22-q05",
@@ -140,18 +320,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The bladder wall, from lumen outward, has transitional epithelium (urothelium, with dome-shaped umbrella cells on the surface that let it stretch), a basement membrane, the lamina propria of loose connective tissue with vessels, the thick muscular layer (detrusor), and an outer adventitia with fat cells.</p><p>Spindle-shaped cells with a single nucleus and no striations, arranged in interlacing bundles, are smooth muscle, so the tumor has reached the detrusor. The deeper the invasion, the more it matters clinically, which is why the biopsy must include muscle.</p>",
+    "html": "<p>The bladder wall has a fixed order of layers from lumen outward: <b>transitional epithelium</b> (urothelium, whose dome-shaped surface cells allow stretch), a <b>basement membrane</b>, the <b>lamina propria</b> of loose connective tissue with small vessels, the thick <b>muscular layer (detrusor)</b>, and an outer <b>adventitia with fat cells</b>. Detrusor is smooth muscle, so its cells are <b>spindle shaped with a single nucleus and no striations</b>, arranged in interlacing bundles. This biopsy describes each layer in order, and the tumor from the surface epithelium has pushed into the bundles of nonstriated spindle cells, which places it in the detrusor. The depth of invasion matters because it separates tumors confined to the lining from those that have reached muscle.</p>",
     "table": null,
     "why": [
-     "The lamina propria is the loose connective tissue just beneath the basement membrane, superficial to the muscle bundles.",
-     "The transitional epithelium is the layer the tumor arose from, not the one it invaded.",
-     "The adventitia lies outside the muscle layer and is made of connective tissue with fat cells.",
+     "The lamina propria is the loose connective tissue with vessels, which the tumor has already passed.",
+     "The transitional epithelium is where the tumor began, not the layer it invaded.",
+     "The adventitia with fat lies outside the muscle, and the tumor stopped within the spindle-cell bundles.",
      "",
-     "Skeletal muscle would be striated with many nuclei per cell; the bladder wall muscle is smooth muscle."
+     "Skeletal muscle has long, multinucleated, striated cells, unlike the nonstriated single-nucleus cells described."
     ],
-    "takeaway": "The bladder wall is transitional epithelium, basement membrane, lamina propria, detrusor smooth muscle and adventitia, from lumen outward.",
+    "takeaway": "The bladder wall from lumen outward is transitional epithelium, basement membrane, lamina propria, detrusor smooth muscle (spindle cells, one nucleus, no striations) and adventitia with fat.",
     "topic": "Histology of the bladder wall",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The lamina propria is the loose connective tissue with vessels, which the tumor has already passed.",
+      "if_right": "a tumor confined to loose connective tissue just beneath the basement membrane"
+     },
+     {
+      "choice": 1,
+      "why": "The transitional epithelium is where the tumor began, not the layer it invaded.",
+      "if_right": "a noninvasive tumor limited to the surface epithelium"
+     },
+     {
+      "choice": 2,
+      "why": "The adventitia with fat lies outside the muscle, and the tumor stopped within the spindle-cell bundles.",
+      "if_right": "a tumor reaching the outer layer containing fat cells"
+     },
+     {
+      "choice": 4,
+      "why": "Skeletal muscle has long, multinucleated, striated cells, unlike the nonstriated single-nucleus cells described.",
+      "if_right": "invasion into long, multinucleated, striated fibers"
+     }
+    ],
+    "objective": "Describe the histology of the bladder wall",
+    "slides": {
+     "stem": [
+      23,
+      14
+     ],
+     "answer": [
+      23
+     ],
+     "distractors": [
+      23,
+      23,
+      23,
+      14
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -170,18 +390,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Her symptoms are overactive bladder: the detrusor contracts before the bladder is full, producing urgency, frequency and urge leakage. Oxybutynin, the first drug used for overactive bladder, is a nonselective antimuscarinic, and dry mouth is the most limiting side effect of the whole antimuscarinic class, including newer agents with more M3 selectivity.</p><p>Beta-1, -2 and -3 receptors sit in the urothelium and detrusor, but the beta-3 subtype predominates. A beta-3 agonist such as mirabegron decreases rhythmic bladder contractions during the filling phase, increasing bladder capacity and improving symptoms without dry mouth.</p>",
-    "table": null,
+    "html": "<p>In <b>overactive bladder</b> the detrusor contracts before the bladder is full, causing urgency, frequency and urge leakage. The traditional treatment blocks muscarinic receptors: oxybutynin is nonselective, tolterodine acts on M2 and M3, and darifenacin is M3 selective, but <b>dry mouth remains the most limiting side effect of the whole class</b>. A newer target is the <b>beta-3 receptor</b>, the predominant beta subtype in the urothelium and detrusor. The beta-3 agonist <b>mirabegron</b> decreases rhythmic bladder contractions during the filling phase, which <b>increases bladder capacity</b> and improves symptoms <b>without dry mouth</b>. She has classic overactive bladder symptoms with a normal postvoid residual and stopped oxybutynin because of dry mouth, so the drug she needs works through beta-3 stimulation rather than any antimuscarinic.</p>",
+    "table": "<table><tr><th>Drug</th><th>Target</th><th>Note</th></tr><tr><td>Oxybutynin</td><td>Nonselective antimuscarinic</td><td>First drug for overactive bladder</td></tr><tr><td>Tolterodine</td><td>M2 and M3</td><td>Antimuscarinic</td></tr><tr><td>Darifenacin</td><td>M3 selective</td><td>Antimuscarinic</td></tr><tr><td>All antimuscarinics</td><td></td><td>Dry mouth is the most limiting side effect</td></tr><tr><td>Mirabegron</td><td>Beta-3 agonist</td><td>Fewer filling-phase contractions, more capacity, no dry mouth</td></tr></table>",
     "why": [
-     "Even an M3-selective antimuscarinic still causes dry mouth, which remains the class's most limiting side effect.",
+     "Even M3-selective antimuscarinics such as darifenacin still cause dry mouth, the most limiting side effect of the class.",
      "",
-     "P2X1 activation causes bladder contraction, which would worsen overactivity.",
-     "5-alpha-reductase converts testosterone to dihydrotestosterone in the prostate; it is irrelevant in a woman with overactive bladder.",
-     "Nitric oxide relaxes urethral smooth muscle; blocking it would not calm an overactive detrusor."
+     "P2X1 activation contracts the detrusor and would worsen urgency, not relieve it.",
+     "5-alpha-reductase in prostatic stroma drives prostate growth and is irrelevant in a woman with overactive bladder.",
+     "Nitric oxide relaxes urethral and detrusor smooth muscle, so blocking it would not calm detrusor overactivity."
     ],
-    "takeaway": "Dry mouth limits all antimuscarinics for overactive bladder; a beta-3 agonist (mirabegron) relaxes the detrusor during filling and increases capacity without dry mouth.",
+    "takeaway": "Dry mouth limits all antimuscarinics for overactive bladder, including M3-selective ones; a beta-3 agonist (mirabegron) relaxes the detrusor during filling and increases capacity without dry mouth.",
     "topic": "Overactive bladder drugs: antimuscarinic versus beta-3 agonist",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Even M3-selective antimuscarinics such as darifenacin still cause dry mouth, the most limiting side effect of the class.",
+      "if_right": "a patient who tolerated dry mouth and wanted a more receptor-selective antimuscarinic"
+     },
+     {
+      "choice": 2,
+      "why": "P2X1 activation contracts the detrusor and would worsen urgency, not relieve it.",
+      "if_right": "a weak detrusor that fails to contract enough to empty"
+     },
+     {
+      "choice": 3,
+      "why": "5-alpha-reductase in prostatic stroma drives prostate growth and is irrelevant in a woman with overactive bladder.",
+      "if_right": "a man with prostatic enlargement driven by stromal dihydrotestosterone"
+     },
+     {
+      "choice": 4,
+      "why": "Nitric oxide relaxes urethral and detrusor smooth muscle, so blocking it would not calm detrusor overactivity.",
+      "if_right": "a goal of increasing urethral smooth muscle tone during filling"
+     }
+    ],
+    "objective": "Identify the molecular pathways that currently serve as targets for treating bladder dysfunction.",
+    "slides": {
+     "stem": [
+      28,
+      40
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      40,
+      42,
+      32,
+      45
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -200,18 +460,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>When the bladder fills and the urothelium is stretched, urothelial cells release ATP (along with acetylcholine, nitric oxide and other mediators). ATP acts on P2X3 receptors on small-diameter afferent nerves in the suburothelial plexus, which carry the sensation of fullness to the spinal cord. Without P2X3, distention excites afferents poorly, so the bladder must fill to a larger volume before the voiding reflex is triggered (hyporeflexia).</p><p>The detrusor itself is normal, as the equal carbachol response shows. The ATP receptor that contracts detrusor muscle is P2X1, a different subtype; P2X3 belongs to the sensory side of urothelial signaling.</p>",
-    "table": null,
+    "html": "<p>The urothelium is a sensor as well as a barrier. When the bladder fills, <b>stretched urothelial cells release ATP</b>, along with acetylcholine, nitric oxide and other mediators, onto the suburothelial layer. ATP acts on <b>P2X3 receptors on small-diameter afferent nerves</b> in the suburothelial plexus, which carry the sensation of fullness to the spinal cord and trigger the voiding reflex. In P2X3 knockout mice, afferent activity during distention is markedly reduced, so the bladder must fill further before a voiding contraction appears, a state of <b>hyporeflexia</b>. These mice show weaker afferent firing and a doubled voiding threshold, while their <b>detrusor contracts normally to carbachol</b>, so the defect is in sensing, not in muscle. The ATP receptor that contracts the detrusor is a different subtype, <b>P2X1</b>.</p>",
+    "table": "<table><tr><th>Receptor</th><th>Location</th><th>Role</th></tr><tr><td>P2X1</td><td>Detrusor smooth muscle</td><td>ATP-gated contraction; increased in the obstructed bladder</td></tr><tr><td>P2X3 (and P2X2/3)</td><td>Suburothelial afferent nerves</td><td>Signal bladder distention; loss causes hyporeflexia</td></tr><tr><td>M3</td><td>Detrusor smooth muscle</td><td>Main cholinergic contraction</td></tr></table>",
     "why": [
-     "Carbachol contracts the knockout strips normally, so the muscarinic contraction pathway is intact.",
-     "The ATP-gated channel on detrusor muscle is P2X1; P2X3 sits on afferent nerves.",
-     "Nothing in the data points to nitric oxide, and the change is in afferent firing, not muscle tone.",
-     "The receptor knocked out is an ATP receptor, and acetylcholine release would not depend on it.",
+     "Knockout strips contracted to carbachol just as well as wild-type strips.",
+     "The muscle ATP receptor is P2X1, and detrusor function was normal; the change was in afferent firing.",
+     "Nothing in the data points to nitric oxide, and the muscle response was unchanged.",
+     "Filling rate was set by the investigators, and the defect was blunted afferent firing, which fits ATP signaling.",
      ""
     ],
-    "takeaway": "Bladder stretch makes the urothelium release ATP, which excites suburothelial afferent nerves through P2X3 receptors; loss of P2X3 causes bladder hyporeflexia.",
+    "takeaway": "Bladder stretch makes the urothelium release ATP, which excites suburothelial afferent nerves through P2X3 receptors; loss of P2X3 blunts afferent firing and causes bladder hyporeflexia.",
     "topic": "Purinergic afferent signaling from the urothelium",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Knockout strips contracted to carbachol just as well as wild-type strips.",
+      "if_right": "knockout strips that failed to contract when carbachol was added"
+     },
+     {
+      "choice": 1,
+      "why": "The muscle ATP receptor is P2X1, and detrusor function was normal; the change was in afferent firing.",
+      "if_right": "smaller nerve-evoked contractions in strips lacking P2X1, with normal afferent firing"
+     },
+     {
+      "choice": 2,
+      "why": "Nothing in the data points to nitric oxide, and the muscle response was unchanged.",
+      "if_right": "a bladder that relaxed more because nitric oxide signaling increased"
+     },
+     {
+      "choice": 3,
+      "why": "Filling rate was set by the investigators, and the defect was blunted afferent firing, which fits ATP signaling.",
+      "if_right": "a defect in urothelial acetylcholine acting on interstitial cell muscarinic receptors"
+     }
+    ],
+    "objective": "Explain the molecular communication between the urothelium and smooth muscle layers",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      43,
+      46
+     ],
+     "distractors": [
+      21,
+      42,
+      45,
+      24
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -230,20 +530,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Prostatic enlargement obstructs the outlet, so the detrusor must generate more pressure to empty. That raises tension and pressure on the bladder wall, and the smooth muscle cells experience excess stretch and contraction. Stretch induces matrix metalloproteinases (MMP2 and MMP9) that degrade collagen, releasing growth factors such as EGF that were sequestered in the extracellular matrix. These act on tyrosine kinase receptors and drive bladder smooth muscle hypertrophy and hyperplasia, seen as a thick, trabeculated wall.</p><p>The partial outlet obstruction rabbit model is used to study exactly this. Obstructed bladders also change their receptor profile (for example, more P2X1 receptors), which contributes to overactivity and the storage symptoms he now has.</p>",
+    "html": "<p>An enlarged prostate narrows the outlet, so the detrusor must generate more pressure to empty, and the bladder wall sees <b>increased tension and pressure</b>. The smooth muscle cells experience <b>excess stretch and contraction</b>, which induces <b>matrix metalloproteinases (MMP2 and MMP9)</b>. These degrade fibrillar collagen and <b>release growth factors such as EGF</b> that were sequestered in the extracellular matrix, and the growth factors act on tyrosine kinase receptors to drive <b>bladder smooth muscle hypertrophy and hyperplasia</b>. The result is a thick, trabeculated wall, which is what his cystoscopy and imaging show after 8 years of obstruction, and the rabbit urethral ligature model reproduces it. Obstruction also changes the bladder's receptor profile, contributing to the storage symptoms he now has.</p>",
     "table": null,
     "why": [
-     "Obstruction raises outflow resistance and makes the detrusor work harder, so the muscle grows rather than atrophies.",
-     "Dihydrotestosterone drives prostate growth; the bladder changes come from the mechanical load of obstruction.",
+     "Outlet obstruction raises resistance and workload, so the wall thickens rather than atrophies.",
+     "DHT drives growth of the prostate, not of the detrusor; the bladder responds to mechanical load.",
      "",
-     "Obstruction raises intravesical pressure, and the stretch response is what releases growth factors.",
-     "The detrusor is smooth muscle throughout; it does not switch to skeletal muscle."
+     "Intravesical pressure rises with obstruction, and collagen breakdown follows stretch, not low pressure.",
+     "The detrusor is smooth muscle throughout, and obstruction does not convert it to skeletal muscle."
     ],
-    "takeaway": "Bladder outlet obstruction from BPH increases wall stretch and tension, which releases matrix growth factors (via MMPs) and causes detrusor hypertrophy and hyperplasia.",
+    "takeaway": "Bladder outlet obstruction from BPH increases wall stretch and tension, which induces MMPs that free matrix growth factors and causes detrusor hypertrophy and hyperplasia.",
     "topic": "Bladder remodeling after outlet obstruction",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Outlet obstruction raises resistance and workload, so the wall thickens rather than atrophies.",
+      "if_right": "a bladder with reduced workload and no outlet obstruction"
+     },
+     {
+      "choice": 1,
+      "why": "DHT drives growth of the prostate, not of the detrusor; the bladder responds to mechanical load.",
+      "if_right": "growth of the prostatic stroma and epithelium themselves"
+     },
+     {
+      "choice": 3,
+      "why": "Intravesical pressure rises with obstruction, and collagen breakdown follows stretch, not low pressure.",
+      "if_right": "a compliant, low-pressure bladder with normal collagen"
+     },
+     {
+      "choice": 4,
+      "why": "The detrusor is smooth muscle throughout, and obstruction does not convert it to skeletal muscle.",
+      "if_right": "a disorder of the somatically innervated external sphincter"
+     }
+    ],
+    "objective": "Describe the mechanisms responsible for benign prostatic hyperplasia (BPH) and the effect of BPH on bladder function",
+    "slides": {
+     "stem": [
+      34,
+      36
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      34,
+      32,
+      34,
+      14
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec22/q08_fig.jpg",
+     "slide": 34,
+     "caption": "Outlet obstruction raises wall tension; stretch-induced MMP2 and MMP9 degrade collagen and release growth factors that drive smooth muscle hypertrophy and hyperplasia"
+    }
+   ]
   },
   {
    "id": "renal-w05-lec22-q09",
@@ -260,18 +606,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Compliance is the change in volume divided by the change in pressure (C = delta V / delta P). His pressure rose 40 cm H2O for 200 mL, so compliance is low. The passive mechanical properties of the bladder wall depend on the stroma, and poorly compliant bladders have more connective tissue relative to muscle, especially more type III collagen, which stiffens the wall.</p><p>Distention already reduces bladder blood flow, and in a low-compliance bladder the much higher intravesical pressure causes a more pronounced fall in blood flow than in a normal bladder. Ischemia rapidly impairs detrusor contraction, and ischemia with reperfusion may damage intramural neurons, producing the patchy denervation seen with detrusor overactivity.</p>",
-    "table": null,
+    "html": "<p><b>Bladder compliance</b> is the change in volume divided by the change in intravesical pressure, <b>C = delta V / delta P</b>. The passive mechanical properties of the wall depend on the stroma and the relaxed detrusor, and poorly compliant bladders show an increased <b>ratio of connective tissue to smooth muscle</b> and an increased <b>ratio of type III to type I collagen</b>, which stiffen the wall. Distention already reduces bladder blood flow, and in a <b>low-compliance bladder the much higher intravesical pressure causes a more pronounced fall in blood flow</b>. His pressure rose 40 cm H2O over 200 mL with exactly that biopsy pattern, so compliance is low and wall perfusion at that volume is lower than normal. That matters because ischemia rapidly impairs detrusor contraction, and ischemia with reperfusion may damage intramural neurons and contribute to detrusor overactivity.</p>",
+    "table": "<table><tr><th>Feature</th><th>Normal bladder</th><th>Poorly compliant bladder</th></tr><tr><td>Pressure rise during filling</td><td>Small</td><td>Large</td></tr><tr><td>Connective tissue to muscle ratio</td><td>Normal</td><td>Increased</td></tr><tr><td>Type III to type I collagen</td><td>Normal</td><td>Increased</td></tr><tr><td>Blood flow with distention</td><td>Falls</td><td>Falls more</td></tr></table>",
     "why": [
      "",
-     "Compliance is low, not high, because pressure rose steeply for a small volume.",
-     "Compliance is low, but the higher intravesical pressure reduces, not increases, wall blood flow.",
-     "Both are wrong: a stiff, collagen-rich wall has low compliance, and high pressure lowers blood flow.",
-     "Higher intravesical pressure in a low-compliance bladder produces a more pronounced drop in blood flow, not an unchanged flow."
+     "A 40 cm H2O rise over 200 mL is a large pressure change for the volume, which is low compliance.",
+     "Higher intravesical pressure lowers blood flow rather than raising it.",
+     "Both directions are reversed: compliance is low and flow falls.",
+     "Distention lowers flow in all bladders, and the drop is more pronounced in a low-compliance bladder."
     ],
-    "takeaway": "Increased connective tissue and type III collagen lower bladder compliance (C = delta V / delta P); the resulting high intravesical pressure reduces bladder blood flow and risks ischemic injury.",
+    "takeaway": "Increased connective tissue and type III collagen lower bladder compliance (C = delta V / delta P), and the high intravesical pressure in a poorly compliant bladder reduces bladder blood flow and risks ischemic injury.",
     "topic": "Poorly compliant bladder: stroma, pressure and blood flow",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A 40 cm H2O rise over 200 mL is a large pressure change for the volume, which is low compliance.",
+      "if_right": "pressure rising only a few cm H2O over 200 mL with normal collagen"
+     },
+     {
+      "choice": 2,
+      "why": "Higher intravesical pressure lowers blood flow rather than raising it.",
+      "if_right": "a compliant bladder at low volume before distention reduces flow"
+     },
+     {
+      "choice": 3,
+      "why": "Both directions are reversed: compliance is low and flow falls.",
+      "if_right": "a normal bladder early in filling"
+     },
+     {
+      "choice": 4,
+      "why": "Distention lowers flow in all bladders, and the drop is more pronounced in a low-compliance bladder.",
+      "if_right": "a stiff bladder tested at a volume too small to raise pressure"
+     }
+    ],
+    "objective": "Describe the role of the bladder stroma in bladder function and dysfunction",
+    "slides": {
+     "stem": [
+      48
+     ],
+     "answer": [
+      50,
+      51,
+      48
+     ],
+     "distractors": [
+      50,
+      51,
+      50,
+      51
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -290,18 +677,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Nitric oxide is the major inhibitory transmitter that relaxes urethral smooth muscle during micturition, it has an inhibitory effect on detrusor smooth muscle, and it helps control bladder afferent nerve activity. A phosphodiesterase type 5 inhibitor slows the breakdown of cyclic GMP, strengthening this nitric oxide signal.</p><p>Clinically, phosphodiesterase type 5 inhibitors predominantly improve storage symptoms, measured by the IPSS, rather than voiding measures such as Qmax. So he should report less urgency, frequency and nocturia, while his peak flow changes little. In animal models, phosphodiesterase type 4 inhibitors similarly suppress detrusor overactivity after outlet obstruction.</p>",
+    "html": "<p><b>Nitric oxide</b> is the major inhibitory transmitter that relaxes <b>urethral smooth muscle</b> during micturition; it also has an inhibitory effect on detrusor smooth muscle and helps control bladder afferent nerve activity. Nitric oxide signals through <b>cyclic GMP</b>, and a phosphodiesterase type 5 inhibitor slows its breakdown, strengthening the signal. Clinically, <b>phosphodiesterase type 5 inhibitors predominantly improve storage symptoms</b>, measured by the <b>IPSS</b>, rather than voiding measures such as <b>Qmax</b>. This man's main complaints are urgency, frequency and nocturia, so at follow-up he should report fewer storage symptoms while his peak flow changes little. Phosphodiesterase type 4 inhibitors similarly suppress detrusor overactivity in obstructed animal bladders, which makes phosphodiesterases a target for storage symptoms.</p>",
     "table": null,
     "why": [
      "",
-     "The lecture states the opposite: these drugs improve storage scores more than peak flow.",
-     "Nitric oxide signaling inhibits, rather than enhances, detrusor smooth muscle contraction.",
-     "Nitric oxide acts on urethral and detrusor smooth muscle as well as afferent nerves, so symptoms do change.",
-     "Relaxing the outlet during voiding would favor emptying, not a larger residual."
+     "The reported effect of phosphodiesterase type 5 inhibitors is on storage symptoms, not peak flow.",
+     "Nitric oxide inhibits the detrusor, so strengthening it would not enhance contraction or worsen urgency.",
+     "Nitric oxide acts on urethral and detrusor smooth muscle as well as nerves.",
+     "Phosphodiesterase type 5 inhibition improves storage symptoms and is not described as impairing emptying."
     ],
-    "takeaway": "Nitric oxide relaxes urethral smooth muscle during micturition and inhibits the detrusor; phosphodiesterase type 5 inhibitors mainly improve storage symptoms (IPSS) rather than Qmax.",
+    "takeaway": "Nitric oxide relaxes urethral smooth muscle during micturition and inhibits the detrusor through cyclic GMP; phosphodiesterase type 5 inhibitors mainly improve storage symptoms (IPSS) rather than Qmax.",
     "topic": "Phosphodiesterase inhibitors and nitric oxide in lower urinary tract symptoms",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The reported effect of phosphodiesterase type 5 inhibitors is on storage symptoms, not peak flow.",
+      "if_right": "a therapy reported to mainly improve voiding measures such as Qmax"
+     },
+     {
+      "choice": 2,
+      "why": "Nitric oxide inhibits the detrusor, so strengthening it would not enhance contraction or worsen urgency.",
+      "if_right": "a drug that strengthens detrusor contraction, such as P2X1 activation"
+     },
+     {
+      "choice": 3,
+      "why": "Nitric oxide acts on urethral and detrusor smooth muscle as well as nerves.",
+      "if_right": "a placebo given to a man with stable symptoms"
+     },
+     {
+      "choice": 4,
+      "why": "Phosphodiesterase type 5 inhibition improves storage symptoms and is not described as impairing emptying.",
+      "if_right": "a drug that weakens the detrusor during voiding"
+     }
+    ],
+    "objective": "Identify the molecular pathways that currently serve as targets for treating bladder dysfunction.",
+    "slides": {
+     "stem": [
+      44
+     ],
+     "answer": [
+      44,
+      45
+     ],
+     "distractors": [
+      44,
+      42,
+      45,
+      44
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -320,18 +747,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Nerve stimulation releases both acetylcholine, acting on muscarinic receptors, and ATP, acting on P2X1 receptors, the predominant purinergic receptor in the human detrusor. P2X1 is an ion channel; its activation depolarizes the cell, opens L-type calcium channels and contracts the bladder. Atropine blocks only the cholinergic part, so the atropine-resistant fraction is the purinergic part.</p><p>The amount of P2X1 receptor is increased in the obstructed bladder, so a larger share of the nerve-evoked contraction is driven by ATP and survives atropine. The M2 versus M3 numbers are a trap: M2 outnumbers M3 in normal bladders too, and atropine is nonselective, so the receptor ratio cannot explain a difference between groups. The equal carbachol block confirms the muscarinic receptors are still fully antagonized.</p>",
-    "table": null,
+    "html": "<p>Nerve stimulation of the detrusor releases two transmitters: <b>acetylcholine</b>, acting on muscarinic receptors (M3 directly, M2 indirectly), and <b>ATP</b>, acting on <b>P2X1</b>, the predominant purinergic receptor in the human bladder. P2X1 is an ion channel; it depolarizes the cell, opens L-type calcium channels and contracts the muscle. <b>Atropine blocks only the cholinergic part</b>, so whatever survives atropine is the purinergic part. <b>P2X1 receptors are increased in the obstructed bladder</b>, so a larger share of the nerve-evoked contraction runs on ATP, which fits atropine cutting force by only 35% in obstructed strips. The M2 versus M3 numbers are a trap: <b>M2 outnumbers M3 in normal bladders too</b>, and atropine is nonselective, while the equal carbachol block confirms the muscarinic receptors are fully antagonized.</p>",
+    "table": "<table><tr><th>Component of nerve-evoked contraction</th><th>Transmitter and receptor</th><th>Blocked by atropine?</th><th>Change in obstruction</th></tr><tr><td>Cholinergic</td><td>Acetylcholine on M3 (M2 indirectly)</td><td>Yes</td><td>Receptor protein ratio unchanged here</td></tr><tr><td>Purinergic</td><td>ATP on P2X1</td><td>No</td><td>P2X1 increased</td></tr></table>",
     "why": [
-     "M2 outnumbers M3 in controls too, and atropine is nonselective, so the ratio does not explain the difference.",
+     "M2 outnumbers M3 in control strips as well, and atropine is nonselective, so this cannot explain a difference between groups.",
      "",
-     "Losing L-type channels would weaken contraction overall, not make the remaining contraction resistant to atropine.",
-     "Beta-3 stimulation relaxes the detrusor, which would reduce contraction rather than make it atropine-resistant.",
-     "Collagen changes affect passive stiffness and compliance, not the receptor pathway driving nerve-evoked contraction."
+     "Fewer L-type channels would weaken both cholinergic and purinergic contractions, not specifically resist atropine.",
+     "Beta-3 receptors relax the bladder during filling and would not make a contraction atropine resistant.",
+     "Less type III collagen concerns compliance, not the pharmacology of nerve-evoked contraction."
     ],
-    "takeaway": "Nerve-evoked detrusor contraction has a cholinergic (M3) and a purinergic (ATP on P2X1) component; P2X1 increases in the obstructed bladder, so more contraction is atropine-resistant.",
+    "takeaway": "Nerve-evoked detrusor contraction has a cholinergic (muscarinic) and a purinergic (ATP on P2X1) component; P2X1 increases in the obstructed bladder, so more of the contraction resists atropine.",
     "topic": "Purinergic (atropine-resistant) contraction in the obstructed bladder",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "M2 outnumbers M3 in control strips as well, and atropine is nonselective, so this cannot explain a difference between groups.",
+      "if_right": "a subtype-selective antagonist sparing the more abundant receptor in only one group"
+     },
+     {
+      "choice": 2,
+      "why": "Fewer L-type channels would weaken both cholinergic and purinergic contractions, not specifically resist atropine.",
+      "if_right": "strips that contracted weakly to every stimulus because calcium entry was impaired"
+     },
+     {
+      "choice": 3,
+      "why": "Beta-3 receptors relax the bladder during filling and would not make a contraction atropine resistant.",
+      "if_right": "a filling-phase drop in rhythmic contractions after mirabegron"
+     },
+     {
+      "choice": 4,
+      "why": "Less type III collagen concerns compliance, not the pharmacology of nerve-evoked contraction.",
+      "if_right": "a stiff, poorly compliant bladder with more type III collagen"
+     }
+    ],
+    "objective": "Describe the mechanisms responsible for benign prostatic hyperplasia (BPH) and the effect of BPH on bladder function",
+    "slides": {
+     "stem": [
+      36,
+      39
+     ],
+     "answer": [
+      42,
+      22
+     ],
+     "distractors": [
+      39,
+      38,
+      41,
+      48
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -350,20 +818,65 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Detrusor force depends on the balance between myosin light chain kinase, which phosphorylates myosin (driven by calcium-calmodulin), and myosin light chain phosphatase, which removes the phosphate. M3 activation does more than raise calcium: through RhoA and Rho-kinase (and through DAG and protein kinase C) it inhibits myosin light chain phosphatase, so more myosin stays phosphorylated at any given calcium level. This calcium sensitization helps the detrusor hold force while calcium settles to a modest plateau.</p><p>When Rho-kinase is blocked, the phosphatase is released from inhibition and dephosphorylates myosin, so force falls even though calcium is unchanged. Every choice that works by lowering calcium is ruled out by the flat calcium trace, which is the decisive clue.</p>",
+    "html": "<p>Detrusor force depends on the <b>balance between myosin light chain kinase and myosin light chain phosphatase</b>. Calcium-calmodulin activates the kinase, which phosphorylates myosin and allows contraction, and the phosphatase removes the phosphate and allows relaxation. M3 activation does more than raise calcium: through <b>RhoA and Rho-kinase</b>, and through DAG and protein kinase C, it <b>inhibits myosin light chain phosphatase</b>, so more myosin stays phosphorylated at any calcium level. This <b>calcium sensitization</b> lets the detrusor hold force while calcium settles to a modest plateau. When Rho-kinase is blocked, the phosphatase is released from inhibition, myosin is dephosphorylated and force falls even though <b>calcium stays exactly at its plateau</b>, the decisive clue that rules out every calcium-lowering choice.</p>",
     "table": null,
     "why": [
-     "Rho-kinase acts on the phosphatase, not the kinase; myosin light chain kinase is driven by calcium-calmodulin, which is unchanged.",
-     "Lower calcium entry would reduce intracellular calcium, but calcium stayed at its plateau.",
+     "Rho-kinase acts on the phosphatase, not on myosin light chain kinase, which is driven by calcium-calmodulin.",
+     "Closing L-type channels would lower intracellular calcium, but calcium stayed at its plateau.",
      "",
-     "Reduced IP3 release would lower intracellular calcium, which did not change.",
-     "Troponin and tropomyosin regulate skeletal muscle; smooth muscle is regulated by myosin phosphorylation."
+     "Blocking IP3 release would also lower calcium, which did not change.",
+     "Detrusor has no troponin switch; regulation is through myosin phosphorylation."
     ],
     "takeaway": "M3 activation sensitizes the detrusor to calcium by inhibiting myosin light chain phosphatase through RhoA/Rho-kinase (and PKC), so blocking Rho-kinase lowers force without changing calcium.",
     "topic": "Calcium sensitization: Rho-kinase and myosin light chain phosphatase",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Rho-kinase acts on the phosphatase, not on myosin light chain kinase, which is driven by calcium-calmodulin.",
+      "if_right": "a drug that blocks calmodulin's activation of myosin light chain kinase"
+     },
+     {
+      "choice": 1,
+      "why": "Closing L-type channels would lower intracellular calcium, but calcium stayed at its plateau.",
+      "if_right": "a strip whose calcium trace fell after nifedipine was added"
+     },
+     {
+      "choice": 3,
+      "why": "Blocking IP3 release would also lower calcium, which did not change.",
+      "if_right": "a phospholipase C inhibitor lowering calcium and force"
+     },
+     {
+      "choice": 4,
+      "why": "Detrusor has no troponin switch; regulation is through myosin phosphorylation.",
+      "if_right": "skeletal muscle regulated by calcium binding troponin"
+     }
+    ],
+    "objective": "Delineate the molecular mechanisms regulating detrusor contractility and experimental techniques used to study in vitro bladder function",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      18,
+      21,
+      22,
+      14
+     ]
+    },
+    "deck": "22 Bladder Physiology",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec22/q12_fig.jpg",
+     "slide": 21,
+     "caption": "M3 signaling in the detrusor: L-type calcium entry and PLC/IP3 release raise calcium for MLC kinase, while RhoA/Rho-kinase and PKC inhibit MLC phosphatase"
+    }
+   ]
   }
  ]
 }

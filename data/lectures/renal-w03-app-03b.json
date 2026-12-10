@@ -20,18 +20,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>GDNF is released by the metanephric mesenchyme and binds the Ret tyrosine kinase receptor in the caudal mesonephric duct. That signal makes the ureteric bud sprout from the duct and grow toward the mesenchyme. Without GDNF, the bud never forms.</p><p>Because the ureteric bud forms the ureter, pelvis, calyces and collecting ducts, and is also needed to induce nephrons in the mesenchyme, losing it leaves no ureter and no kidney, even though the duct and mesenchyme themselves are normal.</p>",
-    "table": null,
+    "html": "<p>The metanephros begins when a <b>ureteric bud sprouts from the caudal mesonephric duct</b> and grows into the sacral metanephric mesenchyme. The signal is <b>GDNF</b>, released by the metanephric mesenchyme, which binds the <b>Ret tyrosine kinase receptor</b> on the caudal mesonephric duct; WT-1 in the mesenchyme is then needed for the bud to branch. Once inside the mesenchyme, the bud branches to form the pelvis, calyces and collecting ducts, its stalk becomes the ureter, and cap mesenchyme around the bud tips forms nephrons. In these embryos the duct and mesenchyme are both present and the duct reached the cloaca, so the only missing piece is GDNF; <b>no bud means no ureter</b>, and with no bud there is nothing to induce nephrons, so <b>no kidney</b>. This is the same logic as renal agenesis: the first failed step is the one that removes every later structure.</p>",
+    "table": "<table><tr><th>Signal</th><th>Made by</th><th>Role</th><th>If lost</th></tr><tr><td>GDNF</td><td>Metanephric mesenchyme</td><td>Ligand that stimulates ureteric bud outgrowth</td><td>No bud: no ureter, no kidney</td></tr><tr><td>Ret</td><td>Caudal mesonephric duct</td><td>Tyrosine kinase receptor for GDNF</td><td>No bud: no ureter, no kidney</td></tr><tr><td>WT-1</td><td>Metanephric mesenchyme</td><td>Needed for bud branching and nephric vesicles</td><td>Bud forms but does not branch</td></tr></table>",
     "why": [
-     "The pronephros is a nonfunctional placeholder that regresses anyway, and it does not depend on GDNF.",
-     "The stem states the mesonephric ducts reached the cloaca normally.",
-     "Renal vesicle differentiation comes after the bud arrives; it cannot be the first failure when no ureter forms.",
+     "The pronephros normally disappears by day 25 and is nonfunctional, so its regression has nothing to do with GDNF signaling.",
+     "The stem states the mesonephric ducts reached the cloaca normally, so this step succeeded.",
+     "Renal vesicles form only after a ureteric bud reaches the mesenchyme, so this failure comes later and would not remove the ureter.",
      "",
-     "Ascent requires a kidney to exist first, and failed ascent leaves a pelvic kidney rather than no kidney."
+     "Ascent happens after the kidney forms; a failure here leaves a pelvic kidney, not absent kidneys and ureters."
     ],
-    "takeaway": "GDNF from the metanephric mesenchyme acts on Ret in the caudal mesonephric duct to drive ureteric bud outgrowth; without it no ureter or kidney forms.",
+    "takeaway": "GDNF from the metanephric mesenchyme acting on Ret in the caudal mesonephric duct triggers ureteric bud outgrowth; without the bud there is no ureter and no kidney.",
     "topic": "GDNF and Ret signaling in ureteric bud outgrowth",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The pronephros normally disappears by day 25 and is nonfunctional, so its regression has nothing to do with GDNF signaling.",
+      "if_right": "embryos in which a cranial pronephros persisted past day 25"
+     },
+     {
+      "choice": 1,
+      "why": "The stem states the mesonephric ducts reached the cloaca normally, so this step succeeded.",
+      "if_right": "mesonephric ducts that never reached the cloaca, leaving no duct to sprout a bud"
+     },
+     {
+      "choice": 2,
+      "why": "Renal vesicles form only after a ureteric bud reaches the mesenchyme, so this failure comes later and would not remove the ureter.",
+      "if_right": "a ureter and collecting system present with no nephrons attached"
+     },
+     {
+      "choice": 4,
+      "why": "Ascent happens after the kidney forms; a failure here leaves a pelvic kidney, not absent kidneys and ureters.",
+      "if_right": "a normally formed kidney that remained in the pelvis"
+     }
+    ],
+    "objective": "Illustrate the development of the metanephros and correlate the developmental origin with the functional sections of the definitive kidney",
+    "slides": {
+     "stem": [
+      6,
+      7
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      6,
+      6,
+      8,
+      10
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -50,18 +90,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The definitive kidney has two origins, both from intermediate mesoderm. Cap mesenchyme of the metanephric mesenchyme condenses into renal vesicles that become S-shaped tubules and then the excretory portion of the nephron: Bowman's capsule with its podocytes, the proximal convoluted tubule, the loop of Henle and the distal convoluted tubule.</p><p>The ureteric bud forms the collecting portion: the collecting ducts from its distal branches, the minor and major calyces from remodeling, the renal pelvis from early expansions and the ureter from its stalk. Of the choices, only the loop of Henle comes from labeled cap mesenchyme.</p>",
-    "table": null,
+    "html": "<p>The definitive kidney has a <b>dual origin</b>, both from intermediate mesoderm. The <b>ureteric bud</b> forms the <b>collecting portion</b>: its stalk becomes the ureter, early expansions form the renal pelvis, remodeling forms the major and minor calyces, and the distal bud tips form the collecting ducts. The <b>cap mesenchyme</b> of the metanephric mesenchyme condenses around each bud tip into a renal vesicle, which becomes an S-shaped tubule and then the <b>excretory portion</b>: Bowman's capsule, proximal convoluted tubule, loop of Henle and distal convoluted tubule. Labeling cap mesenchyme therefore marks only those excretory segments, and the <b>loop of Henle</b> is the only one offered. The medullary collecting duct is the trap, because it sits beside the loop in the medulla but comes from the bud.</p>",
+    "table": "<table><tr><th>Ureteric bud (collecting portion)</th><th>Metanephric mesenchyme (excretory portion)</th></tr><tr><td>Ureter</td><td>Bowman's capsule</td></tr><tr><td>Renal pelvis</td><td>Proximal convoluted tubule</td></tr><tr><td>Major and minor calyces</td><td>Loop of Henle</td></tr><tr><td>Collecting ducts</td><td>Distal convoluted tubule</td></tr></table>",
     "why": [
      "",
-     "Collecting ducts come from the final branches of the ureteric bud.",
-     "Minor calyces come from remodeling of early ureteric bud branches.",
-     "The renal pelvis comes from early expansions of the ureteric bud.",
+     "Collecting ducts come from the distal ureteric bud tips, which were left unlabeled.",
+     "Calyces form by remodeling of the ureteric bud, not from cap mesenchyme.",
+     "The renal pelvis forms from early expansions of the ureteric bud.",
      "The ureter is the stalk of the ureteric bud."
     ],
-    "takeaway": "Metanephric mesenchyme forms the excretory nephron (Bowman's capsule through the distal convoluted tubule), while the ureteric bud forms the collecting portion (collecting ducts, calyces, pelvis, ureter).",
+    "takeaway": "Metanephric (cap) mesenchyme forms the excretory nephron from Bowman's capsule through the distal convoluted tubule; the ureteric bud forms the ureter, pelvis, calyces and collecting ducts.",
     "topic": "Dual origin of the definitive kidney",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Collecting ducts come from the distal ureteric bud tips, which were left unlabeled.",
+      "if_right": "the label placed in the ureteric bud tips instead of the cap mesenchyme"
+     },
+     {
+      "choice": 2,
+      "why": "Calyces form by remodeling of the ureteric bud, not from cap mesenchyme.",
+      "if_right": "the label placed in the ureteric bud"
+     },
+     {
+      "choice": 3,
+      "why": "The renal pelvis forms from early expansions of the ureteric bud.",
+      "if_right": "the label placed in the earliest expansions of the ureteric bud"
+     },
+     {
+      "choice": 4,
+      "why": "The ureter is the stalk of the ureteric bud.",
+      "if_right": "the label placed in the stalk of the ureteric bud"
+     }
+    ],
+    "objective": "Illustrate the development of the metanephros and correlate the developmental origin with the functional sections of the definitive kidney",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8,
+      9
+     ],
+     "distractors": [
+      9,
+      9,
+      9,
+      9
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -69,31 +149,72 @@
    "id": "renal-w03-app-03b-q03",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03B slides",
-   "stem": "A 34-year-old man has his third episode of colicky flank pain from a kidney stone in 2 years, and he has also had two urinary tract infections. Kidney function is normal (creatinine 0.9 mg/dL, normal 0.7 to 1.3). CT shows both kidneys lying lower than usual, in the lower lumbar region, with their lower poles joined by a band of renal tissue that crosses in front of the aorta.\n\nWhich structure most likely stopped the kidneys from ascending during development?",
+   "stem": "A 34-year-old man has his third episode of colicky flank pain from a kidney stone in 2 years, and he has also had two urinary tract infections. Kidney function is normal (creatinine 0.9 mg/dL, normal 0.7 to 1.3). Imaging shows both kidneys lying lower than usual, in the lower lumbar region. An autopsy specimen from another person with the same anomaly is shown.\n\nDuring development, which structure most likely stopped this man's kidneys from ascending?",
    "choices": [
-    "Superior mesenteric artery",
-    "Common iliac artery",
-    "Celiac trunk",
+    "Suprarenal gland",
+    "Common iliac artery bifurcation",
     "Median umbilical ligament",
-    "Inferior mesenteric artery"
+    "Inferior mesenteric artery",
+    "Urorectal septum"
    ],
-   "answer": 4,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Lower poles fused across the midline is a horseshoe kidney. The inferior poles fuse before ascent, and as the joined kidney rises along the dorsal aorta, the isthmus gets caught under the inferior mesenteric artery, so the kidney stays low.</p><p>The kidneys work normally, so the condition is largely asymptomatic, but it carries an increased rate of kidney stones and urinary tract infections, which is what brought this patient in.</p>",
-    "table": null,
+    "html": "<p>During weeks 6 to 9 the kidneys <b>ascend from the sacral region to a lumbar site (T12 to L3)</b> just below the suprarenal glands, rising along either side of the dorsal aorta while their blood supply shifts from iliac branches to the renal arteries. If the <b>inferior poles fuse before ascent</b>, the joined kidney rises as one horseshoe-shaped mass, and its isthmus <b>catches on the inferior mesenteric artery</b>, so the kidney stays low. The specimen shows two kidneys joined across the midline at their lower poles, each with its own ureter running to the bladder, which is a <b>horseshoe kidney</b>. The kidneys function normally, so the condition is largely asymptomatic, but it carries a <b>higher rate of stones and infection</b>, matching his history of recurrent stones and urinary tract infections.</p>",
+    "table": "<table><tr><th>Anomaly</th><th>Mechanism</th><th>Clinical note</th></tr><tr><td>Accessory renal artery</td><td>Inferior arteries fail to regress during ascent</td><td>Largely asymptomatic</td></tr><tr><td>Pelvic kidney</td><td>Kidney fails to relocate</td><td>Stays low</td></tr><tr><td>Horseshoe kidney</td><td>Inferior poles fuse, ascent stopped by the inferior mesenteric artery</td><td>Functions normally; more stones and infections</td></tr></table>",
     "why": [
-     "The superior mesenteric artery arises higher; the fused kidney is held below it.",
-     "The kidneys begin in the pelvis near the iliac vessels, which are where they start, not what stops them.",
-     "The celiac trunk arises far above the level of a horseshoe kidney.",
-     "The median umbilical ligament is the urachal remnant of the allantois and plays no role in ascent.",
-     ""
+     "The suprarenal glands mark where a normal kidney ends its ascent, not a point that blocks a fused kidney lower down.",
+     "Iliac branches are the kidney's early blood supply, not an obstacle to ascent.",
+     "The median umbilical ligament is the regressed allantois in the anterior midline and does not cross the path of the kidneys.",
+     "",
+     "The urorectal septum divides the cloaca and has no role in renal ascent."
     ],
-    "takeaway": "Horseshoe kidney forms when the inferior poles fuse and the ascending kidney catches on the inferior mesenteric artery; it is usually asymptomatic but raises the rate of stones and infection.",
+    "takeaway": "Horseshoe kidney forms when the inferior poles fuse before ascent and the isthmus catches on the inferior mesenteric artery; it functions normally but raises the rate of stones and infection.",
     "topic": "Horseshoe kidney",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The suprarenal glands mark where a normal kidney ends its ascent, not a point that blocks a fused kidney lower down.",
+      "if_right": "normally placed kidneys that completed their ascent to T12 to L3"
+     },
+     {
+      "choice": 1,
+      "why": "Iliac branches are the kidney's early blood supply, not an obstacle to ascent.",
+      "if_right": "an unfused pelvic kidney still fed by an iliac artery branch"
+     },
+     {
+      "choice": 2,
+      "why": "The median umbilical ligament is the regressed allantois in the anterior midline and does not cross the path of the kidneys.",
+      "if_right": "urine leaking from the umbilicus or a midline urine-filled mass"
+     },
+     {
+      "choice": 4,
+      "why": "The urorectal septum divides the cloaca and has no role in renal ascent.",
+      "if_right": "meconium in the urine of a newborn with no anal opening"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      10
+     ],
+     "answer": [
+      10,
+      18
+     ],
+     "distractors": [
+      10,
+      10,
+      15,
+      17
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w03-app-03b/q03_stem.jpg"
   },
   {
    "id": "renal-w03-app-03b-q04",
@@ -110,18 +231,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>As the kidney ascends from the sacral region to its lumbar site, its blood supply shifts. It starts with branches of the iliac arteries and picks up successively higher branches of the dorsal aorta, while the lower vessels normally regress, ending with the definitive renal artery.</p><p>When the more inferior arteries fail to regress, they persist as accessory renal arteries, usually supplying a pole. They are largely asymptomatic but matter to surgeons, as in a nephrectomy.</p>",
-    "table": null,
+    "html": "<p>As the kidney <b>ascends from the sacral region to its lumbar site</b>, its blood supply changes: it starts with <b>branches of the iliac arteries</b> and picks up successively higher branches of the dorsal aorta, ending with the definitive renal artery, while the lower vessels normally regress. When <b>inferior arteries fail to regress</b>, they persist as <b>accessory renal arteries</b>, typically arising from the aorta below the main renal artery and entering the lower pole. Here the kidney sits in its normal lumbar position and functions normally, so ascent was complete and only the regression of a lower vessel failed. Accessory renal arteries are <b>largely asymptomatic</b>, but they matter at surgery such as donor nephrectomy, where an unrecognized lower pole vessel can be cut.</p>",
+    "table": "<table><tr><th>Anomaly</th><th>Mechanism</th><th>Clinical note</th></tr><tr><td>Accessory renal artery</td><td>Inferior arteries fail to regress during ascent</td><td>Largely asymptomatic</td></tr><tr><td>Pelvic kidney</td><td>Kidney fails to relocate</td><td>Stays low</td></tr><tr><td>Horseshoe kidney</td><td>Inferior poles fuse, ascent stopped by the inferior mesenteric artery</td><td>Functions normally; more stones and infections</td></tr></table>",
     "why": [
-     "Ureteric bud division causes a bifid or duplicated ureter, not an extra artery.",
-     "Inferior pole fusion causes a horseshoe kidney, and this kidney is normally placed and separate.",
+     "Premature ureteric bud division duplicates the ureter or kidney, not the artery.",
+     "Fusion of the inferior poles gives a horseshoe kidney held low, but this kidney is single and in a normal position.",
      "",
-     "Keeping an iliac supply goes with a kidney that never ascends (pelvic kidney), but this kidney is lumbar.",
-     "The mesonephros regresses with its own vessels; accessory renal arteries come from the ascent of the metanephros."
+     "A kidney that never switched from iliac supply would also have failed to ascend, yet this kidney is in its normal lumbar position.",
+     "The mesonephros regresses as a separate excretory system and its vessels do not become the definitive kidney's supply."
     ],
-    "takeaway": "Accessory renal arteries are inferior vessels that failed to regress as the kidney ascended and shifted its supply from the iliac arteries to the aorta; they are largely asymptomatic.",
+    "takeaway": "Accessory renal arteries are inferior vessels that failed to regress as the ascending kidney shifted its supply from iliac branches to higher aortic branches; they are largely asymptomatic.",
     "topic": "Accessory renal arteries",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Premature ureteric bud division duplicates the ureter or kidney, not the artery.",
+      "if_right": "a divided kidney with a bifid ureter, or a double kidney with two ureters"
+     },
+     {
+      "choice": 1,
+      "why": "Fusion of the inferior poles gives a horseshoe kidney held low, but this kidney is single and in a normal position.",
+      "if_right": "two kidneys joined at their lower poles and held low by the inferior mesenteric artery"
+     },
+     {
+      "choice": 3,
+      "why": "A kidney that never switched from iliac supply would also have failed to ascend, yet this kidney is in its normal lumbar position.",
+      "if_right": "a kidney still in the pelvis supplied by an iliac artery branch"
+     },
+     {
+      "choice": 4,
+      "why": "The mesonephros regresses as a separate excretory system and its vessels do not become the definitive kidney's supply.",
+      "if_right": "a remnant of the regressed mesonephros, such as the paradidymis in a male"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      10
+     ],
+     "answer": [
+      10,
+      18
+     ],
+     "distractors": [
+      14,
+      10,
+      10,
+      6
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -140,18 +301,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Fluid with a creatinine far above serum is urine, so the umbilicus is connected to the bladder. The superior end of the urogenital sinus is joined to the allantois, which normally regresses into the urachus and then the median umbilical ligament. If it stays open, a urachal fistula (patent urachus) lets urine leak from the umbilicus, more so when abdominal pressure rises.</p><p>Urachal remnants also raise the risk of urinary tract infection and peritonitis. If the allantois persists only in part, it forms a urachal cyst, felt as a midline mass filled with fluid.</p>",
+    "html": "<p>The cloaca is divided by the urorectal septum into the urogenital sinus and the anorectal canal, and the <b>superior end of the urogenital sinus is connected to the allantois</b>. Normally the allantois regresses into the <b>urachus</b>, which becomes the <b>median umbilical ligament</b> running from the bladder apex to the umbilicus. If the allantois persists, a <b>urachal fistula</b> (patent urachus) connects the bladder to the umbilicus, or a remnant forms a urachal cyst. Fluid from his umbilicus with a <b>creatinine far above serum</b> is urine, and it drips more when he strains because bladder pressure rises, so the channel runs to the bladder. A patent urachus also raises the risk of urinary tract infection and peritonitis, and it can mimic appendicitis.</p>",
     "table": null,
     "why": [
-     "A persistent vitelline duct connects the umbilicus to the ileum and drains intestinal contents, not urine.",
-     "The mesonephric duct forms the trigone and male reproductive ducts; it does not reach the umbilicus.",
-     "The umbilical vein becomes the ligamentum teres and carries no urine.",
+     "A persistent vitelline duct connects the umbilicus to the bowel and would drain intestinal contents, not urine.",
+     "The mesonephric duct forms the trigone and male genital ducts and has no connection to the umbilicus.",
+     "The umbilical vein carries blood, and its remnant would not drain urine.",
      "",
-     "The pronephros regresses by day 25 in the cervical region and has no link to the bladder."
+     "The pronephros is a transient, nonfunctional cranial structure gone by day 25."
     ],
-    "takeaway": "Failure of the allantois to regress into the urachus (median umbilical ligament) causes a urachal fistula that leaks urine from the umbilicus, or a midline urachal cyst.",
+    "takeaway": "Failure of the allantois to regress into the urachus (median umbilical ligament) leaves a urachal fistula that leaks urine from the umbilicus, or a midline urachal cyst.",
     "topic": "Urachal fistula",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A persistent vitelline duct connects the umbilicus to the bowel and would drain intestinal contents, not urine.",
+      "if_right": "stool or mucus draining from the umbilicus of an infant"
+     },
+     {
+      "choice": 1,
+      "why": "The mesonephric duct forms the trigone and male genital ducts and has no connection to the umbilicus.",
+      "if_right": "a man with absent ductus deferens on one side"
+     },
+     {
+      "choice": 2,
+      "why": "The umbilical vein carries blood, and its remnant would not drain urine.",
+      "if_right": "blood rather than urine draining from the umbilicus"
+     },
+     {
+      "choice": 4,
+      "why": "The pronephros is a transient, nonfunctional cranial structure gone by day 25.",
+      "if_right": "an embryo in which cranial pronephric buds persisted past day 25"
+     }
+    ],
+    "objective": "Explain the development of the urogenital sinus and urethra",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      11,
+      15
+     ],
+     "distractors": [
+      15,
+      12,
+      15,
+      6
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -170,18 +371,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Bladder mucosa exposed on the lower abdominal wall with the ureteric openings visible is bladder exstrophy. It results from deficient closure of the ventral body wall, so the anterior abdominal wall and the front of the bladder never form over it and the bladder protrudes out.</p><p>Exstrophy is associated with epispadias in males, an abnormal urethral opening on the dorsal penis, as in this infant. The normal anus shows that the cloaca was partitioned correctly.</p>",
-    "table": null,
+    "html": "<p>The ventral body wall must close over the developing bladder; when <b>abdominal body wall closure is deficient</b>, the anterior abdominal wall and front of the bladder never form, and the bladder <b>protrudes out of the ventral body wall</b>. This is <b>bladder exstrophy</b>, and the exposed posterior bladder wall shows the ureteric openings dripping urine. It is associated in males with <b>epispadias</b>, a urethral opening on the dorsal penis, because the same midline defect extends onto the phallus. This newborn has exposed bladder mucosa above the pubis, two ureteric openings and a dorsal urethral opening, with a normal anus showing the cloaca was divided correctly. The defect is visible at birth and needs surgical reconstruction.</p>",
+    "table": "<table><tr><th>Malformation</th><th>Disrupted mechanism</th><th>Key finding</th></tr><tr><td>Renal agenesis</td><td>Ureteric bud and metanephric mesenchyme fail to interact</td><td>Unilateral: silent, other kidney hypertrophies; bilateral: Potter sequence</td></tr><tr><td>Duplicated or ectopic ureter</td><td>Premature division of the ureteric bud</td><td>Bifid ureter; ectopic ureter to urethra or vagina causes constant dribbling</td></tr><tr><td>Urachal fistula or cyst</td><td>Allantois fails to regress</td><td>Urine from the umbilicus, or a midline mass</td></tr><tr><td>Bladder exstrophy</td><td>Defective ventral body wall closure</td><td>Bladder protrudes from the abdomen; epispadias</td></tr><tr><td>Urorectal fistula</td><td>Urorectal septum fails to divide the cloaca</td><td>Rectourethral, rectoprostatic or rectovaginal fistula</td></tr></table>",
     "why": [
-     "Failed cloacal partitioning causes urorectal fistulas, and this infant's anus is normal.",
+     "The anus is normal and patent, so cloacal partition succeeded; that failure gives urorectal fistulas, not an exposed bladder.",
      "",
-     "A persistent allantois leaks urine from the umbilicus but leaves the bladder covered.",
-     "Ureteric bud division causes duplicated or bifid ureters, not an open bladder.",
-     "The mesonephric ducts do fuse with the cloaca to begin the trigone; failure there would not expose the bladder."
+     "A persistent allantois leaks urine from the umbilicus but leaves the abdominal wall intact.",
+     "Premature division of the ureteric bud duplicates the ureter and would not expose the bladder.",
+     "Mesonephric duct fusion with the cloaca builds the trigone region but does not close the abdominal wall."
     ],
-    "takeaway": "Bladder exstrophy comes from deficient ventral body wall closure, which leaves the bladder protruding through the abdominal wall, and it is associated with epispadias in males.",
+    "takeaway": "Bladder exstrophy results from defective ventral body wall closure, leaving the bladder protruding through the lower abdominal wall, and it is associated with epispadias in males.",
     "topic": "Bladder exstrophy",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The anus is normal and patent, so cloacal partition succeeded; that failure gives urorectal fistulas, not an exposed bladder.",
+      "if_right": "meconium in the urine and no anal opening"
+     },
+     {
+      "choice": 2,
+      "why": "A persistent allantois leaks urine from the umbilicus but leaves the abdominal wall intact.",
+      "if_right": "urine draining from the umbilicus with a closed abdominal wall"
+     },
+     {
+      "choice": 3,
+      "why": "Premature division of the ureteric bud duplicates the ureter and would not expose the bladder.",
+      "if_right": "a duplicated collecting system with a bifid or ectopic ureter"
+     },
+     {
+      "choice": 4,
+      "why": "Mesonephric duct fusion with the cloaca builds the trigone region but does not close the abdominal wall.",
+      "if_right": "a malformed trigone with an abnormally placed ureteric opening"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      16,
+      18
+     ],
+     "distractors": [
+      17,
+      15,
+      14,
+      6
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -200,20 +441,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Meconium and gas in the urine with no anal opening means the bowel connects to the urinary tract, here a rectourethral (rectoprostatic) fistula. Normally the urorectal septum grows down and divides the cloaca of the hindgut into the ventral urogenital sinus, which forms the bladder and urethra, and the dorsal anorectal canal, which forms the rectum and anus.</p><p>When the septum fails to split the cloaca completely, fistulas persist between the anorectal canal and the urogenital tract: rectourethral and rectoprostatic in males, rectovaginal in females, or rectocloacal.</p>",
-    "table": null,
+    "html": "<p>The cloaca of the hindgut is divided by the <b>urorectal septum</b> into the ventral <b>urogenital sinus</b>, which forms the bladder and urethra, and the dorsal <b>anorectal canal</b>, which forms the rectum and anus. If the septum does not grow down fully, the cloaca is not split and a <b>fistula connects the urethra and the anorectal canal</b>: rectoprostatic urethral, rectourethral, rectovaginal or rectocloacal. Here there is no anal opening, the rectum ends blindly next to the prostatic urethra, and <b>meconium and gas appear in the urine</b>, so bowel contents are entering the urinary tract through a rectourethral (rectoprostatic) fistula. That combination of an absent anus and stool in the urine is the signature of failed cloacal partition.</p>",
+    "table": "<table><tr><th>Malformation</th><th>Disrupted mechanism</th><th>Key finding</th></tr><tr><td>Renal agenesis</td><td>Ureteric bud and metanephric mesenchyme fail to interact</td><td>Unilateral: silent, other kidney hypertrophies; bilateral: Potter sequence</td></tr><tr><td>Duplicated or ectopic ureter</td><td>Premature division of the ureteric bud</td><td>Bifid ureter; ectopic ureter to urethra or vagina causes constant dribbling</td></tr><tr><td>Urachal fistula or cyst</td><td>Allantois fails to regress</td><td>Urine from the umbilicus, or a midline mass</td></tr><tr><td>Bladder exstrophy</td><td>Defective ventral body wall closure</td><td>Bladder protrudes from the abdomen; epispadias</td></tr><tr><td>Urorectal fistula</td><td>Urorectal septum fails to divide the cloaca</td><td>Rectourethral, rectoprostatic or rectovaginal fistula</td></tr></table>",
     "why": [
-     "A persistent allantois connects the bladder to the umbilicus, leaking urine without stool.",
-     "Ventral body wall failure causes bladder exstrophy, with the bladder exposed.",
-     "Failed ascent leaves a low kidney and does not join the bowel to the urethra.",
-     "Absent ureteric bud outgrowth causes renal agenesis, not a bowel connection.",
+     "A persistent allantois connects the bladder to the umbilicus and would leak urine outward, not bring stool into the urine.",
+     "Body wall closure failure exposes the bladder but does not connect bowel to the urinary tract.",
+     "Renal ascent concerns kidney position and has nothing to do with the rectum or anus.",
+     "Ureteric bud outgrowth builds the ureter and collecting system, not the cloacal partition.",
      ""
     ],
-    "takeaway": "Failure of the urorectal septum to fully divide the cloaca into the urogenital sinus and anorectal canal leaves fistulas such as rectourethral, rectoprostatic or rectovaginal.",
+    "takeaway": "Failure of the urorectal septum to divide the cloaca into the urogenital sinus and anorectal canal leaves rectourethral, rectoprostatic or rectovaginal fistulas.",
     "topic": "Urorectal fistula",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A persistent allantois connects the bladder to the umbilicus and would leak urine outward, not bring stool into the urine.",
+      "if_right": "urine draining from the umbilicus"
+     },
+     {
+      "choice": 1,
+      "why": "Body wall closure failure exposes the bladder but does not connect bowel to the urinary tract.",
+      "if_right": "bladder mucosa exposed on the lower abdominal wall"
+     },
+     {
+      "choice": 2,
+      "why": "Renal ascent concerns kidney position and has nothing to do with the rectum or anus.",
+      "if_right": "a horseshoe kidney held low in the lumbar region"
+     },
+     {
+      "choice": 3,
+      "why": "Ureteric bud outgrowth builds the ureter and collecting system, not the cloacal partition.",
+      "if_right": "absent ureter and kidney on one side"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      17,
+      11
+     ],
+     "distractors": [
+      15,
+      16,
+      10,
+      7
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03b/q07_fig.jpg",
+     "slide": 17,
+     "caption": "The urorectal septum divides the cloaca; incomplete division leaves fistulas between the urethra and the anorectal canal"
+    }
+   ]
   },
   {
    "id": "renal-w03-app-03b-q08",
@@ -230,18 +517,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Absent kidneys with severe oligohydramnios, abnormal facies, limb deformities and pulmonary hypoplasia is bilateral renal agenesis with Potter sequence. The kidneys fail to form because the ureteric bud does not develop or does not induce nephron formation in the metanephric mesenchyme; the faulty tissue interaction leaves no definitive kidney.</p><p>Fetal urine is a major contributor to amniotic fluid, so no kidneys means oligohydramnios. The lack of fluid compresses the fetus, producing the facies and limb deformities, and leaves the lungs hypoplastic, which is why the condition is not compatible with life. It is screened for on the 20-week ultrasound.</p>",
-    "table": null,
+    "html": "<p>Kidney formation needs a <b>reciprocal interaction between the ureteric bud and the metanephric mesenchyme</b>: the bud must sprout and grow into the mesenchyme, and the mesenchyme must then form nephrons around the bud tips. If that interaction fails on both sides, no kidney forms, and because fetal urine supplies much of the amniotic fluid, the result is <b>oligohydramnios</b>. Too little fluid produces <b>Potter sequence</b>: abnormal facies, wrinkled dry skin, deformed limbs and <b>pulmonary hypoplasia</b>. Here the 20-week ultrasound already shows no kidneys and no bladder with almost no fluid, and the infant has the full sequence and dies of respiratory failure. Bilateral renal agenesis is not compatible with life, which is why it is screened for on the 20-week ultrasound, while unilateral agenesis is usually silent because the other kidney hypertrophies.</p>",
+    "table": "<table><tr><th>Malformation</th><th>Disrupted mechanism</th><th>Key finding</th></tr><tr><td>Renal agenesis</td><td>Ureteric bud and metanephric mesenchyme fail to interact</td><td>Unilateral: silent, other kidney hypertrophies; bilateral: Potter sequence</td></tr><tr><td>Duplicated or ectopic ureter</td><td>Premature division of the ureteric bud</td><td>Bifid ureter; ectopic ureter to urethra or vagina causes constant dribbling</td></tr><tr><td>Urachal fistula or cyst</td><td>Allantois fails to regress</td><td>Urine from the umbilicus, or a midline mass</td></tr><tr><td>Bladder exstrophy</td><td>Defective ventral body wall closure</td><td>Bladder protrudes from the abdomen; epispadias</td></tr><tr><td>Urorectal fistula</td><td>Urorectal septum fails to divide the cloaca</td><td>Rectourethral, rectoprostatic or rectovaginal fistula</td></tr></table>",
     "why": [
-     "Failed allantois regression causes a urachal fistula or cyst, with normal kidneys and amniotic fluid.",
+     "A persistent allantois gives a urachal fistula or cyst; the kidneys still form and amniotic fluid is normal.",
      "",
-     "Failed cloacal partitioning gives urorectal fistulas, not absent kidneys.",
-     "Failed ascent leaves a functioning pelvic kidney, which still makes urine.",
-     "Failed ventral body wall closure causes bladder exstrophy, with kidneys present."
+     "Failed partition of the cloaca causes urorectal fistulas, not absent kidneys.",
+     "Failed ascent leaves a functioning pelvic kidney, so urine and amniotic fluid are still produced.",
+     "Deficient body wall closure exposes the bladder but does not stop the kidneys from forming."
     ],
-    "takeaway": "Bilateral renal agenesis (failed ureteric bud and metanephric mesenchyme interaction) causes oligohydramnios and Potter sequence: abnormal facies, limb deformities and fatal pulmonary hypoplasia.",
+    "takeaway": "Bilateral renal agenesis (failed ureteric bud and metanephric mesenchyme interaction) removes fetal urine, causing oligohydramnios and Potter sequence with fatal pulmonary hypoplasia.",
     "topic": "Bilateral renal agenesis and Potter sequence",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A persistent allantois gives a urachal fistula or cyst; the kidneys still form and amniotic fluid is normal.",
+      "if_right": "urine draining from the umbilicus of a newborn, or a midline urine-filled mass"
+     },
+     {
+      "choice": 2,
+      "why": "Failed partition of the cloaca causes urorectal fistulas, not absent kidneys.",
+      "if_right": "meconium in the urine of a newborn with no anal opening"
+     },
+     {
+      "choice": 3,
+      "why": "Failed ascent leaves a functioning pelvic kidney, so urine and amniotic fluid are still produced.",
+      "if_right": "a functioning kidney found low in the pelvis, still fed by iliac branches"
+     },
+     {
+      "choice": 4,
+      "why": "Deficient body wall closure exposes the bladder but does not stop the kidneys from forming.",
+      "if_right": "bladder mucosa protruding through the lower abdominal wall at birth"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      13,
+      18
+     ],
+     "distractors": [
+      15,
+      17,
+      10,
+      16
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -249,31 +576,77 @@
    "id": "renal-w03-app-03b-q09",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 03B slides",
-   "stem": "A 6-year-old girl is brought in because her underwear is always damp. She voids normally on the toilet at regular intervals, yet small amounts of urine leak continuously, day and night. Urinalysis and urine culture are normal. Imaging shows a duplicated collecting system on the right, with one of the two ureters bypassing the bladder.\n\nWhich developmental abnormality best explains her constant leakage?",
+   "stem": "A 6-year-old girl is brought in because her underwear is always damp. She voids normally on the toilet at regular intervals, yet small amounts of urine leak continuously, day and night. Urinalysis and urine culture are normal. Her abdominal and genital examination is normal, and her umbilicus is dry. Ultrasound shows a right kidney with two separate collecting systems.\n\nWhich developmental abnormality best explains her constant leakage?",
    "choices": [
-    "An extra ureteric bud whose ureter connects to the vagina or urethra",
+    "Partial division of one ureteric bud, giving a bifid ureter that joins above the bladder",
     "Persistence of the allantois as an open channel to the umbilicus",
-    "A defect in closure of the ventral body wall that leaves the bladder exposed on the abdomen",
-    "Failure of the urorectal septum to divide the cloaca",
-    "Failure of the mesonephric duct to form the bladder trigone"
+    "A second ureteric bud whose ureter drains into the vagina or urethra",
+    "Incomplete partition of the cloaca by the urorectal septum",
+    "Deficient closure of the ventral body wall over the bladder"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Normal voiding with continuous dribbling between voids means some urine is entering the urinary tract below the bladder's control. With a duplicated system, the explanation is an ectopic ureter: an extra or divided ureteric bud whose ureter connects to a structure other than the bladder. In females that is the urethra or the vagina; in males it is the urethra, vas deferens, prostate or seminal gland.</p><p>A divided ureteric bud can give a bifid ureter (partial division) or a double kidney with two separate ureters (complete division, rare). The ureter that opens into the vagina or distal urethra bypasses the sphincter, so it leaks constantly while the normally placed ureter fills the bladder for normal voiding.</p>",
+    "html": "<p>Division of the ureteric bud produces a <b>duplicated ureter</b>: partial division gives a divided kidney with a bifid ureter, and complete division gives a double kidney with separate ureters. If the extra ureter connects with a structure other than the bladder, it is an <b>ectopic ureter</b>; in females it opens into the <b>urethra or vagina</b>, and in males into the urethra, vas deferens, prostate or seminal gland. Urine from that ureter bypasses bladder storage, so the child voids normally from the bladder yet <b>dribbles continuously</b> between voids. Her duplicated system plus <b>constant day and night leakage with normal voiding</b> points to an ectopic ureter, while the normal examination and dry umbilicus remove the abdominal wall and urachal options. A bifid ureter that joins above the bladder empties into the bladder and does not leak.</p>",
     "table": null,
     "why": [
+     "A bifid ureter that joins above the bladder delivers all its urine into the bladder, so there is no leakage between voids.",
+     "A patent urachus leaks urine from the umbilicus, and her umbilicus is dry.",
      "",
-     "A patent urachus leaks urine from the umbilicus, not into the underwear between normal voids.",
-     "Bladder exstrophy is obvious at birth, with the bladder protruding through the abdominal wall.",
-     "A urorectal fistula connects the urinary tract to the rectum, mixing urine and stool.",
-     "The trigone forms from the mesonephric ducts, but a trigone defect would not create a ureter bypassing the bladder."
+     "Failed cloacal partition causes fistulas between the urinary tract and the anorectal canal, and her urine is normal.",
+     "Exstrophy is obvious at birth as exposed bladder mucosa, and her examination is normal."
     ],
-    "takeaway": "An ectopic ureter (extra or divided ureteric bud connecting to the urethra or vagina in females) causes continuous dribbling despite normal voiding.",
+    "takeaway": "An ectopic ureter (extra ureteric bud connecting to the urethra or vagina in females) causes continuous dribbling despite normal voiding, whereas a bifid ureter that joins above the bladder stays continent.",
     "topic": "Ectopic ureter",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A bifid ureter that joins above the bladder delivers all its urine into the bladder, so there is no leakage between voids.",
+      "if_right": "a divided kidney with a bifid ureter found incidentally in a child who stays dry"
+     },
+     {
+      "choice": 1,
+      "why": "A patent urachus leaks urine from the umbilicus, and her umbilicus is dry.",
+      "if_right": "clear urine draining from the umbilicus of an infant"
+     },
+     {
+      "choice": 3,
+      "why": "Failed cloacal partition causes fistulas between the urinary tract and the anorectal canal, and her urine is normal.",
+      "if_right": "meconium or gas in the urine of a newborn with no anal opening"
+     },
+     {
+      "choice": 4,
+      "why": "Exstrophy is obvious at birth as exposed bladder mucosa, and her examination is normal.",
+      "if_right": "bladder mucosa protruding through the lower abdominal wall at birth"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      14,
+      18
+     ],
+     "distractors": [
+      14,
+      15,
+      17,
+      16
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03b/q09_fig.jpg",
+     "slide": 14,
+     "caption": "Ectopic ureter: an extra ureteric bud whose ureter opens below the bladder, into the vagina in females"
+    }
+   ]
   },
   {
    "id": "renal-w03-app-03b-q10",
@@ -290,20 +663,65 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The smooth triangle between the ureteric openings and the bladder neck is the trigone. It forms when the caudal ends of the mesonephric ducts, attached to the dorsal bladder wall, flare into trumpet-shaped structures that flatten and blend into the bladder wall. This remodeling also carries the ureters into the bladder wall and moves the openings of the mesonephric ducts down into the urethra just below the bladder neck.</p><p>In males the rest of the mesonephric duct becomes the reproductive ducts: the epididymis, ductus (vas) deferens, seminal vesicle and ejaculatory duct. In females the duct largely regresses, leaving Gartner's duct.</p>",
+    "html": "<p>The bladder itself forms from the urogenital sinus, but its posterior <b>trigone</b> has a different origin. At week 4 the caudal ends of the <b>mesonephric ducts</b> are attached to the dorsal bladder wall; they flare into flattened triangular structures that blend into the wall, carry the ureteric openings into the bladder, and leave the ducts opening lower, into the pelvic urethra. In males the rest of each <b>mesonephric duct becomes the reproductive tract</b>: <b>epididymis, ductus deferens, seminal vesicle and ejaculatory duct</b>, while in females it largely regresses to Gartner's duct. A failed left trigone with a misplaced left ureteric opening therefore points to the left mesonephric duct, and of the choices only the ductus deferens shares that origin. The dome, the prostatic urethra and the median umbilical ligament all come from the urogenital sinus and allantois instead.</p>",
     "table": null,
     "why": [
-     "The median umbilical ligament is the urachus, a remnant of the allantois.",
-     "The prostatic urethra comes from the inferior part of the urogenital sinus, not the mesonephric duct.",
+     "The median umbilical ligament is the regressed allantois at the bladder apex, not a mesonephric duct derivative.",
+     "The prostatic urethra comes from the inferior neck of the urogenital sinus.",
      "",
-     "The rest of the bladder, including the dome, comes from the urogenital sinus, not the mesonephric duct.",
+     "The bladder dome comes from the urogenital sinus, unlike the trigone.",
      "The proximal convoluted tubule comes from metanephric mesenchyme."
     ],
-    "takeaway": "The bladder trigone forms from the caudal mesonephric ducts, which in males also form the epididymis, ductus deferens, seminal vesicle and ejaculatory duct.",
+    "takeaway": "The bladder trigone forms from the caudal mesonephric ducts, which in males also form the epididymis, ductus deferens, seminal vesicle and ejaculatory duct; the rest of the bladder comes from the urogenital sinus.",
     "topic": "Bladder trigone and mesonephric duct derivatives",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The median umbilical ligament is the regressed allantois at the bladder apex, not a mesonephric duct derivative.",
+      "if_right": "a malformation of the superior bladder apex such as a urachal cyst"
+     },
+     {
+      "choice": 1,
+      "why": "The prostatic urethra comes from the inferior neck of the urogenital sinus.",
+      "if_right": "a defect of the urethra formed from the urogenital sinus"
+     },
+     {
+      "choice": 3,
+      "why": "The bladder dome comes from the urogenital sinus, unlike the trigone.",
+      "if_right": "a defect of the main bladder body rather than the posterior triangle"
+     },
+     {
+      "choice": 4,
+      "why": "The proximal convoluted tubule comes from metanephric mesenchyme.",
+      "if_right": "a defect in the excretory nephron formed by cap mesenchyme"
+     }
+    ],
+    "objective": "Explain the development of the urogenital sinus and urethra",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      9
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-app-03b/q10_fig.jpg",
+     "slide": 12,
+     "caption": "The caudal mesonephric ducts flare into the dorsal bladder wall to form the trigone, carrying the ureteric openings with them"
+    }
+   ]
   },
   {
    "id": "renal-w03-app-03b-q11",
@@ -320,18 +738,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The ductus deferens and seminal vesicle both come from the mesonephric duct, so their absence on one side means the left mesonephric duct failed early. The ureteric bud sprouts from the caudal end of that same duct. If the duct is missing, no ureteric bud forms on that side, the metanephric mesenchyme is never induced, and the left kidney and ureter do not develop: unilateral renal agenesis.</p><p>Unilateral agenesis is asymptomatic because the remaining kidney undergoes compensatory hypertrophy, which is why his creatinine is normal. The hernia repair was on the right, and surgery could not remove a seminal vesicle, so it does not explain the left-sided findings.</p>",
+    "html": "<p>The <b>mesonephric duct</b> has two jobs in a male: its caudal end <b>sprouts the ureteric bud</b>, and the duct itself becomes the <b>ductus deferens, seminal vesicle</b>, epididymis and ejaculatory duct. If one duct fails early, both outputs are lost on that side: the genital ducts are absent, and with no ureteric bud the metanephric mesenchyme is never induced, so there is <b>ipsilateral renal agenesis</b>. Unilateral renal agenesis is asymptomatic, more common in males and on the left, and the remaining kidney undergoes <b>compensatory hypertrophy</b>, so kidney function stays normal. This man's absent left ductus deferens and seminal vesicle, normal creatinine and no urinary symptoms fit that picture, so imaging should show an absent left kidney and a large right one. The hernia repair is a distractor, since surgery cannot remove a seminal vesicle.</p>",
     "table": null,
     "why": [
-     "A hernia repair on the right cannot explain an absent left ductus deferens and left seminal vesicle.",
-     "A horseshoe kidney comes from fused lower poles; it says nothing about the mesonephric duct derivatives.",
-     "A duplicated ureter needs a ureteric bud to form and divide, which requires a mesonephric duct that is absent here.",
+     "Hernia repair cannot explain an absent seminal vesicle, and the missing ductus deferens and seminal vesicle point to an absent mesonephric duct.",
+     "A horseshoe kidney comes from fusion of the inferior poles and has nothing to do with the mesonephric duct.",
+     "A duplicated ureter needs an extra or divided bud, which cannot form if the duct that sprouts it is missing.",
      "",
-     "A pelvic kidney is a failure of ascent, which also requires a kidney to have formed from a ureteric bud."
+     "A pelvic kidney has formed but failed to ascend, which still requires a ureteric bud from the duct."
     ],
     "takeaway": "The ureteric bud sprouts from the mesonephric duct, which in males also forms the ductus deferens and seminal vesicle, so early loss of one duct gives absent ipsilateral male ducts plus ipsilateral renal agenesis with compensatory hypertrophy of the other kidney.",
     "topic": "Mesonephric duct failure and ipsilateral renal agenesis",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hernia repair cannot explain an absent seminal vesicle, and the missing ductus deferens and seminal vesicle point to an absent mesonephric duct.",
+      "if_right": "a man with a normal seminal vesicle and a ductus deferens injured during hernia repair"
+     },
+     {
+      "choice": 1,
+      "why": "A horseshoe kidney comes from fusion of the inferior poles and has nothing to do with the mesonephric duct.",
+      "if_right": "two kidneys joined at their lower poles held low by the inferior mesenteric artery"
+     },
+     {
+      "choice": 2,
+      "why": "A duplicated ureter needs an extra or divided bud, which cannot form if the duct that sprouts it is missing.",
+      "if_right": "a girl with constant dribbling from an ectopic ureter"
+     },
+     {
+      "choice": 4,
+      "why": "A pelvic kidney has formed but failed to ascend, which still requires a ureteric bud from the duct.",
+      "if_right": "a functioning kidney low in the pelvis fed by an iliac branch"
+     }
+    ],
+    "objective": "Associate congenital malformations of the urinary system with the disrupted mechanisms of development",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      7,
+      12,
+      13
+     ],
+     "distractors": [
+      12,
+      10,
+      14,
+      10
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -350,18 +809,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Ureteric bud outgrowth depends on GDNF from the metanephric mesenchyme acting on Ret in the caudal mesonephric duct. Both are intact here, so the bud sprouts and its stalk, which forms the ureter, grows toward the mesenchyme. WT-1 in the mesenchyme is what is missing, and WT-1 is required for the ureteric bud to branch within the mesenchyme and for the cap mesenchyme to form renal vesicles.</p><p>Without branching there is no renal pelvis, no calyces and no collecting ducts, and without renal vesicles there are no nephrons. What remains is the bud stalk, a ureter that ends blindly. With no functioning kidney there is no fetal urine, so oligohydramnios and pulmonary hypoplasia follow, the same outcome as complete agenesis, which is the trap: the lung finding does not tell you the bud never formed.</p>",
-    "table": null,
+    "html": "<p>Metanephric development runs in a fixed order. <b>GDNF</b> from the metanephric mesenchyme acts on <b>Ret</b> in the caudal mesonephric duct to make the ureteric bud sprout, and the bud's <b>stalk becomes the ureter</b>. Next, <b>WT-1 in the metanephric mesenchyme</b> is required for the bud to branch and for nephric vesicles to form: branching builds the pelvis, calyces and collecting ducts, and cap mesenchyme forms the nephrons. In these pups GDNF and Ret are intact, so the bud sprouts and a ureter forms, but without WT-1 it cannot branch and no vesicles form, leaving a <b>blind-ending ureter</b> with no collecting system or nephrons. With no functioning kidney there is no fetal urine, which explains the oligohydramnios and lethal pulmonary hypoplasia.</p>",
+    "table": "<table><tr><th>Step</th><th>Requires</th><th>Builds</th></tr><tr><td>Bud outgrowth</td><td>GDNF acting on Ret</td><td>Ureter (stalk)</td></tr><tr><td>Bud branching</td><td>WT-1</td><td>Pelvis, calyces, collecting ducts</td></tr><tr><td>Renal vesicle formation</td><td>WT-1 in cap mesenchyme</td><td>Bowman's capsule through distal convoluted tubule</td></tr></table>",
     "why": [
      "",
-     "No bud at all is the result of losing GDNF or Ret, both of which are intact in this experiment.",
-     "Collecting ducts and calyces come from ureteric bud branching, which needs WT-1, so they cannot form either.",
-     "Nephrons come from renal vesicles that need WT-1 in the cap mesenchyme, and they would not form without bud branching.",
-     "Failure of ascent leaves a working kidney that makes urine, which would not cause oligohydramnios and lung hypoplasia."
+     "GDNF and Ret are intact, so the bud does sprout and the ureter forms.",
+     "Collecting ducts and calyces come from bud branching, which needs WT-1.",
+     "Nephrons need WT-1 to form vesicles, and there are no collecting ducts for them to fail to join.",
+     "A pelvic kidney is fully formed but failed to ascend, which would leave normal urine and amniotic fluid."
     ],
     "takeaway": "GDNF and Ret drive ureteric bud outgrowth (the stalk becomes the ureter), while WT-1 in the metanephric mesenchyme is needed for bud branching and renal vesicle formation, so losing WT-1 leaves a blind ureter with no collecting system or nephrons.",
     "topic": "WT-1 and ureteric bud branching",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "GDNF and Ret are intact, so the bud does sprout and the ureter forms.",
+      "if_right": "embryos lacking GDNF or Ret, so the bud never sprouts"
+     },
+     {
+      "choice": 2,
+      "why": "Collecting ducts and calyces come from bud branching, which needs WT-1.",
+      "if_right": "a defect only in renal vesicle formation with normal bud branching"
+     },
+     {
+      "choice": 3,
+      "why": "Nephrons need WT-1 to form vesicles, and there are no collecting ducts for them to fail to join.",
+      "if_right": "renal vesicles that formed but never fused with the ureteric stalk"
+     },
+     {
+      "choice": 4,
+      "why": "A pelvic kidney is fully formed but failed to ascend, which would leave normal urine and amniotic fluid.",
+      "if_right": "a normal kidney that failed to relocate from the pelvis"
+     }
+    ],
+    "objective": "Illustrate the development of the metanephros and correlate the developmental origin with the functional sections of the definitive kidney",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      7,
+      8
+     ],
+     "distractors": [
+      7,
+      8,
+      8,
+      10
+     ]
+    },
+    "deck": "03B Development of the Urinary System",
+    "deck_year": "2026-27"
    },
    "figures": []
   }

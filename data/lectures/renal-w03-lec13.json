@@ -20,18 +20,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Patient 1 has nephrotic syndrome: more than 3.5 g of protein a day, low albumin, edema, and no hematuria. Nephrotic disease is non-inflammatory injury to the visceral epithelial cell (podocyte) on the outside of the glomerular basement membrane (GBM). The podocyte is insulated from the circulation, so inflammatory cells are not recruited; what is lost is the negative charge barrier, and albumin escapes into Bowman's space.</p><p>Patient 2 has a nephritic picture: dysmorphic red cells, red cell casts, hypertension, reduced glomerular filtration rate (GFR), and sub-nephrotic proteinuria. Nephritic disease is inflammatory injury on the inside of the GBM, to the endothelium (and mesangium), which are exposed to circulating neutrophils, macrophages and complement. That breaks the size barrier, so red cells leak through.</p>",
+    "html": "<p>Glomerular disease splits into two syndromes by <b>which side of the basement membrane</b> is injured. Nephrotic disease is damage to the <b>podocyte, outside the GBM</b>: loss of the negative charge barrier lets albumin escape into Bowman's space, giving protein over 3.5 g a day, hypoalbuminemia, edema and hyperlipidemia. Nephritic disease is damage to the <b>vascular endothelium, inside the GBM</b>: loss of the size barrier lets red cells escape, giving hematuria, dysmorphic red cells and casts, hypertension, a reduced GFR and only modest proteinuria. Endothelial and mesangial cells sit exposed to circulating complement and leukocytes, which is why nephritic lesions are inflammatory. Patient 1 has 5.2 g of protein, an albumin of 2.1 and no blood, a pure nephrotic picture pointing to the podocyte. Patient 2 has <b>red cell casts</b>, hypertension and a raised creatinine with under 1 g of protein, a nephritic picture pointing to the endothelium.</p><p>Reading the urine this way tells the clinician which part of the filter is failing before the biopsy is back.</p>",
     "table": "<table><tr><th></th><th>Nephrotic</th><th>Nephritic</th></tr><tr><td>Cell injured</td><td>Podocyte (outside GBM)</td><td>Endothelium, mesangium (inside GBM)</td></tr><tr><td>Barrier lost</td><td>Negative charge</td><td>Size</td></tr><tr><td>Urine</td><td>Protein over 3.5 g/day, no blood</td><td>Dysmorphic RBCs, RBC casts, some protein</td></tr><tr><td>Inflammation</td><td>Non-inflammatory</td><td>Inflammatory</td></tr></table>",
     "why": [
-     "This reverses the two: endothelial injury gives hematuria, podocyte injury gives heavy proteinuria.",
+     "This reverses the pairing: albumin loss without blood comes from the podocyte, and hematuria from the endothelium.",
      "",
-     "Parietal epithelial cells form crescents and are not the cause of isolated nephrotic proteinuria.",
-     "Mesangial cells are exposed to the circulation and give nephritic, not pure nephrotic, findings.",
-     "Red cell casts form from glomerular bleeding, not tubular epithelial injury."
+     "Parietal epithelial cells form crescents and do not set the charge barrier, so they do not explain pure proteinuria.",
+     "Mesangial cells take part in nephritic inflammation, and parietal cells form crescents; neither pairing fits a pure nephrotic child.",
+     "Red cell casts and dysmorphic red cells mark glomerular, not tubular, bleeding, so the endothelium is the site in Patient 2."
     ],
-    "takeaway": "Nephrotic syndrome reflects podocyte (charge barrier) injury; nephritic syndrome reflects endothelial and mesangial (size barrier) inflammation.",
+    "takeaway": "Pure proteinuria without blood localizes injury to the podocyte (charge barrier, outside the GBM), while hematuria with red cell casts localizes it to the endothelium (size barrier, inside the GBM).",
     "topic": "Nephrotic versus nephritic: site of injury",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "This reverses the pairing: albumin loss without blood comes from the podocyte, and hematuria from the endothelium.",
+      "if_right": "a question asking which cell is spared in each patient rather than injured"
+     },
+     {
+      "choice": 2,
+      "why": "Parietal epithelial cells form crescents and do not set the charge barrier, so they do not explain pure proteinuria.",
+      "if_right": "a nephrotic patient whose biopsy showed crescents filling Bowman's space"
+     },
+     {
+      "choice": 3,
+      "why": "Mesangial cells take part in nephritic inflammation, and parietal cells form crescents; neither pairing fits a pure nephrotic child.",
+      "if_right": "a child with hematuria and rapidly rising creatinine with crescents on biopsy"
+     },
+     {
+      "choice": 4,
+      "why": "Red cell casts and dysmorphic red cells mark glomerular, not tubular, bleeding, so the endothelium is the site in Patient 2.",
+      "if_right": "a patient with muddy brown casts and rising creatinine after a hypotensive episode"
+     }
+    ],
+    "objective": "Nephrotic disease reflects damage to the podocyte outside the GBM; nephritic disease reflects damage to the vascular endothelium inside the GBM.",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      8,
+      15
+     ],
+     "distractors": [
+      8,
+      15,
+      15,
+      7
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -67,31 +107,97 @@
    "id": "renal-w03-lec13-q09",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 13 slides",
-   "stem": "A 58-year-old man has a serum creatinine that rose from 1.1 to 4.6 mg/dL (0.7 to 1.3 mg/dL) over 5 weeks. Urine shows dysmorphic red cells and red cell casts. Kidney biopsy shows that most glomeruli have a crescent-shaped proliferation of cells filling Bowman's space and compressing the capillary tuft.\n\nWhich glomerular cell population contributes most directly to the lesion described?",
+   "stem": "A 58-year-old man has 5 weeks of fatigue and dark urine. Urine microscopy shows dysmorphic red cells and red cell casts. A representative glomerulus from his kidney biopsy is shown; most glomeruli on the core look the same.\n\n[[labs 0]]\n\nWhich cell population contributes most directly to the lesion shown?",
    "choices": [
     "Visceral epithelial cells (podocytes)",
     "Glomerular endothelial cells",
-    "Juxtaglomerular granular cells",
+    "Infiltrating neutrophils",
     "Parietal epithelial cells",
     "Mesangial cells"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A creatinine rising over weeks with nephritic urine and crescents in most glomeruli is rapidly progressive glomerulonephritis (RPGN). Severe inflammatory injury inside the GBM (thrombosis and necrosis of capillaries) lets fibrin and inflammatory cells into Bowman's space.</p><p>The slides name the parietal epithelial cells, which line Bowman's capsule, as the cells that contribute to crescent formation. They proliferate along with infiltrating macrophages and form the crescent that compresses the tuft. Podocyte injury, in contrast, gives proteinuria, while endothelial and mesangial injury gives hematuria and reduced GFR.</p>",
-    "table": null,
+    "html": "<p>A crescent is a layered collection of cells filling <b>Bowman's space</b> that wraps around and compresses the capillary tuft. It forms only after severe inflammatory injury: necrosis opens <b>gaps in the GBM</b>, plasma proteins and fibrin leak into Bowman's space, and macrophages follow. That material drives the <b>parietal epithelial cells</b> lining Bowman's capsule to proliferate, building the crescent, which later becomes fibrocellular as fibroblasts move in. The clinical correlate is <b>rapidly progressive glomerulonephritis</b>, a creatinine climbing over weeks with an active nephritic sediment. Here the creatinine quadrupled in 5 weeks, the urine has red cell casts, and the image shows a cellular cap filling the space outside the tuft rather than proliferation within it.</p><p>Many crescents mean the filter is being lost quickly, which is why a crescentic biopsy prompts urgent serologic workup.</p>",
+    "table": "<table><tr><th>Cell</th><th>Location</th><th>Role in injury</th></tr><tr><td>Podocyte</td><td>Outside the GBM</td><td>Insulated; injury gives proteinuria</td></tr><tr><td>Parietal epithelium</td><td>Lines Bowman's capsule</td><td>Proliferates to form crescents</td></tr><tr><td>Endothelium</td><td>Inside the GBM</td><td>Exposed to blood; injury gives hematuria</td></tr><tr><td>Mesangium</td><td>Between loops</td><td>Exposed to blood; proliferates in nephritic disease</td></tr></table>",
     "why": [
-     "Podocyte injury causes proteinuria; podocytes are insulated from inflammatory cells by the GBM.",
-     "Endothelial injury starts the inflammation but the crescent itself is built in Bowman's space.",
-     "Juxtaglomerular cells secrete renin and are not part of crescents.",
+     "Podocytes sit on the tuft outside the GBM and their injury gives proteinuria, not a cellular cap in Bowman's space.",
+     "Endothelial injury starts the inflammation that breaks the GBM, but endothelial cells stay inside the loops rather than building the crescent.",
+     "Neutrophils crowd the tuft in exudative glomerulonephritis but the crescent itself is built by proliferating resident cells and macrophages.",
      "",
-     "Mesangial cells proliferate inside the tuft, not in Bowman's space."
+     "Mesangial proliferation expands the tuft from within rather than filling Bowman's space around it."
     ],
-    "takeaway": "Crescents in RPGN form from proliferating parietal epithelial cells of Bowman's capsule after severe capillary injury.",
+    "takeaway": "Crescents in rapidly progressive glomerulonephritis are built by proliferating parietal epithelial cells after GBM breaks let fibrin and inflammatory cells into Bowman's space.",
     "topic": "Crescents and sites of glomerular injury",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Podocytes sit on the tuft outside the GBM and their injury gives proteinuria, not a cellular cap in Bowman's space.",
+      "if_right": "a nephrotic patient with foot process effacement on electron microscopy"
+     },
+     {
+      "choice": 1,
+      "why": "Endothelial injury starts the inflammation that breaks the GBM, but endothelial cells stay inside the loops rather than building the crescent.",
+      "if_right": "a biopsy showing swollen endothelium and thrombi plugging capillary lumens"
+     },
+     {
+      "choice": 2,
+      "why": "Neutrophils crowd the tuft in exudative glomerulonephritis but the crescent itself is built by proliferating resident cells and macrophages.",
+      "if_right": "a biopsy with neutrophils filling capillary loops after a recent sore throat"
+     },
+     {
+      "choice": 4,
+      "why": "Mesangial proliferation expands the tuft from within rather than filling Bowman's space around it.",
+      "if_right": "a biopsy showing hypercellularity confined to the mesangium with IgA deposits"
+     }
+    ],
+    "objective": "Parietal epithelial cells contribute to crescent formation.",
+    "slides": {
+     "stem": [
+      12,
+      22
+     ],
+     "answer": [
+      15,
+      21
+     ],
+     "distractors": [
+      15,
+      12,
+      12,
+      20
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w03-lec13/q09_stem.jpg",
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Serum creatinine (5 weeks ago)",
+      "1.1 mg/dL",
+      "0.7 to 1.3 mg/dL"
+     ],
+     [
+      "Serum creatinine (now)",
+      "4.6 mg/dL",
+      "0.7 to 1.3 mg/dL"
+     ],
+     [
+      "Urine protein (24 h)",
+      "1.2 g",
+      "less than 0.15 g"
+     ]
+    ]
+   ]
   },
   {
    "id": "renal-w03-lec13-q11",
@@ -108,18 +214,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Heavy proteinuria, an albumin of 1.9 g/dL, edema and hyperlipidemia define nephrotic syndrome. The sudden flank pain, hematuria and a renal vein filling defect are a renal vein thrombosis, a classic complication of nephrotic syndrome.</p><p>The slides list a pro-thrombotic state as part of nephrotic syndrome because the leaky filtration barrier loses not only albumin but also natural anticoagulant and fibrinolytic proteins, antithrombin and plasminogen, into the urine. With less antithrombin to inactivate thrombin and less plasminogen to dissolve clot, clots form, especially in the renal vein.</p>",
-    "table": null,
+    "html": "<p>Nephrotic syndrome is more than proteinuria: once the podocyte barrier fails, the kidney loses <b>many plasma proteins besides albumin</b>. Two of those are natural anticoagulant and fibrinolytic proteins, <b>antithrombin and plasminogen</b>. Losing them tips the balance toward clotting, so nephrotic syndrome is a <b>pro-thrombotic state</b>, and the renal vein is a classic site because it drains the leaking kidney. This man has nephrotic-range protein (9.1 g), an albumin of 1.9 and hyperlipidemia, then sudden <b>flank pain, gross hematuria and a renal vein filling defect</b>. A normal platelet count argues against any consumptive process, and nothing in the history suggests volume contraction.</p><p>Sudden flank pain or a falling GFR in a nephrotic patient should prompt a search for renal vein thrombosis.</p>",
+    "table": "<table><tr><th>Feature of nephrotic syndrome</th><th>Mechanism</th></tr><tr><td>Proteinuria over 3.5 g a day</td><td>Podocyte injury, loss of charge barrier</td></tr><tr><td>Hypoalbuminemia</td><td>Urinary albumin loss</td></tr><tr><td>Edema</td><td>Low plasma oncotic pressure plus collecting duct sodium reabsorption</td></tr><tr><td>Hyperlipidemia</td><td>Accompanies the protein loss</td></tr><tr><td>Thrombosis</td><td>Urinary loss of antithrombin and plasminogen</td></tr></table>",
     "why": [
-     "Hyperlipidemia is part of the syndrome but lipoproteins do not physically block veins.",
-     "His platelet count is normal and there is no immune complex disease suggested.",
+     "Hyperlipidemia accompanies nephrotic syndrome but lipoproteins do not physically plug renal veins.",
+     "His platelets are normal and his urine had no blood before the event, so there is no immune complex inflammation or platelet consumption.",
      "",
-     "Thrombotic microangiopathy affects small vessels with hemolysis and low platelets, not a large renal vein clot.",
-     "Nephrotic edema comes from sodium retention in the collecting duct, not a diuresis."
+     "Thrombotic microangiopathy gives schistocytes, low platelets and capillary thrombi, none of which he has.",
+     "Nephrotic patients retain sodium in the collecting duct rather than losing it, so they are not hemoconcentrated by diuresis."
     ],
-    "takeaway": "Nephrotic syndrome is pro-thrombotic because antithrombin and plasminogen are lost in the urine, predisposing to renal vein thrombosis.",
+    "takeaway": "Nephrotic syndrome causes thrombosis, classically of the renal vein, because antithrombin and plasminogen are lost in the urine.",
     "topic": "Nephrotic syndrome: prothrombotic state",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hyperlipidemia accompanies nephrotic syndrome but lipoproteins do not physically plug renal veins.",
+      "if_right": "a question asking which finding accompanies hypoalbuminemia in nephrotic syndrome"
+     },
+     {
+      "choice": 1,
+      "why": "His platelets are normal and his urine had no blood before the event, so there is no immune complex inflammation or platelet consumption.",
+      "if_right": "a nephritic patient with low complement and red cell casts"
+     },
+     {
+      "choice": 3,
+      "why": "Thrombotic microangiopathy gives schistocytes, low platelets and capillary thrombi, none of which he has.",
+      "if_right": "a child with schistocytes, low platelets and acute kidney injury after bloody diarrhea"
+     },
+     {
+      "choice": 4,
+      "why": "Nephrotic patients retain sodium in the collecting duct rather than losing it, so they are not hemoconcentrated by diuresis.",
+      "if_right": "a patient on high-dose diuretics who becomes volume contracted"
+     }
+    ],
+    "objective": "Nephrotic syndrome is a pro-thrombotic state because antithrombin and plasminogen are lost in the urine.",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      7,
+      12,
+      75,
+      7
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -167,18 +312,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Glomerular filtration rate (GFR) equals the transmembrane hydrostatic pressure difference times the filtration coefficient, and the filtration coefficient is the hydraulic conductivity of the capillary wall times the filtration surface area (GFR = delta P x K x S). Her pressures and arterioles are normal, so delta P has not changed.</p><p>What has changed is the number of working capillary loops. When glomerular capillaries are scarred or thrombosed, the surface area meant for filtration shrinks, S falls, and GFR falls with it. This is why the slides frame glomerular injury as a loss of filtering surface.</p>",
-    "table": null,
+    "html": "<p>GFR equals the transmembrane hydrostatic pressure times the filtration coefficient, and the coefficient is the product of <b>hydraulic conductivity (K)</b> and <b>filtration surface area (S)</b>. Glomerular disease lowers GFR chiefly through S: each capillary loop that is scarred, thrombosed or compressed is surface that no longer filters. This explains why glomerular diseases with very different mechanisms converge on the same falling eGFR. In this woman with lupus, many loops are <b>occluded by scarring and thrombi</b> while the arterioles look normal, her blood pressure is controlled, and her volume status is normal, so neither delta P nor plasma volume has changed. What has changed is the number of open loops, so the <b>loss of capillary surface area</b> accounts for her eGFR falling from 92 to 34.</p><p>This is the reason chronic glomerular scarring produces progressive, largely irreversible loss of GFR.</p>",
+    "table": "<table><tr><th>Term in GFR = delta P x K x S</th><th>Meaning</th><th>Effect of capillary loss</th></tr><tr><td>delta P</td><td>Transmembrane hydrostatic pressure</td><td>Unchanged with normal arterioles and blood pressure</td></tr><tr><td>K</td><td>Hydraulic conductivity of the wall</td><td>Not the main change</td></tr><tr><td>S</td><td>Filtration surface area</td><td>Falls as loops are lost</td></tr></table>",
     "why": [
      "",
-     "Protein in Bowman's space would oppose filtration less, not more; it does not explain a falling GFR here.",
-     "A rise in hydraulic conductivity would increase the filtration coefficient and raise GFR.",
-     "Efferent constriction raises glomerular pressure and would tend to raise GFR; her arterioles are normal.",
-     "Collecting duct sodium handling affects volume, not the filtering capacity of the glomerulus."
+     "Protein in Bowman's space would oppose filtration only slightly, and she has no nephrotic-range proteinuria described; the biopsy shows loop loss.",
+     "Greater conductivity would raise GFR, not lower it.",
+     "Efferent constriction raises glomerular pressure and tends to preserve GFR, and her arterioles are normal.",
+     "Her volume status is normal, and expanding plasma volume would not lower GFR."
     ],
-    "takeaway": "Glomerular capillary injury lowers GFR mainly by reducing filtration surface area, one half of the filtration coefficient (GFR = delta P x K x S).",
+    "takeaway": "Glomerular capillary injury lowers GFR mainly by reducing filtration surface area, the S in GFR = delta P x K x S.",
     "topic": "Why glomerular injury lowers GFR",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Protein in Bowman's space would oppose filtration only slightly, and she has no nephrotic-range proteinuria described; the biopsy shows loop loss.",
+      "if_right": "a nephrotic patient whose filtrate contains large amounts of protein"
+     },
+     {
+      "choice": 2,
+      "why": "Greater conductivity would raise GFR, not lower it.",
+      "if_right": "a question asking which change would increase the filtration coefficient"
+     },
+     {
+      "choice": 3,
+      "why": "Efferent constriction raises glomerular pressure and tends to preserve GFR, and her arterioles are normal.",
+      "if_right": "a question asking how angiotensin II supports GFR when renal perfusion falls"
+     },
+     {
+      "choice": 4,
+      "why": "Her volume status is normal, and expanding plasma volume would not lower GFR.",
+      "if_right": "a nephrotic patient with edema from collecting duct sodium retention"
+     }
+    ],
+    "objective": "Damage to glomerular capillaries reduces the surface area meant for filtration (GFR = delta P x K x S).",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      7,
+      5,
+      5,
+      7
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -210,27 +394,67 @@
    "source_ref": "Written from the 2026-27 Lecture 13 slides",
    "stem": "A 6-year-old boy has 2 weeks of puffy eyes in the morning and swollen legs by evening. Blood pressure is 98/60 mm Hg. Urinalysis shows 4+ protein and no blood.\n\n[[labs 0]]\n\nWhich combination of mechanisms best explains his edema?",
    "choices": [
-    "Raised capillary hydrostatic pressure from reduced GFR and hypertension",
-    "Complement-mediated endothelial injury making systemic capillaries leaky",
-    "Venous thrombosis from antithrombin loss obstructing venous return",
-    "High plasma lipids raising viscosity and capillary filtration pressure",
-    "Low plasma oncotic pressure plus more sodium reabsorbed by the collecting duct"
+    "Raised capillary hydrostatic pressure from a low GFR and hypertension",
+    "Low oncotic pressure plus collecting duct sodium retention",
+    "Complement-mediated injury making systemic capillaries leaky",
+    "Venous thrombosis from antithrombin loss blocking venous return",
+    "High plasma lipids raising blood viscosity and filtration pressure"
    ],
-   "answer": 4,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Protein above 3.5 g a day, albumin below 3.0 g/dL, edema and hyperlipidemia with no hematuria is nephrotic syndrome. The slides give two reasons for the edema. Losing albumin lowers plasma oncotic pressure, so fluid shifts out of capillaries into the interstitium. At the same time the collecting duct reabsorbs more sodium, which retains salt and water and feeds the edema.</p><p>His blood pressure and creatinine are normal, which points away from a nephritic, low-GFR mechanism. Hyperlipidemia and a prothrombotic state are other features of nephrotic syndrome, but they are not why fluid leaves the vessels.</p>",
-    "table": null,
+    "html": "<p>Edema in nephrotic syndrome has <b>two mechanisms acting together</b>. Urinary albumin loss lowers serum albumin, which lowers <b>plasma oncotic pressure</b> and lets fluid shift into the interstitium. At the same time the kidney <b>reabsorbs more sodium in the collecting duct</b>, so salt and water are retained and the edema keeps building. Hyperlipidemia and a pro-thrombotic state come with the syndrome but are consequences of the protein loss, not causes of the swelling. This boy has 4.6 g of protein, an albumin of 1.8 and periorbital then dependent edema, yet his <b>blood pressure and creatinine are normal</b>. That rules out the nephritic explanation of hypertension and reduced GFR raising capillary pressure.</p><p>Because sodium retention is part of the edema, management of nephrotic swelling targets salt as well as the protein leak.</p>",
+    "table": "<table><tr><th></th><th>Nephrotic edema</th><th>Nephritic edema</th></tr><tr><td>Driver</td><td>Low oncotic pressure plus collecting duct sodium retention</td><td>Reduced GFR with salt and water retention</td></tr><tr><td>Blood pressure</td><td>Often normal</td><td>Hypertension common</td></tr><tr><td>Urine</td><td>Protein over 3.5 g, no blood</td><td>Hematuria, red cell casts, modest protein</td></tr></table>",
     "why": [
-     "Reduced GFR and hypertension are nephritic features; his blood pressure and creatinine are normal.",
-     "Complement-mediated endothelial inflammation is a nephritic mechanism and does not make systemic capillaries leaky here.",
-     "Antithrombin loss causes a prothrombotic state, but clots are not why a nephrotic child has diffuse edema.",
-     "Hyperlipidemia accompanies nephrotic syndrome but is not the cause of the edema.",
-     ""
+     "His blood pressure and creatinine are normal, so raised hydrostatic pressure from a low GFR is not operating.",
+     "",
+     "His urine has no blood and nothing suggests complement activation, so systemic capillary leak from inflammation does not fit.",
+     "Thrombosis is a complication of nephrotic syndrome but would cause swelling of one limb or flank pain, not symmetric facial and leg edema.",
+     "Hyperlipidemia accompanies nephrotic syndrome but does not drive fluid into the tissues."
     ],
-    "takeaway": "Nephrotic edema comes from low plasma oncotic pressure (hypoalbuminemia) plus increased sodium reabsorption in the collecting duct.",
+    "takeaway": "Nephrotic edema comes from low plasma oncotic pressure due to hypoalbuminemia plus increased sodium reabsorption in the collecting duct.",
     "topic": "Nephrotic syndrome: mechanism of edema",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His blood pressure and creatinine are normal, so raised hydrostatic pressure from a low GFR is not operating.",
+      "if_right": "a hypertensive child with red cell casts and a rising creatinine after a sore throat"
+     },
+     {
+      "choice": 2,
+      "why": "His urine has no blood and nothing suggests complement activation, so systemic capillary leak from inflammation does not fit.",
+      "if_right": "a patient with low complement and an inflammatory nephritic sediment"
+     },
+     {
+      "choice": 3,
+      "why": "Thrombosis is a complication of nephrotic syndrome but would cause swelling of one limb or flank pain, not symmetric facial and leg edema.",
+      "if_right": "a nephrotic patient with sudden one-sided leg swelling or flank pain"
+     },
+     {
+      "choice": 4,
+      "why": "Hyperlipidemia accompanies nephrotic syndrome but does not drive fluid into the tissues.",
+      "if_right": "a question asking which lab abnormality accompanies hypoalbuminemia in nephrotic syndrome"
+     }
+    ],
+    "objective": "Nephrotic edema results from low plasma oncotic pressure and increased urinary sodium reabsorption in the collecting duct.",
+    "slides": {
+     "stem": [
+      7,
+      28
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      7,
+      12,
+      7,
+      7
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -269,27 +493,67 @@
    "source_ref": "Written from the 2026-27 Lecture 13 slides",
    "stem": "A 5-year-old girl has new generalized edema. Urine protein is 5.0 g per 24 hours (less than 0.15 g) with no hematuria, and serum albumin is 1.9 g/dL (3.5 to 5.0 g/dL). Kidney biopsy shows open capillary loops and no proliferation on light microscopy. Immunofluorescence is negative for IgG, IgA, IgM and C3. Electron microscopy shows no electron dense deposits.\n\nWhich mechanism of glomerular injury is most consistent with these biopsy findings?",
    "choices": [
-    "Antibody binding a normal structural component of the glomerulus",
+    "Antibody binding a normal structural component of the GBM",
     "Circulating immune complexes trapped in the mesangium",
-    "Cellular immunity driven by mononuclear cells without antibody or complement",
-    "Complement activation by antibody against a podocyte surface receptor",
-    "Neutrophil recruitment by chemoattractants released from endothelium"
+    "Lymphocyte and macrophage injury to the podocyte",
+    "Antibody to a podocyte surface receptor fixing complement",
+    "Neutrophils drawn in by endothelial chemoattractants"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides split glomerular injury into humoral and cellular immunity. Humoral injury means immunoglobulin and complement deposit in the glomerulus, so immunofluorescence lights up and electron microscopy shows electron dense deposits; examples are post-streptococcal GN, IgA nephropathy, anti-GBM disease, lupus nephritis and membranous nephropathy.</p><p>Cellular immunity works through mononuclear cells (lymphocytes and macrophages) with no antibody or complement deposition. That fits her biopsy: nephrotic syndrome with negative immunofluorescence and no deposits. The slides place minimal change disease and FSGS in this group.</p>",
-    "table": null,
+    "html": "<p>Glomerular injury is either <b>humoral</b> or <b>cellular</b>, and immunofluorescence tells them apart. Humoral injury leaves <b>immunoglobulin and complement deposits</b>, whether the antibody binds a glomerular antigen (anti-GBM, PLA2R in membranous) or immune complexes are trapped (lupus, IgA, post-infectious). Cellular injury is driven by <b>lymphocytes and macrophages</b> with no antibody or complement, and its prototypes are minimal change disease and FSGS. Both prototypes injure the podocyte, so they present as nephrotic syndrome without hematuria. This child has pure nephrotic syndrome, normal light microscopy, and <b>negative immunofluorescence with no deposits</b>, the signature of cellular, podocyte-directed injury, here most consistent with minimal change disease.</p><p>A negative immunofluorescence study in a nephrotic child points away from immune complex disease and toward a steroid-responsive podocytopathy.</p>",
+    "table": "<table><tr><th></th><th>Humoral</th><th>Cellular</th></tr><tr><td>Effector</td><td>Antibody and complement</td><td>Lymphocytes, macrophages</td></tr><tr><td>Immunofluorescence</td><td>Ig and complement deposits</td><td>Negative</td></tr><tr><td>Examples</td><td>Post-strep GN, IgA, anti-GBM, lupus, membranous, immune complex MPGN</td><td>Minimal change disease, FSGS</td></tr></table>",
     "why": [
-     "Antibody against a normal glomerular component (such as type IV collagen) would stain on immunofluorescence.",
-     "Trapped immune complexes would show immunoglobulin, complement and electron dense deposits.",
+     "Antibody against type IV collagen leaves bright linear IgG staining, and her immunofluorescence is negative.",
+     "Trapped immune complexes leave granular immunoglobulin and complement on immunofluorescence and deposits on electron microscopy.",
      "",
-     "Anti-PLA2R membranous nephropathy is humoral and shows IgG and C3 with subepithelial deposits.",
-     "Neutrophil recruitment from endothelial injury is inflammatory and gives a nephritic picture, not pure proteinuria."
+     "Anti-PLA2R antibody produces granular IgG and C3 along the loops with subepithelial deposits, which her biopsy lacks.",
+     "Neutrophil recruitment causes an inflammatory, hypercellular lesion with hematuria, not a normal biopsy with pure proteinuria."
     ],
-    "takeaway": "Humoral glomerular injury leaves immunoglobulin and complement deposits; cellular injury (minimal change disease, FSGS) has none.",
+    "takeaway": "Glomerular disease with negative immunofluorescence and no deposits is cellular (lymphocyte and macrophage) injury of the podocyte, as in minimal change disease and FSGS.",
     "topic": "Humoral versus cellular immunity",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antibody against type IV collagen leaves bright linear IgG staining, and her immunofluorescence is negative.",
+      "if_right": "a smoker with hemoptysis, RPGN and linear IgG along the GBM"
+     },
+     {
+      "choice": 1,
+      "why": "Trapped immune complexes leave granular immunoglobulin and complement on immunofluorescence and deposits on electron microscopy.",
+      "if_right": "a young man with hematuria during a cold and mesangial IgA deposits"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-PLA2R antibody produces granular IgG and C3 along the loops with subepithelial deposits, which her biopsy lacks.",
+      "if_right": "an older adult with nephrotic syndrome, GBM spikes and subepithelial deposits"
+     },
+     {
+      "choice": 4,
+      "why": "Neutrophil recruitment causes an inflammatory, hypercellular lesion with hematuria, not a normal biopsy with pure proteinuria.",
+      "if_right": "a child with red cell casts and neutrophils filling the tuft weeks after pharyngitis"
+     }
+    ],
+    "objective": "Humoral immunity leaves immunoglobulin and complement deposition; cellular immunity (minimal change disease, FSGS) shows an absence of antibody and complement deposition.",
+    "slides": {
+     "stem": [
+      28,
+      16
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      44,
+      10,
+      10,
+      12
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -308,20 +572,65 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Anemia with fragmented red cells, low platelets and acute kidney injury after bloody diarrhea is hemolytic uremic syndrome (HUS). On light microscopy, the slides use HUS as the example of thrombosed glomerular capillaries: the capillary loops are plugged by thrombi.</p><p>Light microscopy is read for capillary loop structure (patency, sclerosis, thickness), cell proliferation, crescents and arteriolar wall integrity. Each pattern on the slides has a prototype: thickened loops in membranous nephropathy, hyaline sclerosis in FSGS and nodular sclerosis, thrombosed capillaries in HUS, and diffuse proliferation in post-infectious GN.</p>",
+    "html": "<p>Light microscopy of the glomerulus is read first for <b>capillary loop structure</b>, then for cell proliferation and crescents. Each loop change has a prototype: <b>thickened loops</b> in membranous nephropathy, <b>hyaline sclerosis</b> in FSGS, <b>thrombosed capillaries</b> in hemolytic uremic syndrome, and diffuse proliferation in post-infectious GN. HUS belongs to the <b>thrombotic microangiopathies</b>, which are technically not a glomerulonephritis: endothelial injury triggers thrombi in small vessels, red cells are sheared, and platelets are consumed. This child developed anemia with fragmented red cells, a platelet count of 38,000 and acute kidney injury a week after bloody diarrhea, the triad of HUS. The biopsy would therefore show capillary lumens plugged by thrombi rather than immune-mediated proliferation.</p><p>Thrombotic microangiopathies (HUS, TTP, malignant hypertension, antiphospholipid syndrome, scleroderma crisis, pre-eclampsia) are grouped apart from the glomerulonephritides for this reason.</p>",
     "table": "<table><tr><th>Light microscopy pattern</th><th>Prototype on the slides</th></tr><tr><td>Thickened capillary loops</td><td>Membranous nephropathy</td></tr><tr><td>Hyaline sclerosis</td><td>FSGS, nodular sclerosis</td></tr><tr><td>Thrombosed capillaries</td><td>Hemolytic uremic syndrome</td></tr><tr><td>Diffuse proliferation</td><td>Post-infectious GN</td></tr></table>",
     "why": [
-     "Thickened capillary loops are the light microscopy prototype of membranous nephropathy.",
+     "Thickened loops without hypercellularity are membranous nephropathy, a nephrotic disease of adults with no hemolysis.",
      "",
-     "Hyaline sclerosis is the pattern of FSGS and nodular sclerosis.",
-     "Diffuse proliferation is the pattern of post-infectious GN.",
-     "Crescents mark severe inflammatory injury with rapidly progressive GN, not HUS."
+     "Segmental hyaline sclerosis is FSGS, which presents with heavy proteinuria rather than hemolysis and thrombocytopenia.",
+     "Diffuse proliferation is post-infectious GN, which follows pharyngitis by weeks with low C3 and no schistocytes.",
+     "Crescents mark RPGN from inflammatory GBM rupture, not a thrombotic microangiopathy."
     ],
-    "takeaway": "Light microscopy capillary loop patterns: thickened loops (membranous), hyaline sclerosis (FSGS), thrombosed capillaries (HUS), diffuse proliferation (post-infectious GN).",
+    "takeaway": "Hemolytic uremic syndrome is a thrombotic microangiopathy whose biopsy shows thrombosed glomerular capillaries, not immune-mediated proliferation.",
     "topic": "Light microscopy: capillary loop patterns",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Thickened loops without hypercellularity are membranous nephropathy, a nephrotic disease of adults with no hemolysis.",
+      "if_right": "an adult with nephrotic syndrome, anti-PLA2R and subepithelial deposits"
+     },
+     {
+      "choice": 2,
+      "why": "Segmental hyaline sclerosis is FSGS, which presents with heavy proteinuria rather than hemolysis and thrombocytopenia.",
+      "if_right": "a nephrotic adult of African descent with APOL1 variants"
+     },
+     {
+      "choice": 3,
+      "why": "Diffuse proliferation is post-infectious GN, which follows pharyngitis by weeks with low C3 and no schistocytes.",
+      "if_right": "a child with red cell casts and low C3 three weeks after a sore throat"
+     },
+     {
+      "choice": 4,
+      "why": "Crescents mark RPGN from inflammatory GBM rupture, not a thrombotic microangiopathy.",
+      "if_right": "an adult whose creatinine quadrupled over weeks with red cell casts"
+     }
+    ],
+    "objective": "Light microscopy shows capillary loop structure: thickened loops (membranous), hyaline sclerosis (FSGS), thrombosed capillaries (HUS) and diffuse proliferation (post-infectious GN).",
+    "slides": {
+     "stem": [
+      75
+     ],
+     "answer": [
+      19
+     ],
+     "distractors": [
+      17,
+      18,
+      20,
+      22
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/renal-w03-lec13/q24_fig.jpg",
+     "slide": 19,
+     "caption": "Capillary lumens plugged by thrombi in hemolytic uremic syndrome."
+    }
+   ],
    "labs": [
     [
      [
@@ -362,18 +671,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Each biopsy study answers a different question. Light microscopy shows capillary loop structure, cell proliferation, crescents and arteriolar walls. Immunofluorescence stains inflammatory mediators: immunoglobulins, light chains and complement. Electron microscopy shows the integrity of the glomerular basement membrane (GBM), electron dense immune deposits and cellular structures.</p><p>He has nephrotic-range proteinuria, which points to the podocyte, yet light microscopy is normal and immunofluorescence is empty. The remaining place to look is the fine structure of the podocyte and GBM, which only electron microscopy resolves.</p>",
-    "table": null,
+    "html": "<p>A kidney biopsy is read with <b>three complementary studies</b>. <b>Light microscopy</b> shows capillary loop structure (patency, sclerosis, thickness), cell proliferation, crescents and arteriolar walls. <b>Immunofluorescence</b> stains inflammatory mediators: immunoglobulins, light chains and complement. <b>Electron microscopy</b> shows GBM integrity, electron dense deposits and cellular structures such as podocyte foot processes. This man has 6.5 g of protein without hematuria, so the injury is at the podocyte, yet light microscopy is normal and immunofluorescence is negative. The only study left that can show a podocyte lesion is electron microscopy, where <b>diffuse foot process effacement</b> would explain the proteinuria.</p><p>This is why a nephrotic biopsy with normal light microscopy is never called normal until electron microscopy is back.</p>",
+    "table": "<table><tr><th>Study</th><th>What it shows</th></tr><tr><td>Light microscopy</td><td>Loop patency, sclerosis, thickness; proliferation; crescents; arteriolar walls</td></tr><tr><td>Immunofluorescence</td><td>Immunoglobulins, light chains, complement</td></tr><tr><td>Electron microscopy</td><td>GBM integrity, electron dense deposits, foot processes and other cell structures</td></tr></table>",
     "why": [
      "",
-     "Arteriolar walls are already assessed by light microscopy and do not explain isolated nephrotic proteinuria.",
-     "Immunofluorescence was already negative for light chains; repeating it adds nothing structural.",
-     "Crescents reflect severe inflammatory injury with nephritic findings, which he does not have.",
-     "Immunofluorescence was already negative for complement, so C1q staining would not reveal the lesion."
+     "Arteriolar walls are part of a light microscopy read that was already normal, and they do not explain nephrotic proteinuria.",
+     "Immunofluorescence for light chains was already negative, and a podocyte lesion would not stain.",
+     "Crescents cause a nephritic picture with hematuria and rising creatinine, which he does not have.",
+     "Complement was already negative on immunofluorescence, and C1q staining would not reveal podocyte structure."
     ],
-    "takeaway": "Light microscopy shows loops, proliferation and crescents; immunofluorescence shows immunoglobulin, light chains and complement; electron microscopy shows the GBM, deposits and cell structure.",
+    "takeaway": "When a nephrotic biopsy has normal light microscopy and negative immunofluorescence, electron microscopy is the study that reveals the podocyte foot process lesion.",
     "topic": "Histopathology: which study shows what",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Arteriolar walls are part of a light microscopy read that was already normal, and they do not explain nephrotic proteinuria.",
+      "if_right": "a patient with malignant hypertension and suspected arteriolar injury"
+     },
+     {
+      "choice": 2,
+      "why": "Immunofluorescence for light chains was already negative, and a podocyte lesion would not stain.",
+      "if_right": "a patient with a monoclonal protein and suspected light chain deposition"
+     },
+     {
+      "choice": 3,
+      "why": "Crescents cause a nephritic picture with hematuria and rising creatinine, which he does not have.",
+      "if_right": "a patient with red cell casts and a creatinine rising over weeks"
+     },
+     {
+      "choice": 4,
+      "why": "Complement was already negative on immunofluorescence, and C1q staining would not reveal podocyte structure.",
+      "if_right": "a lupus patient with suspected full house immune complex deposits"
+     }
+    ],
+    "objective": "Light microscopy, electron microscopy and immunofluorescence each assess different glomerular structures.",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      16,
+      28
+     ],
+     "distractors": [
+      16,
+      16,
+      16,
+      16
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -381,29 +730,70 @@
    "id": "renal-w03-lec13-q26",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 13 slides",
-   "stem": "A 57-year-old man with long-standing untreated hepatitis C infection has palpable purpura on his legs and new ankle edema. Urine shows dysmorphic red cells and red cell casts. Kidney biopsy shows granular deposits of immunoglobulin and complement in the glomeruli, and serum testing detects circulating immune complexes that contain viral antigen bound to antibody.\n\n[[labs 0]]\n\nWhich statement best describes the antigen behind his glomerular deposits?",
+   "stem": "A 57-year-old man with long-standing untreated hepatitis C infection has palpable purpura on his legs and new ankle edema. Urine shows dysmorphic red cells and red cell casts. Kidney biopsy shows mesangial proliferation, reduplication of the basement membrane on silver stain, and granular deposits of immunoglobulin and complement.\n\n[[labs 0]]\n\nWhich statement best describes the antigen in his glomerular deposits?",
    "choices": [
     "A normal constituent of the glomerulus, the alpha 3 chain of type IV collagen",
     "A normal podocyte constituent, the phospholipase A2 receptor",
     "A non-renal self antigen, such as DNA nucleosome complexes, trapped in the glomerulus",
-    "An exogenous antigen carried in immune complexes passively trapped in the glomerulus",
+    "An exogenous antigen in immune complexes trapped in the glomerulus",
     "No antigen, since this injury is mediated by lymphocytes and macrophages"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides sort humoral glomerular injury by where the antigen comes from. Some antibodies target normal constituents of the glomerulus: the alpha 3 chain of type IV collagen in anti-GBM disease, and the phospholipase A2 receptor on podocytes in membranous nephropathy. Others form against non-renal self antigens that become trapped in the glomerulus (passive or charge trapping): DNA nucleosome complexes in lupus nephritis and abnormally glycosylated IgA in IgA nephropathy.</p><p>The third group is exogenous antigens or immune complexes, also passively or charge trapped. A hepatitis C antigen-antibody complex is the slide's example, causing cryoglobulinemic membranoproliferative GN (MPGN), which fits his purpura, nephritic urine and granular deposits.</p>",
+    "html": "<p>Antibody-mediated glomerular disease is sorted by <b>where the antigen comes from</b>. Some antibodies bind <b>normal glomerular constituents</b>: the alpha 3 chain of type IV collagen in anti-GBM disease and the phospholipase A2 receptor in membranous nephropathy. Others target <b>non-renal self antigens</b> trapped passively or by charge, such as DNA nucleosome complexes in lupus and abnormally glycosylated IgA in IgA nephropathy. The third group is <b>exogenous antigens</b> or whole immune complexes, the example being hepatitis C antigen and antibody complexes in <b>cryoglobulinemic MPGN</b>. This man has untreated hepatitis C, palpable purpura, a nephritic sediment, an MPGN pattern with granular deposits, and low C3 and C4 from classical pathway consumption, all pointing to viral immune complexes lodging in the glomerulus.</p><p>Recognizing the viral source matters because treating the hepatitis C removes the antigen driving the kidney injury.</p>",
     "table": "<table><tr><th>Antigen source</th><th>Example antigen</th><th>Disease</th></tr><tr><td>Normal glomerular constituent</td><td>Alpha 3 chain of type IV collagen</td><td>Anti-GBM disease</td></tr><tr><td>Normal glomerular constituent</td><td>Phospholipase A2 receptor (podocyte)</td><td>Membranous nephropathy</td></tr><tr><td>Non-renal self antigen (trapped)</td><td>DNA nucleosome complexes</td><td>Lupus nephritis</td></tr><tr><td>Non-renal self antigen (trapped)</td><td>Abnormally glycosylated IgA</td><td>IgA nephropathy</td></tr><tr><td>Exogenous antigen (trapped)</td><td>Hepatitis C antigen-antibody complex</td><td>Cryoglobulinemic MPGN</td></tr></table>",
     "why": [
-     "Antibody to type IV collagen is anti-GBM disease, an intrinsic glomerular antigen giving linear staining.",
-     "Anti-PLA2R targets a podocyte receptor in membranous nephropathy, not a viral complex.",
-     "Nucleosome complexes are self antigens of lupus nephritis; his antigen is viral and therefore exogenous.",
+     "Anti-GBM antibody gives linear IgG staining with normal complement, not granular deposits with low C3 and C4.",
+     "Anti-PLA2R membranous disease is nephrotic with subepithelial deposits and normal complement, not nephritic with MPGN.",
+     "Nucleosome complexes drive lupus nephritis, and he has hepatitis C with purpura, not lupus.",
      "",
-     "Immunoglobulin and complement deposits prove this is humoral, not purely cellular, injury."
+     "Granular immunoglobulin and complement prove an antibody-mediated process, not cellular injury."
     ],
-    "takeaway": "Humoral glomerular injury targets intrinsic glomerular antigens (type IV collagen, PLA2R), trapped non-renal self antigens (nucleosomes, abnormal IgA) or trapped exogenous antigens (hepatitis C complexes).",
+    "takeaway": "Hepatitis C causes cryoglobulinemic MPGN because exogenous viral antigen and antibody complexes are trapped in the glomerulus and consume complement.",
     "topic": "Humoral immunity: source of the antigen",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-GBM antibody gives linear IgG staining with normal complement, not granular deposits with low C3 and C4.",
+      "if_right": "a young smoker with hemoptysis, RPGN and linear IgG along the GBM"
+     },
+     {
+      "choice": 1,
+      "why": "Anti-PLA2R membranous disease is nephrotic with subepithelial deposits and normal complement, not nephritic with MPGN.",
+      "if_right": "an older adult with nephrotic syndrome, GBM spikes and normal complement"
+     },
+     {
+      "choice": 2,
+      "why": "Nucleosome complexes drive lupus nephritis, and he has hepatitis C with purpura, not lupus.",
+      "if_right": "a young woman with SLE, anti-dsDNA, low complement and full house staining"
+     },
+     {
+      "choice": 4,
+      "why": "Granular immunoglobulin and complement prove an antibody-mediated process, not cellular injury.",
+      "if_right": "a nephrotic child with normal light microscopy and negative immunofluorescence"
+     }
+    ],
+    "objective": "Humoral glomerular injury targets normal glomerular constituents, non-renal self antigens trapped in the glomerulus, or exogenous antigens and immune complexes.",
+    "slides": {
+     "stem": [
+      70,
+      74
+     ],
+     "answer": [
+      10,
+      70
+     ],
+     "distractors": [
+      10,
+      10,
+      10,
+      9
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -422,6 +812,16 @@
       "Urine protein (24 h)",
       "2.2 g",
       "less than 0.15 g"
+     ],
+     [
+      "C3",
+      "62 mg/dL",
+      "90 to 180 mg/dL"
+     ],
+     [
+      "C4",
+      "6 mg/dL",
+      "10 to 40 mg/dL"
      ]
     ]
    ]
@@ -441,18 +841,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Anti-phospholipase A2 receptor (PLA2R) antibody with subepithelial deposits is membranous nephropathy. It is humoral, because the antibody targets a normal constituent of the podocyte and IgG and C3 deposit, yet the slides list it with the non-inflammatory diseases: nephrotic-range proteinuria, usually no hematuria.</p><p>The reason is location. The podocyte (visceral epithelial cell) sits on the outer side of the glomerular basement membrane (GBM), which insulates it from the circulation. Chemoattractants are not typically involved there and circulating neutrophils, macrophages and complement do not reach it, so the injury raises permeability to albumin without capillaritis. Endothelial and mesangial cells, inside the GBM and exposed to the blood, are where inflammatory cells are recruited and hematuria, red cell casts and a falling GFR follow. Having antibody and complement in the glomerulus is not the same as having an inflammatory lesion.</p>",
+    "html": "<p>Whether glomerular injury is inflammatory depends less on the immune mechanism than on <b>where it happens</b>. <b>Endothelial and mesangial cells</b> are not insulated from the blood, so complement and chemoattractants there recruit neutrophils and macrophages, causing hematuria, red cell casts and a falling GFR. <b>Podocytes sit outside the GBM</b>, insulated from the circulation, so chemoattractants are not part of their injury and circulating inflammatory cells cannot reach them. Injury there gives protein loss without inflammation. This man has anti-PLA2R antibody with granular IgG and C3, so his disease is humoral, but the deposits are <b>subepithelial, on the urinary side of the GBM</b>. That location explains heavy proteinuria with no hematuria and no neutrophils, the picture of membranous nephropathy.</p><p>The same logic predicts that subendothelial deposits, as in proliferative lupus, behave as a nephritic, inflammatory lesion.</p>",
     "table": "<table><tr><th></th><th>Podocyte (visceral epithelium)</th><th>Endothelium and mesangium</th></tr><tr><td>Relation to GBM</td><td>Outside, insulated from blood</td><td>Inside, exposed to blood</td></tr><tr><td>Chemoattractants and inflammatory cells</td><td>Not typically involved</td><td>Recruited</td></tr><tr><td>Result</td><td>Proteinuria (non-inflammatory)</td><td>Hematuria, RBC casts, reduced GFR</td></tr><tr><td>Humoral example</td><td>Membranous nephropathy</td><td>Lupus nephritis, post-infectious GN</td></tr></table>",
     "why": [
-     "Cellular immunity (minimal change disease, FSGS) has no antibody or complement deposits; his IgG targets the podocyte and is the cause.",
-     "C3 is deposited with the IgG, so complement is present; it is the site that keeps the lesion non-inflammatory.",
-     "This reverses the barriers: podocyte injury loses the charge barrier, endothelial injury loses the size barrier.",
-     "His deposits are on the outer side of the GBM, and mesangial cells are exposed to circulating inflammatory cells anyway.",
+     "Anti-PLA2R antibody with granular IgG and C3 is the cause of membranous disease, not a bystander to cellular injury.",
+     "Complement is activated, as the C3 staining shows; the deposits simply sit where inflammatory cells cannot reach.",
+     "The podocyte carries the charge barrier, and its loss is what lets albumin escape; the size barrier belongs to the endothelium.",
+     "His deposits are along the capillary loops on the outer GBM, not in the mesangium, and mesangial deposits are exposed to blood.",
      ""
     ],
-    "takeaway": "Whether glomerular injury is inflammatory depends on its site: podocytes are insulated by the GBM, so even antibody-mediated podocyte disease (membranous) gives proteinuria without hematuria.",
+    "takeaway": "Immune deposits outside the GBM (subepithelial) are insulated from circulating leukocytes, so even antibody-mediated podocyte disease causes proteinuria without hematuria.",
     "topic": "Why an antibody-mediated podocyte disease stays non-inflammatory",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Anti-PLA2R antibody with granular IgG and C3 is the cause of membranous disease, not a bystander to cellular injury.",
+      "if_right": "a nephrotic child with negative immunofluorescence and no deposits"
+     },
+     {
+      "choice": 1,
+      "why": "Complement is activated, as the C3 staining shows; the deposits simply sit where inflammatory cells cannot reach.",
+      "if_right": "a biopsy with IgG deposits but no complement staining at all"
+     },
+     {
+      "choice": 2,
+      "why": "The podocyte carries the charge barrier, and its loss is what lets albumin escape; the size barrier belongs to the endothelium.",
+      "if_right": "a patient with endothelial injury and hematuria from loss of the size barrier"
+     },
+     {
+      "choice": 3,
+      "why": "His deposits are along the capillary loops on the outer GBM, not in the mesangium, and mesangial deposits are exposed to blood.",
+      "if_right": "a young man with hematuria during a cold and mesangial IgA deposits"
+     }
+    ],
+    "objective": "Podocytes are insulated from the circulation by the GBM, so they are spared from circulating inflammatory cells and their injury causes proteinuria.",
+    "slides": {
+     "stem": [
+      30,
+      31
+     ],
+     "answer": [
+      15,
+      14
+     ],
+     "distractors": [
+      9,
+      10,
+      8,
+      23
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -495,20 +936,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A creatinine rising over weeks with nephritic urine is rapidly progressive glomerulonephritis (RPGN). The slides describe inflammatory injury as neutrophils, macrophages and proliferating glomerular cells releasing mediators (complement, proteases, cytokines) that lead to thrombosis, necrosis and crescent formation. Necrosis punches gaps and holes in the glomerular basement membrane (GBM), and fibrin, plasma proteins and inflammatory cells spill into Bowman's space.</p><p>That spill is the trigger. Parietal epithelial cells lining Bowman's capsule proliferate, macrophages and interstitial fibroblasts join them, and a cellular crescent forms that later becomes fibrocellular and compresses the tuft. The foot process effacement is a red herring: podocyte injury causes proteinuria, and albumin in Bowman's space does not build crescents.</p>",
+    "html": "<p>Inflammatory glomerular injury follows a sequence. Neutrophils, macrophages and proliferating glomerular cells release <b>complement, proteases and cytokines</b>, which cause thrombosis and <b>necrosis of the capillary wall</b>. Necrosis opens <b>gaps or holes in the GBM</b>, and through them plasma proteins, <b>fibrin</b> and inflammatory cells spill into Bowman's space. That material stimulates the <b>parietal epithelial cells</b> to proliferate, forming a cellular crescent that later turns fibrocellular. This woman has a creatinine rising over 4 weeks, red cell casts, neutrophils and macrophages in the tuft and capillary necrosis, the full inflammatory sequence. The focal foot process effacement is a secondary finding: albumin leaking past podocytes does not breach the GBM, so it cannot let cells into Bowman's space.</p><p>Crescents therefore mark the most destructive form of glomerular inflammation and the clinical syndrome of RPGN.</p>",
     "table": null,
     "why": [
      "",
-     "Foot process effacement explains proteinuria; albumin leak is non-inflammatory and does not trigger crescents.",
-     "Mesangial proliferation stays inside the tuft; crescents are built in Bowman's space by parietal epithelial cells and macrophages.",
-     "Subepithelial deposits thickening the GBM are a membranous, non-inflammatory pattern, not a crescent mechanism.",
-     "Crescents follow capillary wall rupture inside the tuft, not a pressure rise from arteriolar thrombi."
+     "Effaced foot processes let albumin through but leave the GBM intact, so fibrin and cells cannot reach Bowman's space.",
+     "Mesangial proliferation expands the tuft from within; the crescent lies outside the tuft and is built by parietal cells.",
+     "Subepithelial deposits thicken the loops in membranous disease, a non-inflammatory nephrotic lesion without crescents.",
+     "Crescents come from breaks in the capillary wall, not from pressure stretching Bowman's capsule."
     ],
-    "takeaway": "Crescents form when inflammatory necrosis breaks the GBM and fibrin and inflammatory cells enter Bowman's space, prompting parietal epithelial cells to proliferate.",
+    "takeaway": "Crescents form when inflammatory necrosis breaks the GBM, letting fibrin and inflammatory cells into Bowman's space, where parietal epithelial cells then proliferate.",
     "topic": "Crescent formation in inflammatory injury",
-    "subject": "Glomerular Disease"
+    "subject": "Glomerular Disease",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Effaced foot processes let albumin through but leave the GBM intact, so fibrin and cells cannot reach Bowman's space.",
+      "if_right": "a nephrotic patient with diffuse foot process effacement and no hematuria"
+     },
+     {
+      "choice": 2,
+      "why": "Mesangial proliferation expands the tuft from within; the crescent lies outside the tuft and is built by parietal cells.",
+      "if_right": "a young man with hematuria after a cold and mesangial IgA deposits"
+     },
+     {
+      "choice": 3,
+      "why": "Subepithelial deposits thicken the loops in membranous disease, a non-inflammatory nephrotic lesion without crescents.",
+      "if_right": "an older adult with nephrotic syndrome, anti-PLA2R and GBM spikes"
+     },
+     {
+      "choice": 4,
+      "why": "Crescents come from breaks in the capillary wall, not from pressure stretching Bowman's capsule.",
+      "if_right": "a child with schistocytes and thrombosed capillaries after bloody diarrhea"
+     }
+    ],
+    "objective": "Inflammatory glomerular injury leads to thrombosis, necrosis and crescent formation.",
+    "slides": {
+     "stem": [
+      12,
+      22
+     ],
+     "answer": [
+      21,
+      15
+     ],
+     "distractors": [
+      14,
+      20,
+      31,
+      19
+     ]
+    },
+    "deck": "13 Glomerulonephritis I",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w03-lec13/q28_fig.jpg",
+     "slide": 21,
+     "caption": "Crescent formation: GBM gaps let plasma proteins, fibrin and inflammatory cells into Bowman's space, and parietal epithelial cells proliferate."
+    }
+   ]
   }
  ]
 }

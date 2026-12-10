@@ -20,18 +20,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Erection starts when trabecular smooth muscle and the helicine arteries relax, so arterial blood floods the sinusoidal spaces of the corpora cavernosa. As the sinusoids expand, they press the subtunical venular plexus against the tough tunica albuginea. That squeezes the venous outflow shut, trapping blood so pressure in the corpora rises toward arterial pressure (veno-occlusion).</p><p>This man has normal inflow but outflow that never closes, so the erection drains away. That pattern is veno-occlusive dysfunction (cavernous venous insufficiency). Contraction of trabecular smooth muscle does the opposite: it empties the sinusoids and returns the penis to the flaccid state.</p>",
+    "html": "<p>Erection is a hemodynamic event built on the anatomy of the corpora cavernosa. In the flaccid state contracted <b>trabecular smooth muscle</b> and helicine arteries keep the <b>sinusoidal spaces</b> nearly empty, and blood drains freely through the subtunical venular plexus. With stimulation the trabecular muscle and helicine arteries relax, arterial blood fills the sinusoids, and the expanding sinusoids <b>compress the subtunical venules against the tunica albuginea</b>. That <b>veno-occlusive mechanism</b> traps blood and lets intracavernous pressure approach arterial pressure.</p><p>This man's arterial inflow is normal on duplex ultrasound, yet blood keeps leaving through the veins at full inflow, so the failure is venous closure: veno-occlusive dysfunction. Erections start but cannot be held. Venous surgery for this problem exists but is done only in research settings.</p>",
     "table": null,
     "why": [
-     "The ischiocavernosus is skeletal muscle that adds rigidity, but veno-occlusion depends on venule compression inside the tunica.",
-     "Helicine arteries relax, not constrict, during erection, and his arterial inflow is normal.",
+     "Ischiocavernosus is skeletal muscle that boosts rigidity once the penis is full; its failure does not cause venous leak at full inflow.",
+     "Helicine arteries dilate, not constrict, during erection, and inflow here is normal.",
      "",
-     "The dorsal artery is not the mechanism that traps blood in the corpora cavernosa.",
-     "Trabecular smooth muscle contraction empties the sinusoids and causes detumescence."
+     "The dorsal artery supplies the glans and is not what traps blood in the corpora cavernosa.",
+     "Trabecular muscle contraction empties the sinusoids and ends erection; it must relax, not contract, for erection."
     ],
-    "takeaway": "During erection, relaxed trabecular smooth muscle lets sinusoids fill and compress subtunical venules against the tunica albuginea, closing venous outflow (veno-occlusion).",
+    "takeaway": "During erection, relaxed trabecular smooth muscle lets sinusoids fill and compress the subtunical venules against the tunica albuginea, closing venous outflow (veno-occlusion).",
     "topic": "Veno-occlusive mechanism of erection",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ischiocavernosus is skeletal muscle that boosts rigidity once the penis is full; its failure does not cause venous leak at full inflow.",
+      "if_right": "an erection that fills normally but never reaches full rigidity during a contraction of the perineal muscles"
+     },
+     {
+      "choice": 1,
+      "why": "Helicine arteries dilate, not constrict, during erection, and inflow here is normal.",
+      "if_right": "low peak arterial inflow on duplex despite a smooth muscle relaxant"
+     },
+     {
+      "choice": 3,
+      "why": "The dorsal artery supplies the glans and is not what traps blood in the corpora cavernosa.",
+      "if_right": "loss of glans engorgement with normal corporal rigidity"
+     },
+     {
+      "choice": 4,
+      "why": "Trabecular muscle contraction empties the sinusoids and ends erection; it must relax, not contract, for erection.",
+      "if_right": "normal detumescence after sympathetic activity returns"
+     }
+    ],
+    "objective": "Describe the anatomy of the penis and the molecular mechanisms that regulate erectile function",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12,
+      9
+     ],
+     "distractors": [
+      14,
+      12,
+      9,
+      15
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -50,48 +90,135 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Smooth muscle force depends on the balance between myosin light chain kinase (activated by calcium-calmodulin), which phosphorylates myosin light chain, and myosin light chain phosphatase, which removes the phosphate. Contractile agonists such as endothelin-1, norepinephrine, prostaglandin F2-alpha and angiotensin II act through G proteins on RhoA, and active RhoA-GTP turns on Rho-associated kinase, which inhibits the phosphatase.</p><p>Inhibiting the phosphatase keeps myosin phosphorylated and holds force even without more calcium (calcium sensitization). Blocking Rho kinase frees the phosphatase, myosin is dephosphorylated and the muscle relaxes with little change in calcium, which is why the RhoA/Rho kinase system is a target for ED therapy.</p>",
-    "table": null,
+    "html": "<p>Smooth muscle force reflects the balance between <b>myosin light chain kinase</b>, activated by calcium-calmodulin, which phosphorylates myosin light chain, and <b>myosin light chain phosphatase</b>, which removes the phosphate. Contractile agonists such as norepinephrine, <b>endothelin-1</b>, prostaglandin F2-alpha and angiotensin II do two things through G proteins. They raise inositol triphosphate and calcium, and they activate <b>RhoA and Rho-associated kinase (ROCK)</b>, which <b>inhibits myosin light chain phosphatase</b> so contraction is maintained even when calcium is low.</p><p>In this experiment the ROCK inhibitor relaxed the endothelin-contracted strips while calcium barely moved, so the effect cannot come through the calcium-calmodulin arm. Releasing the phosphatase from inhibition lets it dephosphorylate myosin light chain. The RhoA/Rho kinase system is listed among targets explored for gene therapy of ED.</p>",
+    "table": "<table><tr><th>Pathway</th><th>Triggers</th><th>Enzyme</th><th>Broken down by</th></tr><tr><td>cGMP</td><td>Nitric oxide from NANC nerves or endothelium (acetylcholine)</td><td>Guanylyl cyclase</td><td>PDE5 (blocked by sildenafil, vardenafil, tadalafil)</td></tr><tr><td>cAMP</td><td>Prostaglandin E1, VIP (forskolin directly)</td><td>Adenylyl cyclase</td><td>PDE2, 3, 4 (blocked by papaverine)</td></tr><tr><td>Contraction</td><td>Norepinephrine (alpha-1), endothelin-1, PGF2-alpha, angiotensin II</td><td>IP3 and calcium; RhoA/Rho kinase inhibits MLC phosphatase</td><td>Opposed by both relaxation pathways</td></tr></table>",
     "why": [
-     "Calcium barely changed, so a fall in calcium-calmodulin and kinase activity does not explain the relaxation.",
-     "The drug acts downstream on Rho kinase, not on inositol triphosphate production.",
-     "The contraction was produced by endothelin-1, and the drug blocks Rho kinase, not alpha-1 receptors.",
-     "Raising cGMP works through calcium sequestration, not through the Rho kinase pathway blocked here.",
+     "Myosin light chain kinase activity tracks calcium-calmodulin, and calcium barely changed.",
+     "Stopping IP3 production would lower calcium release from the endoplasmic reticulum, which did not happen.",
+     "The strips were contracted with endothelin-1, not norepinephrine, so alpha-1 blockade would not explain the relaxation.",
+     "A ROCK inhibitor does not activate guanylyl cyclase; that is the nitric oxide pathway.",
      ""
     ],
-    "takeaway": "RhoA and Rho kinase sustain smooth muscle contraction by inhibiting myosin light chain phosphatase, so blocking Rho kinase relaxes cavernosal muscle without lowering calcium.",
+    "takeaway": "RhoA/Rho kinase sustains smooth muscle contraction by inhibiting myosin light chain phosphatase, so blocking Rho kinase relaxes cavernosal muscle without lowering calcium.",
     "topic": "RhoA/Rho kinase and smooth muscle contraction",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Myosin light chain kinase activity tracks calcium-calmodulin, and calcium barely changed.",
+      "if_right": "relaxation accompanied by a large fall in intracellular calcium"
+     },
+     {
+      "choice": 1,
+      "why": "Stopping IP3 production would lower calcium release from the endoplasmic reticulum, which did not happen.",
+      "if_right": "a phospholipase C blocker that lowers calcium and relaxes the strips"
+     },
+     {
+      "choice": 2,
+      "why": "The strips were contracted with endothelin-1, not norepinephrine, so alpha-1 blockade would not explain the relaxation.",
+      "if_right": "strips precontracted with norepinephrine and relaxed by phentolamine"
+     },
+     {
+      "choice": 3,
+      "why": "A ROCK inhibitor does not activate guanylyl cyclase; that is the nitric oxide pathway.",
+      "if_right": "relaxation produced by a nitric oxide donor that raises cGMP"
+     }
+    ],
+    "objective": "Describe the anatomy of the penis and the molecular mechanisms that regulate erectile function",
+    "slides": {
+     "stem": [
+      15,
+      19
+     ],
+     "answer": [
+      15
+     ],
+     "distractors": [
+      15,
+      15,
+      15,
+      18
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec24/q02_fig.jpg",
+     "slide": 15,
+     "caption": "Contractile agonists act through IP3 and calcium and through RhoA/Rho kinase, which inhibits myosin light chain phosphatase."
+    }
+   ]
   },
   {
    "id": "renal-w05-lec24-q03",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 24 slides",
-   "stem": "A 64-year-old man with ED did not respond to oral therapy. His urologist teaches him to inject a mixture of papaverine, phentolamine and prostaglandin E1 into the side of the penis. The urologist explains that one component works by removing the signal that normally keeps the penis flaccid.\n\nHow does phentolamine contribute to erection?",
+   "stem": "A 64-year-old man with ED did not respond to oral therapy. His urologist teaches him to inject a mixture of papaverine, phentolamine and prostaglandin E1 into the side of the penis and explains that each component relaxes cavernosal smooth muscle by a different route.\n\nHow does the phentolamine in the mixture contribute to erection?",
    "choices": [
-    "It raises cAMP by stimulating adenylyl cyclase in smooth muscle",
-    "It blocks alpha-1 receptors, removing norepinephrine-driven smooth muscle contraction",
+    "It stimulates adenylyl cyclase through a G protein, raising cAMP",
     "It inhibits phosphodiesterases 2, 3 and 4, raising cyclic nucleotides",
     "It activates guanylyl cyclase directly, bypassing nitric oxide",
-    "It stimulates muscarinic receptors on the endothelium to release nitric oxide"
+    "It inhibits PDE5, slowing the breakdown of cGMP",
+    "It blocks alpha-1 receptors that mediate adrenergic contraction"
    ],
-   "answer": 1,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>In the flaccid state, sympathetic (adrenergic) nerves release norepinephrine onto alpha-1 receptors on cavernosal smooth muscle. Through G proteins this raises inositol triphosphate and calcium and activates RhoA/Rho kinase, keeping the trabecular muscle contracted and the sinusoids empty. Phentolamine is an alpha-adrenergic blocker, so it removes that contractile tone.</p><p>The other components relax the muscle in different ways: papaverine inhibits phosphodiesterases 2, 3 and 4 and raises cAMP, and prostaglandin E1 activates adenylyl cyclase through a G protein. Combining mechanisms is why injection therapy can work after oral drugs fail.</p>",
-    "table": "<table><tr><th>Injected drug</th><th>Mechanism</th></tr><tr><td>Papaverine</td><td>Inhibits PDE2, 3, 4, raising cyclic nucleotides</td></tr><tr><td>Phentolamine</td><td>Alpha-adrenergic blocker, removes contractile tone</td></tr><tr><td>Prostaglandin E1 (alprostadil)</td><td>G protein, adenylyl cyclase, cAMP</td></tr></table>",
+    "html": "<p>In the flaccid state, <b>adrenergic nerves release norepinephrine onto alpha-1 receptors</b> on cavernosal smooth muscle. Through G proteins this raises inositol triphosphate and calcium and activates RhoA/Rho kinase, keeping trabecular muscle contracted and the sinusoids empty. Intracavernosal self-injection, a <b>second-line therapy</b>, delivers smooth muscle relaxants directly into the penis by three routes. <b>Phentolamine blocks alpha-adrenergic receptors</b> and removes that contractile tone. <b>Papaverine inhibits PDE2, 3 and 4</b>, raising cyclic nucleotides, and <b>prostaglandin E1</b> acts through a G protein on adenylyl cyclase to raise cAMP.</p><p>Because each drug works on a different step, none of them depends on nitric oxide from the cavernous nerves. That is why injection works in men who fail PDE5 inhibitors after nerve injury.</p>",
+    "table": "<table><tr><th>Injected drug</th><th>Mechanism</th></tr><tr><td>Papaverine</td><td>Inhibits PDE2, 3, 4, raising cyclic nucleotides</td></tr><tr><td>Phentolamine</td><td>Alpha-adrenergic blocker, removes norepinephrine contractile tone</td></tr><tr><td>Prostaglandin E1 (alprostadil)</td><td>G protein, adenylyl cyclase, cAMP</td></tr></table>",
     "why": [
-     "Stimulating adenylyl cyclase is the action of prostaglandin E1 in the mixture.",
-     "",
-     "Inhibiting phosphodiesterases 2, 3 and 4 is the action of papaverine.",
-     "Phentolamine does not act on guanylyl cyclase.",
-     "Acetylcholine acts on endothelium to release nitric oxide; phentolamine is not a muscarinic agonist."
+     "G protein activation of adenylyl cyclase is how prostaglandin E1 works, not phentolamine.",
+     "Inhibiting PDE2, 3 and 4 is papaverine's action.",
+     "No component of this mixture activates guanylyl cyclase; that step is driven by nitric oxide.",
+     "PDE5 inhibition is the action of oral agents such as sildenafil, which this patient already failed.",
+     ""
     ],
-    "takeaway": "Adrenergic norepinephrine acting on alpha-1 receptors keeps cavernosal smooth muscle contracted; phentolamine blocks this, while papaverine and prostaglandin E1 raise cAMP.",
+    "takeaway": "Adrenergic norepinephrine acting on alpha-1 receptors keeps cavernosal smooth muscle contracted; phentolamine blocks this, while papaverine inhibits PDE2, 3 and 4 and prostaglandin E1 raises cAMP.",
     "topic": "Adrenergic tone and intracavernosal injection",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "G protein activation of adenylyl cyclase is how prostaglandin E1 works, not phentolamine.",
+      "if_right": "prostaglandin E1 (alprostadil), the third component of the mixture"
+     },
+     {
+      "choice": 1,
+      "why": "Inhibiting PDE2, 3 and 4 is papaverine's action.",
+      "if_right": "papaverine, the component that blocks cyclic nucleotide breakdown"
+     },
+     {
+      "choice": 2,
+      "why": "No component of this mixture activates guanylyl cyclase; that step is driven by nitric oxide.",
+      "if_right": "a nitric oxide donor added to cavernosal tissue"
+     },
+     {
+      "choice": 3,
+      "why": "PDE5 inhibition is the action of oral agents such as sildenafil, which this patient already failed.",
+      "if_right": "a first-line oral drug that protects cGMP made during sexual stimulation"
+     }
+    ],
+    "objective": "Outline the classes and types of therapeutics for erectile dysfunction",
+    "slides": {
+     "stem": [
+      37,
+      33
+     ],
+     "answer": [
+      37,
+      15
+     ],
+     "distractors": [
+      18,
+      18,
+      18,
+      20
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -110,18 +237,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Erection rises when intracavernous pressure approaches arterial pressure, which is why the ratio is the standard animal readout. In the brain, the medial preoptic area initiates erection, and the paraventricular nucleus releases oxytocin, which is pro-erectile. These signals descend to the erection-generating center of the spinal cord and leave as parasympathetic fibers in the pelvic and cavernous nerves.</p><p>Other centers brake the response: the locus coeruleus and the paragigantocellular nucleus both inhibit erection. Sympathetic (adrenergic) output keeps cavernosal smooth muscle contracted and the penis flaccid, and circulating catecholamines act the same way.</p>",
-    "table": "<table><tr><th>Region</th><th>Effect on erection</th></tr><tr><td>Medial preoptic area</td><td>Initiates</td></tr><tr><td>Paraventricular nucleus (oxytocin)</td><td>Pro-erectile</td></tr><tr><td>Locus coeruleus</td><td>Inhibits</td></tr><tr><td>Paragigantocellular nucleus</td><td>Inhibits</td></tr></table>",
+    "html": "<p>In rats erection is measured as the <b>ratio of intracavernous pressure to arterial pressure</b>, because a full erection drives cavernosal pressure toward arterial pressure. Central control comes from several centers. The <b>medial preoptic area initiates erection</b>, and the paraventricular nucleus releases <b>oxytocin, which is pro-erectile</b>. The <b>locus coeruleus</b> and the <b>paragigantocellular nucleus inhibit erection</b>. Signals descend to a spinal erection-generating center, which also mediates reflex erections, and peripheral sympathetic activity keeps the penis flaccid.</p><p>Stimulating the medial preoptic area therefore raises the pressure ratio. Stimulating the inhibitory centers or the sympathetic outflow would lower it.</p>",
+    "table": "<table><tr><th>Region</th><th>Effect on erection</th></tr><tr><td>Medial preoptic area</td><td>Initiates</td></tr><tr><td>Paraventricular nucleus (oxytocin)</td><td>Pro-erectile</td></tr><tr><td>Locus coeruleus</td><td>Inhibits</td></tr><tr><td>Paragigantocellular nucleus</td><td>Inhibits</td></tr><tr><td>Sympathetic outflow</td><td>Maintains flaccidity</td></tr></table>",
     "why": [
      "",
-     "The locus coeruleus inhibits erection.",
-     "The paragigantocellular nucleus inhibits erection; it is a brake on spinal reflex erections.",
-     "Sympathetic output contracts cavernosal smooth muscle and causes detumescence.",
-     "Adrenal catecholamines act on alpha-1 receptors to contract cavernosal smooth muscle."
+     "The locus coeruleus inhibits erection, so stimulating it would lower the ratio.",
+     "The paragigantocellular nucleus is an inhibitory center for erection.",
+     "Sympathetic activity releases norepinephrine onto alpha-1 receptors and keeps the corpora contracted.",
+     "Adrenal medullary catecholamines act like sympathetic tone and promote flaccidity."
     ],
-    "takeaway": "The medial preoptic area initiates erection and oxytocin is pro-erectile, while the locus coeruleus and paragigantocellular nucleus inhibit it.",
+    "takeaway": "The medial preoptic area initiates erection and paraventricular oxytocin is pro-erectile, while the locus coeruleus and paragigantocellular nucleus inhibit it.",
     "topic": "Central control of erection",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The locus coeruleus inhibits erection, so stimulating it would lower the ratio.",
+      "if_right": "stimulation that lowered the intracavernous-to-arterial pressure ratio"
+     },
+     {
+      "choice": 2,
+      "why": "The paragigantocellular nucleus is an inhibitory center for erection.",
+      "if_right": "a lesion that removes this nucleus and enhances reflex erections"
+     },
+     {
+      "choice": 3,
+      "why": "Sympathetic activity releases norepinephrine onto alpha-1 receptors and keeps the corpora contracted.",
+      "if_right": "stimulation producing detumescence of an existing erection"
+     },
+     {
+      "choice": 4,
+      "why": "Adrenal medullary catecholamines act like sympathetic tone and promote flaccidity.",
+      "if_right": "a surge of circulating catecholamines ending an erection"
+     }
+    ],
+    "objective": "Detail the neural regulation of penile erection",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      22,
+      22,
+      24,
+      15
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -140,18 +306,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>ED is managed as a stepwise process of care. First, modify reversible causes: change or stop offending medications, lifestyle changes, and hormone replacement if needed. First-line therapy is oral erectogenic agents, vacuum constriction devices and couples or sexual therapy. He has completed both of these steps.</p><p>Second-line therapy is intracavernosal self-injection (papaverine, phentolamine, prostaglandin E1) or intraurethral alprostadil, both nonsurgical. Third-line therapy is a surgical prosthesis or vascular reconstruction, and penile vascular surgery should be done only in a research setting. Gene therapy remains investigational.</p>",
-    "table": "<table><tr><th>Step</th><th>Options</th></tr><tr><td>Modify reversible causes</td><td>Medication change, lifestyle, hormone replacement</td></tr><tr><td>First line</td><td>Oral agents, vacuum devices, couples or sexual therapy</td></tr><tr><td>Second line</td><td>Intracavernosal injection, intraurethral alprostadil</td></tr><tr><td>Third line</td><td>Prosthesis, vascular reconstruction</td></tr></table>",
+    "html": "<p>ED is managed as a <b>stepwise process of care</b>. First, <b>modify reversible causes</b>: change or stop offending medications, change lifestyle, and replace hormones if needed. <b>First-line therapy</b> is oral erectogenic agents, vacuum constriction devices and couples or sexual therapy. <b>Second-line therapy</b> is <b>intracavernosal self-injection</b> or intraurethral alprostadil. <b>Third-line therapy</b> is a surgical prosthesis or vascular reconstruction.</p><p>This man has addressed reversible causes, failed adequate trials of two PDE5 inhibitors and found a vacuum device unsatisfactory, and he wants to stay nonsurgical. That places him at second line, and intracavernosal injection fits. PDE5 failure is common in hypertension, diabetes, vascular disease and nerve injury, so many patients reach this step.</p>",
+    "table": "<table><tr><th>Step</th><th>Options</th></tr><tr><td>Modify reversible causes</td><td>Medication change, lifestyle, hormone replacement</td></tr><tr><td>First line</td><td>Oral agents, vacuum devices, couples or sexual therapy</td></tr><tr><td>Second line</td><td>Intracavernosal self-injection, intraurethral alprostadil</td></tr><tr><td>Third line</td><td>Prosthesis, vascular reconstruction</td></tr></table>",
     "why": [
-     "A prosthesis is third-line, surgical therapy, and he wants to stay nonsurgical.",
-     "Vascular surgery is third-line and recommended only in a research setting with long-term follow-up.",
-     "Gene therapy for ED is still investigational, not a step in the standard process of care.",
+     "A prosthesis is third-line and surgical, which he does not want and has not yet earned.",
+     "Arterial revascularization is third-line and should be done only in a research setting.",
+     "Gene therapy for ED is still an investigational approach, not a standard next step.",
      "",
-     "Traction devices are used for the curvature of Peyronie disease, not for ED."
+     "Traction devices appear in the Peyronie disease management of curvature, not as a step in ED care."
     ],
-    "takeaway": "ED management is stepwise: reversible causes, then oral agents or vacuum devices, then intracavernosal injection or intraurethral alprostadil, then prosthesis.",
+    "takeaway": "ED management is stepwise: modify reversible causes, then oral agents or vacuum devices, then intracavernosal injection or intraurethral alprostadil, then prosthesis or vascular surgery.",
     "topic": "Stepwise management of ED",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A prosthesis is third-line and surgical, which he does not want and has not yet earned.",
+      "if_right": "failure of second-line injection or intraurethral therapy in a man willing to have surgery"
+     },
+     {
+      "choice": 1,
+      "why": "Arterial revascularization is third-line and should be done only in a research setting.",
+      "if_right": "a young man with an isolated arterial injury enrolled in a research protocol"
+     },
+     {
+      "choice": 2,
+      "why": "Gene therapy for ED is still an investigational approach, not a standard next step.",
+      "if_right": "enrollment in a trial exploring experimental ED treatments"
+     },
+     {
+      "choice": 4,
+      "why": "Traction devices appear in the Peyronie disease management of curvature, not as a step in ED care.",
+      "if_right": "penile curvature from a tunica albuginea plaque"
+     }
+    ],
+    "objective": "Outline the classes and types of therapeutics for erectile dysfunction",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33,
+      37
+     ],
+     "distractors": [
+      33,
+      44,
+      45,
+      53
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -170,18 +376,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>All three oral PDE5 inhibitors block cGMP breakdown, but their timing differs. Sildenafil starts in about 30 to 60 minutes and lasts about 4 hours, and vardenafil starts in about 25 minutes and also lasts about 4 hours. Tadalafil has an effect lasting up to about 36 hours, so one dose can cover more than a day.</p><p>A higher sildenafil dose increases response rates but does not stretch its duration to the next day. Intraurethral alprostadil and intracavernosal injections are second-line options that act for a single session.</p>",
+    "html": "<p>All oral PDE5 inhibitors block cGMP breakdown, but their <b>timing differs</b>. <b>Sildenafil</b> starts in about 30 to 60 minutes and lasts about <b>4 hours</b>. <b>Vardenafil</b> starts in about 25 minutes and also lasts about 4 hours. <b>Tadalafil</b> starts in roughly 16 to 45 minutes and has an effect lasting up to about <b>36 hours</b>, so a single dose can cover more than a day.</p><p>This man likes sildenafil's effect but dislikes timing a dose shortly before sex, and he wants one dose to still work the next day. Only tadalafil's duration covers that window. Raising the sildenafil dose increases response rates but does not extend the effect to the following day.</p>",
     "table": "<table><tr><th>PDE5 inhibitor</th><th>Onset</th><th>Duration</th></tr><tr><td>Sildenafil</td><td>30 to 60 min</td><td>About 4 h</td></tr><tr><td>Vardenafil</td><td>About 25 min</td><td>About 4 h</td></tr><tr><td>Tadalafil</td><td>16 to 45 min</td><td>Up to about 36 h</td></tr></table>",
     "why": [
-     "Vardenafil works quickly but lasts about 4 hours, like sildenafil.",
-     "Intraurethral alprostadil is a second-line therapy used before each sexual episode.",
-     "Intracavernosal injection is second-line and acts only for the session it is given.",
-     "A higher sildenafil dose raises effect size but not its roughly 4-hour duration.",
+     "Vardenafil acts a bit faster but lasts about as long as sildenafil, around 4 hours.",
+     "Intraurethral alprostadil is second-line and works for a single episode, not across a weekend.",
+     "Intracavernosal papaverine is second-line, given just before intercourse, and he responds well to oral therapy.",
+     "A higher sildenafil dose improves response but does not lengthen the roughly 4-hour duration.",
      ""
     ],
-    "takeaway": "Tadalafil has the longest duration of the PDE5 inhibitors (up to about 36 hours), while sildenafil and vardenafil last about 4 hours.",
+    "takeaway": "Tadalafil has the longest action of the PDE5 inhibitors, up to about 36 hours, while sildenafil and vardenafil last about 4 hours.",
     "topic": "PDE5 inhibitor duration of action",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Vardenafil acts a bit faster but lasts about as long as sildenafil, around 4 hours.",
+      "if_right": "a man who wants the quickest onset of an oral agent"
+     },
+     {
+      "choice": 1,
+      "why": "Intraurethral alprostadil is second-line and works for a single episode, not across a weekend.",
+      "if_right": "a man who failed oral agents and wants to avoid needle injections"
+     },
+     {
+      "choice": 2,
+      "why": "Intracavernosal papaverine is second-line, given just before intercourse, and he responds well to oral therapy.",
+      "if_right": "a man who failed oral PDE5 inhibitors and vacuum devices"
+     },
+     {
+      "choice": 3,
+      "why": "A higher sildenafil dose improves response but does not lengthen the roughly 4-hour duration.",
+      "if_right": "a man with only a partial response to 50 mg of sildenafil"
+     }
+    ],
+    "objective": "Outline the classes and types of therapeutics for erectile dysfunction",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      29,
+      38,
+      37,
+      28
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -200,18 +445,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The Sexual Health Inventory for Men (SHIM, also called IIEF-5) is a valid, reliable 5-question inventory of the ability to obtain and maintain an erection and complete intercourse, each item scored 1 to 5. A total of 21 or below may suggest a diagnosis of ED, so his score of 17 deserves a conversation. It is short enough to give to all men over 50.</p><p>The longer International Index of Erectile Function has 15 items and also covers orgasmic function, sexual desire, intercourse satisfaction and overall satisfaction, which makes it useful as a baseline for tracking treatment. Neither tool identifies the cause of ED.</p>",
+    "html": "<p>Two questionnaires quantify erectile function. The <b>Sexual Health Inventory for Men (SHIM, IIEF-5)</b> is a valid, reliable <b>5-question</b> inventory of the ability to obtain and maintain an erection and complete intercourse, each item scored 1 to 5. A total of <b>21 or below may suggest a diagnosis of ED</b>, and the form may be useful to give to all men over 50. The <b>15-item IIEF</b> adds orgasmic function, sexual desire and intercourse and overall satisfaction, and it establishes a baseline for <b>monitoring treatment</b>.</p><p>This 56-year-old scored 17 of 25, under the cutoff, so the result may suggest ED and deserves a conversation even though he never raised the problem. A screening score identifies the problem but does not establish its cause.</p>",
     "table": "<table><tr><th></th><th>IIEF</th><th>SHIM (IIEF-5)</th></tr><tr><td>Items</td><td>15</td><td>5</td></tr><tr><td>Covers</td><td>Erectile and orgasmic function, desire, intercourse and overall satisfaction</td><td>Getting and keeping an erection, completing intercourse</td></tr><tr><td>Use</td><td>Baseline to monitor treatment</td><td>Screen men over 50; 21 or below may suggest ED</td></tr></table>",
     "why": [
      "",
-     "The cutoff is 21 or below, not below 10.",
-     "The SHIM is valid on its own; it does not require the 15-item index first.",
-     "A questionnaire score grades severity but does not establish a vascular cause.",
-     "Desire is a domain of the 15-item index; the SHIM asks about erection and intercourse."
+     "The SHIM cutoff is 21 or below, not under 10.",
+     "The SHIM stands alone as a screen; the 15-item IIEF is a separate, fuller instrument.",
+     "A questionnaire score cannot establish a vascular cause; that needs further evaluation.",
+     "The SHIM asks about erection and intercourse, not libido; desire is covered by the 15-item IIEF."
     ],
-    "takeaway": "The 5-item SHIM screens for ED (21 or below may suggest ED), while the 15-item IIEF also measures desire, orgasm and satisfaction to monitor treatment.",
+    "takeaway": "The 5-item SHIM screens for ED, with 21 or below suggesting ED, while the 15-item IIEF also measures desire, orgasm and satisfaction to monitor treatment.",
     "topic": "Scoring ED: SHIM and IIEF",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The SHIM cutoff is 21 or below, not under 10.",
+      "if_right": "a man with a SHIM total of 23 of 25, above the cutoff"
+     },
+     {
+      "choice": 2,
+      "why": "The SHIM stands alone as a screen; the 15-item IIEF is a separate, fuller instrument.",
+      "if_right": "a need to measure desire, orgasm and satisfaction before and after treatment"
+     },
+     {
+      "choice": 3,
+      "why": "A questionnaire score cannot establish a vascular cause; that needs further evaluation.",
+      "if_right": "duplex ultrasound showing low cavernosal arterial inflow"
+     },
+     {
+      "choice": 4,
+      "why": "The SHIM asks about erection and intercourse, not libido; desire is covered by the 15-item IIEF.",
+      "if_right": "a low score on the sexual desire domain of the 15-item IIEF"
+     }
+    ],
+    "objective": "Examine scoring systems and indexes used to quantify the degree of erectile dysfunction",
+    "slides": {
+     "stem": [
+      48
+     ],
+     "answer": [
+      48
+     ],
+     "distractors": [
+      48,
+      47,
+      48,
+      47
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -230,18 +514,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Peyronie disease is a fibrous, inelastic scar in the tunica albuginea, the dense sheath around the corpora cavernosa. Trauma such as buckling during intercourse is a common trigger. During erection the healthy tunica stretches while the scarred segment cannot, so the penis bends toward the plaque or develops narrowing, hinging or shortening, and penetration becomes difficult.</p><p>His normal duplex study shows the arteries fill and the veins close normally, so the problem is the shape of the erection, not its vascular mechanism. Disease present for a year that is now painless and stable fits the low-risk branch of management.</p>",
+    "html": "<p><b>Peyronie disease</b> is a <b>fibrous, inelastic scar in the tunica albuginea</b>, the dense sheath around the corpora cavernosa. Trauma, such as buckling of the erect penis during intercourse, is a common trigger, along with infection, genetic predisposition, vascular problems, diabetes and hypertension. During erection the healthy tunica stretches while the scar cannot, so the penis <b>bends toward the plaque</b>, or narrows, hinges or shortens, and intromission becomes difficult. The scar is felt as a <b>palpable plaque</b>.</p><p>This man had a buckling injury, then a leftward bend with an hourglass narrowing and a hard plaque on the left. His ultrasound shows normal arterial inflow and venous closure, so the erectile machinery inside the corpora works; the problem is the sheath around it.</p>",
     "table": null,
     "why": [
-     "Trabecular muscle fibrosis would impair filling and veno-occlusion, but his duplex study is normal.",
-     "Vein thrombosis does not produce a palpable plaque with fixed curvature.",
-     "Arterial narrowing reduces inflow; his inflow is normal and arteries do not bend the penis.",
+     "Fibrosis of trabecular smooth muscle would impair filling and venous closure, which tested normal.",
+     "A dorsal vein clot does not make a palpable plaque or a fixed curve with an hourglass deformity.",
+     "Arterial narrowing reduces inflow, but his duplex shows normal arterial inflow.",
      "",
-     "The corpus spongiosum is not the site of a Peyronie plaque."
+     "The corpus spongiosum surrounds the urethra; scarring there would not bend the shaft to one side with a lateral plaque."
     ],
-    "takeaway": "Peyronie disease is a fibrous inelastic scar of the tunica albuginea that causes curvature, narrowing or shortening of the erect penis and difficult intromission.",
+    "takeaway": "Peyronie disease is a fibrous, inelastic scar of the tunica albuginea that bends, narrows or shortens the erect penis and makes intromission difficult.",
     "topic": "Peyronie disease: affected structure",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fibrosis of trabecular smooth muscle would impair filling and venous closure, which tested normal.",
+      "if_right": "a failed veno-occlusive mechanism with venous leak on duplex ultrasound"
+     },
+     {
+      "choice": 1,
+      "why": "A dorsal vein clot does not make a palpable plaque or a fixed curve with an hourglass deformity.",
+      "if_right": "a tender cord along the dorsum of the shaft without curvature"
+     },
+     {
+      "choice": 2,
+      "why": "Arterial narrowing reduces inflow, but his duplex shows normal arterial inflow.",
+      "if_right": "low peak arterial inflow on duplex in a man with vascular risk factors"
+     },
+     {
+      "choice": 4,
+      "why": "The corpus spongiosum surrounds the urethra; scarring there would not bend the shaft to one side with a lateral plaque.",
+      "if_right": "a urethral problem with a narrowed stream rather than penile curvature"
+     }
+    ],
+    "objective": "Describe the presentation and molecular basis for Peyronie’s Disease",
+    "slides": {
+     "stem": [
+      51,
+      50
+     ],
+     "answer": [
+      51
+     ],
+     "distractors": [
+      12,
+      12,
+      62,
+      9
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -260,18 +584,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A painful, rigid erection lasting hours in a boy with sickle cell disease, with the glans and corpus spongiosum spared and cavernosal blood that is hypoxic, hypercarbic and acidotic, is ischemic (veno-occlusive, low-flow) priapism. Venous outflow from the corpora is occluded, and arterial inflow then stops, so the trapped blood loses oxygen.</p><p>It behaves like a compartment syndrome inside the corpora and is an emergency. Sickle cell disease accounts for about a quarter of all cases, nearly 40% of affected males have an episode, two thirds of sickle cell priapism cases occur in children, and most start during sleep.</p>",
-    "table": "<table><tr><th></th><th>Ischemic (low flow)</th><th>Nonischemic (high flow)</th></tr><tr><td>Mechanism</td><td>Venous outflow occluded, arterial inflow stops</td><td>Unregulated arterial inflow</td></tr><tr><td>Cavernosal gas</td><td>Hypoxic, hypercarbic, acidotic</td><td>Neither hypoxic nor acidotic</td></tr><tr><td>Exam</td><td>Painful, rigid corpora; glans soft</td><td>Not fully rigid, not painful</td></tr><tr><td>History</td><td>Sickle cell, often during sleep</td><td>Antecedent trauma</td></tr><tr><td>Urgency</td><td>Emergency</td><td>Not an emergency</td></tr></table>",
+    "html": "<p>Priapism comes in three types: <b>ischemic</b> (veno-occlusive, low flow), <b>nonischemic</b> (arterial, high flow) and <b>stuttering</b> (recurrent ischemic). In ischemic priapism <b>venous outflow is occluded and arterial inflow then stops</b>, much like a compartment syndrome. The trapped cavernosal blood becomes <b>hypoxic, hypercarbic and acidotic</b>, the corpora are rigid and painful, and the glans and corpus spongiosum are spared. It is an <b>emergency</b>. Sickle cell disease accounts for many cases; 38 to 42% of affected males have an episode, and most begin during sleep.</p><p>This boy with sickle cell anemia has a painful rigid shaft for 5 hours, a soft glans and dark cavernosal blood with low PO2, high PCO2 and low pH. Those findings define ischemic priapism. Prolonged ischemia damages the cavernosal tissue, which is why treatment cannot wait.</p>",
+    "table": "<table><tr><th></th><th>Ischemic (low flow)</th><th>Nonischemic (high flow)</th><th>Stuttering</th></tr><tr><td>Mechanism</td><td>Venous outflow occluded, arterial inflow stops</td><td>Unregulated arterial inflow</td><td>Recurrent ischemic episodes</td></tr><tr><td>Cavernosal gas</td><td>Hypoxic, hypercarbic, acidotic</td><td>Neither hypoxic nor acidotic</td><td>Ischemic during episodes</td></tr><tr><td>Exam</td><td>Painful, rigid corpora; glans and spongiosum spared</td><td>Not fully rigid, not painful</td><td>Self-limited, often nocturnal</td></tr><tr><td>History</td><td>Sickle cell, often during sleep</td><td>Antecedent trauma</td><td>Sickle cell</td></tr><tr><td>Urgency</td><td>Emergency</td><td>Not an emergency</td><td>Seek prevention</td></tr></table>",
     "why": [
      "",
-     "The problem is trapped, deoxygenated blood from venous occlusion, not extra nitric oxide.",
-     "Unregulated arterial inflow is nonischemic priapism, whose cavernosal blood looks arterial and which is not painful.",
-     "A tunica albuginea scar causes curvature in Peyronie disease, not a sustained rigid erection.",
-     "Skeletal muscle contraction adds rigidity briefly but does not cause hours of hypoxic engorgement."
+     "Nitric oxide release produces normal erections; it does not explain hypoxic, acidotic trapped blood.",
+     "Unregulated arterial inflow is nonischemic priapism, with well-oxygenated cavernosal blood and a painless, partly rigid penis.",
+     "A tunica albuginea scar is Peyronie disease, which causes curvature, not a sustained ischemic erection.",
+     "Skeletal muscle contraction adds rigidity briefly and cannot sustain hours of venous occlusion."
     ],
-    "takeaway": "Ischemic priapism is venous outflow occlusion with arrest of arterial inflow, giving a painful rigid penis with hypoxic, hypercarbic, acidotic cavernosal blood; it is an emergency and is common in sickle cell disease.",
+    "takeaway": "Ischemic priapism is venous outflow occlusion with arrest of arterial inflow, giving a painful rigid penis with hypoxic, hypercarbic, acidotic cavernosal blood; it is an emergency and common in sickle cell disease.",
     "topic": "Ischemic priapism",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Nitric oxide release produces normal erections; it does not explain hypoxic, acidotic trapped blood.",
+      "if_right": "a normal nocturnal erection that resolves on waking"
+     },
+     {
+      "choice": 2,
+      "why": "Unregulated arterial inflow is nonischemic priapism, with well-oxygenated cavernosal blood and a painless, partly rigid penis.",
+      "if_right": "a painless partial erection after perineal trauma with normal cavernosal gases"
+     },
+     {
+      "choice": 3,
+      "why": "A tunica albuginea scar is Peyronie disease, which causes curvature, not a sustained ischemic erection.",
+      "if_right": "a curved erection with a palpable plaque on the shaft"
+     },
+     {
+      "choice": 4,
+      "why": "Skeletal muscle contraction adds rigidity briefly and cannot sustain hours of venous occlusion.",
+      "if_right": "a transient increase in rigidity during ejaculation"
+     }
+    ],
+    "objective": "Describe the presentation and molecular basis for priapism, its various types and treatment strategies",
+    "slides": {
+     "stem": [
+      59,
+      56
+     ],
+     "answer": [
+      56
+     ],
+     "distractors": [
+      16,
+      57,
+      51,
+      14
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -314,18 +678,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Repeated, self-limited, painful erections, often linked to nocturnal erections, in a boy with sickle cell disease are stuttering (intermittent) priapism, which is a recurrent form of ischemic priapism. Each episode has the same low-flow physiology as a prolonged ischemic episode but ends on its own.</p><p>The value of naming this pattern is that it pushes the clinician to look for ways to prevent future episodes, since any episode can become prolonged ischemic priapism, which is an emergency. Nonischemic priapism follows trauma and is painless.</p>",
-    "table": null,
+    "html": "<p><b>Stuttering (intermittent) priapism</b> is a <b>recurrent form of ischemic priapism</b>, often associated with <b>nocturnal erections</b>. Each episode has the same low-flow physiology as a prolonged ischemic episode but ends on its own. The term identifies a patient whose pattern should prompt the clinician to <b>seek options for preventing future episodes</b>. Sickle cell disease is a major risk: most sickle cell priapism begins during sleep, and two thirds of priapism cases occur in children.</p><p>This boy with sickle cell anemia wakes several nights a week with painful rigid erections lasting 1 to 2 hours that resolve without treatment, and his exam is normal between episodes. That pattern is stuttering priapism. Prevention matters because any episode can become a prolonged ischemic emergency.</p>",
+    "table": "<table><tr><th></th><th>Ischemic (low flow)</th><th>Nonischemic (high flow)</th><th>Stuttering</th></tr><tr><td>Mechanism</td><td>Venous outflow occluded, arterial inflow stops</td><td>Unregulated arterial inflow</td><td>Recurrent ischemic episodes</td></tr><tr><td>Cavernosal gas</td><td>Hypoxic, hypercarbic, acidotic</td><td>Neither hypoxic nor acidotic</td><td>Ischemic during episodes</td></tr><tr><td>Exam</td><td>Painful, rigid corpora; glans and spongiosum spared</td><td>Not fully rigid, not painful</td><td>Self-limited, often nocturnal</td></tr><tr><td>History</td><td>Sickle cell, often during sleep</td><td>Antecedent trauma</td><td>Sickle cell</td></tr><tr><td>Urgency</td><td>Emergency</td><td>Not an emergency</td><td>Seek prevention</td></tr></table>",
     "why": [
-     "Nonischemic priapism follows trauma and is painless; his episodes are painful and recurrent with no injury.",
+     "Nonischemic priapism follows trauma and is painless and not fully rigid; he has no trauma and his episodes are painful.",
      "",
-     "Peyronie disease causes curvature from a tunica plaque, not repeated painful erections.",
-     "Painful, rigid erections lasting hours are not normal nocturnal erections.",
-     "Veno-occlusive dysfunction causes loss of erections, the opposite of his problem."
+     "Peyronie disease causes curvature from a tunica plaque, and his exam is normal between episodes.",
+     "Painful rigid erections lasting 1 to 2 hours several nights a week are not normal nocturnal erections.",
+     "Veno-occlusive ED means erections that cannot be held, the opposite of erections that will not subside."
     ],
-    "takeaway": "Stuttering priapism is recurrent, often nocturnal, ischemic priapism; the pattern should prompt prevention of future episodes.",
+    "takeaway": "Stuttering priapism is recurrent, often nocturnal, self-limited ischemic priapism, and the pattern should prompt prevention of future episodes.",
     "topic": "Stuttering priapism",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nonischemic priapism follows trauma and is painless and not fully rigid; he has no trauma and his episodes are painful.",
+      "if_right": "a painless partial erection lasting days after a perineal injury"
+     },
+     {
+      "choice": 2,
+      "why": "Peyronie disease causes curvature from a tunica plaque, and his exam is normal between episodes.",
+      "if_right": "a curved erection with a palpable plaque"
+     },
+     {
+      "choice": 3,
+      "why": "Painful rigid erections lasting 1 to 2 hours several nights a week are not normal nocturnal erections.",
+      "if_right": "painless morning erections that subside promptly on waking"
+     },
+     {
+      "choice": 4,
+      "why": "Veno-occlusive ED means erections that cannot be held, the opposite of erections that will not subside.",
+      "if_right": "erections that fade within a minute despite normal arterial inflow"
+     }
+    ],
+    "objective": "Describe the presentation and molecular basis for priapism, its various types and treatment strategies",
+    "slides": {
+     "stem": [
+      58,
+      59
+     ],
+     "answer": [
+      58
+     ],
+     "distractors": [
+      57,
+      51,
+      59,
+      12
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -333,29 +737,68 @@
    "id": "renal-w05-lec24-q11",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Lecture 24 slides",
-   "stem": "A 66-year-old man has had urinary frequency, a weak stream and nocturia for 2 years from benign prostatic hyperplasia. Digital rectal examination shows a smooth, symmetrically enlarged prostate, and PSA is 2.1 ng/mL (normal below 4.0). He also has ED and asks whether a single daily medication could help both problems.\n\nWhich drug is approved for both of his conditions?",
+   "stem": "A 66-year-old man has had urinary frequency, a weak stream and nocturia for 2 years from benign prostatic hyperplasia. Digital rectal examination shows a smooth, symmetrically enlarged prostate, and PSA is 2.1 ng/mL (normal below 4.0). He also has ED and was recently diagnosed with pulmonary arterial hypertension. He asks whether a single medication could treat all three problems.\n\nWhich drug is approved for all three of his conditions?",
    "choices": [
     "Sildenafil",
     "Tadalafil",
     "Vardenafil",
-    "Papaverine",
+    "Avanafil",
     "Alprostadil"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>PDE5 inhibitors block breakdown of cGMP to 5'-GMP, which relaxes smooth muscle. Sildenafil, vardenafil, avanafil and tadalafil are all approved for ED. Tadalafil is also approved for lower urinary tract symptoms from benign prostatic hyperplasia, so one daily drug can treat both of his problems.</p><p>Sildenafil and tadalafil are also approved for pulmonary arterial hypertension, where the same cGMP mechanism relaxes pulmonary vascular smooth muscle. Uses such as cardiovascular disease, diabetes, obesity and cancer are still under study.</p>",
+    "html": "<p><b>PDE5 inhibitors</b> block the breakdown of cGMP to 5'-GMP, which relaxes smooth muscle in the corpora, the lower urinary tract and the pulmonary vessels. All four, <b>sildenafil, vardenafil, avanafil and tadalafil, are approved for ED</b>. Only <b>tadalafil is also approved for lower urinary tract symptoms</b>. <b>Sildenafil and tadalafil are approved for pulmonary arterial hypertension</b>. Other uses, such as cardiovascular disease, diabetes and cancer, are not yet approved.</p><p>This man needs coverage of ED, BPH-related urinary symptoms and pulmonary arterial hypertension at once. Sildenafil covers two of the three, the other PDE5 inhibitors cover only ED, and tadalafil alone covers all three. Its long duration also suits once-daily use.</p>",
     "table": "<table><tr><th>Approved use</th><th>PDE5 inhibitors</th></tr><tr><td>ED</td><td>Sildenafil, vardenafil, avanafil, tadalafil</td></tr><tr><td>Lower urinary tract symptoms</td><td>Tadalafil</td></tr><tr><td>Pulmonary arterial hypertension</td><td>Sildenafil, tadalafil</td></tr></table>",
     "why": [
-     "Sildenafil is approved for ED and pulmonary arterial hypertension, not urinary symptoms.",
+     "Sildenafil is approved for ED and pulmonary arterial hypertension but not for lower urinary tract symptoms.",
      "",
-     "Vardenafil is approved for ED only.",
-     "Papaverine is injected into the penis for ED and is not a daily urinary treatment.",
-     "Alprostadil is given into the urethra or penis for ED and does not treat urinary symptoms."
+     "Vardenafil is approved only for ED.",
+     "Avanafil is approved only for ED.",
+     "Alprostadil is a prostaglandin E1 given by injection or urethral suppository for ED, not an oral drug for urinary symptoms or the lungs."
     ],
-    "takeaway": "All PDE5 inhibitors treat ED; tadalafil is also approved for lower urinary tract symptoms, and sildenafil and tadalafil for pulmonary arterial hypertension.",
+    "takeaway": "All PDE5 inhibitors treat ED, tadalafil is also approved for lower urinary tract symptoms, and sildenafil and tadalafil are approved for pulmonary arterial hypertension.",
     "topic": "Approved uses of PDE5 inhibitors",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Sildenafil is approved for ED and pulmonary arterial hypertension but not for lower urinary tract symptoms.",
+      "if_right": "a man with ED and pulmonary arterial hypertension but no urinary symptoms"
+     },
+     {
+      "choice": 2,
+      "why": "Vardenafil is approved only for ED.",
+      "if_right": "a man with ED alone who wants a slightly faster oral onset"
+     },
+     {
+      "choice": 3,
+      "why": "Avanafil is approved only for ED.",
+      "if_right": "a man with ED alone who wants another oral PDE5 inhibitor"
+     },
+     {
+      "choice": 4,
+      "why": "Alprostadil is a prostaglandin E1 given by injection or urethral suppository for ED, not an oral drug for urinary symptoms or the lungs.",
+      "if_right": "a man who failed oral agents and needs second-line intraurethral therapy"
+     }
+    ],
+    "objective": "Outline the classes and types of therapeutics for erectile dysfunction",
+    "slides": {
+     "stem": [
+      63
+     ],
+     "answer": [
+      63
+     ],
+     "distractors": [
+      63,
+      63,
+      63,
+      38
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -374,20 +817,67 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Sexual stimulation makes the cavernous nerves (nonadrenergic, noncholinergic fibers) and the endothelium release nitric oxide. Nitric oxide activates guanylyl cyclase in smooth muscle, which turns GTP into cGMP; cGMP-dependent protein kinase then lowers intracellular calcium and the smooth muscle relaxes. PDE5 breaks cGMP down to 5'-GMP.</p><p>Sildenafil, vardenafil and tadalafil only block that breakdown, so they amplify cGMP that is already being made. When both cavernous nerves are cut, little nitric oxide is released and little cGMP is produced, so there is nothing for the drug to protect. This is why nerve injury and radical pelvic surgery head the list of PDE5 nonresponders.</p>",
-    "table": null,
+    "html": "<p>Sexual stimulation makes the <b>nonadrenergic, noncholinergic cavernous nerves</b> and the endothelium release <b>nitric oxide</b>. Nitric oxide activates <b>guanylyl cyclase</b>, which converts GTP to <b>cGMP</b>; cGMP-specific protein kinase lowers intracellular calcium, the trabecular smooth muscle relaxes, and blood flows into the corpora. <b>PDE5</b> ends the signal by breaking cGMP down to 5'-GMP. Sildenafil, vardenafil and tadalafil <b>block PDE5, protecting cGMP that is already being made</b>; they cannot create the signal themselves.</p><p>This man's non-nerve-sparing radical prostatectomy destroyed the cavernous nerves on both sides, so little nitric oxide and little cGMP are produced, and there is nothing for sildenafil to protect. Nerve injury and post-radical pelvic surgery are therefore classic PDE5 nonresponder groups, and he would move on to second-line therapy such as intracavernosal injection.</p>",
+    "table": "<table><tr><th>Pathway</th><th>Triggers</th><th>Enzyme</th><th>Broken down by</th></tr><tr><td>cGMP</td><td>Nitric oxide from NANC nerves or endothelium (acetylcholine)</td><td>Guanylyl cyclase</td><td>PDE5 (blocked by sildenafil, vardenafil, tadalafil)</td></tr><tr><td>cAMP</td><td>Prostaglandin E1, VIP (forskolin directly)</td><td>Adenylyl cyclase</td><td>PDE2, 3, 4 (blocked by papaverine)</td></tr><tr><td>Contraction</td><td>Norepinephrine (alpha-1), endothelin-1, PGF2-alpha, angiotensin II</td><td>IP3 and calcium; RhoA/Rho kinase inhibits MLC phosphatase</td><td>Opposed by both relaxation pathways</td></tr></table>",
     "why": [
-     "Sildenafil protects cGMP, not cAMP; the cAMP pathway is used by prostaglandin E1.",
-     "PDE5 is still present; the problem is the missing upstream nitric oxide signal.",
-     "Sildenafil is a PDE5 inhibitor, not an alpha-1 blocker.",
+     "Sildenafil blocks breakdown of cGMP, not cAMP.",
+     "PDE5 is an enzyme in the smooth muscle and is not removed by the dissection; the missing piece is nitric oxide from the nerves.",
+     "Sildenafil does not block alpha-1 receptors; alpha-1 blockade is the role of phentolamine in injection mixtures.",
      "",
-     "His vascular status is normal; the failure comes from the absent nerve signal, not arterial inflow."
+     "He had normal erections before surgery and a normal stress test; the failed step is neural nitric oxide, not arterial delivery."
     ],
-    "takeaway": "PDE5 inhibitors amplify cGMP by blocking its breakdown, so they fail when nerve injury (such as non-nerve-sparing prostatectomy) prevents nitric oxide release and cGMP production.",
+    "takeaway": "PDE5 inhibitors amplify cGMP only by blocking its breakdown, so they fail when cavernous nerve injury, as after non-nerve-sparing prostatectomy, prevents nitric oxide release and cGMP production.",
     "topic": "PDE5 inhibitors need nitric oxide",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Sildenafil blocks breakdown of cGMP, not cAMP.",
+      "if_right": "a drug that inhibits PDE2, 3 and 4, such as papaverine"
+     },
+     {
+      "choice": 1,
+      "why": "PDE5 is an enzyme in the smooth muscle and is not removed by the dissection; the missing piece is nitric oxide from the nerves.",
+      "if_right": "intact cavernous nerves with a drug that failed to reach smooth muscle PDE5"
+     },
+     {
+      "choice": 2,
+      "why": "Sildenafil does not block alpha-1 receptors; alpha-1 blockade is the role of phentolamine in injection mixtures.",
+      "if_right": "a component of an intracavernosal mixture that removes adrenergic tone"
+     },
+     {
+      "choice": 4,
+      "why": "He had normal erections before surgery and a normal stress test; the failed step is neural nitric oxide, not arterial delivery.",
+      "if_right": "a patient with severe atherosclerosis and low cavernosal arterial inflow on duplex"
+     }
+    ],
+    "objective": "Outline the classes and types of therapeutics for erectile dysfunction",
+    "slides": {
+     "stem": [
+      26,
+      32
+     ],
+     "answer": [
+      20,
+      16
+     ],
+     "distractors": [
+      18,
+      20,
+      15,
+      32
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec24/q12_fig.jpg",
+     "slide": 20,
+     "caption": "Nitric oxide from the cavernous nerve and endothelium drives guanylyl cyclase to make cGMP; PDE5 inhibitors only block its breakdown."
+    }
+   ]
   },
   {
    "id": "renal-w05-lec24-q13",
@@ -404,20 +894,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A palpable plaque with penile curvature and painful erections is Peyronie disease, a fibrous, inelastic scar of the tunica albuginea. Trauma, diabetes, hypertension, vascular problems and genetic predisposition are contributing factors. The scar does not stretch with the rest of the tunica during erection, so the penis bends, narrows or shortens toward it.</p><p>Treatment follows the risk of progression. Disease present under 12 months, with plaque tenderness, penile pain or progression in the last 3 months, is high risk; a dorsal or lateral plaque is treated with intralesional verapamil or colchicine and re-evaluated. Stable disease over 12 months with no pain is low risk and can be watched or corrected surgically.</p>",
-    "table": "<table><tr><th></th><th>High risk of progression</th><th>Low risk of progression</th></tr><tr><td>Features</td><td>Under 12 months, tender plaque, painful erections, progression in last 3 months</td><td>Over 12 months, no tenderness or pain, stable over 3 months</td></tr><tr><td>Management</td><td>Intralesional verapamil or colchicine</td><td>Expectant (monitor 18 months) or surgery</td></tr></table>",
+    "html": "<p><b>Peyronie disease</b> is a <b>fibrous, inelastic scar of the tunica albuginea</b>. Contributing factors include trauma, infection, genetic predisposition, vascular problems, medicines, <b>diabetes</b> and hypertension. The scar does not stretch during erection, so the penis bends, narrows, hinges or shortens, erections may hurt and intromission becomes difficult. Management follows the <b>risk of progression</b>. <b>High risk</b> is disease under 12 months, plaque tenderness, penile pain and progression within the last 3 months; it is treated with <b>intralesional verapamil or colchicine</b> for dorsal or lateral curves, or colchicine for ventral curves. Low risk is disease over 12 months, painless and stable over 3 months, managed by expectant monitoring or surgery.</p><p>This diabetic man has a tender dorsal plaque, painful erections and a curve that worsened over 5 months, so he is high risk and needs medical therapy now.</p>",
+    "table": "<table><tr><th></th><th>High risk of progression</th><th>Low risk of progression</th></tr><tr><td>Features</td><td>Under 12 months, tender plaque, painful erections, progression in last 3 months</td><td>Over 12 months, no tenderness or pain, stable over 3 months</td></tr><tr><td>Management</td><td>Intralesional verapamil or colchicine (colchicine for ventral curves)</td><td>Expectant (monitor 18 months) or surgery</td></tr></table>",
     "why": [
-     "Expectant monitoring fits low-risk, stable disease present longer than 12 months without pain.",
-     "Surgery is an option for low-risk, stable disease, not for an active, progressing plaque.",
+     "Expectant monitoring for 18 months is for stable, low-risk disease, and his curve is actively worsening.",
+     "Surgery is reserved for stable, low-risk disease, not for an active, painful plaque.",
      "",
-     "His problem is a scar of the tunica albuginea, not failure of the cGMP pathway.",
-     "Injection therapy treats ED; it does not address the fibrous plaque causing the curve."
+     "A PDE5 inhibitor treats failed smooth muscle relaxation, not a tunica albuginea scar.",
+     "Intracavernosal injection is second-line ED therapy and does not treat the plaque."
     ],
-    "takeaway": "Peyronie disease is a fibrous scar of the tunica albuginea; active, painful disease under 12 months is high risk and is treated with intralesional verapamil or colchicine, while stable disease is watched or repaired surgically.",
+    "takeaway": "Peyronie disease is a fibrous scar of the tunica albuginea; active, painful disease under 12 months is high risk and treated with intralesional verapamil or colchicine, while stable disease is watched or repaired surgically.",
     "topic": "Peyronie disease: treatment by risk of progression",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Expectant monitoring for 18 months is for stable, low-risk disease, and his curve is actively worsening.",
+      "if_right": "a painless plaque present over 12 months with a curve stable for more than 3 months"
+     },
+     {
+      "choice": 1,
+      "why": "Surgery is reserved for stable, low-risk disease, not for an active, painful plaque.",
+      "if_right": "a stable deformity over 12 months that prevents intercourse"
+     },
+     {
+      "choice": 3,
+      "why": "A PDE5 inhibitor treats failed smooth muscle relaxation, not a tunica albuginea scar.",
+      "if_right": "a man with no plaque or curvature who cannot achieve rigid erections"
+     },
+     {
+      "choice": 4,
+      "why": "Intracavernosal injection is second-line ED therapy and does not treat the plaque.",
+      "if_right": "a man with ED who failed oral agents and a vacuum device"
+     }
+    ],
+    "objective": "Describe the presentation and molecular basis for Peyronie’s Disease",
+    "slides": {
+     "stem": [
+      51,
+      50
+     ],
+     "answer": [
+      52
+     ],
+     "distractors": [
+      52,
+      52,
+      20,
+      37
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec24/q13_fig.jpg",
+     "slide": 52,
+     "caption": "Peyronie disease algorithm: high-risk disease (under 12 months, tender plaque, pain, recent progression) is treated medically; low-risk disease is watched or repaired."
+    }
+   ]
   },
   {
    "id": "renal-w05-lec24-q14",
@@ -434,20 +970,65 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Atherosclerosis is a systemic disease that affects arteries of all sizes at roughly the same time. Symptoms appear when plaque obstructs about 50% of a lumen. The penile arteries are only 1 to 2 mm across, compared with about 3 to 4 mm for coronary arteries, 5 to 7 mm for the internal carotid and 6 to 8 mm for the femoral artery, so the same amount of plaque crosses the 50% threshold in the penis first.</p><p>This artery size hypothesis explains why ED often precedes coronary symptoms. In one series of men with coronary artery disease and angina, about half had ED, and ED symptoms came first by a mean of about 39 months. ED in a man with risk factors is a reason to look for coronary disease.</p>",
+    "html": "<p>Atherosclerosis is a <b>systemic disease</b> that affects arteries of all sizes at roughly the same time, and symptoms appear when plaque obstructs about <b>50% of a lumen</b>. By the <b>artery size hypothesis</b>, the same plaque burden narrows a small artery proportionally more. Penile arteries are only <b>1 to 2 mm</b> across, compared with 3 to 4 mm coronary arteries, 5 to 7 mm internal carotid and 6 to 8 mm femoral arteries, so they cross the threshold first and ED appears before angina, stroke or claudication. In men with coronary artery disease and angina, ED symptoms preceded CAD by a mean of about <b>39 months</b>.</p><p>This smoker with diabetes, hypertension and high LDL has new ED and no other vascular symptoms. His ED is a sentinel of systemic atherosclerosis, which is why it should prompt cardiovascular evaluation such as the stress test ordered.</p>",
     "table": "<table><tr><th>Artery</th><th>Diameter</th><th>Clinical event</th></tr><tr><td>Penile</td><td>1 to 2 mm</td><td>ED</td></tr><tr><td>Coronary</td><td>3 to 4 mm</td><td>Angina, myocardial infarction</td></tr><tr><td>Internal carotid</td><td>5 to 7 mm</td><td>TIA, stroke</td></tr><tr><td>Femoral</td><td>6 to 8 mm</td><td>Claudication</td></tr></table>",
     "why": [
-     "Penile arteries do have an endothelial lining, which makes nitric oxide for erection.",
+     "Penile arteries have a normal endothelium; the earlier symptoms come from their small size, not a missing lining.",
      "",
-     "Cavernosal relaxation from nerves depends mainly on the nitric oxide-cGMP pathway, and plaque does not destroy a messenger.",
-     "The hypothesis is about arterial lumen size, not earlier narrowing of veins.",
-     "Distance from the heart is not the reason; lumen diameter is."
+     "Plaque does not destroy cAMP, and the cGMP pathway, not cAMP alone, drives physiologic erection.",
+     "The hypothesis concerns arterial plaque reaching the 50% threshold, not venous narrowing.",
+     "Distance from the heart is not the mechanism; plaque develops in all beds at about the same rate."
     ],
-    "takeaway": "By the artery size hypothesis, narrow penile arteries reach the 50% obstruction threshold first, so ED often precedes coronary artery disease and should prompt cardiovascular evaluation.",
+    "takeaway": "By the artery size hypothesis, narrow 1 to 2 mm penile arteries reach the 50% obstruction threshold first, so ED often precedes coronary artery disease and should prompt cardiovascular evaluation.",
     "topic": "ED as an early sign of cardiovascular disease",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Penile arteries have a normal endothelium; the earlier symptoms come from their small size, not a missing lining.",
+      "if_right": "a vessel bed lacking endothelial nitric oxide, which penile arteries do not"
+     },
+     {
+      "choice": 2,
+      "why": "Plaque does not destroy cAMP, and the cGMP pathway, not cAMP alone, drives physiologic erection.",
+      "if_right": "a drug that blocks adenylyl cyclase in cavernosal smooth muscle"
+     },
+     {
+      "choice": 3,
+      "why": "The hypothesis concerns arterial plaque reaching the 50% threshold, not venous narrowing.",
+      "if_right": "veno-occlusive dysfunction with normal arterial inflow on duplex"
+     },
+     {
+      "choice": 4,
+      "why": "Distance from the heart is not the mechanism; plaque develops in all beds at about the same rate.",
+      "if_right": "plaque forming first in the vessels farthest downstream, which is not the case"
+     }
+    ],
+    "objective": "Examine the scientific support of the basis of a link between erectile dysfunction and cardiovascular disease",
+    "slides": {
+     "stem": [
+      61
+     ],
+     "answer": [
+      62
+     ],
+     "distractors": [
+      62,
+      18,
+      62,
+      62
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec24/q14_fig.jpg",
+     "slide": 62,
+     "caption": "Artery size hypothesis: the same plaque burden crosses the 50% obstruction threshold first in 1 to 2 mm penile arteries."
+    }
+   ]
   },
   {
    "id": "renal-w05-lec24-q15",
@@ -464,18 +1045,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The sickle cell history pulls toward ischemic priapism, but every finding points the other way. Ischemic priapism is painful with rigid corpora and hypoxic, hypercarbic, acidotic cavernosal blood. Here the erection is painless and not fully rigid, the cavernosal gas looks like normal arterial blood, and there was perineal trauma just before it began.</p><p>That is nonischemic (arterial, high-flow) priapism: unregulated arterial inflow, typically after trauma injures a cavernosal artery. Because blood keeps flowing through, the tissue is not starved of oxygen, so it is not an emergency, although it can be hard to tell from ischemic priapism at first. Three days of ischemic priapism would show severe acidosis, not an arterial gas.</p>",
-    "table": null,
+    "html": "<p>Priapism is classified by blood flow. <b>Ischemic</b> priapism is venous outflow occlusion with arrest of arterial inflow; the corpora are rigid and painful and the blood is <b>hypoxic, hypercarbic and acidotic</b>, making it an emergency. <b>Nonischemic</b> priapism is <b>unregulated cavernous arterial inflow</b>; the cavernosal blood is <b>neither hypoxic nor acidotic</b>, the penis is <b>neither fully rigid nor painful</b>, <b>antecedent trauma</b> is often reported, and it is <b>not an emergency</b>, although the two can be hard to tell apart. Stuttering priapism is a recurrent ischemic form.</p><p>The sickle cell trait pulls toward ischemic priapism, but every finding here points the other way: a perineal straddle injury, a painless, bendable erection lasting days, bright red blood and a cavernosal gas that matches normal arterial blood. That is nonischemic, high-flow priapism. Reading the cavernosal gas is what separates the emergency from the non-emergency.</p>",
+    "table": "<table><tr><th></th><th>Ischemic (low flow)</th><th>Nonischemic (high flow)</th><th>Stuttering</th></tr><tr><td>Mechanism</td><td>Venous outflow occluded, arterial inflow stops</td><td>Unregulated arterial inflow</td><td>Recurrent ischemic episodes</td></tr><tr><td>Cavernosal gas</td><td>Hypoxic, hypercarbic, acidotic</td><td>Neither hypoxic nor acidotic</td><td>Ischemic during episodes</td></tr><tr><td>Exam</td><td>Painful, rigid corpora; glans and spongiosum spared</td><td>Not fully rigid, not painful</td><td>Self-limited, often nocturnal</td></tr><tr><td>History</td><td>Sickle cell, often during sleep</td><td>Antecedent trauma</td><td>Sickle cell</td></tr><tr><td>Urgency</td><td>Emergency</td><td>Not an emergency</td><td>Seek prevention</td></tr></table>",
     "why": [
-     "His cavernosal blood is well oxygenated and he has no pain, so this is not ischemic priapism.",
-     "Stuttering priapism is repeated, self-limited painful episodes, not one painless erection after trauma.",
+     "Ischemic priapism would be painful and rigid with hypoxic, acidotic blood, and his gas is normal arterial.",
+     "Stuttering priapism is recurrent and self-limited ischemic episodes, not a single painless 3-day erection after trauma.",
      "",
-     "After 3 days, ischemic priapism would show hypoxia and acidosis; the normal gas rules it out.",
-     "A tunica plaque causes curvature in Peyronie disease, and veno-occlusion would make the blood hypoxic."
+     "After 3 days an ischemic erection would show hypoxia and acidosis; his gas is normal and he has no pain.",
+     "A tunica plaque is Peyronie disease, which causes curvature, not a sustained erection with arterial blood."
     ],
-    "takeaway": "Nonischemic priapism follows trauma, is painless and not fully rigid, and has cavernosal blood that is neither hypoxic nor acidotic; unlike ischemic priapism, it is not an emergency.",
+    "takeaway": "Nonischemic priapism follows trauma, is painless and not fully rigid, and has cavernosal blood that is neither hypoxic nor acidotic; unlike ischemic priapism it is not an emergency.",
     "topic": "Telling nonischemic from ischemic priapism",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ischemic priapism would be painful and rigid with hypoxic, acidotic blood, and his gas is normal arterial.",
+      "if_right": "a rigid, painful erection with dark cavernosal blood, low PO2 and low pH"
+     },
+     {
+      "choice": 1,
+      "why": "Stuttering priapism is recurrent and self-limited ischemic episodes, not a single painless 3-day erection after trauma.",
+      "if_right": "repeated painful nocturnal erections that resolve on their own within hours"
+     },
+     {
+      "choice": 3,
+      "why": "After 3 days an ischemic erection would show hypoxia and acidosis; his gas is normal and he has no pain.",
+      "if_right": "a painful rigid erection of under an hour with gas not yet drawn"
+     },
+     {
+      "choice": 4,
+      "why": "A tunica plaque is Peyronie disease, which causes curvature, not a sustained erection with arterial blood.",
+      "if_right": "penile curvature with a palpable plaque after a buckling injury"
+     }
+    ],
+    "objective": "Describe the presentation and molecular basis for priapism, its various types and treatment strategies",
+    "slides": {
+     "stem": [
+      57,
+      59
+     ],
+     "answer": [
+      57
+     ],
+     "distractors": [
+      56,
+      58,
+      56,
+      51
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -518,20 +1139,65 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Cavernosal smooth muscle can be relaxed through two cyclic nucleotide pathways. In the cGMP pathway, nitric oxide from nonadrenergic, noncholinergic nerves or from endothelium (acetylcholine acts on endothelial cells to activate endothelial nitric oxide synthase) activates guanylyl cyclase, which makes cGMP; cGMP-dependent kinase then lowers calcium. In the cAMP pathway, prostaglandin E1 (and vasoactive intestinal peptide) acts on a G protein-coupled receptor that activates adenylyl cyclase, making cAMP, and cAMP-dependent kinase also lowers calcium.</p><p>Blocking guanylyl cyclase shuts down every intervention that works by producing nitric oxide, including nerve stimulation, acetylcholine and a nitric oxide donor. Sildenafil also fails, since it only protects cGMP from PDE5 and no cGMP is being made. Prostaglandin E1 bypasses guanylyl cyclase entirely, which is why alprostadil can work when the nitric oxide pathway is impaired.</p>",
-    "table": "<table><tr><th>Pathway</th><th>Triggers</th><th>Enzyme</th><th>Messenger</th></tr><tr><td>cGMP</td><td>Nitric oxide from nerves or endothelium (acetylcholine)</td><td>Guanylyl cyclase (PDE5 breaks cGMP down)</td><td>cGMP, cGMP-dependent kinase</td></tr><tr><td>cAMP</td><td>Prostaglandin E1, vasoactive intestinal peptide</td><td>Adenylyl cyclase (PDE2, 3, 4 break cAMP down)</td><td>cAMP, cAMP-dependent kinase</td></tr></table>",
+    "html": "<p>Cavernosal smooth muscle relaxes through <b>two cyclic nucleotide pathways</b>. In the <b>cGMP pathway</b>, nitric oxide from <b>nonadrenergic, noncholinergic nerves</b> or from endothelium (acetylcholine acts on endothelial cells to activate eNOS) activates <b>guanylyl cyclase</b>, which makes cGMP; PDE5 breaks cGMP down, and PDE5 inhibitors only protect cGMP that is being made. In the <b>cAMP pathway</b>, <b>prostaglandin E1</b> and VIP act through a G protein on <b>adenylyl cyclase</b>, raising cAMP; PDE2, 3 and 4 break it down. Both kinases lower calcium and relax the muscle.</p><p>With guanylyl cyclase blocked, nerve stimulation, acetylcholine, a nitric oxide donor and sildenafil all lose their effect, because each depends on cGMP production. Only prostaglandin E1 bypasses the block. This is why alprostadil works in men whose nitric oxide pathway has failed.</p>",
+    "table": "<table><tr><th>Pathway</th><th>Triggers</th><th>Enzyme</th><th>Broken down by</th></tr><tr><td>cGMP</td><td>Nitric oxide from NANC nerves or endothelium (acetylcholine)</td><td>Guanylyl cyclase</td><td>PDE5 (blocked by sildenafil, vardenafil, tadalafil)</td></tr><tr><td>cAMP</td><td>Prostaglandin E1, VIP (forskolin directly)</td><td>Adenylyl cyclase</td><td>PDE2, 3, 4 (blocked by papaverine)</td></tr><tr><td>Contraction</td><td>Norepinephrine (alpha-1), endothelin-1, PGF2-alpha, angiotensin II</td><td>IP3 and calcium; RhoA/Rho kinase inhibits MLC phosphatase</td><td>Opposed by both relaxation pathways</td></tr></table>",
     "why": [
-     "Nerve stimulation relaxes the muscle by releasing nitric oxide, which needs the blocked guanylyl cyclase.",
-     "Acetylcholine works through endothelial nitric oxide, so it also depends on guanylyl cyclase.",
-     "Sildenafil only slows cGMP breakdown; with guanylyl cyclase blocked, there is no cGMP to protect.",
-     "Even an outside source of nitric oxide must act through guanylyl cyclase, which is inhibited.",
+     "Nerve stimulation releases nitric oxide, which needs guanylyl cyclase to make cGMP.",
+     "Acetylcholine acts through endothelial nitric oxide, which also depends on guanylyl cyclase.",
+     "Sildenafil only blocks cGMP breakdown, and no cGMP is made with guanylyl cyclase inhibited.",
+     "A nitric oxide donor bypasses the nerve and endothelium but still needs guanylyl cyclase.",
      ""
     ],
-    "takeaway": "Nitric oxide, acetylcholine and PDE5 inhibitors all depend on guanylyl cyclase making cGMP, while prostaglandin E1 relaxes cavernosal muscle through adenylyl cyclase and cAMP, bypassing the nitric oxide pathway.",
+    "takeaway": "Nitric oxide, acetylcholine and PDE5 inhibitors all depend on guanylyl cyclase making cGMP, while prostaglandin E1 relaxes cavernosal muscle through adenylyl cyclase and cAMP.",
     "topic": "cGMP versus cAMP pathways of cavernosal relaxation",
-    "subject": "Urology"
+    "subject": "Urology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nerve stimulation releases nitric oxide, which needs guanylyl cyclase to make cGMP.",
+      "if_right": "an experiment in which guanylyl cyclase is intact and nitric oxide synthase is not blocked"
+     },
+     {
+      "choice": 1,
+      "why": "Acetylcholine acts through endothelial nitric oxide, which also depends on guanylyl cyclase.",
+      "if_right": "intact guanylyl cyclase with the endothelium preserved"
+     },
+     {
+      "choice": 2,
+      "why": "Sildenafil only blocks cGMP breakdown, and no cGMP is made with guanylyl cyclase inhibited.",
+      "if_right": "strips with intact nitric oxide production and guanylyl cyclase"
+     },
+     {
+      "choice": 3,
+      "why": "A nitric oxide donor bypasses the nerve and endothelium but still needs guanylyl cyclase.",
+      "if_right": "strips with damaged nerves and endothelium but intact guanylyl cyclase"
+     }
+    ],
+    "objective": "Describe the anatomy of the penis and the molecular mechanisms that regulate erectile function",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      18,
+      18,
+      20,
+      18
+     ]
+    },
+    "deck": "24 Male Sexual Dysfunction",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-lec24/q16_fig.jpg",
+     "slide": 18,
+     "caption": "Cavernosal relaxation runs through nitric oxide, guanylyl cyclase and cGMP, or through prostaglandin E1, adenylyl cyclase and cAMP."
+    }
+   ]
   }
  ]
 }

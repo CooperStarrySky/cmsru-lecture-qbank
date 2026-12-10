@@ -20,18 +20,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Large eosinophilic cells sitting in clusters in the interstitium beside capillaries are interstitial (Leydig) cells. Their smooth endoplasmic reticulum, mitochondria and lipid droplets are the machinery of a steroid-producing cell: cholesterol is stored in the droplets and converted to testosterone by enzymes in the smooth ER and mitochondria.</p><p>Leydig cells are stimulated by luteinizing hormone (LH) from the anterior pituitary. Their position next to capillaries lets testosterone enter the blood, while some diffuses into the neighboring tubules to support spermatogenesis.</p>",
-    "table": null,
+    "html": "<p>The testis has two jobs, spermatogenesis inside the seminiferous tubules and <b>steroidogenesis in the interstitium</b> between them. The interstitial (Leydig) cells are <b>large eosinophilic cells clustered beside capillaries</b>, with round nuclei and cytoplasm that looks pale and vacuolated where lipid droplets were extracted. Their <b>abundant smooth ER and mitochondria</b> are the machinery of a steroid cell, and they <b>make testosterone from cholesterol</b>. They are stimulated by <b>luteinizing hormone (LH)</b> from the anterior pituitary, while Sertoli cells inside the tubule answer to FSH.</p><p>The cells in this biopsy sit outside the tubules next to capillaries and are packed with smooth ER, mitochondria and lipid. That location and ultrastructure identify Leydig cells, whose product is testosterone.</p>",
+    "table": "<table><tr><th>Cell</th><th>Where</th><th>Main job</th><th>Hormone that drives it</th></tr><tr><td>Leydig (interstitial)</td><td>Between tubules, beside capillaries</td><td>Testosterone from cholesterol</td><td>LH</td></tr><tr><td>Sertoli</td><td>Full thickness of the seminiferous epithelium</td><td>Support, phagocytosis, ABP, inhibin, activin, blood-testis barrier</td><td>FSH</td></tr><tr><td>Myoid</td><td>Tunica propria at the tubule edge</td><td>Contraction to move fluid and sperm</td><td>None named</td></tr></table>",
     "why": [
-     "Androgen-binding protein is secreted by Sertoli cells inside the tubule, under follicle-stimulating hormone (FSH).",
-     "Fluid absorption is done by the cuboidal cells of the efferent ductules, outside the testicular lobules.",
-     "Contraction is the job of the thin, flattened myoid cells in the tunica propria at the outer edge of the tubule.",
+     "Androgen-binding protein is a Sertoli cell product secreted inside the tubule under FSH.",
+     "Absorbing tubular fluid is the work of the cuboidal cells of the efferent ductules, outside the testicular lobules.",
+     "Contraction around the tubule is done by thin, flattened myoid cells in the tunica propria.",
      "Phagocytosis of residual cytoplasm is a Sertoli cell function inside the seminiferous epithelium.",
      ""
     ],
-    "takeaway": "Leydig cells are interstitial, eosinophilic, smooth ER and lipid rich, and make testosterone from cholesterol under LH.",
+    "takeaway": "Leydig cells sit in the interstitium beside capillaries, are rich in smooth ER, mitochondria and lipid, and make testosterone from cholesterol under LH.",
     "topic": "Interstitial (Leydig) cells",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Androgen-binding protein is a Sertoli cell product secreted inside the tubule under FSH.",
+      "if_right": "tall supporting cells spanning the epithelium from basement membrane to lumen"
+     },
+     {
+      "choice": 1,
+      "why": "Absorbing tubular fluid is the work of the cuboidal cells of the efferent ductules, outside the testicular lobules.",
+      "if_right": "short cuboidal cells with microvilli lining scalloped ducts beyond the rete testis"
+     },
+     {
+      "choice": 2,
+      "why": "Contraction around the tubule is done by thin, flattened myoid cells in the tunica propria.",
+      "if_right": "thin, flattened cells with elongated nuclei along the outer edge of the tubule"
+     },
+     {
+      "choice": 3,
+      "why": "Phagocytosis of residual cytoplasm is a Sertoli cell function inside the seminiferous epithelium.",
+      "if_right": "columnar cells with irregular euchromatic nuclei and a prominent nucleolus inside the tubule"
+     }
+    ],
+    "objective": "Describe the microscopic organization of the testes.",
+    "slides": {
+     "stem": [
+      14,
+      15
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      10,
+      25,
+      9,
+      10
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -39,7 +79,7 @@
    "id": "renal-w05-app-05a-q02",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A 24-year-old man has a crush injury to the scrotum during a soccer match. Months later, his semen analysis shows clumped, poorly motile sperm, and antisperm antibodies are detected. The injury is thought to have disrupted a structure that normally separates developing germ cells into two compartments within the seminiferous epithelium.\n\nThe disrupted structure is formed by which of the following?",
+   "stem": "A 24-year-old man has a crush injury to the scrotum during a soccer match. A semen analysis done a year earlier for a fertility workup was normal. Months after the injury, his semen analysis shows clumped, poorly motile sperm, and antisperm antibodies are detected.\n\nDamage to which of the following best explains the new antibodies?",
    "choices": [
     "The dense fibroelastic tunica albuginea surrounding the testis",
     "Endothelium of capillaries in the interstitial tissue",
@@ -50,18 +90,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The blood-testis barrier is made of tight junctions between neighboring Sertoli cells. It divides the seminiferous epithelium into a basal compartment, where spermatogonia sit against the basement membrane, and an adluminal compartment, where spermatocytes and spermatids develop.</p><p>Germ cells in the adluminal compartment arise after puberty and carry antigens the immune system never learned to tolerate. The barrier keeps them out of immune view. When trauma breaks it, those antigens are exposed, antisperm antibodies form, and the result is an autoimmune attack on spermatogenic cells and impaired fertility.</p>",
-    "table": null,
+    "html": "<p>The <b>blood-testis barrier</b> is formed by <b>tight junctions between adjacent Sertoli cells</b>. It divides the seminiferous epithelium into a <b>basal compartment</b>, where spermatogonia rest on the basement membrane, and an <b>adluminal compartment</b>, where spermatocytes and spermatids develop. The barrier restricts movement between the compartments and <b>protects developing germ cells from immune exposure</b>, which is how Sertoli cells prevent an autoimmune attack on spermatogenic cells.</p><p>This man's sperm were normal before the injury, and afterward his sperm clump and <b>antisperm antibodies appear</b>. Trauma that breaks the Sertoli tight junctions exposes adluminal germ cells to the immune system, which then makes antibodies against them.</p>",
+    "table": "<table><tr><th>Compartment</th><th>Germ cells</th><th>Exposed to blood?</th></tr><tr><td>Basal (below Sertoli tight junctions)</td><td>Spermatogonia</td><td>Yes</td></tr><tr><td>Adluminal (above tight junctions)</td><td>Spermatocytes, spermatids</td><td>No, while the barrier is intact</td></tr></table>",
     "why": [
-     "The tunica albuginea is the outer capsule of the testis; it does not divide the epithelium into compartments.",
-     "Interstitial capillaries are outside the tubule and are not the barrier between basal and adluminal compartments.",
-     "Myoid cells and the basement membrane surround the tubule but sit outside both compartments.",
+     "The tunica albuginea is the outer capsule of the testis and does not separate germ cells into compartments.",
+     "Interstitial capillaries lie outside the tubule and are not the barrier between basal and adluminal germ cells.",
+     "The basement membrane and myoid cells surround the tubule but sit outside both compartments.",
      "",
-     "Interstitial cells and macrophages lie in the stroma between tubules, not within the seminiferous epithelium."
+     "Interstitial cells and macrophages are in the stroma between tubules, not within the seminiferous epithelium."
     ],
-    "takeaway": "The blood-testis barrier is formed by tight junctions between Sertoli cells; disrupting it exposes germ cells to immune attack.",
+    "takeaway": "Tight junctions between Sertoli cells form the blood-testis barrier, which separates basal from adluminal compartments and hides developing germ cells from the immune system.",
     "topic": "Blood-testis barrier",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The tunica albuginea is the outer capsule of the testis and does not separate germ cells into compartments.",
+      "if_right": "a rupture of the testicular capsule with extrusion of tubules"
+     },
+     {
+      "choice": 1,
+      "why": "Interstitial capillaries lie outside the tubule and are not the barrier between basal and adluminal germ cells.",
+      "if_right": "bleeding into the interstitium without any immune response to sperm"
+     },
+     {
+      "choice": 2,
+      "why": "The basement membrane and myoid cells surround the tubule but sit outside both compartments.",
+      "if_right": "loss of tubular contraction with slowed movement of sperm toward the straight tubules"
+     },
+     {
+      "choice": 4,
+      "why": "Interstitial cells and macrophages are in the stroma between tubules, not within the seminiferous epithelium.",
+      "if_right": "a disorder of testosterone production with intact spermatogenesis"
+     }
+    ],
+    "objective": "Explain the organization and significance of the blood-testis barrier.",
+    "slides": {
+     "stem": [
+      10,
+      12
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      6,
+      16,
+      8,
+      14
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -80,86 +160,218 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The seminiferous epithelium is layered by stage. Spermatogonia (small, dark nuclei) sit on the basement membrane, primary spermatocytes (the largest germ cells, with coarse, clumped chromatin) sit farther in, and spermatids (round early, elongated late) border the lumen.</p><p>Primary spermatocytes belong to the spermatocyte phase, the meiotic phase of spermatogenesis. The spermatogonial phase is mitotic, and the spermatid phase (spermiogenesis) is differentiation with no further division.</p>",
-    "table": null,
+    "html": "<p>Spermatogenesis has three phases, and each sits at a different level of the seminiferous epithelium. In the <b>spermatogonial phase</b>, spermatogonia (small, dark nuclei on the basement membrane) divide by <b>mitosis</b>. In the <b>spermatocyte phase</b>, primary spermatocytes, the <b>largest germ cells with coarse, clumped chromatin</b>, divide by <b>meiosis</b>. In the <b>spermatid phase</b> (spermiogenesis), early round and late elongated spermatids near the lumen differentiate into spermatozoa without dividing.</p><p>The cells in question sit midway between the basement membrane and the lumen and are the largest germ cells with clumped chromatin. They are primary spermatocytes, so they are in the meiotic spermatocyte phase.</p>",
+    "table": "<table><tr><th>Phase</th><th>Cell</th><th>Position and look</th><th>Process</th></tr><tr><td>Spermatogonial</td><td>Spermatogonia</td><td>Basement membrane, small dark nuclei</td><td>Mitosis</td></tr><tr><td>Spermatocyte</td><td>Primary spermatocytes</td><td>Mid-epithelium, largest, clumped chromatin</td><td>Meiosis</td></tr><tr><td>Spermatid</td><td>Early and late spermatids</td><td>Border the lumen, round then elongated</td><td>Spermiogenesis (no division)</td></tr></table>",
     "why": [
-     "Mitosis belongs to spermatogonia, the small dark cells on the basement membrane.",
+     "Mitosis belongs to the spermatogonia, the small dark cells on the basement membrane.",
      "",
      "Spermatids are the small round and elongated cells at the lumen, not the large mid-epithelial cells.",
-     "Maturation in the epididymis happens after sperm leave the testis.",
+     "Maturation of sperm happens in the epididymis, after sperm leave the testis.",
      "The tail phase is a step of spermiogenesis in spermatids near the lumen."
     ],
-    "takeaway": "Spermatogonia (mitosis) sit basally, primary spermatocytes (meiosis) are large with clumped chromatin mid-epithelium, spermatids (spermiogenesis) border the lumen.",
+    "takeaway": "Spermatogonia (mitosis) sit on the basement membrane, primary spermatocytes (meiosis) are the largest mid-epithelial cells with clumped chromatin, and spermatids (spermiogenesis) border the lumen.",
     "topic": "Spermatogenesis phases",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Mitosis belongs to the spermatogonia, the small dark cells on the basement membrane.",
+      "if_right": "the cells described were small, dark and resting on the basement membrane"
+     },
+     {
+      "choice": 2,
+      "why": "Spermatids are the small round and elongated cells at the lumen, not the large mid-epithelial cells.",
+      "if_right": "the cells described were small elongated cells with condensed nuclei at the lumen"
+     },
+     {
+      "choice": 3,
+      "why": "Maturation of sperm happens in the epididymis, after sperm leave the testis.",
+      "if_right": "sperm in a duct lined by pseudostratified epithelium with long stereocilia"
+     },
+     {
+      "choice": 4,
+      "why": "The tail phase is a step of spermiogenesis in spermatids near the lumen.",
+      "if_right": "spermatids near the lumen whose centriole is forming an axoneme"
+     }
+    ],
+    "objective": "Describe the stages and hormonal regulation of spermatogenesis.",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      17,
+      18
+     ],
+     "distractors": [
+      17,
+      17,
+      27,
+      20
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-app-05a/q03_fig.jpg",
+     "slide": 18,
+     "caption": "Seminiferous epithelium: spermatogonia at the base, large primary spermatocytes in the middle, spermatids at the lumen."
+    }
+   ]
   },
   {
    "id": "renal-w05-app-05a-q04",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A section through the posterior testis shows a thickened region of dense connective tissue. Seminiferous tubules nearby narrow abruptly into short ducts whose first portion is lined only by tall supporting cells with no germ cells, and whose last portion is lined by simple cuboidal cells. These ducts empty into a network of irregular, anastomosing channels within the dense connective tissue, lined by simple cuboidal epithelium with round central nuclei.\n\nThe anastomosing channels are best identified as which structure?",
+   "stem": "A low-power section through the posterior part of a testis is shown. The lower part of the image is filled with seminiferous tubules. The arrow marks channels lying within the band of dense connective tissue at the posterior edge of the testis.\n\nThe channels indicated by the arrow are best identified as which structure?",
    "choices": [
-    "Rete testis",
     "Tubuli recti",
     "Efferent ductules",
+    "Rete testis",
     "Duct of the epididymis",
     "Ejaculatory ducts"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The tunica albuginea thickens posteriorly to form the mediastinum testis. Seminiferous tubules drain into the tubuli recti (straight tubules), which are lined by Sertoli cells proximally and simple cuboidal epithelium distally. These empty into the rete testis, a network of anastomosing channels within the mediastinum lined by simple cuboidal epithelium.</p><p>From the rete testis, sperm pass into the efferent ductules and then the epididymis. Knowing the order (seminiferous tubules, tubuli recti, rete testis, efferent ductules, epididymis, ductus deferens) and where each sits lets you name a channel from its location and lining.</p>",
-    "table": null,
+    "html": "<p>The testis is wrapped in the <b>tunica albuginea</b>, a dense fibroelastic capsule that <b>thickens posteriorly to form the mediastinum testis</b>. Sperm leave the tubules by a fixed route: seminiferous tubules, <b>tubuli recti</b> (Sertoli cells proximally, simple cuboidal distally), the <b>rete testis</b>, efferent ductules, epididymis and ductus deferens. The rete testis is a network of <b>anastomosing channels lined by simple cuboidal epithelium</b> inside the dense connective tissue of the mediastinum. Naming a channel therefore depends on two things, where it sits and what lines it.</p><p>The arrow points to irregular spaces inside the <b>dense connective tissue at the posterior edge of the testis</b>, just beyond the seminiferous tubules. Channels within the mediastinum testis are the rete testis.</p>",
+    "table": "<table><tr><th>Duct</th><th>Location</th><th>Epithelium</th><th>Muscle</th><th>Job</th></tr><tr><td>Tubuli recti</td><td>Edge of mediastinum testis</td><td>Sertoli cells proximally, simple cuboidal distally</td><td>None</td><td>Carry sperm to the rete testis</td></tr><tr><td>Rete testis</td><td>Mediastinum testis</td><td>Simple cuboidal, anastomosing channels</td><td>None (dense connective tissue)</td><td>Collect sperm from all tubules</td></tr><tr><td>Efferent ductules</td><td>Rete testis to head of epididymis</td><td>Alternating cuboidal (absorptive) and ciliated columnar; scalloped lumen</td><td>Thin circular layer</td><td>Absorb most tubular fluid, move sperm</td></tr><tr><td>Epididymis</td><td>Head, body, tail</td><td>Pseudostratified columnar, long stereocilia</td><td>Thin circular, then three layers in the tail</td><td>Sperm maturation and storage</td></tr><tr><td>Ductus deferens</td><td>Epididymis to ejaculatory duct</td><td>Pseudostratified columnar, fewer stereocilia</td><td>Very thick: inner longitudinal, middle circular, outer longitudinal</td><td>Rapid peristalsis at ejaculation</td></tr></table>",
     "why": [
+     "Tubuli recti are short narrow ducts at the tubule ends, partly lined by Sertoli cells, not a network inside the mediastinum.",
+     "Efferent ductules lie beyond the rete testis and have a scalloped lumen of alternating cuboidal and ciliated cells.",
      "",
-     "Tubuli recti are the short ducts described first, with Sertoli cells proximally and cuboidal cells distally.",
-     "Efferent ductules leave the rete testis and have a scalloped lumen of alternating cuboidal and ciliated cells.",
-     "The epididymal duct is a single coiled duct with pseudostratified epithelium and stereocilia, outside the testis.",
-     "Ejaculatory ducts lie within the prostate, formed by the ductus deferens and seminal vesicle duct."
+     "The epididymal duct is a single coiled duct with tall pseudostratified epithelium and stereocilia, outside the testis.",
+     "Ejaculatory ducts lie within the prostate, not at the posterior edge of the testis."
     ],
-    "takeaway": "The rete testis is a network of simple cuboidal channels in the mediastinum testis, fed by tubuli recti and drained by efferent ductules.",
+    "takeaway": "The rete testis is a network of simple cuboidal channels within the dense connective tissue of the mediastinum testis, fed by the tubuli recti and drained by the efferent ductules.",
     "topic": "Intratesticular ducts",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tubuli recti are short narrow ducts at the tubule ends, partly lined by Sertoli cells, not a network inside the mediastinum.",
+      "if_right": "short narrow ducts where seminiferous tubules end, lined by Sertoli cells without germ cells"
+     },
+     {
+      "choice": 1,
+      "why": "Efferent ductules lie beyond the rete testis and have a scalloped lumen of alternating cuboidal and ciliated cells.",
+      "if_right": "small ducts outside the mediastinum with an uneven, scalloped lumen"
+     },
+     {
+      "choice": 3,
+      "why": "The epididymal duct is a single coiled duct with tall pseudostratified epithelium and stereocilia, outside the testis.",
+      "if_right": "a coiled duct with a smooth round lumen packed with sperm and long stereocilia"
+     },
+     {
+      "choice": 4,
+      "why": "Ejaculatory ducts lie within the prostate, not at the posterior edge of the testis.",
+      "if_right": "paired ducts passing through prostatic stroma toward the urethra"
+     }
+    ],
+    "objective": "Describe the microscopic organization of the testes.",
+    "slides": {
+     "stem": [
+      6,
+      7
+     ],
+     "answer": [
+      23,
+      24,
+      47
+     ],
+     "distractors": [
+      23,
+      25,
+      27,
+      45
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w05-app-05a/q04_stem.jpg"
   },
   {
    "id": "renal-w05-app-05a-q05",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A tissue section from between the testis and the head of the epididymis shows several small ducts with a characteristic scalloped, uneven lumen. The lining alternates between patches of short cuboidal cells with microvilli and patches of taller columnar cells with cilia. A thin layer of smooth muscle surrounds each duct.\n\nWhat is the main function of the short cuboidal cells in these ducts?",
+   "stem": "A section of small ducts lying between the testis and the head of the epididymis is shown. The arrow marks the lumen of one duct.\n\nWhat is the main function of the shorter, nonciliated cells that line the indicated duct?",
    "choices": [
     "Secreting mucus that lubricates the spongy urethra",
-    "Secreting a fructose-rich fluid that forms most of the semen volume",
-    "Sweeping sperm forward with motile cilia toward the epididymis",
-    "Absorbing most of the fluid produced by the seminiferous tubules",
-    "Removing residual bodies while sperm mature over several weeks"
+    "Secreting a fructose-rich fluid that forms most of the semen",
+    "Sweeping sperm forward with cilia toward the epididymis",
+    "Absorbing most of the fluid made by the seminiferous tubules",
+    "Removing residual bodies while sperm mature for weeks"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Ducts with a scalloped lumen between the rete testis and the head of the epididymis are efferent ductules. The scallops come from alternating patches of short cuboidal cells with microvilli and taller ciliated columnar cells.</p><p>The two cell types split the work: the cuboidal cells absorb most of the fluid secreted by the seminiferous tubules, concentrating the sperm, while the ciliated cells and the thin smooth muscle layer move sperm toward the epididymis.</p>",
-    "table": null,
+    "html": "<p>The <b>efferent ductules</b> connect the rete testis to the head of the epididymis. They are recognized by a <b>scalloped, uneven lumen</b>, created by <b>alternating patches of short cuboidal cells with microvilli and taller ciliated columnar cells</b>, with a thin layer of smooth muscle outside. The two cell types split the work: the <b>cuboidal cells absorb most of the fluid</b> secreted by the seminiferous tubules, and the ciliated cells move sperm toward the epididymis. The epididymis, next in line, has a smooth round lumen with pseudostratified epithelium and long stereocilia instead.</p><p>The indicated duct lies between the testis and epididymis and has the <b>scalloped lumen</b> of alternating short and tall cells. The shorter, nonciliated cells are the absorptive cuboidal cells.</p>",
+    "table": "<table><tr><th>Duct</th><th>Location</th><th>Epithelium</th><th>Muscle</th><th>Job</th></tr><tr><td>Tubuli recti</td><td>Edge of mediastinum testis</td><td>Sertoli cells proximally, simple cuboidal distally</td><td>None</td><td>Carry sperm to the rete testis</td></tr><tr><td>Rete testis</td><td>Mediastinum testis</td><td>Simple cuboidal, anastomosing channels</td><td>None (dense connective tissue)</td><td>Collect sperm from all tubules</td></tr><tr><td>Efferent ductules</td><td>Rete testis to head of epididymis</td><td>Alternating cuboidal (absorptive) and ciliated columnar; scalloped lumen</td><td>Thin circular layer</td><td>Absorb most tubular fluid, move sperm</td></tr><tr><td>Epididymis</td><td>Head, body, tail</td><td>Pseudostratified columnar, long stereocilia</td><td>Thin circular, then three layers in the tail</td><td>Sperm maturation and storage</td></tr><tr><td>Ductus deferens</td><td>Epididymis to ejaculatory duct</td><td>Pseudostratified columnar, fewer stereocilia</td><td>Very thick: inner longitudinal, middle circular, outer longitudinal</td><td>Rapid peristalsis at ejaculation</td></tr></table>",
     "why": [
-     "Lubricating mucus comes from bulbourethral glands and urethral glands of Littre.",
+     "Lubricating mucus comes from the bulbourethral glands and the urethral glands of Littre.",
      "Fructose-rich fluid comes from the seminal vesicles.",
-     "Moving sperm with cilia is the job of the taller ciliated cells, not the cuboidal cells.",
+     "Moving sperm with cilia is the job of the taller ciliated cells, not the shorter cells asked about.",
      "",
      "Removing residual bodies during maturation is done by epididymal principal cells."
     ],
-    "takeaway": "Efferent ductules have a scalloped lumen: cuboidal cells absorb fluid, ciliated cells move sperm.",
+    "takeaway": "Efferent ductules have a scalloped lumen of alternating absorptive cuboidal cells, which remove most tubular fluid, and ciliated columnar cells, which move sperm.",
     "topic": "Efferent ductules",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lubricating mucus comes from the bulbourethral glands and the urethral glands of Littre.",
+      "if_right": "small mucous acini draining into the proximal spongy urethra"
+     },
+     {
+      "choice": 1,
+      "why": "Fructose-rich fluid comes from the seminal vesicles.",
+      "if_right": "a coiled gland with many thin, branching mucosal folds"
+     },
+     {
+      "choice": 2,
+      "why": "Moving sperm with cilia is the job of the taller ciliated cells, not the shorter cells asked about.",
+      "if_right": "the question asked about the taller ciliated cells of the same duct"
+     },
+     {
+      "choice": 4,
+      "why": "Removing residual bodies during maturation is done by epididymal principal cells.",
+      "if_right": "tall principal cells with long stereocilia in a smooth, round duct"
+     }
+    ],
+    "objective": "Identify the histological characteristics of male reproductive ducts.",
+    "slides": {
+     "stem": [
+      25,
+      26
+     ],
+     "answer": [
+      25,
+      26,
+      47
+     ],
+     "distractors": [
+      36,
+      32,
+      25,
+      27
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w05-app-05a/q05_stem.jpg"
   },
   {
    "id": "renal-w05-app-05a-q06",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A coiled duct cut many times in cross section lies just outside the testis beneath the tunica vaginalis. Each profile has a smooth, round lumen packed with spermatozoa. The lining is pseudostratified columnar, with small round basal cells and tall columnar cells bearing long, hairlike apical projections. A thin circular layer of smooth muscle surrounds the duct.\n\nWhich function is most characteristic of this structure?",
+   "stem": "A section of a coiled duct lying just outside the testis is shown. The lumen is packed with spermatozoa, and the arrow marks long projections on the apical surface of the lining cells.\n\nWhich function is most characteristic of this structure?",
    "choices": [
     "Rapid peristaltic transport of sperm during ejaculation",
     "Production of spermatozoa from spermatogonia",
@@ -170,108 +382,281 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A single highly coiled duct lined by pseudostratified columnar epithelium with long stereocilia and a thin circular smooth muscle layer is the duct of the epididymis. Its principal cells bear the stereocilia and remove water and residual bodies; small basal cells are stem cells.</p><p>The epididymis is the site of sperm maturation and short-term storage, and it expels sperm at ejaculation. The ductus deferens shares the pseudostratified epithelium with stereocilia but is recognized by its much thicker three-layered muscular wall.</p>",
-    "table": null,
+    "html": "<p>The <b>epididymis</b> is a single highly convoluted duct, about 4 to 6 meters long, divided into head, body and tail. It is lined by <b>pseudostratified columnar epithelium</b>: tall <b>principal cells with long stereocilia</b>, which remove water and residual bodies, and small basal stem cells. A <b>thin circular layer of smooth muscle</b> surrounds the duct, and the lumen typically contains sperm. Its job is <b>sperm maturation and short-term storage</b>, and it expels sperm at ejaculation. The ductus deferens shares the stereocilia but is dominated by a very thick three-layered muscle wall.</p><p>The image shows a smooth, round duct with tall columnar cells carrying long stereocilia (arrow), a lumen full of sperm and only a thin rim of muscle, which identifies the epididymis.</p>",
+    "table": "<table><tr><th>Duct</th><th>Location</th><th>Epithelium</th><th>Muscle</th><th>Job</th></tr><tr><td>Tubuli recti</td><td>Edge of mediastinum testis</td><td>Sertoli cells proximally, simple cuboidal distally</td><td>None</td><td>Carry sperm to the rete testis</td></tr><tr><td>Rete testis</td><td>Mediastinum testis</td><td>Simple cuboidal, anastomosing channels</td><td>None (dense connective tissue)</td><td>Collect sperm from all tubules</td></tr><tr><td>Efferent ductules</td><td>Rete testis to head of epididymis</td><td>Alternating cuboidal (absorptive) and ciliated columnar; scalloped lumen</td><td>Thin circular layer</td><td>Absorb most tubular fluid, move sperm</td></tr><tr><td>Epididymis</td><td>Head, body, tail</td><td>Pseudostratified columnar, long stereocilia</td><td>Thin circular, then three layers in the tail</td><td>Sperm maturation and storage</td></tr><tr><td>Ductus deferens</td><td>Epididymis to ejaculatory duct</td><td>Pseudostratified columnar, fewer stereocilia</td><td>Very thick: inner longitudinal, middle circular, outer longitudinal</td><td>Rapid peristalsis at ejaculation</td></tr></table>",
     "why": [
-     "Rapid peristalsis is the role of the ductus deferens, with its thick three-layered muscle wall.",
-     "Sperm production occurs in the seminiferous tubules, not in a duct with stereocilia.",
+     "Rapid peristalsis belongs to the ductus deferens, whose thick three-layered muscle wall is not seen here.",
+     "Sperm are produced in seminiferous tubules, with layered germ cells rather than a duct lined by stereocilia.",
      "Alternating cuboidal and ciliated cells with a scalloped lumen describe the efferent ductules.",
-     "Prostate-specific antigen and citric acid are prostatic secretions.",
+     "PSA and citric acid are secreted by the prostate, whose glands sit in fibromuscular stroma.",
      ""
     ],
-    "takeaway": "The epididymis (pseudostratified columnar with long stereocilia, thin muscle) is the site of sperm maturation and short-term storage.",
+    "takeaway": "The epididymis is a coiled duct of pseudostratified columnar epithelium with long stereocilia and a thin muscle layer, and it is the site of sperm maturation and short-term storage.",
     "topic": "Epididymis",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Rapid peristalsis belongs to the ductus deferens, whose thick three-layered muscle wall is not seen here.",
+      "if_right": "a small folded lumen surrounded by a very thick, three-layered muscle wall"
+     },
+     {
+      "choice": 1,
+      "why": "Sperm are produced in seminiferous tubules, with layered germ cells rather than a duct lined by stereocilia.",
+      "if_right": "large tubules with multiple layers of developing germ cells"
+     },
+     {
+      "choice": 2,
+      "why": "Alternating cuboidal and ciliated cells with a scalloped lumen describe the efferent ductules.",
+      "if_right": "small ducts with an uneven, scalloped lumen near the rete testis"
+     },
+     {
+      "choice": 3,
+      "why": "PSA and citric acid are secreted by the prostate, whose glands sit in fibromuscular stroma.",
+      "if_right": "tubuloacinar glands in fibromuscular stroma with corpora amylacea"
+     }
+    ],
+    "objective": "Identify the histological characteristics of male reproductive ducts.",
+    "slides": {
+     "stem": [
+      27,
+      28
+     ],
+     "answer": [
+      27,
+      45,
+      49
+     ],
+     "distractors": [
+      29,
+      8,
+      25,
+      34
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w05-app-05a/q06_stem.jpg"
   },
   {
    "id": "renal-w05-app-05a-q07",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "During a vasectomy, a 38-year-old man has a short segment of a duct removed through a small scrotal incision. The pathologist confirms the correct structure: a small, folded lumen lined by pseudostratified columnar epithelium with a few stereocilia, a lamina propria rich in elastic fibers, and an unusually thick wall of smooth muscle forming most of the cross section, surrounded by adventitia.\n\nHow is the smooth muscle of this structure arranged?",
+   "stem": "During a vasectomy, a 38-year-old man has a short segment of a duct removed through a small scrotal incision. A cross section of the specimen is shown, and the arrow marks one layer of its wall.\n\nThe layer indicated by the arrow is best described as which of the following?",
    "choices": [
-    "A single thin circular layer beneath the epithelium",
-    "Inner longitudinal, middle circular and outer longitudinal layers",
-    "Inner circular and outer longitudinal layers, as in the gut",
-    "Smooth muscle within mucosal folds around a coiled lumen",
-    "Fibromuscular trabeculae around endothelium-lined spaces"
+    "Inner longitudinal smooth muscle, lying just beneath the lamina propria",
+    "Middle circular smooth muscle, between inner and outer longitudinal layers",
+    "Outer longitudinal smooth muscle, lying just beneath the outer adventitia",
+    "Smooth muscle core of the mucosal folds of a coiled gland",
+    "Fibromuscular trabeculae separating endothelium-lined spaces"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The duct cut in a vasectomy is the ductus (vas) deferens. It is identified by a small folded lumen with pseudostratified columnar epithelium and stereocilia and, above all, a very thick muscular wall: inner longitudinal, middle circular and outer longitudinal smooth muscle.</p><p>That muscle produces the rapid peristalsis that carries sperm from the epididymis to the ejaculatory ducts during ejaculation, which is why dividing it blocks sperm from reaching the semen.</p>",
+    "html": "<p>The <b>ductus (vas) deferens</b> carries sperm from the epididymis to the ejaculatory ducts. Its lumen is small and folded, lined by <b>pseudostratified columnar epithelium with a few stereocilia</b> over a lamina propria rich in elastic fibers. What sets it apart is a <b>very thick muscular wall in three layers: inner longitudinal, middle circular and outer longitudinal</b>, covered by adventitia. That muscle produces the <b>rapid peristalsis</b> that propels sperm during ejaculation.</p><p>In the image a tiny star-shaped lumen sits inside a wall that makes up nearly the whole cross section, and the arrow lands in the <b>thick middle band</b> of that wall. In the vas deferens the middle layer is circular, sandwiched between the inner and outer longitudinal layers.</p>",
     "table": null,
     "why": [
-     "A thin circular layer describes the efferent ductules and the early epididymis.",
+     "The inner longitudinal layer is the thin band just around the mucosa, not the thick middle band the arrow marks.",
      "",
-     "Inner circular and outer longitudinal is the gut pattern, not the ductus deferens.",
-     "Muscle within mucosal folds around a coiled lumen describes the seminal vesicle.",
-     "Fibromuscular trabeculae around vascular spaces describe erectile tissue."
+     "The outer longitudinal layer is at the periphery beneath the adventitia, outside the band marked.",
+     "Muscle within mucosal folds belongs to the seminal vesicle, a coiled gland with many thin folds.",
+     "Fibromuscular trabeculae around vascular spaces are erectile tissue of the penis."
     ],
-    "takeaway": "The ductus deferens is recognized by a thick three-layered muscular wall (longitudinal, circular, longitudinal) that propels sperm during ejaculation.",
+    "takeaway": "The ductus deferens has a small folded lumen and a very thick wall of inner longitudinal, middle circular and outer longitudinal smooth muscle that drives rapid peristalsis at ejaculation.",
     "topic": "Ductus (vas) deferens",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The inner longitudinal layer is the thin band just around the mucosa, not the thick middle band the arrow marks.",
+      "if_right": "the arrow pointed to the thin muscle band directly around the lamina propria"
+     },
+     {
+      "choice": 2,
+      "why": "The outer longitudinal layer is at the periphery beneath the adventitia, outside the band marked.",
+      "if_right": "the arrow pointed to the outermost muscle band beneath the adventitia"
+     },
+     {
+      "choice": 3,
+      "why": "Muscle within mucosal folds belongs to the seminal vesicle, a coiled gland with many thin folds.",
+      "if_right": "a coiled gland lumen crowded with thin, branching mucosal folds"
+     },
+     {
+      "choice": 4,
+      "why": "Fibromuscular trabeculae around vascular spaces are erectile tissue of the penis.",
+      "if_right": "endothelium-lined cavernous spaces separated by smooth muscle and elastic tissue"
+     }
+    ],
+    "objective": "Identify the histological characteristics of male reproductive ducts.",
+    "slides": {
+     "stem": [
+      29,
+      30
+     ],
+     "answer": [
+      29,
+      30,
+      49
+     ],
+     "distractors": [
+      30,
+      30,
+      33,
+      41
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-app-05a/q07_fig.jpg",
+     "slide": 30,
+     "caption": "Ductus deferens: folded mucosa, thick inner longitudinal, middle circular and outer longitudinal smooth muscle, adventitia."
+    }
+   ],
+   "stem_image": "img/renal-w05-app-05a/q07_stem.jpg"
   },
   {
    "id": "renal-w05-app-05a-q08",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A core biopsy is reviewed. It shows many small tubuloacinar glands embedded in dense fibromuscular stroma. The glands are lined by pseudostratified columnar secretory epithelium, and several lumens contain rounded, eosinophilic bodies with concentric layers.\n\nWhich secretion is characteristic of the gland sampled?",
+   "stem": "A core biopsy of a gland is shown. The arrow marks one of several rounded bodies with concentric layers lying within the gland lumens.\n\nWhich secretion is characteristic of the gland sampled?",
    "choices": [
     "Fructose-rich fluid that forms most of the semen volume",
+    "Prostate-specific antigen and acid phosphatase",
     "Androgen-binding protein that concentrates testosterone",
     "Lubricating mucus released before ejaculation",
-    "Testosterone synthesized from cholesterol",
-    "Prostate-specific antigen and acid phosphatase"
+    "Testosterone synthesized from cholesterol"
    ],
-   "answer": 4,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Small tubuloacinar glands set in dense fibromuscular stroma identify the prostate. The layered, rounded bodies in the lumens are corpora amylacea, concentrated concretions of prostatic secretion and a reliable clue to the prostate.</p><p>The prostate contributes enzymatic secretions to semen, including prostate-specific antigen (PSA), acid phosphatase and citric acid. Its 30 to 50 glands are arranged in three groups: mucosal (transitional zone), submucosal (central zone) and main glands (peripheral zone).</p>",
-    "table": null,
+    "html": "<p>The prostate is made of about <b>30 to 50 compound tubuloacinar glands embedded in fibromuscular stroma</b>, lined by secretory epithelium. A reliable clue to it is the <b>corpus amylaceum</b>, a rounded, layered concretion of concentrated prostatic secretion lying in a gland lumen. The prostate adds enzymatic secretions to semen: <b>PSA, acid phosphatase and citric acid</b>. Its glands fall into mucosal (transitional zone), submucosal (central zone) and main (peripheral zone) groups.</p><p>The image shows <b>irregular small glands in pink fibromuscular stroma</b>, with several lamellated bodies in the lumens (arrow). Those corpora amylacea identify the prostate, whose characteristic products are PSA and acid phosphatase.</p>",
+    "table": "<table><tr><th>Gland</th><th>Histology</th><th>Secretion</th></tr><tr><td>Seminal vesicle</td><td>Coiled tube, many thin branching mucosal folds, tall columnar cells</td><td>Fructose-rich fluid, 60% to 70% of semen volume</td></tr><tr><td>Prostate</td><td>30 to 50 tubuloacinar glands in fibromuscular stroma; corpora amylacea</td><td>PSA, acid phosphatase, citric acid</td></tr><tr><td>Bulbourethral (Cowper)</td><td>Small paired lobulated glands of mucous acini; drain into proximal spongy urethra</td><td>Lubricating mucus</td></tr><tr><td>Glands of Littre</td><td>Small glands in the wall of the penile urethra</td><td>Mucus into the urethra</td></tr></table>",
     "why": [
-     "Fructose-rich fluid comes from the seminal vesicles.",
-     "Androgen-binding protein is made by Sertoli cells in the testis.",
+     "Fructose-rich fluid comes from the seminal vesicles, which show branching mucosal folds rather than concretions.",
+     "",
+     "Androgen-binding protein is made by Sertoli cells inside the seminiferous tubules.",
      "Lubricating mucus comes from the bulbourethral glands, made of mucous acini.",
-     "Testosterone is made by Leydig cells in the testicular interstitium.",
-     ""
+     "Testosterone comes from Leydig cells in the testicular interstitium."
     ],
-    "takeaway": "The prostate (tubuloacinar glands in fibromuscular stroma, corpora amylacea) secretes PSA, acid phosphatase and citric acid.",
+    "takeaway": "The prostate is recognized by tubuloacinar glands in fibromuscular stroma with corpora amylacea in the lumens, and it secretes PSA, acid phosphatase and citric acid.",
     "topic": "Prostate gland",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fructose-rich fluid comes from the seminal vesicles, which show branching mucosal folds rather than concretions.",
+      "if_right": "a coiled gland with numerous thin, branching mucosal folds"
+     },
+     {
+      "choice": 2,
+      "why": "Androgen-binding protein is made by Sertoli cells inside the seminiferous tubules.",
+      "if_right": "tall supporting cells spanning the seminiferous epithelium"
+     },
+     {
+      "choice": 3,
+      "why": "Lubricating mucus comes from the bulbourethral glands, made of mucous acini.",
+      "if_right": "small paired glands of pale mucous acini near the root of the penis"
+     },
+     {
+      "choice": 4,
+      "why": "Testosterone comes from Leydig cells in the testicular interstitium.",
+      "if_right": "large eosinophilic cells clustered between seminiferous tubules"
+     }
+    ],
+    "objective": "Correlate the structure of accessory glands with their functions.",
+    "slides": {
+     "stem": [
+      35
+     ],
+     "answer": [
+      34,
+      53
+     ],
+     "distractors": [
+      32,
+      10,
+      36,
+      14
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [],
+   "stem_image": "img/renal-w05-app-05a/q08_stem.jpg"
   },
   {
    "id": "renal-w05-app-05a-q09",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A pathology resident maps a whole prostate removed at surgery. She sorts the 30 to 50 tubuloacinar glands by how far their ducts sit from the prostatic urethra: one group lies in the mucosa right around the urethra, a second lies in the submucosa, and the largest group, the main glands, lies farthest out in the gland.\n\nThe main glands correspond to which zone of the prostate?",
+   "stem": "A pathologist maps a prostatectomy specimen. Small tubuloacinar glands sit in dense fibromuscular stroma, and some lumens contain lamellated concretions. Using the histologic classification, she sorts the 30 to 50 glands into their three groups and records that a nodule lies among the main glands.\n\nWhich zone of the prostate does this glandular group form?",
    "choices": [
-    "Peripheral zone",
     "Central zone",
     "Transitional zone",
+    "Peripheral zone",
     "Fibromuscular stroma",
     "Ejaculatory duct region"
    ],
-   "answer": 0,
+   "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The prostate's glands are grouped by depth from the urethra. The mucosal glands, closest to the urethra, form the transitional zone; the submucosal glands form the central zone; and the main glands, the largest and outermost group, form the peripheral zone.</p><p>Matching each glandular group to its zone is the link between prostate histology and the zones used clinically.</p>",
-    "table": null,
+    "html": "<p>The prostate is a collection of about <b>30 to 50 compound tubuloacinar glands</b> embedded in fibromuscular stroma, and its glands fall into <b>three histologic groups that match the clinical zones</b>. The <b>mucosal glands form the transitional zone</b>, the <b>submucosal glands form the central zone</b>, and the <b>main glands form the peripheral zone</b>. Lamellated corpora amylacea in the lumens and the fibromuscular stroma identify the tissue as prostate in the first place. The gland secretes PSA, acid phosphatase and citric acid.</p><p>The pathologist places the nodule among the <b>main glands</b>, so it lies in the peripheral zone.</p>",
+    "table": "<table><tr><th>Histologic gland group</th><th>Zone</th></tr><tr><td>Mucosal glands</td><td>Transitional zone</td></tr><tr><td>Submucosal glands</td><td>Central zone</td></tr><tr><td>Main glands</td><td>Peripheral zone</td></tr></table>",
     "why": [
+     "The central zone is formed by the submucosal glands.",
+     "The transitional zone is formed by the mucosal glands.",
      "",
-     "The central zone corresponds to the submucosal glands.",
-     "The transitional zone corresponds to the mucosal glands closest to the urethra.",
      "Fibromuscular stroma surrounds all the glands and is not a glandular group.",
-     "The ejaculatory ducts pass through the gland but are not one of its three glandular groups."
+     "The ejaculatory ducts pass through the prostate but are not one of its three gland groups."
     ],
-    "takeaway": "Prostate glands: mucosal = transitional zone, submucosal = central zone, main glands = peripheral zone.",
+    "takeaway": "Prostate gland groups map to zones: mucosal glands form the transitional zone, submucosal glands the central zone, and main glands the peripheral zone.",
     "topic": "Prostate gland groups",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The central zone is formed by the submucosal glands.",
+      "if_right": "the nodule were recorded among the submucosal glands"
+     },
+     {
+      "choice": 1,
+      "why": "The transitional zone is formed by the mucosal glands.",
+      "if_right": "the nodule were recorded among the mucosal glands"
+     },
+     {
+      "choice": 3,
+      "why": "Fibromuscular stroma surrounds all the glands and is not a glandular group.",
+      "if_right": "the nodule were made of smooth muscle and dense connective tissue between the glands"
+     },
+     {
+      "choice": 4,
+      "why": "The ejaculatory ducts pass through the prostate but are not one of its three gland groups.",
+      "if_right": "the lesion involved the ducts formed by the ductus deferens and seminal vesicle duct"
+     }
+    ],
+    "objective": "Correlate the structure of accessory glands with their functions.",
+    "slides": {
+     "stem": [
+      34,
+      35
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      34,
+      34,
+      34,
+      45
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -290,18 +675,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A small, paired compound tubuloacinar gland made mainly of mucous acini (pale, foamy cytoplasm with flattened basal nuclei) that drains into the proximal spongy urethra is the bulbourethral (Cowper) gland.</p><p>Its product is lubricating mucus. The three accessory glands are told apart by what they add: seminal vesicles a fructose-rich fluid, the prostate enzymatic secretions, and the bulbourethral glands mucus.</p>",
-    "table": null,
+    "html": "<p>The <b>bulbourethral (Cowper) glands</b> are small, paired <b>compound tubuloacinar glands</b> divided into lobules by fibrous septa. They consist mainly of <b>mucous acini</b> lined by simple cuboidal to columnar epithelium, and their ducts <b>drain into the proximal spongy urethra</b>. Their product is <b>lubricating mucus</b>. The accessory glands are best told apart by what they add: seminal vesicles a fructose-rich fluid, the prostate enzymatic secretions, and the bulbourethral glands mucus.</p><p>This small, paired, lobulated gland of pale, foamy mucous acini draining into the proximal spongy urethra is the bulbourethral gland, so it contributes lubricating mucus.</p>",
+    "table": "<table><tr><th>Gland</th><th>Histology</th><th>Secretion</th></tr><tr><td>Seminal vesicle</td><td>Coiled tube, many thin branching mucosal folds, tall columnar cells</td><td>Fructose-rich fluid, 60% to 70% of semen volume</td></tr><tr><td>Prostate</td><td>30 to 50 tubuloacinar glands in fibromuscular stroma; corpora amylacea</td><td>PSA, acid phosphatase, citric acid</td></tr><tr><td>Bulbourethral (Cowper)</td><td>Small paired lobulated glands of mucous acini; drain into proximal spongy urethra</td><td>Lubricating mucus</td></tr><tr><td>Glands of Littre</td><td>Small glands in the wall of the penile urethra</td><td>Mucus into the urethra</td></tr></table>",
     "why": [
-     "Fructose-rich fluid is the seminal vesicle's product.",
-     "PSA and citric acid are prostatic secretions.",
-     "Testosterone comes from Leydig cells, and androgen-binding protein from Sertoli cells.",
+     "Fructose-rich fluid is the seminal vesicle's product, from a coiled gland with branching folds.",
+     "PSA and citric acid are prostatic secretions from glands set in fibromuscular stroma.",
+     "Testosterone comes from Leydig cells, and androgen-binding protein from Sertoli cells, both in the testis.",
      "",
      "Glands of Littre are small glands within the wall of the penile urethra, not a paired lobulated gland."
     ],
-    "takeaway": "Bulbourethral (Cowper) glands are mucous tubuloacinar glands that drain lubricating mucus into the proximal spongy urethra.",
+    "takeaway": "Bulbourethral (Cowper) glands are small paired mucous tubuloacinar glands that drain lubricating mucus into the proximal spongy urethra.",
     "topic": "Bulbourethral glands",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fructose-rich fluid is the seminal vesicle's product, from a coiled gland with branching folds.",
+      "if_right": "a coiled glandular tube with numerous thin, branching mucosal folds"
+     },
+     {
+      "choice": 1,
+      "why": "PSA and citric acid are prostatic secretions from glands set in fibromuscular stroma.",
+      "if_right": "tubuloacinar glands in fibromuscular stroma with corpora amylacea"
+     },
+     {
+      "choice": 2,
+      "why": "Testosterone comes from Leydig cells, and androgen-binding protein from Sertoli cells, both in the testis.",
+      "if_right": "cells inside or between seminiferous tubules"
+     },
+     {
+      "choice": 4,
+      "why": "Glands of Littre are small glands within the wall of the penile urethra, not a paired lobulated gland.",
+      "if_right": "small mucous glands scattered in the wall of the penile urethra"
+     }
+    ],
+    "objective": "Correlate the structure of accessory glands with their functions.",
+    "slides": {
+     "stem": [
+      36,
+      37
+     ],
+     "answer": [
+      36
+     ],
+     "distractors": [
+      32,
+      34,
+      14,
+      42
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -320,20 +745,67 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The penis has three erectile bodies: two corpora cavernosa dorsally, each surrounded by dense tunica albuginea, and one corpus spongiosum ventrally, which surrounds the penile urethra.</p><p>The penile urethra is lined by stratified cuboidal or columnar epithelium in much of the spongy urethra and by stratified squamous epithelium distally. Urethral glands of Littre in its wall secrete mucus into the lumen.</p>",
-    "table": null,
+    "html": "<p>The penis has <b>three erectile bodies</b>: <b>two corpora cavernosa dorsally</b>, each surrounded by dense tunica albuginea, and <b>one corpus spongiosum ventrally</b>, which <b>surrounds the penile urethra</b>. The penile urethra is lined by stratified cuboidal or columnar epithelium in much of the spongy urethra and by <b>stratified squamous epithelium distally</b>. Mucus-secreting <b>urethral glands of Littre</b> sit in its wall. The bulbourethral glands are separate paired glands that drain into the proximal spongy urethra.</p><p>The ventral, smaller cylinder here surrounds a folded lumen with mucous glands in its wall and a lining that turns squamous near the tip. That lumen is the urethra, so its erectile cylinder is the corpus spongiosum.</p>",
+    "table": "<table><tr><th>Structure</th><th>Number and position</th><th>Notes</th></tr><tr><td>Corpora cavernosa</td><td>Two, dorsal</td><td>Wrapped in thick tunica albuginea</td></tr><tr><td>Corpus spongiosum</td><td>One, ventral</td><td>Surrounds the penile urethra</td></tr><tr><td>Penile urethra</td><td>Within corpus spongiosum</td><td>Stratified cuboidal or columnar, stratified squamous distally; glands of Littre</td></tr></table>",
     "why": [
      "The corpora cavernosa are the paired dorsal bodies and do not contain the urethra.",
-     "Bulbourethral glands are separate paired glands that drain into the proximal spongy urethra.",
-     "Glands of Littre lie in the wall of the urethra, within the corpus spongiosum, not the corpora cavernosa.",
+     "Bulbourethral glands are separate paired glands, not erectile tissue around the urethra.",
+     "Glands of Littre lie in the urethral wall within the corpus spongiosum, not in the corpora cavernosa.",
      "There is only one corpus spongiosum and it is ventral; the paired dorsal bodies are the corpora cavernosa.",
      ""
     ],
-    "takeaway": "Two dorsal corpora cavernosa and one ventral corpus spongiosum; the penile urethra (stratified columnar, then squamous distally, with glands of Littre) runs in the spongiosum.",
+    "takeaway": "The penis has two dorsal corpora cavernosa and one ventral corpus spongiosum, and the penile urethra, with glands of Littre and a squamous distal lining, runs in the spongiosum.",
     "topic": "Penis and penile urethra",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The corpora cavernosa are the paired dorsal bodies and do not contain the urethra.",
+      "if_right": "the question asked about the two large dorsal cylinders"
+     },
+     {
+      "choice": 1,
+      "why": "Bulbourethral glands are separate paired glands, not erectile tissue around the urethra.",
+      "if_right": "a small paired gland of mucous acini near the root of the penis"
+     },
+     {
+      "choice": 2,
+      "why": "Glands of Littre lie in the urethral wall within the corpus spongiosum, not in the corpora cavernosa.",
+      "if_right": "the question asked which body is wrapped in thick tunica albuginea dorsally"
+     },
+     {
+      "choice": 3,
+      "why": "There is only one corpus spongiosum and it is ventral; the paired dorsal bodies are the corpora cavernosa.",
+      "if_right": "the question asked which body surrounds the urethra"
+     }
+    ],
+    "objective": "Describe the histological organization of the penis.",
+    "slides": {
+     "stem": [
+      39,
+      42
+     ],
+     "answer": [
+      38,
+      39
+     ],
+     "distractors": [
+      39,
+      36,
+      42,
+      38
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-app-05a/q11_fig.jpg",
+     "slide": 39,
+     "caption": "Penis in cross section: two dorsal corpora cavernosa in tunica albuginea, and the ventral corpus spongiosum around the urethra."
+    }
+   ]
   },
   {
    "id": "renal-w05-app-05a-q12",
@@ -350,18 +822,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Thin, flattened cells with elongated nuclei in the tunica propria around the seminiferous tubules are myoid cells. They are contractile and squeeze the tubule to move fluid and spermatozoa toward the tubuli recti.</p><p>Losing them would leave sperm production intact but slow their movement out of the tubules. Barrier, phagocytic and hormonal functions belong to Sertoli and Leydig cells, which the toxin spared.</p>",
+    "html": "<p>Each seminiferous tubule is lined by the seminiferous epithelium (Sertoli cells and spermatogenic cells) and surrounded by a <b>tunica propria</b> of <b>myoid cells</b>, fibroblasts and type I collagen. Myoid cells are <b>thin, flattened cells with elongated nuclei</b> along the outer edge of the tubule, and they <b>contract to move fluid and sperm through the tubules</b>. Other jobs belong to other cells: Sertoli cells form the blood-testis barrier and phagocytose residual cytoplasm, Leydig cells make testosterone, and efferent ductule cells absorb fluid.</p><p>The toxin here destroys only the flattened cells of the tunica propria while <b>spermatogenesis and interstitial cells are spared</b>. Sperm are still made, but the tubules lose the contraction that pushes fluid and sperm onward.</p>",
     "table": null,
     "why": [
-     "The blood-testis barrier is formed by tight junctions between Sertoli cells, inside the epithelium.",
+     "The blood-testis barrier is formed by Sertoli cell tight junctions inside the epithelium, not by the tunica propria.",
      "",
      "Testosterone comes from Leydig cells, which are normal here.",
      "Phagocytosis of residual cytoplasm is a Sertoli cell function.",
-     "Fluid absorption is done by the cuboidal cells of the efferent ductules."
+     "Fluid absorption is done by cuboidal cells of the efferent ductules, not by cells around the seminiferous tubules."
     ],
-    "takeaway": "Myoid cells in the tunica propria contract to move fluid and sperm through the seminiferous tubules.",
+    "takeaway": "Myoid cells, the flattened contractile cells of the tunica propria, squeeze the seminiferous tubules to move fluid and sperm onward.",
     "topic": "Myoid cells",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The blood-testis barrier is formed by Sertoli cell tight junctions inside the epithelium, not by the tunica propria.",
+      "if_right": "a toxin destroying the tight junctions between Sertoli cells"
+     },
+     {
+      "choice": 2,
+      "why": "Testosterone comes from Leydig cells, which are normal here.",
+      "if_right": "a toxin destroying the eosinophilic interstitial cells beside capillaries"
+     },
+     {
+      "choice": 3,
+      "why": "Phagocytosis of residual cytoplasm is a Sertoli cell function.",
+      "if_right": "a toxin destroying the tall columnar supporting cells of the epithelium"
+     },
+     {
+      "choice": 4,
+      "why": "Fluid absorption is done by cuboidal cells of the efferent ductules, not by cells around the seminiferous tubules.",
+      "if_right": "a toxin destroying the short cuboidal cells of the scalloped efferent ductules"
+     }
+    ],
+    "objective": "Identify the cell populations of seminiferous tubules and their functions.",
+    "slides": {
+     "stem": [
+      8,
+      9
+     ],
+     "answer": [
+      9,
+      15
+     ],
+     "distractors": [
+      12,
+      14,
+      10,
+      25
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -369,44 +882,93 @@
    "id": "renal-w05-app-05a-q13",
    "source": "practice",
    "source_ref": "Written from the 2026-27 Session 05A slides",
-   "stem": "A 27-year-old man is evaluated for infertility. Semen analysis shows severely reduced sperm counts. Genetic testing finds an inactivating mutation in the follicle-stimulating hormone (FSH) receptor. Serum studies are below.\n\n[[labs 0]]\n\nImpaired spermatogenesis in this patient despite normal serum testosterone is best explained by reduced secretion of which product by which cell?",
+   "stem": "A 27-year-old man is evaluated for infertility. Semen analysis shows severely reduced sperm counts. Genetic testing finds an inactivating mutation in the follicle-stimulating hormone (FSH) receptor. Serum studies are below.\n\n[[labs 0]]\n\nImpaired spermatogenesis despite normal serum testosterone is best explained by reduced secretion of which product?",
    "choices": [
-    "Androgen-binding protein by Sertoli cells, lowering testosterone in the tubule lumen",
-    "Inhibin by Sertoli cells, removing feedback on the pituitary",
-    "Testosterone by interstitial cells adjacent to the capillaries",
-    "Activin by interstitial cells, slowing mitosis of spermatogonia",
-    "Fructose-rich fluid by the seminal vesicles, reducing sperm motility"
+    "Androgen-binding protein from Sertoli cells, so luminal testosterone is low",
+    "Inhibin from Sertoli cells, so feedback on pituitary FSH release is lost",
+    "Testosterone from interstitial cells, so less hormone diffuses into tubules",
+    "Activin from interstitial cells, so spermatogonia divide more slowly",
+    "Fructose-rich fluid from the seminal vesicles, so sperm lose motility"
    ],
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>FSH acts on Sertoli cells, which have FSH receptors. Under FSH, Sertoli cells synthesize androgen-binding protein (ABP), which binds testosterone and raises its concentration in the lumen of the seminiferous tubule. That high local testosterone is what sustains spermatogenesis.</p><p>With a nonfunctional FSH receptor, Leydig cells still respond to luteinizing hormone, so serum testosterone stays normal. But ABP output falls, intratubular testosterone is not concentrated, and sperm production drops. The high FSH reflects lost inhibin feedback, a consequence of the same defect rather than the cause of the low count.</p>",
-    "table": null,
+    "html": "<p>Spermatogenesis is driven by two pituitary hormones acting on two cells. <b>LH stimulates Leydig cells</b> to make testosterone, and <b>FSH stimulates Sertoli cells</b> to make <b>androgen-binding protein (ABP)</b>. ABP binds testosterone and <b>raises its level in the lumen of the seminiferous tubule</b>, and that high local level is what sustains spermatogenesis. Feedback runs back to the pituitary through testosterone and through <b>inhibin</b> from Sertoli cells.</p><p>In this man the FSH receptor does not work, so Sertoli cells cannot respond even though FSH is high. Leydig cells still respond to a normal LH, which is why <b>serum testosterone is normal</b>, but without ABP the testosterone is not concentrated in the tubule and sperm production falls.</p>",
+    "table": "<table><tr><th>Hormone</th><th>Target cell</th><th>Product</th><th>Feedback</th></tr><tr><td>LH</td><td>Leydig cell</td><td>Testosterone</td><td>Testosterone</td></tr><tr><td>FSH</td><td>Sertoli cell</td><td>Androgen-binding protein (plus inhibin, activin)</td><td>Inhibin</td></tr></table>",
     "why": [
      "",
-     "Loss of inhibin explains the high FSH level, but inhibin does not itself drive germ cell development.",
-     "Leydig cell output is intact here: luteinizing hormone and serum testosterone are both normal.",
-     "Activin and inhibin are Sertoli cell products, not interstitial cell products.",
-     "Seminal vesicle secretions are added after sperm are made and would not lower the count produced in the testis."
+     "Loss of inhibin explains the high FSH, but inhibin is a feedback signal and does not itself drive germ cell development.",
+     "Leydig output is intact here, since LH and serum testosterone are both normal.",
+     "Activin is a Sertoli cell product, not an interstitial cell product.",
+     "Seminal vesicle fluid is added after sperm are made and would not lower the number produced in the testis."
     ],
-    "takeaway": "FSH stimulates Sertoli cells to make androgen-binding protein, which keeps luminal testosterone high enough to sustain spermatogenesis.",
+    "takeaway": "FSH acts on Sertoli cells to make androgen-binding protein, which keeps luminal testosterone high enough for spermatogenesis even when serum testosterone is normal.",
     "topic": "Sertoli cells and androgen-binding protein",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Loss of inhibin explains the high FSH, but inhibin is a feedback signal and does not itself drive germ cell development.",
+      "if_right": "the question asked why his FSH level is elevated"
+     },
+     {
+      "choice": 2,
+      "why": "Leydig output is intact here, since LH and serum testosterone are both normal.",
+      "if_right": "a low LH or LH receptor defect with low serum testosterone"
+     },
+     {
+      "choice": 3,
+      "why": "Activin is a Sertoli cell product, not an interstitial cell product.",
+      "if_right": "the question asked which Sertoli product opposes inhibin"
+     },
+     {
+      "choice": 4,
+      "why": "Seminal vesicle fluid is added after sperm are made and would not lower the number produced in the testis.",
+      "if_right": "absent fructose and low semen volume with normal sperm production"
+     }
+    ],
+    "objective": "Describe the stages and hormonal regulation of spermatogenesis.",
+    "slides": {
+     "stem": [
+      17,
+      21
+     ],
+     "answer": [
+      17,
+      10
+     ],
+     "distractors": [
+      21,
+      14,
+      10,
+      32
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
     [
      [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
       "Testosterone",
-      "540 ng/dL (300-1,000)"
+      "540 ng/dL",
+      "300 to 1,000 ng/dL"
      ],
      [
       "Luteinizing hormone",
-      "5.0 mIU/mL (1.7-8.6)"
+      "5.0 mIU/mL",
+      "1.7 to 8.6 mIU/mL"
      ],
      [
       "FSH",
-      "18 mIU/mL (1.5-12.4)"
+      "18 mIU/mL",
+      "1.5 to 12.4 mIU/mL"
      ]
     ]
    ]
@@ -426,18 +988,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides single out spermiogenesis, the differentiation of spermatids into spermatozoa, as temperature sensitive. Heat exposure therefore yields sperm with defective heads and tails, the products of spermiogenesis.</p><p>Spermiogenesis involves no cell division. In the cap phase an acrosome forms over the condensing nucleus; in the tail phase a centriole forms the axoneme; in the maturation phase mitochondria wrap the axoneme in the midpiece, and Sertoli cells remove the excess cytoplasm.</p>",
+    "html": "<p><b>Spermiogenesis</b> is the final phase of spermatogenesis, the <b>differentiation of spermatids into spermatozoa without any cell division</b>, and it is <b>temperature sensitive</b>. It builds the sperm in steps: in the cap phase the <b>acrosome</b> forms over the condensing nucleus, in the tail phase a centriole forms the <b>axoneme</b>, and in the maturation phase <b>mitochondria wrap the axoneme</b> in the midpiece while Sertoli cells remove excess cytoplasm. A defect here therefore shows up as abnormal heads and tails rather than a lack of germ cells.</p><p>This man works beside a furnace, and his sperm have heads without a normal cap and disorganized midpieces. Both are products of spermiogenesis, the heat-sensitive step, which forms the acrosome and wraps mitochondria around the axoneme.</p>",
     "table": null,
     "why": [
-     "Mitosis of spermatogonia is the spermatogonial phase, not the differentiation step that shapes the head and tail.",
+     "Mitosis of spermatogonia is the spermatogonial phase, which does not shape the head or tail.",
      "Meiosis of spermatocytes reduces chromosome number but does not build an acrosome or midpiece.",
      "Androgen-binding protein supports spermatogenesis in general but is not a step of spermatid differentiation.",
      "Principal cells of the epididymis act on sperm after they leave the testis.",
      ""
     ],
-    "takeaway": "Spermiogenesis (acrosome, nuclear condensation, flagellum, midpiece mitochondria, cytoplasm removal) is temperature sensitive and involves no division.",
+    "takeaway": "Spermiogenesis, the temperature-sensitive differentiation of spermatids without division, forms the acrosome, condenses the nucleus, builds the flagellum and wraps mitochondria in the midpiece.",
     "topic": "Spermiogenesis",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Mitosis of spermatogonia is the spermatogonial phase, which does not shape the head or tail.",
+      "if_right": "a loss of germ cell numbers at the basement membrane"
+     },
+     {
+      "choice": 1,
+      "why": "Meiosis of spermatocytes reduces chromosome number but does not build an acrosome or midpiece.",
+      "if_right": "a defect in reducing the chromosome number of germ cells"
+     },
+     {
+      "choice": 2,
+      "why": "Androgen-binding protein supports spermatogenesis in general but is not a step of spermatid differentiation.",
+      "if_right": "a Sertoli cell failure to respond to FSH with low luminal testosterone"
+     },
+     {
+      "choice": 3,
+      "why": "Principal cells of the epididymis act on sperm after they leave the testis.",
+      "if_right": "a defect in sperm maturation and storage after leaving the testis"
+     }
+    ],
+    "objective": "Describe the stages and hormonal regulation of spermatogenesis.",
+    "slides": {
+     "stem": [
+      19
+     ],
+     "answer": [
+      19,
+      20
+     ],
+     "distractors": [
+      17,
+      17,
+      17,
+      27
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -456,18 +1058,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The pituitary receives two kinds of negative feedback from the testis. Testosterone from Leydig cells feeds back mainly against luteinizing hormone (LH), and inhibin from Sertoli cells feeds back against FSH. Sertoli cells also secrete activin, which has the opposite effect.</p><p>Here the Sertoli cells are damaged while testosterone and LH are normal, so Leydig function and its feedback are intact. Losing Sertoli cell inhibin removes the brake on FSH alone, which explains an isolated FSH rise.</p>",
-    "table": null,
+    "html": "<p>The testis talks back to the pituitary through two separate brakes. <b>GnRH</b> drives the anterior pituitary to release <b>LH, which stimulates Leydig cells</b> to make testosterone, and <b>FSH, which stimulates Sertoli cells</b>. <b>Testosterone</b> and <b>inhibin from Sertoli cells</b> are the negative feedback signals, and inhibin is the one aimed at FSH. Sertoli cells also secrete activin alongside inhibin.</p><p>In this man the <b>Sertoli cells are damaged</b> while the Leydig cells look normal, and testosterone and LH are normal. With Sertoli inhibin gone, the brake on FSH is released, which explains an <b>isolated FSH rise</b> with a normal LH.</p>",
+    "table": "<table><tr><th>Lesion</th><th>Testosterone</th><th>LH</th><th>FSH</th></tr><tr><td>Sertoli cell damage (inhibin lost)</td><td>Normal</td><td>Normal</td><td>High</td></tr><tr><td>Exogenous testosterone</td><td>High</td><td>Low</td><td>Low</td></tr><tr><td>FSH receptor defect</td><td>Normal</td><td>Normal</td><td>High</td></tr></table>",
     "why": [
      "Testosterone and LH are normal, so testosterone feedback is intact.",
-     "Activin stimulates rather than suppresses FSH, so losing it would not raise FSH.",
+     "Activin opposes inhibin, so losing it would not explain a rise in FSH.",
      "",
-     "Androgen-binding protein acts locally in the tubule and does not feed back on the pituitary.",
-     "Losing gonadotropin-releasing hormone would lower both LH and FSH, not raise FSH."
+     "Androgen-binding protein acts locally in the tubule and is not a pituitary feedback signal.",
+     "Losing GnRH would lower both LH and FSH, not raise FSH alone."
     ],
-    "takeaway": "Inhibin from Sertoli cells is the negative feedback on FSH; Sertoli damage raises FSH with normal LH and testosterone.",
+    "takeaway": "Inhibin from Sertoli cells is the negative feedback on FSH, so Sertoli damage raises FSH alone while testosterone feedback keeps LH normal.",
     "topic": "Hormonal regulation and inhibin",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Testosterone and LH are normal, so testosterone feedback is intact.",
+      "if_right": "Leydig cell failure with low testosterone and a high LH"
+     },
+     {
+      "choice": 1,
+      "why": "Activin opposes inhibin, so losing it would not explain a rise in FSH.",
+      "if_right": "the question asked which Sertoli product has the opposite effect to inhibin"
+     },
+     {
+      "choice": 3,
+      "why": "Androgen-binding protein acts locally in the tubule and is not a pituitary feedback signal.",
+      "if_right": "the question asked why intratubular testosterone is low"
+     },
+     {
+      "choice": 4,
+      "why": "Losing GnRH would lower both LH and FSH, not raise FSH alone.",
+      "if_right": "low LH, low FSH and low testosterone from hypothalamic failure"
+     }
+    ],
+    "objective": "Describe the stages and hormonal regulation of spermatogenesis.",
+    "slides": {
+     "stem": [
+      10,
+      14
+     ],
+     "answer": [
+      21,
+      10
+     ],
+     "distractors": [
+      21,
+      10,
+      17,
+      21
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -502,18 +1145,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The ejaculatory ducts form within the prostate from the union of the ductus deferens and the duct of the seminal vesicle. Blocking them stops both sperm and seminal vesicle fluid from reaching the urethra, leaving only the small prostatic and bulbourethral contribution.</p><p>The seminal vesicles secrete a fructose-rich fluid that makes up about 60 to 70 percent of seminal volume, so their loss explains both the low volume and the absent fructose. Histologically they are coiled glandular tubes with numerous thin, branching mucosal folds lined by tall simple or pseudostratified columnar secretory cells, surrounded by smooth muscle.</p>",
-    "table": null,
+    "html": "<p>The three accessory glands are told apart by structure and by what they add to semen. The <b>seminal vesicles</b> are coiled glandular tubes with <b>numerous thin, branching mucosal folds</b> lined by tall simple or pseudostratified columnar secretory cells, and they secrete a <b>fructose-rich fluid that makes up about 60% to 70% of seminal volume</b>. The prostate adds enzymatic secretions (PSA, acid phosphatase, citric acid), and the bulbourethral glands add lubricating mucus. The <b>ejaculatory ducts form within the prostate from the union of the ductus deferens and the seminal vesicle duct</b> and deliver semen to the urethra.</p><p>Obstruction of both ejaculatory ducts blocks sperm and seminal vesicle fluid at once, leaving <b>no sperm, a tiny volume and absent fructose</b>. The missing fluid is the product of the gland with the branching mucosal folds.</p>",
+    "table": "<table><tr><th>Gland</th><th>Histology</th><th>Secretion</th></tr><tr><td>Seminal vesicle</td><td>Coiled tube, many thin branching mucosal folds, tall columnar cells</td><td>Fructose-rich fluid, 60% to 70% of semen volume</td></tr><tr><td>Prostate</td><td>30 to 50 tubuloacinar glands in fibromuscular stroma; corpora amylacea</td><td>PSA, acid phosphatase, citric acid</td></tr><tr><td>Bulbourethral (Cowper)</td><td>Small paired lobulated glands of mucous acini; drain into proximal spongy urethra</td><td>Lubricating mucus</td></tr><tr><td>Glands of Littre</td><td>Small glands in the wall of the penile urethra</td><td>Mucus into the urethra</td></tr></table>",
     "why": [
-     "Tubuloacinar glands with corpora amylacea are the prostate, which adds enzymatic secretions, not fructose.",
-     "Mucous acini draining into the spongy urethra are bulbourethral glands, which add lubricating mucus.",
+     "Tubuloacinar glands with lamellated concretions are the prostate, which adds enzymatic secretions, not fructose.",
+     "Mucous acini draining into the spongy urethra are the bulbourethral glands, which add lubricating mucus.",
      "",
-     "Pseudostratified epithelium with stereocilia describes the epididymis, which stores sperm rather than making fructose.",
+     "A coiled duct with stereocilia is the epididymis, which stores sperm and makes no fructose.",
      "Glands of Littre secrete small amounts of mucus into the penile urethra."
     ],
-    "takeaway": "Seminal vesicles (highly folded mucosa, tall columnar cells) secrete fructose-rich fluid, about 60 to 70 percent of semen; their duct joins the ductus deferens to form the ejaculatory duct.",
+    "takeaway": "Seminal vesicles, with highly folded mucosa and tall columnar cells, supply the fructose-rich 60% to 70% of semen volume; their duct joins the ductus deferens to form the ejaculatory duct within the prostate.",
     "topic": "Seminal vesicles and ejaculatory ducts",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tubuloacinar glands with lamellated concretions are the prostate, which adds enzymatic secretions, not fructose.",
+      "if_right": "absent PSA and acid phosphatase in the ejaculate"
+     },
+     {
+      "choice": 1,
+      "why": "Mucous acini draining into the spongy urethra are the bulbourethral glands, which add lubricating mucus.",
+      "if_right": "the question asked which gland supplies lubricating mucus"
+     },
+     {
+      "choice": 3,
+      "why": "A coiled duct with stereocilia is the epididymis, which stores sperm and makes no fructose.",
+      "if_right": "the question asked where sperm mature and are stored"
+     },
+     {
+      "choice": 4,
+      "why": "Glands of Littre secrete small amounts of mucus into the penile urethra.",
+      "if_right": "the question asked which glands in the urethral wall secrete mucus"
+     }
+    ],
+    "objective": "Correlate the structure of accessory glands with their functions.",
+    "slides": {
+     "stem": [
+      31,
+      45
+     ],
+     "answer": [
+      32,
+      33
+     ],
+     "distractors": [
+      34,
+      36,
+      27,
+      42
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
@@ -548,20 +1232,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>In the flaccid state the helicine arteries are constricted and limit flow. During erection they relax, blood fills the endothelium-lined cavernous spaces, and the trabeculae expand.</p><p>The expanding spaces press against the dense tunica albuginea and compress the venous drainage, so blood stays in and the erection is maintained. A failure of that venous compression lets blood drain out despite good inflow, as in this patient.</p>",
+    "html": "<p>Erectile tissue is built of <b>endothelium-lined vascular (cavernous) spaces</b> separated by <b>fibromuscular trabeculae</b> of smooth muscle and elastic connective tissue, supplied by <b>helicine arteries</b> and enclosed by the dense <b>tunica albuginea</b>. In the flaccid state the helicine arteries constrict and limit flow. During erection they relax, blood fills and expands the cavernous spaces, and the expansion <b>compresses venous drainage</b>, which is what lets the erection be maintained.</p><p>This man fills normally but loses blood quickly despite filling, so inflow is fine and the failure is in holding blood in. The normal maintaining step is the expanded spaces compressing the veins against the tunica albuginea.</p>",
     "table": null,
     "why": [
-     "Helicine arteries constrict in the flaccid state; they relax during erection to let blood in.",
-     "Trabecular smooth muscle relaxes to allow filling; contraction would empty the spaces.",
+     "Helicine arteries constrict in the flaccid state and relax during erection to let blood in.",
+     "Trabecular smooth muscle relaxes to allow filling, and contraction would empty the spaces.",
      "",
      "Urethral gland mucus lubricates the urethra and plays no part in erection.",
-     "The ductus deferens moves sperm and does not contribute to erection."
+     "The ductus deferens moves sperm by peristalsis and does not contribute to erection."
     ],
-    "takeaway": "Helicine arteries relax, cavernous spaces fill and expand, and compression of venous drainage maintains erection.",
+    "takeaway": "During erection helicine arteries relax, cavernous spaces fill and expand, and compression of venous drainage maintains the erection.",
     "topic": "Erectile tissue",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Helicine arteries constrict in the flaccid state and relax during erection to let blood in.",
+      "if_right": "the question asked what keeps the penis flaccid"
+     },
+     {
+      "choice": 1,
+      "why": "Trabecular smooth muscle relaxes to allow filling, and contraction would empty the spaces.",
+      "if_right": "the question asked what ends an erection"
+     },
+     {
+      "choice": 3,
+      "why": "Urethral gland mucus lubricates the urethra and plays no part in erection.",
+      "if_right": "the question asked about the function of the glands of Littre"
+     },
+     {
+      "choice": 4,
+      "why": "The ductus deferens moves sperm by peristalsis and does not contribute to erection.",
+      "if_right": "the question asked how sperm are propelled during ejaculation"
+     }
+    ],
+    "objective": "Describe the histological organization of the penis.",
+    "slides": {
+     "stem": [
+      40,
+      41
+     ],
+     "answer": [
+      41,
+      55
+     ],
+     "distractors": [
+      41,
+      41,
+      42,
+      29
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/renal-w05-app-05a/q17_fig.jpg",
+     "slide": 41,
+     "caption": "Erectile tissue: cavernous spaces, smooth muscle trabeculae, helicine arteries and the tunica albuginea."
+    }
+   ]
   },
   {
    "id": "renal-w05-app-05a-q18",
@@ -578,18 +1309,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The blood-testis barrier is made of tight junctions between adjacent Sertoli cells, and it sits above the spermatogonia, not beneath them. That splits the epithelium into a basal compartment (spermatogonia, on the basement membrane) and an adluminal compartment (spermatocytes and spermatids, toward the lumen).</p><p>Antibody 1 targets spermatogonia (small, dark nuclei on the basement membrane). They are below the tight junctions, so a blood-borne antibody that crosses the interstitium and tunica propria reaches them. Antibody 2 targets late spermatids at the lumen, which are in the adluminal compartment and shielded. The barrier protects the germ cells that matter immunologically, the later stages, not every germ cell.</p>",
+    "html": "<p>The <b>blood-testis barrier</b> is a band of <b>tight junctions between adjacent Sertoli cells</b>, and it sits <b>above the spermatogonia, not beneath them</b>. It divides the seminiferous epithelium into a <b>basal compartment</b> (spermatogonia, on the basement membrane) and an <b>adluminal compartment</b> (spermatocytes and spermatids, toward the lumen), and it restricts movement between the two. Its purpose is to protect the developing germ cells of the adluminal compartment from immune exposure.</p><p>Antibody 1 targets <b>spermatogonia</b>, which lie below the tight junctions, so a blood-borne antibody that crosses the interstitium and tunica propria reaches them. Antibody 2 targets <b>late spermatids at the lumen</b>, which are in the shielded adluminal compartment, so only antibody 1 binds.</p>",
     "table": "<table><tr><th>Compartment</th><th>Germ cells</th><th>Reached by blood-borne antibody?</th></tr><tr><td>Basal (below Sertoli tight junctions)</td><td>Spermatogonia</td><td>Yes</td></tr><tr><td>Adluminal (above tight junctions)</td><td>Primary and secondary spermatocytes, spermatids</td><td>No, while the barrier is intact</td></tr></table>",
     "why": [
      "",
      "Late spermatids border the lumen, farthest from interstitial capillaries and fully shielded by the barrier.",
      "The barrier sits above the spermatogonia, so not every germ cell lies behind it.",
      "An intact barrier restricts movement of molecules such as antibodies between compartments, not only cells.",
-     "Spermatogonia are in the basal compartment; the adluminal compartment is the shielded one."
+     "Spermatogonia lie in the basal compartment; the adluminal compartment is the shielded one."
     ],
-    "takeaway": "Sertoli cell tight junctions sit above the spermatogonia: the basal compartment is exposed to blood, and only the adluminal compartment (spermatocytes, spermatids) is shielded.",
+    "takeaway": "Sertoli cell tight junctions sit above the spermatogonia, so the basal compartment is exposed to blood and only the adluminal compartment (spermatocytes, spermatids) is shielded.",
     "topic": "Blood-testis barrier compartments",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Late spermatids border the lumen, farthest from interstitial capillaries and fully shielded by the barrier.",
+      "if_right": "the barrier had been disrupted so adluminal cells were exposed"
+     },
+     {
+      "choice": 2,
+      "why": "The barrier sits above the spermatogonia, so not every germ cell lies behind it.",
+      "if_right": "both antibodies targeted adluminal cells such as spermatocytes and spermatids"
+     },
+     {
+      "choice": 3,
+      "why": "An intact barrier restricts movement of molecules such as antibodies between compartments, not only cells.",
+      "if_right": "the barrier had been broken by trauma before injection"
+     },
+     {
+      "choice": 4,
+      "why": "Spermatogonia lie in the basal compartment; the adluminal compartment is the shielded one.",
+      "if_right": "antibody 1 had targeted primary spermatocytes in the adluminal compartment"
+     }
+    ],
+    "objective": "Explain the organization and significance of the blood-testis barrier.",
+    "slides": {
+     "stem": [
+      12,
+      18
+     ],
+     "answer": [
+      12,
+      13
+     ],
+     "distractors": [
+      12,
+      12,
+      12,
+      12
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": []
   },
@@ -608,18 +1380,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Testosterone is a negative feedback signal on the hypothalamus and anterior pituitary. Injected testosterone shuts down gonadotropin release, so luteinizing hormone (LH) and follicle-stimulating hormone (FSH) both fall, as the labs show.</p><p>Without LH, Leydig cells stop making testosterone inside the testis; without FSH, Sertoli cells make less androgen-binding protein (ABP), which normally holds testosterone at a high level in the tubule lumen. Spermatogenesis depends on that high local level, not the serum level, so sperm production fails and the testes shrink even though serum testosterone is high. The strength and high libido reflect the serum level and are a distraction from the testicular picture.</p>",
-    "table": null,
+    "html": "<p>Spermatogenesis depends on a <b>high testosterone level inside the tubules</b>, not on the serum level. <b>LH drives Leydig cells</b> to make testosterone in the testis, and <b>FSH drives Sertoli cells</b> to make androgen-binding protein, which holds that testosterone at a high level in the lumen. <b>Testosterone is a negative feedback signal</b> on the hypothalamus and pituitary, alongside inhibin.</p><p>Injected testosterone shuts down gonadotropin release, so his <b>LH and FSH are both suppressed</b>. Without LH the Leydig cells stop making testosterone locally, and without FSH Sertoli cells make less ABP, so <b>intratubular testosterone falls</b> and sperm production fails even though the serum level is high. His strength and libido reflect the serum level and are a distraction from the testicular picture.</p>",
+    "table": "<table><tr><th>State</th><th>Serum testosterone</th><th>LH</th><th>FSH</th><th>Sperm production</th></tr><tr><td>Normal</td><td>Normal</td><td>Normal</td><td>Normal</td><td>Normal</td></tr><tr><td>Exogenous testosterone</td><td>High</td><td>Low</td><td>Low</td><td>Low</td></tr><tr><td>Sertoli cell damage</td><td>Normal</td><td>Normal</td><td>High</td><td>Low</td></tr></table>",
     "why": [
      "ABP binds and concentrates testosterone in the lumen to support spermatogenesis; it does not block germ cells.",
-     "Inhibin is a Sertoli cell product that feeds back on FSH at the pituitary; it does not act on spermatogonia.",
-     "Nothing on the barrier links testosterone to tight junction breakdown; the low gonadotropins explain the picture.",
+     "Inhibin is a Sertoli cell feedback signal on FSH at the pituitary; it does not act on spermatogonia.",
+     "Nothing links testosterone to Sertoli tight junction breakdown; the suppressed gonadotropins explain the picture.",
      "",
      "Serum testosterone does reach the testis; the problem is that the local level made by Leydig cells and held by ABP falls."
     ],
     "takeaway": "Spermatogenesis needs high intratubular testosterone (Leydig cells under LH, held by Sertoli ABP under FSH); exogenous testosterone suppresses LH and FSH and lowers it.",
     "topic": "Intratesticular testosterone and feedback",
-    "subject": "Anatomy and Histology"
+    "subject": "Anatomy and Histology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ABP binds and concentrates testosterone in the lumen to support spermatogenesis; it does not block germ cells.",
+      "if_right": "the question asked how Sertoli cells raise luminal testosterone"
+     },
+     {
+      "choice": 1,
+      "why": "Inhibin is a Sertoli cell feedback signal on FSH at the pituitary; it does not act on spermatogonia.",
+      "if_right": "the question asked what selectively suppresses FSH release"
+     },
+     {
+      "choice": 2,
+      "why": "Nothing links testosterone to Sertoli tight junction breakdown; the suppressed gonadotropins explain the picture.",
+      "if_right": "scrotal trauma followed by antisperm antibodies"
+     },
+     {
+      "choice": 4,
+      "why": "Serum testosterone does reach the testis; the problem is that the local level made by Leydig cells and held by ABP falls.",
+      "if_right": "the question asked why serum testosterone cannot replace intratubular testosterone"
+     }
+    ],
+    "objective": "Describe the stages and hormonal regulation of spermatogenesis.",
+    "slides": {
+     "stem": [
+      17,
+      21
+     ],
+     "answer": [
+      21,
+      17
+     ],
+     "distractors": [
+      17,
+      21,
+      12,
+      14
+     ]
+    },
+    "deck": "05A Histology of the Male Reproductive System",
+    "deck_year": "2026-27"
    },
    "figures": [],
    "labs": [
