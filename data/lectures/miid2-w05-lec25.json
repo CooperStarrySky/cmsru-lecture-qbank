@@ -85,10 +85,10 @@
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A patient with an infected prosthetic device is treated with an agent reported as susceptible, at standard doses, yet the infection persists. The laboratory repeats testing and confirms the same result. Imaging and operative findings show a thick layer of organisms encased in matrix adherent to the device surface.\n\nWhich limitation of the reported laboratory value best explains this outcome?",
    "choices": [
-    "It is measured at 37 degrees Celsius",
+    "It is measured at 35 degrees Celsius",
     "It does not reflect biofilm or efflux mechanisms",
     "It is reported in mg/L rather than in micromoles per liter",
-    "It requires 18 to 24 hours of incubation",
+    "It requires 16 to 20 hours of incubation",
     "It is determined by broth microdilution"
    ],
    "answer": 1,
@@ -225,7 +225,7 @@
    "id": "miid2-w05-lec25-q04",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
-   "stem": "A 58-year-old woman is scheduled for an elective operation. She has no active infection, no allergies, and normal organ function. The surgical team plans a single intravenous dose of an agent active against common skin flora, given within 60 minutes before the incision.\n\nWhich statement best describes this use of the drug?",
+   "stem": "A 58-year-old woman is scheduled for an elective operation. She has no active infection, no allergies, and normal organ function. The surgical team plans a single intravenous dose of an agent active against common skin flora, given shortly before the incision.\n\nWhich statement best describes this use of the drug?",
    "choices": [
     "Directed therapy guided by susceptibility results",
     "Prophylaxis to prevent surgical site infection at a high-risk time",
@@ -367,6 +367,156 @@
    "id": "miid2-w05-lec25-q06",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A reference laboratory tests a Klebsiella pneumoniae isolate from a urine culture. Its MIC for an oral agent is 1 mg/L. The laboratory notes that wild-type isolates of this species almost never exceed 0.25 mg/L, so this isolate lies above the epidemiological cutoff value (ECOFF). The clinical breakpoint for susceptibility at the standard dose is 2 mg/L or lower.\n\nWhich interpretation of this result is most accurate?",
+   "choices": [
+    "The isolate is resistant because it exceeds the ECOFF",
+    "The isolate likely has an acquired mechanism yet is categorized susceptible",
+    "The ECOFF replaces the breakpoint for urinary isolates",
+    "The isolate is wild type because it is below the breakpoint",
+    "The MIC cannot be interpreted without a zone diameter"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>An <b>epidemiological cutoff value (ECOFF)</b> separates organisms with a <b>wild-type</b> susceptibility distribution from those <b>likely to have an acquired resistance mechanism</b>. It does <b>not by itself establish clinical susceptibility</b>, because effective exposure and clinical outcomes must also be considered.</p><p>A <b>clinical breakpoint</b> is the threshold that links the MIC to the probability of success at a specified dose. This isolate sits above the ECOFF (likely non-wild-type) but at or below the clinical breakpoint, so it is still reported susceptible at the standard dose. The two cutoffs answer different questions.</p>",
+    "table": "<table><tr><th>Cutoff</th><th>Question it answers</th></tr><tr><td>ECOFF</td><td>Wild type, or likely acquired resistance mechanism?</td></tr><tr><td>Clinical breakpoint</td><td>Likely to succeed at a specified dose (S, I, R)?</td></tr></table>",
+    "why": [
+     "Exceeding the ECOFF suggests an acquired mechanism; resistance is decided by the clinical breakpoint.",
+     "",
+     "The ECOFF never replaces a clinical breakpoint at any site.",
+     "Being below the breakpoint says nothing about wild type; the ECOFF does that.",
+     "An MIC is interpreted against MIC breakpoints; zone diameters belong to disk diffusion."
+    ],
+    "takeaway": "An ECOFF separates wild-type isolates from those likely carrying acquired resistance, while the clinical breakpoint links the MIC to likely success at a specified dose.",
+    "topic": "Epidemiological cutoff versus clinical breakpoint",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A 59-year-old man with methicillin-resistant Staphylococcus aureus (MRSA) bacteremia from an infected catheter has improved on intravenous vancomycin. To allow discharge, a covering clinician writes for oral vancomycin at the same total daily amount, reasoning that the isolate is susceptible and the drug is unchanged. Creatinine is 0.9 mg/dL (normal 0.6-1.2).\n\nWhy is this switch inappropriate?",
+   "choices": [
+    "Oral vancomycin is inactivated by gastric acid",
+    "The oral dose must be doubled to match the IV dose",
+    "Oral vancomycin is barely absorbed and stays in the gut",
+    "Oral vancomycin is extensively metabolized by the liver",
+    "The isolate becomes resistant once the route changes"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Bioavailability</b> is the fraction of a dose that reaches the systemic circulation unchanged, and IV dosing is complete by definition. <b>Oral vancomycin has low systemic absorption</b> and acts mainly in the <b>intestinal lumen</b>, so it <b>does not provide dependable treatment of a bloodstream infection</b>.</p><p>A susceptible MIC means nothing if the drug never reaches the blood. The syllabus adds a caveat: inflamed intestinal mucosa can allow significant absorption, so low usual absorption is not an absolute safety guarantee.</p>",
+    "table": null,
+    "why": [
+     "The problem is lack of absorption across the gut wall, not acid destruction.",
+     "No oral dose gives dependable blood levels, so doubling does not fix it.",
+     "",
+     "Vancomycin is not extensively metabolized by the liver; it is hydrophilic and renally cleared.",
+     "Changing the route does not change the isolate's susceptibility."
+    ],
+    "takeaway": "Oral vancomycin is minimally absorbed and acts in the intestinal lumen, so it does not reliably treat a bloodstream infection.",
+    "topic": "Oral vancomycin and systemic infection",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q08",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A 64-year-old man who takes simvastatin daily is prescribed clarithromycin for a respiratory infection. Ten days later he reports diffuse muscle aches and weakness and dark urine. Creatine kinase is 9,800 U/L (normal 40-200), and creatinine is 1.5 mg/dL (normal 0.6-1.2). He has not changed his simvastatin dose.\n\nWhich mechanism best explains this adverse effect?",
+   "choices": [
+    "Clarithromycin induction of CYP3A4 lowering statin levels",
+    "Direct muscle toxicity of clarithromycin itself",
+    "Additive kidney toxicity from two nephrotoxic drugs",
+    "Chelation of simvastatin by clarithromycin in the gut",
+    "Clarithromycin inhibition of CYP3A4 raising statin levels"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Clarithromycin inhibits CYP3A4</b> and can <b>increase concentrations of susceptible substrates</b> such as <b>simvastatin</b>. Higher statin exposure raises the risk of <b>myopathy or rhabdomyolysis</b>, which fits his muscle pain, dark urine and very high creatine kinase. This is a pharmacokinetic interaction: the statin dose did not change, its exposure did.</p><p>Enzyme <b>induction</b> is the opposite effect (rifampin) and lowers partner drug levels. The syllabus notes that azithromycin has less CYP3A4 inhibition than clarithromycin, so check the actual agent.</p>",
+    "table": null,
+    "why": [
+     "Induction lowers partner drug levels; clarithromycin is an inhibitor.",
+     "The muscle injury comes from raised statin exposure, not a direct macrolide effect.",
+     "The kidney injury here follows muscle breakdown; neither drug is the classic nephrotoxic pair.",
+     "Cation chelation affects fluoroquinolones and tetracyclines, not this pair.",
+     ""
+    ],
+    "takeaway": "Clarithromycin inhibits CYP3A4 and raises levels of substrates such as simvastatin, risking myopathy or rhabdomyolysis.",
+    "topic": "Metabolic inhibition by a macrolide",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q09",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A community hospital laboratory reports susceptibility for a Escherichia coli isolate by disk diffusion. The report lists a zone of inhibition of 24 mm for one agent, interpreted as susceptible. A student converts the zone into a drug level, concluding that the patient's serum concentration must be at least 24 mg/L.\n\nWhich statement best corrects the student?",
+   "choices": [
+    "Disk diffusion reports the MIC directly in mg/L",
+    "Disk diffusion requires broth incubation at 37 degrees",
+    "A zone of 24 mm means the isolate is resistant",
+    "The zone is read against its own diameter breakpoints only",
+    "Larger zones always mean higher drug levels in the patient"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Disk diffusion</b> measures the <b>diameter of the zone of growth inhibition</b> around an antibiotic disk. The zone is interpreted with <b>method-specific diameter breakpoints</b>; it <b>does not directly report an MIC or the drug concentration in the patient</b>.</p><p>Broth microdilution remains the gold standard for an MIC, and results from different methods can differ. No laboratory susceptibility number is the patient's drug level.</p>",
+    "table": null,
+    "why": [
+     "Disk diffusion gives a zone diameter, not an MIC.",
+     "Disk diffusion is an agar method, not a broth one.",
+     "The report already interpreted this zone as susceptible.",
+     "",
+     "Zone size reflects in vitro inhibition, not the patient's serum concentration."
+    ],
+    "takeaway": "Disk diffusion gives a zone diameter interpreted against diameter breakpoints; it does not report an MIC or the patient's drug level.",
+    "topic": "Disk diffusion versus an MIC",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A 55-year-old man with a susceptible Klebsiella liver abscess has received appropriate intravenous ceftriaxone for 5 days. He is hemodynamically stable but still has daily fevers to 38.6 °C. Leukocyte count is 13,000/mm3 (normal 4,500-11,000). Repeat imaging shows the abscess unchanged at 6 cm and not yet drained. A team member suggests adding vancomycin and an antifungal.\n\nWhat is the best next step?",
+   "choices": [
+    "Add vancomycin and an antifungal agent",
+    "Switch to a carbapenem for broader coverage",
+    "Reassess the source and arrange drainage of the abscess",
+    "Stop all antibiotics to obtain new cultures",
+    "Continue the regimen unchanged and recheck in a week"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p><b>Persistent fever should prompt reassessment</b> of the diagnosis, susceptibility, exposure, infection site, <b>source control</b>, complications and adherence. Even in a stable patient, <b>lack of expected improvement leads to a structured review rather than automatic addition of antibiotics</b>.</p><p>An <b>abscess</b> has poor perfusion, a high bacterial burden and low drug penetration, so it needs <b>drainage</b> in addition to an active drug. The isolate is susceptible and the drug is appropriate; the undrained 6 cm collection is the reason for failure.</p>",
+    "table": null,
+    "why": [
+     "Adding drugs without a reason adds toxicity and does not drain the abscess.",
+     "Broader coverage does not fix poor penetration into an undrained abscess.",
+     "",
+     "Stopping an appropriate drug in a febrile patient with an abscess is unsafe.",
+     "Waiting a week leaves the undrained source unaddressed."
+    ],
+    "takeaway": "Persistent fever on an appropriate antibiotic calls for structured reassessment, including source control such as abscess drainage, rather than adding antibiotics.",
+    "topic": "Structured review when a patient is not improving",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "Two antibiotic pairs are tested against different organisms. Pair 1 is a cell wall-active agent plus an aminoglycoside against an enterococcus: neither drug kills the organism alone, but together they are bactericidal because wall damage increases intracellular uptake of the second drug. Pair 2 is a cell wall-active agent plus a bacteriostatic protein synthesis inhibitor against a pneumococcus, and killing is less than with the cell wall agent alone.\n\nWhich explanation accounts for the result with pair 2?",
    "choices": [
     "The second drug increases uptake of the first into the cell",
@@ -438,7 +588,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q07",
+   "id": "miid2-w05-lec25-q12",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A clinical isolate is tested by gradient diffusion and the laboratory reports minimum inhibitory concentrations for five agents, in mg/L. A student concludes that the drug with the numerically lowest value must be the most effective choice for this patient.\n\n[[labs 0]]\n\nWhich statement best corrects the student's reasoning?",
@@ -514,7 +664,7 @@
      ],
      [
       "Drug B",
-      "3"
+      "4"
      ],
      [
       "Drug C",
@@ -532,7 +682,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q08",
+   "id": "miid2-w05-lec25-q13",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A 68-year-old man with chronic kidney disease is admitted with Gram-negative bacteremia, and gentamicin is added to his regimen. The pharmacy asks how the dosing interval should be set. Review of the drug shows that it is hydrophilic, has a low volume of distribution, undergoes minimal hepatic metabolism, and penetrates the central nervous system poorly.\n\nWhich property of this drug is most relevant to lengthening the dosing interval in this patient?",
@@ -607,7 +757,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q09",
+   "id": "miid2-w05-lec25-q14",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A 45-year-old man with type 1 diabetes has a destructive lesion of the distal phalanx of the great toe on radiograph, and bone biopsy grows an oxidase-positive Gram-negative rod reported as susceptible to levofloxacin. He is started on intravenous therapy. At steady state the serum concentration of the drug is 40 mg/L. The teaching table for this drug lists a bone to serum ratio of 0.75.\n\nWhich value best estimates the drug concentration at the site of infection?",
@@ -681,7 +831,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q10",
+   "id": "miid2-w05-lec25-q15",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "An infected patient is receiving a cell wall-active agent. The team considers giving the same total daily amount as fewer, larger doses. Laboratory work with this drug shows that raising the concentration beyond about four times the organism's minimum inhibitory concentration does not increase the rate or extent of killing, and that killing correlates with how long free drug stays above that value.\n\nWhich change in the regimen would best improve killing?",
@@ -755,7 +905,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q11",
+   "id": "miid2-w05-lec25-q16",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A patient with Gram-negative sepsis is to receive an aminoglycoside. The service uses an extended-interval regimen with a single large daily dose of 7 mg/kg, with a random level drawn between 6 and 14 hours after the dose to choose the interval from a nomogram. A trainee worries that drug concentrations will fall below the organism's minimum inhibitory concentration before the next dose.\n\nWhich property of this drug class best addresses that concern?",
@@ -830,10 +980,10 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q12",
+   "id": "miid2-w05-lec25-q17",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
-   "stem": "A 45-year-old man with methicillin-susceptible Staphylococcus aureus bacteremia has had negative blood cultures after 3 days of oxacillin 2 g intravenously every 4 hours. The team proposes lengthening the interval to every 6 hours for convenience. The reference table lists the post-antibiotic effect of this drug class against Gram-positive organisms as roughly 2 hours.\n\nWhich action is most appropriate?",
+   "stem": "A 45-year-old man with methicillin-susceptible Staphylococcus aureus bacteremia has had negative blood cultures after 3 days of oxacillin 2 g intravenously every 4 hours. The team proposes lengthening the interval to every 6 hours for convenience. The reference table lists the post-antibiotic effect of this drug class against Gram-positive organisms as modest.\n\nWhich action is most appropriate?",
    "choices": [
     "Stop therapy now that blood cultures are negative",
     "Lengthen the interval, since the effect lasts beyond 6 hours",
@@ -904,7 +1054,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec25-q13",
+   "id": "miid2-w05-lec25-q18",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "Two antibiotics have identical total serum concentrations in a patient and identical minimum inhibitory concentrations against the infecting organism. Drug 1 is bound to plasma proteins to a high degree, while drug 2 is bound only slightly. Both drugs reach the infected tissue in proportion to their unbound fraction.\n\nWhich statement best predicts their relative antibacterial activity?",
@@ -973,7 +1123,97 @@
    "figures": []
   },
   {
-   "id": "miid2-w05-lec25-q14",
+   "id": "miid2-w05-lec25-q19",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A 70-year-old woman with MRSA bacteremia from a skin abscess is doing well on daptomycin, to which the isolate is susceptible. On day 6 she develops new fever, a productive cough and a right lower lobe consolidation, and sputum grows MRSA with the same susceptibility pattern. Her daptomycin dose and kidney function are unchanged. Creatinine is 0.8 mg/dL (normal 0.6-1.2).\n\nWhich factor best explains failure of daptomycin to control the pneumonia?",
+   "choices": [
+    "Daptomycin cannot cross into lung tissue",
+    "The MRSA acquired daptomycin resistance in the lung",
+    "Pulmonary surfactant inhibits daptomycin activity",
+    "Daptomycin requires a peak eight to ten times the MIC",
+    "Lung infection expands daptomycin's volume of distribution"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Drug delivery is not the only site question: <b>local substances can alter activity even when drug reaches the tissue</b>. <b>Pulmonary surfactant inhibits daptomycin</b>, which makes it <b>unsuitable for routine treatment of alveolar pneumonia</b>, even though it works for bacteremia and skin infection.</p><p>The decisive clues are a <b>susceptible</b> isolate with an unchanged pattern, a stable dose and kidney function, and failure only at the <b>alveolar</b> site. A switch to a drug active in the lung is needed.</p>",
+    "table": null,
+    "why": [
+     "The teaching point is inactivation at the site, not failure to reach it.",
+     "The sputum isolate has the same susceptibility pattern, so no new resistance is shown.",
+     "",
+     "A peak-to-MIC target of 8 to 10 belongs to aminoglycosides.",
+     "Nothing suggests sepsis-related volume expansion, and it would not explain site-specific failure."
+    ],
+    "takeaway": "Pulmonary surfactant inhibits daptomycin, so it is unsuitable for alveolar pneumonia even when the isolate is susceptible.",
+    "topic": "Site-specific inactivation in the lung",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q20",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A stewardship pharmacist reviews regrowth curves of Pseudomonas aeruginosa after brief exposure to four drugs, followed by drug removal. After exposure to ceftazidime, bacteria regrow almost immediately. After exposure to tobramycin, ciprofloxacin and a fourth cell wall-active drug, regrowth is delayed for several hours compared with an untreated control.\n\nWhich drug is most likely the fourth agent?",
+   "choices": [
+    "Meropenem",
+    "Oxacillin",
+    "Cefazolin",
+    "Piperacillin",
+    "Ampicillin"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The <b>post-antibiotic effect (PAE)</b> is the delay in regrowth after the drug is removed, compared with an untreated control. Drugs that block protein or DNA synthesis (aminoglycosides, fluoroquinolones) leave a <b>prolonged PAE against Gram-negatives</b>, while <b>beta-lactams</b> leave <b>none or only a brief one against Gram-negatives</b>, as ceftazidime shows here.</p><p><b>Carbapenems are the exception</b>: meropenem and imipenem produce a PAE against Gram-negative rods (about 2 to 9 hours) despite acting on the cell wall.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Oxacillin is a penicillin with no meaningful Gram-negative PAE, and it is not active against Pseudomonas.",
+     "Cefazolin is a cephalosporin with no Gram-negative PAE.",
+     "Piperacillin is a penicillin; like other non-carbapenem beta-lactams it leaves little Gram-negative PAE.",
+     "Ampicillin behaves like other penicillins, with no meaningful Gram-negative PAE."
+    ],
+    "takeaway": "Beta-lactams have little or no post-antibiotic effect against Gram-negatives, with carbapenems as the exception.",
+    "topic": "The carbapenem exception for post-antibiotic effect",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q21",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 25 slides",
+   "stem": "A 72-year-old woman with Pseudomonas pneumonia develops acute kidney injury on day 3, with creatinine rising from 0.9 to 2.4 mg/dL (normal 0.6-1.2). She is receiving cefepime every 8 hours. A resident proposes keeping each dose the same and lengthening the interval to every 36 hours, the way the team extends aminoglycoside intervals in kidney failure.\n\nWhat is the main problem with this plan?",
+   "choices": [
+    "Cefepime is cleared by the liver and needs no change",
+    "Longer intervals would raise the peak to toxic levels",
+    "Cefepime should be stopped as soon as creatinine rises",
+    "Long gaps would drop fT>MIC for a time-dependent drug",
+    "Kidney injury lowers cefepime levels, so dose should rise"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>For renally eliminated drugs, kidney injury reduces clearance, raises exposure and prolongs half-life, so the regimen must change. The syllabus adds that <b>the PD goal affects the choice</b>: excessive interval extension may <b>compromise time above the MIC</b>, while a peak-associated regimen may need an adequate individual dose with a longer interval.</p><p><b>Cefepime is a beta-lactam</b>, so killing tracks <b>fT>MIC</b>. A 36-hour gap leaves long stretches below the MIC. A reduced dose with a preserved, reasonable interval fits a time-dependent drug better; interval extension fits aminoglycosides. Serum creatinine can also lag an abrupt change in clearance.</p>",
+    "table": null,
+    "why": [
+     "Most beta-lactams, cefepime included, are renally cleared.",
+     "Same doses at longer intervals do not raise the peak; the problem is time below the MIC.",
+     "An active drug is adjusted for kidney function, not stopped automatically.",
+     "",
+     "Reduced clearance raises exposure, so the dose should not rise."
+    ],
+    "takeaway": "Renal adjustment follows the PD goal: time-dependent beta-lactams keep time above MIC (smaller doses, sensible interval), while peak-dependent aminoglycosides get longer intervals.",
+    "topic": "Renal adjustment depends on the PD goal",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec25-q22",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A 66-year-old man in the intensive care unit has Pseudomonas aeruginosa pneumonia. The isolate's ceftazidime MIC is 8 mg/L. The team models three ceftazidime regimens that each deliver 6 g per day and reports free (unbound) drug levels:\n\nA pharmacist notes that regimen 1 exceeds a peak-to-MIC ratio of 10.\n\nRegimen 1: 6 g once daily over 30 minutes; free peak 240 mg/L; free level above 8 mg/L for 7 of 24 hours.Regimen 2: 2 g every 8 hours over 30 minutes; free peak 80 mg/L; above 8 mg/L for 4 of each 8 hours.Regimen 3: 2 g every 8 hours infused over 4 hours; free peak 35 mg/L; above 8 mg/L for 7 of each 8 hours.\n\nWhich regimen is most likely to kill this organism best, and why?",
@@ -1043,7 +1283,7 @@
    "figures": []
   },
   {
-   "id": "miid2-w05-lec25-q15",
+   "id": "miid2-w05-lec25-q23",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
    "stem": "A 38-year-old man has osteomyelitis of the calcaneus 3 weeks after stepping on a nail through his sneaker. Bone biopsy grows Pseudomonas aeruginosa, susceptible to levofloxacin with an MIC of 2 mg/L, and he is started on levofloxacin. There is no abscess or retained foreign body. Peak serum levofloxacin is 8 mg/L, and the trough falls below 2 mg/L for part of each day. The reference bone-to-serum ratio for levofloxacin is 0.75. After 2 weeks he has improved only slightly. A resident proposes giving the same daily amount as smaller doses more often so the level never drops below the MIC.\n\nWhich adjustment is most likely to improve killing at the site of infection?",

@@ -8,66 +8,65 @@
   {
    "id": "miid2-w07-lec37-q01",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
-   "stem": "A 24-year-old woman is brought to the emergency department 9 days after returning from a trip to Nigeria, where she did not take prophylaxis. She has had daily fevers for 4 days and today became confused and had a seizure. Temperature is 40.1 C (104.2 F). A thin smear shows 12% of red blood cells infected, many with two or more small ring forms, some rings sitting at the edge of the cell, and a few crescent-shaped gametocytes.\n\nWhich of the following best explains her neurologic findings?",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A research group engineers a mosquito strain that cannot be infected when it feeds on a person with malaria. Mosquitoes of the normal strain become infected when they feed on the same person. The defect blocks the parasite at the first step of its development inside the mosquito.\n\nWhich parasite stage, taken up from human blood, is the engineered mosquito unable to support?",
    "choices": [
-    "Hypnozoites reactivating within hepatocytes",
-    "Immune complex deposition within small cerebral vessel walls",
-    "Hemoglobinuria causing acute kidney injury",
-    "Direct invasion of neurons by sporozoites",
-    "Infected red cells adhering to capillary endothelium"
+    "Sporozoites",
+    "Merozoites",
+    "Ring-form trophozoites",
+    "Hepatic schizonts",
+    "Gametocytes"
    ],
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p><i>P. falciparum</i> is the species that kills, and its virulence comes from what it does to the red cell surface. It places <b>PfEMP1</b> on infected red cells, which permits <b>cytoadherence</b>: infected cells stick to the endothelium of peripheral capillaries and sludge, blocking blood flow. Falciparum also invades red cells of every age and lets several merozoites enter one cell, so it multiplies fast and parasitemia climbs. When the sludging happens in the brain, the result is <b>cerebral malaria</b>, with abnormal behavior, confusion, obtundation and seizures. In this patient, 12% parasitemia, multiple rings per cell, <b>applique</b> forms at the cell edge and banana-shaped gametocytes identify falciparum, and her confusion and seizure come from microvascular obstruction. Untreated falciparum is fatal, so this picture is an emergency.</p>",
-    "table": null,
+    "html": "<p>The Plasmodium life cycle moves between mosquito and human, and each handoff uses a specific stage. The female <i>Anopheles</i> mosquito injects <b>sporozoites</b>, which travel in the blood to liver cells, replicate as schizonts and release <b>merozoites</b> when the liver cells rupture. Merozoites infect red cells and become ring-form (immature) trophozoites, then mature trophozoites and schizonts that rupture to infect more red cells. Some ring forms instead differentiate into the sexual stage, the <b>gametocytes</b>. Gametocytes are the stage <b>ingested by the mosquito</b> when it feeds, so they are the first stage the parasite needs inside the mosquito. A mosquito that cannot support gametocytes therefore cannot become infected, which is also why artemisinins, by reducing gametocyte carriage, help limit transmission.</p>",
+    "table": "<table><tr><th>Stage</th><th>Where it is</th></tr><tr><td>Sporozoite</td><td>Injected by the mosquito, travels to liver</td></tr><tr><td>Schizont (liver)</td><td>Replicates in hepatocytes</td></tr><tr><td>Merozoite</td><td>Released from liver or red cells, infects red cells</td></tr><tr><td>Ring-form trophozoite</td><td>Early stage inside red cells</td></tr><tr><td>Gametocyte</td><td>Sexual stage in blood, ingested by the mosquito</td></tr></table>",
     "why": [
-     "Falciparum forms no hypnozoites; liver dormancy belongs to P. vivax and P. ovale.",
-     "Cerebral malaria comes from infected red cells adhering to and blocking cerebral capillaries, not from immune complex deposits.",
-     "Hemoglobinuria (blackwater fever) injures the kidney, not the brain.",
-     "Sporozoites travel from the bite to liver cells, not into neurons.",
+     "Sporozoites are what the mosquito injects, not what it takes up.",
+     "Merozoites infect human red cells and do not continue the cycle in the mosquito.",
+     "Ring forms are the early stage inside human red cells, not the stage the mosquito uses.",
+     "Liver schizonts sit in hepatocytes and are not in the blood meal.",
      ""
     ],
-    "takeaway": "P. falciparum PfEMP1 makes infected red cells adhere to capillary endothelium, causing microvascular obstruction and cerebral malaria.",
-    "topic": "P. falciparum virulence and cerebral malaria",
+    "takeaway": "Gametocytes, the sexual blood stage of Plasmodium, are ingested by the Anopheles mosquito, while sporozoites are the stage it injects.",
+    "topic": "Malaria life cycle",
     "subject": "Microbiology",
     "objective": "Clinical manifestations, diagnosis and treatment",
     "rows": [
      {
       "choice": 0,
-      "why": "Falciparum forms no hypnozoites; liver dormancy belongs to P. vivax and P. ovale.",
-      "if_right": "a relapse months after travel with Schuffner dots on the smear"
+      "why": "Sporozoites are what the mosquito injects, not what it takes up.",
+      "if_right": "a block of the stage the mosquito injects that travels to hepatocytes"
      },
      {
       "choice": 1,
-      "why": "Cerebral malaria comes from infected red cells adhering to and blocking cerebral capillaries, not from immune complex deposits.",
-      "if_right": "renal involvement, such as nephrotic syndrome in a patient with P. malariae"
+      "why": "Merozoites infect human red cells and do not continue the cycle in the mosquito.",
+      "if_right": "a block of the stage released from ruptured liver schizonts to invade red cells"
      },
      {
       "choice": 2,
-      "why": "Hemoglobinuria (blackwater fever) injures the kidney, not the brain.",
-      "if_right": "dark urine and acute renal failure rather than confusion and seizure"
+      "why": "Ring forms are the early stage inside human red cells, not the stage the mosquito uses.",
+      "if_right": "a block of the earliest red cell stage, seen as rings on a thin smear"
      },
      {
       "choice": 3,
-      "why": "Sporozoites travel from the bite to liver cells, not into neurons.",
-      "if_right": "a mosquito bite delivering the stage that travels through blood to hepatocytes"
+      "why": "Liver schizonts sit in hepatocytes and are not in the blood meal.",
+      "if_right": "a drug acting on the stage that replicates in hepatocytes after the bite"
      }
     ],
     "slides": {
      "stem": [
-      20,
-      21
+      13
      ],
      "answer": [
-      20,
-      18
+      13,
+      14
      ],
      "distractors": [
-      12,
-      23,
-      18,
+      11,
+      11,
+      13,
       11
      ]
     },
@@ -75,16 +74,16 @@
    },
    "figures": [
     {
-     "image": "img/miid2-w07-lec37/slide_20.jpg",
-     "slide": 20,
-     "caption": "Lecture 37 slides (2025-26) · Page 20"
+     "image": "img/miid2-w07-lec37/slide_13.jpg",
+     "slide": 13,
+     "caption": "Lecture 37 slides (2025-26) · Page 13"
     }
    ]
   },
   {
    "id": "miid2-w07-lec37-q02",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 40-year-old man returning from Ghana has fever, chills and myalgias. The laboratory prepares two Giemsa-stained preparations from the same blood sample. In the first, the red cells have been lysed and parasites are seen scattered between white cells. In the second, intact red cells are spread in a single layer.\n\nWhat is the second preparation used for that the first cannot provide?",
    "choices": [
     "Detecting low-level parasitemia with higher sensitivity",
@@ -158,7 +157,113 @@
   {
    "id": "miid2-w07-lec37-q03",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 24-year-old woman is brought to the emergency department 9 days after returning from a trip to Nigeria, where she did not take prophylaxis. She has had daily fevers for 4 days and today became confused and had a seizure. Temperature is 40.1 C (104.2 F). A thin smear shows 12% of red blood cells infected, many with two or more small ring forms, some rings sitting at the edge of the cell, and a few crescent-shaped gametocytes.\n\nWhich of the following best explains her neurologic findings?",
+   "choices": [
+    "Hypnozoites reactivating within hepatocytes",
+    "Immune complex deposition within small cerebral vessel walls",
+    "Hemoglobinuria causing acute kidney injury",
+    "Direct invasion of neurons by sporozoites",
+    "Infected red cells adhering to capillary endothelium"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p><i>P. falciparum</i> is the species that kills, and its virulence comes from what it does to the red cell surface. It places <b>PfEMP1</b> on infected red cells, which permits <b>cytoadherence</b>: infected cells stick to the endothelium of peripheral capillaries and sludge, blocking blood flow. Falciparum also invades red cells of every age and lets several merozoites enter one cell, so it multiplies fast and parasitemia climbs. When the sludging happens in the brain, the result is <b>cerebral malaria</b>, with abnormal behavior, confusion, obtundation and seizures. In this patient, 12% parasitemia, multiple rings per cell, <b>applique</b> forms at the cell edge and banana-shaped gametocytes identify falciparum, and her confusion and seizure come from microvascular obstruction. Untreated falciparum is fatal, so this picture is an emergency.</p>",
+    "table": null,
+    "why": [
+     "Falciparum forms no hypnozoites; liver dormancy belongs to P. vivax and P. ovale.",
+     "Cerebral malaria comes from infected red cells adhering to and blocking cerebral capillaries, not from immune complex deposits.",
+     "Hemoglobinuria (blackwater fever) injures the kidney, not the brain.",
+     "Sporozoites travel from the bite to liver cells, not into neurons.",
+     ""
+    ],
+    "takeaway": "P. falciparum PfEMP1 makes infected red cells adhere to capillary endothelium, causing microvascular obstruction and cerebral malaria.",
+    "topic": "P. falciparum virulence and cerebral malaria",
+    "subject": "Microbiology",
+    "objective": "Clinical manifestations, diagnosis and treatment",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Falciparum forms no hypnozoites; liver dormancy belongs to P. vivax and P. ovale.",
+      "if_right": "a relapse months after travel with Schuffner dots on the smear"
+     },
+     {
+      "choice": 1,
+      "why": "Cerebral malaria comes from infected red cells adhering to and blocking cerebral capillaries, not from immune complex deposits.",
+      "if_right": "renal involvement, such as nephrotic syndrome in a patient with P. malariae"
+     },
+     {
+      "choice": 2,
+      "why": "Hemoglobinuria (blackwater fever) injures the kidney, not the brain.",
+      "if_right": "dark urine and acute renal failure rather than confusion and seizure"
+     },
+     {
+      "choice": 3,
+      "why": "Sporozoites travel from the bite to liver cells, not into neurons.",
+      "if_right": "a mosquito bite delivering the stage that travels through blood to hepatocytes"
+     }
+    ],
+    "slides": {
+     "stem": [
+      20,
+      21
+     ],
+     "answer": [
+      20,
+      18
+     ],
+     "distractors": [
+      12,
+      23,
+      18,
+      11
+     ]
+    },
+    "deck": "37 Vector Borne Illnesses"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w07-lec37/slide_20.jpg",
+     "slide": 20,
+     "caption": "Lecture 37 slides (2025-26) · Page 20"
+    }
+   ]
+  },
+  {
+   "id": "miid2-w07-lec37-q04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 45-year-old man who works on a plantation in rural Malaysia, where macaque monkeys are common, has 4 days of fever, chills and headache. A thin smear shows some red cells containing two or three small ring-form trophozoites, while other parasites are stretched across the red cell as a band. Red cells of all sizes are infected, and parasitemia is 3%.\n\nWhich of the following is most important to anticipate in this infection?",
+   "choices": [
+    "Relapse months later from dormant liver forms",
+    "Rapid progression to severe malaria",
+    "Nephrotic syndrome developing over years",
+    "Chronic heart failure decades later",
+    "Recurrence from low-level parasites in red cells"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Ring forms that look like falciparum (several in one cell), later stages that look like malariae (band forms), red cells of every age infected, and exposure in Malaysia near macaques identify <b>P. knowlesi</b>. This species primarily infects macaques in Southeast Asia and now infects humans.</p><p>Like falciparum, knowlesi can infect red cells of any stage and put several merozoites in one cell, so parasitemia climbs quickly and it <b>can cause severe disease</b>. The band forms are a clue to the species, not a reason to expect the mild course of P. malariae.</p>",
+    "table": null,
+    "why": [
+     "Dormant hypnozoites and relapse belong to P. vivax and P. ovale, not knowlesi.",
+     "",
+     "Nephrotic syndrome is the classic complication of P. malariae, whose band forms knowlesi only resembles.",
+     "Cardiomyopathy decades later is chronic Chagas disease, not malaria.",
+     "Recrudescence from persistent low-level blood parasites is P. malariae."
+    ],
+    "takeaway": "P. knowlesi has falciparum-like rings and malariae-like later stages, invades red cells of all ages and can cause severe malaria.",
+    "topic": "P. knowlesi",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q05",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 52-year-old woman who emigrated from a tropical region several years ago reports fevers that come every fourth day (fever on day 1, then again on day 4, then day 7). Between episodes she feels well. Urinalysis shows 3+ protein, and she has new ankle edema. A thin smear shows trophozoites stretched across the red cell as a band and schizonts arranged as a rosette.\n\nWhich feature of this organism best accounts for her illness arising years after exposure?",
    "choices": [
     "Persistent low-level parasites in red blood cells",
@@ -231,9 +336,39 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q04",
+   "id": "miid2-w07-lec37-q06",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "Researchers incubate red blood cells from two donors with merozoites of each human Plasmodium species. Cells from donor 1 carry the Duffy blood group antigen; cells from donor 2 lack it. Cells from both donors are mixed so that young reticulocytes and older mature cells are both present. One species invades donor 1 reticulocytes readily but almost never enters any donor 2 cells, and it ignores mature cells from both donors.\n\nInfection with this species is most characteristically associated with which smear finding?",
+   "choices": [
+    "Crescent-shaped gametocytes",
+    "Rings applied to the cell edge",
+    "Ring forms with tetrads in a Maltese cross",
+    "Enlarged red cells with Schuffner dots",
+    "Band-form trophozoites and rosettes"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A species that invades only <b>young, immature red cells</b> and needs the <b>Duffy blood group antigen</b> as its receptor is <b>P. vivax</b>. Without the Duffy antigen the merozoite cannot enter, which is why the donor 2 cells stay uninfected.</p><p>On a thin smear, vivax-infected cells show <b>Schuffner dots</b> (P. ovale shares this finding). Vivax also forms hypnozoites in the liver, so chloroquine is followed by primaquine.</p>",
+    "table": null,
+    "why": [
+     "Crescent (banana) gametocytes are diagnostic of P. falciparum, which invades red cells of all ages.",
+     "Applique rings at the cell periphery are a P. falciparum finding.",
+     "The Maltese cross tetrad is Babesia microti, not a Plasmodium.",
+     "",
+     "Band trophozoites and rosette schizonts are P. malariae."
+    ],
+    "takeaway": "P. vivax invades only young red cells through the Duffy antigen and shows Schuffner dots on smear.",
+    "topic": "P. vivax and the Duffy antigen",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 29-year-old man develops fever, headache and myalgias 12 days after returning from Kenya. He is alert, eating and drinking, and has normal blood pressure and glucose. A thin smear shows ring forms in 1% of red cells with occasional crescent-shaped gametocytes. The region he visited has widespread chloroquine resistance.\n\nWhich of the following is the most appropriate treatment?",
    "choices": [
     "Chloroquine followed by primaquine",
@@ -300,159 +435,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w07-lec37-q05",
+   "id": "miid2-w07-lec37-q08",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
-   "stem": "A research group engineers a mosquito strain that cannot be infected when it feeds on a person with malaria. Mosquitoes of the normal strain become infected when they feed on the same person. The defect blocks the parasite at the first step of its development inside the mosquito.\n\nWhich parasite stage, taken up from human blood, is the engineered mosquito unable to support?",
-   "choices": [
-    "Sporozoites",
-    "Merozoites",
-    "Ring-form trophozoites",
-    "Hepatic schizonts",
-    "Gametocytes"
-   ],
-   "answer": 4,
-   "evidence": [],
-   "explain": {
-    "html": "<p>The Plasmodium life cycle moves between mosquito and human, and each handoff uses a specific stage. The female <i>Anopheles</i> mosquito injects <b>sporozoites</b>, which travel in the blood to liver cells, replicate as schizonts and release <b>merozoites</b> when the liver cells rupture. Merozoites infect red cells and become ring-form (immature) trophozoites, then mature trophozoites and schizonts that rupture to infect more red cells. Some ring forms instead differentiate into the sexual stage, the <b>gametocytes</b>. Gametocytes are the stage <b>ingested by the mosquito</b> when it feeds, so they are the first stage the parasite needs inside the mosquito. A mosquito that cannot support gametocytes therefore cannot become infected, which is also why artemisinins, by reducing gametocyte carriage, help limit transmission.</p>",
-    "table": "<table><tr><th>Stage</th><th>Where it is</th></tr><tr><td>Sporozoite</td><td>Injected by the mosquito, travels to liver</td></tr><tr><td>Schizont (liver)</td><td>Replicates in hepatocytes</td></tr><tr><td>Merozoite</td><td>Released from liver or red cells, infects red cells</td></tr><tr><td>Ring-form trophozoite</td><td>Early stage inside red cells</td></tr><tr><td>Gametocyte</td><td>Sexual stage in blood, ingested by the mosquito</td></tr></table>",
-    "why": [
-     "Sporozoites are what the mosquito injects, not what it takes up.",
-     "Merozoites infect human red cells and do not continue the cycle in the mosquito.",
-     "Ring forms are the early stage inside human red cells, not the stage the mosquito uses.",
-     "Liver schizonts sit in hepatocytes and are not in the blood meal.",
-     ""
-    ],
-    "takeaway": "Gametocytes, the sexual blood stage of Plasmodium, are ingested by the Anopheles mosquito, while sporozoites are the stage it injects.",
-    "topic": "Malaria life cycle",
-    "subject": "Microbiology",
-    "objective": "Clinical manifestations, diagnosis and treatment",
-    "rows": [
-     {
-      "choice": 0,
-      "why": "Sporozoites are what the mosquito injects, not what it takes up.",
-      "if_right": "a block of the stage the mosquito injects that travels to hepatocytes"
-     },
-     {
-      "choice": 1,
-      "why": "Merozoites infect human red cells and do not continue the cycle in the mosquito.",
-      "if_right": "a block of the stage released from ruptured liver schizonts to invade red cells"
-     },
-     {
-      "choice": 2,
-      "why": "Ring forms are the early stage inside human red cells, not the stage the mosquito uses.",
-      "if_right": "a block of the earliest red cell stage, seen as rings on a thin smear"
-     },
-     {
-      "choice": 3,
-      "why": "Liver schizonts sit in hepatocytes and are not in the blood meal.",
-      "if_right": "a drug acting on the stage that replicates in hepatocytes after the bite"
-     }
-    ],
-    "slides": {
-     "stem": [
-      13
-     ],
-     "answer": [
-      13,
-      14
-     ],
-     "distractors": [
-      11,
-      11,
-      13,
-      11
-     ]
-    },
-    "deck": "37 Vector Borne Illnesses"
-   },
-   "figures": [
-    {
-     "image": "img/miid2-w07-lec37/slide_13.jpg",
-     "slide": 13,
-     "caption": "Lecture 37 slides (2025-26) · Page 13"
-    }
-   ]
-  },
-  {
-   "id": "miid2-w07-lec37-q06",
-   "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
-   "stem": "A 71-year-old man with diabetes and chronic kidney disease in New Jersey is admitted in late August with 3 days of fever and headache followed by confusion and weakness of the left arm with absent reflexes. He has been gardening in the evenings and has many mosquito bites. He has not traveled. Cerebrospinal fluid shows lymphocytic pleocytosis with mildly elevated protein and normal glucose.\n\nWhich of the following tests is most appropriate to confirm the diagnosis?",
-   "choices": [
-    "Thin blood smear for intracellular parasites",
-    "IgM antibody against the virus in serum and cerebrospinal fluid",
-    "Card agglutination test followed by lymph node aspiration",
-    "Wright-stained peripheral blood smear examined for intracellular morulae",
-    "Western blot for IgM and IgG bands"
-   ],
-   "answer": 1,
-   "evidence": [],
-   "explain": {
-    "html": "<p>Arboviral encephalitis is brain inflammation from an insect-borne virus, and <b>West Nile virus</b> is the leading cause in the US. It is carried by the <b>Culex</b> mosquito, peaks in summer and early fall, and treats humans and horses as dead-end hosts. About 80% of infections are asymptomatic, about 20% cause West Nile fever, and fewer than 1% become <b>neuroinvasive disease</b>, with risk concentrated in people over 60 and those with cancer, diabetes, kidney disease or transplant. Neuroinvasive disease brings fever, headache, altered mental status, seizure and <b>acute flaccid paralysis</b>, and some deficits are permanent. This 71-year-old with diabetes and kidney disease, evening mosquito exposure in late August, encephalitis and a flaccid arm fits exactly. The diagnosis is made with <b>West Nile IgM in serum and CSF</b>, and treatment is supportive care.</p>",
-    "table": null,
-    "why": [
-     "A thin smear looks for intracellular parasites such as Plasmodium or Babesia, not a virus.",
-     "",
-     "The card agglutination test with lymph node aspiration diagnoses African trypanosomiasis.",
-     "Morulae on a Wright stain point to Anaplasma or Ehrlichia.",
-     "Western blot banding confirms a positive Lyme antibody screen."
-    ],
-    "takeaway": "West Nile neuroinvasive disease, spread by Culex mosquitoes and striking elderly or comorbid patients in late summer, is diagnosed by IgM in serum and CSF and treated supportively.",
-    "topic": "West Nile neuroinvasive disease",
-    "subject": "Microbiology",
-    "objective": "Clinical manifestations, diagnosis and treatment",
-    "rows": [
-     {
-      "choice": 0,
-      "why": "A thin smear looks for intracellular parasites such as Plasmodium or Babesia, not a virus.",
-      "if_right": "a returning traveler or tick-exposed patient with fever and hemolytic anemia"
-     },
-     {
-      "choice": 2,
-      "why": "The card agglutination test with lymph node aspiration diagnoses African trypanosomiasis.",
-      "if_right": "a traveler to Africa with a tsetse fly chancre and sleepiness"
-     },
-     {
-      "choice": 3,
-      "why": "Morulae on a Wright stain point to Anaplasma or Ehrlichia.",
-      "if_right": "a tick bite with leukopenia, thrombocytopenia and elevated liver enzymes"
-     },
-     {
-      "choice": 4,
-      "why": "Western blot banding confirms a positive Lyme antibody screen.",
-      "if_right": "suspected Lyme disease without erythema migrans and a positive antibody screen"
-     }
-    ],
-    "slides": {
-     "stem": [
-      36,
-      37
-     ],
-     "answer": [
-      37
-     ],
-     "distractors": [
-      19,
-      68,
-      50,
-      59
-     ]
-    },
-    "deck": "37 Vector Borne Illnesses"
-   },
-   "figures": [
-    {
-     "image": "img/miid2-w07-lec37/slide_36.jpg",
-     "slide": 36,
-     "caption": "Lecture 37 slides (2025-26) · Page 36"
-    }
-   ]
-  },
-  {
-   "id": "miid2-w07-lec37-q07",
-   "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 34-year-old man returns from a trip to rural Brazil and develops fever, myalgias and vomiting that improve after 2 days. On the third day the fever returns with jaundice, bleeding gums and decreased urine output. Laboratory studies show markedly elevated aminotransferases, a prolonged prothrombin time and rising creatinine. He did not receive any travel vaccines.\n\nWhich of the following would most likely have prevented this illness?",
    "choices": [
     "A live, attenuated viral vaccine before travel",
@@ -525,9 +510,84 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q08",
+   "id": "miid2-w07-lec37-q09",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 71-year-old man with diabetes and chronic kidney disease in New Jersey is admitted in late August with 3 days of fever and headache followed by confusion and weakness of the left arm with absent reflexes. He has been gardening in the evenings and has many mosquito bites. He has not traveled. Cerebrospinal fluid shows lymphocytic pleocytosis with mildly elevated protein and normal glucose.\n\nWhich of the following tests is most appropriate to confirm the diagnosis?",
+   "choices": [
+    "Thin blood smear for intracellular parasites",
+    "IgM antibody against the virus in serum and cerebrospinal fluid",
+    "Card agglutination test followed by lymph node aspiration",
+    "Wright-stained peripheral blood smear examined for intracellular morulae",
+    "Western blot for IgM and IgG bands"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Arboviral encephalitis is brain inflammation from an insect-borne virus, and <b>West Nile virus</b> is the leading cause in the US. It is carried by the <b>Culex</b> mosquito, peaks in summer and early fall, and treats humans and horses as dead-end hosts. About 80% of infections are asymptomatic, about 20% cause West Nile fever, and fewer than 1% become <b>neuroinvasive disease</b>, with risk concentrated in people over 60 and those with cancer, diabetes, kidney disease or transplant. Neuroinvasive disease brings fever, headache, altered mental status, seizure and <b>acute flaccid paralysis</b>, and some deficits are permanent. This 71-year-old with diabetes and kidney disease, evening mosquito exposure in late August, encephalitis and a flaccid arm fits exactly. The diagnosis is made with <b>West Nile IgM in serum and CSF</b>, and treatment is supportive care.</p>",
+    "table": null,
+    "why": [
+     "A thin smear looks for intracellular parasites such as Plasmodium or Babesia, not a virus.",
+     "",
+     "The card agglutination test with lymph node aspiration diagnoses African trypanosomiasis.",
+     "Morulae on a Wright stain point to Anaplasma or Ehrlichia.",
+     "Western blot banding confirms a positive Lyme antibody screen."
+    ],
+    "takeaway": "West Nile neuroinvasive disease, spread by Culex mosquitoes and striking elderly or comorbid patients in late summer, is diagnosed by IgM in serum and CSF and treated supportively.",
+    "topic": "West Nile neuroinvasive disease",
+    "subject": "Microbiology",
+    "objective": "Clinical manifestations, diagnosis and treatment",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A thin smear looks for intracellular parasites such as Plasmodium or Babesia, not a virus.",
+      "if_right": "a returning traveler or tick-exposed patient with fever and hemolytic anemia"
+     },
+     {
+      "choice": 2,
+      "why": "The card agglutination test with lymph node aspiration diagnoses African trypanosomiasis.",
+      "if_right": "a traveler to Africa with a tsetse fly chancre and sleepiness"
+     },
+     {
+      "choice": 3,
+      "why": "Morulae on a Wright stain point to Anaplasma or Ehrlichia.",
+      "if_right": "a tick bite with leukopenia, thrombocytopenia and elevated liver enzymes"
+     },
+     {
+      "choice": 4,
+      "why": "Western blot banding confirms a positive Lyme antibody screen.",
+      "if_right": "suspected Lyme disease without erythema migrans and a positive antibody screen"
+     }
+    ],
+    "slides": {
+     "stem": [
+      36,
+      37
+     ],
+     "answer": [
+      37
+     ],
+     "distractors": [
+      19,
+      68,
+      50,
+      59
+     ]
+    },
+    "deck": "37 Vector Borne Illnesses"
+   },
+   "figures": [
+    {
+     "image": "img/miid2-w07-lec37/slide_36.jpg",
+     "slide": 36,
+     "caption": "Lecture 37 slides (2025-26) · Page 36"
+    }
+   ]
+  },
+  {
+   "id": "miid2-w07-lec37-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 16-year-old boy in North Carolina is brought to the clinic in June with 4 days of fever to 39.8 C (103.6 F), severe headache and myalgias. Two days after the fever began, flat pink spots appeared on his wrists and ankles; they have since spread to the trunk and now include the palms and soles, and some lesions look petechial. His face is spared. He walked through tall grass with his dog last week.\n\nWhich of the following is the most appropriate next step in management?",
    "choices": [
     "Wait for paired serology before treating",
@@ -600,9 +660,9 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q09",
+   "id": "miid2-w07-lec37-q11",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 60-year-old man in Connecticut presents in July with 5 days of fever, headache and myalgias. He has no rash. He removed a small tick from his leg 10 days ago. A peripheral blood smear with Wright stain shows intracytoplasmic clusters of bacteria inside neutrophils.\n\n[[labs 0]]\n\nWhich of the following is the most likely vector of this organism?",
    "choices": [
     "Amblyomma americanum (Lone Star tick)",
@@ -696,9 +756,9 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q10",
+   "id": "miid2-w07-lec37-q12",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 45-year-old man in Maine presents in June with 4 days of fatigue and low-grade fever. On his calf there is an 8-cm painless, nonpruritic red patch with central clearing that has enlarged over several days. He recalls pulling off a small tick about 2 weeks ago. He has no joint, cardiac or neurologic findings.\n\nWhich of the following is the most appropriate next step?",
    "choices": [
     "Order serum Lyme antibody before deciding on treatment",
@@ -772,9 +832,39 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q11",
+   "id": "miid2-w07-lec37-q13",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 56-year-old woman who grew up in a rural village in Paraguay has had several years of progressive difficulty swallowing both solids and liquids and regurgitation of undigested food. She also has chronic constipation with only one bowel movement every 10 days. A barium study shows a markedly dilated esophagus and a dilated colon. Two different serologic tests for the organism suspected from her history are positive.\n\nWhich of the following best explains her gastrointestinal findings?",
+   "choices": [
+    "Parasites mechanically obstructing the bowel lumen",
+    "Chronic inflammation destroying enteric neurons",
+    "Infected red cells clogging mesenteric capillaries",
+    "Toxin-mediated paralysis of intestinal smooth muscle",
+    "Immune complex deposition in mesenteric arteries"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Megaesophagus and megacolon decades after a childhood in rural South America, confirmed by two different serologic tests, describe chronic <b>Chagas disease</b> caused by <b>Trypanosoma cruzi</b>, which is spread by the triatomine (kissing) bug.</p><p>The chronic phase follows a mostly silent initial phase. A <b>chronic inflammatory response to parasite antigens damages myocardial cells and enteric neurons</b>. Loss of the neurons that coordinate peristalsis leaves the esophagus and colon unable to empty, so they dilate. The same process in the heart produces cardiomyopathy, heart block and sudden cardiac death.</p>",
+    "table": null,
+    "why": [
+     "Trypanosoma cruzi does not obstruct the bowel by its bulk; the dilation comes from nerve loss.",
+     "",
+     "Red cells clogging capillaries describes cytoadherence in P. falciparum malaria.",
+     "No toxin is involved; the damage is inflammatory and immune mediated.",
+     "Vessel wall immune complex deposition is not how this infection causes organ damage."
+    ],
+    "takeaway": "In chronic Chagas disease, inflammation against Trypanosoma cruzi antigens destroys enteric neurons and heart muscle, producing megaesophagus, megacolon and cardiomyopathy.",
+    "topic": "Chagas disease pathogenesis",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q14",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 37-year-old wildlife photographer returns from 3 weeks on the savannah of Tanzania. A painful swelling appeared at the site of a fly bite on his arm during the trip. Over the last 2 weeks he has had intermittent fevers and headaches, and now he is confused and somnolent. A card agglutination test is positive and lymph node aspirate shows trypomastigotes.\n\nWhich of the following best describes this infection compared with the West African form?",
    "choices": [
     "Chronic course over years with humans as the main host",
@@ -842,9 +932,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w07-lec37-q12",
+   "id": "miid2-w07-lec37-q15",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 31-year-old man comes to the clinic with 2 days of fever, chills, and sweats. Seven months ago he spent 6 weeks working in rural India and was treated there for a febrile illness that cleared on chloroquine alone. He has had no travel since. Temperature is 39.4 C (103 F) and the spleen tip is palpable. A thin blood smear shows enlarged red blood cells containing trophozoites with fine stippling (Schuffner dots). He is treated again with chloroquine.\n\nWhich of the following should be checked before he starts the second drug that will prevent another recurrence?",
    "choices": [
     "Red cell glucose-6-phosphate dehydrogenase activity",
@@ -917,9 +1007,123 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q13",
+   "id": "miid2-w07-lec37-q16",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 27-year-old man is admitted 2 weeks after returning from Cameroon, where he took no prophylaxis. He has had daily fevers for 5 days. Today he notes urine the color of cola and a falling urine output. A thin smear shows 9% of red blood cells infected, several cells holding two or more small rings, and a few crescent-shaped gametocytes.\n\n[[labs 0]]\n\nWhich of the following best explains the color of his urine?",
+   "choices": [
+    "Free hemoglobin from massive intravascular red cell destruction",
+    "Conjugated bilirubin spilling over from hepatocyte injury",
+    "Red blood cells leaking through inflamed glomeruli",
+    "Immune complex nephropathy from persistent low-level parasites",
+    "Myoglobin released from muscle injured during high fevers"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Multiple rings per cell, crescent gametocytes and 9% parasitemia identify <b>P. falciparum</b>, and parasitemia above 5%, severe anemia, hypoglycemia and kidney injury make this <b>severe malaria</b>. Falciparum invades red cells of every age and multiplies rapidly, so huge numbers of cells rupture inside the vessels.</p><p>The released free hemoglobin is filtered into the urine (<b>hemoglobinuria</b>), turning it dark, and can injure the tubules, leading to acute renal failure. This picture is called <b>blackwater fever</b>. The dipstick reads positive for blood because it detects the heme in free hemoglobin, while the microscopy shows almost no intact red cells.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Conjugated bilirubin darkens urine in liver injury such as yellow fever, but it does not make the dipstick read 3+ for blood.",
+     "Glomerular bleeding would show many red cells on urine microscopy, and here there are almost none.",
+     "Low-level persistent parasites causing nephrotic syndrome describe P. malariae, which gives proteinuria rather than dark urine.",
+     "Muscle injury is not a feature of malaria in the lecture; the picture of falciparum hemolysis explains the heme in the urine."
+    ],
+    "takeaway": "Massive intravascular hemolysis in severe falciparum malaria produces hemoglobinuria and kidney injury, called blackwater fever.",
+    "topic": "Severe malaria: blackwater fever",
+    "subject": "Microbiology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Hemoglobin",
+      "7.2 g/dL (13.5 to 17.5)"
+     ],
+     [
+      "Creatinine",
+      "3.1 mg/dL (0.6 to 1.2)"
+     ],
+     [
+      "Glucose",
+      "58 mg/dL (70 to 100)"
+     ],
+     [
+      "Urine dipstick, blood",
+      "3+ (negative)"
+     ],
+     [
+      "Urine microscopy, red cells",
+      "0 to 2/hpf (0 to 2)"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "miid2-w07-lec37-q17",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 36-year-old woman develops daily fevers, chills and myalgias 10 days after returning from a month of volunteer construction work in rural Haiti. She is alert, eating and drinking, with normal blood pressure. Glucose is 88 mg/dL (70 to 100) and creatinine 0.8 mg/dL (0.6 to 1.2). A thin smear shows 1% parasitemia with small rings, some cells holding two rings, rings at the cell edge, and crescent-shaped gametocytes. She is not pregnant.\n\nWhich of the following is the most appropriate treatment?",
+   "choices": [
+    "Chloroquine alone",
+    "Chloroquine followed by primaquine",
+    "Intravenous artesunate",
+    "Chloroquine followed by tafenoquine",
+    "Atovaquone and azithromycin"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Multiple rings per cell, applique rings and crescent gametocytes identify <b>P. falciparum</b>, and low parasitemia with normal mental status, glucose and kidney function make it <b>uncomplicated</b>. Most falciparum is chloroquine resistant, but Haiti and the Dominican Republic (along with Central America and the Caribbean) are areas where it is still <b>chloroquine sensitive</b>.</p><p>Chloroquine kills the erythrocytic stage. Falciparum has no persistent liver stage, so there are no hypnozoites to clear and no reason to add primaquine or tafenoquine; those drugs follow chloroquine only for P. vivax and P. ovale. Intravenous artesunate is reserved for severe malaria.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Primaquine clears hypnozoites, which falciparum does not form; it is added only for vivax and ovale.",
+     "Intravenous artesunate is for severe malaria, and she has none of its features.",
+     "Tafenoquine, like primaquine, targets the dormant liver stage that falciparum lacks.",
+     "Atovaquone plus azithromycin treats babesiosis, not malaria."
+    ],
+    "takeaway": "Uncomplicated falciparum from a chloroquine-sensitive area (such as Haiti) is treated with chloroquine alone, because falciparum has no hypnozoites.",
+    "topic": "Chloroquine-sensitive falciparum",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q18",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 26-year-old man is planning a 6-week trip to rural Uganda and asks about malaria prevention. Two years ago, after a trip to India, he was treated for malaria with chloroquine and then a second drug to prevent relapse. Three days after starting the second drug he developed dark urine, jaundice and a sudden fall in hemoglobin, and the drug was stopped. He has no other medical problems.\n\nWhich of the following prophylactic agents poses a specific danger to him?",
+   "choices": [
+    "Atovaquone-proguanil",
+    "Doxycycline",
+    "Mefloquine",
+    "Tafenoquine",
+    "Chloroquine"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The second drug after chloroquine for malaria acquired in India was given to clear liver hypnozoites, so it was <b>primaquine</b> (or tafenoquine) for P. vivax or ovale. Hemolysis days after starting it points to <b>G6PD deficiency</b>, which is why G6PD must be checked before these drugs are given.</p><p><b>Tafenoquine</b> is one of the listed prophylactic agents, but it causes the same oxidant hemolysis in G6PD deficiency, so it should be avoided. Atovaquone-proguanil, mefloquine and doxycycline remain options. Chloroquine caused him no harm the first time; it is simply used for prophylaxis only in chloroquine- and mefloquine-sensitive areas.</p>",
+    "table": null,
+    "why": [
+     "Atovaquone-proguanil is a listed prophylactic agent and is not one of the drugs that require a G6PD check.",
+     "Doxycycline is a listed prophylactic agent and is not one of the drugs that require a G6PD check.",
+     "Mefloquine is a listed prophylactic agent and is not one of the drugs that require a G6PD check.",
+     "",
+     "He took chloroquine without a problem; it is a poor choice for East Africa because of resistance, not a danger to him."
+    ],
+    "takeaway": "Primaquine and tafenoquine cause hemolysis in G6PD deficiency, so tafenoquine prophylaxis is avoided in a patient with that history.",
+    "topic": "Malaria prophylaxis and G6PD",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q19",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 38-year-old woman in an apartment in New York City has 4 days of fever, chills, severe headache and photophobia. Ten days ago she noticed a painless papule on her thigh that ulcerated and is now a black crusted lesion. Today a rash of scattered papules and vesicles has appeared on her face, trunk and legs, sparing the palms and soles. She has seen mice in the building's basement. She has had no outdoor travel.\n\nWhich arthropod most likely transmitted her infection?",
    "choices": [
     "Dermacentor tick",
@@ -993,9 +1197,9 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q14",
+   "id": "miid2-w07-lec37-q20",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 22-year-old woman in Pennsylvania presents in August with lightheadedness and fatigue. Six weeks ago she had an expanding, painless, nonpruritic red patch on her thigh that faded on its own. She now has several new large ring-shaped patches on her trunk and a right facial droop. Heart rate is 42/min, and the electrocardiogram shows third-degree atrioventricular block.\n\nWhich of the following is the most appropriate treatment?",
    "choices": [
     "Intravenous ceftriaxone",
@@ -1069,9 +1273,69 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q15",
+   "id": "miid2-w07-lec37-q21",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 31-year-old woman in New Jersey comes to clinic in August with 2 days of drooping of the right side of her face, including the forehead, and inability to close her right eye. She hikes often but recalls no tick bite and has had no rash. There is no heart block on the electrocardiogram and her joints are normal. A serum Lyme antibody screen is positive.\n\nWhich of the following is the most appropriate next step to confirm the diagnosis?",
+   "choices": [
+    "Peripheral blood smear for intracellular morulae",
+    "Repeat the antibody screen in 6 weeks",
+    "Western blot for IgM and IgG bands",
+    "Diagnose clinically without further testing",
+    "Thin blood smear for ring forms"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Facial nerve palsy in a hiker in a Lyme area during summer suggests <b>early disseminated Lyme disease</b> (stage 2), when Borrelia burgdorferi spreads through the blood and can cause Bell palsy, meningitis or carditis.</p><p>With no erythema migrans, the diagnosis cannot be made clinically. The algorithm checks serum Lyme antibody first; if it is positive, a <b>Western blot</b> confirms the diagnosis, read as positive with <b>2 IgM bands or 5 IgG bands</b>. A negative antibody screen means no Lyme disease.</p>",
+    "table": null,
+    "why": [
+     "Morulae on a smear identify anaplasmosis or ehrlichiosis, not Lyme disease.",
+     "A positive screen is followed by a Western blot now, not by waiting to repeat the screen.",
+     "",
+     "Clinical diagnosis without testing applies only when erythema migrans is present.",
+     "Ring forms on a thin smear are looked for in malaria and babesiosis."
+    ],
+    "takeaway": "Without erythema migrans, Lyme disease is diagnosed by a positive antibody screen confirmed with a Western blot (2 IgM or 5 IgG bands).",
+    "topic": "Lyme serology algorithm",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q22",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 28-year-old man in Connecticut has had 3 weeks of a swollen, warm left knee that limits his running. Last summer, about 8 months ago, he had an expanding painless red patch on his back after a weekend camping trip; it faded on its own and he never sought care. He has had no fever, rash, facial weakness or palpitations since. Knee aspiration shows inflammatory fluid with no crystals and a negative Gram stain. A serum Lyme antibody screen is positive and the Western blot shows 6 IgG bands. He has had no previous treatment.\n\nWhich of the following is the most appropriate initial treatment?",
+   "choices": [
+    "Intravenous ceftriaxone",
+    "Oral doxycycline",
+    "Atovaquone and azithromycin",
+    "Supportive care only",
+    "Benznidazole"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>An untreated erythema migrans months earlier, then a single swollen large joint, with a positive antibody screen and a Western blot of 5 or more IgG bands, is <b>late disseminated Lyme disease</b> (stage 3). Lyme arthritis is mono- or oligoarticular, mostly in large joints such as the knee, and can be intermittent or persistent.</p><p>Lyme arthritis is treated first with oral <b>doxycycline</b> (amoxicillin or cefuroxime are alternatives), the same drugs used for early disease. <b>Intravenous ceftriaxone</b> is held for high-degree heart block and for <b>persistent</b> arthritis that does not resolve after oral therapy.</p>",
+    "table": null,
+    "why": [
+     "Intravenous ceftriaxone is for high-degree heart block or arthritis that persists after oral treatment, not first-line arthritis.",
+     "",
+     "Atovaquone and azithromycin treat babesiosis, a protozoan the same tick carries.",
+     "Lyme arthritis is a treatable bacterial infection, so supportive care alone is not appropriate.",
+     "Benznidazole treats Chagas disease."
+    ],
+    "takeaway": "Lyme arthritis (stage 3) is treated first with oral doxycycline; intravenous ceftriaxone is reserved for persistent arthritis or high-degree heart block.",
+    "topic": "Late Lyme arthritis",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q23",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 58-year-old woman on Nantucket Island presents in July with a week of fever, chills, weakness and dark urine. She had a splenectomy after a car crash 10 years ago. She does yard work and often finds ticks on her dog. Hemoglobin is 8.1 g/dL (12 to 16), platelets are 64,000/mm3 (150,000 to 400,000), and aminotransferases are elevated. A thin smear shows small intraerythrocytic ring forms and a few groups of four organisms in a cross shape.\n\nWhich of the following is the most appropriate treatment?",
    "choices": [
     "Chloroquine then primaquine",
@@ -1137,9 +1401,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w07-lec37-q16",
+   "id": "miid2-w07-lec37-q24",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 49-year-old man who grew up in a rural Bolivian village in a house with a thatched roof is evaluated for progressive dyspnea, ankle swelling and palpitations. An echocardiogram shows a dilated, poorly contracting left ventricle, and Holter monitoring shows intermittent heart block. He also reports years of difficulty swallowing and chronic constipation. Two different serologic tests are positive.\n\nHow was this infection most likely acquired?",
    "choices": [
     "Bite of a female Anopheles mosquito at night",
@@ -1212,9 +1476,111 @@
    ]
   },
   {
-   "id": "miid2-w07-lec37-q17",
+   "id": "miid2-w07-lec37-q25",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 41-year-old woman who moved to the United States from a rural, humid river region of central Africa 2 years ago is brought in by her family. Over roughly the past 2 years she has had intermittent headaches and fevers, and in recent months she has become withdrawn and irritable, sleeps much of the day, and is increasingly confused. A card agglutination test is positive, lymph node aspirate shows trypomastigotes, and testing shows the parasite has reached the central nervous system.\n\nWhich of the following is the most appropriate treatment?",
+   "choices": [
+    "Suramin",
+    "Pentamidine",
+    "Melarsoprol",
+    "Nifurtimox-eflornithine",
+    "Benznidazole"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A slowly progressive illness over years, with personality change, daytime sleepiness and confusion, after living in humid central or west Africa, is <b>West African sleeping sickness</b> caused by <b>Trypanosoma brucei gambiense</b>, spread by the tsetse fly. Humans are its primary host, and it progresses over about 3 years. Diagnosis is a card agglutination test followed by lymphatic aspiration.</p><p>Treatment depends on the form and the stage. For the West African form, early disease is treated with pentamidine and <b>late (central nervous system) disease with nifurtimox-eflornithine</b>. The East African form (T. b. rhodesiense) is treated with suramin early and melarsoprol late.</p>",
+    "table": "<table><tr><th></th><th>East African (T. b. rhodesiense)</th><th>West African (T. b. gambiense)</th></tr><tr><td>Setting, host</td><td>Dry savannah, animal host</td><td>Humid, wet areas, human host</td></tr><tr><td>Course</td><td>Acute, central nervous system disease within weeks</td><td>Chronic, about 3 years</td></tr><tr><td>Early treatment</td><td>Suramin</td><td>Pentamidine</td></tr><tr><td>Late treatment</td><td>Melarsoprol</td><td>Nifurtimox-eflornithine</td></tr></table>",
+    "why": [
+     "Suramin is early-stage treatment for the East African form.",
+     "Pentamidine treats early West African disease, before the central nervous system is involved.",
+     "Melarsoprol is late-stage treatment for the East African form.",
+     "",
+     "Benznidazole treats Chagas disease (Trypanosoma cruzi)."
+    ],
+    "takeaway": "West African sleeping sickness (T. b. gambiense) is treated with pentamidine early and nifurtimox-eflornithine once the central nervous system is involved.",
+    "topic": "West African sleeping sickness treatment",
+    "subject": "Microbiology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q26",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
+   "stem": "A 34-year-old woman develops daily fevers, chills, and myalgias 10 days after returning from 3 weeks of volunteer work in rural Ghana. Eight months ago, after a trip to the same region, she had a similar fever that resolved with a treatment she cannot name. Temperature is 39.3 C (102.7 F), blood pressure 112/70 mm Hg, and glucose 92 mg/dL (70 to 100); she is alert and eating. A thin smear shows 2% parasitemia, red cells of all sizes containing small rings, several cells with two or more rings, some rings at the cell edge, and a few crescent-shaped gametocytes. Anopheles mosquitoes are active in her home community, and the health department asks about onward spread.\n\nWhich property of the most appropriate treatment most directly lowers the chance that a mosquito biting her after treatment becomes infected?",
+   "choices": [
+    "It prevents infected red cells from adhering to capillary endothelium",
+    "It kills sporozoites before they reach her liver",
+    "It eradicates dormant hypnozoites in her hepatocytes",
+    "It reduces gametocyte carriage in her blood",
+    "It blocks the Duffy antigen that merozoites use to enter red cells"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The malaria life cycle has distinct stages in two hosts. The <b>female Anopheles mosquito injects sporozoites</b>, which go to the liver and become schizonts; in <i>P. vivax</i> and <i>P. ovale</i> some stay dormant as <b>hypnozoites</b>. Merozoites released from the liver infect red cells and cycle through ring, mature trophozoite and schizont stages, and some differentiate into <b>gametocytes, the stage ingested by the mosquito</b> when it feeds. Artemisinin-based compounds are the most active antimalarials: they act on the blood stage, clear early ring forms, and <b>reduce gametocyte carriage</b>.</p><p>Her smear shows the falciparum pattern: several rings in one cell, rings in red cells of every age, appliqué forms, and <b>crescent gametocytes</b>. Ghana is chloroquine resistant and she has uncomplicated disease, so oral artemether-lumefantrine is indicated. Because a mosquito can only be infected by taking up gametocytes, the drug property that limits onward spread is the drop in gametocytes. Her earlier fever was a separate infection, since falciparum has no liver stage that relapses.</p>",
+    "table": "<table><tr><th>Life-cycle stage</th><th>Where it is</th><th>Role</th></tr><tr><td>Sporozoite</td><td>Injected by the mosquito, travels to the liver</td><td>Starts human infection</td></tr><tr><td>Hypnozoite</td><td>Dormant in hepatocytes (vivax, ovale only)</td><td>Relapse months later; needs primaquine or tafenoquine</td></tr><tr><td>Ring and mature trophozoite, schizont</td><td>Red cells</td><td>Fever, hemolysis; target of chloroquine and artemisinins</td></tr><tr><td>Gametocyte</td><td>Red cells</td><td>Ingested by the mosquito; reduced by artemisinins</td></tr></table>",
+    "why": [
+     "Cytoadherence of infected cells to endothelium explains cerebral malaria, not infection of mosquitoes.",
+     "Sporozoites are injected by the mosquito into a person, so killing them protects the person, not the next mosquito.",
+     "Falciparum has no hypnozoite stage, so there is nothing dormant in the liver to eradicate.",
+     "",
+     "The Duffy blood group antigen is the red-cell receptor for P. vivax, not a drug action and not a transmission step."
+    ],
+    "takeaway": "Anopheles mosquitoes are infected by ingesting gametocytes; artemisinin-based therapy acts on the blood stage and reduces gametocyte carriage, and falciparum has no hypnozoites.",
+    "topic": "Malaria transmission: gametocytes and artemisinin action",
+    "subject": "Microbiology",
+    "objective": "Clinical manifestations, diagnosis and treatment",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cytoadherence of infected cells to endothelium explains cerebral malaria, not infection of mosquitoes.",
+      "if_right": "a question about the mechanism of cerebral malaria and microvascular obstruction in falciparum"
+     },
+     {
+      "choice": 1,
+      "why": "Sporozoites are injected by the mosquito into a person, so killing them protects the person, not the next mosquito.",
+      "if_right": "a question about prophylaxis that protects a traveler from acquiring infection after a bite"
+     },
+     {
+      "choice": 2,
+      "why": "Falciparum has no hypnozoite stage, so there is nothing dormant in the liver to eradicate.",
+      "if_right": "a P. vivax or P. ovale infection with Schuffner dots, treated with chloroquine then primaquine"
+     },
+     {
+      "choice": 4,
+      "why": "The Duffy blood group antigen is the red-cell receptor for P. vivax, not a drug action and not a transmission step.",
+      "if_right": "a question about which red cells P. vivax can invade"
+     }
+    ],
+    "slides": {
+     "stem": [
+      20,
+      21,
+      6
+     ],
+     "answer": [
+      29,
+      13,
+      14
+     ],
+     "distractors": [
+      20,
+      11,
+      12,
+      24
+     ]
+    },
+    "deck": "37 Vector Borne Illnesses"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w07-lec37-q27",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 37 slides",
    "stem": "A 52-year-old woman in Massachusetts comes to clinic in June with 3 days of fever and myalgias and a 9-cm painless, nonpruritic red patch with central clearing on her thigh. She gardens and walks in the woods near her home. She is told the rash alone makes the diagnosis and is started on oral amoxicillin. Ten days later the patch has faded, but she still has fevers to 39.0 C (102.2 F), headache, and malaise. Her urine is a normal color.\n\n[[labs 0]]\n\nWhich change to her initial treatment would most likely have prevented this persistent illness?",
    "choices": [
     "Adding atovaquone and azithromycin to amoxicillin",
@@ -1309,78 +1675,6 @@
      ]
     ]
    ]
-  },
-  {
-   "id": "miid2-w07-lec37-q18",
-   "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 37 slides",
-   "stem": "A 34-year-old woman develops daily fevers, chills, and myalgias 10 days after returning from 3 weeks of volunteer work in rural Ghana. Eight months ago, after a trip to the same region, she had a similar fever that resolved with a treatment she cannot name. Temperature is 39.3 C (102.7 F), blood pressure 112/70 mm Hg, and glucose 92 mg/dL (70 to 100); she is alert and eating. A thin smear shows 2% parasitemia, red cells of all sizes containing small rings, several cells with two or more rings, some rings at the cell edge, and a few crescent-shaped gametocytes. Anopheles mosquitoes are active in her home community, and the health department asks about onward spread.\n\nWhich property of the most appropriate treatment most directly lowers the chance that a mosquito biting her after treatment becomes infected?",
-   "choices": [
-    "It prevents infected red cells from adhering to capillary endothelium",
-    "It kills sporozoites before they reach her liver",
-    "It eradicates dormant hypnozoites in her hepatocytes",
-    "It reduces gametocyte carriage in her blood",
-    "It blocks the Duffy antigen that merozoites use to enter red cells"
-   ],
-   "answer": 3,
-   "evidence": [],
-   "explain": {
-    "html": "<p>The malaria life cycle has distinct stages in two hosts. The <b>female Anopheles mosquito injects sporozoites</b>, which go to the liver and become schizonts; in <i>P. vivax</i> and <i>P. ovale</i> some stay dormant as <b>hypnozoites</b>. Merozoites released from the liver infect red cells and cycle through ring, mature trophozoite and schizont stages, and some differentiate into <b>gametocytes, the stage ingested by the mosquito</b> when it feeds. Artemisinin-based compounds are the most active antimalarials: they act on the blood stage, clear early ring forms, and <b>reduce gametocyte carriage</b>.</p><p>Her smear shows the falciparum pattern: several rings in one cell, rings in red cells of every age, appliqué forms, and <b>crescent gametocytes</b>. Ghana is chloroquine resistant and she has uncomplicated disease, so oral artemether-lumefantrine is indicated. Because a mosquito can only be infected by taking up gametocytes, the drug property that limits onward spread is the drop in gametocytes. Her earlier fever was a separate infection, since falciparum has no liver stage that relapses.</p>",
-    "table": "<table><tr><th>Life-cycle stage</th><th>Where it is</th><th>Role</th></tr><tr><td>Sporozoite</td><td>Injected by the mosquito, travels to the liver</td><td>Starts human infection</td></tr><tr><td>Hypnozoite</td><td>Dormant in hepatocytes (vivax, ovale only)</td><td>Relapse months later; needs primaquine or tafenoquine</td></tr><tr><td>Ring and mature trophozoite, schizont</td><td>Red cells</td><td>Fever, hemolysis; target of chloroquine and artemisinins</td></tr><tr><td>Gametocyte</td><td>Red cells</td><td>Ingested by the mosquito; reduced by artemisinins</td></tr></table>",
-    "why": [
-     "Cytoadherence of infected cells to endothelium explains cerebral malaria, not infection of mosquitoes.",
-     "Sporozoites are injected by the mosquito into a person, so killing them protects the person, not the next mosquito.",
-     "Falciparum has no hypnozoite stage, so there is nothing dormant in the liver to eradicate.",
-     "",
-     "The Duffy blood group antigen is the red-cell receptor for P. vivax, not a drug action and not a transmission step."
-    ],
-    "takeaway": "Anopheles mosquitoes are infected by ingesting gametocytes; artemisinin-based therapy acts on the blood stage and reduces gametocyte carriage, and falciparum has no hypnozoites.",
-    "topic": "Malaria transmission: gametocytes and artemisinin action",
-    "subject": "Microbiology",
-    "objective": "Clinical manifestations, diagnosis and treatment",
-    "rows": [
-     {
-      "choice": 0,
-      "why": "Cytoadherence of infected cells to endothelium explains cerebral malaria, not infection of mosquitoes.",
-      "if_right": "a question about the mechanism of cerebral malaria and microvascular obstruction in falciparum"
-     },
-     {
-      "choice": 1,
-      "why": "Sporozoites are injected by the mosquito into a person, so killing them protects the person, not the next mosquito.",
-      "if_right": "a question about prophylaxis that protects a traveler from acquiring infection after a bite"
-     },
-     {
-      "choice": 2,
-      "why": "Falciparum has no hypnozoite stage, so there is nothing dormant in the liver to eradicate.",
-      "if_right": "a P. vivax or P. ovale infection with Schuffner dots, treated with chloroquine then primaquine"
-     },
-     {
-      "choice": 4,
-      "why": "The Duffy blood group antigen is the red-cell receptor for P. vivax, not a drug action and not a transmission step.",
-      "if_right": "a question about which red cells P. vivax can invade"
-     }
-    ],
-    "slides": {
-     "stem": [
-      20,
-      21,
-      6
-     ],
-     "answer": [
-      29,
-      13,
-      14
-     ],
-     "distractors": [
-      20,
-      11,
-      12,
-      24
-     ]
-    },
-    "deck": "37 Vector Borne Illnesses"
-   },
-   "figures": []
   }
  ]
 }

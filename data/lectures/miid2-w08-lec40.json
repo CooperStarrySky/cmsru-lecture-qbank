@@ -8,7 +8,37 @@
   {
    "id": "miid2-w08-lec40-q01",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 31-year-old man with HIV infection had an undetectable viral load on dolutegravir plus emtricitabine/tenofovir AF. Four months ago he lost his supply of both combination tablets, but he had an old bottle of lamivudine at home and took it alone every day, believing it would keep him protected. His plasma HIV RNA is now 38,000 copies/mL (target undetectable), and a genotype shows a single point mutation, M184V, in reverse transcriptase.\n\nWhich of the following principles best explains this outcome?",
+   "choices": [
+    "Lamivudine is inactive against HIV and only treats hepatitis B",
+    "Daily dosing of any one active drug suppresses HIV durably",
+    "A single drug lets one mutation confer resistance during ongoing replication",
+    "The mutation arose because lamivudine was taken without food",
+    "Lamivudine induced CYP3A4 and lowered its own blood level"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>HIV replicates rapidly and its reverse transcriptase makes frequent errors, so mutant viruses arise constantly. When only one drug is present, a single point mutation in that drug's target is enough to let the virus escape, and that variant takes over. This is why monotherapy leads to treatment failure and why a regimen needs at least 2 active drugs from different classes, each acting at a different step of the life cycle, so that no single mutation can confer resistance to the whole regimen.</p><p>Here the patient effectively took lamivudine monotherapy. His viral load rebounded and the genotype shows M184V, the classic NRTI point mutation that the lecture lists under NRTI resistance. Lamivudine is an active anti-HIV NRTI, and NRTIs have minimal drug interactions and can be taken without regard to meals.</p>",
+    "table": null,
+    "why": [
+     "Lamivudine is an NRTI with activity against HIV; it also treats hepatitis B.",
+     "Monotherapy fails because resistance develops quickly, however reliably it is taken.",
+     "",
+     "NRTIs are taken without regard to meals; food timing does not select resistance.",
+     "NRTIs have minimal drug interactions and are not CYP3A4 inducers."
+    ],
+    "takeaway": "Monotherapy fails because a single point mutation can confer resistance during ongoing replication; a complete regimen combines at least 2 drug classes acting at different steps.",
+    "topic": "Why combination therapy",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q02",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "In an enzyme assay, purified HIV reverse transcriptase copies an RNA template into DNA. Drug X is added. Drug X does not need to be phosphorylated inside cells, is not incorporated into the growing DNA strand, and binds a hydrophobic pocket on the enzyme separate from the site where nucleotides bind. Raising the concentration of natural deoxynucleotides does not overcome the inhibition.\n\nDrug X is most likely which of the following?",
    "choices": [
     "Tenofovir",
@@ -81,9 +111,77 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q02",
+   "id": "miid2-w08-lec40-q03",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 52-year-old woman has taken an antiretroviral regimen containing stavudine and didanosine for many years in a resource-limited setting. Over several weeks she develops nausea, abdominal pain, and fatigue, along with burning numbness of both feet and hands in a glove-and-stocking pattern. Her liver is enlarged. Arterial blood gas shows pH 7.28 with a low bicarbonate, serum lactate is 7.5 mmol/L (normal less than 2), and ultrasound shows fatty infiltration of the liver. She has lost fat from her face and limbs.\n\nThese adverse effects are best explained by inhibition of which of the following?",
+   "choices": [
+    "Hepatic CYP3A4",
+    "Mitochondrial DNA polymerase",
+    "Viral integrase",
+    "Renal tubular creatinine secretion",
+    "Host UGT1A1 glucuronidation"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The NRTI class carries a boxed warning for <b>mitochondrial toxicity</b>. Its long-term picture is <b>lactic acidosis</b> (acidosis, ketosis, hyperglycemia, fatty liver), <b>severe hepatomegaly with steatosis</b>, and <b>peripheral neuropathy</b> in a gloving pattern, with lipoatrophy as a related effect. The risk is <b>higher with didanosine and stavudine</b>, and lipoatrophy runs stavudine, then zidovudine, then the other NRTIs. Because the NRTIs are nucleoside analogs, they can interfere with the host's own mitochondrial DNA synthesis, which is the basis of this class toxicity.</p><p>This woman took stavudine and didanosine for years and now has a lactate of 7.5 with acidemia, an enlarged fatty liver, glove-and-stocking neuropathy and facial and limb fat loss. Every feature belongs to NRTI mitochondrial toxicity, which is why these two drugs have fallen out of use.</p>",
+    "table": null,
+    "why": [
+     "CYP3A4 inhibition produces drug interactions, the property ritonavir and cobicistat are used for.",
+     "",
+     "Integrase is the target of INSTIs, whose class effects are weight gain and creatine kinase elevation.",
+     "Blocking tubular creatinine secretion raises creatinine without injury, as with cobicistat.",
+     "UGT1A1 glucuronidation is how most integrase inhibitors are metabolized, not the cause of NRTI toxicity."
+    ],
+    "takeaway": "NRTI class toxicity is mitochondrial (lactic acidosis, hepatic steatosis, peripheral neuropathy, lipoatrophy), with the highest risk from didanosine and stavudine.",
+    "topic": "NRTI mitochondrial toxicity",
+    "subject": "Pharmacology",
+    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CYP3A4 inhibition produces drug interactions, the property ritonavir and cobicistat are used for.",
+      "if_right": "a patient on a boosted protease inhibitor with rising levels of a co-administered drug"
+     },
+     {
+      "choice": 2,
+      "why": "Integrase is the target of INSTIs, whose class effects are weight gain and creatine kinase elevation.",
+      "if_right": "weight gain or myopathy on dolutegravir or raltegravir"
+     },
+     {
+      "choice": 3,
+      "why": "Blocking tubular creatinine secretion raises creatinine without injury, as with cobicistat.",
+      "if_right": "a small creatinine rise with unchanged GFR after starting cobicistat"
+     },
+     {
+      "choice": 4,
+      "why": "UGT1A1 glucuronidation is how most integrase inhibitors are metabolized, not the cause of NRTI toxicity.",
+      "if_right": "an integrase inhibitor other than elvitegravir whose clearance is being explained"
+     }
+    ],
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      17
+     ],
+     "distractors": [
+      44,
+      35,
+      44,
+      35
+     ]
+    },
+    "deck": "40 HIV Therapy"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q04",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 33-year-old man of Scandinavian descent with newly diagnosed HIV infection is choosing a single-tablet regimen. His physician favors a tablet containing dolutegravir, abacavir, and lamivudine. Baseline results show plasma HIV RNA 42,000 copies/mL, CD4 count 510/mm3, normal kidney function, negative hepatitis B serologies, and a wild-type genotype. One pharmacogenetic test was also sent and returns positive.\n\nWhich of the following is the most appropriate action regarding this regimen?",
    "choices": [
     "Start it, because his kidney function is normal",
@@ -156,9 +254,39 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q03",
+   "id": "miid2-w08-lec40-q05",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 40-year-old woman with newly diagnosed HIV infection is reviewed at a pharmacy visit. Her viral load is 52,000 copies/mL, CD4 count 430/mm3 (normal 500 to 1,500), hepatitis B surface antigen negative, HLA-B*5701 negative, and creatinine 0.8 mg/dL (normal 0.6 to 1.1). The handwritten prescription reads: dolutegravir once daily plus emtricitabine once daily plus lamivudine once daily. The pharmacist calls the prescriber before filling it.\n\nWhich of the following is the most important problem with this regimen?",
+   "choices": [
+    "Dolutegravir must always be paired with a pharmacokinetic booster",
+    "Two cytosine analog NRTIs should not be combined in one regimen",
+    "Integrase inhibitors cannot be used in a first regimen",
+    "Lamivudine requires HLA-B*5701 testing before it is used",
+    "Her viral load is too high for any regimen containing dolutegravir"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A standard regimen is a backbone of 2 NRTIs plus an anchor drug, and the two NRTIs must be complementary. Emtricitabine and lamivudine are both cytosine analogs that are phosphorylated and act at the same site in the same way, so they do not add to each other; the lecture lists the pair as an antagonistic combination to avoid and places emtricitabine plus lamivudine on the list of regimens that are not recommended.</p><p>Fixing it means using one of the two with a different NRTI (for example emtricitabine with tenofovir), which matches the guideline regimen of dolutegravir plus emtricitabine or lamivudine plus tenofovir. Dolutegravir is an unboosted, first-line anchor that is potent at any viral load, and the HLA-B*5701 test is needed only for abacavir.</p>",
+    "table": null,
+    "why": [
+     "Integrase inhibitors other than elvitegravir are not boosted; boosters are for protease inhibitors and elvitegravir.",
+     "",
+     "INSTI-based therapy is the usual first-line choice.",
+     "HLA-B*5701 screening applies to abacavir, not lamivudine.",
+     "Integrase inhibitors are potent and drop the viral load quickly; there is no viral load cutoff for dolutegravir."
+    ],
+    "takeaway": "Emtricitabine and lamivudine are both cytosine analogs and should never be combined; the backbone pairs one of them with a different NRTI such as tenofovir.",
+    "topic": "Emtricitabine plus lamivudine is not a valid backbone",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q06",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 36-year-old woman with long-standing HIV infection was switched to an older regimen 3 months ago because of drug interactions with her other medications. She now reports fatigue and exertional dyspnea, and she notes darkening of her fingernails. She also has proximal muscle aching.\n\n[[labs 0]]\n\nThe drug responsible for these findings is also used for which of the following purposes?",
    "choices": [
     "Boosting protease inhibitor levels",
@@ -240,77 +368,9 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q04",
+   "id": "miid2-w08-lec40-q07",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
-   "stem": "A 52-year-old woman has taken an antiretroviral regimen containing stavudine and didanosine for many years in a resource-limited setting. Over several weeks she develops nausea, abdominal pain, and fatigue, along with burning numbness of both feet and hands in a glove-and-stocking pattern. Her liver is enlarged. Arterial blood gas shows pH 7.28 with a low bicarbonate, serum lactate is 7.5 mmol/L (normal less than 2), and ultrasound shows fatty infiltration of the liver. She has lost fat from her face and limbs.\n\nThese adverse effects are best explained by inhibition of which of the following?",
-   "choices": [
-    "Hepatic CYP3A4",
-    "Mitochondrial DNA polymerase",
-    "Viral integrase",
-    "Renal tubular creatinine secretion",
-    "Host UGT1A1 glucuronidation"
-   ],
-   "answer": 1,
-   "evidence": [],
-   "explain": {
-    "html": "<p>The NRTI class carries a boxed warning for <b>mitochondrial toxicity</b>. Its long-term picture is <b>lactic acidosis</b> (acidosis, ketosis, hyperglycemia, fatty liver), <b>severe hepatomegaly with steatosis</b>, and <b>peripheral neuropathy</b> in a gloving pattern, with lipoatrophy as a related effect. The risk is <b>higher with didanosine and stavudine</b>, and lipoatrophy runs stavudine, then zidovudine, then the other NRTIs. Because the NRTIs are nucleoside analogs, they can interfere with the host's own mitochondrial DNA synthesis, which is the basis of this class toxicity.</p><p>This woman took stavudine and didanosine for years and now has a lactate of 7.5 with acidemia, an enlarged fatty liver, glove-and-stocking neuropathy and facial and limb fat loss. Every feature belongs to NRTI mitochondrial toxicity, which is why these two drugs have fallen out of use.</p>",
-    "table": null,
-    "why": [
-     "CYP3A4 inhibition produces drug interactions, the property ritonavir and cobicistat are used for.",
-     "",
-     "Integrase is the target of INSTIs, whose class effects are weight gain and creatine kinase elevation.",
-     "Blocking tubular creatinine secretion raises creatinine without injury, as with cobicistat.",
-     "UGT1A1 glucuronidation is how most integrase inhibitors are metabolized, not the cause of NRTI toxicity."
-    ],
-    "takeaway": "NRTI class toxicity is mitochondrial (lactic acidosis, hepatic steatosis, peripheral neuropathy, lipoatrophy), with the highest risk from didanosine and stavudine.",
-    "topic": "NRTI mitochondrial toxicity",
-    "subject": "Pharmacology",
-    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
-    "rows": [
-     {
-      "choice": 0,
-      "why": "CYP3A4 inhibition produces drug interactions, the property ritonavir and cobicistat are used for.",
-      "if_right": "a patient on a boosted protease inhibitor with rising levels of a co-administered drug"
-     },
-     {
-      "choice": 2,
-      "why": "Integrase is the target of INSTIs, whose class effects are weight gain and creatine kinase elevation.",
-      "if_right": "weight gain or myopathy on dolutegravir or raltegravir"
-     },
-     {
-      "choice": 3,
-      "why": "Blocking tubular creatinine secretion raises creatinine without injury, as with cobicistat.",
-      "if_right": "a small creatinine rise with unchanged GFR after starting cobicistat"
-     },
-     {
-      "choice": 4,
-      "why": "UGT1A1 glucuronidation is how most integrase inhibitors are metabolized, not the cause of NRTI toxicity.",
-      "if_right": "an integrase inhibitor other than elvitegravir whose clearance is being explained"
-     }
-    ],
-    "slides": {
-     "stem": [
-      17
-     ],
-     "answer": [
-      17
-     ],
-     "distractors": [
-      44,
-      35,
-      44,
-      35
-     ]
-    },
-    "deck": "40 HIV Therapy"
-   },
-   "figures": []
-  },
-  {
-   "id": "miid2-w08-lec40-q05",
-   "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 26-year-old man started a once-daily single tablet for HIV 2 weeks ago and takes it with breakfast. He reports vivid, disturbing dreams, dizziness, trouble concentrating at work, and feeling low in mood. A urine drug screen done for a new job was positive for cannabinoids, although he denies any use. His tablet contains two NRTIs plus one drug from another class.\n\nWhich of the following is the most appropriate advice regarding how he takes the responsible drug?",
    "choices": [
     "Take it at bedtime on an empty stomach",
@@ -376,9 +436,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q06",
+   "id": "miid2-w08-lec40-q08",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 47-year-old woman with HIV has had an undetectable viral load for 4 years on rilpivirine, emtricitabine, and tenofovir alafenamide, taken daily with dinner. Three months ago a new physician started her on daily omeprazole for reflux symptoms. Her adherence is excellent by pharmacy refill records. Her plasma HIV RNA is now 6,800 copies/mL.\n\nWhich of the following best explains her loss of viral suppression?",
    "choices": [
     "Omeprazole induced CYP3A4 metabolism of tenofovir",
@@ -445,9 +505,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q07",
+   "id": "miid2-w08-lec40-q09",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 64-year-old woman with HIV has had an undetectable viral load for 3 years on dolutegravir plus two NRTIs, taken each morning on an empty stomach. Six months ago she was diagnosed with osteoporosis and began taking a calcium carbonate supplement and a multivitamin with iron every morning together with her antiretroviral pills. She also uses an aluminum-magnesium antacid for heartburn. Her viral load is now 1,900 copies/mL.\n\nWhich of the following is the most appropriate change?",
    "choices": [
     "Stop dolutegravir and add a protease inhibitor without a booster",
@@ -513,68 +573,99 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q08",
+   "id": "miid2-w08-lec40-q10",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
-   "stem": "A 39-year-old man with HIV and normal kidney function switches to a single tablet containing elvitegravir, cobicistat, emtricitabine, and tenofovir alafenamide. Two weeks later his serum creatinine has risen from 0.9 to 1.1 mg/dL. Urinalysis is normal, with no protein or glucose. A measured glomerular filtration rate using an exogenous marker is unchanged from before the switch.\n\nWhich of the following best explains the rise in creatinine?",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 29-year-old woman with HIV infection has had an undetectable viral load for 2 years on dolutegravir plus emtricitabine/tenofovir AF. She and her partner plan to try to conceive in the next few months. She read online that dolutegravir taken around conception was once linked to a birth defect and asks whether she should stop it. Her kidney and liver tests are normal.\n\nWhich of the following is the most appropriate response?",
    "choices": [
-    "Acute tubular necrosis from tenofovir",
-    "Proximal tubular Fanconi syndrome",
-    "Inhibition of tubular creatinine secretion",
-    "Rhabdomyolysis from the integrase drug",
-    "Prerenal azotemia from volume depletion"
+    "Stop all antiretrovirals until the first trimester is over",
+    "Switch to unboosted darunavir before trying to conceive",
+    "Continue it, since updated data show no increased neural tube defect risk",
+    "Replace dolutegravir with efavirenz, which has no such concern",
+    "Continue it but add a second integrase inhibitor for safety"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Two drugs are used as <b>pharmacokinetic boosters</b>. Ritonavir has antiviral activity but is used at low dose to inhibit CYP3A4. <b>Cobicistat</b> has <b>no antiviral activity</b> and is a CYP3A4 inhibitor used to boost elvitegravir or a protease inhibitor. Its listed adverse effect is an <b>increase in serum creatinine due to inhibition of creatinine excretion, with no effect on GFR</b>. Bictegravir is similarly listed with a small rise in serum creatinine (0.1 to 0.2 mg/dL) when therapy starts.</p><p>This man switched to elvitegravir/cobicistat/emtricitabine/tenofovir alafenamide and his creatinine rose from 0.9 to 1.1 mg/dL. His urinalysis is normal and a <b>measured GFR is unchanged</b>, so his kidneys are filtering normally. The rise reflects blocked tubular creatinine secretion, not kidney injury, and it does not require stopping the drug.</p>",
-    "table": "<table><tr><th></th><th>Ritonavir</th><th>Cobicistat</th></tr><tr><td>Antiviral activity</td><td>Yes, but not used as a single PI</td><td>None</td></tr><tr><td>Mechanism as booster</td><td>CYP3A4 inhibitor</td><td>CYP3A4 inhibitor</td></tr><tr><td>Adverse effects</td><td>GI upset, loss of appetite, dyslipidemia, paresthesias</td><td>Raised serum creatinine with no effect on GFR</td></tr></table>",
+    "html": "<p>Dolutegravir once raised concern for neural tube defects in infants of women taking it at the time of conception. The lecture notes that updated data suggest no increased risk, so dolutegravir remains an appropriate anchor for a woman who may become pregnant. Keeping her viral load undetectable is also the most important way to protect the infant, because reduced viremia means reduced transmission risk.</p><p>Stopping therapy would let her viral load rebound and raise the risk of transmission to the baby. Unboosted darunavir, two integrase inhibitors together, and similar combinations are on the not-recommended list, and efavirenz brings its own neuropsychiatric effects without any advantage here.</p>",
+    "table": null,
     "why": [
-     "Tubular necrosis would lower GFR and usually change the urinalysis.",
-     "Fanconi syndrome causes glycosuria and proteinuria, which are absent, and is linked to tenofovir DF.",
+     "Stopping ART lets viremia return and raises the risk of transmission to the infant.",
+     "Darunavir must be boosted; unboosted darunavir is not recommended.",
      "",
-     "Rhabdomyolysis would bring muscle symptoms and is tied mainly to raltegravir.",
-     "Prerenal azotemia lowers GFR and follows volume loss, which he has not had."
+     "Efavirenz is not a safer swap; it carries neuropsychiatric effects and is not needed here.",
+     "Two integrase inhibitors together is a not-recommended combination."
     ],
-    "takeaway": "Cobicistat raises serum creatinine by inhibiting tubular creatinine secretion without changing the true glomerular filtration rate.",
-    "topic": "Cobicistat and serum creatinine",
+    "takeaway": "The early neural tube defect concern with dolutegravir at conception is not supported by updated data; staying suppressed protects the infant.",
+    "topic": "Dolutegravir and conception",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 35-year-old man with HIV has had an undetectable viral load for 3 years on daily bictegravir/emtricitabine/tenofovir AF. His genotype has never shown resistance. He works rotating overnight shifts and says remembering a daily pill is a constant struggle, though he has managed it so far. He asks whether there is an option that avoids daily pills.\n\nWhich of the following is the most appropriate option for him?",
+   "choices": [
+    "Enfuvirtide subcutaneous injections twice daily",
+    "Ibalizumab infusions given in clinic every 2 weeks",
+    "Cabotegravir injections alone every 2 months",
+    "Lenacapavir injections alone every 6 months",
+    "Cabotegravir plus rilpivirine injections every 1 to 2 months"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Modern ART drugs, especially integrase inhibitors, are potent and have a high barrier to resistance, so some <b>2-drug regimens</b> are complete. <b>Cabotegravir + rilpivirine (Cabenuva)</b> is given as <b>separate IM gluteal injections by a health care provider every 1 to 2 months</b>, with an optional 1-month oral lead-in to check tolerability. It is <b>approved for switch therapy only</b>, meaning for people already suppressed, and the lecture calls it a <b>great option for patients with adherence concerns</b> about oral regimens. Watch for injection site reactions, hepatotoxicity and depressive symptoms, and avoid CYP3A4 inducers.</p><p>This man has been undetectable for 3 years with no resistance and struggles to remember a daily pill around rotating shifts. He meets the switch criteria, so injectable cabotegravir plus rilpivirine fits his problem.</p>",
+    "table": "<table><tr><th>Injectable</th><th>Schedule</th><th>Role</th></tr><tr><td>Cabotegravir + rilpivirine</td><td>IM every 1 to 2 months</td><td>Complete switch treatment</td></tr><tr><td>Cabotegravir alone</td><td>IM every 2 months</td><td>PrEP</td></tr><tr><td>Lenacapavir</td><td>SC every 6 months after oral lead-in</td><td>Multidrug-resistant HIV; PrEP</td></tr><tr><td>Ibalizumab</td><td>IV every 2 weeks</td><td>Salvage</td></tr><tr><td>Enfuvirtide</td><td>SC injection</td><td>Salvage</td></tr></table>",
+    "why": [
+     "Enfuvirtide is a salvage injection for resistant virus and would add burden.",
+     "Ibalizumab is IV salvage therapy for multidrug-resistant virus.",
+     "Cabotegravir alone is used for PrEP and is not a complete treatment regimen.",
+     "Lenacapavir is indicated for treatment-experienced adults with multidrug-resistant HIV, not as solo therapy here.",
+     ""
+    ],
+    "takeaway": "Injectable cabotegravir plus rilpivirine every 1 to 2 months is a complete switch regimen for suppressed patients and helps those who struggle with daily oral adherence.",
+    "topic": "Long-acting injectable treatment",
     "subject": "Pharmacology",
-    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
+    "objective": "Recognize and build a complete ART regimen taking into consideration viral load, patient specific factors and concomitant medications",
     "rows": [
      {
       "choice": 0,
-      "why": "Tubular necrosis would lower GFR and usually change the urinalysis.",
-      "if_right": "a falling measured GFR with an abnormal urine sediment"
+      "why": "Enfuvirtide is a salvage injection for resistant virus and would add burden.",
+      "if_right": "multidrug-resistant HIV needing a salvage fusion inhibitor"
      },
      {
       "choice": 1,
-      "why": "Fanconi syndrome causes glycosuria and proteinuria, which are absent, and is linked to tenofovir DF.",
-      "if_right": "glycosuria, low phosphate and proteinuria on a tenofovir DF regimen"
+      "why": "Ibalizumab is IV salvage therapy for multidrug-resistant virus.",
+      "if_right": "multidrug-resistant HIV in a patient who can come for infusions every 2 weeks"
+     },
+     {
+      "choice": 2,
+      "why": "Cabotegravir alone is used for PrEP and is not a complete treatment regimen.",
+      "if_right": "an HIV-negative person at risk who wants injectable PrEP"
      },
      {
       "choice": 3,
-      "why": "Rhabdomyolysis would bring muscle symptoms and is tied mainly to raltegravir.",
-      "if_right": "myopathy with markedly raised creatine kinase on raltegravir"
-     },
-     {
-      "choice": 4,
-      "why": "Prerenal azotemia lowers GFR and follows volume loss, which he has not had.",
-      "if_right": "vomiting or diarrhea with a falling GFR"
+      "why": "Lenacapavir is indicated for treatment-experienced adults with multidrug-resistant HIV, not as solo therapy here.",
+      "if_right": "a treatment-experienced adult with multidrug-resistant HIV"
      }
     ],
     "slides": {
      "stem": [
-      38,
-      59
+      37,
+      58
      ],
      "answer": [
-      44
+      37,
+      58
      ],
      "distractors": [
-      21,
-      21,
-      39,
-      44
+      50,
+      51,
+      37,
+      53
      ]
     },
     "deck": "40 HIV Therapy"
@@ -582,9 +673,59 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q09",
+   "id": "miid2-w08-lec40-q12",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 38-year-old man with HIV infection takes raltegravir twice daily plus emtricitabine/tenofovir DF. He recently began an intense weight-lifting program. Over 5 days he develops diffuse muscle aching and weakness and notices dark brown urine. He takes no other medications or supplements.\n\n[[labs 0]]\n\nWhich drug in his regimen is most likely contributing to these findings?",
+   "choices": [
+    "Emtricitabine, through mitochondrial toxicity",
+    "Tenofovir DF, through proximal tubular injury",
+    "Raltegravir, which raises creatine kinase",
+    "Emtricitabine and tenofovir DF together, through antagonism",
+    "None of them, since antiretrovirals do not affect muscle"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Integrase inhibitors as a class can raise creatine kinase and cause myopathy, and raltegravir is the one most strongly linked: the lecture lists myopathy and rhabdomyolysis among its adverse effects, along with GI upset, headache and rises in bilirubin and liver tests. Raltegravir is also recognized by its twice-daily dosing and lower barrier to resistance than dolutegravir or bictegravir. Heavy exercise adds to the risk, which is why this patient's new program matters.</p><p>The very high creatine kinase with dark urine points to muscle breakdown. The normal lactate argues against NRTI mitochondrial toxicity, and a normal creatinine with no glucosuria described does not suggest tenofovir tubular injury. Emtricitabine and tenofovir are a recommended, complementary backbone, not an antagonistic pair.</p>",
+    "table": null,
+    "why": [
+     "NRTI mitochondrial toxicity brings lactic acidosis, and his lactate is normal.",
+     "Tenofovir DF injures the proximal tubule (Fanconi syndrome), not muscle.",
+     "",
+     "Emtricitabine plus tenofovir is a standard backbone; the antagonistic pair is emtricitabine plus lamivudine.",
+     "Integrase inhibitors, especially raltegravir, are a known cause of myopathy."
+    ],
+    "takeaway": "Raltegravir (and the integrase inhibitor class) can raise creatine kinase and cause myopathy and rhabdomyolysis.",
+    "topic": "Raltegravir myopathy",
+    "subject": "Pharmacology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Creatine kinase (normal 30 to 200 U/L)",
+      "9,600 U/L"
+     ],
+     [
+      "Serum creatinine (normal 0.7 to 1.3 mg/dL)",
+      "1.2 mg/dL"
+     ],
+     [
+      "Serum lactate (normal less than 2 mmol/L)",
+      "1.3 mmol/L"
+     ],
+     [
+      "Hemoglobin (normal 13.5 to 17.5 g/dL)",
+      "14.6 g/dL"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "miid2-w08-lec40-q13",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 44-year-old man is prescribed darunavir taken together with a low dose of ritonavir. He asks why he needs a second protease inhibitor. His physician explains that at this low dose ritonavir contributes little antiviral effect, and that ritonavir was historically used at full doses as an antiviral but was poorly tolerated.\n\nWhich of the following best describes the purpose of low-dose ritonavir in this regimen?",
    "choices": [
     "It inhibits CYP3A4, raising darunavir levels",
@@ -651,9 +792,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q10",
+   "id": "miid2-w08-lec40-q14",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 30-year-old man with HIV started a boosted protease inhibitor with two NRTIs 6 weeks ago. He feels well, but a coworker noticed that the whites of his eyes look yellow. He has no abdominal pain, and his urine is normal in color.\n\n[[labs 0]]\n\nWhich protease inhibitor is he most likely taking?",
    "choices": [
     "Darunavir",
@@ -739,9 +880,78 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q11",
+   "id": "miid2-w08-lec40-q15",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 39-year-old man with HIV and normal kidney function switches to a single tablet containing elvitegravir, cobicistat, emtricitabine, and tenofovir alafenamide. Two weeks later his serum creatinine has risen from 0.9 to 1.1 mg/dL. Urinalysis is normal, with no protein or glucose. A measured glomerular filtration rate using an exogenous marker is unchanged from before the switch.\n\nWhich of the following best explains the rise in creatinine?",
+   "choices": [
+    "Acute tubular necrosis from tenofovir",
+    "Proximal tubular Fanconi syndrome",
+    "Inhibition of tubular creatinine secretion",
+    "Rhabdomyolysis from the integrase drug",
+    "Prerenal azotemia from volume depletion"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Two drugs are used as <b>pharmacokinetic boosters</b>. Ritonavir has antiviral activity but is used at low dose to inhibit CYP3A4. <b>Cobicistat</b> has <b>no antiviral activity</b> and is a CYP3A4 inhibitor used to boost elvitegravir or a protease inhibitor. Its listed adverse effect is an <b>increase in serum creatinine due to inhibition of creatinine excretion, with no effect on GFR</b>. Bictegravir is similarly listed with a small rise in serum creatinine (0.1 to 0.2 mg/dL) when therapy starts.</p><p>This man switched to elvitegravir/cobicistat/emtricitabine/tenofovir alafenamide and his creatinine rose from 0.9 to 1.1 mg/dL. His urinalysis is normal and a <b>measured GFR is unchanged</b>, so his kidneys are filtering normally. The rise reflects blocked tubular creatinine secretion, not kidney injury, and it does not require stopping the drug.</p>",
+    "table": "<table><tr><th></th><th>Ritonavir</th><th>Cobicistat</th></tr><tr><td>Antiviral activity</td><td>Yes, but not used as a single PI</td><td>None</td></tr><tr><td>Mechanism as booster</td><td>CYP3A4 inhibitor</td><td>CYP3A4 inhibitor</td></tr><tr><td>Adverse effects</td><td>GI upset, loss of appetite, dyslipidemia, paresthesias</td><td>Raised serum creatinine with no effect on GFR</td></tr></table>",
+    "why": [
+     "Tubular necrosis would lower GFR and usually change the urinalysis.",
+     "Fanconi syndrome causes glycosuria and proteinuria, which are absent, and is linked to tenofovir DF.",
+     "",
+     "Rhabdomyolysis would bring muscle symptoms and is tied mainly to raltegravir.",
+     "Prerenal azotemia lowers GFR and follows volume loss, which he has not had."
+    ],
+    "takeaway": "Cobicistat raises serum creatinine by inhibiting tubular creatinine secretion without changing the true glomerular filtration rate.",
+    "topic": "Cobicistat and serum creatinine",
+    "subject": "Pharmacology",
+    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tubular necrosis would lower GFR and usually change the urinalysis.",
+      "if_right": "a falling measured GFR with an abnormal urine sediment"
+     },
+     {
+      "choice": 1,
+      "why": "Fanconi syndrome causes glycosuria and proteinuria, which are absent, and is linked to tenofovir DF.",
+      "if_right": "glycosuria, low phosphate and proteinuria on a tenofovir DF regimen"
+     },
+     {
+      "choice": 3,
+      "why": "Rhabdomyolysis would bring muscle symptoms and is tied mainly to raltegravir.",
+      "if_right": "myopathy with markedly raised creatine kinase on raltegravir"
+     },
+     {
+      "choice": 4,
+      "why": "Prerenal azotemia lowers GFR and follows volume loss, which he has not had.",
+      "if_right": "vomiting or diarrhea with a falling GFR"
+     }
+    ],
+    "slides": {
+     "stem": [
+      38,
+      59
+     ],
+     "answer": [
+      44
+     ],
+     "distractors": [
+      21,
+      21,
+      39,
+      44
+     ]
+    },
+    "deck": "40 HIV Therapy"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q16",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 49-year-old woman with multidrug-resistant HIV is started on a salvage drug given by twice-daily subcutaneous injection. The drug is a peptide that binds the viral transmembrane envelope protein and prevents it from folding into the conformation that brings viral and host membranes together. Within weeks nearly every injection site develops a painful nodule.\n\nWhich other risk is specifically associated with this drug?",
    "choices": [
     "Macrocytic anemia",
@@ -813,9 +1023,39 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q12",
+   "id": "miid2-w08-lec40-q17",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 53-year-old woman has HIV infection with resistance to the NRTI, NNRTI, integrase inhibitor and protease inhibitor classes after many prior regimens. A new drug is added to her optimized regimen. It is a monoclonal antibody given intravenously in clinic every 2 weeks. It blocks the virus from entering cells after the virus has attached, and it does so without suppressing her immune function. She has mild diarrhea and dizziness after the infusions.\n\nWhich of the following does this drug bind?",
+   "choices": [
+    "Domain 2 of the host CD4 receptor",
+    "The viral envelope glycoprotein gp120",
+    "The host chemokine receptor CCR5",
+    "The viral transmembrane protein gp41",
+    "The viral capsid protein"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The entry and capsid drugs are salvage agents for multidrug-resistant HIV, and each is identified by its target and route. Ibalizumab is a monoclonal antibody that binds domain 2 of CD4 and blocks HIV entry after attachment without causing immunosuppression. It is given intravenously every 2 weeks, and its adverse effects include infusion reactions, diarrhea, dizziness, nausea and rash.</p><p>The other targets belong to the other drugs in the group: fostemsavir is an oral prodrug that binds gp120 as an attachment inhibitor, maraviroc blocks CCR5 and needs a tropism test, enfuvirtide is a subcutaneous fusion inhibitor acting on the transmembrane envelope protein, and lenacapavir inhibits the capsid.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Gp120 is the target of fostemsavir, an oral attachment inhibitor prodrug.",
+     "CCR5 is blocked by maraviroc, an oral drug that needs a tropism test.",
+     "The transmembrane envelope protein is the target of enfuvirtide, a subcutaneous fusion inhibitor.",
+     "The capsid is the target of lenacapavir, given orally or subcutaneously every 6 months."
+    ],
+    "takeaway": "Ibalizumab is an intravenous monoclonal antibody that binds domain 2 of CD4 and blocks HIV entry after attachment without immunosuppression.",
+    "topic": "Ibalizumab, a CD4-directed salvage drug",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q18",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 28-year-old man with newly diagnosed HIV infection has a viral load of 64,000 copies/mL, CD4 count of 480/mm3, a wild-type genotype, negative hepatitis B serologies, negative HLA-B*5701, and normal kidney function. He wants a single daily tablet. Five tablets are considered.\n\nWhich of the following is a complete, guideline-recommended initial regimen?",
    "choices": [
     "Lamivudine/zidovudine",
@@ -884,9 +1124,39 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q13",
+   "id": "miid2-w08-lec40-q19",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 17-year-old who weighs 58 kg asks about preventing HIV. A sexual partner has HIV and is not on treatment. A fourth-generation HIV test today is negative and kidney function is normal. The patient says that daily pills will not work at home and that the fewest possible clinic visits would be best, but injections are acceptable.\n\nWhich of the following best fits this patient's preferences?",
+   "choices": [
+    "Emtricitabine/tenofovir DF tablet daily",
+    "Emtricitabine/tenofovir AF tablet daily",
+    "Cabotegravir intramuscular injection every 2 months",
+    "Lenacapavir subcutaneous injection every 6 months after an oral load",
+    "Cabotegravir plus rilpivirine injections every month"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Four PrEP options are recommended: daily emtricitabine/tenofovir DF, daily emtricitabine/tenofovir AF, cabotegravir intramuscular injection every 2 months, and lenacapavir subcutaneous injection every 6 months after an oral loading dose. Lenacapavir PrEP is approved for adults and adolescents over 35 kg, so this 58 kg adolescent qualifies, and two visits a year is the fewest of any option.</p><p>A negative HIV test is required before starting any PrEP drug, because giving prevention doses to someone who already has HIV invites resistance, and testing is repeated every 2 to 3 months depending on the drug. Cabotegravir every 2 months is also acceptable but means more visits, the two daily tablets do not fit the patient's preference, and cabotegravir plus rilpivirine is a treatment regimen, not PrEP.</p>",
+    "table": null,
+    "why": [
+     "A daily pill is the one thing the patient has said will not work.",
+     "Also a daily pill, which the patient has ruled out.",
+     "Acceptable prevention, but every 2 months means three times as many visits as the best fit.",
+     "",
+     "Cabotegravir plus rilpivirine is an HIV treatment regimen, not prevention."
+    ],
+    "takeaway": "Lenacapavir PrEP is a subcutaneous injection every 6 months after an oral load, approved for adults and adolescents over 35 kg; HIV testing must be negative before any PrEP.",
+    "topic": "Lenacapavir PrEP",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q20",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 26-year-old nurse sustains a deep needlestick injury while drawing blood from a patient with known HIV infection and a detectable viral load. She presents to employee health 3 hours later. She is HIV-negative on a rapid test, is not pregnant, and has normal kidney function. She has never taken antiretroviral drugs.\n\nWhich of the following is the most appropriate management?",
    "choices": [
     "Observe and test again in 6 weeks, since needlestick transmission is rare",
@@ -952,69 +1222,67 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q14",
+   "id": "miid2-w08-lec40-q21",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
-   "stem": "A 35-year-old man with HIV has had an undetectable viral load for 3 years on daily bictegravir/emtricitabine/tenofovir AF. His genotype has never shown resistance. He works rotating overnight shifts and says remembering a daily pill is a constant struggle, though he has managed it so far. He asks whether there is an option that avoids daily pills.\n\nWhich of the following is the most appropriate option for him?",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 37-year-old man is admitted with 3 weeks of worsening headache, fever, and confusion. He is newly diagnosed with HIV infection; CD4 count is 22/mm3. Lumbar puncture shows an opening pressure of 34 cm H2O, and the cerebrospinal fluid is positive for an encapsulated yeast antigen. Antifungal induction therapy is started today.\n\nWhich of the following is the most appropriate plan for antiretroviral therapy?",
    "choices": [
-    "Enfuvirtide subcutaneous injections twice daily",
-    "Ibalizumab infusions given in clinic every 2 weeks",
-    "Cabotegravir injections alone every 2 months",
-    "Lenacapavir injections alone every 6 months",
-    "Cabotegravir plus rilpivirine injections every 1 to 2 months"
+    "Briefly defer ART while the acute infection is treated",
+    "Start ART today, because all patients start at diagnosis",
+    "Withhold ART until the CD4 count rises above 200/mm3",
+    "Start only an NRTI pair now and add an anchor later",
+    "Never start ART, because his CD4 count is too low to recover"
    ],
-   "answer": 4,
+   "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Modern ART drugs, especially integrase inhibitors, are potent and have a high barrier to resistance, so some <b>2-drug regimens</b> are complete. <b>Cabotegravir + rilpivirine (Cabenuva)</b> is given as <b>separate IM gluteal injections by a health care provider every 1 to 2 months</b>, with an optional 1-month oral lead-in to check tolerability. It is <b>approved for switch therapy only</b>, meaning for people already suppressed, and the lecture calls it a <b>great option for patients with adherence concerns</b> about oral regimens. Watch for injection site reactions, hepatotoxicity and depressive symptoms, and avoid CYP3A4 inducers.</p><p>This man has been undetectable for 3 years with no resistance and struggles to remember a daily pill around rotating shifts. He meets the switch criteria, so injectable cabotegravir plus rilpivirine fits his problem.</p>",
-    "table": "<table><tr><th>Injectable</th><th>Schedule</th><th>Role</th></tr><tr><td>Cabotegravir + rilpivirine</td><td>IM every 1 to 2 months</td><td>Complete switch treatment</td></tr><tr><td>Cabotegravir alone</td><td>IM every 2 months</td><td>PrEP</td></tr><tr><td>Lenacapavir</td><td>SC every 6 months after oral lead-in</td><td>Multidrug-resistant HIV; PrEP</td></tr><tr><td>Ibalizumab</td><td>IV every 2 weeks</td><td>Salvage</td></tr><tr><td>Enfuvirtide</td><td>SC injection</td><td>Salvage</td></tr></table>",
+    "html": "<p>The primary goal of ART is to prevent HIV-associated morbidity and mortality by making plasma HIV RNA undetectable, which also reduces transmission. <b>ART is recommended for all people with HIV regardless of CD4 count</b>, and it can start at the time of diagnosis. A few <b>conditions where deferral may be considered</b> are listed: significant psychosocial barriers to adherence, comorbidities that complicate therapy, and <b>certain acute opportunistic infections such as cryptococcal meningitis</b>. These are assumed to be <b>temporary</b> situations.</p><p>This man has newly diagnosed HIV with a CD4 of 22 and cryptococcal meningitis, with antifungal induction starting today. His infection is the example named for deferral, so ART is briefly delayed while the meningitis is treated, then started. Waiting for the CD4 count to recover would never work, since CD4 recovery depends on ART.</p>",
+    "table": null,
     "why": [
-     "Enfuvirtide is a salvage injection for resistant virus and would add burden.",
-     "Ibalizumab is IV salvage therapy for multidrug-resistant virus.",
-     "Cabotegravir alone is used for PrEP and is not a complete treatment regimen.",
-     "Lenacapavir is indicated for treatment-experienced adults with multidrug-resistant HIV, not as solo therapy here.",
-     ""
+     "",
+     "Starting at diagnosis is the general rule, but cryptococcal meningitis is the named exception for brief deferral.",
+     "CD4 recovery depends on ART, so a threshold of 200 would never be reached.",
+     "Two NRTIs alone is an incomplete regimen and invites resistance.",
+     "ART is recommended for everyone with HIV, and the CD4 count recovers on treatment."
     ],
-    "takeaway": "Injectable cabotegravir plus rilpivirine every 1 to 2 months is a complete switch regimen for suppressed patients and helps those who struggle with daily oral adherence.",
-    "topic": "Long-acting injectable treatment",
+    "takeaway": "ART is recommended for all people with HIV regardless of CD4 count but may be briefly deferred during certain acute opportunistic infections such as cryptococcal meningitis.",
+    "topic": "When to start ART and when to defer",
     "subject": "Pharmacology",
-    "objective": "Recognize and build a complete ART regimen taking into consideration viral load, patient specific factors and concomitant medications",
+    "objective": "Understand goals of antiretroviral therapy and the basis for a complete HIV treatment regimen",
     "rows": [
      {
-      "choice": 0,
-      "why": "Enfuvirtide is a salvage injection for resistant virus and would add burden.",
-      "if_right": "multidrug-resistant HIV needing a salvage fusion inhibitor"
-     },
-     {
       "choice": 1,
-      "why": "Ibalizumab is IV salvage therapy for multidrug-resistant virus.",
-      "if_right": "multidrug-resistant HIV in a patient who can come for infusions every 2 weeks"
+      "why": "Starting at diagnosis is the general rule, but cryptococcal meningitis is the named exception for brief deferral.",
+      "if_right": "a newly diagnosed patient with no acute opportunistic infection"
      },
      {
       "choice": 2,
-      "why": "Cabotegravir alone is used for PrEP and is not a complete treatment regimen.",
-      "if_right": "an HIV-negative person at risk who wants injectable PrEP"
+      "why": "CD4 recovery depends on ART, so a threshold of 200 would never be reached.",
+      "if_right": "never; ART is recommended at any CD4 count once the deferral reason passes"
      },
      {
       "choice": 3,
-      "why": "Lenacapavir is indicated for treatment-experienced adults with multidrug-resistant HIV, not as solo therapy here.",
-      "if_right": "a treatment-experienced adult with multidrug-resistant HIV"
+      "why": "Two NRTIs alone is an incomplete regimen and invites resistance.",
+      "if_right": "never; even after deferral, ART starts as two NRTIs plus an anchor"
+     },
+     {
+      "choice": 4,
+      "why": "ART is recommended for everyone with HIV, and the CD4 count recovers on treatment.",
+      "if_right": "never; immunologic recovery is slower with a CD4 below 200 but ART is still started"
      }
     ],
     "slides": {
      "stem": [
-      37,
-      58
+      9
      ],
      "answer": [
-      37,
-      58
+      9
      ],
      "distractors": [
-      50,
-      51,
-      37,
-      53
+      9,
+      9,
+      54,
+      9
      ]
     },
     "deck": "40 HIV Therapy"
@@ -1022,9 +1290,95 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q15",
+   "id": "miid2-w08-lec40-q22",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 41-year-old man with HIV infection has taken bictegravir, emtricitabine, and tenofovir alafenamide for 2 years. His records show positive hepatitis B surface antigen at diagnosis. He stopped all of his medications 5 weeks ago after losing his insurance. He now has fatigue, nausea, dark urine, and scleral icterus.\n\n[[labs 0]]\n\nWhich property of his discontinued regimen best explains this presentation?",
+   "choices": [
+    "Bictegravir chelation of dietary calcium",
+    "Mitochondrial toxicity from emtricitabine",
+    "Activity of two components against a second virus",
+    "Idiosyncratic liver injury from integrase inhibition",
+    "Withdrawal of CYP3A4 inhibition by the regimen's booster"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Several NRTIs are active against <b>hepatitis B</b> as well as HIV. Lamivudine has HBV dosing, tenofovir DF is approved for HBV, tenofovir alafenamide is approved for HBV as Vemlidy, and emtricitabine carries the same warning. For all four, the lecture flags a <b>severe acute exacerbation of HBV if discontinued</b>, because stopping the drug removes suppression of a virus that is still there. Coinfection with HBV is one of the initial characteristics considered when choosing a regimen.</p><p>This man was <b>hepatitis B surface antigen positive</b> and stopped bictegravir/emtricitabine/tenofovir alafenamide 5 weeks ago. He now has an ALT of 1,240 with jaundice and other viral causes excluded. Two components of his regimen were also suppressing HBV, and the flare followed their withdrawal. In a coinfected patient the regimen must include HBV-active drugs and should not be stopped abruptly.</p>",
+    "table": "<table><tr><th>Drug</th><th>HBV activity noted</th><th>If stopped in coinfection</th></tr><tr><td>Lamivudine</td><td>HBV dosing (lower dose)</td><td>Severe HBV flare</td></tr><tr><td>Emtricitabine</td><td>Yes</td><td>Severe HBV flare</td></tr><tr><td>Tenofovir DF</td><td>Approved for HBV</td><td>Severe HBV flare</td></tr><tr><td>Tenofovir AF</td><td>Approved for HBV (Vemlidy)</td><td>Severe HBV flare</td></tr></table>",
+    "why": [
+     "Chelation lowers integrase inhibitor absorption and does not cause hepatitis after stopping.",
+     "Mitochondrial toxicity develops while taking an NRTI, not weeks after stopping it.",
+     "",
+     "Drug-induced liver injury would appear during therapy, not after discontinuation.",
+     "This regimen contains no booster, and booster withdrawal would not cause hepatitis."
+    ],
+    "takeaway": "Emtricitabine, lamivudine and both forms of tenofovir are active against hepatitis B, so stopping them in a coinfected patient can cause a severe hepatitis B flare.",
+    "topic": "Hepatitis B flare after stopping HBV-active NRTIs",
+    "subject": "Pharmacology",
+    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Chelation lowers integrase inhibitor absorption and does not cause hepatitis after stopping.",
+      "if_right": "low-level viremia in a patient taking calcium with an integrase inhibitor"
+     },
+     {
+      "choice": 1,
+      "why": "Mitochondrial toxicity develops while taking an NRTI, not weeks after stopping it.",
+      "if_right": "lactic acidosis and fatty liver during long-term stavudine or didanosine"
+     },
+     {
+      "choice": 3,
+      "why": "Drug-induced liver injury would appear during therapy, not after discontinuation.",
+      "if_right": "rising liver enzymes in a patient still taking a hepatotoxic drug"
+     },
+     {
+      "choice": 4,
+      "why": "This regimen contains no booster, and booster withdrawal would not cause hepatitis.",
+      "if_right": "a cobicistat- or ritonavir-boosted regimen with an interacting drug"
+     }
+    ],
+    "slides": {
+     "stem": [
+      8,
+      59
+     ],
+     "answer": [
+      20,
+      22
+     ],
+     "distractors": [
+      35,
+      17,
+      26,
+      44
+     ]
+    },
+    "deck": "40 HIV Therapy"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Alanine aminotransferase (normal 7 to 56 U/L)",
+      "1,240 U/L"
+     ],
+     [
+      "Total bilirubin (normal 0.1 to 1.2 mg/dL)",
+      "5.8 mg/dL"
+     ],
+     [
+      "Hepatitis A IgM, hepatitis C RNA",
+      "Negative"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "miid2-w08-lec40-q23",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 58-year-old man has taken a single-tablet regimen of efavirenz, emtricitabine, and tenofovir for 9 years with sustained viral suppression. Routine labs show the following. He also recently had a wrist fracture after a minor fall.\n\n[[labs 0]]\n\nWhich change to his regimen is most likely to reduce this toxicity while maintaining suppression?",
    "choices": [
     "Replace emtricitabine with lamivudine",
@@ -1111,95 +1465,9 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q16",
+   "id": "miid2-w08-lec40-q24",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
-   "stem": "A 41-year-old man with HIV infection has taken bictegravir, emtricitabine, and tenofovir alafenamide for 2 years. His records show positive hepatitis B surface antigen at diagnosis. He stopped all of his medications 5 weeks ago after losing his insurance. He now has fatigue, nausea, dark urine, and scleral icterus.\n\n[[labs 0]]\n\nWhich property of his discontinued regimen best explains this presentation?",
-   "choices": [
-    "Bictegravir chelation of dietary calcium",
-    "Mitochondrial toxicity from emtricitabine",
-    "Activity of two components against a second virus",
-    "Idiosyncratic liver injury from integrase inhibition",
-    "Withdrawal of CYP3A4 inhibition by the regimen's booster"
-   ],
-   "answer": 2,
-   "evidence": [],
-   "explain": {
-    "html": "<p>Several NRTIs are active against <b>hepatitis B</b> as well as HIV. Lamivudine has HBV dosing, tenofovir DF is approved for HBV, tenofovir alafenamide is approved for HBV as Vemlidy, and emtricitabine carries the same warning. For all four, the lecture flags a <b>severe acute exacerbation of HBV if discontinued</b>, because stopping the drug removes suppression of a virus that is still there. Coinfection with HBV is one of the initial characteristics considered when choosing a regimen.</p><p>This man was <b>hepatitis B surface antigen positive</b> and stopped bictegravir/emtricitabine/tenofovir alafenamide 5 weeks ago. He now has an ALT of 1,240 with jaundice and other viral causes excluded. Two components of his regimen were also suppressing HBV, and the flare followed their withdrawal. In a coinfected patient the regimen must include HBV-active drugs and should not be stopped abruptly.</p>",
-    "table": "<table><tr><th>Drug</th><th>HBV activity noted</th><th>If stopped in coinfection</th></tr><tr><td>Lamivudine</td><td>HBV dosing (lower dose)</td><td>Severe HBV flare</td></tr><tr><td>Emtricitabine</td><td>Yes</td><td>Severe HBV flare</td></tr><tr><td>Tenofovir DF</td><td>Approved for HBV</td><td>Severe HBV flare</td></tr><tr><td>Tenofovir AF</td><td>Approved for HBV (Vemlidy)</td><td>Severe HBV flare</td></tr></table>",
-    "why": [
-     "Chelation lowers integrase inhibitor absorption and does not cause hepatitis after stopping.",
-     "Mitochondrial toxicity develops while taking an NRTI, not weeks after stopping it.",
-     "",
-     "Drug-induced liver injury would appear during therapy, not after discontinuation.",
-     "This regimen contains no booster, and booster withdrawal would not cause hepatitis."
-    ],
-    "takeaway": "Emtricitabine, lamivudine and both forms of tenofovir are active against hepatitis B, so stopping them in a coinfected patient can cause a severe hepatitis B flare.",
-    "topic": "Hepatitis B flare after stopping HBV-active NRTIs",
-    "subject": "Pharmacology",
-    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
-    "rows": [
-     {
-      "choice": 0,
-      "why": "Chelation lowers integrase inhibitor absorption and does not cause hepatitis after stopping.",
-      "if_right": "low-level viremia in a patient taking calcium with an integrase inhibitor"
-     },
-     {
-      "choice": 1,
-      "why": "Mitochondrial toxicity develops while taking an NRTI, not weeks after stopping it.",
-      "if_right": "lactic acidosis and fatty liver during long-term stavudine or didanosine"
-     },
-     {
-      "choice": 3,
-      "why": "Drug-induced liver injury would appear during therapy, not after discontinuation.",
-      "if_right": "rising liver enzymes in a patient still taking a hepatotoxic drug"
-     },
-     {
-      "choice": 4,
-      "why": "This regimen contains no booster, and booster withdrawal would not cause hepatitis.",
-      "if_right": "a cobicistat- or ritonavir-boosted regimen with an interacting drug"
-     }
-    ],
-    "slides": {
-     "stem": [
-      8,
-      59
-     ],
-     "answer": [
-      20,
-      22
-     ],
-     "distractors": [
-      35,
-      17,
-      26,
-      44
-     ]
-    },
-    "deck": "40 HIV Therapy"
-   },
-   "figures": [],
-   "labs": [
-    [
-     [
-      "Alanine aminotransferase (normal 7 to 56 U/L)",
-      "1,240 U/L"
-     ],
-     [
-      "Total bilirubin (normal 0.1 to 1.2 mg/dL)",
-      "5.8 mg/dL"
-     ],
-     [
-      "Hepatitis A IgM, hepatitis C RNA",
-      "Negative"
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "miid2-w08-lec40-q17",
-   "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 23-year-old woman with HIV started a single-tablet regimen 4 months ago and has an undetectable viral load. She takes a combined estrogen-progestin oral contraceptive pill every day without missed doses. She now has a positive pregnancy test. Her antiretroviral tablet contains two NRTIs plus a drug that she was told to take at bedtime on an empty stomach because it can cause vivid dreams.\n\nWhich of the following is the most likely mechanism of her contraceptive failure?",
    "choices": [
     "Inhibition of CYP3A4 raising estrogen levels",
@@ -1272,9 +1540,39 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q18",
+   "id": "miid2-w08-lec40-q25",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 42-year-old man with HIV infection has had an undetectable viral load for 18 months on intramuscular gluteal injections given by a nurse every 2 months. He is now diagnosed with active pulmonary tuberculosis, and his physician plans a standard regimen that includes rifampin.\n\nWhich of the following is the most important concern about continuing his HIV regimen unchanged?",
+   "choices": [
+    "Both injected drugs inhibit CYP3A4 and would raise rifampin to toxic levels",
+    "The injected drugs chelate rifampin, so the doses must be separated",
+    "Rifampin is a cation that blocks integrase inhibitor absorption from muscle",
+    "Rifampin induces CYP3A4, lowering levels of both drugs and risking failure",
+    "The injections cause myopathy that rifampin would make worse"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The only regimen given as two gluteal intramuscular injections by a healthcare provider every 1 to 2 months is cabotegravir plus rilpivirine. Both are cleared through CYP3A4: the lecture lists CYP3A4 inducers as a cabotegravir interaction that may require changing the regimen, and lists rifampin among drugs contraindicated with rilpivirine because rilpivirine is a CYP3A4 substrate.</p><p>Rifampin is a strong CYP3A4 inducer. It would speed metabolism of both drugs, drop their levels, and allow viral replication and resistance, so his HIV regimen needs to be modified while he is treated for tuberculosis. Chelation with polyvalent cations is an oral absorption problem for integrase inhibitors and is irrelevant to an injection, and neither drug is a CYP3A4 inhibitor booster.</p>",
+    "table": null,
+    "why": [
+     "Neither cabotegravir nor rilpivirine is a CYP3A4 inhibitor; boosting is the role of ritonavir and cobicistat.",
+     "Chelation is with polyvalent cations in the gut, and these drugs are injected.",
+     "Rifampin is not a polyvalent cation, and chelation affects oral absorption only.",
+     "",
+     "Myopathy is a raltegravir problem, not a feature of this injectable regimen."
+    ],
+    "takeaway": "Cabotegravir/rilpivirine injections depend on CYP3A4 clearance, so a strong inducer such as rifampin lowers their levels and requires a regimen change.",
+    "topic": "Long-acting injectable and CYP3A4 inducers",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q26",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 55-year-old man has HIV with resistance to several drug classes after multiple regimen failures. His physician considers adding a drug that binds a host chemokine receptor and blocks viral entry. Before prescribing it, a phenotypic assay is done in which pseudoviruses carrying his envelope genes are tested on two indicator cell lines. Light signal is strong in cells expressing CD4 and CXCR4 and also strong in cells expressing CD4 and CCR5.\n\nWhich of the following is the most appropriate conclusion about the planned drug?",
    "choices": [
     "It will work because his virus can use CCR5",
@@ -1347,9 +1645,39 @@
    ]
   },
   {
-   "id": "miid2-w08-lec40-q19",
+   "id": "miid2-w08-lec40-q27",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 24-year-old man is diagnosed with HIV infection at a clinic visit and wants to begin treatment today. Viral load and CD4 count were drawn but are not back. Hepatitis B serologies and a genotypic resistance test were also sent and will take about a week. He has never taken antiretroviral drugs, including for prevention. He wants a single daily tablet and as few drugs as possible.\n\nWhich of the following is the most appropriate regimen to start today?",
+   "choices": [
+    "Dolutegravir/lamivudine",
+    "Dolutegravir/rilpivirine",
+    "Bictegravir/emtricitabine/tenofovir AF",
+    "Cabotegravir plus rilpivirine injections",
+    "Emtricitabine/tenofovir DF alone"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Antiretroviral therapy is recommended for everyone with HIV and can start at the time of diagnosis. The 2-drug tablet dolutegravir/lamivudine is an option for initial therapy, but the lecture lists two exceptions: hepatitis B coinfection, and starting therapy before hepatitis B or resistance results are available. Lamivudine alone does not adequately treat hepatitis B, and with only two drugs a hidden resistance mutation could leave the regimen too weak.</p><p>Because both results are pending, the correct same-day choice is a complete 3-drug regimen with a high barrier to resistance that also covers hepatitis B: bictegravir with emtricitabine and tenofovir AF. Dolutegravir/rilpivirine and the cabotegravir plus rilpivirine injections are switch-only regimens for patients already suppressed, and emtricitabine/tenofovir DF alone is a PrEP regimen, not treatment.</p>",
+    "table": null,
+    "why": [
+     "Dolutegravir/lamivudine is not used when hepatitis B status or resistance results are still unknown.",
+     "Dolutegravir/rilpivirine is a switch regimen for patients who are already undetectable.",
+     "",
+     "The injectable regimen is for switch therapy after suppression, not initial therapy.",
+     "Two NRTIs alone are a PrEP regimen; as treatment they are incomplete."
+    ],
+    "takeaway": "Dolutegravir/lamivudine is avoided when ART starts before hepatitis B or resistance results are known; bictegravir/emtricitabine/tenofovir AF is the safe same-day choice.",
+    "topic": "Same-day start before hepatitis B and resistance results",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w08-lec40-q28",
+   "source": "practice",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 25-year-old woman asks about preventing HIV. Her male partner has HIV and has not yet achieved viral suppression, and she does not consistently use condoms. Her only exposure is receptive vaginal intercourse. She has normal kidney function. A fourth-generation HIV test today is negative. She asks for a daily oral pill rather than injections.\n\nWhich of the following is the most appropriate choice?",
    "choices": [
     "Emtricitabine/tenofovir DF daily",
@@ -1415,67 +1743,70 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q20",
+   "id": "miid2-w08-lec40-q29",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
-   "stem": "A 37-year-old man is admitted with 3 weeks of worsening headache, fever, and confusion. He is newly diagnosed with HIV infection; CD4 count is 22/mm3. Lumbar puncture shows an opening pressure of 34 cm H2O, and the cerebrospinal fluid is positive for an encapsulated yeast antigen. Antifungal induction therapy is started today.\n\nWhich of the following is the most appropriate plan for antiretroviral therapy?",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
+   "stem": "A 58-year-old woman with HIV and chronic hepatitis B has had an undetectable viral load for 6 years on dolutegravir plus emtricitabine/tenofovir disoproxil fumarate. A bone density scan shows osteoporosis, and she had a wrist fracture after a minor fall. Her LDL cholesterol is at goal. Her physician keeps dolutegravir and emtricitabine but replaces tenofovir disoproxil fumarate with tenofovir alafenamide. The patient is anxious because she was once told that stopping her tenofovir could make her hepatitis B flare.\n\nWhich outcome is most likely after this change?",
    "choices": [
-    "Briefly defer ART while the acute infection is treated",
-    "Start ART today, because all patients start at diagnosis",
-    "Withhold ART until the CD4 count rises above 200/mm3",
-    "Start only an NRTI pair now and add an anchor later",
-    "Never start ART, because his CD4 count is too low to recover"
+    "HIV suppression is lost because less tenofovir reaches infected cells",
+    "Her hepatitis B flares because tenofovir AF has no activity against it",
+    "Nothing changes, since both forms give the same plasma tenofovir level",
+    "Plasma tenofovir rises, increasing her risk of Fanconi syndrome",
+    "Bone and creatinine effects lessen, while her lipids may rise"
    ],
-   "answer": 0,
+   "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The primary goal of ART is to prevent HIV-associated morbidity and mortality by making plasma HIV RNA undetectable, which also reduces transmission. <b>ART is recommended for all people with HIV regardless of CD4 count</b>, and it can start at the time of diagnosis. A few <b>conditions where deferral may be considered</b> are listed: significant psychosocial barriers to adherence, comorbidities that complicate therapy, and <b>certain acute opportunistic infections such as cryptococcal meningitis</b>. These are assumed to be <b>temporary</b> situations.</p><p>This man has newly diagnosed HIV with a CD4 of 22 and cryptococcal meningitis, with antifungal induction starting today. His infection is the example named for deferral, so ART is briefly delayed while the meningitis is treated, then started. Waiting for the CD4 count to recover would never work, since CD4 recovery depends on ART.</p>",
-    "table": null,
+    "html": "<p>Tenofovir comes as two prodrugs that differ in <b>where they become tenofovir</b>. Tenofovir disoproxil fumarate is converted in plasma, and circulating tenofovir causes its <b>renal toxicity, Fanconi syndrome, and decreased bone mineral density</b>. Tenofovir alafenamide is more stable in plasma and <b>stays as the parent compound until it gets into cells</b>, giving about <b>90% less circulating tenofovir</b> while still delivering active drug inside the cells HIV infects. Both forms are approved for hepatitis B, and stopping either one can cause a severe hepatitis B flare.</p><p>This woman has an osteoporotic fracture on tenofovir DF, so switching to tenofovir AF should lessen the bone and creatinine effects while keeping both HIV and hepatitis B treated, because she is changing forms rather than stopping tenofovir. The trade-off is that <b>lipids rise more with tenofovir AF</b>, so her lipid panel should be checked after the switch.</p>",
+    "table": "<table><tr><th>Feature</th><th>Tenofovir DF</th><th>Tenofovir AF</th></tr><tr><td>Where it becomes tenofovir</td><td>In plasma</td><td>Mostly inside cells</td></tr><tr><td>Circulating tenofovir</td><td>Higher</td><td>About 90% lower</td></tr><tr><td>Bone and creatinine effects</td><td>Decreased bone density, renal toxicity, Fanconi syndrome</td><td>Less effect</td></tr><tr><td>Lipids</td><td>Lower</td><td>Increased compared with TDF</td></tr><tr><td>Hepatitis B</td><td>Approved; flare if stopped</td><td>Approved; flare if stopped</td></tr></table>",
     "why": [
-     "",
-     "Starting at diagnosis is the general rule, but cryptococcal meningitis is the named exception for brief deferral.",
-     "CD4 recovery depends on ART, so a threshold of 200 would never be reached.",
-     "Two NRTIs alone is an incomplete regimen and invites resistance.",
-     "ART is recommended for everyone with HIV, and the CD4 count recovers on treatment."
+     "Tenofovir AF stays intact until it enters cells, so intracellular activity and suppression are preserved.",
+     "Tenofovir AF is approved for hepatitis B, so the swap keeps her hepatitis B treated.",
+     "The two forms differ precisely in plasma tenofovir exposure, which is the reason for the switch.",
+     "Tenofovir AF lowers plasma tenofovir by about 90%, so kidney toxicity should lessen, not worsen.",
+     ""
     ],
-    "takeaway": "ART is recommended for all people with HIV regardless of CD4 count but may be briefly deferred during certain acute opportunistic infections such as cryptococcal meningitis.",
-    "topic": "When to start ART and when to defer",
+    "takeaway": "Tenofovir AF gives about 90% less plasma tenofovir than tenofovir DF, so it spares bone and kidney, still treats hepatitis B, but raises lipids more.",
+    "topic": "Tenofovir AF versus DF: plasma exposure and bone",
     "subject": "Pharmacology",
-    "objective": "Understand goals of antiretroviral therapy and the basis for a complete HIV treatment regimen",
+    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
     "rows": [
      {
+      "choice": 0,
+      "why": "Tenofovir AF stays intact until it enters cells, so intracellular activity and suppression are preserved.",
+      "if_right": "a regimen change that removed an active drug without replacing it"
+     },
+     {
       "choice": 1,
-      "why": "Starting at diagnosis is the general rule, but cryptococcal meningitis is the named exception for brief deferral.",
-      "if_right": "a newly diagnosed patient with no acute opportunistic infection"
+      "why": "Tenofovir AF is approved for hepatitis B, so the swap keeps her hepatitis B treated.",
+      "if_right": "stopping tenofovir and emtricitabine altogether in a patient with chronic hepatitis B"
      },
      {
       "choice": 2,
-      "why": "CD4 recovery depends on ART, so a threshold of 200 would never be reached.",
-      "if_right": "never; ART is recommended at any CD4 count once the deferral reason passes"
+      "why": "The two forms differ precisely in plasma tenofovir exposure, which is the reason for the switch.",
+      "if_right": "a switch between two brand names of the same tenofovir prodrug"
      },
      {
       "choice": 3,
-      "why": "Two NRTIs alone is an incomplete regimen and invites resistance.",
-      "if_right": "never; even after deferral, ART starts as two NRTIs plus an anchor"
-     },
-     {
-      "choice": 4,
-      "why": "ART is recommended for everyone with HIV, and the CD4 count recovers on treatment.",
-      "if_right": "never; immunologic recovery is slower with a CD4 below 200 but ART is still started"
+      "why": "Tenofovir AF lowers plasma tenofovir by about 90%, so kidney toxicity should lessen, not worsen.",
+      "if_right": "a switch from tenofovir AF back to tenofovir DF in a patient with declining kidney function"
      }
     ],
     "slides": {
      "stem": [
-      9
+      21,
+      22,
+      20
      ],
      "answer": [
-      9
+      22,
+      21
      ],
      "distractors": [
-      9,
-      9,
-      54,
-      9
+      22,
+      22,
+      22,
+      21
      ]
     },
     "deck": "40 HIV Therapy"
@@ -1483,9 +1814,9 @@
    "figures": []
   },
   {
-   "id": "miid2-w08-lec40-q21",
+   "id": "miid2-w08-lec40-q30",
    "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
+   "source_ref": "Written from the 2026-27 Lecture 40 slides",
    "stem": "A 27-year-old man received cabotegravir injections every 2 months as pre-exposure prophylaxis; his last injection was 3 months late, and HIV infection is now confirmed. His viral load is 48,000 copies/mL, CD4 count 520/mm3, hepatitis B surface antigen negative, and kidney function normal. A genotype that includes the integrase gene will take 2 weeks. He starts darunavir/cobicistat/emtricitabine/tenofovir AF today. A student on the team asks why he was not given bictegravir/emtricitabine/tenofovir AF, the integrase inhibitor tablet most new patients in the clinic receive, since integrase inhibitors lower the viral load fastest.\n\nWhich property of the chosen anchor drug best justifies the choice in this patient?",
    "choices": [
     "It lowers the viral load faster than an integrase inhibitor",
@@ -1547,77 +1878,6 @@
       54,
       42,
       42,
-      21
-     ]
-    },
-    "deck": "40 HIV Therapy"
-   },
-   "figures": []
-  },
-  {
-   "id": "miid2-w08-lec40-q22",
-   "source": "practice",
-   "source_ref": "Written from the 2025-26 Lecture 40 slides",
-   "stem": "A 58-year-old woman with HIV and chronic hepatitis B has had an undetectable viral load for 6 years on dolutegravir plus emtricitabine/tenofovir disoproxil fumarate. A bone density scan shows osteoporosis, and she had a wrist fracture after a minor fall. Her LDL cholesterol is at goal. Her physician keeps dolutegravir and emtricitabine but replaces tenofovir disoproxil fumarate with tenofovir alafenamide. The patient is anxious because she was once told that stopping her tenofovir could make her hepatitis B flare.\n\nWhich outcome is most likely after this change?",
-   "choices": [
-    "HIV suppression is lost because less tenofovir reaches infected cells",
-    "Her hepatitis B flares because tenofovir AF has no activity against it",
-    "Nothing changes, since both forms give the same plasma tenofovir level",
-    "Plasma tenofovir rises, increasing her risk of Fanconi syndrome",
-    "Bone and creatinine effects lessen, while her lipids may rise"
-   ],
-   "answer": 4,
-   "evidence": [],
-   "explain": {
-    "html": "<p>Tenofovir comes as two prodrugs that differ in <b>where they become tenofovir</b>. Tenofovir disoproxil fumarate is converted in plasma, and circulating tenofovir causes its <b>renal toxicity, Fanconi syndrome, and decreased bone mineral density</b>. Tenofovir alafenamide is more stable in plasma and <b>stays as the parent compound until it gets into cells</b>, giving about <b>90% less circulating tenofovir</b> while still delivering active drug inside the cells HIV infects. Both forms are approved for hepatitis B, and stopping either one can cause a severe hepatitis B flare.</p><p>This woman has an osteoporotic fracture on tenofovir DF, so switching to tenofovir AF should lessen the bone and creatinine effects while keeping both HIV and hepatitis B treated, because she is changing forms rather than stopping tenofovir. The trade-off is that <b>lipids rise more with tenofovir AF</b>, so her lipid panel should be checked after the switch.</p>",
-    "table": "<table><tr><th>Feature</th><th>Tenofovir DF</th><th>Tenofovir AF</th></tr><tr><td>Where it becomes tenofovir</td><td>In plasma</td><td>Mostly inside cells</td></tr><tr><td>Circulating tenofovir</td><td>Higher</td><td>About 90% lower</td></tr><tr><td>Bone and creatinine effects</td><td>Decreased bone density, renal toxicity, Fanconi syndrome</td><td>Less effect</td></tr><tr><td>Lipids</td><td>Lower</td><td>Increased compared with TDF</td></tr><tr><td>Hepatitis B</td><td>Approved; flare if stopped</td><td>Approved; flare if stopped</td></tr></table>",
-    "why": [
-     "Tenofovir AF stays intact until it enters cells, so intracellular activity and suppression are preserved.",
-     "Tenofovir AF is approved for hepatitis B, so the swap keeps her hepatitis B treated.",
-     "The two forms differ precisely in plasma tenofovir exposure, which is the reason for the switch.",
-     "Tenofovir AF lowers plasma tenofovir by about 90%, so kidney toxicity should lessen, not worsen.",
-     ""
-    ],
-    "takeaway": "Tenofovir AF gives about 90% less plasma tenofovir than tenofovir DF, so it spares bone and kidney, still treats hepatitis B, but raises lipids more.",
-    "topic": "Tenofovir AF versus DF: plasma exposure and bone",
-    "subject": "Pharmacology",
-    "objective": "Identify administration considerations, adverse effects, and drug interactions for antiretrovirals",
-    "rows": [
-     {
-      "choice": 0,
-      "why": "Tenofovir AF stays intact until it enters cells, so intracellular activity and suppression are preserved.",
-      "if_right": "a regimen change that removed an active drug without replacing it"
-     },
-     {
-      "choice": 1,
-      "why": "Tenofovir AF is approved for hepatitis B, so the swap keeps her hepatitis B treated.",
-      "if_right": "stopping tenofovir and emtricitabine altogether in a patient with chronic hepatitis B"
-     },
-     {
-      "choice": 2,
-      "why": "The two forms differ precisely in plasma tenofovir exposure, which is the reason for the switch.",
-      "if_right": "a switch between two brand names of the same tenofovir prodrug"
-     },
-     {
-      "choice": 3,
-      "why": "Tenofovir AF lowers plasma tenofovir by about 90%, so kidney toxicity should lessen, not worsen.",
-      "if_right": "a switch from tenofovir AF back to tenofovir DF in a patient with declining kidney function"
-     }
-    ],
-    "slides": {
-     "stem": [
-      21,
-      22,
-      20
-     ],
-     "answer": [
-      22,
-      21
-     ],
-     "distractors": [
-      22,
-      22,
-      22,
       21
      ]
     },

@@ -535,13 +535,13 @@
    "id": "miid2-w05-lec27-q08",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
-   "stem": "In a laboratory study of Escherichia coli, drug X alone blocks formation of dihydrofolic acid and only slows growth. Drug Y alone blocks the conversion of dihydrofolic acid to tetrahydrofolic acid and also only slows growth. Given together, the two drugs kill the bacteria. Human cells are much less affected because they take up preformed folate rather than synthesizing it.\n\nWhich pair of enzymes do drugs X and Y inhibit, in order?",
+   "stem": "In a laboratory study of Escherichia coli, drug X alone blocks formation of dihydrofolic acid and only slows growth. Drug Y alone blocks the conversion of dihydrofolic acid to tetrahydrofolic acid and also only slows growth. Given together, the two drugs kill the bacteria.\n\nWhich pair of enzymes do drugs X and Y inhibit, in order?",
    "choices": [
     "DNA gyrase, then topoisomerase IV",
     "Dihydrofolate reductase, then dihydropteroate synthase",
     "Dihydropteroate synthase, then dihydrofolate reductase",
     "Peptidyl transferase, then RNA polymerase",
-    "Thymidylate synthase, then dihydropteroate synthase"
+    "Topoisomerase IV, then dihydrofolate reductase"
    ],
    "answer": 2,
    "evidence": [],
@@ -609,7 +609,97 @@
    "id": "miid2-w05-lec27-q09",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
-   "stem": "A 74-year-old man on long-term oral prednisone for polymyalgia rheumatica is treated for a complicated urinary tract infection with an oral drug that has excellent bioavailability (oral nearly equal to intravenous) and strong Gram-negative and Pseudomonas activity but poor streptococcal coverage. On day 5, while stepping off a curb, he feels a sudden pop at the back of his right ankle and cannot rise onto his toes.\n\nThe drug that caused this injury kills bacteria by inhibiting which target?",
+   "stem": "A 59-year-old man has fever and positive blood cultures for methicillin-resistant Staphylococcus aureus (MRSA) from an infected intravenous catheter site. A student proposes oral doxycycline because the isolate tests susceptible and the drug is well tolerated. Temperature is 38.7 C, pulse 112/min. Creatinine is 1.0 mg/dL (normal 0.7 to 1.3) and liver enzymes are normal.\n\nWhich property of doxycycline makes it a poor choice for this bloodstream infection?",
+   "choices": [
+    "It distributes rapidly out of the plasma into tissues and cells",
+    "It is cleared by the kidneys too quickly to keep blood levels up",
+    "It has no activity against methicillin-resistant Staphylococcus aureus",
+    "It must be activated by anaerobic bacteria before it can act",
+    "It concentrates in the urine and is poorly absorbed from the gut"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Tetracyclines distribute widely into tissues and body fluids and penetrate cells, which is why they are excellent for intracellular organisms such as Rickettsia, Chlamydia and Mycoplasma. The flip side is that they move rapidly out of the plasma compartment, so the lecture warns that they are not great for bacteremia. They also do not reach the cerebrospinal fluid or urine.</p><p>Doxycycline does cover MRSA, so susceptibility is not the problem here; the issue is where the drug goes. Tetracyclines are eliminated mostly by hepatic metabolism, without renal dose adjustment, so renal clearance does not explain the concern either.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Tetracyclines are mostly hepatically eliminated, with no renal dose adjustment.",
+     "Doxycycline covers Gram-positives including MRSA.",
+     "Activation by anaerobes describes metronidazole, a prodrug.",
+     "Concentrating in the urine with little absorption describes fosfomycin; tetracyclines do not reach the urine."
+    ],
+    "takeaway": "Tetracyclines penetrate tissues and cells (good for intracellular pathogens) but leave the plasma quickly, so they are poor for bacteremia and do not reach CSF or urine.",
+    "topic": "Tetracycline distribution: tissues, not plasma",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec27-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 27 slides",
+   "stem": "A 15-year-old girl has had 3 weeks of paroxysmal coughing fits that end in a high-pitched inspiratory whoop and sometimes vomiting. Between fits she looks well. Temperature is 37.1 C. A nasopharyngeal test is positive for Bordetella pertussis, and she is treated with a bacteriostatic drug that binds the 50S subunit and blocks translocation of the peptide chain from the A site to the P site.\n\nThis drug class also covers which of the following organisms?",
+   "choices": [
+    "Pseudomonas aeruginosa",
+    "Bacteroides fragilis",
+    "Legionella pneumophila",
+    "Enterococcus faecium",
+    "Proteus mirabilis"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Binding the 50S subunit and blocking translocation from the A site to the P site is the macrolide mechanism (azithromycin, clarithromycin, erythromycin). The lecture's shorthand for their spectrum is respiratory plus atypicals plus STIs: streptococci in respiratory infections, Mycoplasma pneumoniae, Legionella pneumophila, Chlamydia trachomatis, Bordetella pertussis (whooping cough), H. pylori (clarithromycin) and Mycobacterium avium complex prophylaxis in HIV.</p><p>Macrolides do not cover Pseudomonas, anaerobes such as Bacteroides, Enterococcus, or Enterobacterales such as Proteus. Their harms are GI upset (worst with erythromycin), liver impairment and QT prolongation.</p>",
+    "table": null,
+    "why": [
+     "Pseudomonas is not covered by macrolides; ciprofloxacin, levofloxacin and aminoglycosides cover it.",
+     "Bacteroides is covered by metronidazole, clindamycin and moxifloxacin, not macrolides.",
+     "",
+     "VRE needs linezolid or tigecycline.",
+     "Proteus is an Enterobacterales organism outside the macrolide spectrum."
+    ],
+    "takeaway": "Macrolides block translocation on the 50S subunit and cover respiratory streptococci, atypicals (Legionella, Mycoplasma, Chlamydia), Bordetella pertussis and H. pylori.",
+    "topic": "Macrolide spectrum: respiratory, atypicals, STIs",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec27-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 27 slides",
+   "stem": "A 50-year-old man has a Staphylococcus aureus skin and soft tissue infection that initially tests susceptible to levofloxacin, and he is treated with levofloxacin alone. He takes every dose with water on an empty stomach. After 8 days the wound is worse, and a repeat culture grows the same organism, now resistant to levofloxacin. Temperature is 38.2 C. Creatinine is 0.9 mg/dL (normal 0.7 to 1.3).\n\nWhich explanation best accounts for this course?",
+   "choices": [
+    "Levofloxacin has no Gram-positive activity at all",
+    "S. aureus quickly develops fluoroquinolone resistance on therapy",
+    "Levofloxacin is poorly absorbed when taken by mouth",
+    "Levofloxacin does not distribute into skin and soft tissue",
+    "Levofloxacin only stalls growth and needs a partner drug"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Fluoroquinolones have in vitro activity against Staphylococcus aureus, but resistance develops rapidly during therapy, especially when a fluoroquinolone is used alone. That is why the lecture says that, for the purposes of this class, fluoroquinolones should not be used for S. aureus, and why they are not used for MRSA.</p><p>The decisive finding is the repeat isolate: the same organism, previously susceptible, is now resistant after a week on levofloxacin alone. Absorption and distribution are not the problem, since fluoroquinolones have excellent oral bioavailability (oral about equal to intravenous) and wide tissue distribution, and their killing is bactericidal.</p>",
+    "table": null,
+    "why": [
+     "Levofloxacin has good Gram-positive activity, including Strep pneumoniae and S. aureus in vitro.",
+     "",
+     "Fluoroquinolones have excellent oral bioavailability, about equal to intravenous.",
+     "Fluoroquinolones distribute widely into tissues.",
+     "Fluoroquinolones are bactericidal; needing a partner for synergy describes aminoglycosides against Gram-positives."
+    ],
+    "takeaway": "Fluoroquinolones should not be used for S. aureus because resistance develops quickly during therapy, despite in vitro activity.",
+    "topic": "Fluoroquinolones and Staphylococcus aureus resistance",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec27-q12",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 27 slides",
+   "stem": "A 74-year-old man is treated for a complicated urinary tract infection with an oral drug that has excellent bioavailability (oral nearly equal to intravenous) and strong Gram-negative and Pseudomonas activity but poor streptococcal coverage. On day 5, while stepping off a curb, he feels a sudden pop at the back of his right ankle and cannot rise onto his toes.\n\nThe drug that caused this injury kills bacteria by inhibiting which target?",
    "choices": [
     "The 30S ribosomal subunit, causing misreading of messenger RNA",
     "DNA gyrase and topoisomerase IV, blocking DNA replication",
@@ -682,7 +772,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q10",
+   "id": "miid2-w05-lec27-q13",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A 63-year-old woman with atrial fibrillation who takes an antiarrhythmic drug is started on levofloxacin for pneumonia. On day 2 an outpatient physician, unaware of the first prescription, adds a second antibiotic that binds the 50S ribosomal subunit and blocks translocation, to cover Mycoplasma. That evening she faints, and telemetry shows a polymorphic ventricular tachycardia with twisting QRS complexes.\n\nWhich shared effect of the two antibiotics best explains this event?",
@@ -759,7 +849,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q11",
+   "id": "miid2-w05-lec27-q14",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A 66-year-old woman with myasthenia gravis and chronic kidney disease is treated for Pseudomonas bacteremia with a bactericidal drug that binds the 30S ribosomal subunit irreversibly and has a narrow therapeutic window requiring drug-level monitoring. Over the course of therapy the team worries about several toxicities.\n\nWhich set of adverse effects should the team monitor most closely with this drug?",
@@ -834,7 +924,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q12",
+   "id": "miid2-w05-lec27-q15",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A 28-year-old man returns from camping in North Carolina with fever, headache and a petechial rash that began on the wrists and ankles and spread to the trunk, including the palms. He recalls removing a tick. He is started on the drug of choice for this infection. He usually takes it with his morning glass of milk and an over-the-counter antacid for heartburn.\n\nWhat is the main concern with how he is taking the drug?",
@@ -909,7 +999,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q13",
+   "id": "miid2-w05-lec27-q16",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A 47-year-old woman with depression treated with sertraline is admitted with a complicated skin infection caused by vancomycin-resistant Enterococcus faecium. She is started on a bacteriostatic drug that binds the 23S rRNA of the 50S subunit and prevents formation of the 70S initiation complex. Two days later she is agitated and diaphoretic, with a temperature of 38.8 C (101.8 F), heart rate 124/min, tremor, hyperreflexia and inducible clonus.\n\nWhich property of the antibiotic best explains her new findings?",
@@ -984,7 +1074,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q14",
+   "id": "miid2-w05-lec27-q17",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A 41-year-old man with advanced HIV infection and a CD4 count of 60/microL has progressive dyspnea and a dry cough. Bronchoalveolar lavage shows cysts of a fungal organism on silver stain. He is started on the antibiotic combination the lecture lists for this pneumonia. On day 5 his labs are drawn.\n\n[[labs 0]]\n\nThe abnormal potassium is a known effect of this drug, which also covers which organism?",
@@ -1074,7 +1164,7 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q15",
+   "id": "miid2-w05-lec27-q18",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A 33-year-old woman has a frothy, malodorous vaginal discharge, and a wet mount shows motile flagellated protozoa. She is treated with a drug that is a prodrug: it becomes active only when its nitro group is reduced inside anaerobic bacteria and protozoa, forming free radicals that damage DNA. That weekend she drinks wine at a party and develops flushing, throbbing headache, nausea, vomiting and palpitations.\n\nWhich explanation and additional fact about this drug are correct?",
@@ -1148,7 +1238,83 @@
    ]
   },
   {
-   "id": "miid2-w05-lec27-q16",
+   "id": "miid2-w05-lec27-q19",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 27 slides",
+   "stem": "A 26-year-old woman has 2 days of dysuria and urinary frequency without fever or flank pain. Urine culture grows Escherichia coli. She receives a single oral dose of a bactericidal drug that blocks the first step of peptidoglycan synthesis. Most of the dose is not absorbed into the body; the drug concentrates in the urine for several days, and her symptoms resolve. Her serum creatinine is 0.7 mg/dL (normal 0.6 to 1.1).\n\nFor which of the following infections would this drug be the poorest choice?",
+   "choices": [
+    "Cystitis due to Klebsiella pneumoniae",
+    "Cystitis due to Enterococcus faecalis",
+    "Prostatitis due to Escherichia coli",
+    "Lobar pneumonia due to Streptococcus pneumoniae",
+    "Complicated urinary infection due to Proteus"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A single oral dose that blocks the first step of peptidoglycan synthesis and concentrates in the urine for days is fosfomycin. Its whole clinical niche follows from that distribution: it reaches high levels in the bladder with little systemic absorption, which keeps toxicity low and makes one dose enough for a urinary tract infection. Repeat doses are used for complicated urinary infection and prostatitis.</p><p>The same property makes it a poor drug anywhere outside the urinary tract. Its spectrum covers urinary Enterobacterales (E. coli, Klebsiella, Serratia, Citrobacter, Proteus) and Enterococcus faecalis and faecium, but a lung infection such as pneumococcal pneumonia needs a drug that reaches lung tissue, for example a respiratory fluoroquinolone.</p>",
+    "table": null,
+    "why": [
+     "Klebsiella is a urinary Enterobacterales organism in fosfomycin's spectrum, and cystitis is its indication.",
+     "Enterococcus faecalis is covered, and the drug reaches the bladder well.",
+     "Prostatitis is listed as an indication with repeat doses.",
+     "",
+     "Complicated urinary infection is treated with repeat doses, and Proteus is in its spectrum."
+    ],
+    "takeaway": "Fosfomycin blocks the first step of peptidoglycan synthesis and concentrates in the urine, so it is a single-dose UTI drug, not a systemic one.",
+    "topic": "Fosfomycin: urine-only drug",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "miid2-w05-lec27-q20",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 27 slides",
+   "stem": "A 64-year-old man is treated for an infected prosthetic knee caused by vancomycin-resistant Enterococcus faecium. He receives an oral bacteriostatic drug that is active only against Gram-positive organisms, including VRE and methicillin-resistant Staphylococcus aureus. He takes no other medications. In the third week of therapy, routine labs are drawn.\n\n[[labs 0]]\n\nWhich other adverse effect should be watched for with this drug?",
+   "choices": [
+    "Hearing loss and vertigo from inner ear injury",
+    "Achilles tendinitis and tendon rupture",
+    "Staining and deformity of the teeth",
+    "Crystals in the urine with rising creatinine",
+    "Optic neuritis and peripheral neuropathy"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>An oral bacteriostatic drug that covers only Gram-positives, including VRE and MRSA, is linezolid, the oxazolidinone that binds the 50S subunit and blocks the initiation complex. Its signature delayed toxicity is myelosuppression, especially thrombocytopenia after about 2 weeks of therapy, which is exactly what this patient shows in week 3.</p><p>The other linezolid adverse effects in the lecture are peripheral neuropathy and optic neuritis, serotonin syndrome when combined with a serotonergic drug (it is a weak MAO inhibitor), and, rarely, lactic acidosis. Long courses, as for bone and joint infection, are when the marrow and nerve effects appear.</p>",
+    "table": null,
+    "why": [
+     "Ototoxicity is an aminoglycoside effect.",
+     "Tendinitis and tendon rupture are fluoroquinolone effects.",
+     "Tooth staining is a tetracycline effect.",
+     "Crystalluria with nephrotoxicity is a sulfonamide (TMP/SMX) effect.",
+     ""
+    ],
+    "takeaway": "Linezolid covers Gram-positives including MRSA and VRE; with longer use it causes thrombocytopenia (after about 2 weeks), peripheral neuropathy and optic neuritis.",
+    "topic": "Linezolid: delayed toxicities",
+    "subject": "Pharmacology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Platelet count",
+      "62,000/microL (150,000 to 400,000)"
+     ],
+     [
+      "Hemoglobin",
+      "12.9 g/dL (13.5 to 17.5)"
+     ],
+     [
+      "Creatinine",
+      "1.0 mg/dL (0.7 to 1.3)"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "miid2-w05-lec27-q21",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "A new oral antibacterial, drug X, inhibits DNA gyrase and topoisomerase IV. It is nearly completely absorbed, has a large volume of distribution, and penetrates lung, bone and abdominal tissue well. It is cleared mainly by hepatic metabolism; less than a fifth of each dose appears unchanged in the urine. In vitro it is active against Streptococcus pneumoniae, Legionella, Bacteroides fragilis, Escherichia coli and Shigella, but not Pseudomonas. Five patients with normal kidney and liver function each have an infection whose isolate tests susceptible to drug X, and a resident argues its wide tissue penetration means it will work in all of them.\n\nWhich patient's infection is drug X least likely to cure?",
@@ -1218,7 +1384,7 @@
    "figures": []
   },
   {
-   "id": "miid2-w05-lec27-q17",
+   "id": "miid2-w05-lec27-q22",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 27 slides",
    "stem": "In a laboratory study, two protein synthesis inhibitors that bind the same ribosomal subunit are tested against a Gram-negative rod. Drug A binds its target reversibly; while it is present, colony counts stay flat, and after the drug is washed out, growth resumes within an hour. Drug B binds its target irreversibly; colony counts fall about 1,000-fold, the fall is faster when a higher peak concentration is used, and growth stays suppressed for several hours after washout even though no measurable drug remains. Drug B is poorly absorbed from the gut. Drug A is well absorbed by mouth.\n\nDrug B most likely shares which additional property?",
