@@ -120,7 +120,7 @@
   function renderBlocks() {
     const pill = b => `<button role="tab" aria-selected="${b === st.block}" data-b="${esc(b)}">${esc(b)}</button>`;
     const shown = blocks.filter(b => !HIDDEN_BLOCKS.includes(b) || b === st.block);
-    const groups = YEARS.map(([yr, bs]) => [yr, shown.filter(b => bs.includes(b))]).filter(([, bs]) => bs.length);
+    const groups = YEARS.map(([yr, bs]) => [yr, bs.filter(b => shown.includes(b))]).filter(([, bs]) => bs.length);
     const other = shown.filter(b => !YEARS.some(([, bs]) => bs.includes(b)));
     $("#blocks").innerHTML = groups.map(([yr, bs]) => `<span class="yr-grp"><span class="yr-lab">${yr}</span>${bs.map(pill).join("")}</span>`).join("")
       + (other.length ? `<span class="yr-grp">${other.map(pill).join("")}</span>` : "");
