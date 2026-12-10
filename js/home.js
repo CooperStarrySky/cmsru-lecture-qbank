@@ -52,7 +52,7 @@
   await loadMine();
   const pubBlocks = blocks.filter(b => b !== MY);
   // blocks grouped by class year in the Lectures picker; GI is kept out of public view (?preview shows it)
-  const YEARS = [["M1", ["MIID II"]], ["M2", ["GI", "RENAL"]]];
+  const YEARS = [["M1", ["MIID II"]], ["M2", ["CARDIO", "PULMONARY", "GI", "RENAL"]]];
   const HIDDEN_BLOCKS = new URLSearchParams(location.search).has("preview") ? [] : ["GI"];
   // ?block=MIID%20II opens that block, so a class can be sent a link straight to its own questions
   const askBlock = new URLSearchParams(location.search).get("block");

@@ -1,0 +1,82 @@
+{
+ "lecture_id": "cardio-w01-lec02",
+ "block": "CARDIO",
+ "week": 1,
+ "lecture": "02 Cardiac Contraction",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "cardio-w01-lec02-q9102",
+   "source": "formative",
+   "source_ref": "Cardiology Week 1 Formative Q2",
+   "stem": "A 58-year-old woman with a history of heart failure with reduced left ventricular ejection fraction is admitted to the hospital due to acute decompensation. She is treated with intravenous dobutamine infusion. Over the next 30 minutes, her cardiac index improves from 1.8 to 2.6 L/min/m². Phosphorylation of the which of the following is most directly responsible for the increased force of ventricular contraction produced by this drug?",
+   "choices": [
+    "L-type calcium channels",
+    "Na-K ATPase",
+    "Phospholamban",
+    "Troponin C"
+   ],
+   "answer": 0,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 29,
+     "image": "img/cardio-w01-lec02/slide_29.jpg"
+    },
+    {
+     "type": "slide",
+     "slide": 24,
+     "image": "img/cardio-w01-lec02/slide_24.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>Beta-1 agonists work through <b>Gs, adenylate cyclase, cAMP and protein kinase A</b>. PKA phosphorylates several targets: <b>L-type Ca2+ channels</b> (more Ca2+ influx during the plateau), ryanodine receptors (more SR release), phospholamban (disinhibits SERCA so the SR refills and relaxation speeds up), troponin I (faster Ca2+ dissociation) and the Na+/Ca2+ exchanger. In cardiac muscle, contraction is graded: the Ca2+ entering through L-type channels triggers <b>Ca2+-induced Ca2+ release</b>, and the size of that trigger sets how much Ca2+ reaches troponin C.</p><p>Dobutamine raised this patient's cardiac index by increasing contractility. Of the PKA targets listed, the one that most directly increases the <b>force of systolic contraction</b> is the L-type channel, because a bigger Ca2+ current recruits more RyR2 and raises cytoplasmic Ca2+ during systole. Phospholamban phosphorylation mainly accelerates relaxation and SR loading, and troponin phosphorylation speeds Ca2+ release from the filaments; both are lusitropic, which is why the L-type channel is the best answer for force.</p>",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Na+/K+ ATPase is not a PKA target here; it is the site digoxin inhibits to raise SR Ca2+ load.",
+      "if_right": "a heart failure patient given digoxin, asking which pump inhibition raises intracellular Ca2+"
+     },
+     {
+      "choice": 2,
+      "why": "Phospholamban phosphorylation disinhibits SERCA, which mainly hastens relaxation and refills the SR rather than directly raising systolic force.",
+      "if_right": "asked which phosphorylation accelerates myocardial relaxation (lusitropy) during beta stimulation"
+     },
+     {
+      "choice": 3,
+      "why": "Troponin is phosphorylated at troponin I, which speeds Ca2+ dissociation and relaxation; troponin C is where Ca2+ binds, not the phosphorylated subunit.",
+      "if_right": "asked which protein binds Ca2+ to move tropomyosin off the myosin binding sites"
+     }
+    ],
+    "objective": "Define the roles of L-type calcium channels of the t-tubules and the ryanodine receptors of the sarcoplasmic reticulum (SR) in excitation-contraction coupling",
+    "takeaway": "Beta-1 stimulation raises contractility mainly by PKA phosphorylation of L-type Ca2+ channels, which enlarges the Ca2+ trigger for Ca2+-induced Ca2+ release.",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29,
+      24,
+      19
+     ],
+     "distractors": [
+      [
+       28
+      ],
+      [
+       29,
+       27
+      ],
+      [
+       9,
+       29
+      ]
+     ]
+    },
+    "deck": "02 Cardiac Contraction Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>PKA target</th><th>Effect of phosphorylation</th><th>Main result</th></tr></thead><tbody><tr><td>L-type Ca2+ channel</td><td>More Ca2+ influx in the plateau</td><td>Stronger contraction (inotropy)</td></tr><tr><td>Ryanodine receptor</td><td>More SR Ca2+ release</td><td>Stronger contraction</td></tr><tr><td>Phospholamban</td><td>Disinhibits SERCA</td><td>Faster relaxation, larger SR load</td></tr><tr><td>Troponin I</td><td>Faster Ca2+ dissociation from TnC</td><td>Faster relaxation</td></tr><tr><td>Na+/Ca2+ exchanger</td><td>More Ca2+ extrusion</td><td>Relaxation</td></tr></tbody></table>"
+   }
+  }
+ ]
+}

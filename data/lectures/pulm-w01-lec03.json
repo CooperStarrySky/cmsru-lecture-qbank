@@ -1,0 +1,136 @@
+{
+ "lecture_id": "pulm-w01-lec03",
+ "block": "PULMONARY",
+ "week": 1,
+ "lecture": "03 Gas Diffusion",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "pulm-w01-lec03-q9105",
+   "source": "formative",
+   "source_ref": "Pulmonary Week 1 Formative Q5",
+   "stem": "A respiratory physiologist administers a trace amount of carbon monoxide (CO) to a healthy volunteer while measuring its uptake across the alveolar–capillary membrane. Pulmonary blood flow is then doubled using a vasodilator. Arterial CO partial pressure remains undetectable before and after the intervention. Which of the following best describes the expected change in CO uptake after the increase in pulmonary blood flow?",
+   "choices": [
+    "Marked increase in CO uptake — CO transfer is perfusion limited and depends on capillary blood flow",
+    "Moderate increase in CO uptake — higher flow improves alveolar ventilation efficiency",
+    "No significant change in CO uptake — CO transfer is diffusion limited by the alveolar–capillary membrane",
+    "Slight increase in CO uptake — CO transfer is partially limited by both diffusion and perfusion"
+   ],
+   "answer": 2,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 14,
+     "image": "img/pulm-w01-lec03/slide_14.jpg"
+    },
+    {
+     "type": "slide",
+     "slide": 15,
+     "image": "img/pulm-w01-lec03/slide_15.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>Gas transfer across the alveolar wall is either <b>diffusion limited</b> or <b>perfusion limited</b>. A gas is perfusion limited when it equilibrates with alveolar gas early in the capillary, so more blood flow carries away more of it (nitrous oxide, and normally O2 and CO2). A gas is diffusion limited when its partial pressure in the blood never rises toward alveolar levels, so the barrier itself sets the transfer rate. <b>Carbon monoxide</b> binds hemoglobin with very high affinity, so nearly every CO molecule that crosses is sequestered as HbCO and the <b>free plasma PCO stays near zero</b> along the whole capillary.</p><p>In this volunteer the arterial CO partial pressure remains undetectable, which shows the gradient never runs down. Doubling blood flow therefore adds nothing, because the blood was never the bottleneck; the membrane is. CO uptake stays essentially unchanged. That property is exactly why <b>DLCO</b> works as a measure of the alveolar-capillary membrane itself.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Perfusion limitation describes nitrous oxide, which saturates the plasma; CO binds hemoglobin so its plasma level never builds up.",
+      "if_right": "an inert gas such as nitrous oxide that does not bind hemoglobin and equilibrates early"
+     },
+     {
+      "choice": 1,
+      "why": "Pulmonary blood flow does not change alveolar ventilation, and ventilation is not what limits CO transfer.",
+      "if_right": "a stem asking how increasing respiratory rate raises alveolar PO2"
+     },
+     {
+      "choice": 3,
+      "why": "CO transfer has no perfusion component in this setting because its capillary partial pressure stays undetectable.",
+      "if_right": "oxygen during strenuous exercise in a patient with a thickened alveolar-capillary barrier"
+     }
+    ],
+    "objective": "Describe and compare diffusion-limited and perfusion-limited gas exchange using the examples of carbon monoxide and nitrous oxide",
+    "takeaway": "CO uptake is diffusion limited because hemoglobin binding keeps plasma PCO near zero, so raising pulmonary blood flow does not increase its transfer.",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      15,
+      12,
+      16
+     ]
+    },
+    "deck": "03 Gas Diffusion Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Gas</th><th>Limitation</th><th>Equilibrates in capillary?</th><th>Effect of more blood flow</th></tr></thead><tbody><tr><td>Carbon monoxide</td><td>Diffusion</td><td>No, PCO stays near zero</td><td>Little or none</td></tr><tr><td>Nitrous oxide</td><td>Perfusion</td><td>Yes, very early</td><td>Increases transfer</td></tr><tr><td>O2 (normal lung, rest)</td><td>Perfusion</td><td>By about one third of transit</td><td>Increases transfer</td></tr><tr><td>O2 (fibrosis, exercise)</td><td>Can become diffusion limited</td><td>May not</td><td>Shorter transit worsens it</td></tr></tbody></table>"
+   }
+  },
+  {
+   "id": "pulm-w01-lec03-q9106",
+   "source": "formative",
+   "source_ref": "Pulmonary Week 1 Formative Q6",
+   "stem": "A 68-year-old male with a long history of smoking comes to his pulmonologist’s office with increased dyspnea on exertion. He has crackles on chest exam. His PFT’s show severe airflow obstruction and a severely decreased DLCO. His chest CT shows upper lobe thin-walled cysts in the lung parenchyma, hyperinflation, and lower lobe predominant sub-pleural cysts consistent with honeycombing. Which of the following aspects related to Fick’s law of diffusion best explains why his DLCO is severely decreased?",
+   "choices": [
+    "Diffusion is proportional to the area and thickness",
+    "Diffusion is proportional to the thickness and inversely proportional to the area",
+    "Diffusion is proportional to the area and inversely proportional to the thickness",
+    "Diffusion is inversely proportional to the area and thickness"
+   ],
+   "answer": 2,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 12,
+     "image": "img/pulm-w01-lec03/slide_12.jpg"
+    },
+    {
+     "type": "slide",
+     "slide": 23,
+     "image": "img/pulm-w01-lec03/slide_23.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p><b>Fick's law</b> says the rate of gas transfer across a sheet equals the <b>surface area</b> times the diffusion constant times the partial pressure difference, <b>divided by the thickness</b>. Diffusion is therefore <b>proportional to area and inversely proportional to thickness</b>. Diseases that destroy alveolar walls (emphysema) lower the area term, and diseases that thicken the barrier (fibrosis, interstitial edema) raise the thickness term. DLCO is the clinical measure that lumps these terms together, so it falls with either kind of disease.</p><p>This smoker shows both processes at once: upper lobe emphysematous cysts and hyperinflation remove alveolar surface area, while lower lobe subpleural honeycombing reflects fibrosis that thickens the barrier. Area down and thickness up push in the same direction, which is why his DLCO is <b>severely</b> reduced despite each process being only part of the lung. Recognizing that both terms are hit explains why DLCO can be much lower than spirometry alone would suggest.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Diffusion falls, not rises, as the barrier thickens, so it is not proportional to thickness.",
+      "if_right": "a misstatement of Fick's law; a stem would need diffusion to rise as the membrane thickens"
+     },
+     {
+      "choice": 1,
+      "why": "This reverses both terms of Fick's law; destroying area would then raise diffusion, which is false.",
+      "if_right": "a misstatement of Fick's law; a stem would need emphysema to raise DLCO"
+     },
+     {
+      "choice": 3,
+      "why": "Diffusion rises with area, so losing alveoli would increase transfer under this statement, which is false.",
+      "if_right": "a misstatement of Fick's law; a stem would need lost alveolar area to raise DLCO"
+     }
+    ],
+    "objective": "Describe how respiratory diseases (fibrosis, emphysema) impair gas flow and alter DLCO",
+    "takeaway": "By Fick's law, gas diffusion is proportional to surface area and inversely proportional to barrier thickness, so emphysema (less area) and fibrosis (thicker barrier) both lower DLCO.",
+    "slides": {
+     "stem": [
+      23
+     ],
+     "answer": [
+      12,
+      20
+     ],
+     "distractors": [
+      12,
+      12,
+      12
+     ]
+    },
+    "deck": "03 Gas Diffusion Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Fick term</th><th>Direction</th><th>Disease example</th><th>Effect on DLCO</th></tr></thead><tbody><tr><td>Surface area (A)</td><td>Proportional</td><td>Emphysema, tumor, low capillary flow</td><td>Area down, DLCO down</td></tr><tr><td>Thickness (T)</td><td>Inversely proportional</td><td>Fibrosis, interstitial edema</td><td>Thickness up, DLCO down</td></tr><tr><td>Uptake by red cells</td><td>Proportional</td><td>Anemia</td><td>DLCO down</td></tr></tbody></table>"
+   }
+  }
+ ]
+}

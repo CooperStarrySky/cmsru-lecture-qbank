@@ -1,0 +1,138 @@
+{
+ "lecture_id": "pulm-w01-lec04",
+ "block": "PULMONARY",
+ "week": 1,
+ "lecture": "04 O2 and CO2 Transport",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "pulm-w01-lec04-q9107",
+   "source": "formative",
+   "source_ref": "Pulmonary Week 1 Formative Q7",
+   "stem": "A man with normal lungs overdoses on secobarbital, causing hypoventilation. He is brought to a hospital where the barometric pressure is 497 mm Hg. His arterial PCO2 rises to 80 mm Hg, and the respiratory exchange ratio is 1.0. Assuming the patient’s condition remains unchanged, what percentage of inspired O2 will return his alveolar PO2 to normal (100 mm Hg)?",
+   "choices": [
+    "55%",
+    "40%",
+    "36%",
+    "28%",
+    "24%"
+   ],
+   "answer": 1,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 35,
+     "image": "img/pulm-w01-lec04/slide_35.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>The <b>alveolar gas equation</b> gives the average alveolar PO2: <b>PAO2 = FiO2 x (Pb - 47) - PaCO2 / R</b>, where 47 mm Hg is the water vapor pressure at body temperature and R is the respiratory exchange ratio. Hypoventilation raises PaCO2, and every rise in CO2 displaces oxygen from the alveolus, so PAO2 falls. Raising the inspired oxygen fraction can restore PAO2 even if ventilation stays low, which is why hypoventilation hypoxemia corrects with supplemental oxygen.</p><p>Here the barometric pressure is <b>497 mm Hg</b>, PaCO2 is 80 and R is 1.0. The target is PAO2 = 100: 100 = FiO2 x (497 - 47) - 80/1.0, so FiO2 x 450 = 180 and <b>FiO2 = 0.40</b>, or 40%. Two details decide it: subtract water vapor from the local barometric pressure, not from 760, and divide PaCO2 by R = 1.0 rather than the usual 0.8.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An FiO2 of 0.55 gives 0.55 x 450 - 80, about 168 mm Hg, well above normal.",
+      "if_right": "the same altitude with a PaCO2 near 148 mm Hg"
+     },
+     {
+      "choice": 2,
+      "why": "36% is what results from forgetting to subtract water vapor (180 / 497); at 497 mm Hg it actually gives a PAO2 of about 82 mm Hg.",
+      "if_right": "dry gas with no water vapor correction, which does not apply in the alveolus"
+     },
+     {
+      "choice": 3,
+      "why": "An FiO2 of 0.28 gives 0.28 x 450 - 80, about 46 mm Hg, still severely low.",
+      "if_right": "the same altitude with a PaCO2 of about 26 mm Hg"
+     },
+     {
+      "choice": 4,
+      "why": "24% is close to what results from using sea-level pressure (180 / 713); at 497 mm Hg it gives PAO2 near 28 mm Hg.",
+      "if_right": "the same patient treated at sea level with barometric pressure 760 mm Hg"
+     }
+    ],
+    "objective": "Define the alveolar gas equation and how to use the alveolar- arterial gradient to differentiate the etiologies of hypoxemia.",
+    "takeaway": "PAO2 = FiO2 x (Pb - 47) - PaCO2/R; at altitude with hypoventilation, solve for FiO2 using the local barometric pressure and the given R.",
+    "slides": {
+     "stem": [
+      35
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      35,
+      35,
+      35,
+      35
+     ]
+    },
+    "deck": "04 O2 and CO2 Transport Annotated Slides",
+    "deck_year": "2026-27"
+   }
+  },
+  {
+   "id": "pulm-w01-lec04-q9114",
+   "source": "formative",
+   "source_ref": "Pulmonary Week 1 Formative Q14",
+   "stem": "A 53 year old female with a history of Diabetes Mellitus comes to the emergency department with a fever and sweats. Her temperature is 102.0 degrees F. Her oxygen saturation measured with pulse oximetry is 92% (normal range greater than or equal to 95%). Her chest examination shows normal breath sounds. Her chest x-ray is normal. Her labs shows a bicarbonate of 15 mEq/L (normal 22-28 mEq/L). Which of the following best describes the oxy-hemoglobin dissociation curve that would be expected in this patient’s current condition.",
+   "choices": [
+    "Shift of curve to the left, so that the hemoglobin has a decreased oxygen affinity",
+    "Shift of curve to the left, so that the hemoglobin has an increased oxygen affinity",
+    "Shift of curve to the right, so that the hemoglobin has a decreased oxygen affinity",
+    "Shift of curve to the right, so that the hemoglobin has an increased oxygen affinity"
+   ],
+   "answer": 2,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 18,
+     "image": "img/pulm-w01-lec04/slide_18.jpg"
+    },
+    {
+     "type": "slide",
+     "slide": 20,
+     "image": "img/pulm-w01-lec04/slide_20.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>The oxyhemoglobin dissociation curve shifts with the environment of the blood. <b>Increased temperature</b>, increased PCO2, <b>decreased pH (acidosis)</b> and more 2,3-BPG all favor the low-affinity T state, shifting the curve to the <b>right</b>. A right shift means <b>decreased oxygen affinity</b>: at any PO2 hemoglobin holds less oxygen and unloads more to tissue. The opposite changes (cold, alkalosis, low CO2, CO, fetal hemoglobin) shift it left and raise affinity.</p><p>This diabetic patient has a temperature of 102 F and a bicarbonate of 15, a metabolic acidosis. Both fever and acidosis push the curve rightward through the Bohr effect, so hemoglobin's affinity for oxygen falls. That helps unloading at febrile, metabolically active tissue, though it can lower saturation slightly at a given PO2, which fits her pulse oximetry of 92%.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A left shift means higher, not lower, affinity, so this choice contradicts itself.",
+      "if_right": "a misstatement; a stem would need a left shift paired with lower affinity, which does not occur"
+     },
+     {
+      "choice": 1,
+      "why": "A left shift with higher affinity follows cold, alkalosis or CO, not fever plus acidosis.",
+      "if_right": "a hypothermic patient with respiratory alkalosis, or carbon monoxide poisoning"
+     },
+     {
+      "choice": 3,
+      "why": "A right shift means lower affinity, so this choice contradicts itself.",
+      "if_right": "a misstatement; a stem would need a right shift paired with higher affinity, which does not occur"
+     }
+    ],
+    "objective": "Draw an oxyhemoglobin dissociation curve and show how it is affected by changes in blood temperature, pH, PCO2 and 2,3-BPG",
+    "takeaway": "Fever, acidosis, hypercapnia and increased 2,3-BPG shift the oxyhemoglobin curve right, lowering hemoglobin's oxygen affinity and favoring unloading.",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      18,
+      19,
+      20
+     ],
+     "distractors": [
+      18,
+      24,
+      18
+     ]
+    },
+    "deck": "04 O2 and CO2 Transport Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Right shift (lower affinity)</th><th>Left shift (higher affinity)</th></tr></thead><tbody><tr><td>Increased temperature</td><td>Decreased temperature</td></tr><tr><td>Acidosis (increased H+)</td><td>Alkalosis</td></tr><tr><td>Increased PCO2</td><td>Decreased PCO2</td></tr><tr><td>Increased 2,3-BPG (altitude, anemia)</td><td>Carbon monoxide, fetal hemoglobin</td></tr></tbody></table>"
+   }
+  }
+ ]
+}
