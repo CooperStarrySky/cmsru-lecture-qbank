@@ -106,7 +106,51 @@
      "image": "img/renal-w01-lec03/slide_16.jpg"
     }
    ],
-   "note": "**Filtration fraction is GFR divided by renal plasma flow, and plasma flow is blood flow corrected for hematocrit.**\n\nThe work: urine flow V = 120 mL / 60 min = 2 mL/min. GFR = inulin clearance = U × V / P = (50 × 2) / 1 = 100 mL/min. RPF = RBF × (1 − Hct) = 600 × 0.7 = 420 mL/min. FF = 100 / 420 = 0.238, about 24%.\n\n12%: false. That's 50 / 420, half the right GFR (the 2 mL/min urine flow was dropped).\n\n16%: false. That's 100 / 600 rounded down, using blood flow instead of plasma flow.\n\n20%: false. That's the normal filtration fraction from the lecture (125 / 625), not this subject's numbers.\n\n24%: true. 100 mL/min over 420 mL/min.\n\n28%: false. That would need a GFR of about 120 mL/min over the same 420 mL/min plasma flow."
+   "note": "**Filtration fraction is GFR divided by renal plasma flow, and plasma flow is blood flow corrected for hematocrit.**\n\nThe work: urine flow V = 120 mL / 60 min = 2 mL/min. GFR = inulin clearance = U × V / P = (50 × 2) / 1 = 100 mL/min. RPF = RBF × (1 − Hct) = 600 × 0.7 = 420 mL/min. FF = 100 / 420 = 0.238, about 24%.\n\n12%: false. That's 50 / 420, half the right GFR (the 2 mL/min urine flow was dropped).\n\n16%: false. That's 100 / 600 rounded down, using blood flow instead of plasma flow.\n\n20%: false. That's the normal filtration fraction from the lecture (125 / 625), not this subject's numbers.\n\n24%: true. 100 mL/min over 420 mL/min.\n\n28%: false. That would need a GFR of about 120 mL/min over the same 420 mL/min plasma flow.",
+   "explain": {
+    "html": "<p><b>Filtration fraction is GFR divided by renal plasma flow</b>, the share of plasma entering the glomerulus that crosses into Bowman's space, normally about 20%. GFR comes from <b>inulin clearance</b>, because inulin is freely filtered and neither reabsorbed nor secreted, so its clearance (U x V / P) equals GFR. Renal plasma flow is renal blood flow minus the red cell fraction, so <b>RPF = RBF x (1 - hematocrit)</b>. Urine flow must be a rate: 120 mL over 60 minutes is 2 mL/min.</p><p>Here GFR = (50 x 2) / 1 = 100 mL/min, and RPF = 600 x 0.70 = 420 mL/min. FF = 100 / 420 = 0.238, <b>about 24%</b>. The two traps are dividing by blood flow instead of plasma flow and forgetting to turn urine volume into a flow rate, and each gives one of the wrong choices. A rising filtration fraction matters because it concentrates plasma protein along the glomerular capillary and raises glomerular oncotic pressure, which opposes further filtration.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "12% is 50 / 420, which uses an inulin clearance of 50 because the 2 mL/min urine flow was left out.",
+      "if_right": "urine had been collected over 120 minutes, making urine flow 1 mL/min and GFR 50 mL/min"
+     },
+     {
+      "choice": 1,
+      "why": "16% is 100 / 600, dividing GFR by blood flow instead of correcting for the 30% hematocrit.",
+      "if_right": "the 600 mL/min figure had been renal plasma flow rather than renal blood flow"
+     },
+     {
+      "choice": 2,
+      "why": "20% is the textbook normal (125 / 625), not this subject's measured values.",
+      "if_right": "a subject had a GFR of 125 mL/min and an RPF of 625 mL/min"
+     },
+     {
+      "choice": 4,
+      "why": "28% would need a GFR near 120 mL/min over the same 420 mL/min plasma flow.",
+      "if_right": "urine inulin had been about 60 mg/dL with the same flow, plasma level and RPF"
+     }
+    ],
+    "objective": "Understand the factors that modify the glomerular filtration rate",
+    "takeaway": "Filtration fraction = GFR / RPF, where GFR is inulin clearance (UV/P) and RPF = RBF x (1 - hematocrit); normal is about 20%.",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      16,
+      16,
+      16,
+      16
+     ]
+    },
+    "deck": "03 Glomerular Physiology Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Step</th><th>Formula</th><th>This subject</th></tr></thead><tbody><tr><td>Urine flow</td><td>volume / time</td><td>120 / 60 = 2 mL/min</td></tr><tr><td>GFR</td><td>U<sub>inulin</sub> x V / P<sub>inulin</sub></td><td>50 x 2 / 1 = 100 mL/min</td></tr><tr><td>RPF</td><td>RBF x (1 - Hct)</td><td>600 x 0.7 = 420 mL/min</td></tr><tr><td>FF</td><td>GFR / RPF</td><td>100 / 420 = 24%</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec03-q03",
@@ -143,7 +187,52 @@
      "image": "img/renal-w01-lec03/slide_21.png"
     }
    ],
-   "note": "**Naproxen blocks the vasodilating prostaglandins, so RBF and GFR fall together and the filtration fraction stays about the same.**\n\nThe lecture covers prostaglandins as the brake that keeps the arterioles from clamping down too hard; it doesn't name NSAIDs (that comes in the Week 2 pharmacology lecture). Take the brake away and vasoconstriction goes unopposed.\n\nRenal blood flow will increase: false. Losing a vasodilator raises resistance, so RBF drops.\n\nGlomerular filtration rate will increase: false. Less afferent flow means lower glomerular pressure, so GFR drops too.\n\nThe afferent arteriole will dilate: false. Prostaglandins are what dilate it; without them it constricts.\n\nThe efferent arteriole will dilate: false. NSAIDs don't cause efferent dilation.\n\nThe filtration fraction will be unchanged: true. GFR and RBF both fall, so their ratio stays roughly the same."
+   "note": "**Naproxen blocks the vasodilating prostaglandins, so RBF and GFR fall together and the filtration fraction stays about the same.**\n\nThe lecture covers prostaglandins as the brake that keeps the arterioles from clamping down too hard; it doesn't name NSAIDs (that comes in the Week 2 pharmacology lecture). Take the brake away and vasoconstriction goes unopposed.\n\nRenal blood flow will increase: false. Losing a vasodilator raises resistance, so RBF drops.\n\nGlomerular filtration rate will increase: false. Less afferent flow means lower glomerular pressure, so GFR drops too.\n\nThe afferent arteriole will dilate: false. Prostaglandins are what dilate it; without them it constricts.\n\nThe efferent arteriole will dilate: false. NSAIDs don't cause efferent dilation.\n\nThe filtration fraction will be unchanged: true. GFR and RBF both fall, so their ratio stays roughly the same.",
+   "explain": {
+    "html": "<p>Renal blood flow is set by arteriolar resistance: constrictors (sympathetic adrenaline, angiotensin II) raise resistance and lower RBF, while <b>prostaglandins dilate both the afferent and efferent arterioles</b>. Prostaglandins are produced when sympathetic tone rises and act as a brake that protects the kidney from excessive vasoconstriction. <b>Naproxen, an NSAID, blocks prostaglandin synthesis</b>, so that brake is removed and both arterioles constrict unopposed. Constricting both arterioles lowers renal blood flow, and the fall in flow and glomerular pressure lowers GFR as well.</p><p>Because <b>GFR and renal plasma flow fall together</b>, their ratio, the filtration fraction (GFR / RPF), stays roughly the same. None of the other choices fits: nothing here dilates an arteriole or raises flow or filtration. The clinical point is that NSAIDs reduce RBF and GFR most in people who depend on prostaglandins, such as those who are volume depleted, so <b>NSAIDs plus low effective volume is a setup for reduced GFR</b>.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Losing a vasodilator raises renal vascular resistance, so renal blood flow falls.",
+      "if_right": "the drug were a vasodilator such as dopamine or a natriuretic peptide acting on both arterioles"
+     },
+     {
+      "choice": 1,
+      "why": "Less flow and lower glomerular pressure reduce GFR rather than raise it.",
+      "if_right": "isolated efferent arteriolar constriction, as with moderate angiotensin II, were the change"
+     },
+     {
+      "choice": 2,
+      "why": "Prostaglandins dilate the afferent arteriole, so blocking them lets it constrict.",
+      "if_right": "the patient had received a prostaglandin analog rather than a prostaglandin synthesis blocker"
+     },
+     {
+      "choice": 3,
+      "why": "Efferent dilation would come from prostaglandins or an ACE inhibitor, not from blocking prostaglandins.",
+      "if_right": "the patient had started an ACE inhibitor that removes angiotensin II tone on the efferent arteriole"
+     }
+    ],
+    "objective": "Describe the different intrinsic and extrinsic mechanisms that regulate renal blood flow and glomerular filtration rate",
+    "takeaway": "NSAIDs remove prostaglandin-mediated dilation of both arterioles, so RBF and GFR fall in parallel and filtration fraction is roughly unchanged.",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      21,
+      16
+     ],
+     "distractors": [
+      21,
+      18,
+      21,
+      18
+     ]
+    },
+    "deck": "03 Glomerular Physiology Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Mediator</th><th>Arterioles</th><th>RBF</th></tr></thead><tbody><tr><td>Adrenaline (alpha-1)</td><td>afferent and efferent constrict</td><td>down</td></tr><tr><td>Angiotensin II</td><td>efferent more than afferent constricts</td><td>down</td></tr><tr><td>Prostaglandins, ANP/BNP, dopamine</td><td>afferent and efferent dilate</td><td>up</td></tr><tr><td>NSAID (prostaglandins blocked)</td><td>loss of dilation, both constrict</td><td>down</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec03-q04",
@@ -801,6 +890,84 @@
     "deck_year": "2026-27"
    },
    "figures": []
+  },
+  {
+   "id": "renal-w01-lec03-q9403",
+   "source": "formative",
+   "source_ref": "Week 4 Formative Q3",
+   "stem": "A 40-year-old presents to her primary care physicians office with elevated blood pressure. After a recheck of her blood pressure in the office she is diagnosed with hypertension and started on Lisinopril. Which of the following statements is true after the initiation of this medication?",
+   "choices": [
+    "Renal blood flow will be increased.",
+    "Glomerular filtration rate will be increased.",
+    "The afferent arteriole will be constricted.",
+    "The efferent arteriole will be constricted.",
+    "The filtration fraction will be unchanged."
+   ],
+   "answer": 0,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 18,
+     "image": "img/renal-w01-lec03/slide_18.jpg"
+    },
+    {
+     "type": "slide",
+     "slide": 17,
+     "image": "img/renal-w01-lec03/slide_17.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>Angiotensin II preferentially constricts the <b>efferent arteriole</b>, so an ACE inhibitor such as lisinopril removes that tone and causes <b>efferent vasodilation</b>. Lowering efferent resistance lowers total renal vascular resistance, so <b>renal blood flow rises</b>. At the same time blood drains more easily out of the glomerulus, so glomerular capillary hydrostatic pressure falls and <b>GFR falls</b> (the reason ACE inhibitors list reduced GFR as a side effect, worse with volume depletion). With RPF up and GFR down, the <b>filtration fraction (GFR/RPF) falls</b>. In this patient starting lisinopril, the only statement consistent with efferent dilation is that renal blood flow increases. This is also why creatinine may bump after starting a RAS blocker and why the drug protects the glomerulus in proteinuric kidney disease.</p>",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Efferent dilation lowers glomerular hydrostatic pressure, so GFR falls rather than rises.",
+      "if_right": "a drug that constricts the efferent arteriole, such as angiotensin II, at moderate resistance"
+     },
+     {
+      "choice": 2,
+      "why": "ACE inhibitors do not act on the afferent arteriole; afferent constriction is an NSAID-type effect from losing prostaglandins.",
+      "if_right": "a patient started on an NSAID that removes prostaglandin-mediated afferent dilation"
+     },
+     {
+      "choice": 3,
+      "why": "Lisinopril removes angiotensin II, so the efferent arteriole dilates rather than constricts.",
+      "if_right": "a stem describing high angiotensin II, as in volume depletion or renal artery stenosis"
+     },
+     {
+      "choice": 4,
+      "why": "Filtration fraction falls because GFR drops while renal plasma flow rises.",
+      "if_right": "a drug that raises GFR and RPF in equal proportion"
+     }
+    ],
+    "objective": "(inferred) Predict the effect of afferent and efferent arteriolar resistance changes on RBF, GFR and filtration fraction.",
+    "takeaway": "ACE inhibitors dilate the efferent arteriole, raising renal blood flow while lowering glomerular pressure, GFR and filtration fraction.",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      [
+       18
+      ],
+      [
+       17
+      ],
+      [
+       18
+      ],
+      [
+       16
+      ]
+     ]
+    },
+    "deck": "03 Glomerular Physiology Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Change</th><th>RBF</th><th>PGC</th><th>GFR</th></tr></thead><tbody><tr><td>Afferent constriction</td><td>Down</td><td>Down</td><td>Down</td></tr><tr><td>Afferent dilation</td><td>Up</td><td>Up</td><td>Up</td></tr><tr><td>Efferent constriction</td><td>Down</td><td>Up</td><td>Up</td></tr><tr><td>Efferent dilation (ACE inhibitor)</td><td>Up</td><td>Down</td><td>Down</td></tr></tbody></table>"
+   }
   }
  ]
 }

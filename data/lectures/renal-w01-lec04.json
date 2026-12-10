@@ -111,7 +111,52 @@
      "image": "img/renal-w01-lec04/slide_08.png"
     }
    ],
-   "note": "**PAH measures renal plasma flow because it is filtered and then secreted so thoroughly that almost none is left in renal venous plasma.**\n\nA substance cleared completely from the plasma in one pass has a clearance equal to RPF. The official key treats PAH as \"completely secreted\"; the lecture puts the real figure at about 90%, which is why PAH clearance slightly underestimates true RPF. The idea being tested is the near-complete removal.\n\nIt is filtered and completely reabsorbed: false. That describes glucose at normal loads; its clearance is zero.\n\nIt is filtered and partially reabsorbed: false. Clearance would be below GFR, nowhere near RPF.\n\nIt is filtered and completely secreted: true. Filtration plus secretion clears (nearly) all of it, so clearance equals RPF.\n\nIt is filtered and partially secreted: false. Clearance would fall between GFR and RPF and couldn't stand in for RPF.\n\nIt is filtered but not absorbed nor secreted: false. That's inulin, the GFR marker."
+   "note": "**PAH measures renal plasma flow because it is filtered and then secreted so thoroughly that almost none is left in renal venous plasma.**\n\nA substance cleared completely from the plasma in one pass has a clearance equal to RPF. The official key treats PAH as \"completely secreted\"; the lecture puts the real figure at about 90%, which is why PAH clearance slightly underestimates true RPF. The idea being tested is the near-complete removal.\n\nIt is filtered and completely reabsorbed: false. That describes glucose at normal loads; its clearance is zero.\n\nIt is filtered and partially reabsorbed: false. Clearance would be below GFR, nowhere near RPF.\n\nIt is filtered and completely secreted: true. Filtration plus secretion clears (nearly) all of it, so clearance equals RPF.\n\nIt is filtered and partially secreted: false. Clearance would fall between GFR and RPF and couldn't stand in for RPF.\n\nIt is filtered but not absorbed nor secreted: false. That's inulin, the GFR marker.",
+   "explain": {
+    "html": "<p>A substance's clearance equals renal plasma flow only if <b>the kidney removes all of it from the plasma in one pass</b>, so that the amount delivered (RPF x P) equals the amount excreted (U x V). Filtration alone removes only the filtered fraction, about 20% of plasma. To clear the rest, the substance has to be <b>secreted from the peritubular capillaries into the tubule</b>. <b>PAH is filtered and then secreted by the proximal tubule</b>, so almost none remains in renal venous plasma and its clearance approximates RPF.</p><p>The Canvas key calls this \"completely secreted,\" which is the idealized version: the lecture notes that <b>no substance is 100% cleared</b> and PAH extraction is about 90%, so PAH clearance slightly underestimates true RPF (effective RPF). The deciding idea is near-complete removal, which only filtration plus secretion can achieve. That is why PAH, not inulin or creatinine, is the plasma flow marker.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Complete reabsorption gives a clearance of zero, which cannot estimate plasma flow.",
+      "if_right": "the team were confirming that glucose stays out of the urine at a normal filtered load"
+     },
+     {
+      "choice": 1,
+      "why": "Partial reabsorption gives a clearance below GFR, far below RPF.",
+      "if_right": "the marker were an electrolyte such as sodium, whose excretion is less than its filtered load"
+     },
+     {
+      "choice": 3,
+      "why": "Partial secretion gives a clearance between GFR and RPF, too low to stand in for plasma flow.",
+      "if_right": "the substance were an organic acid whose extraction is well under the 90% seen with PAH"
+     },
+     {
+      "choice": 4,
+      "why": "Filtration without reabsorption or secretion makes clearance equal GFR, which is the inulin principle.",
+      "if_right": "the team were measuring GFR with inulin rather than renal plasma flow"
+     }
+    ],
+    "objective": "Understand the properties of para-aminohippuric acid (PAH) and its role in assessing renal plasma flow",
+    "takeaway": "PAH is filtered and secreted so that about 90% is removed in one pass, so PAH clearance estimates (effective) renal plasma flow.",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8,
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      4,
+      6
+     ]
+    },
+    "deck": "04 Tubular Physiology Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Renal handling</th><th>Clearance vs GFR</th><th>Example</th></tr></thead><tbody><tr><td>Filtered, fully reabsorbed</td><td>zero</td><td>glucose, amino acids</td></tr><tr><td>Filtered, partly reabsorbed</td><td>below GFR</td><td>electrolytes</td></tr><tr><td>Filtered only</td><td>equals GFR</td><td>inulin (creatinine approximately)</td></tr><tr><td>Filtered and secreted</td><td>above GFR, near RPF for PAH</td><td>organic acids, PAH</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec04-q04",
@@ -153,7 +198,51 @@
      "image": "img/renal-w01-lec04/slide_15.jpg"
     }
    ],
-   "note": "**In uncontrolled diabetes the filtered glucose load is higher than the proximal tubule's transport maximum, so the excess spills into the urine.**\n\nHyperglycemia causes increased tubular glucose secretion: false. Glucose isn't secreted; it's filtered and reabsorbed.\n\nThe tubular glucose concentration exceeds the Tmax for glucose reabsorption: true. Once every SGLT carrier is busy, extra glucose stays in the tubule (slide 14).\n\nTubular glucose reabsorption is inhibited by ibuprofen: false. Ibuprofen is a distractor here; it doesn't block glucose transport.\n\nFiltration fraction for glucose is increased by ibuprofen: false. NSAIDs, if anything, lower GFR, and that wouldn't explain glycosuria.\n\nGlomerular injury is leading to increased glucose filtration: false. Glucose is already freely filtered; the problem is the load, not a leaky barrier."
+   "note": "**In uncontrolled diabetes the filtered glucose load is higher than the proximal tubule's transport maximum, so the excess spills into the urine.**\n\nHyperglycemia causes increased tubular glucose secretion: false. Glucose isn't secreted; it's filtered and reabsorbed.\n\nThe tubular glucose concentration exceeds the Tmax for glucose reabsorption: true. Once every SGLT carrier is busy, extra glucose stays in the tubule (slide 14).\n\nTubular glucose reabsorption is inhibited by ibuprofen: false. Ibuprofen is a distractor here; it doesn't block glucose transport.\n\nFiltration fraction for glucose is increased by ibuprofen: false. NSAIDs, if anything, lower GFR, and that wouldn't explain glycosuria.\n\nGlomerular injury is leading to increased glucose filtration: false. Glucose is already freely filtered; the problem is the load, not a leaky barrier.",
+   "explain": {
+    "html": "<p>Glucose is <b>freely filtered and normally fully reabsorbed</b> in the proximal tubule, about 90% by SGLT2 in the early segment and the rest by SGLT1, so normal urine has no glucose. Reabsorption is carrier mediated, so it rises with the filtered load only until every transporter is occupied, the <b>transport maximum (Tm), about 375 mg/min</b> for glucose. Filtered load is GFR x plasma glucose, so a high plasma glucose raises the load delivered to the tubule. Once the load exceeds Tm, the excess cannot be reabsorbed and <b>spills into the urine</b>.</p><p>In <b>uncontrolled type 1 diabetes</b> the plasma glucose, and therefore the filtered load, is high enough to saturate the carriers, which explains the glycosuria. The occasional ibuprofen is a distractor: it does not block SGLT transporters, and glucose is not secreted. Glycosuria with a normal plasma glucose would instead point to a proximal transport defect or an SGLT2 inhibitor.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glucose is filtered and reabsorbed, not secreted, so secretion cannot explain urinary glucose.",
+      "if_right": "the solute were an organic acid such as PAH, which is filtered and additionally secreted"
+     },
+     {
+      "choice": 2,
+      "why": "Ibuprofen does not inhibit SGLT transporters, so it does not block glucose reabsorption.",
+      "if_right": "the patient had glycosuria with normal plasma glucose while taking an SGLT2 inhibitor"
+     },
+     {
+      "choice": 3,
+      "why": "NSAIDs, if anything, lower GFR, and glucose glycosuria is a load problem, not a filtration fraction problem.",
+      "if_right": "the finding were a fall in GFR after NSAID use in a volume-depleted patient"
+     },
+     {
+      "choice": 4,
+      "why": "Glucose is already freely filtered, so a damaged barrier adds little; the excess comes from load beyond Tm.",
+      "if_right": "the urinalysis showed heavy proteinuria from loss of the glomerular charge and size barrier"
+     }
+    ],
+    "objective": "Define the mechanisms governing transport maximum (Tm) and describe its importance in the reabsorption and excretion of solutes",
+    "takeaway": "Glucose reabsorption by SGLT2/SGLT1 is saturable; when filtered load exceeds the transport maximum, as in uncontrolled diabetes, glucose appears in the urine.",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      14,
+      15
+     ],
+     "distractors": [
+      4,
+      15,
+      7,
+      12
+     ]
+    },
+    "deck": "04 Tubular Physiology Annotated Slides",
+    "deck_year": "2026-27"
+   }
   },
   {
    "id": "renal-w01-lec04-q05",
@@ -207,7 +296,58 @@
      "image": "img/renal-w01-lec04/slide_05.png"
     }
    ],
-   "note": "**Clearance is U × V / P, with V as a flow rate, so a 24-hour volume has to be divided by 1440 minutes first.**\n\nThe work: V = 1440 mL / 1440 min = 1 mL/min. C = (50 mg/dL × 1 mL/min) / 2 mg/dL = 25 mL/min.\n\n25 mL/min: true. Matches the calculation above.\n\n30 mL/min: false. Too high; U × V / P gives 25.\n\n35 mL/min: false. Too high; U × V / P gives 25.\n\n40 mL/min: false. Too high; U × V / P gives 25.\n\n45 mL/min: false. Too high; U × V / P gives 25.\n\n50 mL/min: false. That's U × V with the plasma creatinine left out (or P taken as 1)."
+   "note": "**Clearance is U × V / P, with V as a flow rate, so a 24-hour volume has to be divided by 1440 minutes first.**\n\nThe work: V = 1440 mL / 1440 min = 1 mL/min. C = (50 mg/dL × 1 mL/min) / 2 mg/dL = 25 mL/min.\n\n25 mL/min: true. Matches the calculation above.\n\n30 mL/min: false. Too high; U × V / P gives 25.\n\n35 mL/min: false. Too high; U × V / P gives 25.\n\n40 mL/min: false. Too high; U × V / P gives 25.\n\n45 mL/min: false. Too high; U × V / P gives 25.\n\n50 mL/min: false. That's U × V with the plasma creatinine left out (or P taken as 1).",
+   "explain": {
+    "html": "<p>Renal clearance is the volume of plasma completely cleared of a substance per unit time, calculated as <b>C = U x V / P</b>. Creatinine, a by-product of muscle metabolism, is <b>cleared almost entirely by filtration</b>, so creatinine clearance approximates GFR. The formula requires <b>V as a flow rate</b> (mL/min), so a timed collection has to be divided by its duration. A 24-hour collection lasts <b>1440 minutes</b>.</p><p>Here V = 1440 mL / 1440 min = 1 mL/min, and C = (50 mg/dL x 1 mL/min) / 2 mg/dL = <b>25 mL/min</b>. A clearance of 25 mL/min reflects markedly reduced GFR, consistent with her nephrology follow-up. The common errors are leaving out P (giving 50) or using the 24-hour volume without converting it to a rate.</p>",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "U x V / P gives 25, so 30 mL/min overstates her clearance.",
+      "if_right": "the urine creatinine had been 60 mg/dL with the same volume and plasma level"
+     },
+     {
+      "choice": 2,
+      "why": "35 mL/min does not come from U x V / P with these values.",
+      "if_right": "the urine creatinine had been 70 mg/dL with the same volume and plasma level"
+     },
+     {
+      "choice": 3,
+      "why": "40 mL/min does not come from U x V / P with these values.",
+      "if_right": "the plasma creatinine had been 1.25 mg/dL with the same urine values"
+     },
+     {
+      "choice": 4,
+      "why": "45 mL/min does not come from U x V / P with these values.",
+      "if_right": "the urine creatinine had been 90 mg/dL with the same volume and plasma level"
+     },
+     {
+      "choice": 5,
+      "why": "50 mL/min is U x V with the plasma creatinine left out.",
+      "if_right": "the plasma creatinine had been 1 mg/dL with the same urine values"
+     }
+    ],
+    "objective": "Understand the concept of renal clearance and its relationship to glomerular filtration rate (GFR)",
+    "takeaway": "Clearance = U x V / P with V as a rate; divide a 24-hour urine volume by 1440 minutes before calculating creatinine clearance.",
+    "slides": {
+     "stem": [
+      5,
+      7
+     ],
+     "answer": [
+      5,
+      7
+     ],
+     "distractors": [
+      5,
+      5,
+      5,
+      5,
+      5
+     ]
+    },
+    "deck": "04 Tubular Physiology Annotated Slides",
+    "deck_year": "2026-27"
+   }
   },
   {
    "id": "renal-w01-lec04-q06",
@@ -935,6 +1075,88 @@
      "caption": "Osmolality along the nephron: about 300 mOsm in the proximal tubule, about 1200 at the bend of the loop, about 100 after the thick ascending limb."
     }
    ]
+  },
+  {
+   "id": "renal-w01-lec04-q9401",
+   "source": "formative",
+   "source_ref": "Week 4 Formative Q1",
+   "stem": "A 64-year-old woman is seen in the nephrology clinic to review recent lab results as follows:\nPlasma Cr 4 mg/dL\n24 hour urine Cr 50 mg/dL\n24 hour urine volume 2880 mL\n\nWhat is her creatinine clearance?",
+   "choices": [
+    "15 mL/min",
+    "25 mL/min",
+    "30 mL/min",
+    "40 mL/min",
+    "45 mL/min",
+    "50 mL/min"
+   ],
+   "answer": 1,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 7,
+     "image": "img/renal-w01-lec04/slide_07.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>Creatinine is cleared almost entirely by filtration, so its clearance approximates GFR: <b>CCr = (UCr x V) / PCr</b>. Because urine creatinine is given in mg/dL and plasma creatinine in mg/dL, the units cancel and the answer carries the units of the <b>urine flow rate</b>. The trap is to forget that a 24-hour collection must be converted to mL/min. Here V = 2880 mL / 1440 min = <b>2 mL/min</b>. Then CCr = (50 x 2) / 4 = 100 / 4 = <b>25 mL/min</b>. A clearance this low means GFR is roughly a quarter of normal, which fits the high plasma creatinine, since <b>PCr is inversely proportional to GFR</b>.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "15 mL/min comes from an arithmetic slip, not from the formula with V = 2 mL/min.",
+      "if_right": "a 24-hour urine volume of about 1730 mL with the same creatinine values"
+     },
+     {
+      "choice": 2,
+      "why": "30 mL/min would need a larger urine flow than 2 mL/min.",
+      "if_right": "a 24-hour urine volume of 3456 mL with urine Cr 50 and plasma Cr 4"
+     },
+     {
+      "choice": 3,
+      "why": "40 mL/min would need a plasma creatinine near 2.5 mg/dL with these urine values.",
+      "if_right": "a plasma creatinine of 2.5 mg/dL with the same urine collection"
+     },
+     {
+      "choice": 4,
+      "why": "45 mL/min overestimates the clearance by nearly twofold.",
+      "if_right": "a plasma creatinine of about 2.2 mg/dL with the same urine collection"
+     },
+     {
+      "choice": 5,
+      "why": "50 mL/min results from dividing by 2 instead of 4, or using the wrong flow rate.",
+      "if_right": "a plasma creatinine of 2 mg/dL with the same urine collection"
+     }
+    ],
+    "objective": "(inferred) Calculate creatinine clearance from a timed urine collection and use it to estimate GFR.",
+    "takeaway": "Creatinine clearance equals urine creatinine times urine flow (mL/min) divided by plasma creatinine and approximates GFR.",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      [
+       7
+      ],
+      [
+       7
+      ],
+      [
+       6,
+       7
+      ],
+      [
+       7
+      ],
+      [
+       7
+      ]
+     ]
+    },
+    "deck": "04 Tubular Physiology Annotated Slides",
+    "deck_year": "2026-27"
+   }
   }
  ]
 }

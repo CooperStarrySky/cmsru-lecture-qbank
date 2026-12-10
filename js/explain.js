@@ -27,7 +27,7 @@
   // practice questions carry our own answer key: explanation, figure, teaching table,
   // why each wrong choice is wrong, then the takeaway. HTML is limited to a small
   // allowlist by tools/validate.py.
-  function practiceHTML(q) {
+  function practiceHTML(q, keyOnly) {
     const x = q.explain || {}, L = "ABCDEFGH";
     const lec = lecName(q.lecture, q);
     let h = `<div class="pq">`;
@@ -56,6 +56,7 @@
       h += `<div class="pq-slides"><b>Slides</b> (${esc(x.deck || lec)}, ${esc(x.deck_year || "2025-26")} deck): stem ${pg(sl.stem) || "n/a"} · answer ${pg(sl.answer)}${wrong ? " · wrong choices " + esc(wrong) : ""}</div>`;
     }
     h += `</div>`;
+    if (keyOnly) return h;
     h += `<div class="qf-cite">Practice question written from the slides${q.source_ref ? " · " + esc(q.source_ref) : ""}${x.topic ? " · Topic: " + esc(x.topic) : ""}</div>`;
     return h;
   }
@@ -72,9 +73,11 @@
 
   function evidenceHTML(q) {
     if (q.source === "practice") return practiceHTML(q);
+    // a formative (or other collected) question can carry a full answer key; show it first, then the evidence
+    const keyH = q.explain && q.explain.html ? practiceHTML(q, true) : "";
     const quotes = (q.evidence || []).filter(e => e.type !== "slide");
     const slides = (q.evidence || []).filter(e => e.type === "slide");
-    let h = "";
+    let h = keyH;
     if (quotes.length) {
       // one box for all quotes; each quote gets a single header row: "Said in Lecture 01: ... · 00:11:22"
       h += `<div class="ev-q ev-quotes">` + quotes.map(e => {

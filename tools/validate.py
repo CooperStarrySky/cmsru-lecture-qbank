@@ -87,7 +87,7 @@ def main():
             if q.get("stem_image") and not (ROOT / q["stem_image"]).exists():
                 errs.append(f"{w}: missing stem_image {q['stem_image']}")
             ev = q.get("evidence", [])
-            if q.get("source") == "practice":
+            if q.get("source") == "practice" or q.get("explain"):
                 x = q.get("explain") or {}
                 if not x.get("html") or not x.get("takeaway"):
                     errs.append(f"{w}: practice questions need explain.html and explain.takeaway")
@@ -112,7 +112,7 @@ def main():
                 marks = [int(m) for m in re.findall(r"^\[\[labs (\d+)\]\]$", q.get("stem", ""), re.M)]
                 if sorted(marks) != list(range(len(q.get("labs") or []))):
                     errs.append(f"{w}: each [[labs N]] marker needs labs[N] and the reverse")
-            elif not ev:
+            if q.get("source") != "practice" and not ev:
                 errs.append(f"{w}: needs at least one evidence block (quote or slide)")
             for e in ev:
                 t = e.get("type")

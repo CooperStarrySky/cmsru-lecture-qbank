@@ -116,7 +116,54 @@
      "image": "img/renal-w01-lec08/slide_47.png"
     }
    ],
-   "note": "**Cinacalcet turns on the calcium-sensing receptor, which shuts off PTH, so a normal person taking it develops hypoparathyroidism: low calcium, high phosphorus, low PTH.**\n\nCramps, spasms and a positive Trousseau sign are hypocalcemia. Without PTH, the proximal tubule stops dumping phosphorus, so phosphorus rises.\n\nA (Ca up, Phos up, PTH down): false. Calcium falls, not rises; the patient's tetany says so.\n\nB (Ca down, Phos up, PTH down): true. The hypoparathyroid pattern.\n\nC (Ca up, Phos down, PTH down): false. That pattern needs a PTH-independent calcium source; cinacalcet lowers calcium.\n\nD (Ca down, Phos up, PTH up): false. That's secondary hyperparathyroidism (for example CKD); here the drug suppresses PTH.\n\nE (Ca up, Phos down, PTH up): false. That's primary hyperparathyroidism, the condition cinacalcet is used to treat."
+   "note": "**Cinacalcet turns on the calcium-sensing receptor, which shuts off PTH, so a normal person taking it develops hypoparathyroidism: low calcium, high phosphorus, low PTH.**\n\nCramps, spasms and a positive Trousseau sign are hypocalcemia. Without PTH, the proximal tubule stops dumping phosphorus, so phosphorus rises.\n\nA (Ca up, Phos up, PTH down): false. Calcium falls, not rises; the patient's tetany says so.\n\nB (Ca down, Phos up, PTH down): true. The hypoparathyroid pattern.\n\nC (Ca up, Phos down, PTH down): false. That pattern needs a PTH-independent calcium source; cinacalcet lowers calcium.\n\nD (Ca down, Phos up, PTH up): false. That's secondary hyperparathyroidism (for example CKD); here the drug suppresses PTH.\n\nE (Ca up, Phos down, PTH up): false. That's primary hyperparathyroidism, the condition cinacalcet is used to treat.",
+   "explain": {
+    "html": "<p>The parathyroid cell reads plasma calcium through the <b>calcium-sensing receptor (CaSR)</b>: when it is activated, PTH secretion is suppressed. <b>Cinacalcet is a calcimimetic, a CaSR agonist</b>, so it turns PTH off as if calcium were high. Without PTH, bone releases less calcium, the DCT reabsorbs less calcium and calcitriol synthesis falls, so <b>plasma calcium drops</b>. PTH also normally inhibits the proximal Na-phosphate cotransporter, so losing it lets the kidney retain phosphorus and <b>plasma phosphorus rises</b>.</p><p>A person with normal parathyroid glands who takes cinacalcet develops a <b>drug-induced hypoparathyroid pattern: low calcium, high phosphorus, low PTH</b>, row B. His finger and foot spasms and positive Trousseau sign are signs of hypocalcemia. This is why cinacalcet is reserved for primary and tertiary hyperparathyroidism, where PTH is inappropriately high.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Row A has high calcium, but his tetany and the drug's action both point to low calcium.",
+      "if_right": "a patient had hypercalcemia and hyperphosphatemia from vitamin D intoxication with PTH suppressed"
+     },
+     {
+      "choice": 2,
+      "why": "Row C has high calcium with low phosphorus and PTH, which cinacalcet does not produce.",
+      "if_right": "a patient had PTH-independent hypercalcemia with low phosphorus, such as from PTH-rP"
+     },
+     {
+      "choice": 3,
+      "why": "Row D has high PTH, but cinacalcet suppresses PTH secretion.",
+      "if_right": "a patient with chronic kidney disease had secondary hyperparathyroidism"
+     },
+     {
+      "choice": 4,
+      "why": "Row E is primary hyperparathyroidism, the disorder cinacalcet is used to treat.",
+      "if_right": "a patient had a parathyroid adenoma before starting cinacalcet"
+     }
+    ],
+    "objective": "(inferred) Predict calcium, phosphorus and PTH patterns from CaSR activation and disorders of PTH.",
+    "takeaway": "Cinacalcet activates the parathyroid CaSR and suppresses PTH, so in a normal person it causes hypocalcemia, hyperphosphatemia and low PTH.",
+    "slides": {
+     "stem": [
+      2,
+      47
+     ],
+     "answer": [
+      40,
+      41,
+      47
+     ],
+     "distractors": [
+      45,
+      15,
+      44,
+      44
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Pattern</th><th>Calcium</th><th>Phosphorus</th><th>PTH</th></tr></thead><tbody><tr><td>Hypoparathyroidism (or cinacalcet in a normal person)</td><td>low</td><td>high</td><td>low</td></tr><tr><td>Primary hyperparathyroidism</td><td>high</td><td>low</td><td>high</td></tr><tr><td>Secondary hyperparathyroidism (CKD)</td><td>low</td><td>high</td><td>high</td></tr><tr><td>Vitamin D excess</td><td>high</td><td>high</td><td>low</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec08-q03",
@@ -148,7 +195,51 @@
      "image": "img/renal-w01-lec08/slide_46.jpg"
     }
    ],
-   "note": "**A mesenchymal tumor with fragility fractures is tumor-induced osteomalacia: the tumor oversecretes FGF-23, which causes phosphate wasting in the urine.**\n\nHypocalcemia: false. FGF-23 has no direct effect on plasma calcium.\n\nHyperphosphatemia: false. Phosphorus is low, because the kidney is wasting it.\n\nHyperphosphaturia: true. FGF-23 blocks proximal sodium-phosphate reabsorption (slide 46).\n\nHypoparathyroidism: false. Low calcitriol tends to raise PTH (secondary hyperparathyroidism), not lower it.\n\nElevated calcitriol levels: false. FGF-23 inhibits 1-alpha hydroxylase, so calcitriol falls."
+   "note": "**A mesenchymal tumor with fragility fractures is tumor-induced osteomalacia: the tumor oversecretes FGF-23, which causes phosphate wasting in the urine.**\n\nHypocalcemia: false. FGF-23 has no direct effect on plasma calcium.\n\nHyperphosphatemia: false. Phosphorus is low, because the kidney is wasting it.\n\nHyperphosphaturia: true. FGF-23 blocks proximal sodium-phosphate reabsorption (slide 46).\n\nHypoparathyroidism: false. Low calcitriol tends to raise PTH (secondary hyperparathyroidism), not lower it.\n\nElevated calcitriol levels: false. FGF-23 inhibits 1-alpha hydroxylase, so calcitriol falls.",
+   "explain": {
+    "html": "<p><b>FGF-23</b> is a phosphaturic hormone from bone: it <b>inhibits the proximal Na-phosphate cotransporter</b>, so the kidney excretes phosphate, and it inhibits 1-alpha hydroxylase, so calcitriol falls and intestinal phosphate absorption drops. Oversecretion or reduced breakdown of FGF-23 therefore produces <b>hypophosphatemia with hyperphosphaturia</b> and low calcitriol. Chronic phosphate depletion impairs bone mineralization, causing osteomalacia in adults. <b>Tumor-induced osteomalacia</b> is caused by small mesenchymal tumors that secrete FGF-23.</p><p>This woman has fragility fractures and a mesenchymal tumor in the foot, so before resection she had <b>urinary phosphate wasting</b>. Removing the tumor cures the phosphate wasting, which is why the diagnosis matters. Calcium is usually normal because FGF-23 has no direct calcium effect.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "FGF-23 has no direct effect on plasma calcium, and calcium is typically normal.",
+      "if_right": "the fractures came with hypocalcemia from vitamin D deficiency"
+     },
+     {
+      "choice": 1,
+      "why": "FGF-23 causes phosphate wasting, so plasma phosphorus is low, not high.",
+      "if_right": "the patient had tumor lysis or kidney failure releasing or retaining phosphorus"
+     },
+     {
+      "choice": 3,
+      "why": "Low calcitriol tends to raise PTH, not lower it.",
+      "if_right": "the patient had autoimmune destruction or surgical removal of the parathyroid glands"
+     },
+     {
+      "choice": 4,
+      "why": "FGF-23 inhibits 1-alpha hydroxylase, so calcitriol is low.",
+      "if_right": "the patient had a granulomatous disease such as sarcoidosis making extra 1-alpha hydroxylase"
+     }
+    ],
+    "objective": "(inferred) Describe how FGF-23 regulates phosphorus and calcitriol and the disorders of FGF-23 excess.",
+    "takeaway": "FGF-23 inhibits proximal phosphate reabsorption and calcitriol synthesis, so FGF-23-secreting mesenchymal tumors cause hyperphosphaturia, hypophosphatemia and osteomalacia.",
+    "slides": {
+     "stem": [
+      46
+     ],
+     "answer": [
+      46,
+      21
+     ],
+     "distractors": [
+      42,
+      22,
+      44,
+      45
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27"
+   }
   },
   {
    "id": "renal-w01-lec08-q04",
@@ -185,7 +276,52 @@
      "image": "img/renal-w01-lec08/slide_41.png"
     }
    ],
-   "note": "**PTH and FGF-23 both make the kidney excrete phosphorus, so both lower plasma phosphorus; they act in opposite directions on calcitriol.**\n\nIncrease plasma phosphorus concentration: false. Both are phosphaturic.\n\nDecrease plasma phosphorus concentration: true. Both inhibit the proximal sodium-phosphate cotransporter (slide 41).\n\nIncrease plasma calcium concentration: false. PTH does this, but FGF-23 has no direct calcium effect.\n\nStimulate calcitriol production: false. Only PTH does; FGF-23 inhibits it.\n\nInhibit calcitriol production: false. Only FGF-23 does; PTH stimulates it."
+   "note": "**PTH and FGF-23 both make the kidney excrete phosphorus, so both lower plasma phosphorus; they act in opposite directions on calcitriol.**\n\nIncrease plasma phosphorus concentration: false. Both are phosphaturic.\n\nDecrease plasma phosphorus concentration: true. Both inhibit the proximal sodium-phosphate cotransporter (slide 41).\n\nIncrease plasma calcium concentration: false. PTH does this, but FGF-23 has no direct calcium effect.\n\nStimulate calcitriol production: false. Only PTH does; FGF-23 inhibits it.\n\nInhibit calcitriol production: false. Only FGF-23 does; PTH stimulates it.",
+   "explain": {
+    "html": "<p>Phosphorus homeostasis is shared by three hormones. <b>PTH and FGF-23 are both phosphaturic</b>: each inhibits the Na-phosphate cotransporter in the proximal tubule, so <b>both lower plasma phosphorus</b>. They diverge on calcitriol: <b>PTH stimulates 1-alpha hydroxylase</b>, raising calcitriol, while <b>FGF-23 inhibits it</b> (and also inhibits PTH). PTH additionally raises plasma calcium through bone, renal calcium reabsorption and calcitriol, whereas FGF-23 has no direct calcium effect.</p><p>In this man's CKD, both hormones are elevated in an attempt to keep phosphorus normal as GFR falls, and the effect they share is lowering plasma phosphorus. Their opposite effects on calcitriol are why calcitriol falls early in CKD despite high PTH. That opposing pair is a frequent exam discriminator.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Both hormones are phosphaturic, so neither raises plasma phosphorus.",
+      "if_right": "a patient with excess calcitriol increasing intestinal phosphorus absorption"
+     },
+     {
+      "choice": 2,
+      "why": "PTH raises calcium, but FGF-23 has no direct calcium effect.",
+      "if_right": "a patient with a parathyroid adenoma secreting PTH alone, without FGF-23 elevation"
+     },
+     {
+      "choice": 3,
+      "why": "PTH stimulates calcitriol, but FGF-23 inhibits it.",
+      "if_right": "a patient with high PTH and normal FGF-23, such as early primary hyperparathyroidism"
+     },
+     {
+      "choice": 4,
+      "why": "FGF-23 inhibits calcitriol, but PTH stimulates it.",
+      "if_right": "a patient with an FGF-23-secreting tumor and normal PTH"
+     }
+    ],
+    "objective": "(inferred) Compare the actions of PTH, calcitriol and FGF-23 on calcium and phosphorus.",
+    "takeaway": "PTH and FGF-23 both inhibit proximal phosphate reabsorption and lower plasma phosphorus, but PTH stimulates and FGF-23 inhibits calcitriol synthesis.",
+    "slides": {
+     "stem": [
+      42
+     ],
+     "answer": [
+      21,
+      42
+     ],
+     "distractors": [
+      21,
+      41,
+      41,
+      46
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Effect</th><th>PTH</th><th>FGF-23</th></tr></thead><tbody><tr><td>Renal phosphate excretion</td><td>increases</td><td>increases</td></tr><tr><td>Plasma phosphorus</td><td>lowers</td><td>lowers</td></tr><tr><td>Calcitriol synthesis</td><td>stimulates</td><td>inhibits</td></tr><tr><td>Plasma calcium</td><td>raises</td><td>no direct effect</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec08-q05",
@@ -221,7 +357,47 @@
      "image": "img/renal-w01-lec08/slide_31.png"
     }
    ],
-   "note": "**Thiazides are the one place calcium and magnesium part ways: they increase calcium reabsorption in the DCT but cause magnesium wasting.**\n\nResponse to PTH: false. PTH increases reabsorption of both calcium and magnesium in the DCT.\n\nResponse to activation of the CaSR: false. CaSR activation in the thick ascending limb inhibits NKCC2 and cuts reabsorption of both ions.\n\nResponse to loop diuretics: false. Blocking NKCC2 loses the lumen-positive voltage and reduces paracellular reabsorption of both.\n\nResponse to thiazide diuretics: true. Calcium is spared (slide 11) while magnesium is wasted (slide 31)."
+   "note": "**Thiazides are the one place calcium and magnesium part ways: they increase calcium reabsorption in the DCT but cause magnesium wasting.**\n\nResponse to PTH: false. PTH increases reabsorption of both calcium and magnesium in the DCT.\n\nResponse to activation of the CaSR: false. CaSR activation in the thick ascending limb inhibits NKCC2 and cuts reabsorption of both ions.\n\nResponse to loop diuretics: false. Blocking NKCC2 loses the lumen-positive voltage and reduces paracellular reabsorption of both.\n\nResponse to thiazide diuretics: true. Calcium is spared (slide 11) while magnesium is wasted (slide 31).",
+   "explain": {
+    "html": "<p>Calcium and magnesium share most of their renal handling. In the <b>thick ascending limb</b>, both are reabsorbed paracellularly, driven by the lumen-positive voltage that NKCC2 activity creates, so <b>loop diuretics and CaSR activation</b> (which inhibits NKCC2) reduce reabsorption of both. In the DCT, <b>PTH increases reabsorption of both</b> calcium (through TRPV5) and magnesium (through TRPM6). <b>Thiazides are the exception</b>.</p><p>Thiazides increase calcium reabsorption in the DCT, so they are calcium sparing, but they reduce TRPM6 expression and cause <b>urinary magnesium wasting</b>. That opposite response is the one mechanism the two ions do not share. Clinically, a patient on a thiazide may develop mild hypercalcemia and hypomagnesemia at the same time.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "PTH increases DCT reabsorption of both calcium and magnesium, so the response is shared.",
+      "if_right": "the comparison were between calcium and phosphorus, which PTH handles in opposite directions"
+     },
+     {
+      "choice": 1,
+      "why": "CaSR activation inhibits NKCC2 and reduces reabsorption of both ions in the thick ascending limb.",
+      "if_right": "the comparison were between calcium and a solute not reabsorbed paracellularly in the TAL"
+     },
+     {
+      "choice": 2,
+      "why": "Loop diuretics remove the lumen-positive voltage and reduce paracellular reabsorption of both ions.",
+      "if_right": "the comparison were between calcium and sodium in the collecting duct"
+     }
+    ],
+    "objective": "(inferred) Compare renal tubular handling of calcium and magnesium and the effects of diuretics and PTH.",
+    "takeaway": "Calcium and magnesium respond alike to PTH, CaSR activation and loop diuretics, but thiazides increase calcium reabsorption while causing magnesium wasting.",
+    "slides": {
+     "stem": [
+      9,
+      29
+     ],
+     "answer": [
+      11,
+      31
+     ],
+     "distractors": [
+      12,
+      29,
+      29
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Factor</th><th>Calcium reabsorption</th><th>Magnesium reabsorption</th></tr></thead><tbody><tr><td>PTH</td><td>up</td><td>up</td></tr><tr><td>CaSR activation (TAL)</td><td>down</td><td>down</td></tr><tr><td>Loop diuretics</td><td>down</td><td>down</td></tr><tr><td>Thiazide diuretics</td><td>up</td><td>down</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec08-q06",
@@ -262,7 +438,45 @@
      "image": "img/renal-w01-lec08/slide_47.png"
     }
    ],
-   "note": "**Cinacalcet activates the calcium-sensing receptor, and in the thick ascending limb the CaSR inhibits the NKCC2 symporter, much like a loop diuretic.**\n\nThe lecture links cinacalcet to the CaSR (slide 47) and separately shows the thick ascending limb CaSR shutting down NKCC2 (slide 9); putting the two together is the step this question asks for.\n\nLoss of inhibition of the Na-K ATPase in the distal convoluted tubule: false. CaSR activity has no known effect on the DCT Na-K ATPase.\n\nStimulation of the Na-Phosphate symporter in the connecting tubule: false. The connecting tubule has no sodium-phosphate symporter; that transporter is proximal.\n\nInhibition of the NKCC symporter in the thick ascending limb: true. Less NKCC2 activity means less lumen-positive voltage and less paracellular calcium reabsorption.\n\nInhibition of the Na-Cl symporter in the proximal convoluted tubule: false. The Na-Cl symporter is in the DCT, and the CaSR doesn't target it."
+   "note": "**Cinacalcet activates the calcium-sensing receptor, and in the thick ascending limb the CaSR inhibits the NKCC2 symporter, much like a loop diuretic.**\n\nThe lecture links cinacalcet to the CaSR (slide 47) and separately shows the thick ascending limb CaSR shutting down NKCC2 (slide 9); putting the two together is the step this question asks for.\n\nLoss of inhibition of the Na-K ATPase in the distal convoluted tubule: false. CaSR activity has no known effect on the DCT Na-K ATPase.\n\nStimulation of the Na-Phosphate symporter in the connecting tubule: false. The connecting tubule has no sodium-phosphate symporter; that transporter is proximal.\n\nInhibition of the NKCC symporter in the thick ascending limb: true. Less NKCC2 activity means less lumen-positive voltage and less paracellular calcium reabsorption.\n\nInhibition of the Na-Cl symporter in the proximal convoluted tubule: false. The Na-Cl symporter is in the DCT, and the CaSR doesn't target it.",
+   "explain": {
+    "html": "<p>The <b>calcium-sensing receptor</b> is expressed on parathyroid cells and on the basolateral side of the <b>thick ascending limb</b>. In the parathyroid, CaSR activation suppresses PTH. In the thick ascending limb, CaSR activation <b>inhibits the NKCC2 symporter, much like a loop diuretic</b>, which reduces the lumen-positive voltage and therefore paracellular calcium and magnesium reabsorption. <b>Cinacalcet is a CaSR agonist</b>, so it acts at both sites.</p><p>In this man with primary hyperparathyroidism, cinacalcet lowers PTH at the gland, and in the nephron its action is <b>inhibition of NKCC2 in the thick ascending limb</b>, which increases calcium excretion. The other choices name transporters in the wrong segments. This dual action is why calcimimetics lower calcium both by suppressing PTH and by promoting calciuria.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CaSR activation does not act on the DCT Na-K ATPase.",
+      "if_right": "a patient with high PTH increasing calcium reabsorption in the DCT"
+     },
+     {
+      "choice": 1,
+      "why": "The Na-phosphate cotransporter is in the proximal tubule, not the connecting tubule, and CaSR does not stimulate it.",
+      "if_right": "a patient whose PTH and FGF-23 had fallen, releasing the proximal Na-phosphate cotransporter"
+     },
+     {
+      "choice": 3,
+      "why": "The Na-Cl symporter is in the DCT, not the proximal tubule, and it is the thiazide target.",
+      "if_right": "the patient had been started on hydrochlorothiazide, which blocks NCC in the DCT"
+     }
+    ],
+    "objective": "(inferred) Describe the role of the calcium-sensing receptor in the parathyroid and thick ascending limb and the action of calcimimetics.",
+    "takeaway": "Cinacalcet activates the CaSR; in the thick ascending limb this inhibits NKCC2 like a loop diuretic, reducing paracellular calcium reabsorption.",
+    "slides": {
+     "stem": [
+      47
+     ],
+     "answer": [
+      9,
+      47
+     ],
+     "distractors": [
+      11,
+      21,
+      11
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27"
+   }
   },
   {
    "id": "renal-w01-lec08-q07",
@@ -304,7 +518,47 @@
      "image": "img/renal-w01-lec08/slide_41.png"
     }
    ],
-   "note": "**Granulomas in sarcoidosis make their own 1-alpha hydroxylase, and the excess calcitriol increases renal reabsorption of both calcium and phosphorus, so urinary excretion of both falls.**\n\nThe answer choices are rows of the table in the question image (urinary phosphorus excretion / urinary calcium excretion). The key follows the lecture's direct-effect rule for calcitriol (slide 41). Clinically, the higher filtered calcium load in sarcoidosis often produces hypercalciuria anyway, so treat this as the lecture's teaching point.\n\nA (phosphorus increased, calcium increased): false. Calcitriol increases reabsorption of both, not excretion.\n\nB (phosphorus decreased, calcium decreased): true. More of both is reabsorbed, so less of each reaches the urine.\n\nC (phosphorus increased, calcium decreased): false. That's a PTH-like pattern (phosphaturia with calcium retention), but PTH is suppressed here.\n\nD (phosphorus decreased, calcium increased): false. Calcitriol increases calcium reabsorption; it doesn't promote calcium excretion."
+   "note": "**Granulomas in sarcoidosis make their own 1-alpha hydroxylase, and the excess calcitriol increases renal reabsorption of both calcium and phosphorus, so urinary excretion of both falls.**\n\nThe answer choices are rows of the table in the question image (urinary phosphorus excretion / urinary calcium excretion). The key follows the lecture's direct-effect rule for calcitriol (slide 41). Clinically, the higher filtered calcium load in sarcoidosis often produces hypercalciuria anyway, so treat this as the lecture's teaching point.\n\nA (phosphorus increased, calcium increased): false. Calcitriol increases reabsorption of both, not excretion.\n\nB (phosphorus decreased, calcium decreased): true. More of both is reabsorbed, so less of each reaches the urine.\n\nC (phosphorus increased, calcium decreased): false. That's a PTH-like pattern (phosphaturia with calcium retention), but PTH is suppressed here.\n\nD (phosphorus decreased, calcium increased): false. Calcitriol increases calcium reabsorption; it doesn't promote calcium excretion.",
+   "explain": {
+    "html": "<p>Calcitriol excess causes hypercalcemia because <b>1-alpha hydroxylase is also found in monocytes and macrophages</b>, so granulomatous diseases such as <b>sarcoidosis</b> make calcitriol outside the kidney's control. The deck lists calcitriol's renal actions as <b>increased reabsorption of filtered calcium and phosphorus</b>, alongside increased intestinal absorption of both. The hypercalcemia also suppresses PTH, which removes PTH's phosphaturic effect and further increases phosphate reabsorption.</p><p>Applying calcitriol's direct tubular effects, the Canvas key expects <b>decreased urinary excretion of both phosphorus and calcium</b>, row B. Be aware that in real patients with sarcoidosis, <b>hypercalciuria is common</b>: the larger filtered calcium load and CaSR activation in the thick ascending limb (which inhibits NKCC2) outweigh calcitriol's effect on reabsorption. Treat this item as testing the direction of calcitriol's direct renal actions.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Row A claims more excretion of both, but calcitriol increases renal reabsorption of both.",
+      "if_right": "hypercalcemia from malignancy had activated the CaSR while PTH-rP drove phosphaturia"
+     },
+     {
+      "choice": 2,
+      "why": "Row C is a PTH-like pattern, phosphaturia with calcium retention, while PTH is suppressed here.",
+      "if_right": "the hypercalcemia came from primary hyperparathyroidism"
+     },
+     {
+      "choice": 3,
+      "why": "Row D claims more calcium excretion, while calcitriol directly increases calcium reabsorption.",
+      "if_right": "a hypercalcemic patient whose large filtered calcium load and TAL CaSR activation drive calciuria"
+     }
+    ],
+    "objective": "(inferred) Explain vitamin D excess from granulomatous disease and the renal actions of calcitriol on calcium and phosphorus.",
+    "takeaway": "Granulomas make extrarenal 1-alpha hydroxylase; calcitriol increases intestinal absorption and renal reabsorption of both calcium and phosphorus.",
+    "slides": {
+     "stem": [
+      15,
+      45
+     ],
+     "answer": [
+      45,
+      41
+     ],
+     "distractors": [
+      9,
+      41,
+      9
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Hormone</th><th>Renal Ca reabsorption</th><th>Renal phosphate reabsorption</th></tr></thead><tbody><tr><td>PTH</td><td>increases</td><td>decreases</td></tr><tr><td>Calcitriol</td><td>increases</td><td>increases</td></tr><tr><td>FGF-23</td><td>no direct effect</td><td>decreases</td></tr></tbody></table>"
+   }
   },
   {
    "id": "renal-w01-lec08-q08",
@@ -341,7 +595,51 @@
      "image": "img/renal-w01-lec08/slide_35.png"
     }
    ],
-   "note": "**Calcineurin inhibitors cause magnesium wasting through TRPM6 in the DCT, and low intracellular magnesium removes its brake on ROMK in principal cells, so potassium leaks into the urine.**\n\nThe high urine potassium (58 mmol/L) with hypokalemia says the kidney is losing potassium, and the low magnesium says why.\n\nInhibition of ROMK channel in the thick ascending limb cells: false. Inhibiting ROMK would reduce potassium loss, not cause it.\n\nLoss of inhibition of NKCC2 cotransporter in the thick ascending limb cells: false. Not the mechanism of magnesium-related potassium wasting.\n\nStimulation of Na/K ATPase in the distal convoluted tubule cells: false. That isn't what hypomagnessemia does here.\n\nLoss of inhibition of ROMK channel in the principal cells of the cortical collecting duct: true. Magnesium normally blocks ROMK from the inside; without it, potassium secretion rises (slide 35).\n\nStimulation of H/K ATPase in the alpha intercalated cells of the cortical collecting duct: false. That pump reabsorbs potassium, so it would raise plasma potassium, not lower it."
+   "note": "**Calcineurin inhibitors cause magnesium wasting through TRPM6 in the DCT, and low intracellular magnesium removes its brake on ROMK in principal cells, so potassium leaks into the urine.**\n\nThe high urine potassium (58 mmol/L) with hypokalemia says the kidney is losing potassium, and the low magnesium says why.\n\nInhibition of ROMK channel in the thick ascending limb cells: false. Inhibiting ROMK would reduce potassium loss, not cause it.\n\nLoss of inhibition of NKCC2 cotransporter in the thick ascending limb cells: false. Not the mechanism of magnesium-related potassium wasting.\n\nStimulation of Na/K ATPase in the distal convoluted tubule cells: false. That isn't what hypomagnessemia does here.\n\nLoss of inhibition of ROMK channel in the principal cells of the cortical collecting duct: true. Magnesium normally blocks ROMK from the inside; without it, potassium secretion rises (slide 35).\n\nStimulation of H/K ATPase in the alpha intercalated cells of the cortical collecting duct: false. That pump reabsorbs potassium, so it would raise plasma potassium, not lower it.",
+   "explain": {
+    "html": "<p>Magnesium and potassium are linked at the principal cell. <b>Intracellular magnesium normally blocks ROMK</b> from the inside, limiting potassium secretion into the lumen. When magnesium is depleted, that block is lost and <b>potassium leaks out through ROMK</b>, so hypomagnesemia causes renal potassium wasting. Hypokalemia from this mechanism is hard to correct until magnesium is replaced.</p><p>This transplant recipient takes a <b>calcineurin inhibitor, which causes urinary magnesium wasting through TRPM6 in the DCT</b>. Her magnesium of 0.8 mg/dL and an inappropriately high urine potassium of 58 mmol/L despite hypokalemia show renal potassium loss. The mechanism is <b>loss of magnesium's inhibition of ROMK in principal cells</b> of the late DCT and cortical collecting duct.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Inhibiting ROMK would reduce potassium secretion, not cause potassium wasting.",
+      "if_right": "a patient who became hyperkalemic after a drug blocked apical potassium channels"
+     },
+     {
+      "choice": 1,
+      "why": "Loss of NKCC2 inhibition would increase TAL reabsorption and does not explain magnesium-linked potassium loss.",
+      "if_right": "a patient with an inactivating CaSR mutation and increased TAL calcium reabsorption"
+     },
+     {
+      "choice": 2,
+      "why": "Calcineurin inhibitors do not stimulate the DCT Na-K ATPase; their effect here is magnesium wasting.",
+      "if_right": "the hypokalemia came from an inward potassium shift after insulin or beta-agonist exposure"
+     },
+     {
+      "choice": 4,
+      "why": "The alpha intercalated cell H-K ATPase reabsorbs potassium, so stimulating it would conserve potassium.",
+      "if_right": "a hypokalemic patient whose collecting duct is appropriately conserving potassium with low urine potassium"
+     }
+    ],
+    "objective": "(inferred) Explain how hypomagnesemia, including drug-induced magnesium wasting, causes renal potassium wasting.",
+    "takeaway": "Calcineurin inhibitors cause magnesium wasting via TRPM6, and low intracellular magnesium releases its block on ROMK, causing renal potassium wasting.",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32,
+      35
+     ],
+     "distractors": [
+      34,
+      9,
+      32,
+      35
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27"
+   }
   },
   {
    "id": "renal-w01-lec08-q09",
@@ -1478,6 +1776,85 @@
      ]
     ]
    ]
+  },
+  {
+   "id": "renal-w01-lec08-q9409",
+   "source": "formative",
+   "source_ref": "Week 4 Formative Q9",
+   "stem": "A 50-year-old man presents to the emergency department with new onset cramping and spasms of his fingers and feet. 8 weeks ago he underwent radiotherapy for squamous cell carcinoma of the base of the tongue. On physical examination Trousseau’s sign is positive. The physician orders a panel of blood work. Which of the following would best represent the patient’s plasma results?",
+   "stem_image": "img/renal-w01-lec08/q9409_stem.png",
+   "choices": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "answer": 1,
+   "evidence": [
+    {
+     "type": "slide",
+     "slide": 44,
+     "image": "img/renal-w01-lec08/slide_44.jpg"
+    },
+    {
+     "type": "slide",
+     "slide": 22,
+     "image": "img/renal-w01-lec08/slide_22.jpg"
+    }
+   ],
+   "explain": {
+    "html": "<p>PTH defends plasma calcium by releasing calcium from bone, increasing distal calcium reabsorption, stimulating calcitriol production and causing <b>phosphaturia</b> by reducing proximal phosphate reabsorption. When the parathyroid glands are destroyed, <b>hypoparathyroidism</b> removes all of these actions: calcium falls and, because phosphate is no longer excreted, <b>phosphate rises</b>, while PTH itself is low. Radiation to the neck is a listed cause of parathyroid destruction. This man had radiotherapy to the base of the tongue and now has cramps, spasms and a <b>positive Trousseau sign</b>, the signature of hypocalcemia. So the panel is calcium low, phosphorus high, PTH low (row B). A high PTH with low calcium would instead mean an appropriate secondary response, as in vitamin D deficiency or CKD.</p>",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "High calcium does not cause tetany or a positive Trousseau sign.",
+      "if_right": "vitamin D intoxication with high calcium and phosphate and suppressed PTH"
+     },
+     {
+      "choice": 2,
+      "why": "Low phosphorus with low calcium and low PTH does not fit a gland that has stopped making PTH, since loss of PTH raises phosphate.",
+      "if_right": "no common state; low PTH with low phosphate would need a coexisting phosphate loss such as refeeding"
+     },
+     {
+      "choice": 3,
+      "why": "Low calcium and phosphorus with high PTH is secondary hyperparathyroidism, as from vitamin D deficiency, not gland destruction.",
+      "if_right": "vitamin D deficiency with low calcium, low phosphate and an appropriately high PTH"
+     },
+     {
+      "choice": 4,
+      "why": "High calcium, low phosphorus and high PTH is primary hyperparathyroidism.",
+      "if_right": "a parathyroid adenoma with hypercalcemia, hypophosphatemia and inappropriately high PTH"
+     }
+    ],
+    "objective": "(inferred) Predict calcium, phosphate and PTH in disorders of the parathyroid glands.",
+    "takeaway": "Hypoparathyroidism (surgery, radiation, autoimmune) causes low calcium, high phosphate and low PTH.",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      44
+     ],
+     "distractors": [
+      [
+       15
+      ],
+      [
+       22
+      ],
+      [
+       15
+      ],
+      [
+       44
+      ]
+     ]
+    },
+    "deck": "08 Miscellaneous Ion Homeostasis and Disorders Annotated Slides",
+    "deck_year": "2026-27",
+    "table": "<table><thead><tr><th>Disorder</th><th>Calcium</th><th>Phosphate</th><th>PTH</th></tr></thead><tbody><tr><td>Hypoparathyroidism</td><td>Low</td><td>High</td><td>Low</td></tr><tr><td>Primary hyperparathyroidism</td><td>High</td><td>Low</td><td>High</td></tr><tr><td>Vitamin D deficiency (secondary)</td><td>Low</td><td>Low</td><td>High</td></tr><tr><td>Vitamin D intoxication</td><td>High</td><td>High</td><td>Low</td></tr></tbody></table>"
+   }
   }
  ]
 }
