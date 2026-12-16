@@ -20,18 +20,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Neoadjuvant therapy is given before a planned surgery to improve outcomes: to down-stage the tumor, to improve R0 (negative margin) resection rates, and to allow operations that would not otherwise be possible, such as breast conservation or sphincter-sparing surgery. It is given with curative intent.</p><p>Adjuvant therapy, by contrast, is given after surgery when there is no evidence of remaining disease, to reduce recurrence and improve disease-free and overall survival, balancing toxicity against the estimated recurrence risk.</p>",
-    "table": null,
+    "html": "<p>Chemotherapy is described by its <b>clinical context</b>: curative intent, neoadjuvant, adjuvant, radiosensitizing or palliative. <b>Neoadjuvant therapy</b> is given <b>before a planned surgery</b>, with curative intent, to improve the operation. It can <b>down-stage</b> the tumor, raise the rate of <b>R0 (negative margin) resection</b>, and make possible surgery that was not possible before, such as breast conservation or sphincter-sparing surgery. Adjuvant therapy is the mirror image, given after surgery when there is no evidence of disease, to lower recurrence. This woman has a 5-cm breast cancer that would need a mastectomy now, and the plan is to shrink it first so she can have breast-conserving surgery with negative margins, still aiming for cure. Systemic therapy given first for that reason is neoadjuvant.</p>",
+    "table": "<table><tr><th>Context</th><th>Timing</th><th>Goal</th></tr><tr><td>Curative intent</td><td>Primary treatment</td><td>Cure (leukemia, lymphoma, germ cell tumors); full dose, on time</td></tr><tr><td>Neoadjuvant</td><td>Before planned surgery</td><td>Down-stage, raise R0 (negative margin) rates, allow breast or sphincter conservation</td></tr><tr><td>Adjuvant</td><td>After surgery, no evidence of disease</td><td>Less recurrence, longer disease-free and overall survival</td></tr><tr><td>Radiosensitizing</td><td>With radiation</td><td>Make radiation more effective (cisplatin, 5-fluorouracil)</td></tr><tr><td>Palliative</td><td>Outside curative intent</td><td>Longer survival, better symptoms, fewer complications; guided by performance status</td></tr></table>",
     "why": [
-     "Adjuvant therapy is given after surgery with no evidence of disease, not before.",
-     "Maintenance therapy is not the term for treatment before surgery.",
-     "Palliative therapy is given outside the curative setting to prolong survival and relieve symptoms.",
-     "Radiosensitizing therapy is given with radiation to enhance its effect.",
+     "Adjuvant therapy is given after surgery, when there is no evidence of disease, to reduce recurrence.",
+     "Maintenance therapy is not the goal described; the plan is a defined course before surgery to shrink the tumor.",
+     "Palliative therapy is given outside curative intent, while her plan remains curative.",
+     "Radiosensitizing therapy is given with radiation to make it more effective, and her plan pairs the drugs with surgery.",
      ""
     ],
-    "takeaway": "Neoadjuvant therapy precedes surgery to down-stage the tumor and enable better resections; adjuvant therapy follows surgery to reduce recurrence.",
+    "takeaway": "Neoadjuvant therapy is given before planned surgery with curative intent to down-stage the tumor, improve negative-margin resection and allow organ-sparing surgery.",
     "topic": "Treatment intent: neoadjuvant versus adjuvant",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Adjuvant therapy is given after surgery, when there is no evidence of disease, to reduce recurrence.",
+      "if_right": "she had already had the tumor removed and was given treatment to lower the chance of recurrence"
+     },
+     {
+      "choice": 1,
+      "why": "Maintenance therapy is not the goal described; the plan is a defined course before surgery to shrink the tumor.",
+      "if_right": "she had finished initial therapy in remission and continued a drug long term to stay there"
+     },
+     {
+      "choice": 2,
+      "why": "Palliative therapy is given outside curative intent, while her plan remains curative.",
+      "if_right": "the cancer had spread and could not be cured, and the goal were symptom control and longer survival"
+     },
+     {
+      "choice": 3,
+      "why": "Radiosensitizing therapy is given with radiation to make it more effective, and her plan pairs the drugs with surgery.",
+      "if_right": "the drugs were given during a course of radiation to enhance its effect"
+     }
+    ],
+    "objective": "Describe the clinical contexts of chemotherapy: curative intent, neoadjuvant, adjuvant, radiosensitizing and palliative therapy.",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      8,
+      5,
+      10,
+      9
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +89,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Radiation kills cells mainly by causing DNA breaks. Several chemotherapy agents act as radiosensitizers, increasing the sensitivity of cancer cells to that damage.</p><p>Cisplatin prevents cancer cells from repairing radiation-induced DNA breaks. 5-Fluorouracil works differently, holding cells in cell cycle phases (such as G2/M) where they are most vulnerable to radiation. Other approaches improve tumor oxygenation or mimic the effects of oxygen, since hypoxic cells resist radiation.</p>",
-    "table": null,
+    "html": "<p><b>Radiosensitizing therapy</b> uses chemotherapy alongside radiation so that cancer cells become <b>more sensitive to radiation damage</b>. Radiation kills by breaking DNA, and cells survive by repairing those breaks. <b>Cisplatin</b> works by <b>preventing cancer cells from repairing radiation-induced DNA breaks</b>, so more breaks become lethal. 5-Fluorouracil radiosensitizes differently, by holding cells in phases such as G2/M where they are most vulnerable, and hypoxia modification improves oxygenation to strengthen radiation. This man gets a weekly platinum drug during 7 weeks of radiation for head and neck cancer, and the stated purpose is to make the radiation work better, not to treat distant disease. A platinum drug does that by blocking repair of the DNA damage radiation causes.</p>",
+    "table": "<table><tr><th>Context</th><th>Timing</th><th>Goal</th></tr><tr><td>Curative intent</td><td>Primary treatment</td><td>Cure (leukemia, lymphoma, germ cell tumors); full dose, on time</td></tr><tr><td>Neoadjuvant</td><td>Before planned surgery</td><td>Down-stage, raise R0 (negative margin) rates, allow breast or sphincter conservation</td></tr><tr><td>Adjuvant</td><td>After surgery, no evidence of disease</td><td>Less recurrence, longer disease-free and overall survival</td></tr><tr><td>Radiosensitizing</td><td>With radiation</td><td>Make radiation more effective (cisplatin, 5-fluorouracil)</td></tr><tr><td>Palliative</td><td>Outside curative intent</td><td>Longer survival, better symptoms, fewer complications; guided by performance status</td></tr></table>",
     "why": [
-     "VEGF blockade is bevacizumab's mechanism, not that of a platinum drug.",
+     "Blocking VEGF is how bevacizumab works, not a platinum drug, and its effect is on blood vessels.",
      "",
-     "PD-1 blockade is the mechanism of checkpoint inhibitors.",
-     "TRK inhibition is the mechanism of larotrectinib.",
-     "Neutrophil stimulation is the role of G-CSF."
+     "Removing the PD-1 brake is checkpoint inhibition, done by antibodies such as pembrolizumab, not by platinum drugs.",
+     "TRK fusion kinases are targeted by larotrectinib, and nothing in the stem describes a fusion.",
+     "Platinum drugs suppress the marrow rather than stimulate it, and neutrophil recovery would not enhance radiation."
     ],
-    "takeaway": "Cisplatin is a radiosensitizer that prevents repair of radiation-induced DNA breaks; 5-FU holds cells in radiation-sensitive phases.",
+    "takeaway": "Radiosensitizing chemotherapy makes radiation more effective: cisplatin blocks repair of radiation-induced DNA breaks, and 5-fluorouracil holds cells in vulnerable phases.",
     "topic": "Radiosensitizing chemotherapy",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Blocking VEGF is how bevacizumab works, not a platinum drug, and its effect is on blood vessels.",
+      "if_right": "the drug added were a humanized antibody against VEGF-A"
+     },
+     {
+      "choice": 2,
+      "why": "Removing the PD-1 brake is checkpoint inhibition, done by antibodies such as pembrolizumab, not by platinum drugs.",
+      "if_right": "the drug added were an anti-PD-1 antibody given to restore T-cell activity"
+     },
+     {
+      "choice": 3,
+      "why": "TRK fusion kinases are targeted by larotrectinib, and nothing in the stem describes a fusion.",
+      "if_right": "genomic profiling had found an NTRK fusion and the drug were a TRK inhibitor"
+     },
+     {
+      "choice": 4,
+      "why": "Platinum drugs suppress the marrow rather than stimulate it, and neutrophil recovery would not enhance radiation.",
+      "if_right": "the drug were a growth factor given for neutropenia during treatment"
+     }
+    ],
+    "objective": "Describe the clinical contexts of chemotherapy: curative intent, neoadjuvant, adjuvant, radiosensitizing and palliative therapy.",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      32,
+      36,
+      22,
+      4
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +158,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Cytotoxic chemotherapy acts directly on rapidly dividing cancer cells, so its effects can appear within days to weeks and stop when the drug stops. Checkpoint inhibitors act on immune cells, restoring T-cell activity, which then attacks cells with a specific appearance.</p><p>The first response to checkpoint blockade often takes 12 weeks or longer, can first be seen after therapy is stopped, and can continue with or without ongoing treatment, because activated, expanded T-cell responses persist. A stable early scan does not mean the drug has failed.</p>",
-    "table": null,
+    "html": "<p>Cytotoxic chemotherapy and immunotherapy differ in <b>how and how fast they work</b>. Chemotherapy acts <b>directly on rapidly dividing cancer cells</b>, so responses can come within days to weeks and depend on continued treatment. <b>Checkpoint inhibitors</b> act through <b>immune cells</b>, which must be released, expand and reach the tumor, so the <b>first response often appears at 12 weeks or later</b>. Responses can even <b>begin after therapy is stopped</b> and continue with or without further treatment, because the activated immune response persists. This man's scan was unchanged at 6 weeks, nivolumab was stopped at 10 weeks for colitis, and the lesions began shrinking at 16 weeks and kept shrinking for a year off treatment. That is the expected immune timeline, not a coincidence, which is why an early unchanged scan is not read as failure.</p>",
+    "table": "<table><tr><th></th><th>Cytotoxic chemotherapy</th><th>Immunotherapy</th></tr><tr><td>Time to response</td><td>Potentially short: days to weeks</td><td>Potentially long: weeks to months</td></tr><tr><td>Site of action</td><td>Directly on cancer cells</td><td>Immune cells (with or without cancer cells)</td></tr><tr><td>Target</td><td>Rapidly dividing cells</td><td>Cells with a specific appearance</td></tr><tr><td>Course</td><td>Response tied to ongoing treatment</td><td>Can start after therapy stops and persist without therapy</td></tr></table>",
     "why": [
-     "Nivolumab is an immunotherapy, not a cytotoxic drug, and the response came late.",
-     "The timing fits the known pattern of checkpoint inhibitor responses, so a treatment effect is far more likely.",
-     "Colitis is an immune-related adverse event in normal bowel, not a mechanism of tumor killing.",
-     "The tumor shrank after stopping, which is the opposite of resistance.",
+     "Direct action on dividing cells within days describes cytotoxic chemotherapy, and nivolumab acts through immune cells over weeks to months.",
+     "Delayed and lasting responses after stopping a checkpoint inhibitor are a known pattern, so treatment explains this course better than chance.",
+     "Colitis is an immune-mediated adverse event in the bowel; it does not kill melanoma cells elsewhere.",
+     "His lesions kept shrinking after the drug was stopped, which is the opposite of resistance.",
      ""
     ],
-    "takeaway": "Checkpoint inhibitor responses may take 12 weeks or more, may first appear after treatment stops, and can persist without ongoing therapy.",
+    "takeaway": "Checkpoint inhibitor responses can take 12 weeks or more, can begin after therapy stops and can persist without treatment, because they work through immune cells.",
     "topic": "Checkpoint inhibitor response kinetics",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Direct action on dividing cells within days describes cytotoxic chemotherapy, and nivolumab acts through immune cells over weeks to months.",
+      "if_right": "he had received cytotoxic chemotherapy and his tumor shrank within the first two weeks"
+     },
+     {
+      "choice": 1,
+      "why": "Delayed and lasting responses after stopping a checkpoint inhibitor are a known pattern, so treatment explains this course better than chance.",
+      "if_right": "he had never received any therapy and the lesions shrank on their own"
+     },
+     {
+      "choice": 2,
+      "why": "Colitis is an immune-mediated adverse event in the bowel; it does not kill melanoma cells elsewhere.",
+      "if_right": "the question asked about a side effect of releasing T-cell brakes in the colon"
+     },
+     {
+      "choice": 3,
+      "why": "His lesions kept shrinking after the drug was stopped, which is the opposite of resistance.",
+      "if_right": "the lesions had regrown after stopping, with loss of the antigen the T cells recognized"
+     }
+    ],
+    "objective": "Explain how immune therapy, including BCG and checkpoint inhibitors, differs from cytotoxic chemotherapy and who benefits.",
+    "slides": {
+     "stem": [
+      44
+     ],
+     "answer": [
+      44,
+      51
+     ],
+     "distractors": [
+      51,
+      44,
+      52,
+      44
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +228,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Bacille Calmette-Guerin (BCG), the tuberculosis vaccine, has been used since 1976 to prevent recurrence of non-muscle invasive bladder cancer and remains in use. Instilled into the bladder, it promotes localized inflammation and anti-tumor immune responses.</p><p>It belongs to the same family of ideas as early attempts to stimulate immunity by injecting bacteria into tumors, and it is one of the cytokine and adjuvant approaches that boost anti-tumor responses rather than killing cells directly.</p>",
+    "html": "<p>Immune therapy began with the idea of provoking an immune response against cancer, as in William Coley's injections of bacteria into tumors. <b>Bacille Calmette-Guerin (BCG)</b>, the <b>tuberculosis vaccine</b>, has been used since 1976 to <b>prevent recurrence of non-muscle invasive bladder cancer</b>. Placed into the bladder, it is highly effective at <b>inducing an immune response</b>, and that local immune activity lowers the risk of recurrence; it remains in use today. It is not a cytotoxic drug and not a targeted drug. This man had a non-muscle invasive bladder cancer removed, and weekly instillation of a live attenuated tuberculosis vaccine strain is BCG. It protects by stimulating a local anti-tumor immune response in the bladder wall.</p>",
     "table": null,
     "why": [
-     "BCG is not cytotoxic; DNA alkylation describes alkylating agents.",
-     "VEGF neutralization is bevacizumab's mechanism.",
+     "BCG is a live attenuated bacterial vaccine, not an alkylating drug, and it works through the immune system.",
+     "Neutralizing VEGF is how bevacizumab works, and BCG is not an antibody.",
      "",
-     "Kinase inhibition describes targeted therapies such as larotrectinib.",
-     "Engineered T cells describe CAR-T therapy."
+     "BCG does not inhibit any kinase; tyrosine kinase inhibitors such as larotrectinib target a specific driver.",
+     "No T cells are engineered or infused; BCG stimulates the patient's own local immune response."
     ],
-    "takeaway": "Intravesical BCG reduces recurrence of non-muscle invasive bladder cancer by inducing a local immune response.",
+    "takeaway": "Intravesical BCG, a live attenuated tuberculosis vaccine, lowers recurrence of non-muscle invasive bladder cancer by inducing a local immune response.",
     "topic": "Intravesical BCG for bladder cancer",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "BCG is a live attenuated bacterial vaccine, not an alkylating drug, and it works through the immune system.",
+      "if_right": "an alkylating drug such as mitomycin were instilled into the bladder"
+     },
+     {
+      "choice": 1,
+      "why": "Neutralizing VEGF is how bevacizumab works, and BCG is not an antibody.",
+      "if_right": "an anti-VEGF antibody were given intravenously to block angiogenesis"
+     },
+     {
+      "choice": 3,
+      "why": "BCG does not inhibit any kinase; tyrosine kinase inhibitors such as larotrectinib target a specific driver.",
+      "if_right": "profiling had found a driver kinase fusion and an oral inhibitor were started"
+     },
+     {
+      "choice": 4,
+      "why": "No T cells are engineered or infused; BCG stimulates the patient's own local immune response.",
+      "if_right": "his T cells were collected, given a chimeric antigen receptor and reinfused"
+     }
+    ],
+    "objective": "Explain how immune therapy, including BCG and checkpoint inhibitors, differs from cytotoxic chemotherapy and who benefits.",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      4,
+      32,
+      27,
+      61
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +297,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Palliative therapy is given outside the curative setting, with goals of prolonging survival, improving symptoms and quality of life, and preventing complications of disease. It is not designed to achieve a negative margin or a cure.</p><p>Key considerations include the patient's performance status (a patient who needs help with self-care tolerates chemotherapy poorly), how benefit will be measured (patient-reported outcomes, imaging, tumor markers), and when to take a break or stop.</p>",
-    "table": null,
+    "html": "<p><b>Palliative therapy</b> is chemotherapy given <b>outside curative intent</b>, and its goals are to prolong survival, improve symptoms and quality of life, and prevent complications of the disease. Because cure is off the table, every decision weighs <b>likely benefit against the toll of treatment</b>. The key considerations are the patient's <b>performance status</b>, how benefit will be measured (patient-reported outcomes, imaging, tumor markers), and when to take a break or stop. Concepts such as negative margins, down-staging and full dose on time belong to curative and neoadjuvant treatment. This woman has incurable metastatic pancreatic cancer and spends most of the day in bed or a chair needing help with self-care, which is a poor performance status. Whether more chemotherapy can help her depends on that status and on the benefit she can realistically expect.</p>",
+    "table": "<table><tr><th>Context</th><th>Timing</th><th>Goal</th></tr><tr><td>Curative intent</td><td>Primary treatment</td><td>Cure (leukemia, lymphoma, germ cell tumors); full dose, on time</td></tr><tr><td>Neoadjuvant</td><td>Before planned surgery</td><td>Down-stage, raise R0 (negative margin) rates, allow breast or sphincter conservation</td></tr><tr><td>Adjuvant</td><td>After surgery, no evidence of disease</td><td>Less recurrence, longer disease-free and overall survival</td></tr><tr><td>Radiosensitizing</td><td>With radiation</td><td>Make radiation more effective (cisplatin, 5-fluorouracil)</td></tr><tr><td>Palliative</td><td>Outside curative intent</td><td>Longer survival, better symptoms, fewer complications; guided by performance status</td></tr></table>",
     "why": [
-     "Negative margins are a goal of neoadjuvant therapy before curative surgery.",
-     "Down-staging for resection is a neoadjuvant goal.",
-     "Full dose, on time is the principle of curative-intent chemotherapy for hematologic and germ cell cancers.",
+     "Negative surgical margins matter for neoadjuvant and curative plans, not for incurable metastatic disease.",
+     "Down-staging for resection is a neoadjuvant goal, and her metastatic cancer cannot be cured by surgery.",
+     "Full dose, on time is the rule for curative-intent therapy, such as for leukemia, lymphoma or germ cell tumors.",
      "",
-     "Growth fraction affects chemosensitivity but does not decide whether palliative therapy fits her goals and condition."
+     "Growth fraction predicts how sensitive a tumor is to cytotoxic drugs, but it does not decide whether treatment fits her goals and condition."
     ],
-    "takeaway": "Palliative chemotherapy aims to prolong survival and improve quality of life; performance status and measurable benefit guide whether to give, pause or stop it.",
+    "takeaway": "In palliative chemotherapy, performance status and the expected benefit decide whether to treat; margins, down-staging and full dose on time belong to curative settings.",
     "topic": "Palliative intent: goals and decisions",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Negative surgical margins matter for neoadjuvant and curative plans, not for incurable metastatic disease.",
+      "if_right": "she had a localized tumor being treated before a planned resection"
+     },
+     {
+      "choice": 1,
+      "why": "Down-staging for resection is a neoadjuvant goal, and her metastatic cancer cannot be cured by surgery.",
+      "if_right": "her tumor were borderline resectable and treatment aimed to shrink it for surgery"
+     },
+     {
+      "choice": 2,
+      "why": "Full dose, on time is the rule for curative-intent therapy, such as for leukemia, lymphoma or germ cell tumors.",
+      "if_right": "she were being treated with curative intent for a lymphoma or germ cell tumor"
+     },
+     {
+      "choice": 4,
+      "why": "Growth fraction predicts how sensitive a tumor is to cytotoxic drugs, but it does not decide whether treatment fits her goals and condition.",
+      "if_right": "the question asked which tumor property predicts chemosensitivity"
+     }
+    ],
+    "objective": "Describe the clinical contexts of chemotherapy: curative intent, neoadjuvant, adjuvant, radiosensitizing and palliative therapy.",
+    "slides": {
+     "stem": [
+      10
+     ],
+     "answer": [
+      10
+     ],
+     "distractors": [
+      7,
+      7,
+      6,
+      4
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +366,60 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Targeted therapy treats the genes or proteins that drive a cancer. NTRK fusions encode TRK fusion proteins that act as oncogenic drivers, promoting growth, survival and metastasis. They are found in more than 90% of a few rare cancers and in under 1% of many common ones, and they are clinically actionable.</p><p>The TRK inhibitor larotrectinib produced responses in about 75% of patients regardless of age, tissue of origin or fusion partner, with sustained responses and mostly mild toxicity. This is why sequencing (next-generation sequencing) now guides therapy across tissue types, rather than histology alone.</p>",
+    "html": "<p><b>Targeted therapy</b> attacks the specific genes, proteins or tissue environment that drive a cancer. It used to be histology specific, such as HER2-overexpressing breast cancer or BRAF-mutant melanoma, but sequencing now finds drivers across many tissue types. <b>NTRK fusions</b> encode <b>TRK fusion proteins</b> that are oncogenic drivers; they occur in more than 90% of some rare cancers (such as mammary analogue secretory carcinoma of the salivary gland) and in under 1% of many common cancers, and they are clinically actionable. The <b>TRK inhibitor larotrectinib</b> produced responses in 75% of patients <b>regardless of age, tissue of origin or fusion partner</b>, often sustained, with mostly mild toxicity. This woman's recurrent salivary gland carcinoma has an NTRK fusion on genomic profiling and few standard options, so the alteration, not the organ, picks the drug. That is the idea of a tumor-agnostic target.</p>",
     "table": null,
     "why": [
-     "Choosing therapy by tissue of origin alone misses an actionable driver that responds regardless of tissue.",
-     "Rituximab targets CD20 on B cells, not salivary carcinoma.",
-     "Bevacizumab inhibits angiogenesis and does not target the fusion driver.",
+     "Choosing only by tissue of origin ignores the driver found on profiling, and TRK inhibitors work regardless of tissue.",
+     "Rituximab targets CD20 on B cells and has no role in a salivary gland carcinoma.",
+     "Bevacizumab blocks VEGF-driven angiogenesis and does not inhibit the TRK fusion driving this tumor.",
      "",
-     "Intravesical BCG is used for early bladder cancer."
+     "Intravesical BCG treats non-muscle invasive bladder cancer by local immune stimulation and cannot reach lung metastases."
     ],
-    "takeaway": "NTRK fusions are actionable oncogenic drivers across tumor types; the TRK inhibitor larotrectinib works regardless of tissue of origin.",
+    "takeaway": "NTRK fusions are tumor-agnostic targets: TRK inhibitors such as larotrectinib work regardless of the tumor's tissue of origin.",
     "topic": "Tumor-agnostic targeted therapy: NTRK fusions",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Choosing only by tissue of origin ignores the driver found on profiling, and TRK inhibitors work regardless of tissue.",
+      "if_right": "profiling had found no actionable alteration and treatment had to follow the tumor type"
+     },
+     {
+      "choice": 1,
+      "why": "Rituximab targets CD20 on B cells and has no role in a salivary gland carcinoma.",
+      "if_right": "the tumor were a CD20-positive B-cell non-Hodgkin lymphoma"
+     },
+     {
+      "choice": 2,
+      "why": "Bevacizumab blocks VEGF-driven angiogenesis and does not inhibit the TRK fusion driving this tumor.",
+      "if_right": "the tumor were metastatic colorectal cancer without an actionable fusion"
+     },
+     {
+      "choice": 4,
+      "why": "Intravesical BCG treats non-muscle invasive bladder cancer by local immune stimulation and cannot reach lung metastases.",
+      "if_right": "the patient had a resected non-muscle invasive bladder cancer"
+     }
+    ],
+    "objective": "Explain targeted therapy against a tumor's specific genes, proteins or tissue environment, including tumor-agnostic targets and anti-angiogenic therapy.",
+    "slides": {
+     "stem": [
+      17,
+      20,
+      22
+     ],
+     "answer": [
+      22,
+      27
+     ],
+     "distractors": [
+      16,
+      30,
+      32,
+      29
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +438,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Bevacizumab binds VEGF-A and prevents receptor activation, inhibiting angiogenesis and reducing the tumor's blood supply. Its toxicities follow from that mechanism: hypertension and proteinuria (which he already shows), bleeding and clotting, impaired wound healing, and gastrointestinal perforation.</p><p>New blood vessel growth is essential for healing a surgical wound, so monitoring includes blood pressure, urinalysis and surgical timing, with the drug held around elective surgery.</p>",
+    "html": "<p><b>Bevacizumab</b> is a humanized monoclonal antibody against <b>VEGF-A</b>, the first anti-angiogenic therapy, first approved for metastatic colorectal cancer. By binding VEGF-A it prevents receptor activation, inhibits angiogenesis, and cuts the tumor's supply of nutrients and oxygen. Its toxicities follow from that mechanism: <b>hypertension, proteinuria</b>, bleeding and clotting, <b>impaired wound healing</b> and <b>GI perforation</b>. Monitoring therefore means checking blood pressure and urinalysis and planning <b>surgical timing</b>. This man already shows two mechanism-based effects, a blood pressure rise to 158/96 and new proteinuria, and he has a liver resection next week. The surgical concern is that blocked new vessel growth impairs healing of the wound, so the timing of the drug around surgery has to be planned.</p>",
     "table": null,
     "why": [
      "",
-     "Hemorrhagic cystitis is caused by acrolein from cyclophosphamide.",
-     "Delayed cardiomyopathy is an anthracycline toxicity.",
-     "Cold-induced neuropathy is caused by oxaliplatin.",
-     "Pulmonary fibrosis is caused by bleomycin."
+     "Hemorrhagic cystitis is caused by acrolein from cyclophosphamide, not by an anti-VEGF antibody.",
+     "Delayed cardiomyopathy is the anthracycline toxicity and is not a bevacizumab effect or a surgical planning issue.",
+     "Cold-induced neuropathy is caused by oxaliplatin, part of some colorectal regimens, but it does not affect wound healing.",
+     "Pulmonary fibrosis is the dose-limiting toxicity of bleomycin, not of an anti-VEGF antibody."
     ],
-    "takeaway": "Bevacizumab (anti-VEGF-A) causes hypertension, proteinuria, bleeding and clotting, impaired wound healing and GI perforation; surgery must be timed around it.",
+    "takeaway": "Bevacizumab (anti-VEGF-A) causes hypertension, proteinuria, bleeding, clotting, GI perforation and impaired wound healing, so surgery must be timed around it.",
     "topic": "Bevacizumab: toxicity and surgical timing",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Hemorrhagic cystitis is caused by acrolein from cyclophosphamide, not by an anti-VEGF antibody.",
+      "if_right": "he were receiving high-dose cyclophosphamide and developed painful hematuria"
+     },
+     {
+      "choice": 2,
+      "why": "Delayed cardiomyopathy is the anthracycline toxicity and is not a bevacizumab effect or a surgical planning issue.",
+      "if_right": "he had received doxorubicin years earlier and now had heart failure"
+     },
+     {
+      "choice": 3,
+      "why": "Cold-induced neuropathy is caused by oxaliplatin, part of some colorectal regimens, but it does not affect wound healing.",
+      "if_right": "his regimen included oxaliplatin and he had tingling when touching cold objects"
+     },
+     {
+      "choice": 4,
+      "why": "Pulmonary fibrosis is the dose-limiting toxicity of bleomycin, not of an anti-VEGF antibody.",
+      "if_right": "he were receiving bleomycin and developed cough and lung infiltrates"
+     }
+    ],
+    "objective": "Explain targeted therapy against a tumor's specific genes, proteins or tissue environment, including tumor-agnostic targets and anti-angiogenic therapy.",
+    "slides": {
+     "stem": [
+      31,
+      35
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      35,
+      35,
+      35,
+      35
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +508,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Lynch syndrome is an inherited defect in DNA mismatch repair. Mismatch repair-deficient tumors accumulate many mutations, creating abundant abnormal proteins that the immune system can recognize.</p><p>In the phase 2 trial of pembrolizumab, an anti-PD-1 checkpoint inhibitor, mismatch repair-deficient colorectal cancers had a 40% objective response rate and 78% progression-free survival at 20 weeks, while mismatch repair-proficient colorectal cancers had a 0% response rate. Mismatch repair-deficient non-colorectal cancers also responded well.</p>",
+    "html": "<p><b>PD-1</b> is an inhibitory receptor on T cells; when it binds <b>PD-L1</b> or PD-L2 on tumor cells, T-cell activation is turned down and the cancer evades surveillance. Anti-PD-1 antibodies such as <b>pembrolizumab</b> restore T-cell activity. In <b>Lynch syndrome</b> a mismatch repair protein is lost, so tumors pile up mutations, and those mutations make the tumor visible to T cells. In a phase 2 trial of pembrolizumab, <b>mismatch repair-deficient colorectal cancer</b> had a 40% objective response rate and 78% progression-free at 20 weeks, while mismatch repair-proficient colorectal cancer had 0% and 11%. This woman has a family history of early colon cancer, loss of a mismatch repair protein, confirmed Lynch syndrome, and disease that progressed on two regimens. Her tumor's mismatch repair deficiency is the feature that predicts benefit from pembrolizumab.</p>",
     "table": null,
     "why": [
-     "Ipilimumab blocks CTLA-4; the trial tying benefit to mismatch repair deficiency used PD-1 blockade.",
-     "Larotrectinib targets NTRK fusions, which were not found here.",
+     "Ipilimumab blocks CTLA-4, not PD-1, and the trial tying benefit to mismatch repair deficiency used pembrolizumab.",
+     "Larotrectinib inhibits TRK fusion proteins, and nothing in her testing shows an NTRK fusion.",
      "",
-     "Rituximab targets CD20 on B cells.",
-     "Tocilizumab blocks the IL-6 receptor to treat cytokine release syndrome."
+     "Rituximab depletes CD20+ B cells and has no role in colorectal cancer.",
+     "Tocilizumab blocks the IL-6 receptor to treat cytokine release syndrome; it is not an anticancer drug."
     ],
-    "takeaway": "Mismatch repair-deficient tumors, such as those in Lynch syndrome, respond well to PD-1 blockade (pembrolizumab); mismatch repair-proficient colorectal cancers do not.",
+    "takeaway": "Mismatch repair-deficient tumors (as in Lynch syndrome) respond to PD-1 blockade with pembrolizumab, while mismatch repair-proficient colorectal cancers do not.",
     "topic": "PD-1 blockade in mismatch repair deficiency",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ipilimumab blocks CTLA-4, not PD-1, and the trial tying benefit to mismatch repair deficiency used pembrolizumab.",
+      "if_right": "the question asked which antibody blocks CTLA-4 to boost T-cell priming"
+     },
+     {
+      "choice": 1,
+      "why": "Larotrectinib inhibits TRK fusion proteins, and nothing in her testing shows an NTRK fusion.",
+      "if_right": "comprehensive genomic profiling had found an NTRK fusion in her tumor"
+     },
+     {
+      "choice": 3,
+      "why": "Rituximab depletes CD20+ B cells and has no role in colorectal cancer.",
+      "if_right": "she had a CD20-positive B-cell non-Hodgkin lymphoma"
+     },
+     {
+      "choice": 4,
+      "why": "Tocilizumab blocks the IL-6 receptor to treat cytokine release syndrome; it is not an anticancer drug.",
+      "if_right": "she had developed cytokine release syndrome after CAR-T cell therapy"
+     }
+    ],
+    "objective": "Explain how immune therapy, including BCG and checkpoint inhibitors, differs from cytotoxic chemotherapy and who benefits.",
+    "slides": {
+     "stem": [
+      45,
+      47
+     ],
+     "answer": [
+      47,
+      48
+     ],
+     "distractors": [
+      39,
+      27,
+      30,
+      52
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,20 +579,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Tumor-infiltrating lymphocytes (TILs) taken from a patient's own tumor recognize that tumor's array of tumor-specific antigens, many of them neoantigens from random mutations. Because fewer than 1% of these antigens overlap between patients with solid tumors, TIL therapy is inherently personalized, though it can attack many antigens at once.</p><p>CAR-T cell therapy targets lineage-specific antigens shared across patients, such as CD19 on B cells, so a single receptor design works for every patient whose cancer expresses that antigen.</p>",
-    "table": null,
+    "html": "<p>Adoptive cell therapies give patients large numbers of tumor-directed T cells, and the two main forms get their specificity in different ways. <b>TIL therapy</b> takes the lymphocytes already infiltrating a patient's tumor, expands them in the lab and reinfuses them, so it recognizes <b>many of that individual's tumor-specific antigens</b>. Because <b>fewer than 1% of tumor-specific antigens are shared</b> between patients with certain solid tumors, each patient's TILs are <b>inherently personalized</b>. <b>CAR-T cell therapy</b> instead adds a gene for a chimeric antigen receptor to the patient's blood T cells, and it targets <b>lineage-specific shared antigens</b> such as CD19 on B-cell cancers. In this comparison, Therapy 1 is TIL therapy against a melanoma whose antigens are mostly unique, and Therapy 2 is CAR-T against shared CD19. That is why one CAR design can be reused while TILs must be grown for each person.</p>",
+    "table": "<table><tr><th></th><th>TIL therapy</th><th>CAR-T cell therapy</th></tr><tr><td>Source of cells</td><td>Lymphocytes from the patient's own tumor</td><td>T cells from the patient's blood</td></tr><tr><td>How specificity is made</td><td>Natural T-cell receptors, expanded in the lab</td><td>Gene for a chimeric antigen receptor added by retroviral transduction</td></tr><tr><td>Antigens recognized</td><td>Many of that individual's tumor-specific antigens (fewer than 1% shared)</td><td>One lineage-specific shared antigen (for example CD19)</td></tr><tr><td>Result</td><td>Inherently personalized</td><td>One receptor design for many patients</td></tr></table>",
     "why": [
-     "Both therapies use T cells; neither is an antibody infusion.",
+     "Both therapies use T cells; neither is an antibody therapy, though the CAR borrows antibody variable regions.",
      "",
-     "The difference is antigen sharing, not class of MHC; CAR-T recognition does not need MHC at all.",
-     "Neither therapy is a checkpoint inhibitor.",
-     "Both kill antigen-bearing cells whether or not they are dividing; that distinction applies to chemotherapy."
+     "MHC class requirements are not what separates the two; the difference is unique versus shared target antigens.",
+     "Neither therapy is a checkpoint antibody; both are transferred T cells.",
+     "Targeting dividing versus resting cells describes cytotoxic chemotherapy, not T-cell therapies that recognize antigens."
     ],
-    "takeaway": "TIL therapy is personalized because tumor-specific antigens are rarely shared; CAR-T targets shared lineage antigens such as CD19.",
+    "takeaway": "TIL therapy is personalized because few tumor-specific antigens are shared between patients, while CAR-T cells target a shared lineage antigen such as CD19.",
     "topic": "TIL therapy versus CAR-T: shared versus personal antigens",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Both therapies use T cells; neither is an antibody therapy, though the CAR borrows antibody variable regions.",
+      "if_right": "Therapy 1 were a monoclonal antibody infused into every patient"
+     },
+     {
+      "choice": 2,
+      "why": "MHC class requirements are not what separates the two; the difference is unique versus shared target antigens.",
+      "if_right": "the question asked why CAR-T cells can recognize antigen without MHC presentation"
+     },
+     {
+      "choice": 3,
+      "why": "Neither therapy is a checkpoint antibody; both are transferred T cells.",
+      "if_right": "Therapy 1 and Therapy 2 were antibodies against PD-1 and CTLA-4"
+     },
+     {
+      "choice": 4,
+      "why": "Targeting dividing versus resting cells describes cytotoxic chemotherapy, not T-cell therapies that recognize antigens.",
+      "if_right": "Therapy 1 were a cell cycle-specific cytotoxic drug"
+     }
+    ],
+    "objective": "Compare cellular therapies, tumor infiltrating lymphocytes and CAR-T cells.",
+    "slides": {
+     "stem": [
+      56,
+      61
+     ],
+     "answer": [
+      56
+     ],
+     "distractors": [
+      30,
+      56,
+      36,
+      51
+     ]
+    },
+    "deck": "14 Clinical Aspects of New Cancer Therapeutics",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec14/q09_fig.jpg",
+     "slide": 56,
+     "caption": "Two patients' tumors share fewer than 1% of their tumor-specific antigens, so TIL therapy is personalized, while CAR-T cells target a shared lineage antigen."
+    }
+   ]
   }
  ]
 }

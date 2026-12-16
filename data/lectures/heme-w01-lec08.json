@@ -20,18 +20,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Plant foods supply non-heme (ferric, Fe3+) iron, which is absorbed less efficiently than heme iron from animal sources. Iron is absorbed in the duodenum and proximal jejunum, and absorption is enhanced by acidity; ascorbic acid specifically increases absorption of non-heme iron.</p><p>Her antacid lowers gastric acidity and her diet is poor in vitamin C, both of which reduce non-heme iron uptake. Taking meals with a vitamin C source and avoiding the antacid at mealtime directly addresses both.</p>",
+    "html": "<p>Dietary iron comes in two forms. <b>Heme iron</b> from animal foods (ferrous, Fe2+) is absorbed efficiently, while <b>non-heme iron</b> from plants and fortified foods (ferric, Fe3+) is absorbed less well, yet it makes up 85 to 90% of what most people eat. Absorption happens in the <b>duodenum and proximal jejunum</b>, where ferric iron must be reduced to ferrous iron by duodenal cytochrome B before DMT1 can carry it into the enterocyte. Two things help that step: <b>acidity</b>, and <b>ascorbic acid</b>, which specifically increases absorption of non-heme iron.</p><p>This woman eats only non-heme iron, takes an antacid with breakfast, which lowers gastric acidity at the meal, and gets little vitamin C. Moving the antacid away from meals and adding a vitamin C source like orange juice fixes both limits at once, so the iron she already eats is absorbed better.</p>",
     "table": null,
     "why": [
      "",
-     "Timing of the cereal alone does not change the factors that limit absorption.",
-     "She already eats non-heme iron; the problem is how poorly it is absorbed.",
-     "Calcium is not taught as an enhancer and would not help.",
-     "Absorption is enhanced by acidity, so making the stomach more alkaline would reduce it."
+     "Changing the hour she eats the cereal leaves the acidity and vitamin C problems in place.",
+     "More non-heme iron adds more of the poorly absorbed form without fixing why it is poorly absorbed.",
+     "Calcium does not enhance iron absorption and is not one of the factors that help non-heme uptake.",
+     "Alkalinity works against absorption, since acidity is what enhances it."
     ],
-    "takeaway": "Iron is absorbed in the duodenum and proximal jejunum; heme iron is absorbed better than non-heme iron, and acidity and ascorbic acid enhance non-heme absorption.",
+    "takeaway": "Non-heme (ferric) plant iron is absorbed in the duodenum less efficiently than heme iron; acidity and ascorbic acid enhance it, and antacids at meals reduce it.",
     "topic": "Iron absorption",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Changing the hour she eats the cereal leaves the acidity and vitamin C problems in place.",
+      "if_right": "her antacid were taken at breakfast and her cereal moved to an antacid-free meal"
+     },
+     {
+      "choice": 2,
+      "why": "More non-heme iron adds more of the poorly absorbed form without fixing why it is poorly absorbed.",
+      "if_right": "she ate almost no iron of any kind and absorbed normally"
+     },
+     {
+      "choice": 3,
+      "why": "Calcium does not enhance iron absorption and is not one of the factors that help non-heme uptake.",
+      "if_right": "the goal were bone health rather than iron absorption"
+     },
+     {
+      "choice": 4,
+      "why": "Alkalinity works against absorption, since acidity is what enhances it.",
+      "if_right": "the goal were to reduce iron absorption, as in iron overload"
+     }
+    ],
+    "objective": "The normal absorption, distribution, and metabolism of iron within the body",
+    "slides": {
+     "stem": [
+      6,
+      7
+     ],
+     "answer": [
+      7,
+      9
+     ],
+     "distractors": [
+      7,
+      6,
+      7,
+      7
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,20 +91,67 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Iron deficiency develops in a sequence: iron depletion first, as storage iron (ferritin) is used up; then iron-deficient erythropoiesis, as the supply to the marrow becomes limited; and finally iron deficiency anemia, with microcytic, hypochromic cells.</p><p>She has low ferritin but a normal hemoglobin, MCV, and smear, so only the stores are affected. This is iron depletion, the earliest stage, when correcting the cause prevents anemia.</p>",
-    "table": null,
+    "html": "<p>Iron deficiency develops in <b>three stages</b>, and the order follows where the body takes iron from. First comes <b>iron depletion</b>: storage iron and ferritin fall, but the iron delivered to the marrow is still enough, so transferrin saturation, protoporphyrin, red cells and hematocrit are all normal. Next is <b>iron-deficient erythropoiesis</b>: stores are gone, saturation falls below about 15% and protoporphyrin rises, but the red cells still look normal. Last is <b>iron deficiency anemia</b>, with microcytic, hypochromic cells and a low hematocrit.</p><p>This runner has a <b>low ferritin and reduced marrow iron</b> with a normal hemoglobin, a normal MCV and normal cells, and nothing marks the erythropoiesis stage, so she is in iron depletion. Finding deficiency here, before anemia, is the chance to correct it early.</p>",
+    "table": "<table><tr><th>Stage</th><th>Iron stores and ferritin</th><th>Transferrin saturation and protoporphyrin</th><th>Red cells and hematocrit</th></tr><tr><td>Iron depletion</td><td>Low</td><td>Normal</td><td>Normal</td></tr><tr><td>Iron-deficient erythropoiesis</td><td>Very low</td><td>Saturation low, protoporphyrin rising</td><td>Normal</td></tr><tr><td>Iron deficiency anemia</td><td>Very low</td><td>Saturation very low, protoporphyrin high</td><td>Microcytic, hypochromic, hematocrit low</td></tr></table>",
     "why": [
-     "Her hemoglobin is normal, so she is not anemic yet.",
-     "Her MCV and smear are normal, so red cell production is not yet affected.",
-     "Hemosiderosis is secondary iron overload, the opposite problem.",
-     "Anemia of chronic disease has high ferritin and requires an inflammatory condition.",
+     "Iron deficiency anemia needs a low hemoglobin with microcytic cells, and hers are normal.",
+     "Iron-deficient erythropoiesis does not cause microcytosis, and her MCV is normal anyway.",
+     "Hemosiderosis is iron overload with high ferritin, the opposite of her low ferritin.",
+     "Anemia of chronic disease needs anemia and inflammation with a high ferritin.",
      ""
     ],
-    "takeaway": "Iron deficiency proceeds from iron depletion (low stores) to iron-deficient erythropoiesis to iron deficiency anemia.",
+    "takeaway": "Iron deficiency progresses from iron depletion (low ferritin, normal CBC) to iron-deficient erythropoiesis (low saturation, high protoporphyrin) to microcytic hypochromic anemia.",
     "topic": "Sequence of iron deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Iron deficiency anemia needs a low hemoglobin with microcytic cells, and hers are normal.",
+      "if_right": "a low hemoglobin with microcytic, hypochromic cells and pencil cells"
+     },
+     {
+      "choice": 1,
+      "why": "Iron-deficient erythropoiesis does not cause microcytosis, and her MCV is normal anyway.",
+      "if_right": "low transferrin saturation and rising protoporphyrin with normal red cells"
+     },
+     {
+      "choice": 2,
+      "why": "Hemosiderosis is iron overload with high ferritin, the opposite of her low ferritin.",
+      "if_right": "many transfusions with high ferritin and iron in Kupffer cells"
+     },
+     {
+      "choice": 3,
+      "why": "Anemia of chronic disease needs anemia and inflammation with a high ferritin.",
+      "if_right": "rheumatoid arthritis with a normocytic anemia, high CRP and high ferritin"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      20,
+      21
+     ],
+     "answer": [
+      20,
+      21
+     ],
+     "distractors": [
+      21,
+      21,
+      35,
+      39
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec08/q02_fig.jpg",
+     "slide": 21,
+     "caption": "Sequential changes in the development of iron deficiency."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec08-q03",
@@ -80,18 +168,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Treatment of iron deficiency starts with identifying the source, which here has been treated. Replacement is oral ferrous iron (ferrous sulfate) taken every other day. The blood count typically corrects in about 3 months, and therapy continues for about 6 months to refill stores.</p><p>Intravenous iron is reserved for selected cases, such as malabsorption or poor adherence, and carries a risk of allergic reaction. Phlebotomy and chelation treat iron overload, not deficiency.</p>",
+    "html": "<p>Treating iron deficiency has two parts. First, <b>identify and stop the source</b> of iron loss, because replacing iron without fixing a bleed only refills a leaking tank. Second, replace iron with <b>oral ferrous sulfate</b>, given <b>every other day</b>. The blood count usually corrects in about <b>3 months</b>, but therapy continues to about <b>6 months</b> so that storage iron is refilled as well. <b>Intravenous iron</b> is kept for selected cases, such as malabsorption or problems with adherence, because it carries a risk of allergic reaction.</p><p>This man's ulcer is treated, he absorbs oral iron normally and he takes pills reliably, so he fits the standard oral course. Stopping after two weeks would leave both his hemoglobin and his stores short.</p>",
     "table": null,
     "why": [
-     "Intravenous iron is reserved for malabsorption or adherence problems and carries an allergy risk.",
-     "Transfusion is not the treatment for stable iron deficiency.",
-     "Two weeks is far too short; the count takes about 3 months to correct and stores need longer.",
+     "Intravenous iron is reserved for malabsorption or nonadherence, and he has neither.",
+     "Transfusion does not treat stable iron deficiency, which is corrected with iron itself.",
+     "Two weeks is far too short; the blood count takes about 3 months and stores about 6.",
      "",
-     "Phlebotomy and chelation remove iron and treat hemochromatosis."
+     "Phlebotomy and chelation remove iron, which treats overload, not deficiency."
     ],
-    "takeaway": "Iron deficiency is treated by finding the source and giving oral ferrous sulfate every other day for about 6 months; IV iron is for selected cases.",
+    "takeaway": "Iron deficiency is treated by finding the source and giving oral ferrous sulfate every other day, continued about 6 months; IV iron is for malabsorption or nonadherence.",
     "topic": "Iron deficiency treatment",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Intravenous iron is reserved for malabsorption or nonadherence, and he has neither.",
+      "if_right": "a patient after gastric bypass with no response to months of oral iron"
+     },
+     {
+      "choice": 1,
+      "why": "Transfusion does not treat stable iron deficiency, which is corrected with iron itself.",
+      "if_right": "an actively bleeding patient in shock"
+     },
+     {
+      "choice": 2,
+      "why": "Two weeks is far too short; the blood count takes about 3 months and stores about 6.",
+      "if_right": "the goal were a brief trial before checking response"
+     },
+     {
+      "choice": 4,
+      "why": "Phlebotomy and chelation remove iron, which treats overload, not deficiency.",
+      "if_right": "hereditary hemochromatosis with high saturation and ferritin"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      27,
+      27,
+      27,
+      34
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +237,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hemosiderosis is secondary iron overload from multiple transfusions (about 250 mg of iron per unit), chronic alcohol use, or ineffective erythropoiesis such as thalassemia major. The iron collects mainly in macrophages and Kupffer cells rather than in parenchymal cells, so there is less cell toxicity and organ damage.</p><p>Patient 1's parenchymal (hepatocyte) iron with fibrosis is the pattern of hereditary hemochromatosis. Hemosiderin, the disorganized insoluble storage form, is what stains with Prussian blue, whereas ferritin is the readily mobilized globular form.</p>",
-    "table": null,
+    "html": "<p>Iron overload is split by where the iron lands. In <b>hereditary hemochromatosis</b>, too little hepcidin raises absorption, and the iron builds up in <b>parenchymal cells</b> such as hepatocytes, where it causes toxic injury and fibrosis. In <b>hemosiderosis</b>, secondary overload from <b>multiple transfusions</b> (about 250 mg of iron per unit), chronic alcohol use or ineffective erythropoiesis, the iron is first taken up by <b>macrophages and Kupffer cells</b>, which store it with <b>less cell toxicity and organ damage</b>. Prussian blue stains the stored iron (hemosiderin) in either pattern.</p><p>Patient 1 has blue granules in hepatocytes with fibrosis, the hemochromatosis pattern. Patient 2 has about 40 units of transfused red cells, iron in Kupffer cells and healthy hepatocytes, which is transfusional iron held in macrophages.</p>",
+    "table": "<table><tr><th>Feature</th><th>Hereditary hemochromatosis</th><th>Hemosiderosis (secondary)</th></tr><tr><td>Cause</td><td>HFE mutation (C282Y, H63D), autosomal recessive</td><td>Transfusions (250 mg iron per unit), alcohol, ineffective erythropoiesis</td></tr><tr><td>Mechanism</td><td>Low hepcidin, unchecked ferroportin, more absorption</td><td>Iron delivered faster than it can be lost</td></tr><tr><td>Where iron sits</td><td>Parenchymal cells (hepatocytes, pancreas, heart)</td><td>Macrophages and Kupffer cells</td></tr><tr><td>Toxicity</td><td>Cirrhosis, bronze diabetes, heart failure, hypogonadism, arthropathy</td><td>Less cell toxicity and organ damage</td></tr><tr><td>Treatment</td><td>Weekly phlebotomy</td><td>Chelation (deferoxamine, deferiprone, deferasirox)</td></tr></table>",
     "why": [
-     "Mitochondrial iron in erythroid precursors defines ringed sideroblasts, not liver iron.",
-     "Patient 2's iron came from transfusions and sits in macrophages, unlike the parenchymal pattern of hemochromatosis.",
+     "Iron in erythroid mitochondria is a marrow finding of sideroblastic anemia, not hepatocyte iron with fibrosis.",
+     "Patient 2 has the macrophage pattern and 40 units of transfusions, which is secondary overload.",
      "",
-     "Functional iron deficiency from hepcidin is anemia of chronic disease, which does not cause hepatocyte iron with fibrosis.",
-     "The granules are visible with Prussian blue, which stains hemosiderin, not soluble ferritin."
+     "Functional iron deficiency from hepcidin excess is anemia of chronic disease, not a high-ferritin liver with hepatocyte iron and fibrosis.",
+     "Ferritin is soluble and does not stain; the blue granules are hemosiderin, the insoluble form."
     ],
-    "takeaway": "Secondary iron overload (hemosiderosis) stores iron in macrophages and Kupffer cells with less toxicity; hemochromatosis loads parenchymal cells.",
+    "takeaway": "Secondary iron overload (hemosiderosis, as from transfusion) stores iron in macrophages and Kupffer cells with less toxicity; hereditary hemochromatosis loads parenchymal cells.",
     "topic": "Hemosiderosis versus hemochromatosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Iron in erythroid mitochondria is a marrow finding of sideroblastic anemia, not hepatocyte iron with fibrosis.",
+      "if_right": "a marrow iron stain showing blue granules ringing erythroid nuclei"
+     },
+     {
+      "choice": 1,
+      "why": "Patient 2 has the macrophage pattern and 40 units of transfusions, which is secondary overload.",
+      "if_right": "patient 2 had no transfusions and iron mainly in hepatocytes"
+     },
+     {
+      "choice": 3,
+      "why": "Functional iron deficiency from hepcidin excess is anemia of chronic disease, not a high-ferritin liver with hepatocyte iron and fibrosis.",
+      "if_right": "patient 1 had inflammation with low serum iron and normal liver histology"
+     },
+     {
+      "choice": 4,
+      "why": "Ferritin is soluble and does not stain; the blue granules are hemosiderin, the insoluble form.",
+      "if_right": "the biopsy showed no blue granules despite a high serum ferritin"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      13,
+      35
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      41,
+      29,
+      36,
+      13
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +307,60 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Ringed sideroblasts appear when iron reaches erythroid precursors but cannot be incorporated into heme, so it accumulates in mitochondria. Because iron is plentiful but unused, sideroblastic anemia shows increased serum iron, decreased TIBC, increased saturation, and increased ferritin, which is patient 3.</p><p>Patient 1 is iron deficiency (low iron, high TIBC, low ferritin), and patient 2 is anemia of chronic disease (low iron, low TIBC, high ferritin). Patient 4's normal studies point to a microcytic anemia not caused by iron problems, such as a thalassemia trait.</p>",
-    "table": null,
+    "html": "<p>The four common causes of a microcytic anemia separate on iron studies. In <b>iron deficiency</b> stores are empty: low iron, high TIBC, low ferritin. In <b>anemia of chronic disease</b> hepcidin traps iron in cells: low iron, low TIBC, high ferritin. In <b>sideroblastic anemia</b> the marrow cannot put iron into heme, so iron builds up everywhere: <b>high iron, low TIBC, high saturation and high ferritin</b>, with <b>ringed sideroblasts</b> in the marrow. In <b>thalassemia trait</b> iron handling is normal, so the studies are normal.</p><p>Patient 1 is iron deficiency, patient 2 anemia of chronic disease, patient 4 thalassemia trait and patient 3 the only one with high iron and high ferritin together, so patient 3 is the one whose marrow shows ringed sideroblasts.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Serum iron</th><th>TIBC</th><th>Saturation</th><th>Ferritin</th><th>Other clue</th></tr><tr><td>Iron deficiency</td><td>Low</td><td>High</td><td>Low</td><td>Low</td><td>High soluble transferrin receptor and protoporphyrin</td></tr><tr><td>Anemia of chronic disease</td><td>Low</td><td>Low</td><td>Low to normal</td><td>High</td><td>High CRP and ESR, normal RDW</td></tr><tr><td>Sideroblastic anemia</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Ringed sideroblasts, dimorphic cells</td></tr><tr><td>Hereditary hemochromatosis</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Parenchymal iron, end-organ damage</td></tr></table>",
     "why": [
-     "Patient 1 has iron deficiency, with absent stainable marrow iron.",
-     "Patient 2 fits anemia of chronic disease, where iron is trapped in macrophages.",
-     "Normal iron studies do not suggest sideroblastic anemia.",
+     "Patient 1 has empty stores, which is iron deficiency, where marrow iron is absent.",
+     "Patient 2 has iron trapped by hepcidin, which is anemia of chronic disease, not mitochondrial iron.",
+     "Normal iron studies with microcytosis fit thalassemia trait, where iron incorporation is normal.",
      "",
-     "Neither patient 1 nor patient 2 has the iron-loaded pattern of sideroblastic anemia."
+     "Both patients 1 and 2 have low serum iron, and ringed sideroblasts come with iron excess."
     ],
-    "takeaway": "Sideroblastic anemia shows high serum iron, low TIBC, high saturation, and high ferritin, unlike iron deficiency and anemia of chronic disease.",
+    "takeaway": "Sideroblastic anemia is the microcytic anemia with high serum iron, low TIBC, high saturation and high ferritin, unlike iron deficiency, anemia of chronic disease and thalassemia trait.",
     "topic": "Microcytic anemia: iron studies compared",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Patient 1 has empty stores, which is iron deficiency, where marrow iron is absent.",
+      "if_right": "patient 1 had high serum iron and high ferritin instead of empty stores"
+     },
+     {
+      "choice": 1,
+      "why": "Patient 2 has iron trapped by hepcidin, which is anemia of chronic disease, not mitochondrial iron.",
+      "if_right": "patient 2 had high serum iron and high saturation instead of trapped iron"
+     },
+     {
+      "choice": 2,
+      "why": "Normal iron studies with microcytosis fit thalassemia trait, where iron incorporation is normal.",
+      "if_right": "patient 4 had high serum iron, low TIBC and high ferritin"
+     },
+     {
+      "choice": 4,
+      "why": "Both patients 1 and 2 have low serum iron, and ringed sideroblasts come with iron excess.",
+      "if_right": "both patients had high serum iron with high ferritin"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      26,
+      39,
+      44
+     ],
+     "answer": [
+      41,
+      44
+     ],
+     "distractors": [
+      26,
+      39,
+      26,
+      26
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -204,18 +413,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>When initial vitamin B12 and folate levels are borderline, methylmalonic acid and homocysteine help separate the two. If both are normal, there is no deficiency. If both are elevated, the patient is B12 deficient, though folate deficiency is not excluded.</p><p>A normal methylmalonic acid with an elevated homocysteine indicates folate deficiency. Folate deficiency is treated with 1 to 5 mg of oral folic acid daily plus a better diet.</p>",
-    "table": null,
+    "html": "<p>Vitamin B12 and folate deficiencies both cause a macrocytic anemia, and serum levels are often <b>borderline</b>, so two metabolites settle it. B12 is the cofactor for two reactions: converting <b>methylmalonyl-CoA to succinyl-CoA</b>, and remethylating <b>homocysteine to methionine</b> together with folate. Folate is needed only for the second. So <b>B12 deficiency raises both methylmalonic acid and homocysteine</b>, while <b>folate deficiency raises homocysteine alone</b>; if both are normal, there is no deficiency.</p><p>This woman's methylmalonic acid is normal and her homocysteine is elevated, which points to folate deficiency. The distinction matters because B12 deficiency can damage the nervous system, so it must not be missed and treated with folate alone.</p>",
+    "table": "<table><tr><th>Methylmalonic acid</th><th>Homocysteine</th><th>Interpretation</th></tr><tr><td>Normal</td><td>Normal</td><td>No deficiency</td></tr><tr><td>Elevated</td><td>Elevated</td><td>B12 deficiency (does not exclude folate deficiency)</td></tr><tr><td>Normal</td><td>Elevated</td><td>Folate deficiency</td></tr></table>",
     "why": [
      "",
-     "B12 deficiency raises both methylmalonic acid and homocysteine.",
+     "B12 deficiency would raise methylmalonic acid too, and hers is normal.",
      "An elevated homocysteine means a deficiency is present.",
-     "Iron deficiency causes a microcytic, not macrocytic, anemia and does not change these tests.",
-     "Pyridoxine deficiency is linked to sideroblastic anemia, not this pattern."
+     "Iron deficiency causes a microcytic anemia and does not change these metabolites.",
+     "Pyridoxine deficiency causes a microcytic sideroblastic anemia, not a macrocytic one with this pattern."
     ],
-    "takeaway": "Normal methylmalonic acid with high homocysteine indicates folate deficiency; both high indicates B12 deficiency.",
+    "takeaway": "Normal methylmalonic acid with high homocysteine means folate deficiency; both high means B12 deficiency; both normal means neither.",
     "topic": "B12 versus folate deficiency testing",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "B12 deficiency would raise methylmalonic acid too, and hers is normal.",
+      "if_right": "both methylmalonic acid and homocysteine were elevated"
+     },
+     {
+      "choice": 2,
+      "why": "An elevated homocysteine means a deficiency is present.",
+      "if_right": "both methylmalonic acid and homocysteine were normal"
+     },
+     {
+      "choice": 3,
+      "why": "Iron deficiency causes a microcytic anemia and does not change these metabolites.",
+      "if_right": "a microcytic anemia with low ferritin and high TIBC"
+     },
+     {
+      "choice": 4,
+      "why": "Pyridoxine deficiency causes a microcytic sideroblastic anemia, not a macrocytic one with this pattern.",
+      "if_right": "a microcytic anemia with ringed sideroblasts after isoniazid"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with B12 and folic acid deficiencies.",
+    "slides": {
+     "stem": [
+      48
+     ],
+     "answer": [
+      48,
+      51
+     ],
+     "distractors": [
+      48,
+      48,
+      26,
+      43
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -250,18 +499,61 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Chronic blood loss, pica, koilonychia, and a microcytic hypochromic anemia with pencil cells and low reticulocytes point to iron deficiency anemia. Without iron, heme synthesis falls and each cell has less hemoglobin.</p><p>The iron studies show decreased serum iron, increased total iron binding capacity (the body makes more transferrin to capture scarce iron), decreased percent saturation, and decreased ferritin, reflecting empty stores. Soluble transferrin receptors and protoporphyrin (free erythrocyte and zinc) also rise.</p>",
-    "table": null,
+    "html": "<p>In <b>iron deficiency</b>, the body first spends its stores, so <b>ferritin falls</b> (ferritin reflects storage iron). The liver responds to the shortage by making more transferrin, so the <b>total iron binding capacity rises</b>, while the <b>serum iron and transferrin saturation fall</b>. Without iron, heme synthesis stalls, red cells carry less hemoglobin, and the result is a <b>microcytic, hypochromic anemia</b> with pencil cells, ovalocytes and a low reticulocyte count. Free erythrocyte and zinc protoporphyrin and soluble transferrin receptors rise.</p><p>This woman has two years of heavy menses, pica for ice, koilonychia, an MCV of 70 and pencil cells, which is chronic gynecologic blood loss. The iron studies to expect are low iron, high TIBC and low ferritin. One caution: ferritin is an acute phase protein, so inflammation can push it up and hide iron deficiency.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Serum iron</th><th>TIBC</th><th>Saturation</th><th>Ferritin</th><th>Other clue</th></tr><tr><td>Iron deficiency</td><td>Low</td><td>High</td><td>Low</td><td>Low</td><td>High soluble transferrin receptor and protoporphyrin</td></tr><tr><td>Anemia of chronic disease</td><td>Low</td><td>Low</td><td>Low to normal</td><td>High</td><td>High CRP and ESR, normal RDW</td></tr><tr><td>Sideroblastic anemia</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Ringed sideroblasts, dimorphic cells</td></tr><tr><td>Hereditary hemochromatosis</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Parenchymal iron, end-organ damage</td></tr></table>",
     "why": [
-     "Low iron with low TIBC and high ferritin is anemia of chronic disease.",
-     "High iron, low TIBC, and high ferritin fit iron overload or sideroblastic anemia.",
+     "Low iron with low TIBC and high ferritin is anemia of chronic disease, from hepcidin trapping iron.",
+     "High iron, low TIBC and high ferritin is iron overload, as in sideroblastic anemia or hemochromatosis.",
      "",
-     "Normal studies would not explain a microcytic anemia from chronic blood loss.",
-     "High iron with low ferritin is not a coherent pattern for any disorder taught."
+     "Normal iron studies point away from iron deficiency, for example toward thalassemia trait.",
+     "High iron cannot coexist with depleted stores; serum iron falls in deficiency."
     ],
-    "takeaway": "Iron deficiency shows low serum iron, high TIBC, low saturation, and low ferritin, with high soluble transferrin receptors and protoporphyrin.",
+    "takeaway": "Iron deficiency shows low serum iron, high TIBC, low saturation and low ferritin, with high soluble transferrin receptor and protoporphyrin.",
     "topic": "Iron deficiency anemia: laboratory findings",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low iron with low TIBC and high ferritin is anemia of chronic disease, from hepcidin trapping iron.",
+      "if_right": "long-standing rheumatoid arthritis with high CRP and a normal RDW"
+     },
+     {
+      "choice": 1,
+      "why": "High iron, low TIBC and high ferritin is iron overload, as in sideroblastic anemia or hemochromatosis.",
+      "if_right": "ringed sideroblasts after isoniazid or an HFE mutation with bronze skin"
+     },
+     {
+      "choice": 3,
+      "why": "Normal iron studies point away from iron deficiency, for example toward thalassemia trait.",
+      "if_right": "a lifelong mild microcytic anemia with target cells and normal ferritin"
+     },
+     {
+      "choice": 4,
+      "why": "High iron cannot coexist with depleted stores; serum iron falls in deficiency.",
+      "if_right": "serum iron drawn just after an oral iron dose in a patient with empty stores"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      17,
+      18,
+      19,
+      22,
+      23
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      39,
+      44,
+      26,
+      26
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -280,18 +572,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Diabetes, bronze skin, arthropathy, hypogonadism, and hepatomegaly in a middle-aged man with high iron, low TIBC, near-full transferrin saturation, and high ferritin point to hereditary hemochromatosis, usually autosomal recessive HFE mutations (C282Y, H63D) on chromosome 6.</p><p>The mutation down-regulates hepcidin. Hepcidin normally restrains ferroportin, the iron exporter, so with too little hepcidin the gut absorbs and stores release iron without limit. Transferrin saturates, and iron accumulates in parenchymal cells (liver, pancreas, heart, joints, gonads), causing toxic injury. Treatment is weekly phlebotomy, with chelation as an alternative.</p>",
-    "table": null,
+    "html": "<p>Hepcidin, made by the liver, is the master brake on iron: it shuts down <b>ferroportin</b>, the channel that exports iron from enterocytes and macrophages into the blood. In <b>hereditary hemochromatosis</b>, an autosomal recessive <b>HFE mutation</b> (C282Y, H63D) on chromosome 6 <b>down-regulates hepcidin</b>. Ferroportin runs unchecked, so the gut absorbs too much and stores release too much; transferrin becomes <b>fully saturated</b>, and the excess iron accumulates in <b>parenchymal cells</b>, where it causes toxic injury.</p><p>This 52-year-old man of Northern European descent has arthropathy, hypogonadism, diabetes, bronze skin and hepatomegaly with high iron, low TIBC, 92% saturation and very high ferritin, without transfusions or heavy alcohol. That is primary iron overload from too little hepcidin. The end-organ damage (cirrhosis, bronze diabetes, heart failure, testicular atrophy, arthropathy) typically appears between 40 and 60, earlier in men.</p>",
+    "table": "<table><tr><th>Feature</th><th>Hereditary hemochromatosis</th><th>Hemosiderosis (secondary)</th></tr><tr><td>Cause</td><td>HFE mutation (C282Y, H63D), autosomal recessive</td><td>Transfusions (250 mg iron per unit), alcohol, ineffective erythropoiesis</td></tr><tr><td>Mechanism</td><td>Low hepcidin, unchecked ferroportin, more absorption</td><td>Iron delivered faster than it can be lost</td></tr><tr><td>Where iron sits</td><td>Parenchymal cells (hepatocytes, pancreas, heart)</td><td>Macrophages and Kupffer cells</td></tr><tr><td>Toxicity</td><td>Cirrhosis, bronze diabetes, heart failure, hypogonadism, arthropathy</td><td>Less cell toxicity and organ damage</td></tr><tr><td>Treatment</td><td>Weekly phlebotomy</td><td>Chelation (deferoxamine, deferiprone, deferasirox)</td></tr></table>",
     "why": [
-     "Overproduction of hepcidin with iron trapped in macrophages is anemia of chronic disease.",
+     "Too much hepcidin traps iron in macrophages and lowers serum iron, which is anemia of chronic disease.",
      "",
-     "Transferrin is present; it is fully saturated, which lowers the TIBC.",
-     "An ALA synthase defect causes sideroblastic anemia with iron trapped in erythroid mitochondria.",
-     "He has never been transfused, which rules out transfusional hemosiderosis."
+     "Losing transferrin would not saturate it; his transferrin is present and 92% full.",
+     "An ALA synthase defect traps iron in erythroid mitochondria and causes a microcytic sideroblastic anemia, not organ iron.",
+     "He has never been transfused, so transfusional overload does not apply."
     ],
-    "takeaway": "Hereditary hemochromatosis (HFE) down-regulates hepcidin, so ferroportin-mediated iron absorption rises, transferrin saturates, and iron injures parenchymal organs.",
+    "takeaway": "Hereditary hemochromatosis (HFE, autosomal recessive) lowers hepcidin, so ferroportin-driven absorption rises, transferrin saturates and iron injures parenchymal organs.",
     "topic": "Hereditary hemochromatosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Too much hepcidin traps iron in macrophages and lowers serum iron, which is anemia of chronic disease.",
+      "if_right": "rheumatoid arthritis with low serum iron, low TIBC and high ferritin"
+     },
+     {
+      "choice": 2,
+      "why": "Losing transferrin would not saturate it; his transferrin is present and 92% full.",
+      "if_right": "liver failure with low transferrin and no iron overload"
+     },
+     {
+      "choice": 3,
+      "why": "An ALA synthase defect traps iron in erythroid mitochondria and causes a microcytic sideroblastic anemia, not organ iron.",
+      "if_right": "an inherited microcytic anemia with ringed sideroblasts"
+     },
+     {
+      "choice": 4,
+      "why": "He has never been transfused, so transfusional overload does not apply.",
+      "if_right": "a thalassemia major patient on chronic transfusions with iron in Kupffer cells"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      31,
+      33
+     ],
+     "answer": [
+      28,
+      29,
+      30
+     ],
+     "distractors": [
+      36,
+      29,
+      43,
+      35
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -334,18 +668,61 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A mild normocytic anemia with normal morphology in a chronic inflammatory disease, with high inflammatory markers, is anemia of chronic disease. Inflammation upregulates hepcidin, an acute phase protein, which blocks iron release from cells, a functional iron deficiency. Erythropoietin production is blunted, and precursors respond to it poorly.</p><p>The iron studies show decreased serum iron and decreased TIBC with normal or variably decreased saturation, while ferritin, also an acute phase protein reflecting trapped stores, is increased. This contrasts with iron deficiency, where TIBC is high and ferritin is low.</p>",
-    "table": null,
+    "html": "<p><b>Anemia of chronic disease</b> follows chronic inflammatory, infectious or neoplastic disease. Inflammatory signals make the liver produce <b>hepcidin</b>, an acute phase protein, which <b>blocks iron release from macrophages and enterocytes</b>. Iron is present but locked away, a <b>functional iron deficiency</b>: serum iron is low, ferritin (storage iron, also an acute phase protein) is normal to high, and TIBC is low. Inflammation also blunts erythropoietin synthesis and its binding to red cell precursors. The anemia is mild to moderate, normocytic or microcytic, with normal red cell morphology and a normal RDW, and CRP and ESR are raised.</p><p>This woman has poorly controlled rheumatoid arthritis, a mild normocytic anemia with a normal RDW, high CRP and ESR and no blood in the stool. The fitting set is high hepcidin, low serum iron and high ferritin.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Serum iron</th><th>TIBC</th><th>Saturation</th><th>Ferritin</th><th>Other clue</th></tr><tr><td>Iron deficiency</td><td>Low</td><td>High</td><td>Low</td><td>Low</td><td>High soluble transferrin receptor and protoporphyrin</td></tr><tr><td>Anemia of chronic disease</td><td>Low</td><td>Low</td><td>Low to normal</td><td>High</td><td>High CRP and ESR, normal RDW</td></tr><tr><td>Sideroblastic anemia</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Ringed sideroblasts, dimorphic cells</td></tr><tr><td>Hereditary hemochromatosis</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Parenchymal iron, end-organ damage</td></tr></table>",
     "why": [
-     "Low hepcidin with high TIBC and low ferritin does not fit inflammation; high TIBC and low ferritin indicate true iron deficiency.",
-     "Ringed sideroblasts belong to sideroblastic anemia.",
-     "Low hepcidin with high serum iron is the hemochromatosis pattern.",
-     "High TIBC and low ferritin reflect iron deficiency, not chronic inflammation.",
+     "Low hepcidin, high TIBC and low ferritin describe true iron deficiency, which she has no source for.",
+     "Ringed sideroblasts with high iron are sideroblastic anemia, which is microcytic and dimorphic.",
+     "Low hepcidin with high iron and ferritin is hereditary hemochromatosis, which is not an anemia.",
+     "High TIBC and low ferritin mean depleted stores, which contradicts the iron trapping that high hepcidin causes.",
      ""
     ],
-    "takeaway": "Anemia of chronic disease: inflammation raises hepcidin, trapping iron in cells (low serum iron, low TIBC, high ferritin) and blunting erythropoietin.",
+    "takeaway": "In anemia of chronic disease, inflammation raises hepcidin, which traps iron in cells (low serum iron, low TIBC, normal to high ferritin) and blunts erythropoietin.",
     "topic": "Anemia of chronic disease",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low hepcidin, high TIBC and low ferritin describe true iron deficiency, which she has no source for.",
+      "if_right": "heavy menses or GI blood loss with pencil cells and a high RDW"
+     },
+     {
+      "choice": 1,
+      "why": "Ringed sideroblasts with high iron are sideroblastic anemia, which is microcytic and dimorphic.",
+      "if_right": "isoniazid use with a dimorphic smear and high serum iron"
+     },
+     {
+      "choice": 2,
+      "why": "Low hepcidin with high iron and ferritin is hereditary hemochromatosis, which is not an anemia.",
+      "if_right": "an HFE mutation with high saturation and bronze skin"
+     },
+     {
+      "choice": 3,
+      "why": "High TIBC and low ferritin mean depleted stores, which contradicts the iron trapping that high hepcidin causes.",
+      "if_right": "iron deficiency from bleeding with no inflammation"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with anemia of chronic disease",
+    "slides": {
+     "stem": [
+      36,
+      39
+     ],
+     "answer": [
+      36,
+      38,
+      39,
+      40
+     ],
+     "distractors": [
+      26,
+      44,
+      29,
+      26
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -364,20 +741,68 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Ringed sideroblasts (erythroid precursors with iron-laden mitochondria around the nucleus), a dimorphic red cell population, basophilic stippling, and high iron studies define sideroblastic anemia. Iron is not being incorporated into heme, so it piles up in mitochondria while heme production fails, causing microcytosis.</p><p>Acquired causes include drugs such as isoniazid, alcohol, lead, copper deficiency, pyridoxine deficiency, and myelodysplastic syndromes. Isoniazid interferes with pyridoxine (vitamin B6), the cofactor for ALA synthase, the first step of heme synthesis. High-dose pyridoxine helps some cases, while iron would worsen an already iron-loaded state.</p>",
-    "table": null,
+    "html": "<p><b>Sideroblastic anemia</b> is a failure to put iron into heme. The erythroid precursor takes in iron normally, but it cannot incorporate it into protoporphyrin, so the iron piles up in mitochondria that sit around the nucleus, forming <b>ringed sideroblasts</b> on a marrow iron stain. Iron overload follows, with <b>high serum iron, high saturation and high ferritin</b>, and the blood shows a moderate to severe microcytic anemia with a <b>dimorphic red cell population</b>, basophilic stippling and Pappenheimer bodies. Causes are inherited (ALA synthase 2) or acquired, including alcohol, pyridoxine deficiency, lead, copper deficiency, myelodysplastic syndromes and drugs such as <b>isoniazid</b>.</p><p>This man developed the full picture four months into isoniazid without a vitamin supplement. Isoniazid interferes with pyridoxine, the cofactor heme synthesis needs, and <b>high-dose pyridoxine</b> corrects some cases.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Serum iron</th><th>TIBC</th><th>Saturation</th><th>Ferritin</th><th>Other clue</th></tr><tr><td>Iron deficiency</td><td>Low</td><td>High</td><td>Low</td><td>Low</td><td>High soluble transferrin receptor and protoporphyrin</td></tr><tr><td>Anemia of chronic disease</td><td>Low</td><td>Low</td><td>Low to normal</td><td>High</td><td>High CRP and ESR, normal RDW</td></tr><tr><td>Sideroblastic anemia</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Ringed sideroblasts, dimorphic cells</td></tr><tr><td>Hereditary hemochromatosis</td><td>High</td><td>Low</td><td>High</td><td>High</td><td>Parenchymal iron, end-organ damage</td></tr></table>",
     "why": [
-     "Iron is already high; giving more would add to the overload.",
+     "Oral iron adds to an iron overload; he already has high iron and ferritin.",
      "",
-     "Erythropoietin does not fix a block in heme synthesis.",
-     "Phlebotomy treats hemochromatosis and would deepen this anemia.",
-     "Intravenous iron is for iron deficiency with malabsorption, not iron loading."
+     "Erythropoietin treats loss of the kidney hormone, but his marrow cannot use iron regardless of stimulation.",
+     "Phlebotomy treats hemochromatosis in a nonanemic patient, and he is anemic from a heme synthesis block.",
+     "Intravenous iron worsens his overload and is reserved for iron deficiency with malabsorption."
     ],
-    "takeaway": "Sideroblastic anemia (ringed sideroblasts, dimorphic cells, high iron) results from impaired heme synthesis, for example from isoniazid; pyridoxine helps some cases.",
+    "takeaway": "Sideroblastic anemia (ringed sideroblasts, dimorphic cells, high iron and ferritin) comes from impaired iron incorporation into heme, as with isoniazid; high-dose pyridoxine helps some cases.",
     "topic": "Sideroblastic anemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Oral iron adds to an iron overload; he already has high iron and ferritin.",
+      "if_right": "low ferritin and high TIBC from chronic blood loss"
+     },
+     {
+      "choice": 2,
+      "why": "Erythropoietin treats loss of the kidney hormone, but his marrow cannot use iron regardless of stimulation.",
+      "if_right": "chronic kidney disease with a normocytic anemia and normal iron"
+     },
+     {
+      "choice": 3,
+      "why": "Phlebotomy treats hemochromatosis in a nonanemic patient, and he is anemic from a heme synthesis block.",
+      "if_right": "an HFE mutation with a normal hemoglobin and high saturation"
+     },
+     {
+      "choice": 4,
+      "why": "Intravenous iron worsens his overload and is reserved for iron deficiency with malabsorption.",
+      "if_right": "iron deficiency after gastric bypass unresponsive to oral iron"
+     }
+    ],
+    "objective": "The clinical, morphologic, and laboratory findings associated with iron deficiency and iron overload syndromes.",
+    "slides": {
+     "stem": [
+      41,
+      43,
+      44
+     ],
+     "answer": [
+      43,
+      47
+     ],
+     "distractors": [
+      27,
+      62,
+      34,
+      27
+     ]
+    },
+    "deck": "08 Nutritional Anemias I",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec08/q10_fig.jpg",
+     "slide": 42,
+     "caption": "Ringed sideroblasts: iron granules circling erythroid nuclei on a marrow iron stain."
+    }
+   ]
   }
  ]
 }

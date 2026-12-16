@@ -20,20 +20,65 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A nodular pattern of small cleaved CD10 positive B cells in an older adult with indolent, generalized lymphadenopathy is follicular lymphoma, and t(14;18) is its signature translocation.</p><p>The translocation moves BCL-2 next to the immunoglobulin heavy chain promoter, which is always active in B cells, so BCL-2 is overproduced. BCL-2 blocks the mitochondrial (intrinsic) pathway of apoptosis, so the tumor grows by cells failing to die rather than by dividing fast, which fits its slow course.</p>",
-    "table": null,
+    "html": "<p>Many B-cell lymphomas are driven by a translocation that moves an oncogene next to the <b>immunoglobulin heavy chain promoter</b> on chromosome 14, which is always switched on in B cells, so the oncogene is overproduced. Which gene is moved decides how the tumor behaves. In <b>follicular lymphoma</b> the translocation is <b>t(14;18)</b>, and the gene is <b>BCL-2</b>, a protein that <b>blocks apoptosis</b> through the mitochondrial pathway. The tumor therefore grows because its cells fail to die, not because they divide fast, which fits its slow, waxing and waning course. Histologically it replaces the node with <b>crowded, back-to-back follicles</b> of small cleaved cells, and the clonal B cells express CD10. This woman's 2 years of indolent generalized adenopathy, nodular architecture, CD10 positive clone and t(14;18) all point to BCL-2 overexpression as the engine.</p>",
+    "table": "<table><tr><th>Tumor</th><th>Translocation</th><th>Gene</th><th>What the protein does</th></tr><tr><td>Follicular lymphoma</td><td>t(14;18)</td><td>BCL-2</td><td>blocks apoptosis</td></tr><tr><td>Mantle cell lymphoma</td><td>t(11;14)</td><td>BCL-1 (cyclin D1)</td><td>pushes cells through G1 to S</td></tr><tr><td>Burkitt lymphoma</td><td>t(8;14)</td><td>MYC</td><td>transcription factor for growth and division</td></tr><tr><td>CML</td><td>t(9;22)</td><td>BCR-ABL</td><td>constitutively active tyrosine kinase</td></tr><tr><td>Acute promyelocytic leukemia</td><td>t(15;17)</td><td>PML-RARA</td><td>blocks differentiation at the promyelocyte</td></tr></table>",
     "why": [
-     "Cyclin D1 overexpression from t(11;14) is mantle cell lymphoma.",
-     "A transcription factor driving rapid division (MYC, t(8;14)) is Burkitt lymphoma.",
+     "Cyclin D1 overexpression comes from t(11;14) in mantle cell lymphoma, which is CD5 positive and CD10 negative.",
+     "A growth-driving transcription factor is MYC from t(8;14), the engine of fast-growing Burkitt lymphoma.",
      "",
-     "A constitutively active tyrosine kinase is BCR-ABL in CML.",
-     "A block at the promyelocyte stage describes acute promyelocytic leukemia."
+     "A constitutively active tyrosine kinase is BCR-ABL from t(9;22) in CML, not a B-cell lymphoma.",
+     "A block at the promyelocyte stage is acute promyelocytic leukemia from t(15;17)."
     ],
-    "takeaway": "Follicular lymphoma carries t(14;18), which overexpresses the anti-apoptotic protein BCL-2 by placing it under the immunoglobulin heavy chain promoter.",
+    "takeaway": "Follicular lymphoma carries t(14;18), placing BCL-2 under the immunoglobulin heavy chain promoter so the anti-apoptotic protein is overproduced and the tumor grows by failing to die.",
     "topic": "Follicular lymphoma and BCL-2",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cyclin D1 overexpression comes from t(11;14) in mantle cell lymphoma, which is CD5 positive and CD10 negative.",
+      "if_right": "CD5 positive, CD23 negative B cells with nuclear cyclin D1"
+     },
+     {
+      "choice": 1,
+      "why": "A growth-driving transcription factor is MYC from t(8;14), the engine of fast-growing Burkitt lymphoma.",
+      "if_right": "a child with an abdominal mass doubling in 2 weeks and a starry sky pattern"
+     },
+     {
+      "choice": 3,
+      "why": "A constitutively active tyrosine kinase is BCR-ABL from t(9;22) in CML, not a B-cell lymphoma.",
+      "if_right": "a very high granulocyte count with basophilia and splenomegaly"
+     },
+     {
+      "choice": 4,
+      "why": "A block at the promyelocyte stage is acute promyelocytic leukemia from t(15;17).",
+      "if_right": "a bleeding patient with DIC and a marrow full of abnormal promyelocytes"
+     }
+    ],
+    "objective": "Link the B-cell lymphomas to their oncogenes: follicular lymphoma with CD10 and BCL-2.",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      9,
+      7,
+      2,
+      10
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w05-app-05b/q01_fig.jpg",
+     "slide": 16,
+     "caption": "Lymph node replaced by crowded, back-to-back neoplastic follicles."
+    }
+   ]
   },
   {
    "id": "heme-w05-app-05b-q02",
@@ -50,18 +95,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>CD5 positive B-cell lymphomas are of two main kinds. Small lymphocytic lymphoma (the tissue form of CLL) is CD5 positive and CD23 positive. Mantle cell lymphoma is CD5 positive but CD23 negative, and it overexpresses cyclin D1.</p><p>Mantle cell lymphoma carries t(11;14), which places the BCL-1 gene (cyclin D1) next to the immunoglobulin heavy chain promoter. Excess cyclin D1 pushes cells through the G1 to S checkpoint, dysregulating the cell cycle.</p>",
-    "table": null,
+    "html": "<p>Flow cytometry sorts small B-cell lymphomas by a few markers, and <b>CD5</b> is the first split. Two CD5 positive B-cell tumors matter most. <b>Small lymphocytic lymphoma</b>, the tissue form of CLL, is <b>CD5 positive and CD23 positive</b>. <b>Mantle cell lymphoma</b> is <b>CD5 positive but CD23 negative</b>, made of small to medium cells with irregular nuclei, and it overexpresses <b>cyclin D1</b>. The reason is <b>t(11;14)</b>, which moves the BCL-1 gene (cyclin D1) next to the immunoglobulin heavy chain promoter, and excess cyclin D1 pushes cells through the G1 to S checkpoint. This man's clonal B cells are CD5 positive, CD23 negative, CD10 negative and strongly cyclin D1 positive, so the expected karyotype is t(11;14). Separating mantle cell from SLL matters because mantle cell lymphoma usually behaves more aggressively.</p>",
+    "table": "<table><tr><th>Lymphoma</th><th>CD5</th><th>CD23</th><th>CD10</th><th>Genetics</th></tr><tr><td>Small lymphocytic lymphoma (CLL)</td><td>positive</td><td>positive</td><td>negative</td><td>no defining translocation</td></tr><tr><td>Mantle cell lymphoma</td><td>positive</td><td>negative</td><td>negative</td><td>t(11;14), BCL-1 (cyclin D1)</td></tr><tr><td>Follicular lymphoma</td><td>negative</td><td>variable</td><td>positive</td><td>t(14;18), BCL-2</td></tr><tr><td>Burkitt lymphoma</td><td>negative</td><td>negative</td><td>positive</td><td>t(8;14), MYC</td></tr></table>",
     "why": [
-     "T(14;18) is follicular lymphoma, which is CD10 positive and CD5 negative.",
+     "t(14;18) BCL-2 is follicular lymphoma, which is CD10 positive and CD5 negative.",
      "",
-     "T(8;14) MYC is Burkitt lymphoma, a CD10 positive high-grade tumor.",
-     "T(9;22) ABL is chronic myeloid leukemia.",
-     "T(15;17) is acute promyelocytic leukemia."
+     "t(8;14) MYC is Burkitt lymphoma, a CD10 positive tumor with a near 100% proliferation rate.",
+     "t(9;22) ABL is CML, a myeloid disorder, not a B-cell lymphoma.",
+     "t(15;17) with the retinoic acid receptor is acute promyelocytic leukemia."
     ],
-    "takeaway": "Mantle cell lymphoma is CD5 positive, CD23 negative and cyclin D1 positive, from t(11;14) involving BCL-1; CLL/SLL is CD5 and CD23 positive.",
+    "takeaway": "Mantle cell lymphoma is a CD5 positive, CD23 negative, cyclin D1 positive B-cell lymphoma from t(11;14) involving BCL-1; SLL/CLL is CD5 and CD23 positive.",
     "topic": "Mantle cell versus small lymphocytic lymphoma",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "t(14;18) BCL-2 is follicular lymphoma, which is CD10 positive and CD5 negative.",
+      "if_right": "a CD10 positive, CD5 negative B-cell clone in back-to-back follicles"
+     },
+     {
+      "choice": 2,
+      "why": "t(8;14) MYC is Burkitt lymphoma, a CD10 positive tumor with a near 100% proliferation rate.",
+      "if_right": "a child with a rapidly doubling abdominal mass and a starry sky pattern"
+     },
+     {
+      "choice": 3,
+      "why": "t(9;22) ABL is CML, a myeloid disorder, not a B-cell lymphoma.",
+      "if_right": "a very high granulocyte count with basophilia and a large spleen"
+     },
+     {
+      "choice": 4,
+      "why": "t(15;17) with the retinoic acid receptor is acute promyelocytic leukemia.",
+      "if_right": "abnormal promyelocytes in the marrow with DIC and bleeding"
+     }
+    ],
+    "objective": "Distinguish the CD5 positive B-cell lymphomas: mantle cell lymphoma (cyclin D1, t(11;14)) versus small lymphocytic lymphoma (CD23).",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9,
+      10
+     ],
+     "distractors": [
+      16,
+      8,
+      3,
+      11
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +165,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Sheets of plasma cells in the marrow with lytic (punched-out) bone lesions and back pain describe multiple myeloma, a clonal plasma cell neoplasm.</p><p>Myeloma cells release factors that activate osteoclasts, so bone is dissolved, producing lytic lesions and releasing calcium. Hypercalcemia explains his constipation, frequent urination and fatigue. Other expected findings include a monoclonal protein, anemia, rouleaux and kidney injury from light chains.</p>",
-    "table": null,
+    "html": "<p><b>Multiple myeloma</b> is a clonal plasma cell neoplasm, and its marrow shows <b>sheets of plasma cells</b> with eccentric nuclei, clock-face chromatin and a pale perinuclear zone. The tumor cells release factors that <b>activate osteoclasts</b>, which dissolve bone and produce <b>punched-out lytic lesions</b> in the skull and spine, along with back pain. Dissolving bone releases calcium, so <b>hypercalcemia</b> is expected, and it explains constipation, increased urination and fatigue. Other expected findings include a <b>monoclonal protein</b> in serum or urine, anemia from marrow replacement, rouleaux on the smear and kidney injury from filtered light chains. This man has 40% plasma cells, back pain, punched-out lesions and the symptoms of a high calcium, so an elevated serum calcium is the result to expect. Recognizing hypercalcemia matters because it needs treatment in its own right.</p>",
+    "table": "<table><tr><th>Feature of myeloma</th><th>Mechanism</th></tr><tr><td>Lytic bone lesions, back pain</td><td>tumor cells activate osteoclasts</td></tr><tr><td>Hypercalcemia</td><td>calcium released from dissolved bone</td></tr><tr><td>Anemia, rouleaux</td><td>marrow replacement; monoclonal protein coats red cells</td></tr><tr><td>Kidney injury</td><td>filtered free light chains</td></tr><tr><td>Monoclonal gammopathy</td><td>one plasma cell clone making one immunoglobulin</td></tr></table>",
     "why": [
-     "Bone destruction in myeloma raises calcium rather than lowering it.",
+     "Osteoclast-driven bone destruction raises serum calcium rather than lowering it.",
      "",
-     "An elevated D-dimer points to clot formation and breakdown, as in DIC.",
-     "Low red cell folate is a cause of megaloblastic anemia, not a feature of myeloma.",
-     "A positive Coombs test indicates autoimmune hemolysis."
+     "An elevated D-dimer reflects clot formation and breakdown, as in DIC, not myeloma.",
+     "Low red cell folate causes a megaloblastic anemia and is not a feature of myeloma.",
+     "A positive direct antiglobulin test marks autoimmune hemolysis, not plasma cell bone disease."
     ],
-    "takeaway": "Multiple myeloma activates osteoclasts, causing lytic bone lesions and hypercalcemia, along with a monoclonal protein and anemia.",
+    "takeaway": "Multiple myeloma activates osteoclasts, causing punched-out lytic lesions and hypercalcemia, with a monoclonal protein, anemia and light chain kidney injury.",
     "topic": "Multiple myeloma lab findings",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Osteoclast-driven bone destruction raises serum calcium rather than lowering it.",
+      "if_right": "a patient with hypoparathyroidism after neck surgery"
+     },
+     {
+      "choice": 2,
+      "why": "An elevated D-dimer reflects clot formation and breakdown, as in DIC, not myeloma.",
+      "if_right": "acute promyelocytic leukemia with bleeding, low fibrinogen and prolonged PT and PTT"
+     },
+     {
+      "choice": 3,
+      "why": "Low red cell folate causes a megaloblastic anemia and is not a feature of myeloma.",
+      "if_right": "a macrocytic anemia with hypersegmented neutrophils in a malnourished patient"
+     },
+     {
+      "choice": 4,
+      "why": "A positive direct antiglobulin test marks autoimmune hemolysis, not plasma cell bone disease.",
+      "if_right": "spherocytes and hemolysis in a patient with lupus or CLL"
+     }
+    ],
+    "objective": "Recognize the laboratory consequences of multiple myeloma, including lytic lesions and hypercalcemia.",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      12,
+      10,
+      12,
+      12
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,20 +234,67 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A monoclonal IgM from a lymphoplasmacytic proliferation without lytic bone lesions is Waldenstrom macroglobulinemia, which the absent bone lesions separate from multiple myeloma.</p><p>IgM circulates as a pentamer, the largest immunoglobulin. At high concentration it makes the plasma thick, which slows flow in small vessels. That hyperviscosity causes headaches, visual blurring with engorged retinal veins, and mucosal bleeding.</p>",
-    "table": null,
+    "html": "<p>A monoclonal protein comes from one clone of plasma cells or plasma cell-like B cells, and its type decides the symptoms. <b>Waldenstrom macroglobulinemia</b> is a lymphoplasmacytic proliferation of <b>small mature lymphocytes, plasmacytoid cells and plasma cells</b> that makes a <b>monoclonal IgM</b>, and it does <b>not cause lytic bone lesions</b>, which separates it from multiple myeloma. IgM circulates as a <b>pentamer</b>, the largest immunoglobulin. At high concentration it makes the plasma thick, which slows flow in small vessels and produces <b>hyperviscosity</b>: headache, blurred vision with dilated sausage-shaped retinal veins, and mucosal bleeding such as nosebleeds. This 70-year-old has those symptoms, an IgM kappa spike on immunofixation, a lymphoplasmacytic marrow and no lytic lesions. His symptoms come from the sheer size of the IgM molecule.</p>",
+    "table": "<table><tr><th>Feature</th><th>Waldenstrom macroglobulinemia</th><th>Multiple myeloma</th></tr><tr><td>Cells</td><td>small lymphocytes, plasmacytoid cells, plasma cells</td><td>sheets of plasma cells</td></tr><tr><td>Usual monoclonal protein</td><td>IgM (pentamer)</td><td>IgG or IgA, light chains</td></tr><tr><td>Bones</td><td>no lytic lesions</td><td>lytic lesions, hypercalcemia</td></tr><tr><td>Signature problem</td><td>hyperviscosity</td><td>bone pain, kidney injury</td></tr></table>",
     "why": [
-     "Amyloid deposition from light chains causes neuropathy and organ infiltration, not hyperviscosity.",
-     "Osteoclast activation and lytic lesions are features of myeloma, which are absent here.",
-     "Cold-reacting antibodies cause cold agglutinin hemolysis, not this picture.",
+     "Light chain amyloid in nerves causes neuropathy, not headache, visual blurring and engorged retinal veins.",
+     "Osteoclast activation causes lytic lesions in myeloma, and his skeletal survey is clean.",
+     "Antibodies that bind red cells in the cold cause cold agglutinin hemolysis, not hyperviscosity with bleeding.",
      "",
      "Free light chain kidney injury fits myeloma and does not explain visual and neurologic symptoms."
     ],
-    "takeaway": "Waldenstrom macroglobulinemia makes monoclonal IgM, a large pentamer that causes hyperviscosity, without the lytic lesions of myeloma.",
+    "takeaway": "Waldenstrom macroglobulinemia makes monoclonal IgM, a large pentamer that thickens the blood and causes hyperviscosity, without the lytic bone lesions of myeloma.",
     "topic": "Waldenstrom macroglobulinemia and hyperviscosity",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Light chain amyloid in nerves causes neuropathy, not headache, visual blurring and engorged retinal veins.",
+      "if_right": "a neuropathy with amorphous eosinophilic deposits on nerve biopsy"
+     },
+     {
+      "choice": 1,
+      "why": "Osteoclast activation causes lytic lesions in myeloma, and his skeletal survey is clean.",
+      "if_right": "punched-out skull lesions and hypercalcemia with sheets of marrow plasma cells"
+     },
+     {
+      "choice": 2,
+      "why": "Antibodies that bind red cells in the cold cause cold agglutinin hemolysis, not hyperviscosity with bleeding.",
+      "if_right": "red cell clumping at room temperature with hemolysis after cold exposure"
+     },
+     {
+      "choice": 4,
+      "why": "Free light chain kidney injury fits myeloma and does not explain visual and neurologic symptoms.",
+      "if_right": "rising creatinine with light chains in the urine in a myeloma patient"
+     }
+    ],
+    "objective": "Distinguish Waldenstrom macroglobulinemia (monoclonal IgM, hyperviscosity, no lytic lesions) from multiple myeloma.",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      13,
+      14
+     ],
+     "distractors": [
+      15,
+      12,
+      14,
+      12
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w05-app-05b/q04_fig.jpg",
+     "slide": 13,
+     "caption": "Serum immunofixation: a monoclonal band in the IgM and kappa lanes."
+    }
+   ]
   },
   {
    "id": "heme-w05-app-05b-q05",
@@ -140,18 +311,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Patient 1 has a leukemoid reaction: a reactive, very high neutrophil count during severe infection, with toxic granulation and Dohle bodies. Patient 2, who is well with splenomegaly, basophilia and granulocytes at every stage, most likely has chronic myeloid leukemia.</p><p>The leukocyte alkaline phosphatase (LAP) score measures an enzyme in mature neutrophils. Reactive neutrophils are activated and have a high score, while the clonal neutrophils of CML have a low one. A low LAP score and basophilia favor CML, which is then confirmed by finding BCR-ABL.</p>",
-    "table": null,
+    "html": "<p>A very high neutrophil count can be reactive or clonal, and the smear and a few tests separate them. A <b>leukemoid reaction</b> is a reactive response to something like severe infection, and its neutrophils show <b>toxic granulation, Döhle bodies, vacuoles</b> and a left shift. <b>Chronic myeloid leukemia</b> is clonal: granulocytes at <b>every stage of maturation</b>, <b>basophilia</b> and splenomegaly, often in a patient who feels well. The <b>leukocyte alkaline phosphatase (LAP) score</b> measures an enzyme in mature neutrophils. Activated reactive neutrophils have a <b>high LAP</b>, while the clonal neutrophils of CML have a <b>low LAP</b>. Patient 2 is well with a large spleen, basophils and every stage present, so a low LAP score fits CML, which is then confirmed by finding BCR-ABL. Patient 1, with pneumonia and toxic changes, would score high.</p>",
+    "table": "<table><tr><th>Feature</th><th>Leukemoid reaction</th><th>CML</th></tr><tr><td>Setting</td><td>severe infection or inflammation</td><td>often well, incidental count</td></tr><tr><td>Smear</td><td>toxic granulation, Döhle bodies, vacuoles</td><td>every stage of maturation, basophilia</td></tr><tr><td>Spleen</td><td>usually normal</td><td>enlarged</td></tr><tr><td>LAP score</td><td>high</td><td>low</td></tr><tr><td>Genetics</td><td>none</td><td>BCR-ABL, t(9;22)</td></tr></table>",
     "why": [
      "",
-     "A high LAP score is the reactive pattern, which fits patient 1.",
-     "Tartrate-resistant acid phosphatase marks hairy cell leukemia, a B-cell disorder.",
+     "A high LAP score is the reactive pattern of activated neutrophils, which fits patient 1.",
+     "Tartrate-resistant acid phosphatase marks hairy cell leukemia, a B-cell disorder with pancytopenia.",
      "Granulocytes of both patients would contain myeloperoxidase.",
      "CD3 is a T-cell marker and is not found on granulocytes."
     ],
-    "takeaway": "A low LAP score and basophilia distinguish CML from a leukemoid reaction, in which activated neutrophils have a high LAP score and toxic changes.",
+    "takeaway": "A low LAP score with basophilia and granulocytes at every stage favors CML over a leukemoid reaction, whose activated neutrophils have a high LAP score and toxic changes.",
     "topic": "CML versus leukemoid reaction",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A high LAP score is the reactive pattern of activated neutrophils, which fits patient 1.",
+      "if_right": "a neutrophilia in severe pneumonia with toxic granulation and Döhle bodies"
+     },
+     {
+      "choice": 2,
+      "why": "Tartrate-resistant acid phosphatase marks hairy cell leukemia, a B-cell disorder with pancytopenia.",
+      "if_right": "pancytopenia, a massive spleen and B cells with hairlike projections"
+     },
+     {
+      "choice": 3,
+      "why": "Granulocytes of both patients would contain myeloperoxidase.",
+      "if_right": "an inherited myeloperoxidase deficiency with Candida infections"
+     },
+     {
+      "choice": 4,
+      "why": "CD3 is a T-cell marker and is not found on granulocytes.",
+      "if_right": "a T-cell lymphoblastic leukemia with a mediastinal mass"
+     }
+    ],
+    "objective": "Distinguish chronic myeloid leukemia from a leukemoid reaction.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      14,
+      11,
+      7
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +380,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>TdT is an enzyme expressed only by immature (precursor) lymphocytes, so its presence identifies these blasts as lymphoblasts. Cytoplasmic CD3 marks the T lineage, while CD19 (B lineage) and myeloperoxidase (myeloid lineage) are negative.</p><p>Precursor T lymphoblasts arise from the thymus, which sits in the anterior mediastinum, so T-cell lymphoblastic leukemia or lymphoma classically presents in an adolescent boy with a mediastinal mass that can compress the airway. Precursor B-cell ALL, more typical of young children, is CD19 and CD10 positive.</p>",
-    "table": null,
+    "html": "<p>Flow cytometry answers two questions about leukemic cells: are they <b>immature or mature</b>, and which <b>lineage</b> do they belong to. <b>TdT</b> is expressed only by precursor lymphocytes, so a TdT positive cell is a <b>lymphoblast</b>. Lineage markers then name the line: <b>cytoplasmic CD3</b> marks T cells, CD19 and CD10 mark B cells, and myeloperoxidase marks myeloid cells. Precursor T lymphoblasts come from the <b>thymus</b>, which sits in the anterior mediastinum, so T-lymphoblastic leukemia or lymphoma classically presents in an <b>adolescent boy with a mediastinal mass</b> that can press on the airway. This 16-year-old has orthopnea, a large anterior mediastinal mass, a white count of 85,000 and cells that are TdT and cytoplasmic CD3 positive with CD19 and MPO negative. They are precursor T cells, and the mass is a risk to his airway.</p>",
+    "table": "<table><tr><th>Cell</th><th>TdT</th><th>Lineage marker</th><th>Typical setting</th></tr><tr><td>Precursor B</td><td>positive</td><td>CD19, CD10</td><td>young child with cytopenias</td></tr><tr><td>Precursor T</td><td>positive</td><td>cytoplasmic CD3</td><td>adolescent boy, mediastinal mass</td></tr><tr><td>Mature B</td><td>negative</td><td>CD19, CD20, surface light chain</td><td>older adult, lymphocytosis</td></tr><tr><td>Mature T</td><td>negative</td><td>CD3 with CD4 or CD8</td><td>skin plaques, reactive lymphocytosis</td></tr><tr><td>Myeloid precursor</td><td>negative</td><td>MPO, CD13, CD33, CD117</td><td>adult AML</td></tr></table>",
     "why": [
-     "Mature B cells are TdT negative and express CD19.",
-     "Precursor B cells would express CD19, which is negative here.",
+     "Mature B cells are TdT negative and express CD19, and these cells are TdT positive and CD19 negative.",
+     "Precursor B cells would be CD19 and usually CD10 positive, and CD19 is negative here.",
      "Mature T cells do not express TdT.",
-     "Myeloid precursors would be myeloperoxidase positive.",
+     "Myeloid precursors would be myeloperoxidase positive, which these cells are not.",
      ""
     ],
-    "takeaway": "TdT marks precursor lymphoblasts; with cytoplasmic CD3 and an anterior mediastinal mass in an adolescent, the disease is precursor T-cell lymphoblastic leukemia/lymphoma.",
+    "takeaway": "TdT marks precursor lymphoblasts; with cytoplasmic CD3 and an anterior mediastinal mass in an adolescent, the cells are precursor T lymphoblasts.",
     "topic": "Precursor T-cell lymphoblastic leukemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Mature B cells are TdT negative and express CD19, and these cells are TdT positive and CD19 negative.",
+      "if_right": "TdT negative CD19 and CD20 positive cells with light chain restriction"
+     },
+     {
+      "choice": 1,
+      "why": "Precursor B cells would be CD19 and usually CD10 positive, and CD19 is negative here.",
+      "if_right": "a 4-year-old with TdT, CD19 and CD10 positive blasts"
+     },
+     {
+      "choice": 2,
+      "why": "Mature T cells do not express TdT.",
+      "if_right": "TdT negative CD3 and CD8 positive cells in a febrile young adult"
+     },
+     {
+      "choice": 3,
+      "why": "Myeloid precursors would be myeloperoxidase positive, which these cells are not.",
+      "if_right": "CD34, CD13, CD33, CD117 and MPO positive blasts"
+     }
+    ],
+    "objective": "Use TdT and lineage markers on flow cytometry to classify a lymphoblastic leukemia as precursor B or precursor T.",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      4,
+      7
+     ],
+     "distractors": [
+      4,
+      4,
+      1,
+      7
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -220,18 +470,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>An extremely fast-growing B-cell tumor in a child with a starry sky pattern (tumor cells with interspersed tingible-body macrophages) and a proliferation fraction near 100% is Burkitt lymphoma.</p><p>Burkitt lymphoma carries a translocation of MYC, most often t(8;14), which places MYC next to the immunoglobulin heavy chain promoter. MYC is a nuclear transcription factor that turns on genes for cell growth and division, so its overexpression drives the remarkable proliferation rate.</p>",
-    "table": null,
+    "html": "<p>The oncogene a lymphoma translocates predicts how it behaves, and <b>Burkitt lymphoma</b> is the fastest-growing example. Its translocation, most often <b>t(8;14)</b>, moves <b>MYC</b> next to the immunoglobulin heavy chain promoter. MYC is a <b>nuclear transcription factor</b> that switches on the genes for cell growth and division, so overexpressing it drives nearly every tumor cell into the cycle and the <b>proliferation marker stains close to 100%</b>. So many cells die along the way that pale macrophages full of debris (tingible-body macrophages) are scattered through the sheets of tumor, giving the <b>starry sky</b> pattern. The tumor cells are clonal CD10 positive B cells. This boy's abdominal mass doubling in 2 weeks, starry sky histology and near-universal proliferation staining all point to MYC. It is a medical emergency because of how quickly it grows.</p>",
+    "table": "<table><tr><th>Tumor</th><th>Translocation</th><th>Gene</th><th>What the protein does</th></tr><tr><td>Follicular lymphoma</td><td>t(14;18)</td><td>BCL-2</td><td>blocks apoptosis</td></tr><tr><td>Mantle cell lymphoma</td><td>t(11;14)</td><td>BCL-1 (cyclin D1)</td><td>pushes cells through G1 to S</td></tr><tr><td>Burkitt lymphoma</td><td>t(8;14)</td><td>MYC</td><td>transcription factor for growth and division</td></tr><tr><td>CML</td><td>t(9;22)</td><td>BCR-ABL</td><td>constitutively active tyrosine kinase</td></tr><tr><td>Acute promyelocytic leukemia</td><td>t(15;17)</td><td>PML-RARA</td><td>blocks differentiation at the promyelocyte</td></tr></table>",
     "why": [
-     "An anti-apoptotic protein of the outer mitochondrial membrane is BCL-2, translocated in follicular lymphoma.",
-     "A G1 cyclin is cyclin D1 (BCL-1), translocated in mantle cell lymphoma.",
-     "A cytoplasmic tyrosine kinase is ABL, fused in CML.",
+     "An anti-apoptotic mitochondrial protein is BCL-2, the engine of slow-growing follicular lymphoma.",
+     "A G1 cyclin is cyclin D1 (BCL-1), overexpressed in mantle cell lymphoma, which is CD5 positive and CD10 negative.",
+     "A cytoplasmic tyrosine kinase is ABL, fused to BCR in CML, a myeloid disorder.",
      "",
-     "Burkitt lymphoma is driven by an activated oncogene, not a lost DNA repair gene."
+     "Burkitt lymphoma is driven by an activated oncogene, not by losing a DNA repair tumor suppressor."
     ],
-    "takeaway": "Burkitt lymphoma has a MYC translocation, usually t(8;14); MYC is a transcription factor whose overexpression produces a near 100% proliferation rate and a starry sky pattern.",
+    "takeaway": "Burkitt lymphoma translocates MYC, usually t(8;14); MYC is a transcription factor whose overexpression gives a near 100% proliferation rate and a starry sky pattern.",
     "topic": "Burkitt lymphoma and MYC",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An anti-apoptotic mitochondrial protein is BCL-2, the engine of slow-growing follicular lymphoma.",
+      "if_right": "an older adult with indolent, waxing and waning nodes and t(14;18)"
+     },
+     {
+      "choice": 1,
+      "why": "A G1 cyclin is cyclin D1 (BCL-1), overexpressed in mantle cell lymphoma, which is CD5 positive and CD10 negative.",
+      "if_right": "an adult with a CD5 positive, CD23 negative B-cell clone and t(11;14)"
+     },
+     {
+      "choice": 2,
+      "why": "A cytoplasmic tyrosine kinase is ABL, fused to BCR in CML, a myeloid disorder.",
+      "if_right": "a high granulocyte count with basophilia and t(9;22)"
+     },
+     {
+      "choice": 4,
+      "why": "Burkitt lymphoma is driven by an activated oncogene, not by losing a DNA repair tumor suppressor.",
+      "if_right": "a tumor arising from loss of both copies of a DNA repair gene"
+     }
+    ],
+    "objective": "Link Burkitt lymphoma to its MYC translocation and its very high proliferation rate.",
+    "slides": {
+     "stem": [
+      7,
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      16,
+      9,
+      3,
+      3
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -250,20 +540,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Large binucleate cells that are CD15 and CD30 positive in a mixed reactive background are Reed-Sternberg cells, the diagnostic cells of Hodgkin lymphoma. Staging depends on where the disease is relative to the diaphragm.</p><p>Stage I is one node region, stage II is two or more regions on the same side of the diaphragm, stage III is node regions on both sides of the diaphragm, and stage IV is diffuse spread into organs outside the lymphatic system, such as liver, marrow or lung. Neck and mediastinum above plus groin and iliac nodes below, with no organ involvement, is stage III. His fevers, night sweats and weight loss are B symptoms.</p>",
-    "table": null,
+    "html": "<p>Hodgkin lymphoma is diagnosed by <b>Reed-Sternberg cells</b>, large cells with two mirror-image nuclei and prominent nucleoli that are <b>CD15 and CD30 positive</b>, sitting in a background of reactive small lymphocytes, eosinophils and histiocytes. It is staged by <b>where the disease sits relative to the diaphragm</b>. Stage I is a single node region. Stage II is two or more regions on the <b>same side</b> of the diaphragm. Stage III is node regions on <b>both sides</b> of the diaphragm. Stage IV is diffuse spread into organs outside the lymphatic system, such as liver, bone marrow or lung. This man has nodes in the neck and an anterior mediastinal mass above the diaphragm, groin and iliac nodes below it, and no liver, marrow or lung disease, which is stage III. His fevers, drenching night sweats and weight loss are B symptoms, which are recorded alongside the stage.</p>",
+    "table": "<table><tr><th>Stage</th><th>Extent</th></tr><tr><td>I</td><td>one lymph node region</td></tr><tr><td>II</td><td>two or more regions, same side of the diaphragm</td></tr><tr><td>III</td><td>node regions on both sides of the diaphragm</td></tr><tr><td>IV</td><td>diffuse spread into organs such as liver, marrow or lung</td></tr></table>",
     "why": [
-     "Stage I is a single node region.",
-     "Stage II is two or more regions on one side of the diaphragm only.",
+     "Stage I is a single node region, and he has several on both sides of the diaphragm.",
+     "Stage II stays on one side of the diaphragm, and he also has groin and iliac disease below it.",
      "",
-     "Stage IV needs spread into organs such as liver, marrow or lung, which are spared.",
-     "Stage 0 is not a stage used for Hodgkin lymphoma."
+     "Stage IV needs spread into organs such as liver, marrow or lung, which are spared here.",
+     "Stage 0 is not used for lymphoma; staging starts at one involved region."
     ],
-    "takeaway": "Hodgkin lymphoma (CD15, CD30 Reed-Sternberg cells) is stage III when node regions on both sides of the diaphragm are involved, and stage IV with spread into organs.",
+    "takeaway": "Hodgkin lymphoma (CD15, CD30 Reed-Sternberg cells) is stage III when node regions on both sides of the diaphragm are involved and stage IV when it spreads into organs such as marrow, liver or lung.",
     "topic": "Hodgkin lymphoma staging",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Stage I is a single node region, and he has several on both sides of the diaphragm.",
+      "if_right": "enlarged nodes confined to one region of the neck"
+     },
+     {
+      "choice": 1,
+      "why": "Stage II stays on one side of the diaphragm, and he also has groin and iliac disease below it.",
+      "if_right": "neck nodes and a mediastinal mass with nothing below the diaphragm"
+     },
+     {
+      "choice": 3,
+      "why": "Stage IV needs spread into organs such as liver, marrow or lung, which are spared here.",
+      "if_right": "the same nodes plus marrow or liver involvement"
+     },
+     {
+      "choice": 4,
+      "why": "Stage 0 is not used for lymphoma; staging starts at one involved region.",
+      "if_right": "an in situ carcinoma confined to the epithelium"
+     }
+    ],
+    "objective": "Stage Hodgkin lymphoma by node regions relative to the diaphragm and organ involvement.",
+    "slides": {
+     "stem": [
+      3,
+      4
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w05-app-05b/q08_fig.jpg",
+     "slide": 3,
+     "caption": "Reed-Sternberg cell: a large cell with two nuclear lobes and prominent nucleoli in a mixed inflammatory background."
+    }
+   ]
   },
   {
    "id": "heme-w05-app-05b-q09",
@@ -280,18 +616,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A high red cell mass can be primary (a clonal marrow disorder) or secondary (driven by erythropoietin). Low erythropoietin with high white cells, high platelets, splenomegaly and itching after bathing points to a primary clonal stem cell disorder, polycythemia vera.</p><p>Nearly all cases carry the JAK2 V617F mutation. JAK2 normally relays signals from erythropoietin and other growth factor receptors; the mutant kinase is active without them, so marrow precursors of several lines expand. The body responds by switching off erythropoietin, which is why the level is low. Every secondary cause would raise erythropoietin instead.</p>",
-    "table": null,
+    "html": "<p>A high hematocrit has three broad explanations: a <b>clonal marrow disorder</b> (primary), extra <b>erythropoietin</b> (secondary), or less plasma (relative). Secondary causes include chronic hypoxia from lung disease or high altitude, a high-oxygen-affinity hemoglobin and an erythropoietin-secreting tumor such as renal cell carcinoma, and each one <b>raises erythropoietin</b>. In <b>polycythemia vera</b>, nearly all patients carry the <b>JAK2 V617F mutation</b>. JAK2 normally relays signals from erythropoietin and other growth factor receptors; the mutant kinase <b>signals without them</b>, so precursors of several lines expand, and the body switches off erythropoietin. That is why polycythemia vera shows <b>high red cells, white cells and platelets, splenomegaly and a low erythropoietin</b>, often with itching after warm showers. This nonsmoker at sea level with normal oxygen saturation, a large spleen, high counts in three lines and a low erythropoietin fits polycythemia vera.</p>",
+    "table": "<table><tr><th>Cause</th><th>Erythropoietin</th><th>Other clues</th></tr><tr><td>Polycythemia vera (JAK2)</td><td>low</td><td>high white cells and platelets, splenomegaly, itching after bathing</td></tr><tr><td>Chronic hypoxia (lung disease, altitude)</td><td>high</td><td>low oxygen saturation</td></tr><tr><td>High-affinity hemoglobin</td><td>high</td><td>normal saturation, family history</td></tr><tr><td>Erythropoietin-secreting tumor</td><td>high</td><td>renal mass</td></tr><tr><td>Dehydration (relative)</td><td>normal</td><td>only hematocrit raised</td></tr></table>",
     "why": [
      "",
-     "A high-affinity hemoglobin causes tissue hypoxia and a high erythropoietin.",
-     "A kidney tumor secreting erythropoietin would raise, not lower, the erythropoietin level.",
-     "Chronic hypoxia from lung disease drives erythropoietin up, and his saturation is normal.",
-     "Dehydration raises the hematocrit without raising white cells, platelets or spleen size."
+     "A high-affinity hemoglobin starves tissue of oxygen and raises erythropoietin, and it does not raise white cells or platelets.",
+     "An erythropoietin-secreting kidney tumor raises the erythropoietin level, which is low here.",
+     "Chronic lung hypoxia drives erythropoietin up, and he does not smoke and has normal saturation.",
+     "Dehydration concentrates the blood but does not raise white cells, platelets or spleen size."
     ],
-    "takeaway": "Polycythemia vera is a JAK2-driven clonal disorder with high red cells, often high white cells and platelets, splenomegaly and a low erythropoietin; secondary polycythemia has high erythropoietin.",
+    "takeaway": "Polycythemia vera is a JAK2-driven clonal disorder with high red cells, often high white cells and platelets, splenomegaly and a low erythropoietin; every secondary cause raises erythropoietin.",
     "topic": "Polycythemia vera versus secondary polycythemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A high-affinity hemoglobin starves tissue of oxygen and raises erythropoietin, and it does not raise white cells or platelets.",
+      "if_right": "a high hematocrit with a high erythropoietin and normal white cells, platelets and spleen"
+     },
+     {
+      "choice": 2,
+      "why": "An erythropoietin-secreting kidney tumor raises the erythropoietin level, which is low here.",
+      "if_right": "a high hematocrit with a high erythropoietin and a renal mass on imaging"
+     },
+     {
+      "choice": 3,
+      "why": "Chronic lung hypoxia drives erythropoietin up, and he does not smoke and has normal saturation.",
+      "if_right": "a smoker with low oxygen saturation, a high hematocrit and a high erythropoietin"
+     },
+     {
+      "choice": 4,
+      "why": "Dehydration concentrates the blood but does not raise white cells, platelets or spleen size.",
+      "if_right": "a high hematocrit that normalizes after IV fluids, with normal other counts"
+     }
+    ],
+    "objective": "Distinguish polycythemia vera (JAK2, low erythropoietin) from secondary causes of a high red cell mass.",
+    "slides": {
+     "stem": [
+      2,
+      8
+     ],
+     "answer": [
+      8,
+      9
+     ],
+     "distractors": [
+      2,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "05B WBC Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [

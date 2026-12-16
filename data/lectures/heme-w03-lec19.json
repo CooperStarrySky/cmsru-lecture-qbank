@@ -20,18 +20,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>An older adult with a lymphocytosis of small mature lymphocytes, smudge cells (mechanically crushed tumor cells) and a light chain restricted B cell clone has chronic lymphocytic leukemia/small lymphocytic lymphoma, the most common lymphoproliferative disorder in the US, with an average age at diagnosis around 70.</p><p>The CLL cells express the usual B cell markers (CD19, CD20, CD22), but their unique signature is co-expression of CD5, normally a T cell marker, together with CD23. The lecture's comparative table contrasts this with hairy cell leukemia (CD11c, CD25, CD103), myeloma (CD38, CD138) and Waldenström macroglobulinemia (CD5 and CD23 negative).</p>",
-    "table": null,
+    "html": "<p><b>Chronic lymphocytic leukemia/small lymphocytic lymphoma</b> is a proliferation of small, mature B lymphocytes and the most common lymphoproliferative disorder in the US, with an average age at diagnosis of about 70. The smear shows an absolute lymphocytosis of small round cells with clumped chromatin and scant cytoplasm, plus <b>smudge cells</b>, which are mechanically crushed tumor cells. Flow cytometry first proves the population is a clone by <b>light chain restriction</b> (all kappa or all lambda), then names it: the cells carry the B cell markers CD19, CD20 and CD22 and uniquely <b>co-express CD5</b>, normally a T cell marker, <b>and CD23</b>.</p><p>This older woman has a well-tolerated lymphocytosis, smudge cells and a lambda-restricted B cell clone, so CD5 with CD23 is the key diagnostic clue. Common cytogenetic findings are trisomy 12 and 13q deletions, and unmutated IGHV genes mark more aggressive disease.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Key clinical feature</th><th>Hallmark morphology</th><th>Monoclonal protein</th><th>Immunophenotype</th><th>Genetics</th></tr></thead><tbody><tr><td>CLL/SLL</td><td>Generalized lymphadenopathy, lymphocytosis</td><td>Smudge cells, pseudofollicles</td><td>Often none or small IgM</td><td>CD5+, CD23+ B cells</td><td>Trisomy 12, 13q deletion</td></tr><tr><td>Hairy cell leukemia</td><td>Splenomegaly without nodes, pancytopenia</td><td>Hairy cells, red pulp infiltrate, dry tap</td><td>None</td><td>CD11c+, CD25+, CD103+, TRAP+</td><td>BRAF V600E</td></tr><tr><td>Multiple myeloma</td><td>CRAB</td><td>Marrow plasma cells (often over 30%), rouleaux</td><td>IgG, IgA or light chain (not IgM)</td><td>CD38+, CD138+, CD19 and CD20 negative</td><td>Chromosome 13 abnormalities; high risk del(17p), t(4;14), t(14;16)</td></tr><tr><td>Waldenström macroglobulinemia</td><td>Hyperviscosity</td><td>Mixed lymphoplasmacytic infiltrate, Dutcher bodies</td><td>IgM only</td><td>CD19+, CD20+ (CD5 and CD23 negative)</td><td>MYD88 L265P in over 90%</td></tr></tbody></table>",
     "why": [
      "",
-     "CD11c, CD25 and CD103 are the signature of hairy cell leukemia.",
-     "CD38 and CD138 mark plasma cells in multiple myeloma.",
-     "TdT and CD10 mark B-lymphoblasts in acute lymphoblastic leukemia, not mature cells.",
-     "CD34 and CD117 mark myeloid blasts."
+     "CD11c, CD25 and CD103 define hairy cell leukemia, which presents with a large spleen and pancytopenia, not smudge cells.",
+     "CD38 and CD138 mark plasma cells, which lose B cell markers and do not circulate as small mature lymphocytes.",
+     "TdT and CD10 mark immature lymphoblasts, not the mature-looking cells on this smear.",
+     "CD34 and CD117 mark immature myeloid precursors, not a mature B cell clone."
     ],
-    "takeaway": "CLL/SLL: small mature B cells with smudge cells, light chain restriction and the unique co-expression of CD5 (a T cell marker) and CD23.",
+    "takeaway": "CLL/SLL is a light chain restricted clone of small mature B cells with smudge cells, and co-expression of CD5 and CD23 is its diagnostic signature.",
     "topic": "CLL: diagnostic immunophenotype",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "CD11c, CD25 and CD103 define hairy cell leukemia, which presents with a large spleen and pancytopenia, not smudge cells.",
+      "if_right": "pancytopenia, massive splenomegaly, a dry tap and TRAP-positive cells with hairlike projections"
+     },
+     {
+      "choice": 2,
+      "why": "CD38 and CD138 mark plasma cells, which lose B cell markers and do not circulate as small mature lymphocytes.",
+      "if_right": "sheets of marrow plasma cells with a serum M spike, lytic lesions and hypercalcemia"
+     },
+     {
+      "choice": 3,
+      "why": "TdT and CD10 mark immature lymphoblasts, not the mature-looking cells on this smear.",
+      "if_right": "a child with lymphoblasts filling the blood and marrow"
+     },
+     {
+      "choice": 4,
+      "why": "CD34 and CD117 mark immature myeloid precursors, not a mature B cell clone.",
+      "if_right": "an adult with myeloblasts in the marrow and an acute myeloid leukemia picture"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+    "slides": {
+     "stem": [
+      6,
+      7
+     ],
+     "answer": [
+      6,
+      7
+     ],
+     "distractors": [
+      18,
+      45,
+      45,
+      45
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +91,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A single rapidly enlarging node, B symptoms and a high LD in a CLL patient, with a biopsy showing large B cells replacing the small lymphocytes, is Richter transformation. The lecture gives its frequency as 2 to 10% of patients (about 0.5% per year), most commonly to diffuse large B cell lymphoma, and rarely to Hodgkin lymphoma.</p><p>Risk factors include unmutated IGHV, NOTCH1 mutation, TP53 aberrations and a complex karyotype. Other forms of progression are prolymphocytic transformation and accelerated CLL with expanded proliferation centers and higher Ki-67.</p>",
+    "html": "<p>CLL/SLL can evolve into more aggressive disease. The most important is <b>Richter transformation</b>, most often to <b>diffuse large B cell lymphoma</b>, in 2 to 10% of patients (about 0.5% per year); a Hodgkin lymphoma variant is rarer. Risk factors are unmutated IGHV, NOTCH1 mutation, <b>TP53 aberrations</b> and a complex karyotype. Other evolutions are prolymphocytic transformation and accelerated CLL, which shows expanded proliferation centers and a higher Ki-67.</p><p>The clinical clue is a change of tempo in an indolent disease: one <b>rapidly enlarging node</b> while others stay the same, new <b>B symptoms</b> and a markedly high LD. The biopsy settles it, with sheets of <b>large B cells</b> with prominent nucleoli replacing the small lymphocytes. Recognizing it matters because the outlook and treatment become those of an aggressive lymphoma.</p>",
     "table": null,
     "why": [
-     "Autoimmune hemolysis causes anemia and jaundice, not a growing node of large cells.",
+     "AIHA would cause anemia with hemolysis markers, not a single rapidly growing node of large B cells.",
      "",
-     "Hairy cell leukemia is a separate disorder with splenomegaly and pancytopenia, not a progression of CLL.",
-     "AL amyloidosis is a plasma cell disorder causing organ deposition, not a rapidly growing node.",
-     "Reactive nodes contain mixed small cells, not sheets of large clonal B cells."
+     "CLL does not evolve into hairy cell leukemia, which involves spleen and marrow rather than a growing neck node.",
+     "AL amyloidosis is a plasma cell disorder that deposits light chains in organs, not sheets of large B cells in a node.",
+     "Reactive nodes show a mixed benign population, not sheets of large atypical B cells replacing the CLL."
     ],
-    "takeaway": "Richter transformation (2 to 10% of CLL, about 0.5% per year) is progression to aggressive lymphoma, usually DLBCL, with rapid nodal growth, B symptoms and high LD; risk factors include TP53 and unmutated IGHV.",
+    "takeaway": "A single rapidly enlarging node with B symptoms and high LD in CLL signals Richter transformation, most often to diffuse large B cell lymphoma, in 2 to 10% of patients.",
     "topic": "CLL: Richter transformation",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "AIHA would cause anemia with hemolysis markers, not a single rapidly growing node of large B cells.",
+      "if_right": "a falling hemoglobin with spherocytes, reticulocytosis and a positive DAT in a CLL patient"
+     },
+     {
+      "choice": 2,
+      "why": "CLL does not evolve into hairy cell leukemia, which involves spleen and marrow rather than a growing neck node.",
+      "if_right": "massive splenomegaly, pancytopenia and CD11c, CD25, CD103 positive cells in a middle-aged man"
+     },
+     {
+      "choice": 3,
+      "why": "AL amyloidosis is a plasma cell disorder that deposits light chains in organs, not sheets of large B cells in a node.",
+      "if_right": "nephrotic proteinuria, a restrictive heart and Congo red positive deposits with a lambda light chain"
+     },
+     {
+      "choice": 4,
+      "why": "Reactive nodes show a mixed benign population, not sheets of large atypical B cells replacing the CLL.",
+      "if_right": "a tender node with a mixed reactive population that shrinks after a viral illness"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      13
+     ],
+     "distractors": [
+      12,
+      20,
+      37,
+      8
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +160,60 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypercalcemia, renal failure, anemia and lytic bone lesions (CRAB) with a high total protein, rouleaux and a monoclonal spike define active multiple myeloma: a clonal disorder of terminally differentiated B cells (plasma cells) with end-organ damage. Rouleaux form because the excess serum protein coats red cells and makes them stack.</p><p>The marrow shows sheets of clonal plasma cells (often above 30% in the lecture's comparison), with eccentric nuclei, perinuclear halo and basophilic cytoplasm, sometimes with inclusions such as Russell bodies. The clonal plasma cells are CD38 and CD138 positive. Lytic lesions come from bone resorption, which also raises calcium, and the kidney is injured by filtered light chains (Bence Jones protein).</p>",
+    "html": "<p><b>Multiple myeloma</b> is a clonal disorder of terminally differentiated B cells (<b>plasma cells</b>) defined by end-organ damage, remembered as <b>CRAB</b>: hypercalcemia from bone resorption, renal failure from Bence Jones protein, anemia from marrow replacement, and lytic bone lesions. The excess serum protein coats red cells so they stack like coins (<b>rouleaux</b>), and SPEP shows a sharp monoclonal spike. Whole body low-dose CT is now the standard for finding lytic lesions, which plain skeletal surveys miss until 50 to 75% of bone is gone.</p><p>He has all four CRAB features, a high total protein with a low albumin, rouleaux and an M spike. The marrow confirms it with <b>sheets of clonal plasma cells</b>, at least 10% and often more than 30% of cellularity, with perinuclear halos, basophilic cytoplasm and sometimes Russell bodies or grape cells. Myeloma cells are CD38 and CD138 positive and have lost CD19 and CD20.</p>",
     "table": null,
     "why": [
-     "A mixed lymphoplasmacytic infiltrate with IgM is Waldenström macroglobulinemia, which lacks lytic lesions and hypercalcemia.",
-     "Hairy cells in a fibrotic marrow are hairy cell leukemia, which does not cause lytic lesions.",
-     "CD5 and CD23 positive small B cells are CLL.",
+     "A mixed lymphoplasmacytic infiltrate making IgM is Waldenström macroglobulinemia, which spares bone and calcium.",
+     "Hairlike cells in a fibrotic marrow are hairy cell leukemia, which has no M protein or lytic lesions.",
+     "Small CD5 and CD23 positive B cells are CLL, which does not cause CRAB features.",
      "",
-     "Myeloblasts above 20% define acute myeloid leukemia."
+     "Myeloblasts with Auer rods mean acute myeloid leukemia, not a plasma cell disorder."
     ],
-    "takeaway": "Active multiple myeloma: clonal marrow plasma cells (CD38, CD138) plus CRAB (hypercalcemia from bone resorption, renal failure from Bence Jones protein, anemia, lytic lesions), with rouleaux and an M spike.",
+    "takeaway": "Multiple myeloma is a clonal plasma cell disorder with CRAB end-organ damage (calcium, renal failure, anemia, bone lesions), rouleaux and an M spike, confirmed by clonal marrow plasma cells of at least 10%.",
     "topic": "Multiple myeloma: CRAB features",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A mixed lymphoplasmacytic infiltrate making IgM is Waldenström macroglobulinemia, which spares bone and calcium.",
+      "if_right": "a monoclonal IgM protein with hyperviscosity, normal calcium and no bone lesions"
+     },
+     {
+      "choice": 1,
+      "why": "Hairlike cells in a fibrotic marrow are hairy cell leukemia, which has no M protein or lytic lesions.",
+      "if_right": "massive splenomegaly and pancytopenia with a dry tap in a middle-aged man"
+     },
+     {
+      "choice": 2,
+      "why": "Small CD5 and CD23 positive B cells are CLL, which does not cause CRAB features.",
+      "if_right": "an older adult with lymphocytosis of small mature B cells and smudge cells"
+     },
+     {
+      "choice": 4,
+      "why": "Myeloblasts with Auer rods mean acute myeloid leukemia, not a plasma cell disorder.",
+      "if_right": "acute cytopenias with more than 20% myeloblasts in the marrow"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of plasma cell disorders, including amyloidosis",
+    "slides": {
+     "stem": [
+      23,
+      28,
+      30
+     ],
+     "answer": [
+      27,
+      29
+     ],
+     "distractors": [
+      41,
+      18,
+      6,
+      45
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,48 +232,133 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The plasma cell disorders form a spectrum defined by thresholds. MGUS has less than 10% clonal marrow plasma cells and an M protein below 3 g/dL with no myeloma-defining events. Smoldering myeloma has 10% or more plasma cells or an M protein of 3 g/dL or more, still without CRAB features. Active myeloma has clonal plasma cells plus myeloma-defining events or CRAB.</p><p>With 4% plasma cells, an M protein of 1.2 g/dL and no end-organ damage, she has MGUS. Its annual progression risk is about 1%, compared with about 10% per year for the first 5 years in smoldering myeloma, so she is monitored rather than treated.</p>",
+    "html": "<p>Plasma cell disorders form a <b>spectrum defined by thresholds</b>. <b>MGUS</b> has fewer than 10% clonal marrow plasma cells and an M protein under 3 g/dL, with no myeloma-defining events, and progresses at about <b>1% per year</b>. <b>Smoldering myeloma</b> has 10% or more plasma cells or an M protein of 3 g/dL or more, still without CRAB, and progresses at about 10% per year for the first 5 years. <b>Active myeloma</b> adds myeloma-defining events or CRAB features. Placing a patient needs the M protein level, the marrow plasma cell percentage and a search for end-organ damage, including sensitive whole body low-dose CT.</p><p>She has an IgG kappa protein of 1.2 g/dL, 4% clonal plasma cells, normal calcium, creatinine and hemoglobin, no bone lesions, and a neuropathy with another cause. That is <b>MGUS</b>, which is monitored rather than treated.</p>",
     "table": null,
     "why": [
-     "She has no CRAB features or myeloma-defining events, so this is not active myeloma.",
+     "Active myeloma needs CRAB features or myeloma-defining events, and she has none.",
      "",
-     "Smoldering myeloma needs at least 10% clonal plasma cells or an M protein of at least 3 g/dL.",
-     "Waldenström macroglobulinemia produces an IgM protein, not IgG.",
-     "AL amyloidosis requires organ damage from light chain deposits, which she does not have."
+     "Smoldering myeloma needs at least 10% plasma cells or an M protein of 3 g/dL or more.",
+     "Waldenström makes IgM with a lymphoplasmacytic infiltrate, while her protein is IgG.",
+     "AL amyloidosis needs organ deposits such as nephrotic proteinuria or a restrictive heart, which she lacks."
     ],
-    "takeaway": "MGUS: under 10% clonal plasma cells, M protein under 3 g/dL, no CRAB, about 1% progression per year; smoldering myeloma: at least 10% or at least 3 g/dL, no CRAB, about 10% per year for 5 years.",
+    "takeaway": "MGUS is under 10% clonal plasma cells and under 3 g/dL M protein with no CRAB (about 1% progression per year); smoldering myeloma crosses either threshold without CRAB (about 10% per year).",
     "topic": "MGUS vs smoldering vs active myeloma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Active myeloma needs CRAB features or myeloma-defining events, and she has none.",
+      "if_right": "hypercalcemia, renal failure, anemia or lytic lesions with clonal plasma cells"
+     },
+     {
+      "choice": 2,
+      "why": "Smoldering myeloma needs at least 10% plasma cells or an M protein of 3 g/dL or more.",
+      "if_right": "an M protein of 3 g/dL or more or 10% or more marrow plasma cells with no CRAB features"
+     },
+     {
+      "choice": 3,
+      "why": "Waldenström makes IgM with a lymphoplasmacytic infiltrate, while her protein is IgG.",
+      "if_right": "a monoclonal IgM protein with nodes, spleen and hyperviscosity symptoms"
+     },
+     {
+      "choice": 4,
+      "why": "AL amyloidosis needs organ deposits such as nephrotic proteinuria or a restrictive heart, which she lacks.",
+      "if_right": "nephrotic proteinuria, a thick stiff heart and a Congo red positive fat pad with a lambda light chain"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of plasma cell disorders, including amyloidosis",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      29,
+      29,
+      41,
+      37
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-lec19/q04_fig.jpg",
+     "slide": 29,
+     "caption": "The plasma cell spectrum: MGUS, smoldering myeloma and active myeloma, with the thresholds and yearly progression risk for each."
+    }
+   ]
   },
   {
    "id": "heme-w03-lec19-q05",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 19 slides",
-   "stem": "A 61-year-old woman is diagnosed with active multiple myeloma after presenting with anemia, renal insufficiency and lytic lesions. Flow cytometry shows the clonal marrow cells are CD38 and CD138 positive and CD19 and CD20 negative. She is fit and eligible for autologous transplant. Her induction regimen combines four drugs, including an intravenous monoclonal antibody directed at a surface protein highly expressed on her tumor cells.\n\nThe antibody in her regimen is most likely which of the following?",
+   "stem": "A 61-year-old woman is diagnosed with active multiple myeloma after presenting with anemia, renal insufficiency and lytic lesions. She is fit and eligible for autologous transplant. Her induction regimen combines lenalidomide, bortezomib and dexamethasone with an intravenous monoclonal antibody directed at a surface protein that her malignant plasma cells express strongly.\n\nThe antibody in her regimen is most likely which of the following?",
    "choices": [
     "Rituximab, against CD20",
-    "An antibody against BCR-ABL",
-    "Eculizumab, against C5",
+    "Daratumumab, against CD38",
+    "Obinutuzumab, against CD20",
     "An antibody against CD103",
-    "Daratumumab, against CD38"
+    "An antibody against CD23"
    ],
-   "answer": 4,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Myeloma cells are terminally differentiated plasma cells. They lose B cell markers such as CD19 and CD20 and express CD38 and CD138. That phenotype guides antibody choice: an anti-CD20 antibody has no target on these cells.</p><p>For transplant-eligible patients the lecture lists quadruplet induction: an anti-CD38 antibody, an immunomodulatory drug, a proteasome inhibitor and dexamethasone (for example daratumumab with bortezomib, lenalidomide and dexamethasone), followed by stem cell collection, autologous transplant and lenalidomide maintenance.</p>",
+    "html": "<p>Myeloma cells are <b>terminally differentiated plasma cells</b>, so they lose B cell markers such as <b>CD19 and CD20</b> and express <b>CD38 and CD138</b>. That phenotype decides which antibody can work: the anti-CD20 antibodies used in CLL have no target on myeloma cells. For transplant-eligible patients, induction is <b>quadruplet therapy</b>: an anti-CD38 antibody plus an immunomodulatory drug, a proteasome inhibitor and dexamethasone (for example Dara-VRd), followed by stem cell collection, autologous transplant and lenalidomide maintenance. Anti-CD38 antibodies (daratumumab, isatuximab) are used again at relapse.</p><p>This fit woman is starting lenalidomide, bortezomib and dexamethasone with an intravenous antibody against a protein her plasma cells express strongly, which is <b>daratumumab</b> against CD38. Regimens like this have pushed median survival from about 18 months before the 2000s to about 8 to 12 years.</p>",
     "table": null,
     "why": [
-     "Rituximab targets CD20, which her plasma cells do not express.",
-     "BCR-ABL is an intracellular kinase in CML, not a surface antibody target.",
-     "Eculizumab blocks complement in paroxysmal nocturnal hemoglobinuria.",
-     "CD103 is a hairy cell leukemia marker.",
-     ""
+     "Myeloma cells have lost CD20, so rituximab has no target.",
+     "",
+     "Obinutuzumab is also anti-CD20, and myeloma cells do not express CD20.",
+     "CD103 marks hairy cell leukemia cells, not plasma cells.",
+     "CD23 is co-expressed with CD5 on CLL cells, not on myeloma cells."
     ],
-    "takeaway": "Myeloma cells are CD38 and CD138 positive and CD19/CD20 negative; transplant-eligible patients get quadruplet induction with an anti-CD38 antibody (daratumumab), an IMiD, a proteasome inhibitor and dexamethasone.",
+    "takeaway": "Myeloma cells are CD38 and CD138 positive and CD19 and CD20 negative, so anti-CD38 antibodies such as daratumumab belong in quadruplet induction and anti-CD20 antibodies do not.",
     "topic": "Myeloma: targeted therapy (CD38)",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Myeloma cells have lost CD20, so rituximab has no target.",
+      "if_right": "CLL or another mature B cell neoplasm that expresses CD20"
+     },
+     {
+      "choice": 2,
+      "why": "Obinutuzumab is also anti-CD20, and myeloma cells do not express CD20.",
+      "if_right": "CD20-positive CLL treated with an anti-CD20 antibody combination"
+     },
+     {
+      "choice": 3,
+      "why": "CD103 marks hairy cell leukemia cells, not plasma cells.",
+      "if_right": "a B cell leukemia co-expressing CD11c, CD25 and CD103"
+     },
+     {
+      "choice": 4,
+      "why": "CD23 is co-expressed with CD5 on CLL cells, not on myeloma cells.",
+      "if_right": "a lymphocytosis of small CD5 and CD23 positive B cells"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of plasma cell disorders, including amyloidosis",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33,
+      45
+     ],
+     "distractors": [
+      14,
+      14,
+      18,
+      6
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +377,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The large urine protein that the dipstick misses is free light chain (Bence Jones protein); the dipstick mainly detects albumin. In myeloma, the clone overproduces light chains that are filtered and damage the kidney, the R in CRAB.</p><p>Cytogenetics set prognosis in myeloma. High-risk abnormalities are del(17p), t(4;14), t(14;16) and gain of 1q; standard-risk abnormalities include hyperdiploidy, t(11;14) and t(6;14). In the Revised International Staging System, high-risk cytogenetics or an elevated LD with advanced disease moves a patient to stage III, with the shortest median survival.</p>",
-    "table": null,
+    "html": "<p>Myeloma clones overproduce <b>free light chains</b> (Bence Jones protein), which are small enough to be filtered and injure the kidney: the R in CRAB. A <b>urine dipstick mainly detects albumin</b>, so a large light chain load can read as trace protein while a 24-hour collection shows grams. That contrast points to light chain injury rather than the glomerular albumin loss of amyloid.</p><p>Prognosis comes from the <b>R-ISS</b>, which combines the ISS stage with <b>cytogenetics</b> and LD. High-risk abnormalities are <b>del(17p)</b>, t(4;14), t(14;16) and gain of 1q; standard-risk ones are hyperdiploidy, t(11;14) and t(6;14). His del(17p) and elevated LD put him in a <b>high-risk group</b> (R-ISS III if his ISS stage is III), where median survival is about 4 years, compared with more than 10 years for R-ISS I.</p>",
+    "table": "<table><thead><tr><th>Group</th><th>Abnormalities</th></tr></thead><tbody><tr><td>High risk</td><td>del(17p), t(4;14), t(14;16), gain of 1q</td></tr><tr><td>Standard risk</td><td>Hyperdiploidy, t(11;14), t(6;14)</td></tr><tr><td>R-ISS III</td><td>ISS III plus high-risk cytogenetics or elevated LD; median survival about 4 years</td></tr><tr><td>R-ISS I</td><td>ISS I, standard-risk cytogenetics and normal LD; median survival over 10 years</td></tr></tbody></table>",
     "why": [
-     "Amyloid nephropathy loses albumin (dipstick positive), and del(17p) is prognostic.",
-     "Albuminuria would show on the dipstick, and del(17p) is high risk, not standard.",
-     "Hypercalcemia can contribute, but his urine is full of free light chains, and del(17p) is unfavorable.",
+     "Amyloid causes nephrotic albuminuria that the dipstick detects, and del(17p) is a high-risk marker.",
+     "Glomerular albumin loss would read strongly on the dipstick, and del(17p) is high risk, not standard.",
+     "Hypercalcemia can impair the kidney, but it does not explain grams of free light chains in the urine, and del(17p) is unfavorable.",
      "",
-     "IgM proteins belong to Waldenström macroglobulinemia, and del(17p) is high risk."
+     "IgM is the Waldenström protein, while his urine protein is free kappa chains, and del(17p) is high risk."
     ],
-    "takeaway": "Myeloma kidney injury comes from filtered free light chains (Bence Jones protein, missed by dipstick); del(17p), t(4;14), t(14;16) and 1q gain are high-risk cytogenetics in R-ISS.",
+    "takeaway": "Filtered free light chains injure the kidney in myeloma and are missed by the albumin-sensing dipstick; del(17p), t(4;14), t(14;16) and gain of 1q are high-risk cytogenetics.",
     "topic": "Myeloma: renal failure and cytogenetic risk",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Amyloid causes nephrotic albuminuria that the dipstick detects, and del(17p) is a high-risk marker.",
+      "if_right": "heavy dipstick-positive albuminuria with a bland sediment and Congo red positive deposits"
+     },
+     {
+      "choice": 1,
+      "why": "Glomerular albumin loss would read strongly on the dipstick, and del(17p) is high risk, not standard.",
+      "if_right": "dipstick-positive nephrotic proteinuria with hyperdiploidy on FISH"
+     },
+     {
+      "choice": 2,
+      "why": "Hypercalcemia can impair the kidney, but it does not explain grams of free light chains in the urine, and del(17p) is unfavorable.",
+      "if_right": "a high calcium with no urine light chains and t(11;14) on FISH"
+     },
+     {
+      "choice": 4,
+      "why": "IgM is the Waldenström protein, while his urine protein is free kappa chains, and del(17p) is high risk.",
+      "if_right": "a monoclonal IgM protein with hyperviscosity and no lytic lesions"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of plasma cell disorders, including amyloidosis",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      29,
+      32
+     ],
+     "distractors": [
+      37,
+      32,
+      29,
+      44
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +447,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>She now meets treatment indications for CLL: progressive marrow failure (hemoglobin under 10 g/dL, platelets under 100 x 10<sup>9</sup>/L) and progressive lymphadenopathy. Modern CLL therapy uses targeted drugs rather than chemotherapy alone, particularly when TP53 is abnormal.</p><p>The lecture's targets: BTK inhibitors (ibrutinib, acalabrutinib) block Bruton tyrosine kinase in B cell receptor signaling; the BCL-2 inhibitor venetoclax blocks the anti-apoptotic protein BCL-2 on the mitochondria, letting the cells die; anti-CD20 antibodies (rituximab, obinutuzumab, ofatumumab) target the surface; PI3K inhibitors and older chemotherapy (chlorambucil, fludarabine, cyclophosphamide) are other options.</p>",
-    "table": null,
+    "html": "<p>CLL cells depend on <b>B cell receptor signaling</b>, which runs through <b>BTK</b> and PI3K, and on the anti-apoptotic mitochondrial protein <b>BCL-2</b> to survive. Modern targeted therapy hits these: BTK inhibitors (<b>ibrutinib</b>, acalabrutinib) block receptor signaling, and the BCL-2 inhibitor <b>venetoclax</b> releases the brake on mitochondrial apoptosis. Anti-CD20 antibodies (rituximab, obinutuzumab, ofatumumab) target the cell surface, and older chemotherapy uses alkylators such as chlorambucil and cyclophosphamide and the purine analog fludarabine, often with rituximab as in FCR.</p><p>She has active disease by iwCLL criteria (hemoglobin under 10 g/dL, platelets under 100,000/µL and enlarging nodes), so treatment starts. The oral drug against a kinase in the B cell receptor pathway is ibrutinib against BTK, and the mitochondrial option is venetoclax against BCL-2.</p>",
+    "table": "<table><thead><tr><th>Class</th><th>Examples</th><th>Target or action</th></tr></thead><tbody><tr><td>Anti-CD20 antibodies</td><td>Rituximab, obinutuzumab, ofatumumab</td><td>CD20 on the B cell surface</td></tr><tr><td>BTK inhibitors</td><td>Ibrutinib, acalabrutinib</td><td>B cell receptor signaling kinase</td></tr><tr><td>BCL-2 inhibitor</td><td>Venetoclax</td><td>Anti-apoptotic mitochondrial protein</td></tr><tr><td>Older chemotherapy</td><td>Chlorambucil, cyclophosphamide, fludarabine</td><td>DNA damage or purine analog</td></tr></tbody></table>",
     "why": [
-     "Ibrutinib does not target CD20, and venetoclax does not target PI3K.",
-     "Imatinib inhibits BCR-ABL, and rituximab targets CD20.",
+     "Ibrutinib blocks BTK, not CD20, and venetoclax blocks BCL-2, not PI3K.",
+     "Imatinib inhibits BCR-ABL, and rituximab is an anti-CD20 antibody, not a BCL-2 inhibitor.",
      "",
-     "Cladribine and fludarabine are purine analogs that block DNA synthesis.",
-     "Ruxolitinib inhibits JAK1/JAK2, and daratumumab targets CD38."
+     "Cladribine and fludarabine are purine analogs that disrupt DNA synthesis, not kinase or BCL-2 inhibitors.",
+     "Ruxolitinib is a JAK inhibitor and daratumumab an anti-CD38 antibody, so neither pairing fits."
     ],
-    "takeaway": "Targeted CLL therapy: BTK inhibitors (ibrutinib, acalabrutinib), the BCL-2 inhibitor venetoclax, anti-CD20 antibodies (rituximab, obinutuzumab) and PI3K inhibitors.",
+    "takeaway": "In CLL, ibrutinib blocks BTK in B cell receptor signaling and venetoclax blocks BCL-2 to restore mitochondrial apoptosis.",
     "topic": "CLL: targeted therapy",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ibrutinib blocks BTK, not CD20, and venetoclax blocks BCL-2, not PI3K.",
+      "if_right": "the drugs were rituximab against CD20 and idelalisib against PI3K-delta"
+     },
+     {
+      "choice": 1,
+      "why": "Imatinib inhibits BCR-ABL, and rituximab is an anti-CD20 antibody, not a BCL-2 inhibitor.",
+      "if_right": "the patient had CML treated with imatinib against BCR-ABL"
+     },
+     {
+      "choice": 3,
+      "why": "Cladribine and fludarabine are purine analogs that disrupt DNA synthesis, not kinase or BCL-2 inhibitors.",
+      "if_right": "hairy cell leukemia treated with cladribine, or older CLL chemoimmunotherapy with fludarabine"
+     },
+     {
+      "choice": 4,
+      "why": "Ruxolitinib is a JAK inhibitor and daratumumab an anti-CD38 antibody, so neither pairing fits.",
+      "if_right": "multiple myeloma treated with daratumumab against CD38"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      14,
+      45,
+      14,
+      33
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +516,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>He has CLL with lymphocytosis only, which is Rai stage 0 (stages climb with lymphadenopathy, organomegaly, anemia below 11 g/dL and platelets below 100 x 10<sup>9</sup>/L). CLL is indolent and mostly considered incurable, and treating early disease does not improve survival.</p><p>The lecture's rule is that CLL is treated only when active disease is present: progressive marrow failure, massive or symptomatic nodes or spleen, rapid lymphocyte doubling (under 6 months), autoimmune cytopenias poorly responsive to steroids, symptomatic extranodal disease, or constitutional (B) symptoms. He has none, so observation is appropriate.</p>",
-    "table": null,
+    "html": "<p>CLL is <b>indolent and mostly considered incurable</b>, so treatment is reserved for <b>active disease</b> as defined by the iwCLL indications: progressive marrow failure (hemoglobin under 10 g/dL or platelets under 100 x 10<sup>9</sup>/L), massive, progressive or symptomatic lymphadenopathy or splenomegaly, progressive lymphocytosis (a 50% rise in 2 months or doubling time under 6 months), autoimmune cytopenias poorly responsive to steroids, symptomatic extranodal disease, and constitutional (<b>B</b>) symptoms. The Rai system stages disease from 0 (lymphocytosis only) through IV (thrombocytopenia).</p><p>This man has <b>Rai stage 0</b> disease: a clonal lymphocytosis with normal hemoglobin and platelets, no nodes, no spleen, no symptoms, and counts unchanged over 6 months. He meets <b>no treatment indication</b>, so the plan is <b>observation</b> with periodic counts and examination, starting therapy only if an indication appears.</p>",
+    "table": "<table><thead><tr><th>Rai stage</th><th>Defining finding (with lymphocytosis)</th></tr></thead><tbody><tr><td>0</td><td>Lymphocytosis only (clonal B cells over 5,000/µL)</td></tr><tr><td>I</td><td>Lymphadenopathy</td></tr><tr><td>II</td><td>Splenomegaly and/or hepatomegaly</td></tr><tr><td>III</td><td>Anemia, Hb under 11 g/dL</td></tr><tr><td>IV</td><td>Thrombocytopenia, platelets under 100 x 10<sup>9</sup>/L</td></tr></tbody></table>",
     "why": [
-     "Targeted therapy is reserved for active disease, and early treatment of stage 0 CLL is not indicated.",
-     "Chemoimmunotherapy is for active disease, not stable stage 0.",
-     "Transplant is not used for early, asymptomatic CLL.",
-     "Splenectomy has no role in someone without splenomegaly.",
+     "A BTK inhibitor is for active disease, and he meets no iwCLL indication.",
+     "Chemoimmunotherapy is likewise reserved for active disease, which he does not have.",
+     "Transplant is reserved for selected patients with advanced or refractory disease, not stage 0.",
+     "Splenectomy addresses a large or symptomatic spleen, and his spleen is not enlarged.",
      ""
     ],
-    "takeaway": "CLL is treated only for active disease (iwCLL: marrow failure, bulky or symptomatic nodes or spleen, lymphocyte doubling under 6 months, steroid-refractory autoimmune cytopenias, extranodal disease, B symptoms); otherwise observe.",
+    "takeaway": "CLL is treated only for active disease by iwCLL criteria; asymptomatic Rai stage 0 lymphocytosis is observed.",
     "topic": "CLL: when to treat",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A BTK inhibitor is for active disease, and he meets no iwCLL indication.",
+      "if_right": "progressive lymphadenopathy with hemoglobin under 10 g/dL or platelets under 100,000/µL"
+     },
+     {
+      "choice": 1,
+      "why": "Chemoimmunotherapy is likewise reserved for active disease, which he does not have.",
+      "if_right": "B symptoms or a lymphocyte count doubling in under 6 months in a fit patient"
+     },
+     {
+      "choice": 2,
+      "why": "Transplant is reserved for selected patients with advanced or refractory disease, not stage 0.",
+      "if_right": "relapsed high-risk disease after several lines of therapy in a fit younger patient"
+     },
+     {
+      "choice": 3,
+      "why": "Splenectomy addresses a large or symptomatic spleen, and his spleen is not enlarged.",
+      "if_right": "a massive symptomatic spleen that remained the main problem after drug therapy"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      10,
+      11
+     ],
+     "distractors": [
+      14,
+      14,
+      11,
+      11
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,18 +586,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A falling hemoglobin with reticulocytosis, high LD and indirect bilirubin, low haptoglobin and spherocytes is hemolysis, not marrow failure. Marrow infiltration would give a low reticulocyte count and usually falling platelets too.</p><p>CLL disturbs immune regulation, and autoimmune cytopenias are common: autoimmune hemolytic anemia in about 5 to 10% and immune thrombocytopenia in about 2 to 5% of patients. A positive direct antiglobulin test confirms antibody-coated red cells. If it responds poorly to steroids, it becomes an indication to treat the CLL itself.</p>",
+    "html": "<p>CLL disturbs immune regulation, and <b>autoimmune cytopenias</b> are common: <b>autoimmune hemolytic anemia</b> in about 5 to 10% of patients and immune thrombocytopenia in about 2 to 5%. They become iwCLL treatment indications when they respond poorly to steroids. The first step with a falling hemoglobin in CLL is to separate destruction from failed production: <b>hemolysis</b> gives reticulocytosis, high LD and indirect bilirubin, low haptoglobin and, in warm AIHA, spherocytes, while marrow infiltration gives low reticulocytes and usually other cytopenias.</p><p>His hemoglobin fell quickly with high reticulocytes, hemolysis markers and many spherocytes, while platelets held steady. That pattern is immune destruction, and a <b>positive direct antiglobulin test for IgG</b> on his red cells would confirm warm autoimmune hemolytic anemia.</p>",
     "table": null,
     "why": [
-     "Marrow replacement causes anemia with low reticulocytes, not hemolysis with spherocytes.",
-     "CD55/CD59 loss is paroxysmal nocturnal hemoglobinuria, which is Coombs negative and unrelated to CLL.",
+     "Marrow replacement causes underproduction with low reticulocytes and falling platelets, while he has reticulocytosis and stable platelets.",
+     "Loss of CD55 and CD59 points to PNH, a DAT-negative complement hemolysis not tied to CLL.",
      "",
-     "BCR-ABL defines chronic myeloid leukemia.",
-     "B12 deficiency causes macrocytic anemia with low reticulocytes, not spherocytic hemolysis."
+     "BCR-ABL defines CML, which expands myeloid cells rather than causing spherocytic hemolysis.",
+     "B12 deficiency causes macrocytic, ineffective erythropoiesis with low reticulocytes, not spherocytes and reticulocytosis."
     ],
-    "takeaway": "CLL causes autoimmune cytopenias (AIHA 5 to 10%, ITP 2 to 5%); steroid-refractory autoimmune cytopenia is an indication to treat CLL.",
+    "takeaway": "Autoimmune hemolytic anemia complicates 5 to 10% of CLL; reticulocytosis, hemolysis markers and spherocytes with a positive IgG DAT separate it from marrow infiltration.",
     "topic": "CLL: autoimmune hemolytic anemia",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Marrow replacement causes underproduction with low reticulocytes and falling platelets, while he has reticulocytosis and stable platelets.",
+      "if_right": "low reticulocytes with falling hemoglobin and platelets as CLL fills the marrow"
+     },
+     {
+      "choice": 1,
+      "why": "Loss of CD55 and CD59 points to PNH, a DAT-negative complement hemolysis not tied to CLL.",
+      "if_right": "DAT-negative intravascular hemolysis with hemoglobinuria and thrombosis in a younger adult"
+     },
+     {
+      "choice": 3,
+      "why": "BCR-ABL defines CML, which expands myeloid cells rather than causing spherocytic hemolysis.",
+      "if_right": "a high white count with the full spectrum of myeloid cells and splenomegaly"
+     },
+     {
+      "choice": 4,
+      "why": "B12 deficiency causes macrocytic, ineffective erythropoiesis with low reticulocytes, not spherocytes and reticulocytosis.",
+      "if_right": "macrocytic anemia with hypersegmented neutrophils and a low reticulocyte count"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      10,
+      12,
+      45,
+      10
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -290,18 +655,60 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Massive splenomegaly without nodes, pancytopenia with infections, a dry tap with fried egg cells and reticulin fibrosis, and CD11c, CD25 and CD103 positive, TRAP positive B cells define hairy cell leukemia, a disorder mainly of middle-aged men (male to female about 4:1).</p><p>Its pathognomonic finding is a BRAF V600E point mutation, present in virtually all patients. The disease is indolent and responds extremely well to single-agent purine analogs: cladribine and pentostatin, which block DNA synthesis, give response rates of about 75 to 100%, with most patients achieving long-term complete remission. Rituximab and the BRAF inhibitor vemurafenib are other options, especially at relapse.</p>",
-    "table": null,
+    "html": "<p><b>Hairy cell leukemia</b> is an uncommon, indolent B cell leukemia of middle-aged men (male to female about 4:1, average age 50 to 55). It infiltrates the marrow, blood and <b>splenic red pulp</b>, so patients present with splenomegaly (abdominal fullness), pancytopenia and infections, and lymphadenopathy is not prominent. The marrow shows a diffuse <b>fried egg</b> infiltrate with marked reticulin fibrosis that causes a <b>dry tap</b>. The cells express B cell markers plus <b>CD11c, CD25 and CD103</b> and stain for TRAP.</p><p>Its pathognomonic genetic finding is the <b>BRAF V600E</b> point mutation, present in virtually all patients. HCL responds extremely well to single-agent <b>purine analogs</b>: cladribine and pentostatin give response rates of about 75 to 100% and long-term complete remissions in most patients. Vemurafenib, a BRAF V600E inhibitor, is used in relapsed disease, and rituximab alone is less effective.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>Target</th><th>Response rate</th></tr></thead><tbody><tr><td>Cladribine</td><td>DNA synthesis (purine analog)</td><td>About 75 to 100%</td></tr><tr><td>Pentostatin</td><td>DNA synthesis (purine analog)</td><td>About 75 to 100%</td></tr><tr><td>Rituximab</td><td>CD20</td><td>About 35 to 50% alone</td></tr><tr><td>Vemurafenib</td><td>BRAF V600E</td><td>About 85 to 90% (relapsed)</td></tr></tbody></table>",
     "why": [
-     "BCR-ABL and tyrosine kinase inhibitors belong to chronic myeloid leukemia.",
-     "JAK2 mutations and JAK inhibitors belong to the myeloproliferative neoplasms.",
-     "MYD88 L265P is found in Waldenström macroglobulinemia, where plasmapheresis treats hyperviscosity.",
+     "BCR-ABL defines CML, and a tyrosine kinase inhibitor is not the treatment for HCL.",
+     "JAK2 V617F marks myeloproliferative neoplasms, not a TRAP-positive B cell leukemia.",
+     "MYD88 L265P marks Waldenström macroglobulinemia, and plasmapheresis treats IgM hyperviscosity, not HCL.",
      "",
-     "Del(17p) is a high-risk myeloma or CLL finding, and anti-CD38 antibodies target plasma cells."
+     "del(17p) is a high-risk myeloma abnormality, and anti-CD38 antibodies target plasma cells, which these cells are not."
     ],
-    "takeaway": "Hairy cell leukemia carries BRAF V600E in virtually all patients and achieves long-term complete remission with single-agent purine analogs (cladribine, pentostatin).",
+    "takeaway": "Hairy cell leukemia (CD11c, CD25, CD103 and TRAP positive, dry tap, massive spleen) carries BRAF V600E in virtually all patients and goes into long-term remission with purine analogs such as cladribine.",
     "topic": "Hairy cell leukemia: BRAF and treatment",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "BCR-ABL defines CML, and a tyrosine kinase inhibitor is not the treatment for HCL.",
+      "if_right": "a markedly high white count with the full myeloid spectrum and a 9;22 translocation"
+     },
+     {
+      "choice": 1,
+      "why": "JAK2 V617F marks myeloproliferative neoplasms, not a TRAP-positive B cell leukemia.",
+      "if_right": "a clonal myeloid disorder with erythrocytosis or marrow fibrosis from myeloid cells"
+     },
+     {
+      "choice": 2,
+      "why": "MYD88 L265P marks Waldenström macroglobulinemia, and plasmapheresis treats IgM hyperviscosity, not HCL.",
+      "if_right": "a monoclonal IgM protein with hyperviscosity and a lymphoplasmacytic marrow infiltrate"
+     },
+     {
+      "choice": 4,
+      "why": "del(17p) is a high-risk myeloma abnormality, and anti-CD38 antibodies target plasma cells, which these cells are not.",
+      "if_right": "a CD38 and CD138 positive myeloma with lytic lesions and high-risk cytogenetics"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of hairy cell leukemia",
+    "slides": {
+     "stem": [
+      18,
+      19,
+      20
+     ],
+     "answer": [
+      21,
+      22
+     ],
+     "distractors": [
+      45,
+      45,
+      44,
+      32
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -320,18 +727,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Nephrotic-range proteinuria with a bland sediment, a restrictive cardiomyopathy with diastolic dysfunction and elevated cardiac markers, orthostatic hypotension, macroglossia and periorbital purpura, with a monoclonal lambda light chain, is AL (light chain) amyloidosis. A plasma cell clone produces misfolded light chains, more often lambda than kappa, that deposit in organs and cause progressive, often irreversible damage.</p><p>An abdominal fat pad aspirate is a good first screening biopsy. The diagnostic hallmark is Congo red staining with apple-green birefringence under polarized light, and mass spectrometry types the amyloid protein. The lecture stresses that AL amyloidosis is a medical emergency: rapid treatment (daratumumab with bortezomib, cyclophosphamide and dexamethasone) and a fast hematologic response drive survival, especially with cardiac involvement.</p>",
+    "html": "<p><b>AL (light chain) amyloidosis</b> is an immunoglobulin deposition disorder: a plasma cell clone makes misfolded light chains, usually <b>lambda</b>, that deposit as amyloid and cause progressive, often irreversible organ damage, so it is treated as a medical emergency. The kidney shows <b>nephrotic-range proteinuria</b> with a bland sediment, the heart a <b>restrictive cardiomyopathy</b> with diastolic dysfunction and elevated NT-proBNP and troponin, the autonomic nerves orthostatic hypotension, and the soft tissues <b>macroglossia and periorbital purpura</b>. Diagnosis is often delayed 6 to 12 months because the symptoms are nonspecific.</p><p>This man has all of these with a small lambda light chain. Amyloid is confirmed by <b>Congo red staining with apple-green birefringence</b> under polarized light, often first on a surrogate biopsy such as abdominal fat, and the protein is typed by mass spectrometry. First-line treatment is daratumumab, bortezomib, cyclophosphamide and dexamethasone, and a rapid response greatly improves survival.</p>",
     "table": null,
     "why": [
-     "Iron deposition is hemosiderosis from chronic transfusion, not light chain deposition.",
-     "Plasma cell sheets with Russell bodies describe the marrow in myeloma, not a fat pad.",
+     "Prussian blue marks iron, as in transfusion hemosiderosis, not light chain deposits.",
+     "Sheets of clonal plasma cells are a marrow finding in myeloma; fat pad amyloid is acellular deposited protein.",
      "",
-     "Fried egg cells with reticulin fibrosis describe hairy cell leukemia in the marrow.",
-     "Teardrop cells are a blood finding in myelofibrosis."
+     "Fried egg cells with reticulin fibrosis describe the marrow in hairy cell leukemia.",
+     "Teardrop cells are a blood smear finding of a fibrotic marrow, not an amyloid stain."
     ],
-    "takeaway": "AL amyloidosis (lambda more than kappa): nephrotic syndrome, restrictive cardiomyopathy, orthostasis, neuropathy, macroglossia, periorbital purpura; diagnosed by Congo red apple-green birefringence and treated urgently.",
+    "takeaway": "AL amyloidosis (lambda more often than kappa) causes nephrotic proteinuria, restrictive cardiomyopathy, macroglossia and periorbital purpura, and is confirmed by Congo red staining with apple-green birefringence.",
     "topic": "AL amyloidosis",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Prussian blue marks iron, as in transfusion hemosiderosis, not light chain deposits.",
+      "if_right": "a chronically transfused patient with heart, liver and pancreas iron overload"
+     },
+     {
+      "choice": 1,
+      "why": "Sheets of clonal plasma cells are a marrow finding in myeloma; fat pad amyloid is acellular deposited protein.",
+      "if_right": "a marrow biopsy in a patient with CRAB features and an M spike"
+     },
+     {
+      "choice": 3,
+      "why": "Fried egg cells with reticulin fibrosis describe the marrow in hairy cell leukemia.",
+      "if_right": "a dry-tap marrow in a middle-aged man with massive splenomegaly and pancytopenia"
+     },
+     {
+      "choice": 4,
+      "why": "Teardrop cells are a blood smear finding of a fibrotic marrow, not an amyloid stain.",
+      "if_right": "a peripheral smear from a patient with marrow fibrosis"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of plasma cell disorders, including amyloidosis",
+    "slides": {
+     "stem": [
+      36,
+      37
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      36,
+      27,
+      18,
+      39
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -350,18 +797,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A monoclonal IgM protein with a lymphoplasmacytic marrow infiltrate, nodes and spleen, and no lytic lesions, hypercalcemia or renal failure is Waldenström macroglobulinemia (lymphoplasmacytic lymphoma). Over 90% carry the MYD88 L265P mutation. Unlike myeloma, it does not cause lytic bone lesions or hypercalcemia.</p><p>IgM is a large pentamer, and in high concentration it makes the blood viscous. Blurred vision, headache, dizziness, mucosal bleeding and dilated retinal veins are hyperviscosity syndrome, which occurs in about 30% of patients. Because the problem is a large molecule in the plasma, therapeutic plasmapheresis removes it quickly while the underlying clone is treated.</p>",
+    "html": "<p><b>Waldenström macroglobulinemia</b> (lymphoplasmacytic lymphoma) is an indolent lymphoma whose clone of small lymphocytes, plasmacytoid lymphocytes and plasma cells makes a monoclonal <b>IgM</b>; over 90% carry <b>MYD88 L265P</b>. Unlike myeloma it does not cause lytic lesions, hypercalcemia or prominent renal failure. Because IgM is a large <b>pentamer</b>, excess IgM raises serum viscosity, and about 30% develop <b>hyperviscosity syndrome</b>: blurred or double vision, headache, dizziness, hearing changes, confusion, nosebleeds or gum bleeding and shortness of breath.</p><p>This man has blurred vision, headaches, dizziness, nosebleeds and engorged retinal veins with a large IgM kappa protein, so the urgent problem is viscosity, not tumor bulk. <b>Plasmapheresis</b> removes the IgM from the circulation and relieves symptoms quickly, and treatment of the clone follows.</p>",
     "table": null,
     "why": [
      "",
-     "Local radiation would not reduce the circulating IgM causing his symptoms.",
-     "Phlebotomy treats hyperviscosity from a high red cell mass in polycythemia vera; he is anemic.",
-     "He has no lytic lesions or hypercalcemia, which distinguishes this from myeloma.",
-     "Transfusing red cells would raise viscosity further."
+     "Radiation shrinks one node but does not lower the circulating IgM causing his symptoms.",
+     "Phlebotomy treats viscosity from too many red cells, while he is anemic and his viscosity comes from IgM.",
+     "Bisphosphonates treat bone resorption, and Waldenström causes no lytic lesions or hypercalcemia.",
+     "Transfusion adds red cells and volume to blood that is already too viscous, and anemia is not driving his symptoms."
     ],
-    "takeaway": "Waldenström macroglobulinemia: IgM monoclonal protein, lymphoplasmacytic infiltrate, MYD88 L265P, no lytic lesions; hyperviscosity (30%) is treated with plasmapheresis.",
+    "takeaway": "Waldenström macroglobulinemia makes pentameric IgM that causes hyperviscosity (vision changes, headache, bleeding) in about 30% of patients, treated urgently with plasmapheresis.",
     "topic": "Waldenström macroglobulinemia: hyperviscosity",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Radiation shrinks one node but does not lower the circulating IgM causing his symptoms.",
+      "if_right": "a single bulky node compressing a nearby structure"
+     },
+     {
+      "choice": 2,
+      "why": "Phlebotomy treats viscosity from too many red cells, while he is anemic and his viscosity comes from IgM.",
+      "if_right": "a high hematocrit from polycythemia causing headaches and blurred vision"
+     },
+     {
+      "choice": 3,
+      "why": "Bisphosphonates treat bone resorption, and Waldenström causes no lytic lesions or hypercalcemia.",
+      "if_right": "multiple myeloma with lytic lesions and hypercalcemia"
+     },
+     {
+      "choice": 4,
+      "why": "Transfusion adds red cells and volume to blood that is already too viscous, and anemia is not driving his symptoms.",
+      "if_right": "symptomatic anemia without hyperviscosity in a marrow-infiltrating lymphoma"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of Waldenström macroglobulinemia/ lymphoplasmacytic lymphoma",
+    "slides": {
+     "stem": [
+      41,
+      44
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      44,
+      44,
+      23,
+      44
+     ]
+    },
+    "deck": "19 Immunoproliferative Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

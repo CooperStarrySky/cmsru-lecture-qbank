@@ -20,20 +20,66 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A low automated platelet count in a person with no bleeding history and a smear showing platelet clumps and platelet satellitism (platelets adhering around neutrophils) is pseudothrombocytopenia, an artifactual decrease. The analyzer counts clumps as single large cells or misses them, so the count is falsely low.</p><p>It is caused by inadequate anticoagulant or mixing, cold agglutinins, or most often EDTA-dependent agglutinins (about 0.1 percent of patients), antibodies that bind platelets only in EDTA. Redrawing the sample in a sodium citrate tube gives the true count and prevents unnecessary treatment.</p>",
+    "html": "<p>A low platelet count on a machine is not always a real thrombocytopenia. <b>Pseudothrombocytopenia</b> is an artifactual decrease caused by inadequate anticoagulant or mixing, by <b>EDTA-dependent agglutinins</b> (about 0.1 percent of patients) or by cold platelet agglutinins. The platelets are present but stuck together, so the counter misses them, and the smear shows <b>platelet clumps</b> or <b>platelet satellitism</b>, platelets ringed around neutrophils. The fix is to <b>redraw the sample in a sodium citrate tube</b>, which avoids the EDTA reaction. This healthy man has a count of 38,000/uL from a lavender EDTA tube, no bleeding history at all, and both clumping and satellitism on review, so the count should be repeated before any workup or treatment. Treating the number alone would expose him to steroids, a marrow biopsy or transfusion for a disorder he does not have.</p>",
     "table": null,
     "why": [
-     "Treating ITP requires a real thrombocytopenia; this count is an artifact of EDTA clumping.",
-     "A marrow biopsy is not needed when the smear explains the low count as clumping.",
-     "Transfusion would treat a number, not a patient; his true count is probably normal.",
+     "Nothing suggests ITP: he has no bleeding, and the smear shows the platelets are there, only clumped.",
+     "A marrow biopsy looks for decreased production, which an artifact on a clumped sample does not need.",
+     "Transfusing to fix an artifactual number exposes him to risk with no benefit.",
      "",
-     "He has had no heparin exposure, and HIT does not cause clumping artifacts on the smear."
+     "He has had no heparin, so heparin-PF4 antibody testing has no basis."
     ],
-    "takeaway": "Pseudothrombocytopenia is an artifactually low count from EDTA-dependent platelet clumping or satellitism; redraw in a sodium citrate tube.",
+    "takeaway": "Pseudothrombocytopenia is a falsely low count from EDTA-dependent platelet clumping or satellitism in an asymptomatic patient; redraw in a sodium citrate tube before any workup.",
     "topic": "Pseudothrombocytopenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nothing suggests ITP: he has no bleeding, and the smear shows the platelets are there, only clumped.",
+      "if_right": "an isolated low count confirmed in a citrate tube with large platelets and petechiae"
+     },
+     {
+      "choice": 1,
+      "why": "A marrow biopsy looks for decreased production, which an artifact on a clumped sample does not need.",
+      "if_right": "a low count confirmed on redraw with other cytopenias suggesting marrow failure or infiltration"
+     },
+     {
+      "choice": 2,
+      "why": "Transfusing to fix an artifactual number exposes him to risk with no benefit.",
+      "if_right": "a confirmed count under 10,000/uL with active bleeding before urgent surgery"
+     },
+     {
+      "choice": 4,
+      "why": "He has had no heparin, so heparin-PF4 antibody testing has no basis.",
+      "if_right": "a postoperative patient on heparin whose count fell over 50 percent on day 5 to 10"
+     }
+    ],
+    "objective": "Recognize pseudothrombocytopenia as an artifactual low count from EDTA-dependent agglutinins, platelet clumping or satellitism, and redraw in a sodium citrate tube",
+    "slides": {
+     "stem": [
+      10,
+      11
+     ],
+     "answer": [
+      10
+     ],
+     "distractors": [
+      16,
+      9,
+      6,
+      18
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec27/q01_fig.jpg",
+     "slide": 11,
+     "caption": "Left: platelets clumped together between red cells. Right: platelet satellitism, platelets ringed around neutrophils. Both make an EDTA count read falsely low."
+    }
+   ]
   },
   {
    "id": "heme-w04-lec27-q02",
@@ -50,18 +96,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Isolated thrombocytopenia with large platelets and an otherwise normal blood count and smear in a child after a viral illness is immune thrombocytopenia (ITP). IgG autoantibodies bind platelets (and megakaryocytes), and splenic macrophages destroy the coated platelets; T cell-mediated destruction also contributes. The marrow responds with normal to increased megakaryocytes, which release large young platelets.</p><p>In children ITP is usually self-limited and often managed conservatively. In adults it tends to be chronic and relapsing. First-line therapy, when needed, is corticosteroids or intravenous immunoglobulin.</p>",
+    "html": "<p><b>Immune thrombocytopenia (ITP)</b> is autoimmune destruction of platelets: <b>IgG autoantibodies</b> coat platelets and megakaryocytes, and <b>splenic macrophages</b> remove them, with a T cell-mediated contribution as well. It can be idiopathic or secondary to lupus, lymphoma, infections such as HIV, or drugs. The blood shows an <b>isolated thrombocytopenia with large platelets</b>, and the marrow has normal to increased megakaryocytes because production is trying to keep up. The clinical course depends on age: in <b>children it is self-limited and post-viral</b>, while in adults it is chronic and relapsing. This 5-year-old developed petechiae 2 weeks after a viral illness, with a normal hemoglobin, white count and spleen and large platelets on smear, which is classic childhood ITP. Management in children is often conservative, with corticosteroids or IVIg first-line when treatment is needed.</p>",
     "table": null,
     "why": [
-     "Marrow failure would lower other cell lines and produce small, not large, platelets.",
-     "Shiga toxin causes hemolytic uremic syndrome, with schistocytes, anemia and renal failure.",
+     "Marrow failure would lower other lines and the platelets would not be large; ITP marrow has normal to increased megakaryocytes.",
+     "Shiga toxin injury causes HUS, with schistocytes, anemia and renal failure, none of which she has.",
      "",
-     "ADAMTS13 deficiency causes TTP, with schistocytes and hemolytic anemia; her red cells are normal.",
-     "Microthrombi with consumption describe DIC or TTP, which cause schistocytes; she is well and has normal red cells."
+     "ADAMTS13 loss causes TTP, with microangiopathic hemolysis and schistocytes, but her red cells are normal.",
+     "Consumption in microthrombi (DIC) comes with prolonged PT/PTT and a sick, septic patient, not a well child."
     ],
-    "takeaway": "ITP is IgG-mediated splenic destruction of platelets causing isolated thrombocytopenia with large platelets; in children it is usually post-viral and self-limited.",
+    "takeaway": "ITP is IgG-mediated splenic removal of platelets causing isolated thrombocytopenia with large platelets; in children it is usually post-viral and self-limited, in adults chronic and relapsing.",
     "topic": "Immune thrombocytopenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Marrow failure would lower other lines and the platelets would not be large; ITP marrow has normal to increased megakaryocytes.",
+      "if_right": "pancytopenia with an empty marrow in aplastic anemia"
+     },
+     {
+      "choice": 1,
+      "why": "Shiga toxin injury causes HUS, with schistocytes, anemia and renal failure, none of which she has.",
+      "if_right": "a child with bloody diarrhea, schistocytes and falling urine output"
+     },
+     {
+      "choice": 3,
+      "why": "ADAMTS13 loss causes TTP, with microangiopathic hemolysis and schistocytes, but her red cells are normal.",
+      "if_right": "an adult with fever, confusion, schistocytes and very high LDH"
+     },
+     {
+      "choice": 4,
+      "why": "Consumption in microthrombi (DIC) comes with prolonged PT/PTT and a sick, septic patient, not a well child.",
+      "if_right": "a septic patient with schistocytes, prolonged PT and PTT and high D-dimers"
+     }
+    ],
+    "objective": "Describe the mechanism, clinical course and morphology of immune thrombocytopenia (ITP)",
+    "slides": {
+     "stem": [
+      14,
+      15
+     ],
+     "answer": [
+      12,
+      14
+     ],
+     "distractors": [
+      9,
+      32,
+      27,
+      33
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +167,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>This is immune heparin-induced thrombocytopenia with thrombosis. Stopping all heparin removes the trigger, but antibody-activated platelets keep the patient highly prothrombotic, so the risk of new clots persists after heparin is stopped.</p><p>Patients therefore need anticoagulation with a non-heparin agent: a direct thrombin inhibitor (argatroban, bivalirudin, dabigatran) or a factor Xa inhibitor (apixaban, rivaroxaban, fondaparinux). Low molecular weight heparin is still heparin and can cross-react; it must be avoided along with every other heparin source, such as heparin flushes.</p>",
+    "html": "<p>In immune HIT the antibodies activate platelets, so the patient remains <b>at high risk of thrombosis</b> even after the heparin is stopped. Management therefore has two parts: <b>discontinue all heparin</b>, and <b>anticoagulate with a non-heparin agent</b>. The options are <b>direct thrombin inhibitors</b> (argatroban, bivalirudin, dabigatran) or <b>factor Xa inhibitors</b> (apixaban, rivaroxaban, fondaparinux). Low molecular weight heparin is still heparin and can sustain the reaction, although immune HIT is less common with it than with unfractionated heparin. This man has a positive heparin-PF4 antibody test, a platelet fall of more than 50 percent on day 7 and a new arterial clot, so after stopping the infusion he needs argatroban or another non-heparin anticoagulant. Doing nothing leaves an ongoing clotting drive untreated.</p>",
     "table": null,
     "why": [
-     "The problem is platelet activation and thrombosis, not bleeding; transfused platelets can add fuel to clotting.",
-     "Low molecular weight heparin is still heparin and must be stopped along with all other heparin.",
-     "The thrombotic risk persists after heparin is stopped, so he needs a non-heparin anticoagulant.",
-     "Warfarin alone is not the slides' choice here; the recommended agents are direct thrombin or factor Xa inhibitors.",
+     "Platelets are being activated into clots, not lost to bleeding, so transfusing them does not address the danger.",
+     "LMWH is still heparin and can keep the HIT reaction going.",
+     "The thrombotic risk persists after heparin stops, so leaving him without anticoagulation is unsafe.",
+     "The listed non-heparin options are direct thrombin and factor Xa inhibitors; warfarin alone is not among them.",
      ""
     ],
-    "takeaway": "Immune HIT is managed by stopping all heparin and anticoagulating with a non-heparin agent: a direct thrombin inhibitor (argatroban, bivalirudin, dabigatran) or a factor Xa inhibitor.",
+    "takeaway": "Immune HIT is managed by stopping all heparin, including LMWH, and anticoagulating with a non-heparin agent: a direct thrombin inhibitor (argatroban, bivalirudin, dabigatran) or a factor Xa inhibitor.",
     "topic": "Managing immune HIT",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Platelets are being activated into clots, not lost to bleeding, so transfusing them does not address the danger.",
+      "if_right": "a patient bleeding with a platelet count under 10,000/uL from marrow failure"
+     },
+     {
+      "choice": 1,
+      "why": "LMWH is still heparin and can keep the HIT reaction going.",
+      "if_right": "a patient needing DVT prophylaxis who has no history of HIT"
+     },
+     {
+      "choice": 2,
+      "why": "The thrombotic risk persists after heparin stops, so leaving him without anticoagulation is unsafe.",
+      "if_right": "mild type I HIT with no clot, which recovers on its own"
+     },
+     {
+      "choice": 3,
+      "why": "The listed non-heparin options are direct thrombin and factor Xa inhibitors; warfarin alone is not among them.",
+      "if_right": "long-term anticoagulation in a patient with no active HIT"
+     }
+    ],
+    "objective": "Manage immune heparin-induced thrombocytopenia by stopping all heparin and anticoagulating with a non-heparin agent",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      23
+     ],
+     "distractors": [
+      23,
+      20,
+      23,
+      23
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +236,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Glycoprotein IIb/IIIa binds fibrinogen to link platelets together (aggregation) and drives clot retraction. Agonists such as ADP, collagen and epinephrine all work through it, so when it is defective, aggregation fails with every agonist except ristocetin, which causes agglutination through vWF and GPIb instead. Child 1 has Glanzmann thrombasthenia: normal count, abnormal aggregation (except ristocetin), abnormal clot retraction.</p><p>Glycoprotein Ib binds von Willebrand factor for adhesion. Ristocetin tests exactly that interaction, so a GPIb defect gives abnormal ristocetin-induced aggregation while other agonists work. Child 2 has Bernard-Soulier syndrome, which also shows mild thrombocytopenia with large platelets. Both are autosomal recessive with variable severity.</p>",
-    "table": "<table><tr><th></th><th>Glanzmann</th><th>Bernard-Soulier</th></tr><tr><td>Receptor</td><td>GPIIb/IIIa (fibrinogen)</td><td>GPIb (vWF)</td></tr><tr><td>Count and size</td><td>Normal</td><td>Mildly low, large</td></tr><tr><td>Ristocetin</td><td>Normal</td><td>Abnormal</td></tr><tr><td>Other agonists</td><td>Abnormal</td><td>Normal</td></tr></table>",
+    "html": "<p>Platelets stick to injured vessels through <b>GPIb binding von Willebrand factor</b> (adhesion) and then link to one another through <b>GPIIb/IIIa binding fibrinogen</b> (aggregation). Both inherited defects are autosomal recessive with prolonged bleeding times, and the lab pattern tells them apart. In <b>Glanzmann thrombasthenia</b> (defective GPIIb/IIIa) the count is normal, aggregation fails with every agonist <b>except ristocetin</b>, and clot retraction is abnormal. In <b>Bernard-Soulier syndrome</b> (defective GPIb) there is <b>mild thrombocytopenia with large platelets</b> and <b>abnormal ristocetin-induced aggregation</b>, because ristocetin works through vWF binding to GPIb. Child 1 has a normal count, absent aggregation to ADP, collagen and epinephrine with normal ristocetin and poor clot retraction, so GPIIb/IIIa is defective. Child 2 has large platelets, a mildly low count and an abnormal ristocetin response only, so GPIb is defective.</p>",
+    "table": "<table><tr><th></th><th>Glanzmann</th><th>Bernard-Soulier</th></tr><tr><td>Receptor</td><td>GPIIb/IIIa (fibrinogen)</td><td>GPIb (vWF)</td></tr><tr><td>Step impaired</td><td>Aggregation; clot retraction abnormal</td><td>Adhesion</td></tr><tr><td>Count and size</td><td>Normal</td><td>Mildly low, large</td></tr><tr><td>Ristocetin</td><td>Normal</td><td>Abnormal</td></tr><tr><td>ADP, collagen, epinephrine</td><td>Abnormal</td><td>Normal</td></tr></table>",
     "why": [
-     "This reverses the two: the abnormal ristocetin response with large platelets (child 2) is the GPIb defect.",
+     "This reverses the two: absent aggregation with normal ristocetin points to GPIIb/IIIa, and large platelets with abnormal ristocetin point to GPIb.",
      "",
-     "A GPIb defect would abnormalize ristocetin aggregation, which is normal in child 1.",
-     "A von Willebrand factor defect would abnormalize ristocetin aggregation in child 1, and a GPIIb/IIIa defect would not leave other agonists normal in child 2.",
-     "GPIIb/IIIa defects spare ristocetin aggregation, which is abnormal in child 2."
+     "A GPIb defect would not explain child 1's normal ristocetin response with failed aggregation to other agonists.",
+     "The platelet receptor, not von Willebrand factor, is the defect in child 1, whose ristocetin response is normal.",
+     "Child 2's large platelets and abnormal ristocetin response do not fit a GPIIb/IIIa defect."
     ],
     "takeaway": "Glanzmann thrombasthenia (GPIIb/IIIa) has a normal count and absent aggregation except to ristocetin; Bernard-Soulier (GPIb) has large platelets, mild thrombocytopenia and abnormal ristocetin aggregation.",
     "topic": "Bernard-Soulier versus Glanzmann",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "This reverses the two: absent aggregation with normal ristocetin points to GPIIb/IIIa, and large platelets with abnormal ristocetin point to GPIb.",
+      "if_right": "child 1 had large platelets with abnormal ristocetin and child 2 a normal count with absent ADP aggregation"
+     },
+     {
+      "choice": 2,
+      "why": "A GPIb defect would not explain child 1's normal ristocetin response with failed aggregation to other agonists.",
+      "if_right": "both children had large platelets, mild thrombocytopenia and abnormal ristocetin aggregation"
+     },
+     {
+      "choice": 3,
+      "why": "The platelet receptor, not von Willebrand factor, is the defect in child 1, whose ristocetin response is normal.",
+      "if_right": "child 1 had abnormal ristocetin aggregation correctable by adding normal plasma"
+     },
+     {
+      "choice": 4,
+      "why": "Child 2's large platelets and abnormal ristocetin response do not fit a GPIIb/IIIa defect.",
+      "if_right": "both children had normal counts, absent aggregation except to ristocetin and poor clot retraction"
+     }
+    ],
+    "objective": "Compare Bernard-Soulier syndrome and Glanzmann thrombasthenia by receptor defect, platelet count and size, and aggregation pattern",
+    "slides": {
+     "stem": [
+      34,
+      35
+     ],
+     "answer": [
+      34,
+      35
+     ],
+     "distractors": [
+      34,
+      34,
+      34,
+      35
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +307,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A young child with bloody diarrhea after undercooked beef, followed by thrombocytopenia, schistocytes and acute renal failure with normal coagulation studies, has hemolytic uremic syndrome (HUS). The cause is Shiga-like toxin from E. coli O157:H7 (or Shiga toxin from Shigella).</p><p>The toxin damages endothelial cells, which activates platelets and forms microvascular platelet thrombi, especially in the kidney. Red cells shear on the thrombi, producing schistocytes. The blood picture looks like TTP, but HUS occurs primarily in children and is dominated by acute renal failure.</p>",
-    "table": null,
+    "html": "<p><b>Hemolytic-uremic syndrome</b> follows infection with <b>Shiga-like toxin</b>-producing organisms such as <b>E. coli O157:H7</b> or Shigella. The toxin causes <b>endothelial cell damage</b> and platelet activation, forming microvascular platelet thrombi, <b>especially in the kidney</b>. The smear looks like TTP, with thrombocytopenia, red cell fragmentation and schistocytes, but HUS occurs <b>primarily in children</b> and is dominated by <b>acute renal failure</b>. Coagulation studies stay normal because clotting factors are not consumed, unlike DIC. This 4-year-old had bloody diarrhea after undercooked hamburger and now has anemia with schistocytes, a platelet count of 42,000/uL, a creatinine of 2.9 mg/dL and almost no urine, with no fever or neurologic signs, which fits HUS.</p>",
+    "table": "<table><tr><th></th><th>TTP</th><th>HUS</th><th>DIC</th></tr><tr><td>Cause</td><td>ADAMTS13 deficiency, ultra-large vWF multimers</td><td>Shiga-like toxin endothelial damage</td><td>Systemic activation of coagulation and platelets</td></tr><tr><td>Schistocytes, low platelets</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>PT and PTT</td><td>Normal</td><td>Normal</td><td>Prolonged (factors consumed)</td></tr><tr><td>Typical patient</td><td>Adult; fever, neurologic and renal signs</td><td>Child after bloody diarrhea; acute renal failure</td><td>Sepsis or other systemic trigger; D-dimers up</td></tr><tr><td>Treatment</td><td>Plasma exchange, steroids, rituximab, caplacizumab</td><td>Supportive care of the renal failure</td><td>Treat the trigger</td></tr></table>",
     "why": [
-     "Anti-ADAMTS13 antibodies cause acquired TTP, typically in adults with prominent neurologic findings and no diarrheal prodrome.",
-     "Post-viral IgG against platelets is ITP, which causes isolated thrombocytopenia without hemolysis or renal failure.",
-     "Sepsis-driven DIC would prolong the PT and aPTT.",
+     "Autoantibodies to ADAMTS13 cause acquired TTP, which is an adult disease with fever and neurologic signs rather than a post-diarrheal renal picture.",
+     "Post-viral IgG coating platelets is childhood ITP, which gives an isolated thrombocytopenia without hemolysis or renal failure.",
+     "Systemic clotting activation is DIC, which prolongs PT and aPTT; his are normal.",
      "",
-     "A GPIb defect (Bernard-Soulier) is lifelong and does not cause hemolysis or renal failure."
+     "An inherited GPIb defect is Bernard-Soulier syndrome, a lifelong bleeding disorder without hemolysis or renal failure."
     ],
-    "takeaway": "HUS follows Shiga-like toxin infection (E. coli O157:H7, Shigella) in children, causing thrombocytopenia, schistocytes and acute renal failure with normal PT/PTT.",
+    "takeaway": "HUS follows Shiga-like toxin infection (E. coli O157:H7, Shigella), mostly in children, causing thrombocytopenia, schistocytes and acute renal failure with normal PT/PTT.",
     "topic": "Hemolytic uremic syndrome",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Autoantibodies to ADAMTS13 cause acquired TTP, which is an adult disease with fever and neurologic signs rather than a post-diarrheal renal picture.",
+      "if_right": "an adult woman with fever, confusion, schistocytes and very low ADAMTS13 activity"
+     },
+     {
+      "choice": 1,
+      "why": "Post-viral IgG coating platelets is childhood ITP, which gives an isolated thrombocytopenia without hemolysis or renal failure.",
+      "if_right": "a well child with petechiae and large platelets 2 weeks after a cold"
+     },
+     {
+      "choice": 2,
+      "why": "Systemic clotting activation is DIC, which prolongs PT and aPTT; his are normal.",
+      "if_right": "a septic child with schistocytes, prolonged PT and PTT and high D-dimers"
+     },
+     {
+      "choice": 4,
+      "why": "An inherited GPIb defect is Bernard-Soulier syndrome, a lifelong bleeding disorder without hemolysis or renal failure.",
+      "if_right": "a child with lifelong mucosal bleeding, large platelets and abnormal ristocetin aggregation"
+     }
+    ],
+    "objective": "Recognize hemolytic-uremic syndrome (HUS) after Shiga-like toxin infection and distinguish it from TTP and DIC",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32
+     ],
+     "distractors": [
+      27,
+      14,
+      33,
+      34
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +376,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A new thrombocytopenia beginning days after several new drugs, without heparin exposure, schistocytes, clumping or a coagulopathy, suggests drug-induced thrombocytopenia. More than 300 drugs have been implicated through immune and non-immune mechanisms, including several antibiotics and anticonvulsants.</p><p>When more than one drug could be responsible, the lecture's approach is to stop all recently started drugs, especially antibiotics, and restart them as needed. Recovery is expected after 4 to 5 half-lives of the offending drug. The diagnosis is supported when the drug preceded the fall, the count recovers after stopping it, other causes are excluded, and re-exposure causes recurrence.</p>",
+    "html": "<p>More than 300 drugs can cause thrombocytopenia, through immune or non-immune mechanisms. The diagnosis rests on timing and recovery: <b>exposure preceded the fall</b>, the count <b>recovers when the drug stops</b>, other causes are excluded, and re-exposure brings it back. Management is to <b>discontinue the offending drug</b>, and when several recently started drugs are candidates, <b>stop all of them (especially antibiotics) and restart as needed</b>. Recovery is expected after about <b>4 to 5 half-lives</b> of the culprit. This man started four new drugs, then dropped to 22,000/uL by day 9 with no heparin, no schistocytes or clumping and normal PT and aPTT, which excludes HIT, TTP, DIC and an artifact. Since the culprit cannot be identified among four candidates, all of them are stopped and restarted one by one as needed.</p>",
     "table": null,
     "why": [
      "",
-     "Continuing the culprit keeps destroying platelets; transfusions do not fix the cause.",
-     "Non-heparin anticoagulation is for HIT, and he never received heparin.",
-     "Plasma exchange treats TTP, which needs schistocytes and hemolysis.",
-     "Guessing at a single drug risks leaving the true culprit in place when several are possible."
+     "Continuing the culprit keeps destroying platelets, and daily transfusions do not remove the cause.",
+     "A direct thrombin inhibitor treats immune HIT, but he has received no heparin.",
+     "Plasma exchange treats TTP, which would show schistocytes and hemolysis; his smear has none.",
+     "With four candidate drugs and no way to know which caused it, stopping only one risks leaving the true culprit in place."
     ],
-    "takeaway": "Drug-induced thrombocytopenia is managed by stopping the offending drug, or all recently started drugs when several are candidates; counts recover after 4 to 5 drug half-lives.",
+    "takeaway": "Drug-induced thrombocytopenia is managed by stopping the offending drug, or all recently started drugs when several are candidates; counts recover after about 4 to 5 drug half-lives.",
     "topic": "Drug-induced thrombocytopenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Continuing the culprit keeps destroying platelets, and daily transfusions do not remove the cause.",
+      "if_right": "a patient with ongoing marrow failure and bleeding who has no drug cause"
+     },
+     {
+      "choice": 2,
+      "why": "A direct thrombin inhibitor treats immune HIT, but he has received no heparin.",
+      "if_right": "a patient on heparin with a platelet fall over 50 percent and a new clot"
+     },
+     {
+      "choice": 3,
+      "why": "Plasma exchange treats TTP, which would show schistocytes and hemolysis; his smear has none.",
+      "if_right": "an adult with schistocytes, high LDH, neurologic signs and normal PT/PTT"
+     },
+     {
+      "choice": 4,
+      "why": "With four candidate drugs and no way to know which caused it, stopping only one risks leaving the true culprit in place.",
+      "if_right": "a patient with thrombocytopenia who started only one new drug"
+     }
+    ],
+    "objective": "Apply the diagnostic criteria and management of drug-induced thrombocytopenia",
+    "slides": {
+     "stem": [
+      24
+     ],
+     "answer": [
+      25
+     ],
+     "distractors": [
+      25,
+      23,
+      31,
+      25
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +445,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Thrombocytopenia is defined as a count below 150,000/uL, but counts above 50,000/uL are not associated with clinical bleeding unless there is a coexisting functional defect, so patients A and B are not expected to bleed. Clinically significant spontaneous bleeding occurs with counts below about 10,000/uL, as in patient C.</p><p>Platelet-type bleeding is superficial skin and mucous membrane bleeding (petechiae, epistaxis, menorrhagia), unlike the deep joint and muscle bleeding of factor deficiencies such as hemophilia. Normal PT and aPTT do not protect against platelet bleeding, because those tests do not measure platelets.</p>",
+    "html": "<p>Thrombocytopenia is defined as a count <b>below 150,000/uL</b>, but the number that matters clinically is lower. Counts <b>above 50,000/uL</b> are not associated with clinical bleeding unless a coexisting functional defect is present. <b>Clinically significant spontaneous bleeding</b> appears when the count falls <b>below 10,000/uL</b>. Platelet bleeding is <b>superficial skin and mucous membrane bleeding</b>: petechiae, epistaxis and menorrhagia, not the deep joint and muscle bleeds of factor deficiencies. Patient A (120,000/uL) and patient B (60,000/uL) sit above the 50,000 threshold with normal platelet function, so neither is expected to bleed spontaneously. Only patient C, at 7,000/uL, is in the range where spontaneous mucocutaneous bleeding becomes a real risk.</p>",
     "table": null,
     "why": [
-     "Counts above 50,000/uL are not associated with clinical bleeding, and platelet bleeding is superficial rather than deep.",
-     "Patient A has the highest count and the lowest risk.",
+     "Counts above 50,000/uL do not bleed spontaneously, and platelet bleeding is superficial, not deep tissue.",
+     "Patient A has the highest count, well above the 50,000/uL threshold, so he is the least likely to bleed.",
      "",
-     "Joint bleeding is typical of factor deficiencies, and counts above 50,000/uL do not cause clinical bleeding.",
-     "PT and aPTT do not measure platelets, so a very low count still causes bleeding."
+     "Joint bleeding is the pattern of factor deficiencies, and both A and B are above 50,000/uL.",
+     "Normal coagulation studies do not protect against bleeding from a very low platelet count."
     ],
-    "takeaway": "Platelet counts above 50,000/uL rarely cause clinical bleeding; spontaneous significant bleeding occurs below about 10,000/uL and is mucocutaneous.",
+    "takeaway": "Platelet counts above 50,000/uL rarely cause clinical bleeding; spontaneous significant bleeding occurs below about 10,000/uL and is mucocutaneous (petechiae, epistaxis, menorrhagia).",
     "topic": "Platelet count and bleeding risk",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Counts above 50,000/uL do not bleed spontaneously, and platelet bleeding is superficial, not deep tissue.",
+      "if_right": "three patients all with counts under 10,000/uL"
+     },
+     {
+      "choice": 1,
+      "why": "Patient A has the highest count, well above the 50,000/uL threshold, so he is the least likely to bleed.",
+      "if_right": "the patient with the lowest count had been labeled patient A"
+     },
+     {
+      "choice": 3,
+      "why": "Joint bleeding is the pattern of factor deficiencies, and both A and B are above 50,000/uL.",
+      "if_right": "patients with severe hemophilia, whose bleeds are into joints and muscle"
+     },
+     {
+      "choice": 4,
+      "why": "Normal coagulation studies do not protect against bleeding from a very low platelet count.",
+      "if_right": "all three counts were above 50,000/uL with normal platelet function"
+     }
+    ],
+    "objective": "Relate platelet count thresholds to clinical bleeding risk and the pattern of platelet bleeding",
+    "slides": {
+     "stem": [
+      6
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      6,
+      6,
+      6,
+      6
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +514,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A fall of more than 50 percent from the peak count, beginning 5 to 10 days after starting heparin (unfractionated more than low molecular weight), with moderate thrombocytopenia and a new venous thrombosis, is immune (type II) heparin-induced thrombocytopenia (HIT).</p><p>Heparin binds platelet factor 4 (PF4), and IgG antibodies form against the heparin-PF4 complexes. These immune complexes bind and activate platelets, causing thrombosis (venous in about half), while splenic macrophages remove antibody-coated platelets, causing thrombocytopenia. Non-immune (type I) HIT, from direct heparin binding, starts within 5 days, is mild (80,000 to 100,000), recovers despite continued heparin and does not cause clots.</p>",
-    "table": null,
+    "html": "<p>Heparin lowers platelets in two different ways. <b>Non-immune (type I) HIT</b> is common: heparin binds platelets directly and mildly activates them, the count falls mildly (80,000 to 100,000/uL) within 5 days and recovers despite continued heparin. <b>Immune (type II) HIT</b> is dangerous: heparin binds <b>platelet factor 4</b>, and <b>IgG antibodies against heparin-PF4 complexes</b> bind and activate platelets, causing <b>thrombosis</b>, while splenic macrophages destroy the coated platelets, causing thrombocytopenia. Immune HIT appears <b>5 to 10 days after heparin starts</b> (earlier with prior exposure), drops the count by <b>more than 50 percent</b> from its peak, is more common with unfractionated heparin and comes with venous thrombosis in about half of cases. This woman, never exposed before, fell from 260,000 to 95,000/uL on day 8 of unfractionated heparin and developed a DVT, which fits immune HIT. The paradox to remember is that a low platelet count here means clotting, not bleeding.</p>",
+    "table": "<table><tr><th></th><th>Type I (non-immune)</th><th>Type II (immune)</th></tr><tr><td>Mechanism</td><td>Heparin binds platelets directly, mild activation</td><td>IgG against heparin-PF4 activates platelets</td></tr><tr><td>Onset</td><td>Within 5 days</td><td>5 to 10 days (earlier with prior exposure)</td></tr><tr><td>Platelet count</td><td>Mild fall, 80,000 to 100,000/uL</td><td>Fall over 50%, 50,000 to 80,000/uL</td></tr><tr><td>Course</td><td>Recovers despite heparin</td><td>Thrombosis; stop all heparin</td></tr></table>",
     "why": [
-     "Direct heparin binding is non-immune type I HIT, which appears within 5 days, is mild and is not associated with thrombosis.",
+     "Direct binding causes type I HIT, which is mild, starts within 5 days and does not cause thrombosis.",
      "",
-     "Dilution would not cause a new clot or a fall timed to heparin exposure.",
-     "Glycoprotein IIIa is the target in post-transfusion purpura and neonatal alloimmune thrombocytopenia, not HIT.",
-     "ADAMTS13 deficiency causes TTP with schistocytes and hemolysis, not a heparin-timed fall."
+     "Dilution follows large-volume transfusion or fluids and does not explain a new clot.",
+     "Antibodies to glycoprotein IIIa after transfusion cause post-transfusion purpura, which does not fit this timing on heparin.",
+     "ADAMTS13 deficiency causes TTP, with schistocytes and hemolysis rather than a heparin-timed fall with DVT."
     ],
-    "takeaway": "Immune HIT presents 5 to 10 days after heparin with a platelet fall over 50 percent and thrombosis, caused by IgG against heparin-PF4 complexes that activate platelets.",
+    "takeaway": "Immune HIT appears 5 to 10 days after heparin with a platelet fall over 50 percent and thrombosis, caused by IgG against heparin-PF4 complexes that activate platelets.",
     "topic": "Heparin-induced thrombocytopenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Direct binding causes type I HIT, which is mild, starts within 5 days and does not cause thrombosis.",
+      "if_right": "a mild fall to about 90,000/uL on day 2 of heparin that recovers without stopping it"
+     },
+     {
+      "choice": 2,
+      "why": "Dilution follows large-volume transfusion or fluids and does not explain a new clot.",
+      "if_right": "a trauma patient whose count falls after massive transfusion"
+     },
+     {
+      "choice": 3,
+      "why": "Antibodies to glycoprotein IIIa after transfusion cause post-transfusion purpura, which does not fit this timing on heparin.",
+      "if_right": "a patient with a sudden severe count drop about a week after a platelet transfusion"
+     },
+     {
+      "choice": 4,
+      "why": "ADAMTS13 deficiency causes TTP, with schistocytes and hemolysis rather than a heparin-timed fall with DVT.",
+      "if_right": "an adult with fever, confusion, schistocytes and normal PT/PTT"
+     }
+    ],
+    "objective": "Distinguish non-immune (type I) from immune (type II) heparin-induced thrombocytopenia by mechanism, timing and clinical features",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      18,
+      20
+     ],
+     "distractors": [
+      17,
+      9,
+      26,
+      27
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,20 +584,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Thrombocytopenia with microangiopathic hemolytic anemia (schistocytes, high reticulocytes and lactate dehydrogenase, absent haptoglobin) plus fever, neurologic dysfunction and renal involvement, with normal PT and aPTT, is thrombotic thrombocytopenic purpura (TTP). The full pentad appears in fewer than 10 percent of patients, but this patient shows it.</p><p>TTP is caused by deficient ADAMTS13, the protease that cleaves von Willebrand factor. Ultra-large vWF multimers accumulate and activate platelets, forming systemic microvascular platelet thrombi that shear red cells. It is a medical emergency treated with daily therapeutic plasma exchange (removing antibodies against ADAMTS13 and supplying the enzyme), steroids, and rituximab or caplacizumab. Normal coagulation studies separate it from DIC.</p>",
-    "table": null,
+    "html": "<p><b>TTP</b> results from <b>deficiency of ADAMTS13</b>, the enzyme that cleaves von Willebrand factor; ultra-large vWF multimers accumulate, activate platelets and form systemic microvascular platelet thrombi. Red cells shear on those thrombi, giving <b>microangiopathic hemolytic anemia</b>: schistocytes, reticulocytosis, low haptoglobin and high LDH, with thrombocytopenia. Because the clotting factors are not consumed, <b>PT and PTT are normal</b>, which separates TTP from DIC. The full pentad (fever, neurologic dysfunction, renal dysfunction, thrombocytopenia, hemolytic anemia) appears in under 10 percent, though neurologic signs occur in about 60 percent. This woman has fever, confusion, a platelet count of 11,000/uL, hemolysis with fragmented cells, normal PT and aPTT and a raised creatinine, so TTP is the diagnosis. It is a <b>medical emergency</b> treated with <b>daily therapeutic plasma exchange</b>, plus steroids, rituximab or caplacizumab.</p>",
+    "table": "<table><tr><th></th><th>TTP</th><th>HUS</th><th>DIC</th></tr><tr><td>Cause</td><td>ADAMTS13 deficiency, ultra-large vWF multimers</td><td>Shiga-like toxin endothelial damage</td><td>Systemic activation of coagulation and platelets</td></tr><tr><td>Schistocytes, low platelets</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>PT and PTT</td><td>Normal</td><td>Normal</td><td>Prolonged (factors consumed)</td></tr><tr><td>Typical patient</td><td>Adult; fever, neurologic and renal signs</td><td>Child after bloody diarrhea; acute renal failure</td><td>Sepsis or other systemic trigger; D-dimers up</td></tr><tr><td>Treatment</td><td>Plasma exchange, steroids, rituximab, caplacizumab</td><td>Supportive care of the renal failure</td><td>Treat the trigger</td></tr></table>",
     "why": [
      "",
-     "Shiga toxin causes HUS, which mainly affects children with acute renal failure after bloody diarrhea, not prominent neurologic findings in an adult.",
-     "Factor consumption (DIC) would prolong the PT and aPTT, which are normal.",
-     "ITP causes isolated thrombocytopenia without hemolysis or schistocytes.",
-     "GPIIb/IIIa defects (Glanzmann thrombasthenia) cause a normal platelet count, and platelet transfusion is avoided in TTP."
+     "Shiga toxin injury causes HUS, which follows bloody diarrhea in a child and is dominated by renal failure, not fever and confusion in an adult.",
+     "Factor consumption is DIC, which prolongs the PT and PTT; hers are normal.",
+     "Anti-platelet IgG causes ITP, an isolated thrombocytopenia without hemolysis or schistocytes.",
+     "A GPIIb/IIIa defect is Glanzmann thrombasthenia, with a normal platelet count and no hemolysis."
     ],
-    "takeaway": "TTP (ADAMTS13 deficiency) causes thrombocytopenia and microangiopathic hemolytic anemia with normal PT/PTT, often with fever, neurologic and renal signs; it is treated urgently with plasma exchange.",
+    "takeaway": "TTP (ADAMTS13 deficiency) causes thrombocytopenia and microangiopathic hemolytic anemia with normal PT/PTT, often with neurologic and renal signs, and is treated urgently with daily plasma exchange.",
     "topic": "TTP",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Shiga toxin injury causes HUS, which follows bloody diarrhea in a child and is dominated by renal failure, not fever and confusion in an adult.",
+      "if_right": "a 4-year-old with bloody diarrhea, schistocytes and oliguric renal failure"
+     },
+     {
+      "choice": 2,
+      "why": "Factor consumption is DIC, which prolongs the PT and PTT; hers are normal.",
+      "if_right": "a septic patient with schistocytes, prolonged PT and PTT and high D-dimers"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-platelet IgG causes ITP, an isolated thrombocytopenia without hemolysis or schistocytes.",
+      "if_right": "an isolated low platelet count with large platelets and normal red cells"
+     },
+     {
+      "choice": 4,
+      "why": "A GPIIb/IIIa defect is Glanzmann thrombasthenia, with a normal platelet count and no hemolysis.",
+      "if_right": "a child with lifelong mucosal bleeding, normal count and absent aggregation except to ristocetin"
+     }
+    ],
+    "objective": "Recognize the laboratory and clinical findings of thrombotic thrombocytopenic purpura (TTP) and its emergency management",
+    "slides": {
+     "stem": [
+      29,
+      31
+     ],
+     "answer": [
+      27,
+      31
+     ],
+     "distractors": [
+      32,
+      33,
+      16,
+      35
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/heme-w04-lec27/q09_fig.jpg",
+     "slide": 30,
+     "caption": "Peripheral smear in TTP: fragmented red cells (schistocytes) sheared on microvascular platelet thrombi, with few platelets."
+    }
+   ],
    "labs": [
     [
      [
@@ -322,18 +693,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A newborn with severe isolated thrombocytopenia, a mother with a normal count, and a platelet antigen the baby inherited from the father but the mother lacks points to neonatal alloimmune thrombocytopenia. The mother makes IgG against the foreign paternal antigen on fetal platelets; the IgG crosses the placenta and destroys the fetal platelets.</p><p>The most common target is the HPA-1a antigen on glycoprotein IIIa (CD61). The same antigen is the usual target in post-transfusion purpura, in which a person who lacks it makes alloantibodies after prior transfusion. In maternal ITP, by contrast, the mother would also be thrombocytopenic.</p>",
+    "html": "<p>Not all immune thrombocytopenia is autoimmune. In <b>alloimmune</b> disorders the antibody is made against <b>a platelet antigen the patient's immune system sees as foreign</b>. In <b>neonatal alloimmune thrombocytopenia</b>, a mother whose platelets lack an antigen inherited by the baby from the father makes IgG against it; the <b>maternal antibodies cross the placenta</b> and destroy fetal platelets. Post-transfusion purpura works the same way after a prior platelet transfusion. The most common target in both is the <b>HPA-1a antigen on glycoprotein IIIa (CD61)</b>. This newborn has petechiae within hours of birth and a count of 18,000/uL, while the mother's count is normal and she lacks a platelet antigen that father and baby carry, so maternal IgG against HPA-1a is the cause. The mother is unaffected because her own platelets lack the target.</p>",
     "table": null,
     "why": [
-     "Antibodies to platelet factor 4 complexes occur in HIT, which requires heparin exposure.",
-     "Maternal autoimmunity (ITP) would lower the mother's count too, and the typical alloantigen target is on GPIIIa.",
-     "ADAMTS13 antibodies cause TTP, with hemolysis, not isolated neonatal thrombocytopenia.",
-     "An inherited GPIIb/IIIa defect (Glanzmann) gives a normal platelet count with abnormal function.",
+     "PF4 is the target in HIT, which needs heparin exposure, and a newborn does not make this antibody on its own within hours.",
+     "Maternal autoimmunity (such as ITP) would lower the mother's own count, which is normal here.",
+     "ADAMTS13 antibodies cause acquired TTP with hemolysis and schistocytes, not isolated neonatal thrombocytopenia.",
+     "An inherited GPIIb/IIIa defect is Glanzmann thrombasthenia, which has a normal platelet count.",
      ""
     ],
-    "takeaway": "Neonatal alloimmune thrombocytopenia is caused by maternal IgG against a paternal platelet antigen, most often HPA-1a on glycoprotein IIIa, crossing the placenta; the mother's count is normal.",
+    "takeaway": "Neonatal alloimmune thrombocytopenia is maternal IgG against a paternal platelet antigen, most often HPA-1a on glycoprotein IIIa, crossing the placenta; the mother's own count is normal.",
     "topic": "Neonatal alloimmune thrombocytopenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "PF4 is the target in HIT, which needs heparin exposure, and a newborn does not make this antibody on its own within hours.",
+      "if_right": "a heparin-exposed adult with a platelet fall over 50 percent and new thrombosis"
+     },
+     {
+      "choice": 1,
+      "why": "Maternal autoimmunity (such as ITP) would lower the mother's own count, which is normal here.",
+      "if_right": "a mother with chronic ITP and a low count whose IgG crosses to the baby"
+     },
+     {
+      "choice": 2,
+      "why": "ADAMTS13 antibodies cause acquired TTP with hemolysis and schistocytes, not isolated neonatal thrombocytopenia.",
+      "if_right": "an adult with microangiopathic hemolysis, fever and confusion"
+     },
+     {
+      "choice": 3,
+      "why": "An inherited GPIIb/IIIa defect is Glanzmann thrombasthenia, which has a normal platelet count.",
+      "if_right": "a child with lifelong mucosal bleeding, normal count and absent aggregation except to ristocetin"
+     }
+    ],
+    "objective": "Explain the alloimmune mechanism of neonatal alloimmune thrombocytopenia and post-transfusion purpura, including the HPA-1a target",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      18,
+      12,
+      27,
+      35
+     ]
+    },
+    "deck": "27 Platelet Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

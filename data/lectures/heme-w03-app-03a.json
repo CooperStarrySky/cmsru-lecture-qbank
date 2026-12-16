@@ -20,20 +20,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A reactive secondary follicle has three features the case session drills: polarity (segregation of smaller and larger cells within the germinal center), tingible body macrophages (macrophages that have eaten apoptotic B cells), and a well formed mantle zone of small lymphocytes. All three are present, and the germinal centers are BCL2 negative, as normal germinal center B cells are.</p><p>Reactive follicular hyperplasia is a nonspecific pattern of B-cell activation, seen in many conditions including autoimmune disease. Follicular lymphoma shows the opposite: back-to-back follicles without polarity, without tingible body macrophages, with attenuated mantles, and BCL2-positive germinal centers because of t(14;18).</p>",
-    "table": null,
+    "html": "<p><b>Reactive follicular hyperplasia</b> is a nonspecific pattern of <b>B-cell activation</b> seen in many conditions, in which secondary follicles increase in number and size. Reactive secondary follicles have three features. <b>Polarity</b> means the germinal center segregates its smaller and larger cells into zones, <b>tingible body macrophages</b> holding nuclear debris give the germinal center a starry sky look, and <b>well formed mantles</b> of small lymphocytes surround it. A <b>BCL2 stain</b> separates the look-alike: BCL2 is an anti-apoptotic protein, reactive germinal centers are BCL2 negative, and neoplastic follicles of follicular lymphoma often stain positive.</p><p>This woman with active rheumatoid arthritis has enlarged follicles with dark and light zones, macrophages with debris, thick mantles and BCL2-negative germinal centers. Every feature is reactive, and none of them fits follicular lymphoma, which loses polarity, macrophages and mantles.</p>",
+    "table": "<table><tr><th>Feature</th><th>Reactive follicle</th><th>Follicular lymphoma</th></tr><tr><td>Polarity</td><td>Present</td><td>Absent</td></tr><tr><td>Tingible body macrophages</td><td>Present</td><td>Absent</td></tr><tr><td>Mantle zone</td><td>Well formed</td><td>Attenuated</td></tr><tr><td>BCL2 in germinal center</td><td>Negative</td><td>Often positive</td></tr></table>",
     "why": [
-     "Follicular lymphoma lacks polarity and tingible body macrophages, has thin mantles, and stains BCL2 positive.",
+     "Follicular lymphoma loses polarity, tingible body macrophages and mantle zones and is usually BCL2 positive, the opposite of every finding here.",
      "",
-     "Paracortical hyperplasia expands the interfollicular T-cell zone, not the follicles.",
-     "Mantle cell lymphoma is a CD5-positive clonal B-cell tumor that effaces the node; it does not form polarized germinal centers.",
-     "Burkitt lymphoma has tingible body macrophages, but in diffuse sheets of tumor cells, not within polarized follicles with mantles."
+     "Paracortical hyperplasia expands the interfollicular T-cell zone, while the change here is in the follicles.",
+     "Mantle cell lymphoma effaces the node with CD5-positive, cyclin D1-positive B cells, not polarized germinal centers.",
+     "Burkitt's starry sky is spread through a diffuse sheet of tumor, while these macrophages sit inside separate polarized germinal centers."
     ],
-    "takeaway": "Reactive follicles show polarity, tingible body macrophages, well formed mantles and BCL2-negative germinal centers; follicular lymphoma lacks these and is BCL2 positive.",
+    "takeaway": "Reactive follicles show polarity, tingible body macrophages, well formed mantles and BCL2-negative germinal centers; follicular lymphoma lacks these and is usually BCL2 positive.",
     "topic": "Reactive follicular hyperplasia versus follicular lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Follicular lymphoma loses polarity, tingible body macrophages and mantle zones and is usually BCL2 positive, the opposite of every finding here.",
+      "if_right": "a node of back-to-back follicles without polarity or tingible body macrophages, with thin mantles and BCL2-positive germinal centers"
+     },
+     {
+      "choice": 2,
+      "why": "Paracortical hyperplasia expands the interfollicular T-cell zone, while the change here is in the follicles.",
+      "if_right": "a node with an expanded interfollicular zone of immunoblasts after a viral infection or phenytoin"
+     },
+     {
+      "choice": 3,
+      "why": "Mantle cell lymphoma effaces the node with CD5-positive, cyclin D1-positive B cells, not polarized germinal centers.",
+      "if_right": "a node effaced by small irregular CD5-positive B cells that stain for BCL1"
+     },
+     {
+      "choice": 4,
+      "why": "Burkitt's starry sky is spread through a diffuse sheet of tumor, while these macrophages sit inside separate polarized germinal centers.",
+      "if_right": "a rapidly growing neck mass of diffuse medium-sized cells with Ki-67 near 100 percent"
+     }
+    ],
+    "objective": "Identify the morphologic features of reactive conditions involving lymphoid tissues",
+    "slides": {
+     "stem": [
+      10,
+      13
+     ],
+     "answer": [
+      11,
+      13
+     ],
+     "distractors": [
+      52,
+      14,
+      100,
+      113
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-app-03a/q01_fig.jpg",
+     "slide": 11,
+     "caption": "Reactive secondary follicle: polarized germinal center with tingible body macrophages and a well formed mantle"
+    }
+   ]
   },
   {
    "id": "heme-w03-app-03a-q02",
@@ -50,18 +97,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Expansion of the paracortex (the interfollicular, T-cell zone) by a mixture of small lymphocytes and activated immunoblasts is interfollicular or paracortical hyperplasia, a nonspecific pattern of T-cell activation. It is seen with viral infections such as Epstein-Barr virus (EBV), cytomegalovirus and varicella zoster, after vaccinations, and with phenytoin.</p><p>Here the clinical picture and positive EBV-encoded small RNA (EBER) point to infectious mononucleosis. Immunoblasts can be CD30 positive and can mimic Hodgkin cells, which is why preserved architecture and the clinical setting matter: effacement of architecture is the consistent finding in lymphoma, and it is absent here.</p>",
-    "table": null,
+    "html": "<p>Reactive lymph node enlargement takes its pattern from which compartment is stimulated: B-cell activation enlarges the follicles, and <b>T-cell activation</b> expands the <b>paracortex (interfollicular zone)</b>. <b>Paracortical hyperplasia</b> is a nonspecific pattern seen with many <b>viral infections (EBV, CMV, varicella-zoster)</b>, after vaccinations and with phenytoin. It shows a mixture of small and larger activated lymphocytes, some with prominent nucleoli (<b>immunoblasts</b>), and a proliferation of interdigitating dendritic cells. In infectious mononucleosis, <b>EBER</b> in situ hybridization marks EBV-infected cells and some immunoblasts are CD30 positive, which can mimic Hodgkin lymphoma. What separates a reaction from lymphoma is that the architecture is preserved, while <b>effacement is a consistent finding in lymphoma</b>.</p><p>This student with fever, sore throat and posterior cervical nodes has follicles pushed apart by activated cells, scattered EBER-positive cells and an intact architecture, which is a reactive T-cell response to EBV.</p>",
+    "table": "<table><tr><th>Reactive pattern</th><th>Zone stimulated</th><th>Typical cause</th><th>Histology</th></tr><tr><td>Acute suppurative lymphadenitis</td><td>Sinuses and parenchyma</td><td>Acute bacterial infection (Staph, Strep)</td><td>Neutrophils, sometimes abscesses</td></tr><tr><td>Reactive follicular hyperplasia</td><td>Follicles (B cells)</td><td>B-cell activation, for example autoimmune disease</td><td>More and larger polarized follicles with tingible body macrophages</td></tr><tr><td>Paracortical hyperplasia</td><td>Interfollicular zone (T cells)</td><td>Viruses (EBV, CMV, VZV), vaccination, phenytoin</td><td>Small and activated cells, immunoblasts, interdigitating dendritic cells</td></tr><tr><td>Dermatopathic lymphadenopathy</td><td>Interfollicular zone</td><td>Chronic inflammatory dermatoses</td><td>Pale macrophages with melanin or hemosiderin</td></tr></table>",
     "why": [
-     "A clonal T-cell lymphoma would efface the architecture; here the node is distorted but preserved in a young patient with acute viral illness.",
-     "Neutrophils in the sinuses and parenchyma describe acute suppurative lymphadenitis from bacteria such as Staph and Strep.",
-     "Activated immunoblasts can be CD30 positive and mimic Hodgkin cells, but a mixed polymorphous T-zone expansion with preserved architecture in mononucleosis is reactive.",
+     "A T-cell neoplasm would efface the architecture, and mixed small and activated cells with a viral RNA point to a reaction.",
+     "Bacterial drainage fills sinuses with neutrophils and abscesses, not an interfollicular zone of immunoblasts.",
+     "Hodgkin lymphoma would show Reed-Sternberg cells that are also CD15 positive, in a node whose architecture is effaced.",
      "",
-     "Pigment-laden macrophages in the paracortex describe dermatopathic lymphadenopathy, which follows chronic skin disease."
+     "Melanin-laden macrophages come from a chronic dermatosis, and this patient has an acute viral illness."
     ],
-    "takeaway": "Paracortical (interfollicular) hyperplasia reflects T-cell activation by viruses (EBV, CMV, VZV), vaccination or phenytoin; preserved architecture separates it from lymphoma.",
+    "takeaway": "Paracortical (interfollicular) hyperplasia reflects T-cell activation by viruses (EBV, CMV, VZV), vaccination or phenytoin; immunoblasts may be CD30 positive, but preserved architecture separates it from lymphoma.",
     "topic": "Paracortical hyperplasia",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A T-cell neoplasm would efface the architecture, and mixed small and activated cells with a viral RNA point to a reaction.",
+      "if_right": "a node effaced by a clonal T-cell population with aberrant loss of CD7"
+     },
+     {
+      "choice": 1,
+      "why": "Bacterial drainage fills sinuses with neutrophils and abscesses, not an interfollicular zone of immunoblasts.",
+      "if_right": "a child with a fluctuant node draining an infected skin wound"
+     },
+     {
+      "choice": 2,
+      "why": "Hodgkin lymphoma would show Reed-Sternberg cells that are also CD15 positive, in a node whose architecture is effaced.",
+      "if_right": "a young adult whose node shows fibrous bands and scattered large CD30- and CD15-positive cells"
+     },
+     {
+      "choice": 4,
+      "why": "Melanin-laden macrophages come from a chronic dermatosis, and this patient has an acute viral illness.",
+      "if_right": "a woman with years of severe dermatitis and pale pigment-laden macrophages in her nodes"
+     }
+    ],
+    "objective": "Identify the morphologic features of reactive conditions involving lymphoid tissues",
+    "slides": {
+     "stem": [
+      16,
+      14
+     ],
+     "answer": [
+      14,
+      16
+     ],
+     "distractors": [
+      20,
+      9,
+      44,
+      17
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -69,7 +157,7 @@
    "id": "heme-w03-app-03a-q03",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Session 03A slides",
-   "stem": "A 40-year-old man has anemia, lymphadenopathy and hepatomegaly with multiple liver masses. A liver biopsy shows sheets of very large cells with abundant cytoplasm and bizarre, horseshoe-shaped nuclei replacing the normal liver. The cells are negative for CD20, positive for CD4 and strongly positive for CD30. An additional stain shows nuclear and cytoplasmic positivity for anaplastic lymphoma kinase (ALK).\n\nWhich of the following best classifies this tumor?",
+   "stem": "A 40-year-old man has anemia, lymphadenopathy and hepatomegaly with multiple liver masses. A liver biopsy shows sheets of very large cells with abundant cytoplasm and bizarre, irregular nuclei replacing the normal liver. The cells are negative for CD20, positive for CD4 and strongly positive for CD30. An additional immunostain for ALK1 shows nuclear and cytoplasmic positivity.\n\nWhich of the following best classifies this tumor?",
    "choices": [
     "Classical Hodgkin lymphoma, because the cells are CD30 positive",
     "Diffuse large B-cell lymphoma, because the cells are large",
@@ -80,18 +168,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Large bizarre cells forming sheets that replace an organ, negative for the B-cell marker CD20 and positive for CD4 (a T-cell marker), with strong CD30 and ALK expression, identify anaplastic large cell lymphoma, ALK positive. It is a peripheral (mature) T-cell lymphoma and behaves aggressively, consistent with multiple liver masses.</p><p>The case teaches that a single marker is not a diagnosis. CD30 is shared with Reed-Sternberg cells, but Hodgkin lymphoma shows rare tumor cells in a reactive background, not sheets of large T cells, and ALK is the distinguishing stain. Immunohistochemistry panels (B markers, T markers, CD30, ALK) are what sort out large cell tumors that look alike on H and E.</p>",
-    "table": null,
+    "html": "<p>Large cell lymphomas all look big on H&amp;E, so <b>size does not tell lineage; immunohistochemistry does</b>. CD20 and PAX5 mark B cells, CD3, CD4 and CD8 mark T cells, and CD30 marks activated cells, including Hodgkin cells. <b>ALK-positive anaplastic large cell lymphoma</b> is an <b>aggressive T-cell lymphoma</b> of sheets of very large cells with abundant cytoplasm and bizarre nuclei, <b>CD20 negative</b>, positive for a T-cell marker such as <b>CD4</b>, <b>strongly CD30 positive</b> and <b>ALK1 positive</b>. Classical Hodgkin lymphoma shares CD30, but its malignant cells are few and scattered among reactive cells, and diffuse large B-cell lymphoma shares the size but is CD20 positive.</p><p>Here sheets of large CD20-negative, CD4-positive, CD30-positive, ALK1-positive cells replace the liver in a 40-year-old with nodes and anemia, which is anaplastic large cell lymphoma, ALK positive.</p>",
+    "table": "<table><tr><th>Large-cell tumor</th><th>Pattern</th><th>Key stains</th></tr><tr><td>Classical Hodgkin lymphoma</td><td>Few large cells among many reactive cells</td><td>CD30, CD15, EBER</td></tr><tr><td>Diffuse large B-cell lymphoma</td><td>Sheets of large cells</td><td>CD20, PAX5, clonal IGH</td></tr><tr><td>Anaplastic large cell lymphoma, ALK positive</td><td>Sheets of large bizarre cells</td><td>CD30, T-cell marker (CD4), ALK1</td></tr></table>",
     "why": [
-     "CD30 is shared, but Hodgkin lymphoma has few tumor cells in a reactive background and lacks ALK; these sheets of CD4-positive cells are a T-cell lymphoma.",
-     "Large cell size alone does not make a B-cell lymphoma; these cells are CD20 negative and express T-cell and ALK markers.",
+     "CD30 alone does not make Hodgkin lymphoma; Hodgkin cells are few among reactive cells, while here sheets of CD4- and ALK1-positive cells replace the liver.",
+     "Large size alone does not define lineage, and these cells lack CD20, the B-cell marker of DLBCL.",
      "",
-     "Mycosis fungoides is an indolent skin lymphoma of small cerebriform cells, not large bizarre cells forming liver masses.",
-     "Lymphoblastic lymphoma is made of TdT-positive immature blasts of medium size, not large anaplastic cells."
+     "An indolent skin T-cell lymphoma is a slow disease of small cerebriform cells, not large bizarre cells forming liver masses.",
+     "Lymphoblasts are TdT-positive cells with scant cytoplasm and fine chromatin, not very large cells with abundant cytoplasm."
     ],
-    "takeaway": "ALK-positive anaplastic large cell lymphoma is an aggressive T-cell lymphoma of large bizarre CD30-positive cells; ALK and T-cell markers separate it from Hodgkin and large B-cell lymphomas.",
+    "takeaway": "ALK-positive anaplastic large cell lymphoma is an aggressive T-cell lymphoma of large bizarre CD30-positive cells; ALK and T-cell markers separate it from Hodgkin lymphoma (also CD30) and large B-cell lymphoma (CD20).",
     "topic": "Anaplastic large cell lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CD30 alone does not make Hodgkin lymphoma; Hodgkin cells are few among reactive cells, while here sheets of CD4- and ALK1-positive cells replace the liver.",
+      "if_right": "a young adult's node with scattered CD30- and CD15-positive Reed-Sternberg cells among many reactive cells"
+     },
+     {
+      "choice": 1,
+      "why": "Large size alone does not define lineage, and these cells lack CD20, the B-cell marker of DLBCL.",
+      "if_right": "a woman's rapidly enlarging axillary node with sheets of large CD20- and PAX5-positive cells"
+     },
+     {
+      "choice": 3,
+      "why": "An indolent skin T-cell lymphoma is a slow disease of small cerebriform cells, not large bizarre cells forming liver masses.",
+      "if_right": "a man with a whole-body rash and cerebriform CD4-positive cells in the skin"
+     },
+     {
+      "choice": 4,
+      "why": "Lymphoblasts are TdT-positive cells with scant cytoplasm and fine chromatin, not very large cells with abundant cytoplasm.",
+      "if_right": "a teenager with a mediastinal mass and circulating TdT-positive blasts"
+     }
+    ],
+    "objective": "Identify the morphologic features of lymphoid neoplasms, including plasma cell disorders",
+    "slides": {
+     "stem": [
+      127,
+      131
+     ],
+     "answer": [
+      133,
+      134
+     ],
+     "distractors": [
+      44,
+      85,
+      122,
+      33
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +239,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A neutrophilic infiltrate in the nodal sinuses and parenchyma, sometimes with abscesses, is acute suppurative lymphadenitis. It is seen with acute bacterial infections, commonly Staphylococcus and Streptococcus, when organisms from an infected site reach the regional nodes through lymphatic drainage. This node drains the forearm wound.</p><p>The case session uses this as one of the reactive patterns to recognize before considering lymphoma. It is often accompanied by follicular hyperplasia, as here, because B cells respond to the bacterial antigens.</p>",
+    "html": "<p>Reactive lymph node enlargement takes its pattern from what drains to the node and which compartment responds. <b>Acute suppurative lymphadenitis</b> is the pattern of <b>acute bacterial infection</b>, commonly Staph and Strep, in which <b>lymphatic drainage</b> carries the organisms to the <b>regional lymph nodes</b>. Histologically there is a <b>neutrophilic infiltrate in the sinuses and parenchyma</b>, sometimes with <b>abscess formation</b>, and it is often accompanied by <b>follicular hyperplasia</b>. This differs from viral T-cell activation, which expands the paracortex, and from lymphoma, which effaces the architecture with a clonal population.</p><p>This boy's infected forearm scrape drains to the right axilla, and the node is fluctuant, packed with neutrophils, focally abscessed, with reactive follicles and gram-positive cocci in clusters. That is bacteria carried from the skin through the lymphatics.</p>",
     "table": null,
     "why": [
-     "Lymphoma effaces architecture with a clonal lymphoid population; this node is full of neutrophils and bacteria.",
+     "Neutrophils and abscesses are a response to bacteria, not a clonal lymphocyte process.",
      "",
-     "Viral T-cell activation expands the paracortex with immunoblasts, not neutrophils and abscesses.",
-     "Pigment drainage from chronic skin disease causes dermatopathic lymphadenopathy with pale macrophages, not neutrophils.",
-     "Lymphoblasts would be immature lymphoid cells, not neutrophils with bacteria."
+     "Viral T-cell activation expands the paracortex with immunoblasts and does not fill sinuses with neutrophils.",
+     "Melanin drainage comes from a chronic dermatosis and produces pale pigment-laden macrophages, not abscesses.",
+     "Lymphoblasts would form sheets of TdT-positive cells, not neutrophils and abscesses."
     ],
-    "takeaway": "Acute suppurative lymphadenitis shows neutrophils and abscesses in a regional node draining a bacterial infection, often with follicular hyperplasia.",
+    "takeaway": "Acute suppurative lymphadenitis is neutrophils and abscesses in a regional node draining an acute bacterial infection (Staph, Strep), often with follicular hyperplasia.",
     "topic": "Acute suppurative lymphadenitis",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Neutrophils and abscesses are a response to bacteria, not a clonal lymphocyte process.",
+      "if_right": "a node whose architecture is effaced by monotonous clonal B cells"
+     },
+     {
+      "choice": 2,
+      "why": "Viral T-cell activation expands the paracortex with immunoblasts and does not fill sinuses with neutrophils.",
+      "if_right": "a student with mononucleosis whose node shows an expanded interfollicular zone with EBER-positive cells"
+     },
+     {
+      "choice": 3,
+      "why": "Melanin drainage comes from a chronic dermatosis and produces pale pigment-laden macrophages, not abscesses.",
+      "if_right": "a woman with long-standing dermatitis and pigment-laden pale macrophages in the paracortex"
+     },
+     {
+      "choice": 4,
+      "why": "Lymphoblasts would form sheets of TdT-positive cells, not neutrophils and abscesses.",
+      "if_right": "a teenager with a high white count and TdT-positive blasts"
+     }
+    ],
+    "objective": "Identify the morphologic features of reactive conditions involving lymphoid tissues",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9,
+      6
+     ],
+     "distractors": [
+      20,
+      14,
+      17,
+      33
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,20 +309,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Lytic bone lesions, a monoclonal spike on serum protein electrophoresis, and anemia with thrombocytopenia in an older adult without adenopathy describe plasma cell myeloma (multiple myeloma). The cytopenias come from neoplastic plasma cells replacing normal marrow.</p><p>The marrow shows sheets of plasma cells and plasmablasts that express the plasma cell marker CD138 (and often aberrant CD56). Because they are one clone, they express only kappa or only lambda light chain. Immunoglobulin inclusions are characteristic: Russell bodies in the cytoplasm, Dutcher bodies as nuclear pseudoinclusions, and Mott (grape) cells filled with many Russell bodies.</p>",
-    "table": null,
+    "html": "<p>Lymphoid neoplasms include a group derived from <b>plasma cells</b>, whose prototype is <b>plasma cell myeloma</b>. The classic presentation is back pain without adenopathy or organomegaly, anemia and thrombocytopenia as the tumor fills the marrow, <b>punched-out lytic lesions</b> on skeletal survey, and a <b>monoclonal spike on serum protein electrophoresis</b> from the immunoglobulin the clone secretes. The marrow aspirate shows plasma cells and plasmablasts, some with <b>Russell bodies</b> (cytoplasmic immunoglobulin inclusions) or <b>Dutcher bodies</b> (intranuclear pseudoinclusions), and a cell packed with Russell bodies is a Mott cell. Immunohistochemistry confirms the plasma cells with <b>CD138</b> (often with CD56) and shows <b>light chain restriction</b>, kappa or lambda only.</p><p>This man's back pain, skull lucencies, gamma spike and cytopenias with no nodes or spleen fit myeloma, so the marrow shows sheets of CD138-positive cells with one light chain.</p>",
+    "table": "<table><tr><th>Finding</th><th>Meaning</th></tr><tr><td>Punched-out skull lesions</td><td>Lytic bone disease</td></tr><tr><td>Spike on serum protein electrophoresis</td><td>Monoclonal immunoglobulin</td></tr><tr><td>Russell body</td><td>Cytoplasmic immunoglobulin inclusion</td></tr><tr><td>Dutcher body</td><td>Intranuclear immunoglobulin pseudoinclusion</td></tr><tr><td>CD138, CD56, one light chain</td><td>Clonal plasma cells</td></tr></table>",
     "why": [
      "",
-     "CD20 and CD5 coexpression with clumped chromatin describes CLL/SLL, which causes lymphocytosis and adenopathy rather than lytic lesions.",
-     "CD15 and CD30 positive owl's eye cells are Reed-Sternberg cells of Hodgkin lymphoma, which presents with adenopathy.",
-     "TdT-positive blasts describe lymphoblastic leukemia, which does not produce a monoclonal protein spike.",
-     "CD4-positive cerebriform cells are Sezary cells of mycosis fungoides, a skin T-cell lymphoma."
+     "CD20 and CD5 with clumped chromatin is CLL, which causes adenopathy and splenomegaly and does not make punched-out bone lesions.",
+     "Reed-Sternberg cells live in lymph nodes among reactive cells, and he has no adenopathy.",
+     "TdT-positive blasts with fine chromatin are lymphoblastic leukemia, not protein-secreting cells with a monoclonal spike.",
+     "Cerebriform CD4-positive cells are Sezary cells, the leukemic phase of a skin lymphoma."
     ],
-    "takeaway": "Plasma cell myeloma presents with lytic bone lesions, a monoclonal spike and cytopenias; the marrow shows CD138-positive, light chain restricted plasma cells, sometimes with Russell or Dutcher bodies.",
+    "takeaway": "Plasma cell myeloma presents with back pain, lytic bone lesions, a monoclonal spike and cytopenias; the marrow shows CD138-positive, light chain restricted plasma cells, sometimes with Russell or Dutcher bodies.",
     "topic": "Plasma cell myeloma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "CD20 and CD5 with clumped chromatin is CLL, which causes adenopathy and splenomegaly and does not make punched-out bone lesions.",
+      "if_right": "an older man with lymphocytosis, generalized adenopathy and splenomegaly"
+     },
+     {
+      "choice": 2,
+      "why": "Reed-Sternberg cells live in lymph nodes among reactive cells, and he has no adenopathy.",
+      "if_right": "a young man with a mediastinal mass and a fibrotic neck node of scattered large cells"
+     },
+     {
+      "choice": 3,
+      "why": "TdT-positive blasts with fine chromatin are lymphoblastic leukemia, not protein-secreting cells with a monoclonal spike.",
+      "if_right": "a teenager with a mediastinal mass and a leukocytosis of blasts"
+     },
+     {
+      "choice": 4,
+      "why": "Cerebriform CD4-positive cells are Sezary cells, the leukemic phase of a skin lymphoma.",
+      "if_right": "a man with a whole-body rash and circulating cerebriform lymphoid cells"
+     }
+    ],
+    "objective": "Identify the morphologic features of lymphoid neoplasms, including plasma cell disorders",
+    "slides": {
+     "stem": [
+      135,
+      137
+     ],
+     "answer": [
+      144,
+      141
+     ],
+     "distractors": [
+      72,
+      44,
+      33,
+      125
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-app-03a/q05_fig.jpg",
+     "slide": 141,
+     "caption": "Myeloma marrow aspirate: plasma cells, including a Mott cell filled with Russell bodies"
+    }
+   ]
   },
   {
    "id": "heme-w03-app-03a-q06",
@@ -170,18 +386,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Chronic inflammatory skin disease, a paracortex expanded by pale macrophages that contain melanin (or hemosiderin), preserved follicles and polyclonal lymphocytes describe dermatopathic lymphadenopathy. Material from the damaged skin drains through lymphatics to the regional nodes and incites an immune reaction, with interfollicular hyperplasia and a proliferation of pale macrophages and antigen presenting cells.</p><p>This is the reactive look-alike to keep in mind when a patient with a chronic rash has adenopathy, because mycosis fungoides also causes rash and nodes. The polyclonal, normally expressed T cells argue against a T-cell lymphoma, which would show a clonal T-cell receptor rearrangement or aberrant antigen loss such as CD7.</p>",
-    "table": null,
+    "html": "<p><b>Dermatopathic lymphadenopathy</b> is a reactive change in lymph nodes caused by a variety of <b>chronic inflammatory dermatoses</b>. Material from the damaged skin, <b>melanin and hemosiderin</b>, drains to the regional nodes and incites an immunologic reaction. Histologically it is <b>interfollicular (paracortical) hyperplasia</b> with a proliferation of <b>pale-staining macrophages</b>, some containing melanin or hemosiderin pigment, while the follicles are preserved. The important look-alike is mycosis fungoides, which also combines skin disease with enlarged nodes, and it is proven by a <b>clonal T-cell receptor gene rearrangement or aberrant antigen loss such as CD7</b>.</p><p>This woman has 10 years of severe atopic dermatitis, nodes draining the skin, pale macrophages with melanin and <b>polyclonal T cells with normal antigens</b>, so the pigment came from her inflamed skin and the node is reacting to it.</p>",
+    "table": "<table><tr><th>Reactive pattern</th><th>Zone stimulated</th><th>Typical cause</th><th>Histology</th></tr><tr><td>Acute suppurative lymphadenitis</td><td>Sinuses and parenchyma</td><td>Acute bacterial infection (Staph, Strep)</td><td>Neutrophils, sometimes abscesses</td></tr><tr><td>Reactive follicular hyperplasia</td><td>Follicles (B cells)</td><td>B-cell activation, for example autoimmune disease</td><td>More and larger polarized follicles with tingible body macrophages</td></tr><tr><td>Paracortical hyperplasia</td><td>Interfollicular zone (T cells)</td><td>Viruses (EBV, CMV, VZV), vaccination, phenytoin</td><td>Small and activated cells, immunoblasts, interdigitating dendritic cells</td></tr><tr><td>Dermatopathic lymphadenopathy</td><td>Interfollicular zone</td><td>Chronic inflammatory dermatoses</td><td>Pale macrophages with melanin or hemosiderin</td></tr></table>",
     "why": [
-     "Hemosiderin can appear, but the stain shows melanin, and the setting is chronic dermatitis, not hemolysis.",
-     "There are no neutrophils or abscesses to suggest a suppurative bacterial infection.",
-     "Metastatic melanoma would form tumor deposits; these are macrophages holding pigment in a reactive node.",
+     "The pigment stains for melanin and the patient has a skin disease, not hemolysis.",
+     "A suppurative infection shows neutrophils and abscesses, and bacteria are not a source of melanin.",
+     "The pigment sits in pale macrophages inside a preserved node, not in tumor cells.",
      "",
-     "A clonal T-cell process (mycosis fungoides) is excluded by polyclonal T cells with normal antigens, and lymphocytes do not make melanin."
+     "Flow cytometry shows polyclonal T cells with normal antigens, which argues against mycosis fungoides."
     ],
-    "takeaway": "Dermatopathic lymphadenopathy is a reactive paracortical expansion with pale, pigment-laden macrophages from chronic dermatoses; polyclonal T cells separate it from nodal mycosis fungoides.",
+    "takeaway": "Dermatopathic lymphadenopathy is reactive paracortical hyperplasia with pale macrophages holding melanin or hemosiderin drained from a chronic dermatosis; polyclonal T cells separate it from nodal mycosis fungoides.",
     "topic": "Dermatopathic lymphadenopathy",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The pigment stains for melanin and the patient has a skin disease, not hemolysis.",
+      "if_right": "a node whose macrophages hold hemosiderin after breakdown of red cells"
+     },
+     {
+      "choice": 1,
+      "why": "A suppurative infection shows neutrophils and abscesses, and bacteria are not a source of melanin.",
+      "if_right": "a child with a fluctuant node full of neutrophils draining a skin infection"
+     },
+     {
+      "choice": 2,
+      "why": "The pigment sits in pale macrophages inside a preserved node, not in tumor cells.",
+      "if_right": "a node replaced by sheets of malignant pigment-producing melanoma cells"
+     },
+     {
+      "choice": 4,
+      "why": "Flow cytometry shows polyclonal T cells with normal antigens, which argues against mycosis fungoides.",
+      "if_right": "a man with a whole-body rash whose node shows clonal CD4 T cells with loss of CD7"
+     }
+    ],
+    "objective": "Identify the morphologic features of reactive conditions involving lymphoid tissues",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      17,
+      18
+     ],
+     "distractors": [
+      17,
+      9,
+      20,
+      124
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +456,61 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A young man with a mediastinal mass, a node divided into nodules by thick fibrous bands, and scattered large cells (some in retraction spaces, so-called lacunar cells) among many reactive cells and eosinophils fits classical Hodgkin lymphoma, nodular sclerosis subtype. The normal blood count without blasts argues against T-lymphoblastic lymphoma, the other classic mediastinal mass of young people.</p><p>Confirmation comes from immunohistochemistry on the large cells: Reed-Sternberg and Hodgkin cells of classical Hodgkin lymphoma are CD30 and CD15 positive and may carry Epstein-Barr virus, shown by EBER in situ hybridization. They usually lack the full B-cell program despite their germinal center B-cell origin.</p>",
-    "table": null,
+    "html": "<p>A mediastinal mass in a young adult has two leading lymphoid causes, and <b>ancillary studies</b> on the right cells settle which. <b>T-lymphoblastic leukemia/lymphoma</b> usually floods the blood with blasts and is confirmed by <b>TdT and cytoplasmic CD3</b>. <b>Classical Hodgkin lymphoma, nodular sclerosis subtype</b> shows a firm node divided by <b>fibrous bands into nodules</b>, with scattered large cells, some sitting in clear spaces, among small lymphocytes, eosinophils and histiocytes, and is confirmed by <b>CD30, CD15 and EBER</b> on the large cells. Each other lymphoma has its own panel: CD20, CD10, BCL2 and BCL6 for follicular lymphoma, CD20, CD5 and BCL1 (cyclin D1) for mantle cell, and CD138, CD56 and one light chain for myeloma.</p><p>This 24-year-old has a normal blood count without blasts and a banded, nodular neck node with scattered large cells, which points to nodular sclerosis Hodgkin lymphoma and the CD30, CD15, EBER panel.</p>",
+    "table": "<table><tr><th>Panel</th><th>Confirms</th></tr><tr><td>TdT, cytoplasmic CD3</td><td>T-lymphoblastic leukemia/lymphoma</td></tr><tr><td>CD30, CD15, EBER</td><td>Classical Hodgkin lymphoma</td></tr><tr><td>CD20, CD10, BCL6, BCL2; IGH-BCL2 by FISH</td><td>Follicular lymphoma</td></tr><tr><td>CD20, CD5, BCL1 (cyclin D1)</td><td>Mantle cell lymphoma</td></tr><tr><td>CD138, CD56, one light chain</td><td>Plasma cell myeloma</td></tr></table>",
     "why": [
-     "TdT and cytoplasmic CD3 would confirm T-lymphoblastic lymphoma, which forms sheets of blasts and usually involves blood, not fibrous nodules with rare large cells.",
-     "CD10 and BCL2 on B cells describe follicular lymphoma, a disease of older adults with back-to-back follicles.",
+     "TdT with cytoplasmic CD3 confirms T-lymphoblastic disease, which floods the blood with blasts, and his count is normal.",
+     "That panel confirms follicular lymphoma, a node of back-to-back follicles in an older adult, not scattered large cells among reactive cells.",
      "",
-     "CD5 and cyclin D1 on B cells define mantle cell lymphoma, a disease of older men.",
-     "CD138 with light chain restriction marks plasma cell myeloma, which presents with bone lesions, not a mediastinal mass with fibrous bands."
+     "That panel confirms mantle cell lymphoma, a tumor of small irregular B cells in an older man.",
+     "That panel confirms plasma cell myeloma in the marrow of an older adult with lytic bone lesions."
     ],
-    "takeaway": "Nodular sclerosis classical Hodgkin lymphoma presents as a mediastinal mass in young adults with fibrous bands and scattered large cells; CD30, CD15 and EBER confirm it.",
+    "takeaway": "Nodular sclerosis classical Hodgkin lymphoma presents as a mediastinal mass in a young adult with fibrous bands and scattered large cells, confirmed by CD30, CD15 and EBER; TdT and cytoplasmic CD3 instead mark T-lymphoblastic disease.",
     "topic": "Working up a mediastinal mass in a young adult",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "TdT with cytoplasmic CD3 confirms T-lymphoblastic disease, which floods the blood with blasts, and his count is normal.",
+      "if_right": "a 19-year-old with a mediastinal mass and marked leukocytosis of blasts"
+     },
+     {
+      "choice": 1,
+      "why": "That panel confirms follicular lymphoma, a node of back-to-back follicles in an older adult, not scattered large cells among reactive cells.",
+      "if_right": "a 59-year-old with generalized adenopathy and a node of closely packed follicles without polarity"
+     },
+     {
+      "choice": 3,
+      "why": "That panel confirms mantle cell lymphoma, a tumor of small irregular B cells in an older man.",
+      "if_right": "a 52-year-old man with lymphomatous polyposis of the colon and small irregular CD5-positive B cells"
+     },
+     {
+      "choice": 4,
+      "why": "That panel confirms plasma cell myeloma in the marrow of an older adult with lytic bone lesions.",
+      "if_right": "a 59-year-old with back pain, punched-out skull lesions and a monoclonal spike"
+     }
+    ],
+    "objective": "Understand the role of ancillary studies in the evaluation of lymphoid disorders (e.g. flow cytometry, immunohistochemistry, cytogenetics, FISH, and molecular assays)",
+    "slides": {
+     "stem": [
+      34,
+      48
+     ],
+     "answer": [
+      44,
+      45,
+      46,
+      48
+     ],
+     "distractors": [
+      33,
+      56,
+      100,
+      144
+     ]
+    },
+    "deck": "03A Lymphoproliferative Disorder Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

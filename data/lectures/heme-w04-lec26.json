@@ -20,18 +20,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Factor V deficiency prolongs both the PT and aPTT because factor V acts in the common pathway; a normal thrombin time and fibrinogen confirm the defect lies before fibrin formation. Factor V is not vitamin K dependent and is not part of the prothrombin complex.</p><p>Fresh frozen plasma (FFP) contains the stable coagulation factors and plasma proteins and is the only source of factor V. FFP is used for factor deficiencies that have no recombinant product. Cryoprecipitate carries fibrinogen, factor VIII, von Willebrand factor and factor XIII; PCCs carry the vitamin K-dependent factors II, VII, IX and X.</p>",
-    "table": null,
+    "html": "<p>Factor replacement starts with knowing <b>which product carries which factor</b>, and the plasma products are not interchangeable. <b>Fresh frozen plasma</b> contains the stable coagulation factors and plasma proteins and is the <b>only source of factor V</b>; it is also the product used for factor deficiencies that have <b>no recombinant form</b>. Cryoprecipitate is a cold-insoluble fraction rich in fibrinogen, factor VIII, von Willebrand factor and factor XIII. Prothrombin complex concentrates supply factors II, VII, IX and X, and DDAVP raises factor VIII and VWF. This woman has an isolated <b>factor V deficiency</b> (prolonged PT and aPTT, since factor V sits in the common pathway, with normal fibrinogen and thrombin time) and no concentrate exists, so FFP is the replacement. FFP is typically dosed at about 15 to 20 mL/kg.</p>",
+    "table": "<table><tr><th>Product</th><th>Factors it supplies</th><th>Typical use</th></tr><tr><td>Fresh frozen plasma</td><td>I, V, VII, XI, XIII, plus vitamin K-dependent factors, antithrombin, proteins C and S</td><td>Deficiencies with no recombinant product (only source of factor V); warfarin reversal; TTP</td></tr><tr><td>Cryoprecipitate</td><td>I (fibrinogen), VIII, von Willebrand factor, XIII</td><td>Mainly fibrinogen deficiency</td></tr><tr><td>4-factor PCC</td><td>II, VII, IX, X</td><td>Warfarin reversal with major bleeding or urgent surgery</td></tr><tr><td>DDAVP plus factor VIII with VWF</td><td>Releases or supplies VIII and VWF</td><td>Mild hemophilia A, von Willebrand disease</td></tr></table>",
     "why": [
-     "Cryoprecipitate provides fibrinogen, factor VIII, von Willebrand factor and factor XIII, not factor V.",
-     "PCCs contain factors II, VII, IX and X, the vitamin K-dependent factors, not factor V.",
-     "Desmopressin releases von Willebrand factor and raises factor VIII, not factor V.",
-     "Activated factor VII bypasses some defects upstream, but factor V is still needed downstream in the prothrombinase complex.",
+     "Cryoprecipitate carries fibrinogen, VIII, VWF and XIII, but not factor V.",
+     "Four-factor PCC supplies II, VII, IX and X and contains no factor V.",
+     "Desmopressin raises factor VIII and VWF release; it cannot supply factor V.",
+     "Recombinant factor VIIa bypasses missing VIII or IX and treats factor VII deficiency, not factor V deficiency.",
      ""
     ],
-    "takeaway": "FFP is the only replacement source of factor V; cryoprecipitate supplies fibrinogen, VIII, vWF and XIII, and PCCs supply II, VII, IX and X.",
+    "takeaway": "FFP is the only replacement source of factor V and the default for any factor with no recombinant product; cryoprecipitate supplies fibrinogen, VIII, VWF and XIII, and PCCs supply II, VII, IX and X.",
     "topic": "Fresh frozen plasma as the source of factor V",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cryoprecipitate carries fibrinogen, VIII, VWF and XIII, but not factor V.",
+      "if_right": "a bleeding patient with congenital hypofibrinogenemia and no fibrinogen concentrate available"
+     },
+     {
+      "choice": 1,
+      "why": "Four-factor PCC supplies II, VII, IX and X and contains no factor V.",
+      "if_right": "an anticoagulated patient on warfarin with an intracranial bleed"
+     },
+     {
+      "choice": 2,
+      "why": "Desmopressin raises factor VIII and VWF release; it cannot supply factor V.",
+      "if_right": "a patient with mild hemophilia A and a documented DDAVP response before a tooth extraction"
+     },
+     {
+      "choice": 3,
+      "why": "Recombinant factor VIIa bypasses missing VIII or IX and treats factor VII deficiency, not factor V deficiency.",
+      "if_right": "a hemophilia patient with neutralizing inhibitors and an acute joint bleed"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      17,
+      10
+     ],
+     "distractors": [
+      18,
+      19,
+      30,
+      29
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +90,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Plasma thawed between 1 and 6 degrees C, centrifuged and refrozen yields cryoprecipitate, a small-volume plasma protein fraction used mostly for fibrinogen deficiencies. Each 10 to 15 mL unit provides fibrinogen, factor VIII, von Willebrand factor and factor XIII (and fibronectin, which has no clear indication).</p><p>Its small volume is why it is preferred over FFP when fibrinogen is the main need, and its contents explain the cryoprecipitate column of the lecture's replacement chart: I, VIII, XIII and von Willebrand factor. In practice, recombinant or purified products are preferred when available because pooled human products carry infection risk.</p>",
-    "table": null,
+    "html": "<p><b>Cryoprecipitate</b> is made by thawing FFP slowly at <b>1 to 6 degrees C</b>, centrifuging it and refreezing the cold-insoluble protein fraction. Each small unit of about 10 to 15 mL provides <b>fibrinogen</b> (150 to 250 mg), <b>factor VIII</b>, <b>von Willebrand factor</b> and <b>factor XIII</b>, plus fibronectin, which has no clear replacement indication. It is used mostly for fibrinogen deficiencies. The vitamin K-dependent factors and factor V stay behind in the plasma, which is why PCC and FFP, not cryo, are used to replace those. This woman with congenital hypofibrinogenemia and no fibrinogen concentrate is receiving exactly that cold fraction, so along with fibrinogen she also gets VIII, VWF and XIII.</p>",
+    "table": "<table><tr><th>Product</th><th>Factors it supplies</th><th>Typical use</th></tr><tr><td>Fresh frozen plasma</td><td>I, V, VII, XI, XIII, plus vitamin K-dependent factors, antithrombin, proteins C and S</td><td>Deficiencies with no recombinant product (only source of factor V); warfarin reversal; TTP</td></tr><tr><td>Cryoprecipitate</td><td>I (fibrinogen), VIII, von Willebrand factor, XIII</td><td>Mainly fibrinogen deficiency</td></tr><tr><td>4-factor PCC</td><td>II, VII, IX, X</td><td>Warfarin reversal with major bleeding or urgent surgery</td></tr><tr><td>DDAVP plus factor VIII with VWF</td><td>Releases or supplies VIII and VWF</td><td>Mild hemophilia A, von Willebrand disease</td></tr></table>",
     "why": [
      "",
-     "Factors II, VII, IX and X are the contents of four-factor PCC.",
-     "Factor V is supplied only by FFP, which also carries proteins C and S; it is not concentrated in cryoprecipitate.",
-     "Antithrombin and albumin are in FFP rather than in the cryoprecipitate fraction.",
-     "Activated factor VII is a recombinant product, not a plasma fraction."
+     "Factors II, VII, IX and X are delivered by prothrombin complex concentrates, not by the cold-insoluble fraction.",
+     "Factor V, protein C and protein S are supplied by whole FFP, not by cryoprecipitate.",
+     "Antithrombin and albumin are plasma proteins in FFP, not the clinically useful contents of cryo.",
+     "Activated factor VII alone is a recombinant bypassing product, not a plasma fraction."
     ],
-    "takeaway": "Cryoprecipitate is a small-volume plasma fraction containing fibrinogen, factor VIII, von Willebrand factor and factor XIII, used mainly for fibrinogen deficiency.",
+    "takeaway": "Cryoprecipitate is a small-volume cold-insoluble plasma fraction containing fibrinogen, factor VIII, von Willebrand factor and factor XIII, used mainly for fibrinogen deficiency.",
     "topic": "Cryoprecipitate",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Factors II, VII, IX and X are delivered by prothrombin complex concentrates, not by the cold-insoluble fraction.",
+      "if_right": "a warfarin-treated patient with major bleeding given four-factor PCC"
+     },
+     {
+      "choice": 2,
+      "why": "Factor V, protein C and protein S are supplied by whole FFP, not by cryoprecipitate.",
+      "if_right": "a patient with isolated factor V deficiency and no concentrate available"
+     },
+     {
+      "choice": 3,
+      "why": "Antithrombin and albumin are plasma proteins in FFP, not the clinically useful contents of cryo.",
+      "if_right": "a product described as containing all stable plasma proteins, given at 15 to 20 mL/kg"
+     },
+     {
+      "choice": 4,
+      "why": "Activated factor VII alone is a recombinant bypassing product, not a plasma fraction.",
+      "if_right": "a hemophilia patient with inhibitors given NovoSeven for a bleed"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      18,
+      10
+     ],
+     "distractors": [
+      19,
+      17,
+      17,
+      29
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +160,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>An inhibitor neutralizes infused factor IX, so replacing the missing factor no longer works. The strategy is to bypass the blocked step. Recombinant activated factor VII (NovoSeven) drives factor X activation directly, independent of factors VIII and IX, and is used in hemophilia A or B with neutralizing antibodies.</p><p>Activated prothrombin complex concentrates such as FEIBA (factor eight inhibitor bypass activity), which contain II, IX, X and VIIa, are the other bypassing option, though they are not uniformly successful and factor IX inhibitor titers can rise after them. These products are very expensive and are used in close consultation with a hematologist.</p>",
+    "html": "<p>Some hemophilia patients make <b>neutralizing IgG antibodies (inhibitors)</b> against the factor they are given, so infused factor is destroyed and measured activity does not rise. The answer is not more of the same factor but a <b>bypassing agent</b> that generates thrombin without needing VIII or IX. <b>Recombinant activated factor VII</b> (NovoSeven) is used in hemophilia A or B patients with severe bleeds or surgery who have neutralizing antibodies. Activated prothrombin complex concentrates (FEIBA, Autoplex T) also contain activated factors for this purpose, though they are not uniformly successful and factor IX inhibitor titers often rise after them. This man with hemophilia B shows no rise in factor IX activity after his usual infusion, the signature of an inhibitor, so he needs a bypassing agent for the knee bleed.</p>",
     "table": null,
     "why": [
-     "The antibody neutralizes factor IX, so more factor IX is consumed by the inhibitor.",
-     "Desmopressin raises factor VIII and vWF, which does not fix a factor IX inhibitor problem.",
-     "Cryoprecipitate contains fibrinogen, VIII, vWF and XIII, not factor IX, and does not bypass the inhibitor.",
+     "More factor IX is neutralized by the same antibody, so a higher dose still produces no activity.",
+     "Desmopressin raises factor VIII and VWF, which cannot help factor IX deficiency.",
+     "Cryoprecipitate supplies fibrinogen, VIII, VWF and XIII and no factor IX.",
      "",
-     "FFP contains normal factor IX, which the inhibitor would neutralize."
+     "FFP contains normal factor IX, which his antibody would neutralize just like the recombinant product."
     ],
-    "takeaway": "Hemophilia with neutralizing inhibitors is treated with bypassing agents, recombinant activated factor VII or activated PCCs (FEIBA), rather than more of the missing factor.",
+    "takeaway": "Hemophilia with neutralizing inhibitors is treated with bypassing agents (recombinant factor VIIa or activated PCCs such as FEIBA), not with more of the missing factor.",
     "topic": "Bypassing agents for inhibitors",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "More factor IX is neutralized by the same antibody, so a higher dose still produces no activity.",
+      "if_right": "a hemophilia B patient without inhibitors who is underdosed for a major bleed"
+     },
+     {
+      "choice": 1,
+      "why": "Desmopressin raises factor VIII and VWF, which cannot help factor IX deficiency.",
+      "if_right": "a patient with mild hemophilia A and a documented DDAVP response"
+     },
+     {
+      "choice": 2,
+      "why": "Cryoprecipitate supplies fibrinogen, VIII, VWF and XIII and no factor IX.",
+      "if_right": "a bleeding patient with hypofibrinogenemia"
+     },
+     {
+      "choice": 4,
+      "why": "FFP contains normal factor IX, which his antibody would neutralize just like the recombinant product.",
+      "if_right": "a patient with factor XI deficiency, for which FFP is the replacement"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      29,
+      21
+     ],
+     "distractors": [
+      21,
+      30,
+      18,
+      17
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +230,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Plasma-derived factor concentrates are made from large plasma pools. Pasteurization and solvent-detergent treatment reduce or eliminate transmission of viruses such as hepatitis B, hepatitis C and HIV, but they do not remove other transmissible agents such as prions.</p><p>For this reason, recombinant clotting factor preparations are recommended whenever possible. Both kinds correct the factor deficiency, both can provoke neutralizing antibodies, and standard factor VIII has a half-life of about 12 hours; longer action requires modifications such as Fc fusion or PEGylation.</p>",
+    "html": "<p>Factor concentrates come from two sources. <b>Human-derived products</b> are prepared from <b>large pools of donor plasma</b> and are pasteurized or treated with solvents and detergents, which reduces or eliminates hepatitis B, hepatitis C and HIV transmission. Those steps <b>do not remove prions</b>, so a theoretical transmissible-disease risk remains. <b>Recombinant products</b>, made in cultured cells transfected with the human factor gene, avoid donor plasma entirely and are therefore <b>recommended whenever possible</b>. Both kinds correct the factor level and both can provoke neutralizing antibodies, so the choice here turns on infection safety. For an infant who will need factor VIII for life, removing the residual prion risk is the reason the hematologist prefers the cell-produced product.</p>",
     "table": null,
     "why": [
-     "Both products supply functional factor VIII and correct the aPTT.",
-     "Both are dosed according to the factor level needed and body weight.",
+     "Both products supply working factor VIII and both correct the aPTT.",
+     "Plasma-derived concentrates are dosed by weight and measured activity just like recombinant ones.",
      "",
-     "Neutralizing antibodies can develop to factor from either source.",
-     "Standard recombinant factor VIII has a half-life of about 12 hours, not weeks."
+     "Neutralizing antibodies can form against factor from either a human or animal source, not only plasma-derived factor.",
+     "Standard recombinant factor VIII still has a half-life of about 12 hours; extended duration requires Fc or PEG modification."
     ],
-    "takeaway": "Recombinant factor products are preferred over plasma-derived concentrates because viral inactivation steps do not eliminate prion transmission.",
+    "takeaway": "Recombinant factor products are preferred over plasma-derived concentrates because viral inactivation (pasteurization, solvent-detergent) does not eliminate prion transmission.",
     "topic": "Recombinant versus plasma-derived factor",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Both products supply working factor VIII and both correct the aPTT.",
+      "if_right": "a comparison in which one product contained no active factor VIII"
+     },
+     {
+      "choice": 1,
+      "why": "Plasma-derived concentrates are dosed by weight and measured activity just like recombinant ones.",
+      "if_right": "a product whose activity could not be quantified in units"
+     },
+     {
+      "choice": 3,
+      "why": "Neutralizing antibodies can form against factor from either a human or animal source, not only plasma-derived factor.",
+      "if_right": "a product for which inhibitor formation had never been reported"
+     },
+     {
+      "choice": 4,
+      "why": "Standard recombinant factor VIII still has a half-life of about 12 hours; extended duration requires Fc or PEG modification.",
+      "if_right": "a choice between standard factor VIII and an Fc-fused factor VIII product"
+     }
+    ],
+    "objective": "Common and serious adverse events",
+    "slides": {
+     "stem": [
+      12,
+      14
+     ],
+     "answer": [
+      12,
+      14
+     ],
+     "distractors": [
+      12,
+      17,
+      41,
+      34
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -129,29 +290,68 @@
    "id": "heme-w04-lec26-q05",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 26 slides",
-   "stem": "A 15-year-old boy with severe hemophilia B gives himself prophylactic factor IX injections several times a week and wants to inject less often. His hematologist switches him to a factor IX product that is genetically fused to human albumin, allowing once-weekly dosing. Native factor IX has a half-life of about 16 hours; the new product's half-life is about 100 hours.\n\nWhich of the following best explains the longer half-life of the new product?",
+   "stem": "A 15-year-old boy with severe hemophilia B gives himself prophylactic factor IX injections several times a week and wants to inject less often. His hematologist switches him to a modified factor IX product that can be given once weekly. Native factor IX has a half-life of about 16 hours; the new product's half-life is about 100 hours.\n\nWhich modification of the product most likely accounts for its longer half-life?",
    "choices": [
-    "It is an activated form of factor IX that bypasses inhibitors",
-    "The fused protein is recycled and cleared slowly",
-    "It bridges factor IXa and factor X like a bispecific antibody",
-    "It contains von Willebrand factor, which carries factor IX",
-    "It stimulates the liver to make more endogenous factor IX"
+    "Conversion of factor IX to its activated form",
+    "Fusion of factor IX to human albumin",
+    "Replacement by an antibody bridging factors IXa and X",
+    "Packaging of factor IX with von Willebrand factor",
+    "Combination with factors II, VII and X as a concentrate"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Factor products are modified to improve their pharmacokinetics. Fusing factor IX to albumin (Idelvion) or to an IgG Fc domain (Alprolix) lets the product share the long circulation of albumin and IgG, which are rescued from degradation and recycled, so the factor is cleared much more slowly. The same idea extends factor VIII: Eloctate is factor VIII-Fc, and Adynovate is PEGylated factor VIII.</p><p>A longer half-life means fewer injections for prophylaxis, here once weekly instead of several times a week. The product still replaces the missing factor; it does not bypass inhibitors or change endogenous production.</p>",
-    "table": null,
+    "html": "<p>Standard factor products clear quickly, so prophylaxis means frequent injections; the newer products are <b>modified to prolong the half-life</b>. Three strategies are used: <b>Fc domain fusion</b> (factor VIII-Fc, Eloctate, often twice weekly; factor IX-Fc, Alprolix), <b>PEGylation</b> (factor VIII-PEG, Adynovate) and <b>albumin fusion</b>. <b>Idelvion</b> is a factor IX-albumin fusion protein with a half-life of about 100 hours against 16 hours for native factor IX, approved for prophylaxis or treatment of bleeding in hemophilia B and allowing <b>once-weekly dosing</b>. This boy's new product matches that 100-hour half-life, so fusion to albumin is the modification. Changing duration does not change what the factor does: it is still factor IX replacing the missing factor IX.</p>",
+    "table": "<table><tr><th>Product</th><th>Modification</th><th>Factor</th></tr><tr><td>Eloctate</td><td>Fc domain fusion</td><td>VIII</td></tr><tr><td>Adynovate</td><td>PEGylation</td><td>VIII</td></tr><tr><td>Alprolix</td><td>Fc domain fusion</td><td>IX</td></tr><tr><td>Idelvion</td><td>Albumin fusion, half-life about 100 hours</td><td>IX</td></tr></table>",
     "why": [
-     "Bypassing agents such as activated factor VII are used for inhibitors; this product is ordinary factor IX with a longer half-life.",
+     "Activated factors are bypassing agents for inhibitor patients; activation does not extend half-life.",
      "",
-     "Bridging IXa and X describes emicizumab, which is used in hemophilia A.",
-     "Von Willebrand factor carries factor VIII, not factor IX.",
-     "Replacement products supply factor; they do not induce hepatic synthesis."
+     "A bispecific antibody bridging IXa and X is emicizumab, which replaces factor VIII in hemophilia A, not factor IX.",
+     "Von Willebrand factor carries factor VIII, and factor VIII with VWF is the product for von Willebrand disease.",
+     "A complex of II, VII, IX and X is a four-factor PCC, used mainly for warfarin reversal, not a long-acting factor IX."
     ],
-    "takeaway": "Fc fusion, albumin fusion and PEGylation extend factor VIII and IX half-lives, allowing less frequent prophylactic dosing.",
+    "takeaway": "Fc fusion, albumin fusion and PEGylation extend factor VIII and IX half-lives; the factor IX-albumin fusion (Idelvion) lasts about 100 hours and allows once-weekly prophylaxis.",
     "topic": "Extended half-life factor products",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Activated factors are bypassing agents for inhibitor patients; activation does not extend half-life.",
+      "if_right": "a hemophilia patient with inhibitors given an activated PCC such as FEIBA"
+     },
+     {
+      "choice": 2,
+      "why": "A bispecific antibody bridging IXa and X is emicizumab, which replaces factor VIII in hemophilia A, not factor IX.",
+      "if_right": "a hemophilia A patient on weekly subcutaneous emicizumab"
+     },
+     {
+      "choice": 3,
+      "why": "Von Willebrand factor carries factor VIII, and factor VIII with VWF is the product for von Willebrand disease.",
+      "if_right": "a patient with von Willebrand disease needing factor replacement for surgery"
+     },
+     {
+      "choice": 4,
+      "why": "A complex of II, VII, IX and X is a four-factor PCC, used mainly for warfarin reversal, not a long-acting factor IX.",
+      "if_right": "a warfarin patient with major bleeding given Kcentra"
+     }
+    ],
+    "objective": "Differing pharmacokinetics (absorption, distribution, metabolism, excretion) between drugs within each class",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      36
+     ],
+     "distractors": [
+      21,
+      38,
+      9,
+      19
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +370,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Warfarin blocks vitamin K recycling, so the liver makes nonfunctional factors II, VII, IX and X. Intravenous vitamin K restores their synthesis, but that takes hours, so a life-threatening bleed needs the factors replaced directly.</p><p>Four-factor prothrombin complex concentrate (such as Kcentra) contains factors II, VII, IX and X in concentrated form and is approved for reversal of warfarin in patients with acute major bleeding or urgent surgery. FFP also contains these factors and can reverse warfarin, but it requires a large volume (15 to 20 mL/kg) and raises each factor only modestly, which is a problem in a patient with heart failure.</p>",
-    "table": null,
+    "html": "<p>Factors <b>II, VII, IX and X</b> need vitamin K for their synthesis in the liver, and a vitamin K antagonist such as warfarin lowers all four. Two products can replace them: fresh frozen plasma, which works but is dosed at about <b>15 to 20 mL/kg</b>, and <b>four-factor prothrombin complex concentrate</b> (Kcentra), which delivers II, VII, IX and X as a concentrate. Four-factor PCC is indicated for <b>reversal of warfarin anticoagulation with acute major bleeding</b> or need for urgent surgery. This man has an expanding intracranial hemorrhage with an INR of 4.8 and heart failure, so he needs fast correction <b>in a small volume</b>, which the concentrate provides and a weight-based plasma infusion does not. Intravenous vitamin K is given alongside to restore his own factor synthesis once the PCC wears off.</p>",
+    "table": "<table><tr><th>Product</th><th>Factors it supplies</th><th>Typical use</th></tr><tr><td>Fresh frozen plasma</td><td>I, V, VII, XI, XIII, plus vitamin K-dependent factors, antithrombin, proteins C and S</td><td>Deficiencies with no recombinant product (only source of factor V); warfarin reversal; TTP</td></tr><tr><td>Cryoprecipitate</td><td>I (fibrinogen), VIII, von Willebrand factor, XIII</td><td>Mainly fibrinogen deficiency</td></tr><tr><td>4-factor PCC</td><td>II, VII, IX, X</td><td>Warfarin reversal with major bleeding or urgent surgery</td></tr><tr><td>DDAVP plus factor VIII with VWF</td><td>Releases or supplies VIII and VWF</td><td>Mild hemophilia A, von Willebrand disease</td></tr></table>",
     "why": [
-     "Cryoprecipitate replaces fibrinogen, factor VIII, vWF and XIII, not the vitamin K-dependent factors.",
-     "Factor VIII is not depleted by warfarin.",
+     "Cryoprecipitate supplies fibrinogen, VIII, VWF and XIII, not the vitamin K-dependent factors warfarin depletes.",
+     "Recombinant factor VIII treats hemophilia A; warfarin does not lower factor VIII.",
      "",
-     "Platelets do not correct a warfarin-induced factor deficiency.",
-     "FFP can reverse warfarin but needs a large volume, which risks overload in heart failure and works more slowly."
+     "His problem is missing clotting factors, not a low platelet count, so platelets do not reverse the INR.",
+     "FFP does replace the vitamin K-dependent factors, but at 15 to 20 mL/kg it is too much volume for his heart failure and slower."
     ],
-    "takeaway": "Four-factor PCC (II, VII, IX, X) rapidly reverses warfarin in a small volume for major bleeding, given with IV vitamin K; FFP works but requires large volumes.",
+    "takeaway": "Four-factor PCC (II, VII, IX, X) reverses warfarin rapidly and in a small volume for major bleeding or urgent surgery, given with IV vitamin K; FFP also works but needs 15 to 20 mL/kg.",
     "topic": "Warfarin reversal with PCC",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cryoprecipitate supplies fibrinogen, VIII, VWF and XIII, not the vitamin K-dependent factors warfarin depletes.",
+      "if_right": "a bleeding patient whose main problem is a very low fibrinogen"
+     },
+     {
+      "choice": 1,
+      "why": "Recombinant factor VIII treats hemophilia A; warfarin does not lower factor VIII.",
+      "if_right": "a boy with severe hemophilia A and a joint bleed"
+     },
+     {
+      "choice": 3,
+      "why": "His problem is missing clotting factors, not a low platelet count, so platelets do not reverse the INR.",
+      "if_right": "an intracranial bleed in a patient with a platelet count under 10,000/uL"
+     },
+     {
+      "choice": 4,
+      "why": "FFP does replace the vitamin K-dependent factors, but at 15 to 20 mL/kg it is too much volume for his heart failure and slower.",
+      "if_right": "warfarin reversal in a patient with no volume limits when concentrate is unavailable"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      19,
+      20
+     ],
+     "answer": [
+      19
+     ],
+     "distractors": [
+      18,
+      9,
+      16,
+      17
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,20 +440,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Emicizumab is a bispecific monoclonal antibody that holds factor IXa and factor X together, doing the bridging job that activated factor VIII normally performs in the tenase complex. Because it is not factor VIII, inhibitors against factor VIII do not neutralize it, so it prevents bleeding in hemophilia A with or without inhibitors. Its long half-life (about 27 days) allows weekly to monthly subcutaneous dosing.</p><p>Emicizumab interferes with the standard aPTT and aPTT-based factor assays, often making the aPTT look normal regardless of true hemostatic state. Endogenous factor VIII is measured with chromogenic assays that use bovine components. Thrombosis has been reported when emicizumab is combined with prothrombin complex concentrates.</p>",
+    "html": "<p>Factor VIIIa normally acts as a cofactor that brings factor IXa and factor X together so IXa can activate X. <b>Emicizumab</b> is a <b>bispecific monoclonal antibody</b> that binds <b>factor IXa with one arm and factor X with the other</b>, doing that bridging job itself and so <b>replacing the function of factor VIII</b>. Because it is not factor VIII, inhibitor antibodies against factor VIII do not touch it, and it prevents bleeds in hemophilia A <b>with or without inhibitors</b>; it is given subcutaneously with a half-life of about 27 days. The catch is that it <b>interferes with the standard PTT</b> and PTT-based factor assays, so a normal aPTT on emicizumab says nothing about his true clotting state; chromogenic factor VIII assays with bovine components are used instead. Thrombosis has been reported when it is combined with prothrombin complex concentrates.</p>",
     "table": null,
     "why": [
-     "Emicizumab does not change the factor VIII gene; it substitutes for factor VIII function.",
-     "Nothing indicates his inhibitors are gone; emicizumab works despite them.",
+     "The antibody substitutes for factor VIII function; it does not repair the factor VIII gene.",
+     "His inhibitors are still present; emicizumab simply works around them because it is not factor VIII.",
      "",
-     "A lupus anticoagulant would prolong, not normalize, the aPTT.",
-     "Emicizumab reduces bleeding; its reported risk is thrombosis when combined with PCCs, not bleeding."
+     "A lupus anticoagulant prolongs the aPTT rather than normalizing it.",
+     "A normal aPTT on this drug reflects test interference, not overtreatment, and the concern with emicizumab is thrombosis, not bleeding."
     ],
-    "takeaway": "Emicizumab bridges factors IXa and X to replace factor VIII function in hemophilia A with or without inhibitors; it distorts aPTT-based tests, and thrombosis has occurred with PCCs.",
+    "takeaway": "Emicizumab bridges factors IXa and X to replace factor VIII function in hemophilia A with or without inhibitors; it falsely normalizes PTT-based tests, and thrombosis has occurred with PCCs.",
     "topic": "Emicizumab",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The antibody substitutes for factor VIII function; it does not repair the factor VIII gene.",
+      "if_right": "a hemophilia A patient after successful gene therapy whose factor VIII level is now normal"
+     },
+     {
+      "choice": 1,
+      "why": "His inhibitors are still present; emicizumab simply works around them because it is not factor VIII.",
+      "if_right": "an inhibitor patient whose Bethesda titer becomes undetectable after immune tolerance therapy"
+     },
+     {
+      "choice": 3,
+      "why": "A lupus anticoagulant prolongs the aPTT rather than normalizing it.",
+      "if_right": "a patient with a prolonged aPTT that fails to correct on mixing and recurrent clots"
+     },
+     {
+      "choice": 4,
+      "why": "A normal aPTT on this drug reflects test interference, not overtreatment, and the concern with emicizumab is thrombosis, not bleeding.",
+      "if_right": "a patient whose anticoagulant dose has pushed the aPTT far above normal with new bleeding"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      38
+     ],
+     "answer": [
+      38,
+      39
+     ],
+     "distractors": [
+      38,
+      41,
+      38,
+      38
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec26/q07_fig.jpg",
+     "slide": 39,
+     "caption": "Emicizumab binds factor IXa and factor X at once, acting as a factor VIIIa-mimetic cofactor so IXa can activate X."
+    }
+   ]
   },
   {
    "id": "heme-w04-lec26-q08",
@@ -230,18 +516,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Desmopressin (DDAVP) raises factor VIII activity in mild hemophilia A and von Willebrand disease by releasing stored von Willebrand factor and factor VIII, and it can cover minor surgery such as a dental extraction without factor infusion in patients with a documented response.</p><p>The same drug also activates V2 receptors in the renal collecting tubules, increasing cAMP and water permeability, so urine volume falls and urine becomes concentrated. Drinking large amounts of water while on DDAVP leads to hyponatremia and water intoxication, which causes headache, nausea and confusion. Increased nitric oxide can also cause vasodilation with hypotension and tachycardia.</p>",
+    "html": "<p><b>Desmopressin (DDAVP)</b> raises factor VIII activity in <b>mild hemophilia A</b> and von Willebrand disease, and a patient with a documented response can use it for minor surgery such as a tooth extraction without factor infusion. It is a vasopressin analog, so it also acts on <b>V2 receptors in the renal tubules</b>, raising cAMP and water permeability, which <b>lowers urine volume</b> and concentrates the urine. If the patient keeps drinking large volumes, the retained free water dilutes the plasma and causes <b>hyponatremia and water intoxication</b>. Its other effect, increased nitric oxide, causes vasodilation with hypotension and tachycardia. This man drank about 4 liters after a dose and woke with headache, nausea and confusion, the picture of dilutional hyponatremia from V2 activation.</p>",
     "table": null,
     "why": [
      "",
-     "Thromboembolism is an adverse effect of factor products; his symptoms fit hyponatremia after heavy water intake.",
-     "DDAVP is a small synthetic peptide, and antibodies would cause loss of effect, not confusion after water intake.",
-     "Capillary leak is a GM-CSF toxicity.",
-     "Intracranial bleeding is possible in hemophilia but is not explained by the timing after heavy water intake on DDAVP."
+     "DDAVP's main adverse effects are water retention and vasodilation, and his symptoms follow heavy water intake, not a clot.",
+     "Neutralizing antibodies arise against infused factor proteins, and they would cause bleeding, not confusion after drinking water.",
+     "Capillary leak is a GM-CSF toxicity, not an effect of a vasopressin analog.",
+     "He has no bleeding signs, and his symptoms track the water he drank rather than the extraction."
     ],
-    "takeaway": "DDAVP treats mild hemophilia A and vWD by raising factor VIII and vWF, but its renal V2 effect causes water retention, hyponatremia and water intoxication.",
+    "takeaway": "DDAVP treats mild hemophilia A and von Willebrand disease by raising factor VIII and VWF, but its renal V2 effect causes water retention, hyponatremia and water intoxication.",
     "topic": "Desmopressin and its adverse effects",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "DDAVP's main adverse effects are water retention and vasodilation, and his symptoms follow heavy water intake, not a clot.",
+      "if_right": "a patient on factor concentrate who develops a new DVT, the up-to-9 percent thromboembolism risk of factor products"
+     },
+     {
+      "choice": 2,
+      "why": "Neutralizing antibodies arise against infused factor proteins, and they would cause bleeding, not confusion after drinking water.",
+      "if_right": "a hemophilia patient whose infused factor VIII stops raising measured activity"
+     },
+     {
+      "choice": 3,
+      "why": "Capillary leak is a GM-CSF toxicity, not an effect of a vasopressin analog.",
+      "if_right": "a transplant patient on sargramostim with edema and effusions"
+     },
+     {
+      "choice": 4,
+      "why": "He has no bleeding signs, and his symptoms track the water he drank rather than the extraction.",
+      "if_right": "a hemophilia patient with no documented DDAVP response who develops a headache after head trauma"
+     }
+    ],
+    "objective": "Common and serious adverse events",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      32
+     ],
+     "distractors": [
+      41,
+      41,
+      32,
+      30
+     ]
+    },
+    "deck": "26 Factor Replacement Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

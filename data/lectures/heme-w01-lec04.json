@@ -20,18 +20,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Lower oxygen at altitude reduces tissue oxygen delivery. The lecture states that renal interstitial peritubular cells detect low blood oxygen and respond by producing erythropoietin.</p><p>Erythropoietin acts on marrow erythroid precursors, stimulating proliferation and differentiation and delaying their apoptosis. More red cells are released, first seen as a rise in reticulocytes, while other cell lines are unaffected.</p>",
+    "html": "<p>Red cell production is regulated by <b>erythropoietin</b>, and the sensor that starts the loop sits in the kidney. <b>Renal interstitial peritubular cells</b> detect <b>low blood oxygen</b> and respond by releasing erythropoietin. Erythropoietin then acts on erythroid precursors in the marrow, stimulating <b>proliferation and differentiation</b> and <b>delaying apoptosis</b>, so more precursors survive to become red cells. The first sign in the blood is a rise in reticulocytes, followed later by a rise in hemoglobin. In this man the trigger is the lower oxygen at 3,500 meters; the reticulocytes rise from 1% to 3% while white cells and platelets stay the same, which shows a signal aimed only at the erythroid line. The same loop explains why kidney damage can blunt red cell production.</p>",
     "table": null,
     "why": [
-     "The liver is not the source the lecture names for erythropoietin in adults.",
-     "Splenic macrophages remove senescent red cells; they do not sense hypoxia to drive erythropoiesis.",
+     "Hepatocytes are not the hypoxia sensor that drives erythropoietin release in this adult.",
+     "Splenic red pulp macrophages remove senescent red cells; they do not sense oxygen or release erythropoietin.",
      "",
-     "Erythroid precursors respond to erythropoietin; they are not the hypoxia sensor that starts the signal.",
-     "Carotid body cells drive ventilation, not erythropoietin release."
+     "Erythroid precursors are the target of erythropoietin, not the cells that detect hypoxia and start the signal.",
+     "Carotid body glomus cells sense oxygen to change ventilation, not to raise red cell production."
     ],
-    "takeaway": "Renal peritubular interstitial cells sense hypoxia and secrete erythropoietin, which drives erythroid proliferation, differentiation, and survival.",
+    "takeaway": "Renal interstitial peritubular cells sense low blood oxygen and release erythropoietin, which drives erythroid proliferation, differentiation and survival, seen first as a reticulocyte rise.",
     "topic": "Erythropoietin regulation",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hepatocytes are not the hypoxia sensor that drives erythropoietin release in this adult.",
+      "if_right": "hepatocytes taking up albumin-bound bilirubin and conjugating it for bile"
+     },
+     {
+      "choice": 1,
+      "why": "Splenic red pulp macrophages remove senescent red cells; they do not sense oxygen or release erythropoietin.",
+      "if_right": "labeled 120-day-old red cells being cleared and their heme turned into bilirubin"
+     },
+     {
+      "choice": 3,
+      "why": "Erythroid precursors are the target of erythropoietin, not the cells that detect hypoxia and start the signal.",
+      "if_right": "the cells whose proliferation and survival increase after erythropoietin rises"
+     },
+     {
+      "choice": 4,
+      "why": "Carotid body glomus cells sense oxygen to change ventilation, not to raise red cell production.",
+      "if_right": "a rise in breathing rate within minutes of arriving at altitude"
+     }
+    ],
+    "objective": "Erythropoiesis: maturation features, stages of maturation, and regulation by erythropoietin",
+    "slides": {
+     "stem": [
+      12,
+      16
+     ],
+     "answer": [
+      16
+     ],
+     "distractors": [
+      39,
+      8,
+      16,
+      16
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,20 +90,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Erythroid maturation follows three trends: cells get smaller, the nucleus shrinks, condenses, and is finally extruded, and the cytoplasm becomes increasingly eosinophilic. Early precursors have abundant RNA and ribosomes, which stain blue.</p><p>As hemoglobin is made and RNA declines, the cytoplasm turns from blue to pink. The reticulocyte (cell 4) has lost its nucleus but retains some RNA, which gives it a faint blue-gray tint (polychromasia) before it matures fully.</p>",
-    "table": null,
+    "html": "<p>Erythroid maturation follows three trends. The cell <b>gets smaller</b>; the nucleus shrinks, its <b>chromatin condenses</b>, and it is finally <b>extruded</b>; and the cytoplasm becomes <b>increasingly eosinophilic</b> as it fills with hemoglobin. The stages run erythroblast, basophilic normoblast, polychromatophilic normoblast, orthochromic normoblast, reticulocyte and erythrocyte. Early cells are full of RNA and ribosomes, which stain blue, so the young cytoplasm is deeply basophilic; as <b>hemoglobin accumulates and RNA falls</b>, it shifts through gray-blue to pink. Cell 1 is an early blue precursor, cells 2 and 3 are later normoblasts with condensing nuclei, and cell 4 is a <b>reticulocyte</b>: anucleate but still holding a little RNA, which gives its faint blue-gray tint. That leftover RNA is what lets reticulocytes be counted as a measure of marrow output.</p>",
+    "table": "<table><tr><th>Stage</th><th>Nucleus</th><th>Cytoplasm</th></tr><tr><td>Erythroblast</td><td>Large, fine chromatin</td><td>Deep blue (RNA-rich)</td></tr><tr><td>Basophilic normoblast</td><td>Smaller, coarser</td><td>Blue</td></tr><tr><td>Polychromatophilic normoblast</td><td>Condensing</td><td>Gray-blue to pink</td></tr><tr><td>Orthochromic normoblast</td><td>Tiny, very dense</td><td>Pink</td></tr><tr><td>Reticulocyte</td><td>Extruded</td><td>Faint blue-gray (some RNA left)</td></tr><tr><td>Erythrocyte</td><td>None</td><td>Pink (hemoglobin)</td></tr></table>",
     "why": [
-     "Hemoglobin increases, not decreases, with maturation.",
+     "Hemoglobin rises steadily through maturation; it is not lost when the nucleus is extruded.",
      "",
-     "Hemosiderin is a storage form of iron and does not explain the normal color change.",
-     "Methemoglobin is oxidized hemoglobin, an abnormal state, not a step in maturation.",
-     "Heinz bodies are precipitated hemoglobin from oxidative damage, not a maturation change."
+     "Hemosiderin is a storage form of iron that appears as blue granules on an iron stain, not a cause of the normal blue-to-pink shift.",
+     "Methemoglobin is oxidized ferric hemoglobin, an abnormal state rather than a normal step in maturation.",
+     "Heinz bodies are precipitated hemoglobin from oxidant injury and form round inclusions, not a gradual color change."
     ],
-    "takeaway": "Erythroid precursors shrink, condense and extrude the nucleus, and gain eosinophilic cytoplasm as hemoglobin replaces RNA; reticulocytes retain some RNA.",
+    "takeaway": "As erythroid precursors mature they shrink, condense and extrude the nucleus, and their cytoplasm turns from blue to pink as hemoglobin replaces RNA; reticulocytes keep a little RNA.",
     "topic": "Erythroid maturation",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hemoglobin rises steadily through maturation; it is not lost when the nucleus is extruded.",
+      "if_right": "a red cell losing its pink color after oxidative damage or lysis"
+     },
+     {
+      "choice": 2,
+      "why": "Hemosiderin is a storage form of iron that appears as blue granules on an iron stain, not a cause of the normal blue-to-pink shift.",
+      "if_right": "Prussian blue staining showing iron granules ringing the nucleus of a marrow precursor"
+     },
+     {
+      "choice": 3,
+      "why": "Methemoglobin is oxidized ferric hemoglobin, an abnormal state rather than a normal step in maturation.",
+      "if_right": "red cells exposed to oxidants with iron converted to the ferric state"
+     },
+     {
+      "choice": 4,
+      "why": "Heinz bodies are precipitated hemoglobin from oxidant injury and form round inclusions, not a gradual color change.",
+      "if_right": "a supravital stain showing round inclusions after oxidant exposure in a cell lacking NADPH"
+     }
+    ],
+    "objective": "Erythropoiesis: maturation features, stages of maturation, and regulation by erythropoietin",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      12,
+      13
+     ],
+     "distractors": [
+      13,
+      24,
+      35,
+      37
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec04/q02_fig.jpg",
+     "slide": 14,
+     "caption": "Erythroid maturation from erythroblast to erythrocyte: cells shrink, the nucleus condenses and is extruded, and the cytoplasm turns from blue to pink."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec04-q03",
@@ -80,18 +167,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Heme synthesis is split between mitochondria and cytoplasm. ALA synthase, in the mitochondria, condenses glycine with succinyl CoA to form 5-aminolevulinate; middle steps (ALA dehydratase, porphobilinogen deaminase and the uroporphyrinogen enzymes) are cytosolic; and the last steps, ending with ferrochelatase inserting iron, return to the mitochondria.</p><p>ALA synthase is the regulated first step and is feedback inhibited by heme, so adding heme slows it. A defect in the inherited erythroid form of this enzyme causes sideroblastic anemia.</p>",
-    "table": null,
+    "html": "<p>Heme synthesis is <b>split between mitochondria and cytosol</b>. The first step happens in the mitochondria: <b>ALA synthase</b> condenses <b>glycine with succinyl CoA</b> to form 5-aminolevulinate (ALA). ALA moves to the cytosol, where ALA dehydratase, porphobilinogen deaminase, uroporphyrinogen III synthase and uroporphyrinogen decarboxylase act in turn. The last steps return to the mitochondria, ending with <b>ferrochelatase</b> inserting iron into protoporphyrin IX. ALA synthase is the regulated step, and heme <b>feedback inhibits</b> it, so a cell with plenty of heme stops starting new rings. In this experiment the step that slows when heme is added is the one condensing glycine and succinyl CoA, which is ALA synthase in the mitochondria. Knowing which step happens where explains why defects at different points cause different porphyrias.</p>",
+    "table": "<table><tr><th>Step</th><th>Enzyme</th><th>Compartment</th></tr><tr><td>Glycine + succinyl CoA to ALA</td><td>ALA synthase (heme inhibits)</td><td>Mitochondria</td></tr><tr><td>ALA to porphobilinogen</td><td>ALA dehydratase</td><td>Cytosol</td></tr><tr><td>Porphobilinogen to hydroxymethylbilane</td><td>Porphobilinogen deaminase</td><td>Cytosol</td></tr><tr><td>Through uroporphyrinogen and coproporphyrinogen III</td><td>Uro'gen III synthase, uro'gen decarboxylase</td><td>Cytosol</td></tr><tr><td>Iron into protoporphyrin IX</td><td>Ferrochelatase</td><td>Mitochondria</td></tr></table>",
     "why": [
-     "Ferrochelatase is mitochondrial and catalyzes the last step, not the first.",
-     "ALA dehydratase is cytosolic and acts after ALA is formed.",
+     "Ferrochelatase is mitochondrial, not cytosolic, and it catalyzes the last step rather than the first.",
+     "ALA dehydratase is cytosolic and acts after ALA has been formed; it is not the heme-regulated first step.",
      "",
-     "Porphobilinogen deaminase is a cytosolic middle step.",
-     "Ferrochelatase is mitochondrial but inserts iron at the end; it is not the step condensing glycine and succinyl CoA."
+     "Porphobilinogen deaminase is a cytosolic middle step, not the first step that heme inhibits.",
+     "Ferrochelatase is in the mitochondria but inserts iron at the end; it does not condense glycine with succinyl CoA."
     ],
-    "takeaway": "Heme synthesis begins (ALA synthase) and ends (ferrochelatase) in mitochondria, with middle steps in the cytosol; heme feedback inhibits ALA synthase.",
+    "takeaway": "Heme synthesis begins with ALA synthase and ends with ferrochelatase in the mitochondria, with the middle steps in the cytosol; heme feedback inhibits ALA synthase.",
     "topic": "Heme synthesis compartments and regulation",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ferrochelatase is mitochondrial, not cytosolic, and it catalyzes the last step rather than the first.",
+      "if_right": "the enzyme that inserts iron into protoporphyrin IX at the end of the pathway"
+     },
+     {
+      "choice": 1,
+      "why": "ALA dehydratase is cytosolic and acts after ALA has been formed; it is not the heme-regulated first step.",
+      "if_right": "lead poisoning with ALA accumulating in the urine"
+     },
+     {
+      "choice": 3,
+      "why": "Porphobilinogen deaminase is a cytosolic middle step, not the first step that heme inhibits.",
+      "if_right": "acute intermittent porphyria, the disorder of this cytosolic enzyme"
+     },
+     {
+      "choice": 4,
+      "why": "Ferrochelatase is in the mitochondria but inserts iron at the end; it does not condense glycine with succinyl CoA.",
+      "if_right": "the final step, iron insertion into protoporphyrin IX, being blocked by lead"
+     }
+    ],
+    "objective": "Synthesis, structure, and function of hemoglobin",
+    "slides": {
+     "stem": [
+      22,
+      23
+     ],
+     "answer": [
+      23
+     ],
+     "distractors": [
+      23,
+      25,
+      27,
+      23
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,20 +237,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A left shift means hemoglobin holds oxygen more tightly (latches on) and unloads it less readily. The lecture lists the causes as alkalosis, lower temperature, decreased 2,3-DPG, hemoglobin F, and carbon monoxide.</p><p>Cord blood is rich in hemoglobin F, which binds 2,3-DPG poorly and so has higher oxygen affinity, letting the fetus pull oxygen from maternal blood. Acidosis, high 2,3-DPG, and fever all shift the curve to the right, favoring oxygen release.</p>",
-    "table": null,
+    "html": "<p>The hemoglobin-oxygen dissociation curve shows how tightly hemoglobin holds oxygen. A <b>right shift</b> means lower affinity, so hemoglobin <b>releases</b> oxygen more easily; its causes are <b>acidosis, higher temperature and more 2,3-DPG</b>. A <b>left shift</b> means higher affinity, so hemoglobin <b>latches on</b> and unloads less; its causes are alkalosis, lower temperature, less 2,3-DPG, <b>hemoglobin F</b> and carbon monoxide. Cord blood is rich in hemoglobin F, which has a higher oxygen affinity than adult hemoglobin, so sample X is the left-shifted curve. The higher affinity lets the fetus pull oxygen off maternal hemoglobin across the placenta. Metabolic acidosis, high 2,3-DPG and fever all shift the curve to the right, the direction that helps working tissues get oxygen.</p>",
+    "table": "<table><tr><th>Left shift (latches on)</th><th>Right shift (releases)</th></tr><tr><td>Alkalosis</td><td>Acidosis</td></tr><tr><td>Lower temperature</td><td>Higher temperature</td></tr><tr><td>Less 2,3-DPG</td><td>More 2,3-DPG</td></tr><tr><td>Hemoglobin F</td><td></td></tr><tr><td>Carbon monoxide</td><td></td></tr></table>",
     "why": [
-     "Acidosis shifts the curve to the right.",
+     "Acidosis lowers hemoglobin's affinity and shifts the curve to the right.",
      "",
-     "Increased 2,3-DPG shifts the curve to the right.",
-     "Increased temperature shifts the curve to the right.",
-     "Both acidosis and high 2,3-DPG shift the curve to the right, not the left."
+     "More 2,3-DPG lowers affinity and shifts the curve to the right.",
+     "Fever lowers affinity and shifts the curve to the right.",
+     "Acidosis and high 2,3-DPG both shift the curve to the right, so neither is left shifted."
     ],
-    "takeaway": "Left shift: alkalosis, cold, low 2,3-DPG, hemoglobin F, carbon monoxide; right shift: acidosis, heat, high 2,3-DPG.",
+    "takeaway": "Alkalosis, cold, low 2,3-DPG, hemoglobin F and carbon monoxide shift the curve left (tighter binding); acidosis, heat and high 2,3-DPG shift it right (more release).",
     "topic": "Oxygen dissociation curve",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Acidosis lowers hemoglobin's affinity and shifts the curve to the right.",
+      "if_right": "a sample from a person with alkalosis"
+     },
+     {
+      "choice": 2,
+      "why": "More 2,3-DPG lowers affinity and shifts the curve to the right.",
+      "if_right": "a sample from a person with low red cell 2,3-DPG"
+     },
+     {
+      "choice": 3,
+      "why": "Fever lowers affinity and shifts the curve to the right.",
+      "if_right": "a sample from a person with hypothermia"
+     },
+     {
+      "choice": 4,
+      "why": "Acidosis and high 2,3-DPG both shift the curve to the right, so neither is left shifted.",
+      "if_right": "samples from a person with alkalosis and a person with carbon monoxide exposure"
+     }
+    ],
+    "objective": "Synthesis, structure, and function of hemoglobin",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32,
+      34
+     ],
+     "distractors": [
+      32,
+      32,
+      32,
+      32
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec04/q04_fig.jpg",
+     "slide": 34,
+     "caption": "Hemoglobin-oxygen dissociation curve: left shift latches on, right shift releases."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec04-q05",
@@ -140,18 +313,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Mature red cells are anucleate and lack mitochondria, so a drug that blocks oxidative phosphorylation has no effect. Their energy comes from anaerobic glycolysis, which yields a net of 2 ATP per glucose.</p><p>Blocking the last ATP-generating step of glycolysis (pyruvate kinase) cuts ATP. Two side pathways branch off glycolysis: the Rapoport-Luebering shunt makes 2,3-DPG, and the hexose monophosphate shunt makes NADPH for protection from oxidants, but neither is the source of ATP.</p>",
-    "table": null,
+    "html": "<p>A mature red cell is <b>anucleate and has no mitochondria</b>, so it keeps a very simple metabolism built around glycolysis. Its ATP comes from <b>anaerobic glycolysis</b>, which yields a <b>net 2 ATP per glucose</b> as glucose is broken down to lactate. Two side branches leave the glycolytic pathway: the <b>Rapoport-Luebering shunt</b> makes 2,3-DPG, which lowers hemoglobin's oxygen affinity, and the <b>hexose monophosphate shunt</b>, through G6PD, makes NADPH to protect against oxidants. Neither branch is a source of ATP. In this experiment, blocking oxidative phosphorylation changes nothing because there are no mitochondria, while blocking the step from phosphoenolpyruvate to pyruvate, one of the two ATP-producing steps, drops ATP sharply. A red cell that cannot make ATP cannot run its pumps or keep its shape, which is why glycolytic defects shorten red cell survival.</p>",
+    "table": "<table><tr><th>Pathway</th><th>Product</th><th>Role</th></tr><tr><td>Anaerobic glycolysis</td><td>Net 2 ATP per glucose</td><td>Only energy source</td></tr><tr><td>Rapoport-Luebering shunt</td><td>2,3-DPG</td><td>Lowers oxygen affinity (right shift)</td></tr><tr><td>Hexose monophosphate shunt (G6PD)</td><td>NADPH</td><td>Keeps glutathione reduced against oxidants</td></tr></table>",
     "why": [
-     "Red cells have no mitochondria, so oxidative phosphorylation cannot supply ATP.",
-     "2,3-DPG is made by the Rapoport-Luebering shunt to regulate oxygen affinity; it is not a fuel.",
-     "The hexose monophosphate shunt produces NADPH for antioxidant defense, not ATP.",
+     "Mature red cells have no mitochondria, so they cannot make ATP by oxidative phosphorylation, which is why that drug had no effect.",
+     "2,3-DPG made by the Rapoport-Luebering shunt regulates oxygen affinity and is not burned as fuel.",
+     "The hexose monophosphate shunt makes NADPH for antioxidant defense, not ATP.",
      "",
-     "Red cells do not import ATP from plasma."
+     "Red cells make their own ATP by glycolysis; they do not import it from plasma."
     ],
-    "takeaway": "Mature red cells lack mitochondria and make ATP only by anaerobic glycolysis; side shunts make 2,3-DPG and NADPH.",
+    "takeaway": "Mature red cells lack mitochondria and make ATP only by anaerobic glycolysis (net 2 ATP per glucose); the Rapoport-Luebering shunt makes 2,3-DPG and the hexose monophosphate shunt makes NADPH.",
     "topic": "Red cell energy metabolism",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Mature red cells have no mitochondria, so they cannot make ATP by oxidative phosphorylation, which is why that drug had no effect.",
+      "if_right": "a nucleated cell type with mitochondria losing ATP after the first drug"
+     },
+     {
+      "choice": 1,
+      "why": "2,3-DPG made by the Rapoport-Luebering shunt regulates oxygen affinity and is not burned as fuel.",
+      "if_right": "cells whose oxygen affinity rose after the 2,3-DPG mutase step was blocked"
+     },
+     {
+      "choice": 2,
+      "why": "The hexose monophosphate shunt makes NADPH for antioxidant defense, not ATP.",
+      "if_right": "cells that formed Heinz bodies after the first step of the shunt was blocked"
+     },
+     {
+      "choice": 4,
+      "why": "Red cells make their own ATP by glycolysis; they do not import it from plasma.",
+      "if_right": "cells whose ATP stayed normal even after glycolysis was fully blocked"
+     }
+    ],
+    "objective": "Major metabolic pathways within erythrocytes",
+    "slides": {
+     "stem": [
+      8,
+      36
+     ],
+     "answer": [
+      35,
+      36
+     ],
+     "distractors": [
+      8,
+      35,
+      35,
+      35
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +384,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The blocked enzyme is glucose-6-phosphate dehydrogenase, which generates NADPH in the hexose monophosphate shunt. NADPH keeps glutathione in its reduced form, and reduced glutathione neutralizes oxidants such as hydrogen peroxide.</p><p>Without NADPH, oxidants damage hemoglobin, converting iron to the ferric state (methemoglobin) and causing hemoglobin to precipitate as Heinz bodies attached to the membrane. Basophilic stippling (retained RNA) and ringed sideroblasts (mitochondrial iron) are different inclusions with different causes.</p>",
+    "html": "<p>The <b>hexose monophosphate shunt</b> branches off glycolysis at glucose-6-phosphate, and its first enzyme, <b>G6PD</b>, converts glucose-6-phosphate to 6-phosphogluconate while making <b>NADPH</b>. Glutathione reductase uses that NADPH to keep glutathione in its <b>reduced form</b>, and reduced glutathione turns oxidants such as hydrogen peroxide into water. When the enzyme is blocked, NADPH and reduced glutathione fall and oxidants are left free to attack hemoglobin. Iron is oxidized to the ferric state (<b>methemoglobin</b>), and the damaged hemoglobin precipitates as <b>Heinz bodies</b>, round inclusions clinging to the inner membrane on a supravital stain. That is exactly what these peroxide-exposed cells show. The same chain explains why oxidant drugs trigger hemolysis in patients with G6PD deficiency.</p>",
     "table": null,
     "why": [
-     "Mitochondrial iron forms ringed sideroblasts in marrow precursors, not inclusions in mature red cells.",
-     "Glycolysis is not blocked; the shunt branches off it.",
-     "The Rapoport-Luebering shunt, not the hexose monophosphate shunt, makes 2,3-DPG, and it does not form inclusions.",
-     "Retained ribosomal RNA causes basophilic stippling, not membrane-bound precipitates.",
+     "Excess iron in mitochondria forms ringed sideroblasts in marrow precursors, not membrane-bound inclusions in mature red cells.",
+     "Glycolysis itself is not blocked; the shunt branches off it, so ATP is not the issue.",
+     "2,3-DPG comes from the Rapoport-Luebering shunt, not the hexose monophosphate shunt, and it does not form inclusions.",
+     "Retained ribosomal RNA produces fine scattered basophilic stippling, not round precipitates stuck to the membrane.",
      ""
     ],
-    "takeaway": "G6PD in the hexose monophosphate shunt makes NADPH to keep glutathione reduced; without it, oxidized hemoglobin precipitates as Heinz bodies.",
+    "takeaway": "G6PD in the hexose monophosphate shunt makes NADPH, which keeps glutathione reduced; without it oxidants convert hemoglobin to methemoglobin, which precipitates as Heinz bodies.",
     "topic": "Hexose monophosphate shunt",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Excess iron in mitochondria forms ringed sideroblasts in marrow precursors, not membrane-bound inclusions in mature red cells.",
+      "if_right": "Prussian blue staining of marrow precursors showing iron granules ringing the nucleus"
+     },
+     {
+      "choice": 1,
+      "why": "Glycolysis itself is not blocked; the shunt branches off it, so ATP is not the issue.",
+      "if_right": "red cells treated with an inhibitor of pyruvate kinase showing a sharp ATP drop"
+     },
+     {
+      "choice": 2,
+      "why": "2,3-DPG comes from the Rapoport-Luebering shunt, not the hexose monophosphate shunt, and it does not form inclusions.",
+      "if_right": "cells with a right-shifted dissociation curve after the 2,3-DPG mutase step was stimulated"
+     },
+     {
+      "choice": 3,
+      "why": "Retained ribosomal RNA produces fine scattered basophilic stippling, not round precipitates stuck to the membrane.",
+      "if_right": "a lead-exposed child with fine blue granules scattered through the red cells"
+     }
+    ],
+    "objective": "Major metabolic pathways within erythrocytes",
+    "slides": {
+     "stem": [
+      36,
+      37
+     ],
+     "answer": [
+      35,
+      37
+     ],
+     "distractors": [
+      24,
+      36,
+      36,
+      25
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +455,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Red cells live about 120 days, matching the 4-month delay. Senescent cells are removed by splenic macrophages, which split hemoglobin into globin (recycled as amino acids), iron (recycled), and heme. Heme oxygenase turns heme into biliverdin and then bilirubin.</p><p>This unconjugated bilirubin is insoluble in water and travels in plasma bound to albumin to the liver, where it is conjugated to glucuronide and secreted into bile. In the intestine it becomes urobilinogen.</p>",
-    "table": null,
+    "html": "<p>Red cells live about <b>120 days</b>, and senescent cells are removed by <b>splenic macrophages</b>. The macrophage takes hemoglobin apart into three pieces that are handled separately: <b>globin</b> is broken into amino acids and recycled, <b>iron</b> is recycled, and <b>heme</b> is turned by heme oxygenase into biliverdin and then bilirubin. This <b>unconjugated bilirubin</b> is not water soluble, so it travels in plasma <b>bound to albumin</b> to the liver. There UDP-glucuronosyltransferase conjugates it, making it water soluble so it can be secreted into bile, and in the intestine it becomes urobilinogen. In this experiment the 4-month delay matches the red cell lifespan, the albumin-bound yellow pigment is unconjugated bilirubin from the spleen, and the water-soluble pigment in bile is the conjugated form made in the liver.</p>",
+    "table": "<table><tr><th>Site</th><th>Step</th><th>Product</th></tr><tr><td>Splenic macrophage</td><td>Heme oxygenase splits heme</td><td>Biliverdin, then unconjugated bilirubin</td></tr><tr><td>Plasma</td><td>Transport</td><td>Albumin-bound unconjugated bilirubin</td></tr><tr><td>Liver</td><td>Glucuronide conjugation</td><td>Conjugated (water soluble) bilirubin into bile</td></tr><tr><td>Intestine</td><td>Bacterial conversion</td><td>Urobilinogen (fecal and urinary)</td></tr></table>",
     "why": [
-     "The liver conjugates bilirubin; the albumin-bound pigment arriving there is unconjugated.",
+     "The liver conjugates bilirubin; the albumin-bound pigment arriving there is still unconjugated.",
      "",
-     "Urobilinogen forms in the intestine after bilirubin reaches bile.",
-     "Conjugated bilirubin is water soluble and is formed in the liver, not by splenic macrophages.",
-     "Protoporphyrin is a heme synthesis intermediate in precursors, not a breakdown product."
+     "Urobilinogen forms in the intestine after conjugated bilirubin reaches the bile, and kidney tubular cells do not break down heme.",
+     "The site is right, but splenic macrophages make unconjugated bilirubin; conjugation happens later in the liver.",
+     "Protoporphyrin is an intermediate of heme synthesis in marrow precursors, not a breakdown product carried on albumin."
     ],
-    "takeaway": "Senescent red cells are removed at about 120 days by splenic macrophages; heme becomes unconjugated bilirubin carried on albumin to the liver for conjugation.",
+    "takeaway": "Senescent red cells are cleared at about 120 days by splenic macrophages; heme becomes unconjugated bilirubin, carried on albumin to the liver for conjugation and secretion into bile.",
     "topic": "Red cell senescence and hemoglobin catabolism",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The liver conjugates bilirubin; the albumin-bound pigment arriving there is still unconjugated.",
+      "if_right": "the water-soluble pigment that appeared in the bile afterward"
+     },
+     {
+      "choice": 2,
+      "why": "Urobilinogen forms in the intestine after conjugated bilirubin reaches the bile, and kidney tubular cells do not break down heme.",
+      "if_right": "the pigment formed in the intestine and partly excreted in urine"
+     },
+     {
+      "choice": 3,
+      "why": "The site is right, but splenic macrophages make unconjugated bilirubin; conjugation happens later in the liver.",
+      "if_right": "the pigment secreted into bile after the liver adds glucuronide"
+     },
+     {
+      "choice": 4,
+      "why": "Protoporphyrin is an intermediate of heme synthesis in marrow precursors, not a breakdown product carried on albumin.",
+      "if_right": "a heme synthesis intermediate that builds up when ferrochelatase is blocked by lead"
+     }
+    ],
+    "objective": "Catabolism of senescent red cells, including breakdown of hemoglobin",
+    "slides": {
+     "stem": [
+      8,
+      38
+     ],
+     "answer": [
+      38,
+      39
+     ],
+     "distractors": [
+      39,
+      39,
+      39,
+      25
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -223,25 +519,65 @@
    "choices": [
     "More deformable, because fluidity rises with cholesterol",
     "Unchanged, because the cytoskeleton alone sets deformability",
-    "Unchanged, because cholesterol is confined to the inner leaflet",
-    "More fragile in hypotonic saline from spectrin loss",
+    "Unchanged, because deformability depends only on hemoglobin content",
+    "Less deformable, because cholesterol cross-links spectrin to ankyrin",
     "Less deformable, because fluidity falls as cholesterol rises"
    ],
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The red cell membrane is a lipid bilayer of phospholipids and cholesterol attached to a contractile cytoskeleton (spectrin, actin, band 4.1, ankyrin). Both layers contribute to deformability. Membrane fluidity is inversely proportional to cholesterol content.</p><p>Loading cholesterol makes the membrane more rigid, so the cells deform less and pass through small pores poorly. This is the mechanism behind spiky acanthocytes, which have excess cholesterol in the outer leaflet.</p>",
-    "table": null,
+    "html": "<p>The red cell membrane has two parts that together set its shape and <b>deformability</b>. The <b>lipid bilayer</b> of phospholipids and cholesterol, with proteins and carbohydrates, forms the surface, and its <b>fluidity is inversely proportional to cholesterol content</b>. Underneath, a <b>contractile cytoskeleton</b> of spectrin heterodimers with actin, tropomyosin, band 4.1, ankyrin and glycophorins attaches to the membrane through horizontal and vertical interactions. Because both layers matter, changing the lipid alone can change how the cell behaves even with a normal cytoskeleton. Here cholesterol is loaded into the membrane while the cytoskeletal proteins stay the same, so the bilayer becomes <b>less fluid and stiffer</b>, and the cells squeeze through small pores poorly. A stiff red cell is a problem because it has to bend through capillaries and splenic sinusoids narrower than itself.</p>",
+    "table": "<table><tr><th>Layer</th><th>Components</th><th>Contribution</th></tr><tr><td>Lipid bilayer</td><td>Phospholipids, cholesterol, proteins, carbohydrates</td><td>Fluidity, inversely proportional to cholesterol</td></tr><tr><td>Cytoskeleton</td><td>Spectrin, actin, tropomyosin, band 4.1, ankyrin, glycophorins</td><td>Shape and deformability through horizontal and vertical interactions</td></tr></table>",
     "why": [
-     "Fluidity falls, not rises, as cholesterol increases.",
-     "The lipid bilayer also contributes to deformability, not only the cytoskeleton.",
-     "The experiment loads cholesterol into the outer leaflet.",
-     "Spectrin is unchanged, so a spectrin-loss effect is not expected.",
+     "Fluidity falls, not rises, as cholesterol increases, so the cells become stiffer.",
+     "The lipid bilayer also contributes to deformability, so a lipid change matters even with a normal cytoskeleton.",
+     "Deformability depends on the membrane and cytoskeleton, not on hemoglobin content alone.",
+     "Cholesterol acts through bilayer fluidity; spectrin and ankyrin are unchanged and are not cross-linked by it.",
      ""
     ],
-    "takeaway": "Red cell membrane fluidity is inversely proportional to its cholesterol content; excess cholesterol stiffens the cell.",
+    "takeaway": "Red cell membrane fluidity is inversely proportional to its cholesterol content, so extra cholesterol makes the cell stiffer and less deformable even with a normal cytoskeleton.",
     "topic": "Membrane lipids and the cytoskeleton",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fluidity falls, not rises, as cholesterol increases, so the cells become stiffer.",
+      "if_right": "cells whose membrane cholesterol had been depleted rather than loaded"
+     },
+     {
+      "choice": 1,
+      "why": "The lipid bilayer also contributes to deformability, so a lipid change matters even with a normal cytoskeleton.",
+      "if_right": "cells with normal lipids and normal cytoskeletal proteins compared with untreated cells"
+     },
+     {
+      "choice": 2,
+      "why": "Deformability depends on the membrane and cytoskeleton, not on hemoglobin content alone.",
+      "if_right": "two cell samples whose membranes and cytoskeletons were identical"
+     },
+     {
+      "choice": 3,
+      "why": "Cholesterol acts through bilayer fluidity; spectrin and ankyrin are unchanged and are not cross-linked by it.",
+      "if_right": "cells with an abnormality of the vertical interactions between spectrin and ankyrin"
+     }
+    ],
+    "objective": "Normal structure and function of the erythrocyte membrane and cytoskeleton",
+    "slides": {
+     "stem": [
+      17,
+      19
+     ],
+     "answer": [
+      17
+     ],
+     "distractors": [
+      17,
+      19,
+      19,
+      20
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,20 +596,65 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Exposure to old paint, a microcytic anemia, and blue cytoplasmic granules (basophilic stippling) point to lead poisoning. Lead inhibits two heme synthesis enzymes, ALA dehydratase and ferrochelatase, so their substrates build up: ALA and protoporphyrin accumulate and appear in the urine.</p><p>Lead also inhibits pyrimidine 5'-nucleotidase, which normally breaks down ribosomal RNA. The retained RNA clumps into the granules seen as basophilic stippling. Impaired heme production lowers hemoglobin in each cell, causing the microcytic anemia.</p>",
-    "table": null,
+    "html": "<p>Heme is built from glycine and succinyl CoA through a chain of enzymes, starting and ending in the mitochondria with the middle steps in the cytosol. <b>Lead inhibits two of those enzymes</b>: <b>ALA dehydratase</b>, the first cytosolic step, and <b>ferrochelatase</b>, the last step that inserts iron. When an enzyme is blocked its substrate piles up, so <b>ALA and protoporphyrin accumulate and appear in the urine</b>. Lead also inhibits <b>pyrimidine 5'-nucleotidase</b>, which normally breaks down ribosomal RNA; the leftover RNA clumps into the fine blue granules called <b>basophilic stippling</b>. Less heme means less hemoglobin per cell, which produces a microcytic anemia. This child has old peeling paint, a microcytic anemia and stippled red cells, so the expected companion finding is a rise in urine ALA and protoporphyrin.</p>",
+    "table": "<table><tr><th>Enzyme lead blocks</th><th>Location</th><th>What builds up</th></tr><tr><td>ALA dehydratase</td><td>Cytosol</td><td>ALA</td></tr><tr><td>Ferrochelatase</td><td>Mitochondria</td><td>Protoporphyrin</td></tr><tr><td>Pyrimidine 5'-nucleotidase</td><td>Cytoplasm</td><td>Ribosomal RNA (basophilic stippling)</td></tr></table>",
     "why": [
-     "Lead does not increase porphobilinogen deaminase; the enzymes it blocks come before and after it.",
-     "ALA rises, not falls, when ALA dehydratase is inhibited.",
-     "Heinz bodies and bite cells reflect oxidative damage, as in G6PD deficiency.",
-     "Heme is decreased in lead poisoning, so feedback inhibition of ALA synthase would be reduced, not increased.",
+     "Lead does not raise porphobilinogen deaminase; it blocks the step before it (ALA dehydratase) and the last step (ferrochelatase).",
+     "Blocking ALA dehydratase makes ALA rise, not fall, and nothing in lead poisoning points to higher ferritin.",
+     "Heinz bodies and bite cells come from oxidative damage when NADPH is lacking, not from lead.",
+     "Heme is low in lead poisoning, so feedback inhibition of ALA synthase would ease, not increase.",
      ""
     ],
-    "takeaway": "Lead inhibits ALA dehydratase and ferrochelatase (ALA and protoporphyrin accumulate) and pyrimidine 5'-nucleotidase (basophilic stippling).",
+    "takeaway": "Lead inhibits ALA dehydratase and ferrochelatase, so ALA and protoporphyrin accumulate in the urine, and it inhibits pyrimidine 5'-nucleotidase, causing basophilic stippling.",
     "topic": "Lead poisoning and heme synthesis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lead does not raise porphobilinogen deaminase; it blocks the step before it (ALA dehydratase) and the last step (ferrochelatase).",
+      "if_right": "a patient with acute intermittent porphyria, the disorder of porphobilinogen deaminase"
+     },
+     {
+      "choice": 1,
+      "why": "Blocking ALA dehydratase makes ALA rise, not fall, and nothing in lead poisoning points to higher ferritin.",
+      "if_right": "a block upstream of ALA formation, such as reduced ALA synthase activity"
+     },
+     {
+      "choice": 2,
+      "why": "Heinz bodies and bite cells come from oxidative damage when NADPH is lacking, not from lead.",
+      "if_right": "hemolysis after an oxidant drug in a patient with G6PD deficiency"
+     },
+     {
+      "choice": 3,
+      "why": "Heme is low in lead poisoning, so feedback inhibition of ALA synthase would ease, not increase.",
+      "if_right": "excess heme added to cultured erythroid precursors slowing the first step"
+     }
+    ],
+    "objective": "Synthesis, structure, and function of hemoglobin",
+    "slides": {
+     "stem": [
+      25
+     ],
+     "answer": [
+      25
+     ],
+     "distractors": [
+      23,
+      25,
+      37,
+      23
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec04/q09_fig.jpg",
+     "slide": 25,
+     "caption": "Heme synthesis split between mitochondria and cytosol, with the two steps lead blocks: ALA dehydratase and ferrochelatase."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec04-q10",
@@ -290,18 +671,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Beta globin is needed only for adult hemoglobin A (alpha2 beta2). At birth, most hemoglobin is fetal hemoglobin F (alpha2 gamma2), which needs no beta chains, so a baby without beta chains can be normal at first.</p><p>Gamma chain production falls over the first months of life, and hemoglobin F typically disappears by about 6 months. As the switch from gamma to beta occurs and no beta chains are made, anemia appears, which is why beta globin disorders become evident at 6 to 12 months. The gamma, delta and beta genes are on chromosome 11; alpha genes are on chromosome 16.</p>",
-    "table": null,
+    "html": "<p>Each hemoglobin is a pair of alpha-type chains with a pair of non-alpha chains, and the mix changes with development. The alpha genes (alpha and embryonic zeta) are on <b>chromosome 16</b>; the non-alpha genes (epsilon, gamma, delta, beta) are on <b>chromosome 11</b>. Embryonic hemoglobins (Gower 1, Gower 2, Portland) disappear by about 12 weeks. At birth the main hemoglobin is <b>hemoglobin F (alpha2 gamma2)</b>, which needs no beta chains, and it typically <b>disappears by 6 months</b> as gamma production falls and is replaced by beta, giving adult <b>hemoglobin A (alpha2 beta2)</b> plus a little A2 (alpha2 delta2). This baby without working beta genes is protected at birth by hemoglobin F and becomes anemic only when the gamma to beta switch should have happened. That is why beta chain disorders show up in later infancy, not at birth.</p>",
+    "table": "<table><tr><th>Hemoglobin</th><th>Chains</th><th>When</th></tr><tr><td>Gower 1</td><td>zeta2 epsilon2</td><td>Embryo, gone by about 12 weeks</td></tr><tr><td>Gower 2</td><td>alpha2 epsilon2</td><td>Embryo</td></tr><tr><td>Portland</td><td>zeta2 gamma2</td><td>Embryo</td></tr><tr><td>F</td><td>alpha2 gamma2</td><td>Fetus and newborn, gone by about 6 months</td></tr><tr><td>A</td><td>alpha2 beta2</td><td>Main adult hemoglobin</td></tr><tr><td>A2</td><td>alpha2 delta2</td><td>Minor adult hemoglobin</td></tr></table>",
     "why": [
      "",
-     "Gower 1 (zeta2 epsilon2) is embryonic and disappears by about 12 weeks of gestation.",
-     "Hemoglobin A2 (alpha2 delta2) is a minor adult hemoglobin, never the main protective one in infancy.",
-     "Alpha chains are not reduced; hemoglobin A requires the beta chains he lacks.",
-     "Portland hemoglobin is embryonic and is gone well before birth."
+     "Gower 1 is an embryonic hemoglobin that is gone by about 12 weeks, long before birth.",
+     "Hemoglobin A2 is a minor adult hemoglobin and was never the main oxygen carrier in early infancy.",
+     "Hemoglobin A needs the beta chains he cannot make, and his alpha chains are not the problem.",
+     "Portland hemoglobin is embryonic and disappears well before birth, so it cannot carry a newborn."
     ],
-    "takeaway": "Hemoglobin F (alpha2 gamma2) dominates at birth and declines by about 6 months, so beta chain disorders appear in later infancy.",
+    "takeaway": "Hemoglobin F (alpha2 gamma2) dominates at birth and fades by about 6 months as gamma is replaced by beta, so beta chain disorders appear in later infancy.",
     "topic": "Globin switching",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Gower 1 is an embryonic hemoglobin that is gone by about 12 weeks, long before birth.",
+      "if_right": "the main hemoglobin in an early embryo"
+     },
+     {
+      "choice": 2,
+      "why": "Hemoglobin A2 is a minor adult hemoglobin and was never the main oxygen carrier in early infancy.",
+      "if_right": "the small adult fraction made of alpha and delta chains"
+     },
+     {
+      "choice": 3,
+      "why": "Hemoglobin A needs the beta chains he cannot make, and his alpha chains are not the problem.",
+      "if_right": "the main hemoglobin of a healthy older infant or adult"
+     },
+     {
+      "choice": 4,
+      "why": "Portland hemoglobin is embryonic and disappears well before birth, so it cannot carry a newborn.",
+      "if_right": "an embryonic hemoglobin made of zeta and gamma chains"
+     }
+    ],
+    "objective": "Synthesis, structure, and function of hemoglobin",
+    "slides": {
+     "stem": [
+      28
+     ],
+     "answer": [
+      30,
+      31
+     ],
+     "distractors": [
+      30,
+      30,
+      30,
+      30
+     ]
+    },
+    "deck": "04 RBC Structure and Function",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

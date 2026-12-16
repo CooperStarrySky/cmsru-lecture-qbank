@@ -20,20 +20,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Increased platelet aggregation with low-dose ristocetin (LD-RIPA), loss of the largest multimers and mild thrombocytopenia identify type 2B von Willebrand disease. Type 2B is a qualitative defect in which the abnormal vWF has increased affinity for platelet GPIb, so it binds platelets spontaneously; the bound platelets and large multimers are cleared, lowering both.</p><p>DDAVP works by releasing stored vWF from platelets and endothelium. In type 2B, that releases more of the abnormal, overly sticky vWF, which grabs more platelets and can worsen the thrombocytopenia. The lecture flags DDAVP as not useful or contraindicated in type 2B; vWF-containing factor VIII concentrates are an alternative.</p>",
-    "table": null,
+    "html": "<p><b>Type 2 von Willebrand disease</b> (about 20 percent) is <b>qualitative</b>: the vWF is present but abnormal in structure or binding. Type 2A has decreased platelet adhesion with loss of intermediate and high molecular weight multimers, 2B has <b>increased affinity for platelet GPIb</b>, 2M has decreased adhesion without multimer loss, and 2N has decreased affinity for factor VIII. In 2B the abnormal vWF binds platelets spontaneously, and the platelet-vWF complexes are cleared, causing <b>mild thrombocytopenia</b>, <b>loss of the largest multimers</b> and <b>increased low-dose ristocetin-induced platelet aggregation</b>. Desmopressin releases stored vWF from platelets and endothelium, and in 2B that means more abnormal vWF, more platelet binding and a lower count, so it is <b>not useful or contraindicated</b>.</p><p>This man's low platelets, missing large multimers and aggregation at a low ristocetin dose define type 2B. Antifibrinolytics or concentrates containing vWF and factor VIII are the alternatives.</p>",
+    "table": "<table><tr><th>Type 2 subtype</th><th>Defect</th><th>Clue</th></tr><tr><td>2A</td><td>Less platelet adhesion</td><td>Intermediate and large multimers missing</td></tr><tr><td>2B</td><td>Increased affinity for GPIb</td><td>Low platelets, large multimers missing, increased low-dose ristocetin aggregation; avoid DDAVP</td></tr><tr><td>2M</td><td>Less platelet adhesion</td><td>Multimers normal</td></tr><tr><td>2N</td><td>Less affinity for factor VIII</td><td>Low factor VIII, autosomal recessive, mimics hemophilia A</td></tr></table>",
     "why": [
-     "Defective vWF binding to factor VIII is type 2N, which presents like mild hemophilia A, not with thrombocytopenia and increased low-dose ristocetin aggregation.",
+     "Failure to bind factor VIII is type 2N, which has normal platelets and multimers and no increased low-dose ristocetin aggregation.",
      "",
-     "Almost absent vWF is type 3; this patient makes vWF, but it is abnormal.",
-     "DDAVP releases vWF and factor VIII; plasmin inhibition is the action of the antifibrinolytics.",
-     "Factor IX deficiency (hemophilia B) does not cause thrombocytopenia or abnormal ristocetin aggregation."
+     "Absent vWF is type 3, which shows no ristocetin aggregation at all, while his platelets aggregate at a low dose.",
+     "DDAVP releases vWF and tissue plasminogen activator; inhibiting plasmin is how tranexamic and aminocaproic acid work.",
+     "Hemophilia B causes deep joint and muscle bleeding with normal platelets and normal vWF testing."
     ],
-    "takeaway": "Type 2B von Willebrand disease has vWF with increased GPIb affinity, causing thrombocytopenia and increased low-dose ristocetin aggregation; DDAVP is not useful or contraindicated.",
+    "takeaway": "Type 2B vWD has vWF with increased GPIb affinity, causing thrombocytopenia, loss of large multimers and increased low-dose ristocetin aggregation; DDAVP worsens the thrombocytopenia and is avoided.",
     "topic": "von Willebrand disease type 2B",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Failure to bind factor VIII is type 2N, which has normal platelets and multimers and no increased low-dose ristocetin aggregation.",
+      "if_right": "a patient with low factor VIII, normal vWF antigen, activity and multimers, and rapid clearance of infused factor VIII"
+     },
+     {
+      "choice": 2,
+      "why": "Absent vWF is type 3, which shows no ristocetin aggregation at all, while his platelets aggregate at a low dose.",
+      "if_right": "a child of consanguineous parents with undetectable vWF antigen and joint bleeding"
+     },
+     {
+      "choice": 3,
+      "why": "DDAVP releases vWF and tissue plasminogen activator; inhibiting plasmin is how tranexamic and aminocaproic acid work.",
+      "if_right": "a patient given tranexamic acid, which blocks lysine binding sites on plasminogen, after dental work"
+     },
+     {
+      "choice": 4,
+      "why": "Hemophilia B causes deep joint and muscle bleeding with normal platelets and normal vWF testing.",
+      "if_right": "a boy with hemarthroses, a prolonged aPTT and factor IX activity under 40 percent"
+     }
+    ],
+    "objective": "Type 2B von Willebrand disease has vWF with increased affinity for platelet GPIb, and desmopressin is not useful or contraindicated in type 2B",
+    "slides": {
+     "stem": [
+      9,
+      10
+     ],
+     "answer": [
+      13,
+      8
+     ],
+     "distractors": [
+      8,
+      8,
+      13,
+      18
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-lec24/q01_fig.jpg",
+     "slide": 11,
+     "caption": "Stepwise testing that sorts von Willebrand disease into types 1, 2A, 2B, 2M, 2N and 3"
+    }
+   ]
   },
   {
    "id": "heme-w03-lec24-q02",
@@ -50,18 +97,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Umbilical stump bleeding, delayed bleeding after a procedure, consanguineous parents (autosomal inheritance) and normal PT, aPTT, thrombin time and platelet count are the picture of factor XIII deficiency. The screening tests end when fibrin first forms, so they cannot detect a defect in the step that follows.</p><p>Factor XIII (made of A and B subunits) cross-links fibrin and stabilizes the clot. Without it the clot forms normally but deteriorates quickly, which explains why bleeding stops and then restarts. An unstable clot dissolves in weak urea or acetic acid, the clot solubility test, and the diagnosis is confirmed with factor activity and antigen levels.</p>",
+    "html": "<p>The screening tests (PT, aPTT, thrombin time) measure <b>how fast a clot forms</b>, not whether it lasts. <b>Factor XIII</b>, made of A and B subunits, <b>stabilizes fibrin by cross-linking</b> it, and an un-cross-linked clot deteriorates quickly. Deficiency is autosomal and causes <b>umbilical stump bleeding</b> and <b>delayed surgical bleeding</b> out of proportion to the factor level. Because clot formation itself is normal, the <b>PT, aPTT and thrombin time are normal</b>. The diagnosis is the <b>clot solubility test</b>, in which an un-cross-linked clot dissolves in weak urea or acetic acid, followed by factor activity and antigen levels.</p><p>This infant of first cousins has umbilical stump bleeding, bleeding that stops and restarts 2 days after a procedure, a normal screen and a clot that dissolves in urea: his fibrin is not being cross-linked.</p>",
     "table": null,
     "why": [
-     "A platelet adhesion defect would cause immediate mucosal bleeding and an abnormal platelet function test, not delayed bleeding with a soluble clot.",
-     "Defective fibrin formation from fibrinogen would prolong the thrombin time, which is normal.",
-     "Loss of gamma-carboxylation (vitamin K deficiency) would prolong the PT.",
-     "A tenase defect (factor VIII or IX) would prolong the aPTT.",
+     "A platelet adhesion defect causes immediate mucosal bleeding and a prolonged PFA-100, not a clot that forms and later breaks down.",
+     "Failure to form fibrin would prolong the PT, aPTT and thrombin time, which are all normal.",
+     "Loss of vitamin K-dependent factors prolongs the PT, which is normal here.",
+     "A defect in factor VIII or IX activity prolongs the aPTT, which is normal here.",
      ""
     ],
-    "takeaway": "Factor XIII deficiency causes umbilical stump and delayed bleeding with normal PT, aPTT and thrombin time; it is detected by the clot solubility test because factor XIII cross-links fibrin.",
+    "takeaway": "Factor XIII cross-links fibrin, so its deficiency causes umbilical stump and delayed bleeding with a normal PT, aPTT and thrombin time and a clot that dissolves in weak urea.",
     "topic": "Factor XIII deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A platelet adhesion defect causes immediate mucosal bleeding and a prolonged PFA-100, not a clot that forms and later breaks down.",
+      "if_right": "a teenager with heavy menses, nosebleeds and a prolonged PFA-100 from low vWF"
+     },
+     {
+      "choice": 1,
+      "why": "Failure to form fibrin would prolong the PT, aPTT and thrombin time, which are all normal.",
+      "if_right": "a child with prolonged PT, aPTT and thrombin time from congenital fibrinogen deficiency"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of vitamin K-dependent factors prolongs the PT, which is normal here.",
+      "if_right": "a newborn who missed vitamin K prophylaxis at birth and bleeds with a prolonged PT"
+     },
+     {
+      "choice": 3,
+      "why": "A defect in factor VIII or IX activity prolongs the aPTT, which is normal here.",
+      "if_right": "a boy with hemarthroses and a prolonged aPTT from factor VIII or IX deficiency"
+     }
+    ],
+    "objective": "Factor XIII deficiency causes umbilical stump and delayed surgical bleeding with a normal PT, PTT and thrombin time, and is diagnosed with the clot solubility test",
+    "slides": {
+     "stem": [
+      22
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      6,
+      5,
+      5,
+      14
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +166,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Tranexamic acid is a synthetic lysine derivative. Plasminogen binds fibrin through lysine binding sites; tranexamic acid occupies those sites, which inhibits plasmin formation and may also directly inhibit plasmin. The clot is therefore not broken down as quickly.</p><p>The lecture groups tranexamic acid with aminocaproic acid as non-specific antifibrinolytic clot stabilizers in von Willebrand disease. They are especially useful in mucosal sites such as the mouth, where fibrinolytic activity is high. DDAVP (release of stored vWF) and vWF-containing factor VIII concentrates are the other options.</p>",
-    "table": null,
+    "html": "<p>Treatment of von Willebrand disease falls into three groups. <b>Desmopressin (DDAVP)</b> releases granules containing vWF from platelets and endothelium, except in type 2B. <b>Antifibrinolytics</b>, the nonspecific clot stabilizers, protect a clot once it forms: <b>aminocaproic acid</b> inhibits plasminogen activators and so interferes with plasmin's ability to lyse clots, and <b>tranexamic acid</b>, a synthetic lysine derivative, <b>binds the lysine binding sites on plasminogen</b>, inhibiting plasmin formation, and may directly inhibit plasmin. <b>Specific factor concentrates</b> (Humate P, Alphanate, Wilate) supply factor VIII and vWF in varying amounts.</p><p>A tooth socket is a mucosal wound where clots are broken down quickly, so a week of tranexamic acid rinse and tablets keeps this woman's clot in place.</p>",
+    "table": "<table><tr><th>vWD treatment</th><th>How it works</th></tr><tr><td>Desmopressin (DDAVP)</td><td>Releases vWF from platelets and endothelium; not for type 2B</td></tr><tr><td>Aminocaproic acid</td><td>Inhibits plasminogen activators</td></tr><tr><td>Tranexamic acid</td><td>Binds lysine sites on plasminogen, blocks plasmin formation</td></tr><tr><td>Humate P, Alphanate, Wilate</td><td>Supply factor VIII and vWF</td></tr></table>",
     "why": [
-     "Releasing stored vWF from endothelium and platelets is the action of desmopressin (DDAVP).",
-     "Factor VIII with vWF describes the specific concentrates used in von Willebrand disease, not tranexamic acid.",
-     "Fibrin cross-linking is the normal job of factor XIII, not a drug action.",
-     "Gamma-carboxylation is driven by vitamin K, which does not treat von Willebrand disease.",
+     "Releasing stored vWF is desmopressin, which raises vWF levels rather than protecting a formed clot.",
+     "Supplying factor VIII with vWF describes a concentrate such as Humate P, not a lysine analog.",
+     "Cross-linking fibrin is the work of factor XIII, which no tablet supplies.",
+     "Promoting carboxylation is the role of vitamin K, which has no effect on clot breakdown in vWD.",
      ""
     ],
-    "takeaway": "Tranexamic acid (and aminocaproic acid) are antifibrinolytics that block plasminogen and plasmin activity, stabilizing clots in von Willebrand disease, especially at mucosal sites.",
+    "takeaway": "Tranexamic acid blocks the lysine binding sites on plasminogen (aminocaproic acid inhibits plasminogen activators), preventing plasmin from lysing clots at mucosal sites in vWD.",
     "topic": "Antifibrinolytics",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Releasing stored vWF is desmopressin, which raises vWF levels rather than protecting a formed clot.",
+      "if_right": "a woman with type 1 vWD given an agent before surgery to release her stored vWF"
+     },
+     {
+      "choice": 1,
+      "why": "Supplying factor VIII with vWF describes a concentrate such as Humate P, not a lysine analog.",
+      "if_right": "a patient with type 3 vWD given a concentrate containing factor VIII and vWF"
+     },
+     {
+      "choice": 2,
+      "why": "Cross-linking fibrin is the work of factor XIII, which no tablet supplies.",
+      "if_right": "an infant with factor XIII deficiency whose clot dissolves in weak urea"
+     },
+     {
+      "choice": 3,
+      "why": "Promoting carboxylation is the role of vitamin K, which has no effect on clot breakdown in vWD.",
+      "if_right": "a patient with vitamin K deficiency and an elevated INR given phytonadione"
+     }
+    ],
+    "objective": "Antifibrinolytics such as aminocaproic acid and tranexamic acid stabilize clots in von Willebrand disease by interfering with plasminogen and plasmin",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      13
+     ],
+     "distractors": [
+      13,
+      13,
+      22,
+      13
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +235,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Each screening test ends at the same step: fibrinogen converted to fibrin. The PT tests factors VII, X, V, II and fibrinogen; the aPTT tests XII, XI, IX, VIII, X, V, II and fibrinogen; the thrombin time adds thrombin directly and tests only the conversion of fibrinogen to fibrin. A prolonged thrombin time therefore puts the defect at fibrinogen itself.</p><p>Fibrinogen is also the bridge between platelets through GPIIb/IIIa, so its absence impairs platelet aggregation and prolongs the platelet function (PFA) test. In the lecture's lab table, fibrinogen deficiency is the only congenital deficiency that prolongs PT, aPTT, PFA and thrombin time together.</p>",
-    "table": "<table><tr><th>Deficiency</th><th>PT</th><th>aPTT</th><th>TT</th></tr><tr><td>VII</td><td>Up</td><td>Normal</td><td>Normal</td></tr><tr><td>VIII, IX, XI, XII</td><td>Normal</td><td>Up</td><td>Normal</td></tr><tr><td>II, V, X</td><td>Up</td><td>Up</td><td>Normal</td></tr><tr><td>Fibrinogen</td><td>Up</td><td>Up</td><td>Up</td></tr><tr><td>XIII</td><td>Normal</td><td>Normal</td><td>Normal</td></tr></table>",
+    "html": "<p>A screening panel localizes a congenital deficiency by <b>which tests are prolonged</b>. An <b>isolated PT</b> points to <b>factor VII</b>, an <b>isolated aPTT</b> to factors <b>VIII, IX, XI or XII</b>, and a prolonged PT and aPTT together to <b>II, V or X</b>. When the <b>thrombin time</b> is also prolonged, the defect is in <b>fibrinogen</b>, because the thrombin time tests the last step, conversion of fibrinogen to fibrin; fibrinogen deficiency prolongs the PFA-100 as well. A completely normal panel fits factor XIII, PAI-1 or a mild deficiency of any factor, and vWD gives a normal or prolonged aPTT with a normal or low platelet count.</p><p>This girl has every clotting test prolonged, including the thrombin time and PFA-100, with a normal platelet count, so only a congenital fibrinogen deficiency explains all of it.</p>",
+    "table": "<table><tr><th>Platelets</th><th>PT</th><th>aPTT</th><th>PFA-100</th><th>TT</th><th>Congenital deficiency</th></tr><tr><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>XIII, PAI-1, mild deficiency of any factor</td></tr><tr><td>N</td><td>Up</td><td>N</td><td>N</td><td>N</td><td>VII</td></tr><tr><td>N</td><td>N</td><td>Up</td><td>N</td><td>N</td><td>VIII, IX, XI, XII</td></tr><tr><td>N</td><td>Up</td><td>Up</td><td>N</td><td>N</td><td>II, V, X</td></tr><tr><td>N</td><td>Up</td><td>Up</td><td>Up</td><td>Up</td><td>Fibrinogen</td></tr><tr><td>N or low</td><td>N</td><td>N or up</td><td>N</td><td>N</td><td>vWD</td></tr></table>",
     "why": [
-     "Factor VII deficiency prolongs only the PT.",
-     "Factor VIII deficiency prolongs only the aPTT.",
+     "Factor VII deficiency prolongs only the PT and leaves the aPTT, thrombin time and PFA-100 normal.",
+     "Factor VIII deficiency prolongs only the aPTT; the PT and thrombin time stay normal.",
      "",
-     "Factor XIII deficiency leaves PT, aPTT and thrombin time normal.",
+     "Factor XIII deficiency leaves every screening test normal.",
      "Factor IX deficiency prolongs only the aPTT."
     ],
-    "takeaway": "A prolonged thrombin time along with PT and aPTT localizes the defect to fibrinogen; isolated PT points to factor VII, isolated aPTT to factors VIII, IX, XI or XII.",
+    "takeaway": "A prolonged thrombin time on top of a prolonged PT and aPTT localizes the defect to fibrinogen; isolated PT means factor VII, isolated aPTT means VIII, IX, XI or XII, and both together mean II, V or X.",
     "topic": "Reading the screening panel",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Factor VII deficiency prolongs only the PT and leaves the aPTT, thrombin time and PFA-100 normal.",
+      "if_right": "a child with an isolated prolonged PT and normal aPTT and thrombin time"
+     },
+     {
+      "choice": 1,
+      "why": "Factor VIII deficiency prolongs only the aPTT; the PT and thrombin time stay normal.",
+      "if_right": "a boy with hemarthroses and an isolated prolonged aPTT"
+     },
+     {
+      "choice": 3,
+      "why": "Factor XIII deficiency leaves every screening test normal.",
+      "if_right": "a child with delayed bleeding, a normal panel and a positive clot solubility test"
+     },
+     {
+      "choice": 4,
+      "why": "Factor IX deficiency prolongs only the aPTT.",
+      "if_right": "a boy with joint bleeding, an isolated prolonged aPTT and normal factor VIII"
+     }
+    ],
+    "objective": "The pattern of platelet count, PT, PTT, PFA-100 and thrombin time localizes which congenital factor is deficient",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      5,
+      5,
+      5,
+      5
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +304,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Undetectable von Willebrand factor in a child of healthy consanguineous parents is type 3 von Willebrand disease, the rare, autosomal recessive, near complete deficiency. It causes the platelet-type (mucosal) bleeding expected of von Willebrand disease, but it is also severe.</p><p>Because vWF is the plasma carrier that protects factor VIII, its absence drives factor VIII down to hemophilia-like levels. That second defect explains bleeding into muscles and joints, which the lecture lists as a feature of type 3 and which is otherwise typical of hemophilia. Type 3 is in the differential of both hemophilia A and B.</p>",
-    "table": null,
+    "html": "<p>Most von Willebrand disease is mild to moderate and mucosal: <b>type 1</b> (75 to 80 percent) is a partial quantitative deficiency and <b>type 2</b> (about 20 percent) is qualitative. <b>Type 3</b> is rare, <b>autosomal recessive</b> and an <b>almost complete absence of vWF</b>. Because vWF is the plasma carrier that protects factor VIII, losing it entirely lets <b>factor VIII fall to about 1 to 9 IU/dL</b>. The result is two bleeding patterns at once: severe mucosal bleeding with a markedly prolonged PFA-100 from absent platelet adhesion, and <b>hemophilia-like bleeding into muscles and joints</b> from the low factor VIII.</p><p>This boy of consanguineous parents has undetectable vWF antigen and activity, a factor VIII of 4 percent, nosebleeds and knee and calf bleeds, which is type 3.</p>",
+    "table": "<table><tr><th>vWD type</th><th>Frequency</th><th>Defect</th><th>Inheritance</th><th>Bleeding</th></tr><tr><td>1</td><td>75 to 80 percent</td><td>Partial quantitative</td><td>Autosomal dominant</td><td>Mild, mucosal</td></tr><tr><td>2 (2A, 2B, 2M, 2N)</td><td>About 20 percent</td><td>Qualitative</td><td>Mostly dominant; 2N recessive</td><td>Mild to moderate</td></tr><tr><td>3</td><td>Rare</td><td>Almost absent vWF</td><td>Autosomal recessive</td><td>Severe, including muscles and joints</td></tr></table>",
     "why": [
      "",
-     "Increased platelet binding is type 2B, which produces thrombocytopenia; his count is normal and his vWF is absent.",
-     "Hemophilia A does not abolish vWF, and his parents are unaffected and consanguineous, fitting autosomal recessive inheritance.",
-     "Loss of high molecular weight multimers is type 2A; his vWF is entirely absent.",
-     "Antibodies to glycoprotein IIIa cause immune thrombocytopenia (as in post-transfusion purpura), and his count is normal."
+     "Binding platelets too avidly is type 2B, where vWF is present and abnormal, while his vWF is undetectable.",
+     "Hemophilia A leaves vWF antigen and activity normal, and his are undetectable.",
+     "Loss of only the large multimers is type 2, in which vWF antigen is still measurable.",
+     "Antibodies to a platelet glycoprotein would lower the platelet count, which is normal, and would not erase vWF."
     ],
-    "takeaway": "Type 3 von Willebrand disease is autosomal recessive near-absent vWF; loss of the factor VIII carrier lowers factor VIII and adds hemarthrosis and muscle bleeding.",
+    "takeaway": "Type 3 vWD is autosomal recessive, near-total absence of vWF; without its carrier, factor VIII falls very low, adding muscle and joint bleeding to severe mucosal bleeding.",
     "topic": "von Willebrand disease type 3",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Binding platelets too avidly is type 2B, where vWF is present and abnormal, while his vWF is undetectable.",
+      "if_right": "a man with thrombocytopenia, missing large multimers and increased low-dose ristocetin aggregation"
+     },
+     {
+      "choice": 2,
+      "why": "Hemophilia A leaves vWF antigen and activity normal, and his are undetectable.",
+      "if_right": "a boy with joint bleeds, low factor VIII and normal vWF studies, with an affected maternal uncle"
+     },
+     {
+      "choice": 3,
+      "why": "Loss of only the large multimers is type 2, in which vWF antigen is still measurable.",
+      "if_right": "a patient with vWF activity low relative to antigen and absent intermediate and large multimers"
+     },
+     {
+      "choice": 4,
+      "why": "Antibodies to a platelet glycoprotein would lower the platelet count, which is normal, and would not erase vWF.",
+      "if_right": "a patient with immune destruction of platelets and a low count"
+     }
+    ],
+    "objective": "Type 3 von Willebrand disease is an autosomal recessive, almost complete absence of vWF with severe bleeding, including into muscles and joints",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      8,
+      6
+     ],
+     "distractors": [
+      8,
+      14,
+      8,
+      6
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +374,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Lifelong mucosal bleeding (menorrhagia, epistaxis, bleeding after dental work) in a young woman, an autosomal dominant family pattern, a normal platelet count and a prolonged platelet function (PFA-100) time point to von Willebrand disease. Antigen (quantity) and ristocetin cofactor activity (function) reduced in proportion indicate a quantitative, partial deficiency: type 1, the most common type (75 to 80 percent), with mild symptoms.</p><p>Von Willebrand factor (vWF) does two jobs: it binds platelet GPIb to build the platelet plug, and it binds factor VIII in plasma, protecting it from clearance. When vWF is low, factor VIII falls too, which can mildly prolong the aPTT. That is why the lab table in the lecture shows the aPTT as normal or increased in von Willebrand disease while the PT is normal.</p>",
-    "table": null,
+    "html": "<p><b>Von Willebrand factor (vWF)</b> is made in megakaryocytes and endothelial Weibel-Palade bodies and has two jobs. It <b>binds platelet GPIb</b> to build the platelet plug (with aggregation through GPIIb/IIIa), and it <b>binds factor VIII in plasma</b>, carrying and protecting it. Von Willebrand disease is a mutation in the vWF gene causing a quantitative or qualitative deficiency, and it is mostly autosomal dominant. <b>Type 1</b> (75 to 80 percent) is a <b>partial quantitative deficiency</b>, so antigen and ristocetin cofactor activity fall <b>to a similar degree</b> and symptoms are mild and mucosal. With less carrier protein, factor VIII falls somewhat, which is why the aPTT is normal or mildly prolonged.</p><p>This girl has heavy menses since menarche, nosebleeds and dental bleeding, a prolonged PFA-100, proportionally low antigen and activity, and an affected father and aunt. Her mild aPTT prolongation is factor VIII losing its carrier.</p>",
+    "table": "<table><tr><th>vWF function</th><th>Partner</th><th>Result when vWF is low</th></tr><tr><td>Platelet adhesion</td><td>Platelet GPIb</td><td>Mucosal bleeding, prolonged PFA-100</td></tr><tr><td>Platelet aggregation</td><td>GPIIb/IIIa</td><td>Weaker platelet plug</td></tr><tr><td>Carrier in plasma</td><td>Factor VIII</td><td>Lower factor VIII, aPTT normal or prolonged</td></tr></table>",
     "why": [
-     "Inhibitors arise mainly in factor-treated hemophilia or acquired hemophilia; she has never been transfused and her vWF is low.",
-     "Hemophilia A is X-linked, affects males, and causes joint and muscle bleeding; her family pattern and mucosal bleeding fit von Willebrand disease.",
-     "Consumption of factors on platelets describes DIC, which would lower the platelet count and prolong the PT.",
+     "Nothing suggests she has received factor or transfusions, and an inhibitor would not explain proportionally low vWF antigen and activity.",
+     "Hemophilia A causes joint and muscle bleeding with normal vWF, while she has mucosal bleeding, low vWF and an affected father.",
+     "Consumption is a DIC mechanism that also lowers platelets, and her platelet count is normal.",
      "",
-     "Factor VIII is not vitamin K dependent; the vitamin K-dependent factors are II, VII, IX and X."
+     "Factor VIII is not vitamin K dependent, and vitamin K deficiency prolongs the PT first, which is normal here."
     ],
-    "takeaway": "Type 1 von Willebrand disease is a quantitative, autosomal dominant vWF deficiency with mucosal bleeding; because vWF carries factor VIII, the aPTT may be mildly prolonged.",
+    "takeaway": "Type 1 vWD is a partial, proportional (antigen and activity) autosomal dominant loss of vWF with mucosal bleeding; less vWF means less protected factor VIII, so the aPTT can be mildly prolonged.",
     "topic": "von Willebrand disease type 1",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nothing suggests she has received factor or transfusions, and an inhibitor would not explain proportionally low vWF antigen and activity.",
+      "if_right": "a boy with severe hemophilia A whose bleeding stops responding to factor after repeated infusions"
+     },
+     {
+      "choice": 1,
+      "why": "Hemophilia A causes joint and muscle bleeding with normal vWF, while she has mucosal bleeding, low vWF and an affected father.",
+      "if_right": "a boy with spontaneous hemarthroses, normal vWF studies and low factor VIII activity"
+     },
+     {
+      "choice": 2,
+      "why": "Consumption is a DIC mechanism that also lowers platelets, and her platelet count is normal.",
+      "if_right": "a septic patient with low platelets, high D-dimer and prolonged PT and aPTT"
+     },
+     {
+      "choice": 4,
+      "why": "Factor VIII is not vitamin K dependent, and vitamin K deficiency prolongs the PT first, which is normal here.",
+      "if_right": "a patient on antibiotics and nothing by mouth with a prolonged PT from low factor VII"
+     }
+    ],
+    "objective": "Type 1 von Willebrand disease is a partial quantitative, autosomal dominant deficiency of vWF, and because vWF binds factor VIII the PTT may be prolonged",
+    "slides": {
+     "stem": [
+      8,
+      9
+     ],
+     "answer": [
+      6,
+      9
+     ],
+     "distractors": [
+      14,
+      14,
+      6,
+      5
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -224,18 +469,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A boy with a prolonged aPTT, normal PT and normal factor IX, affected brother and maternal uncle has hemophilia A (factor VIII deficiency). The pattern of affected males linked through the mother fits X-linked recessive inheritance.</p><p>Bleeding in hemophilia depends on the residual factor level. Severe disease (below 1 percent) causes frequent spontaneous bleeds and crippling hemarthroses, as in this child with joint bleeds without trauma. Moderate disease (1 to 5 percent) causes infrequent spontaneous bleeds and bleeding with circumcision or surgery; mild disease (6 to 30 percent) rarely bleeds spontaneously and mainly bleeds after surgery.</p>",
-    "table": null,
+    "html": "<p><b>Hemophilia A</b> is <b>factor VIII deficiency</b>, inherited <b>X-linked recessive</b> with more than 2,000 known mutations. Labs show factor VIII activity under 40 percent with a <b>prolonged aPTT</b> and a normal PT and platelet count. Clinical severity tracks the factor VIII level. <b>Mild</b> disease (6 to 30 percent) causes rare spontaneous bleeds and bleeding after surgery, <b>moderate</b> disease (1 to 5 percent) causes circumcision bleeding and infrequent spontaneous bleeds, and <b>severe</b> disease (<b>under 1 percent</b>) causes frequent spontaneous bleeds and <b>crippling hemarthroses</b>.</p><p>This 4-year-old has repeated spontaneous joint bleeds, a normal factor IX and a prolonged aPTT, which is severe hemophilia A. An affected brother and maternal uncle is the X-linked pattern of affected males through a carrier mother, and treatment is factor replacement.</p>",
+    "table": "<table><tr><th>Severity</th><th>Factor VIII activity</th><th>Bleeding</th></tr><tr><td>Mild</td><td>6 to 30 percent</td><td>Rare spontaneous bleeds, bleeding after surgery</td></tr><tr><td>Moderate</td><td>1 to 5 percent</td><td>Circumcision bleeding, infrequent spontaneous bleeds, bleeding after surgery</td></tr><tr><td>Severe</td><td>Under 1 percent</td><td>Frequent spontaneous bleeds, crippling hemarthroses</td></tr></table>",
     "why": [
      "",
-     "Mild hemophilia (6 to 30 percent) rarely bleeds spontaneously; repeated unprovoked joint bleeds indicate severe disease.",
-     "The level fits, but affected males linked through the mother point to X-linked, not autosomal dominant, inheritance.",
-     "Moderate disease causes only infrequent spontaneous bleeds, and hemophilia A is X-linked, not autosomal recessive.",
-     "Both the level and the inheritance are wrong; mild disease does not cause repeated spontaneous hemarthroses."
+     "The inheritance fits, but mild disease rarely bleeds spontaneously, while he has repeated joint bleeds without injury.",
+     "The level fits, but affected males on the mother's side (a brother and a maternal uncle) is X-linked, not dominant, inheritance.",
+     "Moderate disease causes only infrequent spontaneous bleeds, and the maternal uncle points to X-linked inheritance.",
+     "Both parts miss: mild levels do not cause spontaneous hemarthroses, and the family pattern is X-linked."
     ],
-    "takeaway": "Hemophilia A is X-linked recessive; severity follows factor VIII level, and below 1 percent causes frequent spontaneous bleeds and crippling hemarthroses.",
+    "takeaway": "Hemophilia A is X-linked recessive (affected males through carrier mothers), and factor VIII under 1 percent causes frequent spontaneous bleeds and crippling hemarthroses.",
     "topic": "Severity of hemophilia A",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The inheritance fits, but mild disease rarely bleeds spontaneously, while he has repeated joint bleeds without injury.",
+      "if_right": "a man whose only bleeding is after surgery or a tooth extraction"
+     },
+     {
+      "choice": 2,
+      "why": "The level fits, but affected males on the mother's side (a brother and a maternal uncle) is X-linked, not dominant, inheritance.",
+      "if_right": "a severe bleeding disorder passed from one affected parent to half of the children of either sex"
+     },
+     {
+      "choice": 3,
+      "why": "Moderate disease causes only infrequent spontaneous bleeds, and the maternal uncle points to X-linked inheritance.",
+      "if_right": "a child of consanguineous parents with infrequent spontaneous bleeds and factor activity of 1 to 5 percent"
+     },
+     {
+      "choice": 4,
+      "why": "Both parts miss: mild levels do not cause spontaneous hemarthroses, and the family pattern is X-linked.",
+      "if_right": "a woman with mild bleeding after surgery inherited from an affected father"
+     }
+    ],
+    "objective": "Hemophilia A is X-linked recessive, and its clinical manifestations depend on factor VIII activity level",
+    "slides": {
+     "stem": [
+      14,
+      15
+     ],
+     "answer": [
+      15,
+      14
+     ],
+     "distractors": [
+      15,
+      14,
+      15,
+      15
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -254,18 +540,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Low factor VIII with a prolonged aPTT looks like hemophilia A, but several clues argue against it: she is a woman, her parents are unaffected while a sibling is affected (autosomal recessive), and infused factor VIII does not last. Her vWF is normal in amount, platelet function and multimers.</p><p>This is type 2N von Willebrand disease, a qualitative defect with decreased vWF affinity for factor VIII, inherited autosomal recessively. Because vWF normally carries and protects factor VIII in plasma, factor VIII that cannot bind is cleared rapidly and its level falls. The lecture lists type 2N in the differential of both hemophilia A and hemophilia B.</p>",
-    "table": null,
+    "html": "<p>In plasma, <b>vWF carries factor VIII</b> and protects it from clearance. In <b>type 2N</b> von Willebrand disease the vWF has <b>decreased affinity for factor VIII</b>, so vWF antigen, ristocetin cofactor activity and multimers are all normal while <b>factor VIII is low</b> and any infused factor VIII is <b>cleared quickly</b>. Type 2N is <b>autosomal recessive</b>, unlike most vWD, and it appears in the differential of hemophilia A because both give a low factor VIII and a prolonged aPTT. The clue that separates them is the <b>ratio of vWF antigen to factor VIII</b>, the last step of the vWD workup, along with inheritance that affects women and skips the parents.</p><p>This woman has a factor VIII of 12 percent, completely normal vWF studies, a brother with the same problem, unaffected parents and rapid loss of infused factor VIII, which is a vWF that cannot hold on to factor VIII.</p>",
+    "table": "<table><tr><th></th><th>Hemophilia A</th><th>vWD type 2N</th><th>vWD type 3</th></tr><tr><td>Inheritance</td><td>X-linked recessive</td><td>Autosomal recessive</td><td>Autosomal recessive</td></tr><tr><td>vWF antigen and activity</td><td>Normal</td><td>Normal</td><td>Absent</td></tr><tr><td>Factor VIII</td><td>Low</td><td>Low</td><td>1 to 9 IU/dL</td></tr><tr><td>Infused factor VIII</td><td>Survives normally</td><td>Cleared quickly</td><td>Low, with no carrier</td></tr></table>",
     "why": [
-     "A carrier of hemophilia A would explain low factor VIII, but infused factor VIII would survive normally and the inheritance would not skip both parents this way.",
-     "Increased GPIb affinity is type 2B, which causes thrombocytopenia and loss of large multimers.",
-     "An inhibitor would neutralize factor VIII and show a mixing study that prolongs after incubation; nothing suggests one here.",
+     "A carrier of hemophilia A keeps infused factor VIII normally, so rapid loss of donor factor points to a carrier-protein defect instead.",
+     "Increased GPIb affinity is type 2B, which lowers platelets and removes large multimers, and hers are normal.",
+     "An acquired inhibitor is new bleeding in an older adult or months after a first pregnancy, not a family trait shared with her brother.",
      "",
-     "ADAMTS13 deficiency causes thrombotic thrombocytopenic purpura with low platelets and hemolysis, not isolated low factor VIII."
+     "ADAMTS13 cleaves vWF multimers; its absence would leave abnormal multimers and would not lower factor VIII."
     ],
-    "takeaway": "Type 2N von Willebrand disease (autosomal recessive) has vWF that cannot bind factor VIII, so factor VIII is cleared quickly and the disease mimics hemophilia A.",
+    "takeaway": "Type 2N vWD (autosomal recessive) has vWF that cannot bind factor VIII, so factor VIII is low and cleared fast while vWF studies are normal; it mimics hemophilia A.",
     "topic": "von Willebrand disease type 2N",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A carrier of hemophilia A keeps infused factor VIII normally, so rapid loss of donor factor points to a carrier-protein defect instead.",
+      "if_right": "a woman whose father has hemophilia A, with low factor VIII that rises and stays up after infusion"
+     },
+     {
+      "choice": 1,
+      "why": "Increased GPIb affinity is type 2B, which lowers platelets and removes large multimers, and hers are normal.",
+      "if_right": "a man with mild thrombocytopenia, missing large multimers and increased low-dose ristocetin aggregation"
+     },
+     {
+      "choice": 2,
+      "why": "An acquired inhibitor is new bleeding in an older adult or months after a first pregnancy, not a family trait shared with her brother.",
+      "if_right": "a woman 2 to 3 months after her first delivery with new soft tissue bleeding and an aPTT that prolongs again after incubation"
+     },
+     {
+      "choice": 4,
+      "why": "ADAMTS13 cleaves vWF multimers; its absence would leave abnormal multimers and would not lower factor VIII.",
+      "if_right": "a patient whose unusually large vWF multimers are not being cleaved"
+     }
+    ],
+    "objective": "Type 2N von Willebrand disease has vWF with decreased affinity for factor VIII, is autosomal recessive, and is in the differential of hemophilia A",
+    "slides": {
+     "stem": [
+      9,
+      24
+     ],
+     "answer": [
+      8,
+      11
+     ],
+     "distractors": [
+      14,
+      8,
+      14,
+      7
+     ]
+    },
+    "deck": "24 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

@@ -20,18 +20,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Darbepoetin alfa differs from epoetin alfa by having more carbohydrate (increased glycosylation), which slows its clearance and lengthens its half-life. Epoetin alfa is dosed 2 to 3 times weekly, darbepoetin weekly to every 3 weeks, and the PEGylated methoxy polyethylene glycol-epoetin beta, with the longest half-life, monthly.</p><p>All three activate the EPO receptor and JAK2-STAT5 signaling in the same way; a longer half-life only means less frequent dosing. The hemoglobin response is delayed by weeks with any of them, because new red cells must mature.</p>",
-    "table": null,
+    "html": "<p>All ESAs activate the same EPO receptor and JAK2-STAT5 pathway; what separates them is how long they last, and <b>a longer half-life means less frequent dosing</b>. <b>Epoetin alfa</b> is recombinant human EPO given 2 to 3 times a week. <b>Darbepoetin alfa</b> carries <b>increased glycosylation</b>, which lengthens its half-life so it can be given weekly to every 3 weeks. Methoxy polyethylene glycol-epoetin beta is PEGylated and has the longest half-life, allowing monthly dosing. This woman needs the same receptor effect with fewer clinic visits, which is exactly what the extra sugar groups on darbepoetin provide. With any of these agents the hemoglobin response still takes weeks, because new red cells have to mature even though receptor activation is immediate.</p>",
+    "table": "<table><tr><th>ESA</th><th>Key feature</th><th>Dosing</th></tr><tr><td>Epoetin alfa</td><td>Recombinant human EPO</td><td>2 to 3 times per week</td></tr><tr><td>Darbepoetin alfa</td><td>Increased glycosylation, longer half-life</td><td>Weekly to every 3 weeks</td></tr><tr><td>Methoxy PEG-epoetin beta</td><td>PEGylated, longest half-life</td><td>Monthly</td></tr></table>",
     "why": [
      "",
-     "Fc fusion is a half-life strategy used for factor products such as factor VIII-Fc, not darbepoetin.",
-     "Oral small molecules that raise EPO are the HIF prolyl hydroxylase inhibitors, which do not bind the EPO receptor.",
-     "An antagonist would block the receptor and worsen anemia.",
-     "Removing sugars would shorten, not lengthen, the half-life."
+     "Fc fusion is a half-life strategy for factor products, not the change that distinguishes darbepoetin from epoetin.",
+     "The oral small molecules that raise EPO are HIF prolyl hydroxylase inhibitors, which do not bind the EPO receptor at all.",
+     "An antagonist would block the EPO receptor and worsen the anemia instead of treating it.",
+     "Stripping sugar groups would speed clearance and shorten the half-life, the opposite of what she needs."
     ],
-    "takeaway": "Darbepoetin is more heavily glycosylated than epoetin, giving it a longer half-life and less frequent dosing; PEGylated epoetin beta lasts longest.",
+    "takeaway": "Darbepoetin is more heavily glycosylated than epoetin, giving it a longer half-life and weekly to every-3-week dosing; PEGylated epoetin beta lasts longest and is given monthly.",
     "topic": "Darbepoetin versus epoetin",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Fc fusion is a half-life strategy for factor products, not the change that distinguishes darbepoetin from epoetin.",
+      "if_right": "a hemophilia A patient switched to a factor VIII-Fc product for twice-weekly prophylaxis"
+     },
+     {
+      "choice": 2,
+      "why": "The oral small molecules that raise EPO are HIF prolyl hydroxylase inhibitors, which do not bind the EPO receptor at all.",
+      "if_right": "a CKD patient who wants a tablet and is started on daprodustat"
+     },
+     {
+      "choice": 3,
+      "why": "An antagonist would block the EPO receptor and worsen the anemia instead of treating it.",
+      "if_right": "a drug intended to suppress red cell production in polycythemia"
+     },
+     {
+      "choice": 4,
+      "why": "Stripping sugar groups would speed clearance and shorten the half-life, the opposite of what she needs.",
+      "if_right": "an agent needing more frequent, not less frequent, injections"
+     }
+    ],
+    "objective": "Explain the difference between Epoetin and Darbepoetin.",
+    "slides": {
+     "stem": [
+      9
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      9,
+      14,
+      9,
+      9
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +89,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Beta-thalassemia and myelodysplastic syndromes are disorders of ineffective erythropoiesis: precursors are abundant, but excess activin and growth differentiation factor (GDF) signaling through SMAD2/3 blocks terminal erythroid differentiation, so anemia persists.</p><p>Luspatercept (and sotatercept) is a ligand trap that binds activin B, GDF8 and GDF11, reducing SMAD2/3 signaling and removing the brake on late erythroid maturation. The result is more mature red cells and fewer transfusions. More EPO does not fix this problem, because the block is downstream of the stage EPO supports.</p>",
+    "html": "<p>Beta-thalassemia and myelodysplastic syndromes are disorders of <b>ineffective erythropoiesis</b>: the marrow is full of erythroid precursors, but few finish maturing. The block comes from excess <b>activin and GDF signaling</b> by TGF-beta superfamily ligands, which raises <b>SMAD2/3</b> activity and suppresses terminal erythroid differentiation. <b>Luspatercept</b> (and sotatercept) is a <b>ligand trap</b> that binds activin B, GDF8 and GDF11, lowering SMAD2/3 signaling and releasing the brake on late-stage maturation. In this patient the packed marrow with few mature red cells points to a late maturation block, so more EPO stimulation of early progenitors would not fix it. Trapping the ligands increases mature red cell output and <b>reduces transfusion requirements</b> in selected anemias.</p>",
     "table": null,
     "why": [
-     "ESAs stimulate early erythroid progenitors; this marrow already has plenty of precursors that cannot finish maturing.",
-     "Prolyl hydroxylase inhibitors raise EPO through HIF, which does not relieve the SMAD2/3 block.",
-     "CXCR4 blockade (plerixafor) mobilizes stem cells for collection, not red cell maturation.",
-     "Thrombopoietin receptor agonists raise platelets, not red cells.",
+     "ESAs push early erythroid progenitors, but his marrow already has plenty of precursors that cannot finish maturing.",
+     "Prolyl hydroxylase inhibitors raise EPO through HIF and do not relieve a SMAD2/3 maturation block.",
+     "CXCR4 blockade by plerixafor mobilizes stem cells into the blood for collection, not red cell maturation.",
+     "TPO receptor agonists raise platelets, not red cells.",
      ""
     ],
-    "takeaway": "Luspatercept traps TGF-beta superfamily ligands (activin B, GDF8, GDF11), reducing SMAD2/3 signaling and improving late erythroid maturation in beta-thalassemia and MDS.",
+    "takeaway": "Luspatercept traps TGF-beta superfamily ligands (activin B, GDF8, GDF11), lowering SMAD2/3 signaling and restoring late erythroid maturation in ineffective erythropoiesis (beta-thalassemia, MDS).",
     "topic": "Luspatercept",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ESAs push early erythroid progenitors, but his marrow already has plenty of precursors that cannot finish maturing.",
+      "if_right": "a CKD patient with low endogenous EPO and few erythroid precursors"
+     },
+     {
+      "choice": 1,
+      "why": "Prolyl hydroxylase inhibitors raise EPO through HIF and do not relieve a SMAD2/3 maturation block.",
+      "if_right": "a CKD patient with inflammation and high hepcidin who prefers an oral drug"
+     },
+     {
+      "choice": 2,
+      "why": "CXCR4 blockade by plerixafor mobilizes stem cells into the blood for collection, not red cell maturation.",
+      "if_right": "a myeloma patient having stem cells collected for autologous transplant"
+     },
+     {
+      "choice": 3,
+      "why": "TPO receptor agonists raise platelets, not red cells.",
+      "if_right": "a patient with chronic ITP refractory to steroids"
+     }
+    ],
+    "objective": "Describe the mechanisms of action of the following kind of drugs (listed in slide 7): Erythroid Growth Factors; Hypoxia-inducible factor prolyl hydroxylase inhibitors; Myeloid Growth Factors (G-CSF, GM-CSF & Stem cell mobilizers); Megakaryocyte Growth Factors",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      15,
+      29
+     ],
+     "distractors": [
+      9,
+      13,
+      21,
+      26
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -69,29 +148,70 @@
    "id": "heme-w04-lec25-q03",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 25 slides",
-   "stem": "A 59-year-old woman with breast cancer finishes a dose-dense cycle of doxorubicin and cyclophosphamide. At follow-up her absolute neutrophil count is 210/uL, while her hemoglobin and platelet count are only mildly reduced. She starts daily injections of a recombinant cytokine that acts mainly on one white cell lineage. A week later she reports aching in her sternum and lower back.\n\nWhich of the following best describes this drug's effect and the cause of her new symptom?",
+   "stem": "A 59-year-old woman with breast cancer finishes a dose-dense cycle of doxorubicin and cyclophosphamide. At follow-up her absolute neutrophil count is 210/uL, while her hemoglobin and platelet count are only mildly reduced. She starts daily filgrastim injections. A week later she reports aching in her sternum and lower back.\n\nWhich of the following best describes this drug's effect and the cause of her new symptom?",
    "choices": [
-    "Raises neutrophils, red cells and platelets; capillary leak",
-    "Raises neutrophils only; marrow expansion with bone pain",
-    "Raises platelets; fluid retention in bone",
-    "Raises red cells; hypertension from blood volume",
-    "Raises monocytes and eosinophils; flu-like symptoms"
+    "Raises neutrophils, red cells and platelets; capillary leak into tissues",
+    "Raises neutrophils only; expanding marrow causing bone pain",
+    "Raises platelets; fluid retention within the marrow",
+    "Raises red cells; hypertension from expanded blood volume",
+    "Raises monocytes and eosinophils; cytokine flu-like reaction"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Filgrastim (recombinant granulocyte colony-stimulating factor, G-CSF) stimulates proliferation and differentiation of neutrophil progenitors and enhances mature neutrophil function. Its goal after myelosuppressive chemotherapy is to shorten neutropenia and prevent systemic infection. It is lineage specific: it raises neutrophils, not red cells or platelets.</p><p>The common, innocuous adverse effect is mild to moderate bone pain, felt where active marrow is expanding (sternum, pelvis, spine), along with local skin reactions. Allergic reactions are rare. Pegfilgrastim is the long-acting PEGylated form given once per cycle.</p>",
-    "table": null,
+    "html": "<p>Myeloid growth factors act through cytokine receptors and JAK/STAT signaling, and the two used clinically differ in reach. <b>G-CSF</b> (filgrastim, and its long-acting form pegfilgrastim) is <b>lineage specific</b>: it drives proliferation and differentiation of neutrophil progenitors, improves mature neutrophil function and mobilizes stem cells, but it does not raise red cells or platelets. GM-CSF (sargramostim) is broader, acting on neutrophils, monocytes and eosinophils. After myelosuppressive chemotherapy the goal of filgrastim is to shorten neutropenia and <b>prevent systemic infection</b>. Its common, innocuous adverse effect is <b>mild to moderate bone pain</b>, felt where marrow is expanding, plus local skin reactions; allergic reactions are rare. This woman's ANC of 210/uL is the target, and her sternal and back aching a week into therapy is that expected <b>bone pain</b>.</p>",
+    "table": "<table><tr><th>Growth factor</th><th>Raises</th><th>Signature adverse effect</th></tr><tr><td>ESA (epoetin, darbepoetin)</td><td>Red cells</td><td>Thrombosis, stroke, MI when Hb above 11 g/dL; hypertension; iron deficiency</td></tr><tr><td>G-CSF (filgrastim, pegfilgrastim)</td><td>Neutrophils only</td><td>Bone pain</td></tr><tr><td>GM-CSF (sargramostim)</td><td>Neutrophils, monocytes, eosinophils</td><td>Flu-like symptoms, capillary leak syndrome</td></tr><tr><td>IL-11 (oprelvekin)</td><td>Platelets, modestly</td><td>Fluid retention, heart failure</td></tr><tr><td>TPO receptor agonists</td><td>Platelets</td><td>Thromboembolism; AML progression in MDS</td></tr></table>",
     "why": [
      "G-CSF does not raise red cells or platelets, and capillary leak belongs to GM-CSF.",
      "",
-     "Platelet growth factors such as oprelvekin cause fluid retention; G-CSF does not raise platelets.",
-     "Raising red cells with hypertension describes the ESAs.",
-     "Broader effects on monocytes and eosinophils with flu-like symptoms describe GM-CSF (sargramostim)."
+     "Raising platelets with fluid retention describes IL-11 (oprelvekin), and filgrastim has no platelet effect.",
+     "Raising red cells with volume-driven hypertension describes an ESA, not a neutrophil growth factor.",
+     "Raising monocytes and eosinophils with flu-like symptoms describes GM-CSF, which reaches several myeloid lines."
     ],
-    "takeaway": "Filgrastim (G-CSF) selectively raises neutrophils to prevent infection after chemotherapy; bone pain is its common adverse effect.",
+    "takeaway": "Filgrastim (G-CSF) selectively raises neutrophils to prevent infection after myelosuppressive chemotherapy, and bone pain is its common adverse effect.",
     "topic": "G-CSF after chemotherapy",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "G-CSF does not raise red cells or platelets, and capillary leak belongs to GM-CSF.",
+      "if_right": "a patient given sargramostim who develops edema and effusions"
+     },
+     {
+      "choice": 2,
+      "why": "Raising platelets with fluid retention describes IL-11 (oprelvekin), and filgrastim has no platelet effect.",
+      "if_right": "chemotherapy-induced thrombocytopenia treated with oprelvekin who develops edema and dyspnea"
+     },
+     {
+      "choice": 3,
+      "why": "Raising red cells with volume-driven hypertension describes an ESA, not a neutrophil growth factor.",
+      "if_right": "a CKD patient on epoetin whose blood pressure climbs as hemoglobin rises"
+     },
+     {
+      "choice": 4,
+      "why": "Raising monocytes and eosinophils with flu-like symptoms describes GM-CSF, which reaches several myeloid lines.",
+      "if_right": "a transplant patient on sargramostim with fever and malaise after each dose"
+     }
+    ],
+    "objective": "Identify and appraise the adverse effects associated with these drugs highlighted on slide 7.",
+    "slides": {
+     "stem": [
+      19,
+      23
+     ],
+     "answer": [
+      19,
+      29
+     ],
+     "distractors": [
+      22,
+      25,
+      11,
+      22
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +230,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A growth factor that raises neutrophils, monocytes and eosinophils acts on multiple myeloid lineages, which describes granulocyte-macrophage colony-stimulating factor (GM-CSF), given as sargramostim. It accelerates marrow recovery after chemotherapy or transplant.</p><p>Its toxicity is the key distinction from G-CSF: fever, malaise and flu-like symptoms are common, and capillary leak syndrome (edema, effusions, hypotension) is the serious adverse effect. Because of this toxicity, and because it is inferior for stem cell mobilization, it has a limited role compared with G-CSF.</p>",
+    "html": "<p>A growth factor's lineage reach predicts both its blood count effect and its toxicity. <b>GM-CSF</b> (sargramostim) stimulates myeloid progenitors broadly, raising <b>neutrophils, monocytes and eosinophils</b>, and it is used to speed marrow recovery after chemotherapy or transplant, with neutrophils climbing within 7 to 10 days. Its adverse effects are the <b>key distinction from G-CSF</b>: <b>fever, malaise and flu-like symptoms</b> are common, and <b>capillary leak syndrome</b> (edema, effusions) is the serious one. G-CSF, by contrast, raises neutrophils alone and mainly causes bone pain. This transplant patient has flu-like symptoms after each dose, then weight gain, edema, pleural effusions and falling blood pressure, with all three myeloid lines rising. That toxicity, and being inferior for stem cell mobilization, is why sargramostim has a limited role compared with G-CSF.</p>",
     "table": null,
     "why": [
      "",
-     "Filgrastim raises neutrophils only and mainly causes bone pain.",
-     "Epoetin raises red cells; it causes hypertension and thrombosis, not capillary leak.",
-     "Romiplostim raises platelets and carries a thromboembolism risk.",
-     "Plerixafor mobilizes stem cells and causes mild GI upset and injection site reactions."
+     "Filgrastim raises neutrophils only, not monocytes and eosinophils, and its usual adverse effect is bone pain.",
+     "Epoetin raises red cells and causes hypertension and thrombosis, not capillary leak with a rise in myeloid cells.",
+     "Romiplostim raises platelets and carries a thromboembolism risk, not flu-like symptoms with effusions.",
+     "Plerixafor mobilizes stem cells and causes only mild GI upset and injection site reactions."
     ],
-    "takeaway": "Sargramostim (GM-CSF) acts on neutrophils, monocytes and eosinophils and causes flu-like symptoms and capillary leak syndrome, limiting its use relative to G-CSF.",
+    "takeaway": "Sargramostim (GM-CSF) raises neutrophils, monocytes and eosinophils and causes flu-like symptoms and capillary leak syndrome, which limits its use relative to G-CSF.",
     "topic": "GM-CSF toxicity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Filgrastim raises neutrophils only, not monocytes and eosinophils, and its usual adverse effect is bone pain.",
+      "if_right": "a patient on daily G-CSF with isolated neutrophil recovery and sternal aching"
+     },
+     {
+      "choice": 2,
+      "why": "Epoetin raises red cells and causes hypertension and thrombosis, not capillary leak with a rise in myeloid cells.",
+      "if_right": "a dialysis patient on epoetin with rising hemoglobin and blood pressure"
+     },
+     {
+      "choice": 3,
+      "why": "Romiplostim raises platelets and carries a thromboembolism risk, not flu-like symptoms with effusions.",
+      "if_right": "a patient with refractory ITP on a weekly injectable peptibody"
+     },
+     {
+      "choice": 4,
+      "why": "Plerixafor mobilizes stem cells and causes only mild GI upset and injection site reactions.",
+      "if_right": "a patient before leukapheresis given a CXCR4 blocker with G-CSF"
+     }
+    ],
+    "objective": "Identify and appraise the adverse effects associated with these drugs highlighted on slide 7.",
+    "slides": {
+     "stem": [
+      22
+     ],
+     "answer": [
+      22,
+      29
+     ],
+     "distractors": [
+      19,
+      11,
+      26,
+      21
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +300,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The hormone is erythropoietin (EPO), and the drug is an erythropoiesis-stimulating agent (ESA) such as epoetin alfa, which activates the EPO receptor and its JAK2-STAT5 signaling. ESAs are most effective in patients with low endogenous EPO, as in chronic kidney disease, and reduce the need for transfusions.</p><p>The target hemoglobin in chronic kidney disease is about 10 to 11 g/dL, reached gradually with the lowest effective dose. A rapid rise or a hemoglobin above 11 g/dL increases the risk of thrombosis, stroke, myocardial infarction and heart failure, the basis of a black box warning, and the dose must be reduced. Hypertension from increased blood volume is common, as seen here.</p>",
-    "table": null,
+    "html": "<p>Erythropoietin is made by <b>peritubular interstitial cells of the kidney</b> in response to hypoxia, so chronic kidney disease leaves the marrow short of it. Erythropoiesis-stimulating agents (ESAs) such as epoetin alfa replace it, activating the EPO receptor and its JAK2-STAT5 signaling, and they work best when endogenous EPO is low. The treatment strategy is the <b>lowest effective dose</b>, a gradual rise over weeks, and a <b>target hemoglobin of about 10 to 11 g/dL</b> in CKD. A <b>rapid rise or a hemoglobin above 11 g/dL</b> increases thromboembolic and cardiovascular events (stroke, MI, heart failure), which is the basis of the black box warning, and calls for a dose reduction. This man's hemoglobin climbed quickly to 12.6 g/dL with repeated dose increases, so his main danger is <b>stroke and thrombosis</b>. His new hypertension is the common ESA effect of increased blood volume, another reason to back off the dose.</p>",
+    "table": "<table><tr><th>Growth factor</th><th>Raises</th><th>Signature adverse effect</th></tr><tr><td>ESA (epoetin, darbepoetin)</td><td>Red cells</td><td>Thrombosis, stroke, MI when Hb above 11 g/dL; hypertension; iron deficiency</td></tr><tr><td>G-CSF (filgrastim, pegfilgrastim)</td><td>Neutrophils only</td><td>Bone pain</td></tr><tr><td>GM-CSF (sargramostim)</td><td>Neutrophils, monocytes, eosinophils</td><td>Flu-like symptoms, capillary leak syndrome</td></tr><tr><td>IL-11 (oprelvekin)</td><td>Platelets, modestly</td><td>Fluid retention, heart failure</td></tr><tr><td>TPO receptor agonists</td><td>Platelets</td><td>Thromboembolism; AML progression in MDS</td></tr></table>",
     "why": [
-     "ESAs act on red cell precursors and do not cause neutropenia.",
-     "Capillary leak syndrome is the serious adverse effect of GM-CSF (sargramostim), not of ESAs.",
-     "Bone pain is the common adverse effect of G-CSF (filgrastim).",
+     "ESAs act only on the red cell line and do not lower neutrophils, so they do not set up neutropenic infection.",
+     "Capillary leak syndrome is the serious toxicity of GM-CSF, not of an EPO receptor agonist.",
+     "Bone pain from expanding marrow is the common effect of G-CSF, not of ESAs.",
      "",
-     "AML progression is the concern with thrombopoietin receptor agonists in myelodysplastic syndrome."
+     "Progression to AML is the reason TPO receptor agonists are avoided in myelodysplastic syndrome."
     ],
-    "takeaway": "ESAs should raise hemoglobin gradually to about 10 to 11 g/dL in CKD; higher targets or rapid rises increase stroke, MI and thrombosis, and hypertension is common.",
+    "takeaway": "ESAs should raise hemoglobin gradually to about 10 to 11 g/dL in CKD; a rapid rise or a level above 11 g/dL increases stroke, MI and thrombosis, and hypertension is common.",
     "topic": "ESA dosing target and adverse effects",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ESAs act only on the red cell line and do not lower neutrophils, so they do not set up neutropenic infection.",
+      "if_right": "a patient with an ANC under 500/uL after myelosuppressive chemotherapy who is not given G-CSF"
+     },
+     {
+      "choice": 1,
+      "why": "Capillary leak syndrome is the serious toxicity of GM-CSF, not of an EPO receptor agonist.",
+      "if_right": "a transplant patient on sargramostim with edema, pleural effusions and hypotension"
+     },
+     {
+      "choice": 2,
+      "why": "Bone pain from expanding marrow is the common effect of G-CSF, not of ESAs.",
+      "if_right": "a patient on filgrastim after chemotherapy with sternal and back aching"
+     },
+     {
+      "choice": 4,
+      "why": "Progression to AML is the reason TPO receptor agonists are avoided in myelodysplastic syndrome.",
+      "if_right": "an MDS patient with thrombocytopenia being considered for eltrombopag or romiplostim"
+     }
+    ],
+    "objective": "Identify and appraise the adverse effects associated with these drugs highlighted on slide 7.",
+    "slides": {
+     "stem": [
+      8,
+      9
+     ],
+     "answer": [
+      10,
+      11
+     ],
+     "distractors": [
+      19,
+      22,
+      19,
+      26
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,20 +371,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Under normal oxygen, prolyl hydroxylase enzymes hydroxylate HIF-alpha; hydroxylated HIF-alpha binds the von Hippel-Lindau protein (VHL) and is ubiquitinated and degraded. Daprodustat and roxadustat inhibit these prolyl hydroxylases, mimicking hypoxia: HIF-alpha is stabilized, dimerizes with HIF-beta, enters the nucleus and binds hypoxia response elements.</p><p>That raises transcription of endogenous EPO and of iron-handling genes, lowering hepcidin. Less hepcidin releases iron from stores, which is why these oral drugs are especially useful when high hepcidin blocks iron use, as in anemia of chronic kidney disease with inflammation (high ferritin, low transferrin saturation). ESAs, by contrast, bypass oxygen sensing and have no direct effect on hepcidin.</p>",
-    "table": null,
+    "html": "<p>Cells sense oxygen through <b>hypoxia-inducible factor (HIF)</b>. In normoxia, HIF-alpha is made continuously but <b>prolyl hydroxylase enzymes (PHDs)</b> hydroxylate it, and hydroxylated HIF-alpha binds the von Hippel-Lindau protein (VHL) and is ubiquitinated and degraded. In hypoxia, PHD activity falls, HIF-alpha is stabilized, pairs with HIF-beta, moves to the nucleus and binds hypoxia response elements, raising transcription of <b>erythropoietin</b> and iron-handling genes that <b>lower hepcidin</b>. Daprodustat and roxadustat block the PHDs, so they mimic hypoxia with an oral pill and raise endogenous EPO while freeing stored iron. This man's high ferritin with low transferrin saturation shows <b>hepcidin-trapped iron</b> from inflammation, the setting where an HIF-PHI helps most. An ESA, by contrast, bypasses oxygen sensing and has no direct effect on hepcidin.</p>",
+    "table": "<table><tr><th>Feature</th><th>ESAs</th><th>HIF-PHIs</th></tr><tr><td>Mechanism</td><td>Direct EPO receptor agonist</td><td>Inhibit PHDs, stabilize HIF-alpha</td></tr><tr><td>Source of EPO</td><td>Exogenous</td><td>Endogenous, increased</td></tr><tr><td>Hepcidin</td><td>No direct effect</td><td>Decreased, more iron available</td></tr><tr><td>Route</td><td>IV or SC</td><td>Oral</td></tr><tr><td>Best setting</td><td>CKD and chemotherapy anemia</td><td>CKD anemia with inflammation</td></tr></table>",
     "why": [
-     "Direct EPO receptor activation without a hepcidin effect describes the injectable ESAs.",
-     "HIF-PHIs lower hepcidin, freeing stored iron; higher hepcidin would worsen his iron-restricted anemia.",
+     "Direct EPO receptor activation with no hepcidin effect describes injectable ESAs, not a PHD inhibitor.",
+     "HIF stabilization lowers hepcidin; a rise in hepcidin would trap more iron and worsen his anemia.",
      "",
-     "Blocking activin and SMAD2/3 signaling is the action of luspatercept.",
+     "Blocking activin signaling through SMAD2/3 is the action of luspatercept and sotatercept.",
      "The drug prevents the hydroxylation that lets VHL bind, so HIF-alpha breakdown falls rather than rises."
     ],
-    "takeaway": "HIF prolyl hydroxylase inhibitors (daprodustat) are oral, stabilize HIF-alpha, raise endogenous EPO and lower hepcidin, aiding iron use in inflammatory CKD anemia.",
+    "takeaway": "HIF prolyl hydroxylase inhibitors (daprodustat, roxadustat) are oral, stabilize HIF-alpha, raise endogenous EPO and lower hepcidin, which helps when inflammation traps iron in CKD.",
     "topic": "HIF prolyl hydroxylase inhibitors",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Direct EPO receptor activation with no hepcidin effect describes injectable ESAs, not a PHD inhibitor.",
+      "if_right": "a dialysis patient given epoetin alfa injections"
+     },
+     {
+      "choice": 1,
+      "why": "HIF stabilization lowers hepcidin; a rise in hepcidin would trap more iron and worsen his anemia.",
+      "if_right": "inflammation-driven anemia of chronic disease before any treatment"
+     },
+     {
+      "choice": 3,
+      "why": "Blocking activin signaling through SMAD2/3 is the action of luspatercept and sotatercept.",
+      "if_right": "a transfusion-dependent beta-thalassemia patient with ineffective erythropoiesis"
+     },
+     {
+      "choice": 4,
+      "why": "The drug prevents the hydroxylation that lets VHL bind, so HIF-alpha breakdown falls rather than rises.",
+      "if_right": "normal oxygen conditions with fully active prolyl hydroxylases"
+     }
+    ],
+    "objective": "Describe the mechanisms of action of the following kind of drugs (listed in slide 7): Erythroid Growth Factors; Hypoxia-inducible factor prolyl hydroxylase inhibitors; Myeloid Growth Factors (G-CSF, GM-CSF & Stem cell mobilizers); Megakaryocyte Growth Factors",
+    "slides": {
+     "stem": [
+      13
+     ],
+     "answer": [
+      13,
+      14
+     ],
+     "distractors": [
+      14,
+      13,
+      15,
+      13
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec25/q06_fig.jpg",
+     "slide": 13,
+     "caption": "In normoxia, hydroxylated HIF-alpha is tagged by VHL and degraded; when PHDs are blocked, HIF-alpha joins HIF-beta in the nucleus and drives EPO and iron-handling genes."
+    }
+   ]
   },
   {
    "id": "heme-w04-lec25-q07",
@@ -200,18 +447,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Filgrastim (short-acting G-CSF) is given daily and is adjustable, and it is commonly used to mobilize hematopoietic stem cells into the blood, often combined with plerixafor. Plerixafor blocks CXCR4, disrupting its binding to CXCL12 (stromal cell-derived factor 1), the signal that retains CD34-positive stem cells in the marrow, so more stem cells circulate for leukapheresis.</p><p>Pegfilgrastim is PEGylated and long-acting, given as a single dose at least 24 hours after chemotherapy for prophylaxis of chemotherapy-induced neutropenia when the febrile neutropenia risk is at least 20 percent. It is not used for stem cell mobilization. Its clearance is mainly by neutrophils (self-regulating), whereas filgrastim is cleared by the kidney and neutrophils.</p>",
-    "table": null,
+    "html": "<p>The two G-CSF products share a mechanism but differ in how long they last, and that sets their uses. <b>Filgrastim</b> is short-acting, given daily and adjustable, and it is the one used for <b>stem cell mobilization</b>, often together with <b>plerixafor</b>. Plerixafor <b>blocks CXCR4</b>, so CXCL12 (SDF-1) can no longer hold CD34-positive stem cells in the marrow, and more of them circulate for leukapheresis. <b>Pegfilgrastim</b> is PEGylated and long-acting, given as a single dose at least 24 hours after chemotherapy for <b>prophylaxis of chemotherapy-induced neutropenia</b> when febrile neutropenia risk is at least 20 percent, and it is <b>not used for mobilization</b>. This myeloma patient is having stem cells collected for autologous transplant, which calls for flexible daily dosing, not a once-per-cycle drug. Pegfilgrastim is cleared mainly by neutrophils, so it is self-regulating, while filgrastim is cleared by the kidney and by neutrophils.</p>",
+    "table": "<table><tr><th>Feature</th><th>Filgrastim</th><th>Pegfilgrastim</th></tr><tr><td>Duration</td><td>Short-acting, daily</td><td>Long-acting, once per cycle</td></tr><tr><td>Main use</td><td>Treat or prevent neutropenia; stem cell mobilization</td><td>Prophylaxis when febrile neutropenia risk is at least 20%</td></tr><tr><td>Stem cell mobilization</td><td>Yes, often with plerixafor</td><td>No</td></tr><tr><td>Clearance</td><td>Renal plus neutrophil</td><td>Neutrophil only, self-regulating</td></tr></table>",
     "why": [
-     "Pegfilgrastim is G-CSF and acts on the neutrophil lineage, not red cells.",
-     "Capillary leak syndrome is a GM-CSF toxicity, not a G-CSF toxicity.",
+     "Pegfilgrastim is G-CSF and acts on the neutrophil lineage, not on red cell precursors.",
+     "Capillary leak syndrome is a GM-CSF toxicity; neither G-CSF form causes it.",
      "",
-     "Pegfilgrastim is cleared mainly by neutrophils; filgrastim is the one with renal plus neutrophil clearance.",
-     "Pegfilgrastim is given with chemotherapy regimens; there is no blanket ban on combining it."
+     "Pegfilgrastim is cleared mainly by neutrophils; filgrastim is the form with renal plus neutrophil clearance.",
+     "Pegfilgrastim is routinely given within chemotherapy regimens; there is no blanket ban on combining it."
     ],
-    "takeaway": "Filgrastim (daily, adjustable) is used with plerixafor (CXCR4 blocker) to mobilize stem cells; pegfilgrastim (once per cycle, neutrophil-cleared) is for neutropenia prophylaxis, not mobilization.",
+    "takeaway": "Filgrastim (daily, adjustable) is used with plerixafor (CXCR4 blocker) to mobilize CD34-positive stem cells; pegfilgrastim (once per cycle, neutrophil-cleared) is for neutropenia prophylaxis, not mobilization.",
     "topic": "Filgrastim versus pegfilgrastim",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Pegfilgrastim is G-CSF and acts on the neutrophil lineage, not on red cell precursors.",
+      "if_right": "a CKD patient on a monthly PEGylated ESA such as methoxy PEG-epoetin beta"
+     },
+     {
+      "choice": 1,
+      "why": "Capillary leak syndrome is a GM-CSF toxicity; neither G-CSF form causes it.",
+      "if_right": "a transplant patient on sargramostim with edema and pleural effusions"
+     },
+     {
+      "choice": 3,
+      "why": "Pegfilgrastim is cleared mainly by neutrophils; filgrastim is the form with renal plus neutrophil clearance.",
+      "if_right": "a patient in renal failure choosing between the two G-CSF products"
+     },
+     {
+      "choice": 4,
+      "why": "Pegfilgrastim is routinely given within chemotherapy regimens; there is no blanket ban on combining it.",
+      "if_right": "a drug whose label forbids use with any other agent"
+     }
+    ],
+    "objective": "Recognize the clinical applications of the aforementioned drugs.",
+    "slides": {
+     "stem": [
+      20,
+      21
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      19,
+      22,
+      20,
+      20
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +517,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>The oral c-Mpl (thrombopoietin receptor) agonist that chelates polyvalent cations, so it must be separated from calcium, antacids and dairy, is eltrombopag; romiplostim is the injectable peptibody. Both are used for immune thrombocytopenia refractory to first-line therapy, and they do not induce antibodies against endogenous thrombopoietin.</p><p>The goal is a safe platelet count above about 50,000/uL, not a normal count, and about 80 percent respond. The major risks are thromboembolism and, in myelodysplastic syndrome, progression to acute myeloid leukemia, which is why the class is avoided in MDS.</p>",
-    "table": null,
+    "html": "<p><b>Thrombopoietin (TPO) receptor agonists</b> activate the c-Mpl receptor on megakaryocytes and increase platelet production, and they do not induce antibodies against endogenous TPO. <b>Romiplostim</b> is an injectable peptibody used for chronic ITP refractory to steroids or splenectomy; <b>eltrombopag</b> is oral and <b>chelates polyvalent cations</b>, so it must be taken apart from calcium, antacids and dairy. The clinical goal is a <b>platelet count above 50,000/uL</b>, not a normal count, and about 80 percent of patients respond. The major risks are thromboembolism and, in <b>myelodysplastic syndrome</b>, <b>progression to AML</b>, so the class is avoided in MDS. The woman's cation warning identifies eltrombopag for her refractory ITP, and the man's MDS is the setting where the leukemia risk rules the class out.</p>",
+    "table": "<table><tr><th>TPO receptor agonist</th><th>Primary use</th><th>Key pearl</th></tr><tr><td>Romiplostim</td><td>Chronic ITP refractory to steroids or splenectomy</td><td>Injectable peptibody</td></tr><tr><td>Eltrombopag</td><td>ITP, severe aplastic anemia, HCV thrombocytopenia</td><td>Oral; chelates polyvalent cations</td></tr><tr><td>Avatrombopag</td><td>Chronic ITP</td><td>No food or cation restriction</td></tr><tr><td>Lusutrombopag</td><td>Liver disease thrombocytopenia before procedures</td><td>Procedure-timed dosing</td></tr></table>",
     "why": [
-     "The goal is not a normal count, and capillary leak belongs to GM-CSF.",
-     "The target is right, but fluid retention and heart failure are the limitation of interleukin 11 (oprelvekin), not the reason to avoid TPO agonists in MDS.",
-     "The goal is not a normal count, and these agonists do not induce antibodies against native thrombopoietin.",
-     "Normalizing to 150,000/uL is not the target, and bone pain is a G-CSF effect.",
+     "TPO agonists are not meant to normalize the count, and capillary leak belongs to GM-CSF.",
+     "The target is right, but fluid retention and heart failure are the limitation of IL-11 (oprelvekin), not the concern in MDS.",
+     "The goal is not a normal count, and these agonists specifically do not induce antibodies against native TPO.",
+     "A target of 150,000/uL is not the goal, and bone pain is a G-CSF effect.",
      ""
     ],
-    "takeaway": "TPO receptor agonists (romiplostim, eltrombopag) treat refractory ITP aiming for platelets above 50,000/uL; eltrombopag chelates cations; they are avoided in MDS due to AML progression and carry thrombosis risk.",
+    "takeaway": "TPO receptor agonists (romiplostim, eltrombopag) treat refractory ITP to a goal above 50,000/uL, not a normal count; eltrombopag chelates cations, and the class carries thrombosis risk and is avoided in MDS because of AML progression.",
     "topic": "Thrombopoietin receptor agonists",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "TPO agonists are not meant to normalize the count, and capillary leak belongs to GM-CSF.",
+      "if_right": "a transplant patient on sargramostim with edema, effusions and hypotension"
+     },
+     {
+      "choice": 1,
+      "why": "The target is right, but fluid retention and heart failure are the limitation of IL-11 (oprelvekin), not the concern in MDS.",
+      "if_right": "a patient on oprelvekin for chemotherapy-induced thrombocytopenia who develops edema and dyspnea"
+     },
+     {
+      "choice": 2,
+      "why": "The goal is not a normal count, and these agonists specifically do not induce antibodies against native TPO.",
+      "if_right": "an older recombinant TPO product that triggered neutralizing antibodies"
+     },
+     {
+      "choice": 3,
+      "why": "A target of 150,000/uL is not the goal, and bone pain is a G-CSF effect.",
+      "if_right": "a chemotherapy patient on filgrastim with sternal pain"
+     }
+    ],
+    "objective": "Recognize the clinical applications of the aforementioned drugs.",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      26,
+      30
+     ],
+     "distractors": [
+      26,
+      25,
+      26,
+      19
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,18 +587,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>An erythropoiesis-stimulating agent drives the marrow to make many new red cells, and each one needs iron for hemoglobin. Her falling ferritin and transferrin saturation and shrinking MCV show that the burst of production has used up her iron, so erythropoiesis is now iron limited and the response stalls despite more drug.</p><p>Iron deficiency (absolute or functional) is a common adverse effect of ESAs, and iron supplementation is often required; ESAs depend heavily on iron stores. Raising the dose instead would not help without iron and would push toward targets above 11 g/dL, which increase stroke and thrombosis risk.</p>",
+    "html": "<p>An ESA tells the marrow to make many more red cells, and <b>every new red cell needs iron</b> for its hemoglobin, so ESAs depend heavily on iron stores. <b>Iron deficiency, absolute or functional</b>, is therefore one of the common adverse effects of ESA therapy, and <b>iron supplementation is often required</b>. The pattern is an early hemoglobin and reticulocyte response that stalls as stores run down. Here ferritin fell from 210 to 38 ng/mL, transferrin saturation from 24 to 11 percent and MCV from 90 to 81 fL while the reticulocyte count dropped, so <b>erythropoiesis is now iron limited</b>. The fix is to give iron and continue the ESA. Pushing the dose higher would not work without iron and would move toward <b>a hemoglobin above 11 g/dL</b>, which raises stroke and thrombosis risk.</p>",
     "table": null,
     "why": [
-     "More drug cannot work without iron, and a target of 13 g/dL exceeds the safe 10 to 11 g/dL range.",
-     "Filgrastim raises neutrophils, not red cells.",
+     "More drug cannot make hemoglobin without iron, and a goal of 13 g/dL exceeds the safe 10 to 11 g/dL target.",
+     "Filgrastim raises neutrophils, not red cells, so it cannot treat her anemia.",
      "",
-     "Thrombopoietin receptor agonists raise platelets and would not treat her anemia.",
-     "Phlebotomy removes iron and red cells and would worsen her anemia."
+     "TPO receptor agonists raise platelets and would do nothing for an iron-limited anemia.",
+     "Phlebotomy removes red cells and iron and would deepen her anemia."
     ],
-    "takeaway": "ESAs consume iron by driving red cell production; a stalled response with falling ferritin and transferrin saturation calls for iron supplementation, not a higher dose.",
+    "takeaway": "ESAs consume iron by driving red cell production; a stalled response with falling ferritin, transferrin saturation and MCV calls for iron supplementation, not a higher dose.",
     "topic": "ESAs and iron",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "More drug cannot make hemoglobin without iron, and a goal of 13 g/dL exceeds the safe 10 to 11 g/dL target.",
+      "if_right": "a patient with full iron stores whose hemoglobin is still below 10 g/dL on a low dose"
+     },
+     {
+      "choice": 1,
+      "why": "Filgrastim raises neutrophils, not red cells, so it cannot treat her anemia.",
+      "if_right": "a chemotherapy patient with an ANC under 500/uL"
+     },
+     {
+      "choice": 3,
+      "why": "TPO receptor agonists raise platelets and would do nothing for an iron-limited anemia.",
+      "if_right": "a patient with chronic ITP and platelets near 15,000/uL"
+     },
+     {
+      "choice": 4,
+      "why": "Phlebotomy removes red cells and iron and would deepen her anemia.",
+      "if_right": "a patient with a hemoglobin far above 11 g/dL on an ESA, needing it lowered"
+     }
+    ],
+    "objective": "Identify and appraise the adverse effects associated with these drugs highlighted on slide 7.",
+    "slides": {
+     "stem": [
+      9,
+      10
+     ],
+     "answer": [
+      11,
+      29
+     ],
+     "distractors": [
+      10,
+      19,
+      26,
+      16
+     ]
+    },
+    "deck": "25 Growth Factor Therapy",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [

@@ -20,18 +20,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Placental abruption is an acute obstetric trigger of DIC, and her low platelets, prolonged clotting times, very low fibrinogen and high D-dimer confirm it. The most important step in DIC is always to treat the underlying cause; here that means delivering the fetus and placenta, which removes the source of tissue factor.</p><p>Hemostatic support replaces what has been consumed. Cryoprecipitate contains fibrinogen, factor VIII, factor XIII and von Willebrand factor in a small volume, which matters when fluid overload is a problem. Fresh frozen plasma provides all soluble plasma factors but in a larger volume, useful when blood pressure needs support. There is little evidence for prophylactic anticoagulation unless there is a significant clot burden.</p>",
-    "table": null,
+    "html": "<p>The first rule of DIC treatment is to <b>treat the underlying disease or cause</b>, because the consumption continues as long as the trigger does. Everything else is <b>supportive replacement</b>. Platelets are transfused to keep the count above 10,000 if bleeding or 20,000 if the patient is instrumented. <b>Fresh frozen plasma</b> supplies all soluble plasma proteins and factors and adds volume to support the blood pressure, while <b>cryoprecipitate</b> supplies fibrinogen, factor VIII, factor XIII and von Willebrand factor in much less volume when fluid overload is a problem. Prophylactic anticoagulation has little supporting evidence unless the clot burden is significant.</p><p>Placental abruption is an <b>obstetric trigger of acute DIC</b>. This woman has a fibrinogen of 70 and is developing pulmonary edema, so fibrinogen should come as cryoprecipitate, and delivering the placenta is what removes the cause.</p>",
+    "table": "<table><tr><th>Product</th><th>Supplies</th><th>Use when</th></tr><tr><td>Platelets</td><td>Platelets</td><td>Count under 10,000 if bleeding, under 20,000 if instrumented</td></tr><tr><td>Fresh frozen plasma</td><td>All soluble plasma proteins and factors</td><td>Bleeding and the patient also needs volume</td></tr><tr><td>Cryoprecipitate</td><td>Fibrinogen, factor VIII, factor XIII, vWF</td><td>Low fibrinogen, especially with fluid overload</td></tr></table>",
     "why": [
-     "FFP adds volume she cannot tolerate, and prophylactic heparin is not supported in DIC without a significant clot burden.",
+     "Plasma adds the volume her lungs cannot handle, and prophylactic heparin has little evidence in DIC without a significant clot burden.",
      "",
-     "Platelets may be needed, but vitamin K does not correct factor consumption, and the trigger must be removed.",
-     "FFP is high volume, and oral vitamin K acts over days and does not treat consumption.",
-     "Cryoprecipitate fits, but blocking fibrinolysis does not address the cause and is not the key step in DIC."
+     "Platelets alone do not replace her fibrinogen, and vitamin K does not reverse a consumptive coagulopathy.",
+     "Plasma replaces fibrinogen only in a large volume, and oral vitamin K acts over 24 to 72 hours on a deficiency she does not have.",
+     "Cryoprecipitate is right, but an antifibrinolytic does not remove the abruption that keeps the clotting going; delivery does."
     ],
-    "takeaway": "DIC is treated by removing its cause, with supportive replacement: platelets, FFP for all factors and volume, and cryoprecipitate for fibrinogen in a small volume.",
+    "takeaway": "The most important step in DIC is removing the cause (delivery for abruption); cryoprecipitate replaces fibrinogen in a small volume when fluid overload is a concern, while FFP gives all factors plus volume.",
     "topic": "Treatment of DIC",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Plasma adds the volume her lungs cannot handle, and prophylactic heparin has little evidence in DIC without a significant clot burden.",
+      "if_right": "a hypotensive bleeding patient who needs volume plus all factors and has a large thrombotic burden"
+     },
+     {
+      "choice": 2,
+      "why": "Platelets alone do not replace her fibrinogen, and vitamin K does not reverse a consumptive coagulopathy.",
+      "if_right": "a patient kept NPO on broad-spectrum antibiotics with an isolated prolonged PT"
+     },
+     {
+      "choice": 3,
+      "why": "Plasma replaces fibrinogen only in a large volume, and oral vitamin K acts over 24 to 72 hours on a deficiency she does not have.",
+      "if_right": "a stable patient with fat malabsorption, a working gut and an elevated INR"
+     },
+     {
+      "choice": 4,
+      "why": "Cryoprecipitate is right, but an antifibrinolytic does not remove the abruption that keeps the clotting going; delivery does.",
+      "if_right": "a woman with von Willebrand disease oozing from a tooth socket after extraction"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      23,
+      27
+     ],
+     "answer": [
+      29,
+      23
+     ],
+     "distractors": [
+      29,
+      35,
+      35,
+      29
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +91,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Vitamin K is the necessary cofactor for gamma-carboxylation of glutamic acid residues on factors II, VII, IX and X, which each carry 10 to 13 of them. Without it, the liver still makes and secretes the protein (so antigen is normal), but the protein is not functional.</p><p>Gamma-carboxyglutamic acid lets calcium act as a bridge between the factor and the negatively charged phospholipids on activated platelets. That localization is what lets the factors assemble and work, and factor activity is proportional to the number of carboxylated residues. This explains why the protein in the experiment cannot bind phospholipid with calcium and cannot support clotting.</p>",
+    "html": "<p>Vitamin K is the cofactor for <b>gamma-carboxylation of glutamic acid residues</b>. Factors II, VII, IX and X each carry 10 to 13 glutamic acids near one end, and factor activity is <b>proportional to the number of carboxylated residues</b>. The extra carboxyl groups let <b>calcium act as a bridge</b> between the factor and <b>negatively charged platelet phospholipid</b>, which brings the factors to the surface where coagulation happens. Without carboxylation, the liver still makes and secretes the protein, so antigen levels look normal, but the factor cannot bind the phospholipid surface and does not work.</p><p>This experiment shows exactly that split: normal prothrombin antigen, no clotting activity and no calcium-dependent phospholipid binding after vitamin K recycling is blocked. It is why vitamin K deficiency gives normal amounts of dysfunctional factors and a prolonged INR.</p>",
     "table": null,
     "why": [
      "",
-     "Proline hydroxylation is a vitamin C-dependent step in collagen synthesis, not the vitamin K-dependent step.",
-     "Glycosylation is not vitamin K dependent and is not the step that confers calcium-dependent phospholipid binding.",
-     "Phosphorylation does not explain loss of calcium-mediated phospholipid binding in this setting.",
-     "Signal peptide cleavage is needed for secretion, and the protein here is secreted normally."
+     "Proline hydroxylation is a collagen modification and has no role in calcium binding of clotting factors.",
+     "Missing sugar chains would not specifically remove calcium-dependent binding to phospholipid.",
+     "Serine phosphorylation is an intracellular signaling switch, not the change that lets clotting factors bind calcium.",
+     "The prothrombin is secreted normally, so its signal peptide was handled correctly."
     ],
-    "takeaway": "Vitamin K is the cofactor for gamma-carboxylation of glutamates on factors II, VII, IX and X; the carboxyl groups let calcium bridge the factor to platelet phospholipid.",
+    "takeaway": "Vitamin K is the cofactor for gamma-carboxylation of glutamates on factors II, VII, IX and X; the carboxylated residues let calcium bridge the factor to platelet phospholipid, so without it the factor is secreted but inactive.",
     "topic": "Vitamin K mechanism",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Proline hydroxylation is a collagen modification and has no role in calcium binding of clotting factors.",
+      "if_right": "a protein whose collagen triple helix failed to form because a processing step was blocked"
+     },
+     {
+      "choice": 2,
+      "why": "Missing sugar chains would not specifically remove calcium-dependent binding to phospholipid.",
+      "if_right": "a secreted protein that misfolds or is cleared quickly because its sugar chains are missing"
+     },
+     {
+      "choice": 3,
+      "why": "Serine phosphorylation is an intracellular signaling switch, not the change that lets clotting factors bind calcium.",
+      "if_right": "a signaling enzyme that stays inactive because its kinase is blocked"
+     },
+     {
+      "choice": 4,
+      "why": "The prothrombin is secreted normally, so its signal peptide was handled correctly.",
+      "if_right": "a protein that stays trapped inside the cell and never reaches the culture medium"
+     }
+    ],
+    "objective": "Develop a basic understanding of the coagulation system",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34,
+      33
+     ],
+     "distractors": [
+      34,
+      34,
+      34,
+      34
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -71,27 +152,66 @@
    "source_ref": "Written from the 2025-26 Lecture 23 slides",
    "stem": "A 54-year-old man with cirrhosis awaiting liver transplantation comes to the emergency department with a painful, swollen left calf. Ultrasound shows a deep vein thrombosis. A resident is surprised, because the patient's labs show prolonged clotting times.\n\n[[labs 0]]\n\nWhich of the following best explains the clot despite these values?",
    "choices": [
-    "Fewer natural anticoagulants and more factor VIII and von Willebrand factor",
     "Splenic platelet destruction leaving hyperactive platelets behind",
-    "The patient has antibodies to platelet factor 4 that activate platelets",
-    "Vitamin K deficiency lowers factor VII, which normally prevents thrombosis",
-    "Cryoprecipitate given earlier must have caused the clot"
+    "Antibodies to platelet factor 4 that activate platelets",
+    "Vitamin K deficiency lowering factor VII, which normally prevents thrombosis",
+    "Low antithrombin and protein C with high factor VIII and vWF",
+    "Increased ADAMTS13 activity cleaving von Willebrand factor"
    ],
-   "answer": 0,
+   "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>End-stage liver disease is not simply a bleeding state. The PT and aPTT measure only the procoagulant factors, which fall because the liver makes fewer of them (and vitamin K handling is impaired). They do not measure the anticoagulant side of the balance, which falls too.</p><p>The cirrhotic liver also makes less antithrombin, protein C, protein S and plasminogen, and less ADAMTS13, while factor VIII and von Willebrand factor rise. The net effect is a fragile rebalanced system that can tip toward thrombosis, so a prolonged INR does not protect against deep vein thrombosis. Bleeding comes from thrombocytopenia (hypersplenism, low thrombopoietin), reduced factor synthesis, dysfibrinogen and hyperfibrinolysis.</p>",
-    "table": null,
+    "html": "<p>End-stage liver disease <b>rebalances hemostasis</b> rather than simply tipping it toward bleeding. On the bleeding side are thrombocytopenia (hypersplenism, decreased thrombopoietin), platelet dysfunction, <b>decreased factor production</b>, dysfibrinogenemia, and DIC-like consumption with hyperfibrinolysis, which together prolong the PT and aPTT. On the thrombotic side are <b>increased von Willebrand factor and factor VIII</b>, <b>decreased antithrombin, protein C and protein S</b>, decreased plasminogen and decreased ADAMTS13. The PT and aPTT measure only the procoagulant factors, so they cannot see the loss of natural anticoagulants.</p><p>This man with cirrhosis has a prolonged PT and aPTT and still forms a deep vein thrombosis, which the lost anticoagulants and raised factor VIII and vWF explain. A prolonged INR in cirrhosis is <b>not protection against clots</b>.</p>",
+    "table": "<table><tr><th>End-stage liver disease</th><th>Changes</th></tr><tr><td>Bleeding side</td><td>Low platelets (hypersplenism, low thrombopoietin), platelet dysfunction, fewer factors, dysfibrinogen, consumption and hyperfibrinolysis</td></tr><tr><td>Thrombotic side</td><td>High vWF and factor VIII; low antithrombin, protein C, protein S, plasminogen and ADAMTS13</td></tr></table>",
     "why": [
+     "Hypersplenism lowers his platelet count, and liver disease makes the remaining platelets less functional, not more.",
+     "Nothing suggests heparin exposure, and antibody-driven platelet activation would not explain his prolonged clotting times.",
+     "Factor VII is a procoagulant, so losing it prolongs the PT and favors bleeding rather than clotting.",
      "",
-     "Hypersplenism causes thrombocytopenia, and the lecture lists platelet dysfunction (more prostacyclin), not hyperactivity, in liver disease.",
-     "Antibodies against heparin and platelet factor 4 cause heparin-induced thrombocytopenia, which requires heparin exposure not described here.",
-     "Low factor VII promotes bleeding, not protection from clots; the thrombotic tendency comes from loss of natural anticoagulants.",
-     "Nothing indicates he received cryoprecipitate; the lecture gives it only if fibrinogen is below 100 mg/dL."
+     "Liver disease lowers ADAMTS13, leaving larger vWF multimers that favor clotting, the opposite of this choice."
     ],
-    "takeaway": "In end-stage liver disease, loss of antithrombin, protein C and protein S plus raised factor VIII and von Willebrand factor cause thrombosis despite a prolonged PT and aPTT.",
+    "takeaway": "End-stage liver disease prolongs the PT and aPTT yet causes thrombosis because antithrombin, protein C and protein S fall while factor VIII and von Willebrand factor rise.",
     "topic": "Liver disease: bleeding and thrombosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hypersplenism lowers his platelet count, and liver disease makes the remaining platelets less functional, not more.",
+      "if_right": "a patient with normal liver function and a high count of activated platelets forming clots"
+     },
+     {
+      "choice": 1,
+      "why": "Nothing suggests heparin exposure, and antibody-driven platelet activation would not explain his prolonged clotting times.",
+      "if_right": "a hospitalized patient on heparin whose platelet count fell and who then formed a new clot"
+     },
+     {
+      "choice": 2,
+      "why": "Factor VII is a procoagulant, so losing it prolongs the PT and favors bleeding rather than clotting.",
+      "if_right": "a patient with an isolated prolonged PT who presents with bleeding, not thrombosis"
+     },
+     {
+      "choice": 4,
+      "why": "Liver disease lowers ADAMTS13, leaving larger vWF multimers that favor clotting, the opposite of this choice.",
+      "if_right": "a bleeding patient whose large von Willebrand factor multimers are being overcleaved"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      38
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      40,
+      40,
+      40,
+      41
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -130,18 +250,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>End-stage renal disease mainly impairs platelet function: uremic toxins cause intrinsic platelet abnormalities and poor platelet to vessel wall interaction. The platelet count and coagulation times are normal, but he has platelet-type (mucosal) bleeding. If such a patient bleeds, a platelet transfusion can be considered regardless of the count.</p><p>DDAVP activates V2 vasopressin receptors on endothelial cells. The resulting cyclic AMP-dependent signaling causes exocytosis of von Willebrand factor (and tissue plasminogen activator) from Weibel-Palade bodies, and more von Willebrand factor improves platelet adhesion. One dose is used before a procedure.</p>",
+    "html": "<p>The main hemostatic effect of <b>end-stage renal disease</b> is <b>decreased platelet function</b>, from intrinsic platelet abnormalities and impaired interaction between platelets and the vessel wall. The platelet count, PT and aPTT are normal, so the defect shows only on a platelet function test or as platelet-type bleeding from mucosa. If such bleeding occurs, a platelet transfusion can be considered whatever the count. A single dose of <b>desmopressin (DDAVP)</b> is the other option: it activates <b>V2 vasopressin receptors on endothelial cells</b>, and cAMP-dependent signaling causes <b>exocytosis of von Willebrand factor</b> and tissue plasminogen activator <b>from Weibel-Palade bodies</b>, along with Na and Ca fluxes that activate platelets.</p><p>This dialysis patient has nosebleeds and gum bleeding with a normal count and clotting times and an abnormal function test, so DDAVP before the biopsy supplies vWF to help his dysfunctional platelets adhere.</p>",
     "table": null,
     "why": [
-     "Thrombopoietin receptor agonists raise platelet numbers; his count is normal and DDAVP does not act this way.",
+     "His platelet count is already normal; the defect is function, and DDAVP does not act on thrombopoietin receptors.",
      "",
-     "Inhibiting plasminogen activation describes the antifibrinolytics such as aminocaproic acid, not DDAVP.",
-     "Fibrinogen, factor VIII and factor XIII together describe cryoprecipitate, a blood product, not DDAVP.",
-     "Gamma-carboxylation is restored by vitamin K, which treats vitamin K deficiency, not uremic platelet dysfunction."
+     "Blocking plasminogen activation is how aminocaproic acid works; DDAVP actually releases tissue plasminogen activator along with vWF.",
+     "That describes cryoprecipitate, a donor product, while DDAVP only releases the patient's own stored proteins.",
+     "Restoring carboxylation is the action of vitamin K, and his normal PT shows no shortage of vitamin K-dependent factors."
     ],
-    "takeaway": "End-stage renal disease causes platelet dysfunction with a normal count; DDAVP helps by acting on endothelial V2 receptors to release von Willebrand factor from Weibel-Palade bodies.",
+    "takeaway": "End-stage renal disease causes platelet dysfunction with a normal count, PT and aPTT; desmopressin acts on endothelial V2 receptors to release von Willebrand factor from Weibel-Palade bodies and improve platelet function.",
     "topic": "Uremic platelet dysfunction",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "His platelet count is already normal; the defect is function, and DDAVP does not act on thrombopoietin receptors.",
+      "if_right": "a patient with cirrhosis whose low thrombopoietin production leaves a low platelet count"
+     },
+     {
+      "choice": 2,
+      "why": "Blocking plasminogen activation is how aminocaproic acid works; DDAVP actually releases tissue plasminogen activator along with vWF.",
+      "if_right": "a patient given aminocaproic acid or tranexamic acid to stabilize a clot after dental work"
+     },
+     {
+      "choice": 3,
+      "why": "That describes cryoprecipitate, a donor product, while DDAVP only releases the patient's own stored proteins.",
+      "if_right": "a bleeding patient with fibrinogen under 100 mg/dL given cryoprecipitate"
+     },
+     {
+      "choice": 4,
+      "why": "Restoring carboxylation is the action of vitamin K, and his normal PT shows no shortage of vitamin K-dependent factors.",
+      "if_right": "a patient with an elevated INR from vitamin K deficiency treated with phytonadione"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      52
+     ],
+     "answer": [
+      52
+     ],
+     "distractors": [
+      40,
+      52,
+      29,
+      34
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -160,18 +319,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The evaluation of a bleeding patient includes all medications, prescribed and over the counter, vitamins and herbs. Her count and clotting times are normal while platelet function is abnormal, and the timing matches a new antidepressant, most likely a selective serotonin reuptake inhibitor (SSRI) such as paroxetine.</p><p>Platelets cannot make serotonin; they take it up from plasma through the serotonin transporter and release it from granules to amplify aggregation. SSRIs block that uptake, so platelets are serotonin-poor and aggregate less well. The lecture groups SSRIs with aspirin, NSAIDs and clopidogrel as drugs that inhibit platelet function. Fish oil adds risk mostly at doses above 3 g per day or with other anticoagulants.</p>",
-    "table": null,
+    "html": "<p>Medications are a common acquired cause of bleeding, so the <b>history covers prescribed and OTC drugs, vitamins and herbs</b>. They act through four mechanisms: coagulation factor inhibition (apixaban, dabigatran, enoxaparin, heparin, rivaroxaban, warfarin), collagen degradation (corticosteroids), <b>platelet function inhibition</b> (aspirin, NSAIDs such as ibuprofen, clopidogrel and <b>SSRIs such as paroxetine</b>), and thrombocytopenia (alcohol, several antibiotics, carbamazepine, quinine, thiazides, valproic acid). Supplements add to the risk: <b>fish oil</b> above 3 g a day, or smaller doses combined with other agents, and garlic, ginkgo and high-dose vitamin E.</p><p>This woman's platelet count, PT and aPTT are normal while platelet function is mildly abnormal, and the bleeding began with a new antidepressant and fish oil. That pattern is <b>platelet dysfunction</b>, with the SSRI as the cause and the 1 g of fish oil possibly adding to it.</p>",
+    "table": "<table><tr><th>Mechanism</th><th>Examples</th></tr><tr><td>Coagulation factor inhibition</td><td>Apixaban, dabigatran, enoxaparin, heparin, rivaroxaban, warfarin</td></tr><tr><td>Collagen degradation</td><td>Corticosteroids</td></tr><tr><td>Platelet function inhibition</td><td>Aspirin, NSAIDs, clopidogrel, SSRIs (paroxetine)</td></tr><tr><td>Thrombocytopenia</td><td>Alcohol, antibiotics, carbamazepine, quinine, thiazides, valproic acid</td></tr><tr><td>Supplements</td><td>Fish oil over 3 g a day, garlic, ginkgo, high-dose vitamin E</td></tr></table>",
     "why": [
-     "Blocking vitamin K-dependent factors (as warfarin does) would prolong the PT, which is normal.",
-     "Immune platelet destruction lowers the platelet count, which is normal here.",
+     "Inhibiting vitamin K-dependent factors would prolong her PT, which is normal.",
+     "Her platelet count is normal, so platelets are not being destroyed.",
      "",
-     "Corticosteroids weaken vessel collagen, but she is not taking one.",
-     "A factor VIII inhibitor would prolong the aPTT, which is normal."
+     "She takes no corticosteroid, and weakened vessel collagen would not make a platelet function test abnormal.",
+     "An acquired factor VIII inhibitor prolongs the aPTT, and hers is normal."
     ],
-    "takeaway": "SSRIs, like aspirin, NSAIDs and clopidogrel, impair platelet function; always take a full medication and supplement history in a bleeding patient.",
+    "takeaway": "SSRIs, like aspirin, NSAIDs and clopidogrel, inhibit platelet function, causing bleeding with a normal count, PT and aPTT; every bleeding history needs all prescriptions, OTC drugs and supplements.",
     "topic": "Medications that cause bleeding",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Inhibiting vitamin K-dependent factors would prolong her PT, which is normal.",
+      "if_right": "a patient on warfarin with bruising and an elevated INR"
+     },
+     {
+      "choice": 1,
+      "why": "Her platelet count is normal, so platelets are not being destroyed.",
+      "if_right": "a patient whose platelet count falls after starting a drug such as quinine or vancomycin"
+     },
+     {
+      "choice": 3,
+      "why": "She takes no corticosteroid, and weakened vessel collagen would not make a platelet function test abnormal.",
+      "if_right": "a patient on long-term corticosteroids with easy bruising and normal platelet function"
+     },
+     {
+      "choice": 4,
+      "why": "An acquired factor VIII inhibitor prolongs the aPTT, and hers is normal.",
+      "if_right": "an older adult with sudden severe soft tissue bleeding and an isolated aPTT over 100 seconds"
+     }
+    ],
+    "objective": "Develop a standard approach to the bleeding patient",
+    "slides": {
+     "stem": [
+      12,
+      51
+     ],
+     "answer": [
+      50
+     ],
+     "distractors": [
+      50,
+      50,
+      50,
+      48
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -190,18 +389,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Fat malabsorption from pancreatic or biliary disease is a listed cause of vitamin K deficiency, since vitamin K is fat soluble. Oral phytonadione (vitamin K1) works only if the gut is working and takes 24 to 72 hours to change the INR, which fails both requirements here.</p><p>Intravenous phytonadione (10 mg) changes the INR within about 6 hours. It is given as a slow infusion, because rapid administration is associated with hypotension and rare anaphylactoid reactions. The subcutaneous route is avoided because absorption is erratic in edema and heart failure.</p>",
-    "table": null,
+    "html": "<p>Vitamin K deficiency is treated with <b>phytonadione (vitamin K1)</b>, and the route is chosen by how fast and how reliably it must work. <b>Oral</b> dosing (5 to 10 mg) changes the INR in <b>24 to 72 hours</b> and only works if the gut is working. <b>Intravenous</b> dosing (10 mg) changes the INR <b>within about 6 hours</b>, and it is given as a <b>slow infusion</b> because of rare hypotension and anaphylactoid reactions. Subcutaneous dosing has <b>erratic absorption in edema</b> and heart failure.</p><p>This woman has severe fat malabsorption with ongoing diarrhea, so a fat-soluble vitamin by mouth is unreliable, and her generalized edema rules out the subcutaneous route. Because the INR must start falling within hours before today's procedure, slow IV phytonadione is the choice.</p>",
+    "table": "<table><tr><th>Route</th><th>Onset of INR change</th><th>Caution</th></tr><tr><td>Oral, 5 to 10 mg</td><td>24 to 72 hours</td><td>Needs a working gut</td></tr><tr><td>IV, 10 mg</td><td>Within about 6 hours</td><td>Slow infusion; rare hypotension, anaphylactoid reaction</td></tr><tr><td>Subcutaneous</td><td>Unreliable</td><td>Erratic absorption in edema and heart failure</td></tr></table>",
     "why": [
-     "Oral vitamin K needs a working gut and acts over 24 to 72 hours; she malabsorbs fat and needs faster correction.",
+     "Oral vitamin K is too slow for a procedure today and depends on a gut that cannot absorb fat.",
      "Subcutaneous absorption is erratic in edema, which she has.",
      "",
-     "Rapid IV push raises the risk of hypotension and anaphylactoid reactions; the slides call for a slow infusion.",
-     "A fatty meal does not overcome fat malabsorption, and the oral route is still too slow."
+     "IV is the right route, but it is given slowly because of rare hypotension and anaphylactoid reactions.",
+     "A fatty meal does not overcome severe fat malabsorption, and oral dosing still takes 24 to 72 hours."
     ],
-    "takeaway": "Intravenous vitamin K (slow infusion) lowers the INR within about 6 hours; oral takes 24 to 72 hours and needs a working gut; subcutaneous is erratic in edema.",
+    "takeaway": "IV phytonadione by slow infusion lowers the INR within about 6 hours; oral takes 24 to 72 hours and needs a working gut, and subcutaneous absorption is erratic in edema.",
     "topic": "Vitamin K replacement",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Oral vitamin K is too slow for a procedure today and depends on a gut that cannot absorb fat.",
+      "if_right": "a stable outpatient with a working gut, an elevated INR and no procedure planned"
+     },
+     {
+      "choice": 1,
+      "why": "Subcutaneous absorption is erratic in edema, which she has.",
+      "if_right": "a patient with no edema or heart failure, in whom erratic absorption is not a concern"
+     },
+     {
+      "choice": 3,
+      "why": "IV is the right route, but it is given slowly because of rare hypotension and anaphylactoid reactions.",
+      "if_right": "a drug with no infusion-related hypotension or anaphylactoid risk, unlike IV vitamin K"
+     },
+     {
+      "choice": 4,
+      "why": "A fatty meal does not overcome severe fat malabsorption, and oral dosing still takes 24 to 72 hours.",
+      "if_right": "a patient with poor intake, a normal gut and no urgent procedure"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      35,
+      35,
+      35,
+      32
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -220,18 +458,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Packed red cells and crystalloid carry no functional platelets and almost no clotting factors. Replacing a large blood loss with them alone dilutes the platelets, factors and fibrinogen that remain, so a patient who started with normal hemostasis develops diffuse oozing. Massive transfusion is one of the common acquired bleeding disorders in the lecture.</p><p>Whole blood is the best replacement when available. Otherwise the next best approach is to give red cells, plasma and platelets together at about 1:1:1, then follow the labs (other ratios such as 5:1:1 or 10:2:2 are sometimes used). With fibrinogen below 100 mg/dL, cryoprecipitate is also reasonable.</p>",
+    "html": "<p><b>Massive transfusion coagulopathy</b> develops when large blood loss is replaced with red cells and crystalloid alone. Neither contains platelets or plasma factors, so what remains is <b>diluted</b>: platelets fall, the PT and aPTT lengthen, fibrinogen drops, and the patient oozes from every site. The best replacement is <b>whole blood</b> when it is available. The next best is red cells, plasma and platelets given together at about <b>1:1:1</b>; other ratios such as 5:1:1 or 10:2:2 are used too, and the rule is to <b>follow the labs</b>.</p><p>This man received 14 units of red cells and liters of crystalloid with no other products and now has platelets of 48,000 and a fibrinogen of 90. The fix is plasma and platelets alongside the red cells, guided by repeat counts and coagulation tests.</p>",
     "table": null,
     "why": [
      "",
-     "Vitamin K deficiency develops over days to weeks and would not explain low platelets and fibrinogen after 2 hours.",
-     "Heparin-induced thrombocytopenia takes days of heparin exposure and causes clotting more than oozing.",
-     "An inhibitor would cause an isolated aPTT prolongation with normal platelets and fibrinogen.",
-     "Hemophilia would not lower platelets or fibrinogen, and the coagulopathy began only after transfusion."
+     "Vitamin K stores last 1 to 2 weeks, so 2 hours of bleeding cannot deplete them, and vitamin K would not replace platelets.",
+     "He has received no heparin, and heparin-related platelet activation would not explain a low fibrinogen and prolonged PT.",
+     "An inhibitor gives an isolated prolonged aPTT with normal platelets and fibrinogen, unlike his global picture.",
+     "Hemophilia prolongs only the aPTT and would not lower his platelets and fibrinogen or prolong his PT."
     ],
-    "takeaway": "Massive transfusion with red cells and crystalloid dilutes platelets and factors; whole blood or red cells, plasma and platelets at about 1:1:1 prevents this, guided by labs.",
+    "takeaway": "Replacing massive blood loss with red cells and crystalloid dilutes platelets and factors; whole blood, or red cells, plasma and platelets at about 1:1:1 guided by labs, prevents it.",
     "topic": "Massive transfusion coagulopathy",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Vitamin K stores last 1 to 2 weeks, so 2 hours of bleeding cannot deplete them, and vitamin K would not replace platelets.",
+      "if_right": "a trauma patient kept NPO on antibiotics for 3 weeks with a prolonged PT"
+     },
+     {
+      "choice": 2,
+      "why": "He has received no heparin, and heparin-related platelet activation would not explain a low fibrinogen and prolonged PT.",
+      "if_right": "a patient whose platelets fall and who forms a new clot several days into heparin therapy"
+     },
+     {
+      "choice": 3,
+      "why": "An inhibitor gives an isolated prolonged aPTT with normal platelets and fibrinogen, unlike his global picture.",
+      "if_right": "an older adult with new soft tissue bleeding and an aPTT that prolongs again after an incubated mix"
+     },
+     {
+      "choice": 4,
+      "why": "Hemophilia prolongs only the aPTT and would not lower his platelets and fibrinogen or prolong his PT.",
+      "if_right": "a young man with lifelong joint bleeding, an isolated prolonged aPTT and low factor VIII"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      54
+     ],
+     "distractors": [
+      32,
+      50,
+      49,
+      49
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -250,18 +527,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A patient whose old Hodgkin treatment likely included splenectomy (the midline scar) now has pneumonia with septic shock and sudden widespread bleeding. Sepsis is the classic acute trigger of disseminated intravascular coagulation (DIC). DIC combines increased activation of the clotting cascade, decreased natural anticoagulants and impaired fibrinolysis, so clots form throughout small vessels.</p><p>Diffuse clotting consumes platelets (thrombocytopenia) and factors (prolonged PT and aPTT), including fibrinogen, which falls (it can sometimes be normal because it is an acute phase reactant). Fibrin is broken down into fibrin split products and D-dimer, which rise, and red cells shear on fibrin strands, producing schistocytes. Antithrombin, protein C and protein S are also decreased.</p>",
-    "table": null,
+    "html": "<p><b>Disseminated intravascular coagulation (DIC)</b> rests on three changes at once: increased activation of the clotting cascade, decreased natural anticoagulants and impaired fibrinolysis. Clots form throughout small vessels and use up platelets and clotting factors, so the patient both thromboses and bleeds globally. The labs follow from that consumption: <b>thrombocytopenia</b>, prolonged PT and aPTT, <b>low fibrinogen</b> (sometimes normal, because fibrinogen is an acute phase reactant), <b>high fibrin split products and D-dimer</b> from fibrin breakdown, low antithrombin, protein C and protein S, and <b>schistocytes</b> as red cells are torn on fibrin strands.</p><p><b>Sepsis</b> is the classic acute trigger. This man has pneumonia with septic shock, and petechiae and ecchymoses appeared within hours alongside a platelet count of 6,000 and prolongation of both clotting times, which is consumption in progress. Treatment starts with the underlying infection, with platelets, plasma and cryoprecipitate as support.</p>",
+    "table": "<table><tr><th>Test in DIC</th><th>Direction</th><th>Why</th></tr><tr><td>Platelets</td><td>Low</td><td>Consumed in microvascular clots</td></tr><tr><td>PT and aPTT</td><td>Prolonged</td><td>Factors consumed</td></tr><tr><td>Fibrinogen</td><td>Low (sometimes normal)</td><td>Consumed; acute phase reactant</td></tr><tr><td>D-dimer, fibrin split products</td><td>High</td><td>Fibrin is formed and lysed</td></tr><tr><td>Antithrombin, protein C, protein S</td><td>Low</td><td>Natural anticoagulants consumed</td></tr><tr><td>Smear</td><td>Schistocytes</td><td>Red cells shear on fibrin</td></tr></table>",
     "why": [
-     "Normal fibrinogen, D-dimer and smear would not explain consumptive thrombocytopenia with prolonged PT and aPTT in a septic patient.",
-     "Fibrinogen is consumed rather than raised in florid DIC, D-dimer rises, and spherocytes point to hemolysis of a different kind.",
+     "Normal fibrinogen, D-dimer and smear would not fit a consumptive process that has already dropped his platelets to 6,000 and prolonged both clotting times.",
+     "Fibrinogen is consumed rather than raised in DIC, D-dimer rises rather than falls, and spherocytes come from immune hemolysis, not fibrin shearing.",
      "",
-     "D-dimer rises in DIC because fibrin is being formed and lysed; target cells are a feature of liver disease and hemoglobin disorders.",
-     "Fibrinogen falls in DIC, and bite cells reflect oxidative hemolysis, not intravascular fibrin deposition."
+     "D-dimer cannot stay normal while fibrin is being laid down and broken down throughout the vessels, and target cells are not the DIC smear.",
+     "Fibrinogen falls as DIC consumes it, and bite cells reflect oxidant red cell injury rather than intravascular fibrin."
     ],
-    "takeaway": "DIC (for example from sepsis) produces thrombocytopenia, prolonged PT and aPTT, low fibrinogen, high fibrin split products and D-dimer, and schistocytes.",
+    "takeaway": "DIC consumes platelets and factors (low platelets, prolonged PT and aPTT, low fibrinogen) while fibrin breakdown raises D-dimer and fibrin split products, and sheared red cells appear as schistocytes.",
     "topic": "DIC in overwhelming sepsis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Normal fibrinogen, D-dimer and smear would not fit a consumptive process that has already dropped his platelets to 6,000 and prolonged both clotting times.",
+      "if_right": "isolated thrombocytopenia from marrow failure with normal PT and aPTT and no clotting activation"
+     },
+     {
+      "choice": 1,
+      "why": "Fibrinogen is consumed rather than raised in DIC, D-dimer rises rather than falls, and spherocytes come from immune hemolysis, not fibrin shearing.",
+      "if_right": "warm autoimmune hemolytic anemia with an inflammatory rise in fibrinogen and normal clotting times"
+     },
+     {
+      "choice": 3,
+      "why": "D-dimer cannot stay normal while fibrin is being laid down and broken down throughout the vessels, and target cells are not the DIC smear.",
+      "if_right": "a congenital fibrinogen deficiency with no clot formation or breakdown going on"
+     },
+     {
+      "choice": 4,
+      "why": "Fibrinogen falls as DIC consumes it, and bite cells reflect oxidant red cell injury rather than intravascular fibrin.",
+      "if_right": "a patient with a large deep vein thrombosis, whose clot raises D-dimer while inflammation raises fibrinogen"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      19,
+      21
+     ],
+     "answer": [
+      27,
+      22
+     ],
+     "distractors": [
+      27,
+      27,
+      27,
+      27
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -296,18 +614,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>No oral intake plus weeks of antibiotics that wipe out vitamin K-producing gut flora is a classic setup for vitamin K deficiency; stores last only 1 to 2 weeks. Vitamin K is required to make factors II, VII, IX and X (and proteins C and S).</p><p>When synthesis stops, each factor falls at the rate of its own half-life. Factor VII has the shortest half-life (3 to 6 hours), so it drops first, and factor VII is measured only by the PT. That is why vitamin K deficiency first shows as an elevated INR, and only very severe cases prolong the aPTT as well.</p>",
-    "table": null,
+    "html": "<p>Vitamin K is a <b>fat-soluble</b> vitamin supplied by green leafy vegetables and gut flora, and body stores last only <b>1 to 2 weeks</b>. It is needed for factors II, VII, IX and X and for proteins C and S. When supply stops, each factor falls at the rate of its half-life, and <b>factor VII has the shortest half-life, 3 to 6 hours</b>. The PT requires factors I, II, V, VII and X, while the aPTT requires I, II, V, VIII, IX, X, XI and XII but <b>does not detect factor VII</b>. So early deficiency shows as an <b>elevated INR alone</b>, and only very severe cases prolong the aPTT too.</p><p>This man has had nothing by mouth for 3 weeks and broad-spectrum antibiotics that remove the gut flora, so both sources are gone, and his isolated PT prolongation is factor VII falling first. Phytonadione corrects it.</p>",
+    "table": "<table><tr><th>Test</th><th>Factors required</th><th>Misses</th></tr><tr><td>PT (INR)</td><td>I, II, V, VII, X</td><td>VIII, IX, XI, XII, XIII</td></tr><tr><td>aPTT</td><td>I, II, V, VIII, IX, X, XI, XII</td><td>VII, XIII</td></tr></table>",
     "why": [
-     "Factor XIII cross-links fibrin and is not detected by PT or aPTT.",
-     "Von Willebrand factor and factor VIII are released by desmopressin; neither is vitamin K dependent, and factor VIII deficiency prolongs the aPTT.",
-     "Factors in the common pathway (II, V, X, fibrinogen) affect both tests, but losing them would prolong the aPTT too.",
-     "Factor VII is vitamin K dependent; a factor that is not vitamin K dependent would not fall with this deficiency.",
+     "Factor XIII is not measured by the PT or the aPTT, so losing it would leave both tests normal.",
+     "Von Willebrand factor is not vitamin K dependent, and when low it lengthens the aPTT through factor VIII, not the PT.",
+     "A factor in both tests would prolong the aPTT as well as the PT, and his aPTT is normal.",
+     "Factor V is made without vitamin K, so it stays normal in vitamin K deficiency.",
      ""
     ],
-    "takeaway": "Vitamin K deficiency (poor intake, antibiotics, malabsorption) first prolongs the PT because factor VII, measured only by the PT, has the shortest half-life of the vitamin K-dependent factors.",
+    "takeaway": "Vitamin K deficiency (no intake, antibiotics, malabsorption) prolongs the PT first because factor VII, which only the PT measures, has the shortest half-life of the vitamin K-dependent factors (3 to 6 hours).",
     "topic": "Vitamin K deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Factor XIII is not measured by the PT or the aPTT, so losing it would leave both tests normal.",
+      "if_right": "an infant with umbilical stump bleeding, normal PT, aPTT and thrombin time, and a positive clot solubility test"
+     },
+     {
+      "choice": 1,
+      "why": "Von Willebrand factor is not vitamin K dependent, and when low it lengthens the aPTT through factor VIII, not the PT.",
+      "if_right": "a young woman with heavy menses, nosebleeds and low von Willebrand factor antigen"
+     },
+     {
+      "choice": 2,
+      "why": "A factor in both tests would prolong the aPTT as well as the PT, and his aPTT is normal.",
+      "if_right": "a patient whose PT and aPTT are both prolonged by a factor X deficiency"
+     },
+     {
+      "choice": 3,
+      "why": "Factor V is made without vitamin K, so it stays normal in vitamin K deficiency.",
+      "if_right": "a septic patient in DIC with low platelets and low factors V and VII"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      33,
+      15
+     ],
+     "distractors": [
+      15,
+      52,
+      15,
+      43
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -326,18 +684,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Factor VII is low in all three, so it does not discriminate. Factor V is not vitamin K dependent, so it stays normal in vitamin K deficiency (patient X) but falls when the liver cannot make it or when clotting consumes it. Factor VIII is the second key: it is made outside the hepatocyte (endothelium) and is not vitamin K dependent.</p><p>In end-stage liver disease, factor VIII and von Willebrand factor actually rise, so a high factor VIII with low factor V points to liver disease (patient Y). In DIC, everything is being consumed, so factor V is very low and factor VIII is normal to low (patient Z). This comparison is how the lecture tells the three common acquired coagulopathies apart.</p>",
+    "html": "<p>Vitamin K deficiency, liver disease and DIC can all prolong the PT and aPTT, and <b>three factor levels</b> separate them. <b>Factor VII</b> is vitamin K dependent with the shortest half-life, so it is very low in all three and does not help. <b>Factor V</b> is not vitamin K dependent, so it stays <b>normal in vitamin K deficiency</b>; it is low in liver disease because the liver makes less, and very low in DIC because it is consumed. <b>Factor VIII</b> is normal in vitamin K deficiency, <b>high in liver disease</b> (part of why cirrhotic patients clot), and normal or low in DIC.</p><p>Patient X has normal V and VIII with very low VII, which is vitamin K deficiency. Patient Y has low V and high VIII, which is liver disease, and patient Z has everything low, which is consumption in DIC.</p>",
     "table": "<table><tr><th></th><th>Factor V</th><th>Factor VII</th><th>Factor VIII</th></tr><tr><td>Vitamin K deficiency</td><td>Normal</td><td>Very low</td><td>Normal</td></tr><tr><td>Liver disease</td><td>Low</td><td>Very low</td><td>High</td></tr><tr><td>DIC</td><td>Very low</td><td>Very low</td><td>Normal or low</td></tr></table>",
     "why": [
-     "Normal factor V argues against liver disease for X, and the very low factor V and VIII in Z fit consumption, not vitamin K deficiency.",
-     "Normal factor V and VIII in X do not fit DIC, which consumes them, and high factor VIII in Y is not seen in vitamin K deficiency.",
-     "X is right, but high factor VIII points to liver disease for Y, and consumption of V and VIII in Z fits DIC.",
+     "Liver disease lowers factor V, so patient X with a normal factor V cannot be the cirrhotic, and vitamin K deficiency never leaves factor V very low as in Z.",
+     "DIC consumes factor V, so it cannot be patient X, and vitamin K deficiency does not raise factor VIII as in patient Y.",
+     "Patient X is right, but a high factor VIII marks liver disease rather than DIC, and globally low factors mark consumption.",
      "",
-     "X has normal factor V, which argues against liver disease, and Y has a low factor V, which vitamin K deficiency does not cause."
+     "Normal factor V in patient X rules out liver disease, and a high factor VIII in patient Y rules out vitamin K deficiency."
     ],
-    "takeaway": "Factor V (not vitamin K dependent) and factor VIII (made outside hepatocytes, raised in liver disease) separate vitamin K deficiency, liver disease and DIC.",
+    "takeaway": "Factor VII falls in vitamin K deficiency, liver disease and DIC alike; factor V is spared only in vitamin K deficiency, and factor VIII is high in liver disease but normal or low in DIC.",
     "topic": "Telling vitamin K deficiency, liver disease and DIC apart",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Liver disease lowers factor V, so patient X with a normal factor V cannot be the cirrhotic, and vitamin K deficiency never leaves factor V very low as in Z.",
+      "if_right": "patient X had low factor V and high VIII, and patient Z had normal factors V and VIII"
+     },
+     {
+      "choice": 1,
+      "why": "DIC consumes factor V, so it cannot be patient X, and vitamin K deficiency does not raise factor VIII as in patient Y.",
+      "if_right": "patient X had very low factor V, patient Y normal V and VIII, and patient Z high VIII"
+     },
+     {
+      "choice": 2,
+      "why": "Patient X is right, but a high factor VIII marks liver disease rather than DIC, and globally low factors mark consumption.",
+      "if_right": "patient Y had very low V with normal or low VIII, and patient Z low V with high VIII"
+     },
+     {
+      "choice": 4,
+      "why": "Normal factor V in patient X rules out liver disease, and a high factor VIII in patient Y rules out vitamin K deficiency.",
+      "if_right": "patient X had low V with high VIII, and patient Y normal V and VIII"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      43,
+      41
+     ],
+     "distractors": [
+      43,
+      43,
+      43,
+      43
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -384,18 +782,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>An isolated prolonged aPTT points to the intrinsic pathway (factors VIII, IX, XI, XII), and factors IX, XI and XII are normal, so factor VIII is the problem. The mixing study tells deficiency from inhibitor: a simple deficiency corrects with normal plasma and stays corrected, but here the aPTT nearly normalizes at first and then prolongs again after 1 to 2 hours of incubation.</p><p>That time-dependent pattern is typical of an acquired factor VIII inhibitor (acquired hemophilia A), most often an IgG autoantibody whose activity rises with age. It presents in the elderly (or postpartum) with spontaneous, often severe, soft tissue and mucocutaneous bleeding in someone with no previous bleeding history. About half of cases are idiopathic; others follow pregnancy, autoimmune disease, malignancy or drugs.</p>",
-    "table": null,
+    "html": "<p>An isolated prolonged aPTT points to factor VIII, IX, XI or XII, and a <b>mixing study</b> separates a deficiency from an inhibitor. When the patient's plasma is mixed 1:1 with normal plasma, a deficiency corrects because the normal plasma supplies the factor. An inhibitor <b>almost normalizes or normalizes at first, then prolongs again after 1 to 2 hours of incubation</b>, because the antibody acts over time; low factor activity with a measurable inhibitor (Bethesda units) confirms it. The most common acquired inhibitor is <b>against factor VIII (acquired hemophilia A)</b>, usually an <b>IgG antibody</b>, with incidence rising with age. It presents as spontaneous, usually severe mucocutaneous, soft tissue and internal bleeding, less often hemarthrosis, and is idiopathic in about half of cases, with pregnancy, drugs, malignancy and autoimmune disease as other causes.</p><p>This 65-year-old with no bleeding history has a muscle hematoma, an aPTT over 100 seconds that recurs after incubation, and normal IX, XI and XII. Treatment controls the bleeding and eliminates the inhibitor.</p>",
+    "table": "<table><tr><th>1:1 mixing result</th><th>Meaning</th></tr><tr><td>Corrects and stays corrected after incubation</td><td>Factor deficiency</td></tr><tr><td>Corrects at first, prolongs again after 1 to 2 hours</td><td>Time-dependent inhibitor such as anti-factor VIII</td></tr></table>",
     "why": [
-     "Congenital hemophilia A would cause bleeding from childhood and its aPTT would stay corrected after mixing.",
-     "DIC would lower platelets and fibrinogen and prolong the PT, which are all normal here.",
-     "Vitamin K deficiency prolongs the PT first (factor VII), and this PT is normal.",
-     "Von Willebrand disease may modestly prolong the aPTT, but an aPTT over 100 s that recurs after incubation points to a factor VIII inhibitor.",
+     "Hemophilia A would have caused bleeding since childhood, and a pure deficiency stays corrected after an incubated mix.",
+     "DIC consumes platelets and fibrinogen and prolongs the PT, and his platelets, fibrinogen and PT are all normal.",
+     "Vitamin K deficiency prolongs the PT first through factor VII, and his PT is normal.",
+     "Low vWF causes mucosal bleeding with at most a mildly prolonged aPTT, not an aPTT over 100 seconds that recurs after incubation.",
      ""
     ],
-    "takeaway": "An acquired factor VIII inhibitor presents as new severe bleeding in an older adult with an isolated prolonged aPTT that corrects on immediate mixing but prolongs again after incubation.",
+    "takeaway": "New severe bleeding in an older adult with an isolated prolonged aPTT that corrects on immediate 1:1 mixing but prolongs again after 1 to 2 hours of incubation means an acquired factor VIII inhibitor, an IgG autoantibody.",
     "topic": "Acquired factor VIII inhibitor",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hemophilia A would have caused bleeding since childhood, and a pure deficiency stays corrected after an incubated mix.",
+      "if_right": "a boy with lifelong hemarthroses whose aPTT corrects and stays corrected after a 2-hour incubated mix"
+     },
+     {
+      "choice": 1,
+      "why": "DIC consumes platelets and fibrinogen and prolongs the PT, and his platelets, fibrinogen and PT are all normal.",
+      "if_right": "a septic patient with low platelets, low fibrinogen, high D-dimer and prolonged PT and aPTT"
+     },
+     {
+      "choice": 2,
+      "why": "Vitamin K deficiency prolongs the PT first through factor VII, and his PT is normal.",
+      "if_right": "a malnourished patient on antibiotics with an elevated INR and a normal aPTT"
+     },
+     {
+      "choice": 3,
+      "why": "Low vWF causes mucosal bleeding with at most a mildly prolonged aPTT, not an aPTT over 100 seconds that recurs after incubation.",
+      "if_right": "an older adult with aortic stenosis and new mucosal bleeding from acquired loss of vWF"
+     }
+    ],
+    "objective": "Recognize several common acquired bleeding disorders: DIC, Vitamin K deficiency, Hepatic dysfunction, Inhibitors, Medications, Massive transfusion, Renal dysfunction",
+    "slides": {
+     "stem": [
+      45
+     ],
+     "answer": [
+      48,
+      49
+     ],
+     "distractors": [
+      49,
+      27,
+      32,
+      46
+     ]
+    },
+    "deck": "23 Coagulation Disorders I",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [

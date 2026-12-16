@@ -20,18 +20,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Mucocutaneous bleeding, a normal platelet count and size, normal clotting times and a long bleeding time indicate a platelet function defect. The aggregation pattern localizes it: every agonist fails except ristocetin.</p><p>Ristocetin makes von Willebrand factor bind GPIb, an adhesion step that does not need GPIIb/IIIa, so it still causes clumping. All the true agonists (ADP, collagen, epinephrine, arachidonic acid) work by activating GPIIb/IIIa to bind fibrinogen, so their failure means GPIIb/IIIa is missing. This is Glanzmann thrombasthenia, an autosomal recessive disorder, which fits the consanguinity.</p>",
-    "table": null,
+    "html": "<p>Platelet aggregation studies add one agonist at a time. <b>ADP, collagen, epinephrine and arachidonic acid</b> each activate the platelet through a different route, but every route ends on <b>GPIIb/IIIa</b>, the receptor that binds fibrinogen and links platelets together. <b>Ristocetin</b> works differently: it makes von Willebrand factor bind <b>GPIb</b>, which clumps platelets without needing GPIIb/IIIa. So the pattern of which agonists fail points straight to the missing piece.</p><p>This girl of first-cousin parents has had mucosal bleeding since infancy, with a normal platelet count and size, normal PT and aPTT and a long bleeding time. Her platelets fail with every agonist <b>except ristocetin</b>, so the final common step is missing: <b>Glanzmann thrombasthenia</b>, an inherited GPIIb/IIIa defect. The consanguinity fits a recessive disorder.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Defect</th><th>Platelet count and size</th><th>Aggregation pattern</th></tr></thead><tbody><tr><td>Glanzmann thrombasthenia</td><td>GPIIb/IIIa</td><td>Normal</td><td>No aggregation to ADP, collagen, epinephrine or arachidonic acid; ristocetin normal</td></tr><tr><td>Bernard-Soulier syndrome</td><td>GPIb-IX</td><td>Low, giant platelets</td><td>Ristocetin absent and not corrected by normal plasma; others normal</td></tr><tr><td>Von Willebrand disease</td><td>Low or abnormal vWF</td><td>Normal</td><td>Ristocetin low, improves when normal plasma supplies vWF</td></tr><tr><td>Aspirin effect</td><td>Cyclooxygenase-1</td><td>Normal</td><td>Arachidonic acid response absent</td></tr></tbody></table>",
     "why": [
-     "A GPIb-IX defect (Bernard-Soulier) gives large platelets and an absent ristocetin response.",
+     "A GPIb-IX defect (Bernard-Soulier) abolishes the ristocetin response and gives giant platelets with a low count, the reverse of this pattern.",
      "",
-     "A cyclooxygenase defect would mainly abolish the arachidonic acid response.",
-     "A dense granule defect weakens secondary aggregation but does not abolish all responses.",
-     "A P2Y12 defect would mainly blunt the ADP response."
+     "Loss of cyclooxygenase-1 removes the arachidonic acid response but does not abolish aggregation to ADP and collagen.",
+     "A dense granule (storage pool) defect weakens the second wave of aggregation but does not abolish aggregation to every agonist.",
+     "A P2Y12 defect selectively loses the ADP response, while collagen and arachidonic acid aggregation remain."
     ],
-    "takeaway": "Glanzmann thrombasthenia (GPIIb/IIIa deficiency) shows no aggregation to any agonist except ristocetin, with normal platelet count and size.",
+    "takeaway": "Glanzmann thrombasthenia is an inherited GPIIb/IIIa defect: normal platelet count and size, and no aggregation to any agonist except ristocetin.",
     "topic": "Glanzmann thrombasthenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A GPIb-IX defect (Bernard-Soulier) abolishes the ristocetin response and gives giant platelets with a low count, the reverse of this pattern.",
+      "if_right": "lifelong bleeding with giant platelets, a low count and absent ristocetin agglutination"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of cyclooxygenase-1 removes the arachidonic acid response but does not abolish aggregation to ADP and collagen.",
+      "if_right": "absent arachidonic acid aggregation in a patient taking daily aspirin"
+     },
+     {
+      "choice": 3,
+      "why": "A dense granule (storage pool) defect weakens the second wave of aggregation but does not abolish aggregation to every agonist.",
+      "if_right": "mild mucosal bleeding with a weak second wave of aggregation and a normal ristocetin response"
+     },
+     {
+      "choice": 4,
+      "why": "A P2Y12 defect selectively loses the ADP response, while collagen and arachidonic acid aggregation remain.",
+      "if_right": "absent ADP aggregation in a patient taking clopidogrel"
+     }
+    ],
+    "objective": "Interpret platelet aggregation studies in inherited platelet function disorders",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      4,
+      4
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -41,7 +80,7 @@
    "source_ref": "Written from the 2025-26 Session 05C slides",
    "stem": "A 50-year-old man with blood group O is given a unit of group A packed red cells because of a labeling error. Within 10 minutes he develops fever, chills, back pain and low blood pressure. His urine turns red, his plasma is pink, and the haptoglobin is undetectable. Oozing begins from his intravenous sites.\n\nWhich of the following best explains the destruction of the transfused cells?",
    "choices": [
-    "IgG antibodies coating cells for removal in the spleen",
+    "IgG antibodies coating the cells for removal in the spleen",
     "Preformed IgM antibodies fixing complement on the cells",
     "Donor white cell cytokines released during storage",
     "Bacteria growing in the stored unit",
@@ -50,18 +89,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>A group O person has naturally occurring anti-A and anti-B antibodies, made without any prior transfusion. They are mostly IgM, a pentamer that fixes complement very efficiently.</p><p>When group A cells enter his circulation, IgM anti-A binds them immediately and activates complement through to the membrane attack complex, so the cells burst inside the vessels. Free hemoglobin turns plasma and urine red and uses up haptoglobin, and the reaction can trigger shock, kidney injury and DIC. This is an acute hemolytic transfusion reaction, most often due to a clerical error.</p>",
-    "table": null,
+    "html": "<p>People make <b>naturally occurring antibodies</b> against the ABO antigens they lack, without any prior transfusion, so a group O person carries anti-A and anti-B. These antibodies are mostly <b>IgM</b>, a pentamer that <b>fixes complement</b> very efficiently. When incompatible cells enter the blood, IgM binds them and complement runs to completion, so the cells burst inside the vessels within minutes: an <b>acute hemolytic transfusion reaction</b>.</p><p>This group O man received group A cells through a labeling error and within 10 minutes had fever, chills, back pain and hypotension, with <b>red urine, pink plasma and undetectable haptoglobin</b>, the marks of intravascular hemolysis. The oozing from his IV sites shows the reaction has triggered DIC. The transfusion is stopped at once, and most of these reactions come from clerical errors like this one.</p>",
+    "table": "<table><thead><tr><th>Reaction</th><th>Cause</th><th>Clues</th></tr></thead><tbody><tr><td>Acute hemolytic</td><td>Recipient IgM anti-A or anti-B fixing complement</td><td>Minutes; fever, back pain, hypotension, red urine, pink plasma, absent haptoglobin</td></tr><tr><td>Delayed hemolytic</td><td>IgG alloantibody from earlier exposure</td><td>Days later; extravascular, falling hemoglobin, positive antibody screen</td></tr><tr><td>Febrile nonhemolytic</td><td>Cytokines from donor white cells</td><td>Fever and chills, no hemolysis</td></tr><tr><td>Septic</td><td>Bacterial contamination of the unit</td><td>High fever and shock</td></tr></tbody></table>",
     "why": [
-     "IgG coating with splenic removal causes extravascular hemolysis, typical of delayed reactions to minor antigens.",
+     "IgG coating with splenic removal is extravascular hemolysis, usually days after transfusion from an alloantibody, not intravascular hemolysis within minutes.",
      "",
-     "Cytokines from donor white cells cause a febrile reaction without hemolysis.",
-     "Bacterial contamination causes fever and shock but not complement lysis with red urine and plasma.",
-     "The transfused unit is packed red cells with little donor plasma, and the recipient's own antibodies drive this reaction."
+     "Donor white cell cytokines cause fever and chills without hemoglobinuria or loss of haptoglobin.",
+     "Bacterial contamination causes fever and shock but does not explain red urine, pink plasma and absent haptoglobin after an ABO mismatch.",
+     "Packed red cells carry little donor plasma; here the recipient's own anti-A is attacking the donor cells."
     ],
-    "takeaway": "ABO-incompatible transfusion causes acute intravascular hemolysis because preformed recipient IgM anti-A or anti-B fixes complement on the donor cells.",
+    "takeaway": "An ABO-incompatible transfusion is destroyed by the recipient's preformed IgM anti-A or anti-B, which fixes complement and lyses the donor cells in the blood within minutes.",
     "topic": "ABO incompatible transfusion",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "IgG coating with splenic removal is extravascular hemolysis, usually days after transfusion from an alloantibody, not intravascular hemolysis within minutes.",
+      "if_right": "a multiply transfused patient whose hemoglobin falls a week after transfusion with a new alloantibody"
+     },
+     {
+      "choice": 2,
+      "why": "Donor white cell cytokines cause fever and chills without hemoglobinuria or loss of haptoglobin.",
+      "if_right": "fever and chills during a compatible transfusion with no evidence of hemolysis"
+     },
+     {
+      "choice": 3,
+      "why": "Bacterial contamination causes fever and shock but does not explain red urine, pink plasma and absent haptoglobin after an ABO mismatch.",
+      "if_right": "fever and hypotension from a contaminated unit with normal hemolysis tests"
+     },
+     {
+      "choice": 4,
+      "why": "Packed red cells carry little donor plasma; here the recipient's own anti-A is attacking the donor cells.",
+      "if_right": "a group A recipient given a plasma-rich group O product containing high-titer anti-A"
+     }
+    ],
+    "objective": "Identify the cause of an acute transfusion reaction",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      2
+     ],
+     "distractors": [
+      4,
+      2,
+      2,
+      2
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +158,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Warfarin stops the production of functional factors II, VII, IX and X, but factors already in the blood keep working until they are cleared. Each level therefore falls at a rate set by its half-life.</p><p>Factor VII has the shortest half-life of these factors, so it drops first. Factor VII belongs to the extrinsic pathway, which the PT measures, so the PT (reported as the INR) lengthens early. Prothrombin, with the longest half-life, falls last, which is why warfarin's full effect takes days and why heparin is continued meanwhile.</p>",
+    "html": "<p>Warfarin stops the liver from making <b>functional factors II, VII, IX and X</b>, but it does nothing to factors already in the blood. Each level therefore falls at the rate set by its <b>half-life</b>. <b>Factor VII has the shortest half-life</b>, so it drops first, and because the <b>PT</b> measures the extrinsic pathway that starts with factor VII, the PT lengthens within a day or two. Prothrombin falls last, which is why full anticoagulation takes several days and heparin is overlapped.</p><p>On day 2 this man's PT is already long while his factor X and prothrombin are near baseline, which is the factor VII effect. An early long PT does not yet mean he is protected, so the heparin continues until the slower factors have fallen. Protein C also has a short half-life, which is why the first days of warfarin can tip toward clotting.</p>",
     "table": null,
     "why": [
-     "Factor IX is in the intrinsic pathway, measured by the aPTT.",
-     "Prothrombin has the longest half-life of these factors and falls last.",
+     "Factor IX is an intrinsic pathway factor measured by the aPTT, not the PT.",
+     "Prothrombin has the longest half-life of the warfarin-affected factors, which is why it falls last.",
      "",
-     "Warfarin blocks vitamin K recycling; it does not inhibit factor VII directly.",
-     "Heparin mainly prolongs the aPTT, not the PT."
+     "Warfarin does not bind factor VII; it blocks vitamin K recycling so new factors are made without gamma-carboxylation.",
+     "Heparin prolongs the aPTT more than the PT, and that would not explain a PT change tied to warfarin."
     ],
-    "takeaway": "Warfarin prolongs the PT first because factor VII, an extrinsic pathway factor, has the shortest half-life of the vitamin K dependent factors.",
+    "takeaway": "Warfarin lowers factors as fast as their half-lives allow; factor VII has the shortest half-life, so the PT lengthens first while full effect waits for prothrombin to fall.",
     "topic": "Early effect of warfarin on the PT",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Factor IX is an intrinsic pathway factor measured by the aPTT, not the PT.",
+      "if_right": "a prolonged aPTT that corrects on mixing in a boy with hemophilia B"
+     },
+     {
+      "choice": 1,
+      "why": "Prothrombin has the longest half-life of the warfarin-affected factors, which is why it falls last.",
+      "if_right": "a lab showing prothrombin, not factor VII, as the first factor to fall on day 2"
+     },
+     {
+      "choice": 3,
+      "why": "Warfarin does not bind factor VII; it blocks vitamin K recycling so new factors are made without gamma-carboxylation.",
+      "if_right": "a drug that inhibits a factor already in the blood, as apixaban does with factor Xa"
+     },
+     {
+      "choice": 4,
+      "why": "Heparin prolongs the aPTT more than the PT, and that would not explain a PT change tied to warfarin.",
+      "if_right": "a patient on unfractionated heparin with a long aPTT and a nearly normal PT"
+     }
+    ],
+    "objective": "Explain the laboratory effects of warfarin and heparin",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      2,
+      5,
+      1,
+      2
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -101,7 +218,7 @@
    "source_ref": "Written from the 2025-26 Session 05C slides",
    "stem": "A 3-year-old boy develops high fever, becomes hard to arouse and has a spreading purple rash on his limbs and trunk. Blood cultures later grow gram-negative diplococci. Labs show a platelet count of 34,000/µL, prolonged PT and aPTT, low fibrinogen, a very high D-dimer and fragmented red cells on the smear.\n\nWhich of the following best explains the bleeding and the low platelet count?",
    "choices": [
-    "Autoantibodies against platelet surface glycoproteins",
+    "Autoantibodies against platelet surface glycoproteins causing splenic clearance",
     "Deficiency of the enzyme that cleaves von Willebrand factor",
     "Failure of the marrow to produce platelets",
     "Widespread activation of coagulation that consumes platelets and factors",
@@ -110,18 +227,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Overwhelming sepsis with purpura, a low platelet count, prolonged PT and aPTT, low fibrinogen, high D-dimer and schistocytes describes disseminated intravascular coagulation (DIC). In meningococcemia, bacterial products and inflammatory signals induce tissue factor and trigger clotting throughout small vessels.</p><p>This widespread clotting uses up platelets, fibrinogen and other factors faster than they can be replaced, so the patient bleeds. At the same time, fibrinolysis breaks down the fibrin and raises the D-dimer, and red cells shear on fibrin strands in small vessels. Meningococcemia also lowers protein C, which adds to the thrombosis of purpura fulminans.</p>",
-    "table": null,
+    "html": "<p><b>Disseminated intravascular coagulation (DIC)</b> follows a trigger such as overwhelming sepsis, in which bacterial products and inflammatory signals switch on coagulation throughout the small vessels. The widespread thrombin generation <b>consumes platelets, fibrinogen and clotting factors</b>, so the count falls and the <b>PT and aPTT lengthen</b>. The body breaks down the scattered fibrin, so <b>D-dimer rises</b>, and red cells cut on fibrin strands become schistocytes. The patient both clots and bleeds.</p><p>This boy has fever, falling consciousness and a spreading purpuric rash, with <b>gram-negative diplococci</b> in his blood, platelets of 34,000/&micro;L, prolonged PT and aPTT, low fibrinogen, a very high D-dimer and fragmented red cells. That is DIC from meningococcal sepsis. The low platelets and bleeding come from consumption, so the treatment that matters most is treating the infection.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Platelets</th><th>PT and aPTT</th><th>Fibrinogen, D-dimer</th><th>Other clues</th></tr></thead><tbody><tr><td>DIC</td><td>Low</td><td>Prolonged</td><td>Low fibrinogen, high D-dimer</td><td>Trigger such as sepsis; schistocytes; purpura</td></tr><tr><td>TTP</td><td>Low</td><td>Normal</td><td>Normal</td><td>Schistocytes, high LDH, negative Coombs, neurologic signs</td></tr><tr><td>ITP</td><td>Low, isolated</td><td>Normal</td><td>Normal</td><td>Well patient, normal smear otherwise, no splenomegaly</td></tr></tbody></table>",
     "why": [
-     "Autoantibodies against platelets (ITP) lower platelets but leave PT, aPTT and fibrinogen normal.",
-     "ADAMTS13 deficiency (TTP) causes thrombocytopenia with schistocytes but normal PT, aPTT and fibrinogen.",
+     "Platelet autoantibodies (ITP) lower the count but leave the PT, aPTT, fibrinogen and D-dimer normal.",
+     "ADAMTS13 deficiency (TTP) gives schistocytes and low platelets with a normal PT and aPTT.",
      "Marrow failure would not prolong the PT and aPTT or raise the D-dimer.",
      "",
-     "Renal loss of factors is not the mechanism of sepsis-associated bleeding."
+     "Clotting factors are consumed in clots in sepsis, not lost through the kidneys."
     ],
-    "takeaway": "In sepsis-induced DIC, widespread coagulation consumes platelets, fibrinogen and factors (long PT and aPTT) while fibrinolysis raises the D-dimer.",
+    "takeaway": "In DIC, a trigger such as gram-negative sepsis causes widespread thrombin generation that consumes platelets, fibrinogen and factors (long PT and aPTT) and raises D-dimer, with schistocytes.",
     "topic": "DIC mechanism in sepsis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Platelet autoantibodies (ITP) lower the count but leave the PT, aPTT, fibrinogen and D-dimer normal.",
+      "if_right": "a well young woman with petechiae and isolated severe thrombocytopenia after a viral illness"
+     },
+     {
+      "choice": 1,
+      "why": "ADAMTS13 deficiency (TTP) gives schistocytes and low platelets with a normal PT and aPTT.",
+      "if_right": "fever, confusion, schistocytes and low platelets with a normal PT and aPTT and a negative Coombs test"
+     },
+     {
+      "choice": 2,
+      "why": "Marrow failure would not prolong the PT and aPTT or raise the D-dimer.",
+      "if_right": "pancytopenia with a hypocellular marrow and normal coagulation tests"
+     },
+     {
+      "choice": 4,
+      "why": "Clotting factors are consumed in clots in sepsis, not lost through the kidneys.",
+      "if_right": "a patient with heavy protein loss in the urine from nephrotic syndrome"
+     }
+    ],
+    "objective": "Distinguish DIC, TTP and ITP by platelet count, clotting times and smear",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      6,
+      7,
+      2,
+      5
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +296,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A prolonged aPTT that does not correct with a 1:1 mix of normal plasma means something in her plasma is inactivating the normal factor added to it: an inhibitor. A very low factor VIII level points to the target.</p><p>New, severe soft tissue and muscle bleeding in an older adult with no lifelong history and uneventful past surgeries is an acquired autoantibody against factor VIII (acquired hemophilia). A lupus anticoagulant is also a non-correcting inhibitor, but it causes clots rather than bleeding and does not lower factor VIII this far.</p>",
-    "table": null,
+    "html": "<p>A <b>1:1 mixing study</b> adds normal plasma to the patient's plasma. A <b>deficiency corrects</b>, because the normal plasma supplies enough of the missing factor. An <b>inhibitor does not correct</b>, because the antibody in the patient's plasma also inactivates the factor that was added. A specific factor assay then names the target, and the clinical picture separates a bleeding inhibitor from a lupus anticoagulant, which also fails to correct but causes clots.</p><p>This 74-year-old woman had two uneventful surgeries and now has <b>new large bruises and a muscle bleed</b>, with a normal PT, an aPTT of 71 that is still <b>66 after mixing</b>, and <b>factor VIII activity of 3%</b>. New severe bleeding late in life with a non-correcting aPTT and very low factor VIII is an <b>acquired autoantibody against factor VIII</b>. It matters because giving more factor VIII alone tends not to work, which is also how inhibitors announce themselves in treated hemophilia patients.</p>",
+    "table": "<table><thead><tr><th>Pattern</th><th>aPTT after 1:1 mix</th><th>Clinical picture</th></tr></thead><tbody><tr><td>Factor deficiency (hemophilia A or B, factor XI or XII)</td><td>Corrects</td><td>Lifelong or family bleeding (none with factor XII)</td></tr><tr><td>Acquired factor VIII inhibitor</td><td>Stays prolonged</td><td>New severe soft tissue bleeding, very low factor VIII</td></tr><tr><td>Lupus anticoagulant</td><td>Stays prolonged</td><td>Thrombosis and pregnancy loss, not bleeding</td></tr></tbody></table>",
     "why": [
-     "Inherited hemophilia would have caused bleeding with her earlier surgeries, and a deficiency would correct with mixing.",
-     "Von Willebrand disease causes mucosal bleeding, and its aPTT corrects with mixing.",
-     "A lupus anticoagulant is a non-correcting inhibitor but causes thrombosis, not bleeding.",
-     "Vitamin K deficiency prolongs the PT first, and the PT here is normal.",
+     "An inherited deficiency would correct on mixing and would have caused bleeding with her earlier surgeries.",
+     "Von Willebrand disease causes lifelong mucosal bleeding with a long bleeding time, and its mildly long aPTT corrects on mixing.",
+     "A lupus anticoagulant does not correct on mixing either, but it causes clots, not muscle bleeding with factor VIII at 3%.",
+     "Vitamin K deficiency prolongs the PT first, and her PT is normal.",
      ""
     ],
-    "takeaway": "A prolonged aPTT that fails to correct on mixing indicates an inhibitor; with new bleeding and very low factor VIII it is an acquired factor VIII autoantibody.",
+    "takeaway": "A prolonged aPTT that does not correct on a 1:1 mix means an inhibitor; with new severe bleeding and very low factor VIII in an older adult, it is an acquired factor VIII autoantibody.",
     "topic": "Acquired factor VIII inhibitor",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An inherited deficiency would correct on mixing and would have caused bleeding with her earlier surgeries.",
+      "if_right": "a man with bleeding since childhood surgery and a prolonged aPTT that corrects on mixing"
+     },
+     {
+      "choice": 1,
+      "why": "Von Willebrand disease causes lifelong mucosal bleeding with a long bleeding time, and its mildly long aPTT corrects on mixing.",
+      "if_right": "lifelong nosebleeds and heavy periods with a prolonged bleeding time and normal platelets"
+     },
+     {
+      "choice": 2,
+      "why": "A lupus anticoagulant does not correct on mixing either, but it causes clots, not muscle bleeding with factor VIII at 3%.",
+      "if_right": "a young woman with recurrent DVT, brief vision loss and a prolonged aPTT"
+     },
+     {
+      "choice": 3,
+      "why": "Vitamin K deficiency prolongs the PT first, and her PT is normal.",
+      "if_right": "an elderly woman finishing antibiotics with poor intake, bruising and a prolonged PT"
+     }
+    ],
+    "objective": "Use mixing studies and factor levels to separate a factor deficiency from an inhibitor",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5,
+      1
+     ],
+     "distractors": [
+      3,
+      3,
+      6,
+      1
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -194,18 +390,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Factor V is made in the liver but does not need vitamin K. A low factor V along with a low factor VII therefore means the liver is failing to synthesize proteins, not that vitamin K is missing. In vitamin K deficiency or on warfarin, factor V stays normal. The lack of response to vitamin K confirms it.</p><p>Factor VIII is made largely outside the hepatocytes, so it is preserved or even high in cirrhosis. In DIC, factor VIII would also be consumed, which separates DIC from liver disease.</p>",
-    "table": null,
+    "html": "<p>The liver makes nearly all clotting factors, but only some of them need vitamin K. <b>Factors II, VII, IX and X</b> (and proteins C and S) need vitamin K for gamma-carboxylation, while <b>factor V is made by the liver without vitamin K</b>. <b>Factor VIII</b> is not made by hepatocytes, so it stays <b>normal or high</b> in liver disease. Measuring factor V and factor VIII therefore separates a liver that cannot make proteins from a liver that simply lacks vitamin K.</p><p>This man with cirrhosis has a PT of 24 with <b>low factor VII and low factor V</b>, a factor VIII of 160%, and a <b>PT that does not budge after 3 days of injected vitamin K</b>. Low factor V and no response to vitamin K mean <b>synthetic failure of the liver</b>. In vitamin K deficiency or on warfarin, factor V stays normal and the PT corrects with vitamin K.</p>",
+    "table": "<table><thead><tr><th>Condition</th><th>Factor VII</th><th>Factor V</th><th>Factor VIII</th><th>PT after vitamin K</th></tr></thead><tbody><tr><td>Liver disease</td><td>Low</td><td>Low</td><td>Normal or high</td><td>Does not correct</td></tr><tr><td>Vitamin K deficiency or warfarin</td><td>Low</td><td>Normal</td><td>Normal</td><td>Corrects</td></tr><tr><td>DIC</td><td>Low</td><td>Low</td><td>Low</td><td>Does not correct</td></tr></tbody></table>",
     "why": [
-     "Vitamin K deficiency spares factor V and would correct with vitamin K.",
-     "DIC would consume factor VIII as well, but his factor VIII is high.",
-     "An isolated factor VII inhibitor would not lower factor V.",
+     "Lack of vitamin K would leave factor V normal and would correct after injected vitamin K.",
+     "DIC consumes factor VIII and platelets too, while his factor VIII is high.",
+     "An inhibitor against factor VII would not lower factor V or explain a cirrhotic coagulopathy.",
      "",
-     "Heparin-like molecules would prolong the thrombin time and would not lower factor V levels."
+     "Heparin-like activity would prolong the thrombin time with a normal reptilase time and would not lower factor levels."
     ],
-    "takeaway": "In liver disease factor V (not vitamin K dependent) falls with factor VII while factor VIII is preserved; vitamin K deficiency spares factor V.",
+    "takeaway": "Liver failure lowers factor V as well as the vitamin K dependent factors and does not respond to vitamin K, while factor VIII stays normal or high.",
     "topic": "Liver disease versus vitamin K deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lack of vitamin K would leave factor V normal and would correct after injected vitamin K.",
+      "if_right": "a prolonged PT with low factor VII and normal factor V that corrects after vitamin K"
+     },
+     {
+      "choice": 1,
+      "why": "DIC consumes factor VIII and platelets too, while his factor VIII is high.",
+      "if_right": "a septic patient with low platelets, low fibrinogen, low factor VIII and a high D-dimer"
+     },
+     {
+      "choice": 2,
+      "why": "An inhibitor against factor VII would not lower factor V or explain a cirrhotic coagulopathy.",
+      "if_right": "an isolated prolonged PT that does not correct on a 1:1 mix with normal plasma"
+     },
+     {
+      "choice": 4,
+      "why": "Heparin-like activity would prolong the thrombin time with a normal reptilase time and would not lower factor levels.",
+      "if_right": "a long thrombin time with a normal reptilase time and normal fibrinogen"
+     }
+    ],
+    "objective": "Distinguish liver disease, vitamin K deficiency and warfarin by factor levels",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      1,
+      5,
+      1,
+      5
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -248,18 +483,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A platelet fall of about half beginning 5 to 10 days into heparin, with new thrombosis and skin necrosis at an injection site, is heparin-induced thrombocytopenia (HIT). The timing reflects the days needed to make IgG antibodies.</p><p>Heparin binds platelet factor 4 released from platelets, forming a new antigen. IgG antibodies against the heparin-PF4 complex bind it on platelet surfaces and activate the platelets through their Fc receptors. Activated platelets clump, release procoagulant material and are cleared, so the count drops while thrombosis increases. Heparin must be stopped and a direct thrombin inhibitor started.</p>",
+    "html": "<p>Heparin binds <b>platelet factor 4 (PF4)</b>, and in some patients the complex looks foreign, so they make <b>IgG antibodies against heparin-PF4</b>. Those immune complexes bind and <b>activate platelets</b>, which are then cleared and also release procoagulant material. The result is the paradox of <b>heparin-induced thrombocytopenia (HIT)</b>: the count falls while new venous and arterial clots form. Making IgG takes time, so the drop starts about <b>5 to 10 days</b> into heparin.</p><p>This woman's platelets fell from 250,000 to 95,000 on day 7 of unfractionated heparin, and she has a new DVT and skin necrosis at an injection site, with no bleeding. The first step is to <b>stop all heparin</b> and switch to a non-heparin anticoagulant such as argatroban; low-molecular-weight heparin is not a safe substitute.</p>",
     "table": null,
     "why": [
      "",
-     "Heparin works through antithrombin but does not destroy it in a way that explains low platelets.",
-     "Antibodies blocking GPIIb/IIIa would cause bleeding, not clots.",
-     "Heparin does not inhibit protein C activation.",
-     "Splenic pooling lowers platelets but does not cause new thrombosis."
+     "Heparin works through antithrombin but does not consume it enough to explain a falling platelet count.",
+     "Antibodies that block GPIIb/IIIa would cause bleeding from failed aggregation, not new clots.",
+     "Heparin does not block protein C activation, and a protein C problem would cause clots without thrombocytopenia.",
+     "Splenic trapping lowers platelets without causing clots and needs an enlarged spleen."
     ],
-    "takeaway": "In HIT, IgG antibodies against heparin-platelet factor 4 complexes activate platelets, so thrombocytopenia comes with paradoxical arterial and venous thrombosis.",
+    "takeaway": "HIT is IgG against heparin-PF4 complexes that activates platelets, so the count falls by about half after 5 to 10 days while clots form; the first step is stopping all heparin.",
     "topic": "Heparin-induced thrombocytopenia mechanism",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Heparin works through antithrombin but does not consume it enough to explain a falling platelet count.",
+      "if_right": "heparin that fails to prolong the aPTT in a patient with low antithrombin activity"
+     },
+     {
+      "choice": 2,
+      "why": "Antibodies that block GPIIb/IIIa would cause bleeding from failed aggregation, not new clots.",
+      "if_right": "a patient receiving a GPIIb/IIIa antagonist who bleeds after a sudden platelet fall"
+     },
+     {
+      "choice": 3,
+      "why": "Heparin does not block protein C activation, and a protein C problem would cause clots without thrombocytopenia.",
+      "if_right": "a DVT in a young man whose father died of an early pulmonary embolism"
+     },
+     {
+      "choice": 4,
+      "why": "Splenic trapping lowers platelets without causing clots and needs an enlarged spleen.",
+      "if_right": "moderate thrombocytopenia with massive splenomegaly in myelofibrosis"
+     }
+    ],
+    "objective": "Recognize heparin-induced thrombocytopenia and its first management step",
+    "slides": {
+     "stem": [
+      6
+     ],
+     "answer": [
+      6
+     ],
+     "distractors": [
+      2,
+      5,
+      7,
+      6
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -278,18 +552,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>An absent ristocetin response means von Willebrand factor cannot bind platelets. The defect is either in the factor or in its platelet receptor. Normal vWF levels and no correction with added normal plasma (which supplies normal vWF) put the problem on the platelet.</p><p>The receptor for vWF is GPIb-IX. Its absence is Bernard-Soulier syndrome, which also produces giant platelets and mild thrombocytopenia. Platelets cannot adhere to subendothelium, so the bleeding time is long, but aggregation to other agonists works because GPIIb/IIIa is intact.</p>",
-    "table": null,
+    "html": "<p>Ristocetin agglutination needs two things: <b>von Willebrand factor</b> in the plasma and its platelet receptor, <b>GPIb-IX</b>. An absent ristocetin response therefore means one of the two is missing. Adding <b>normal plasma</b> supplies normal vWF, so it fixes von Willebrand disease but <b>not a receptor defect</b>. Aggregation to ADP, collagen and arachidonic acid runs through GPIIb/IIIa and stays normal in both.</p><p>This boy has lifelong mucosal bleeding, a platelet count of 78,000/&micro;L with platelets <b>nearly as large as red cells</b>, normal PT and aPTT, and absent ristocetin aggregation that <b>does not improve with normal plasma</b>, while vWF antigen and activity are normal. That is <b>Bernard-Soulier syndrome</b>, an inherited deficiency of GPIb-IX. The giant platelets and low count help keep it from being mistaken for ITP.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Defect</th><th>Platelet count and size</th><th>Aggregation pattern</th></tr></thead><tbody><tr><td>Glanzmann thrombasthenia</td><td>GPIIb/IIIa</td><td>Normal</td><td>No aggregation to ADP, collagen, epinephrine or arachidonic acid; ristocetin normal</td></tr><tr><td>Bernard-Soulier syndrome</td><td>GPIb-IX</td><td>Low, giant platelets</td><td>Ristocetin absent and not corrected by normal plasma; others normal</td></tr><tr><td>Von Willebrand disease</td><td>Low or abnormal vWF</td><td>Normal</td><td>Ristocetin low, improves when normal plasma supplies vWF</td></tr><tr><td>Aspirin effect</td><td>Cyclooxygenase-1</td><td>Normal</td><td>Arachidonic acid response absent</td></tr></tbody></table>",
     "why": [
-     "Low vWF would be corrected by adding normal plasma, and the vWF levels are normal.",
-     "GPIIb/IIIa deficiency abolishes aggregation to ADP, collagen and arachidonic acid but spares ristocetin.",
-     "ADAMTS13 deficiency causes TTP with microangiopathic hemolysis, not an absent ristocetin response.",
-     "A cyclooxygenase defect would abolish the arachidonic acid response.",
+     "Von Willebrand disease would show low vWF and a ristocetin response that improves when normal plasma is added.",
+     "GPIIb/IIIa loss abolishes aggregation to ADP, collagen and arachidonic acid while ristocetin stays normal, the reverse of this boy.",
+     "ADAMTS13 deficiency causes TTP with schistocytes, hemolysis and neurologic signs, not lifelong giant platelets.",
+     "Loss of cyclooxygenase-1 removes only the arachidonic acid response, which is normal here.",
      ""
     ],
-    "takeaway": "Bernard-Soulier syndrome (GPIb-IX deficiency) gives giant platelets, mild thrombocytopenia and absent ristocetin aggregation not corrected by normal plasma.",
+    "takeaway": "Bernard-Soulier syndrome is a GPIb-IX defect: giant platelets, a low count and absent ristocetin agglutination that does not correct with normal plasma, with normal vWF.",
     "topic": "Bernard-Soulier syndrome",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Von Willebrand disease would show low vWF and a ristocetin response that improves when normal plasma is added.",
+      "if_right": "absent ristocetin agglutination that corrects with normal plasma and a low vWF activity"
+     },
+     {
+      "choice": 1,
+      "why": "GPIIb/IIIa loss abolishes aggregation to ADP, collagen and arachidonic acid while ristocetin stays normal, the reverse of this boy.",
+      "if_right": "normal-sized platelets that fail to aggregate to every agonist except ristocetin"
+     },
+     {
+      "choice": 2,
+      "why": "ADAMTS13 deficiency causes TTP with schistocytes, hemolysis and neurologic signs, not lifelong giant platelets.",
+      "if_right": "acute thrombocytopenia with schistocytes, a high LDH and confusion"
+     },
+     {
+      "choice": 3,
+      "why": "Loss of cyclooxygenase-1 removes only the arachidonic acid response, which is normal here.",
+      "if_right": "absent arachidonic acid aggregation in a patient taking daily aspirin"
+     }
+    ],
+    "objective": "Interpret platelet aggregation studies in inherited platelet function disorders",
+    "slides": {
+     "stem": [
+      3
+     ],
+     "answer": [
+      4
+     ],
+     "distractors": [
+      4,
+      4,
+      7,
+      4
+     ]
+    },
+    "deck": "05C Bleeding Disorders Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

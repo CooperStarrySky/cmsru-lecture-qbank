@@ -20,18 +20,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Each index answers one question about the red cells. The low mean corpuscular volume says the cells are small (microcytic), the low mean corpuscular hemoglobin concentration (hemoglobin divided by hematocrit) says they are pale (hypochromic), and the high RDW says their sizes vary (anisocytosis).</p><p>In a man with gastrointestinal bleeding, this pattern is iron deficiency, whose smear shows small, pale cells of mixed size with pencil cells. Thalassemia trait is also microcytic but usually has a normal RDW and a normal or high red cell count.</p>",
-    "table": null,
+    "html": "<p>A CBC describes the red cells one feature at a time: number (RBC count), <b>size (MCV)</b>, <b>hemoglobin content (MCH and MCHC)</b>, and <b>variation in size (RDW)</b>, and each index predicts something you should see on the smear. A low MCV means small cells (microcytosis). A low MCHC, calculated as hemoglobin divided by hematocrit, means each cell holds less hemoglobin than normal, so the cells look pale (hypochromia). A high RDW means the cell sizes vary (anisocytosis). This man has all three, an MCV of 71, an MCHC of 28 and an RDW of 18.5, and his <b>dark stools with blood</b> point to chronic gastrointestinal loss. That combination is the picture of <b>iron deficiency</b>, whose smear shows small, pale cells of mixed size with pencil cells. Reading the indices first tells you what to look for on the smear and which cause to chase.</p>",
+    "table": "<table><tr><th>Index</th><th>How it is derived</th><th>What it tells you</th><th>Normal (men)</th></tr><tr><td>MCV</td><td>measured pulse size on the analyzer</td><td>cell size</td><td>82 to 96 fL</td></tr><tr><td>Hematocrit</td><td>RBC count times MCV</td><td>red cell volume fraction</td><td>39 to 49%</td></tr><tr><td>MCH</td><td>hemoglobin divided by RBC count</td><td>hemoglobin per cell</td><td>27 to 33 pg</td></tr><tr><td>MCHC</td><td>hemoglobin divided by hematocrit</td><td>hemoglobin concentration inside cells</td><td>33 to 37 g/dL</td></tr><tr><td>RDW</td><td>spread of cell sizes</td><td>anisocytosis</td><td>11.5 to 14.5</td></tr></table>",
     "why": [
      "",
-     "Macro-ovalocytes with hypersegmented neutrophils go with a high MCV.",
-     "Uniform microcytes with target cells and a normal RDW suggest thalassemia trait, not this high RDW.",
-     "Spherocytes are dense and raise the MCHC, the opposite of this result.",
-     "Teardrops with nucleated red cells suggest marrow fibrosis."
+     "Large oval cells with hypersegmented neutrophils mean a high MCV, and his MCV is low at 71.",
+     "Uniform microcytes with target cells and a normal RDW suggest thalassemia trait, but his RDW is high.",
+     "Spherocytes are dense and raise the MCHC, the opposite of his low MCHC of 28.",
+     "Teardrop cells with nucleated red cells point to marrow fibrosis, not iron loss from the gut."
     ],
-    "takeaway": "MCV measures size, MCHC (Hgb/Hct) measures hemoglobin concentration, and RDW measures size variation; iron deficiency gives low MCV, low MCHC, and high RDW.",
+    "takeaway": "Low MCV (small), low MCHC (pale, hemoglobin divided by hematocrit) and high RDW (varied size) together describe iron deficiency, the anemia of chronic blood loss.",
     "topic": "Red cell indices: interpreting a CBC",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Large oval cells with hypersegmented neutrophils mean a high MCV, and his MCV is low at 71.",
+      "if_right": "an MCV above 100 with numbness and tingling in the legs from B12 deficiency"
+     },
+     {
+      "choice": 2,
+      "why": "Uniform microcytes with target cells and a normal RDW suggest thalassemia trait, but his RDW is high.",
+      "if_right": "a very low MCV with a high red cell count, normal RDW and normal ferritin"
+     },
+     {
+      "choice": 3,
+      "why": "Spherocytes are dense and raise the MCHC, the opposite of his low MCHC of 28.",
+      "if_right": "an MCHC above 37 with jaundice, splenomegaly and a negative Coombs test"
+     },
+     {
+      "choice": 4,
+      "why": "Teardrop cells with nucleated red cells point to marrow fibrosis, not iron loss from the gut.",
+      "if_right": "a massive spleen, a dry marrow tap and immature granulocytes on the smear"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with hematologic disorders",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      6,
+      11,
+      20
+     ],
+     "distractors": [
+      21,
+      10,
+      10,
+      34
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -78,18 +119,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Spherocytes, a negative direct antiglobulin test, jaundice, splenomegaly and a high reticulocyte count (the large bluish polychromatic cells) point to hereditary spherocytosis. A defective membrane skeleton lets the cell shed bits of membrane while it keeps its hemoglobin.</p><p>Less membrane around the same hemoglobin makes a smaller, rounder, denser cell, which is why spherocytosis is one of the few conditions that raises the mean corpuscular hemoglobin concentration. The rigid spheres are trapped and destroyed in the spleen, causing extravascular hemolysis and splenomegaly.</p>",
-    "table": null,
+    "html": "<p>The MCHC is <b>hemoglobin divided by hematocrit</b>, the concentration of hemoglobin inside the average red cell, and very few conditions push it above the normal 33 to 37. <b>Hereditary spherocytosis</b> is the classic one. A defective membrane skeleton lets the cell <b>lose bits of membrane while it keeps all its hemoglobin</b>, so the same hemoglobin ends up packed into a smaller, rounder, denser cell. These rigid spheres are trapped and destroyed in the spleen, which causes <b>extravascular hemolysis</b>, jaundice and splenomegaly, and the marrow answers with reticulocytes that appear as large bluish (polychromatic) cells. This young woman has icterus, a palpable spleen, an MCHC of 38.5, a reticulocyte count of 9%, dense spherocytes and a <b>negative direct antiglobulin test</b>, which removes antibody as the cause. Her high MCHC is therefore real and comes from membrane loss with retained hemoglobin.</p>",
+    "table": "<table><tr><th>Index</th><th>How it is derived</th><th>What it tells you</th><th>Normal (men)</th></tr><tr><td>MCV</td><td>measured pulse size on the analyzer</td><td>cell size</td><td>82 to 96 fL</td></tr><tr><td>Hematocrit</td><td>RBC count times MCV</td><td>red cell volume fraction</td><td>39 to 49%</td></tr><tr><td>MCH</td><td>hemoglobin divided by RBC count</td><td>hemoglobin per cell</td><td>27 to 33 pg</td></tr><tr><td>MCHC</td><td>hemoglobin divided by hematocrit</td><td>hemoglobin concentration inside cells</td><td>33 to 37 g/dL</td></tr><tr><td>RDW</td><td>spread of cell sizes</td><td>anisocytosis</td><td>11.5 to 14.5</td></tr></table>",
     "why": [
-     "Free erythrocyte protoporphyrin rises in iron deficiency, a low-MCHC state.",
-     "Excess membrane relative to hemoglobin makes target cells and lowers rather than raises the MCHC.",
+     "Free erythrocyte protoporphyrin builds up in iron deficiency, a low-MCHC state, not in a dense-cell hemolytic anemia.",
+     "Excess membrane relative to hemoglobin makes target cells and lowers the MCHC.",
      "",
-     "Cold agglutinins can falsely raise the MCHC on an analyzer, but this patient has dense spherocytes on the smear and a negative antiglobulin test.",
-     "Fetal hemoglobin does not create dense spherocytes."
+     "Cold agglutinins can falsely raise the MCHC, but her smear shows separate dense spherocytes and not clumps.",
+     "Fetal hemoglobin does not shrink the membrane or make dense spherocytes."
     ],
-    "takeaway": "Hereditary spherocytosis raises the MCHC because cells lose membrane but keep their hemoglobin; splenic trapping causes extravascular hemolysis.",
+    "takeaway": "Hereditary spherocytosis raises the MCHC because cells lose membrane but keep their hemoglobin, and the rigid spherocytes are destroyed in the spleen.",
     "topic": "Hereditary spherocytosis: smear and indices",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Free erythrocyte protoporphyrin builds up in iron deficiency, a low-MCHC state, not in a dense-cell hemolytic anemia.",
+      "if_right": "a microcytic hypochromic anemia with low ferritin"
+     },
+     {
+      "choice": 1,
+      "why": "Excess membrane relative to hemoglobin makes target cells and lowers the MCHC.",
+      "if_right": "target cells in a microcytic patient with thalassemia"
+     },
+     {
+      "choice": 3,
+      "why": "Cold agglutinins can falsely raise the MCHC, but her smear shows separate dense spherocytes and not clumps.",
+      "if_right": "large clumps of red cells on a room-temperature smear with an MCHC above 40"
+     },
+     {
+      "choice": 4,
+      "why": "Fetal hemoglobin does not shrink the membrane or make dense spherocytes.",
+      "if_right": "a child with beta-thalassemia whose remaining hemoglobin is mostly fetal"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with hematologic disorders",
+    "slides": {
+     "stem": [
+      23
+     ],
+     "answer": [
+      10,
+      11
+     ],
+     "distractors": [
+      10,
+      10,
+      38,
+      31
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -108,18 +189,60 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>When red cells break down, their heme is converted to unconjugated bilirubin in macrophages and carried to the liver, so unconjugated bilirubin rises and causes icterus. Free hemoglobin released into plasma binds haptoglobin, and the complex is cleared, so haptoglobin falls. Lysed cells release lactate dehydrogenase.</p><p>The marrow responds to ongoing destruction by releasing young red cells, seen as polychromasia on the smear and as a high reticulocyte count. In sickle cell disease the rigid sickled cells are destroyed early, giving this full hemolytic pattern.</p>",
-    "table": null,
+    "html": "<p>Each lab test of hemolysis tracks one step in the fate of a destroyed red cell. Hemoglobin is split into heme and globin, and heme is converted to <b>unconjugated bilirubin</b> in macrophages and carried to the liver, so unconjugated bilirubin rises and the sclerae turn yellow. Hemoglobin released into plasma binds <b>haptoglobin</b>, and the complex is cleared, so haptoglobin falls. Broken cells spill <b>lactate dehydrogenase (LDH)</b>. The marrow answers ongoing destruction by sending out young red cells, which show up as polychromasia on the smear and a <b>high reticulocyte count</b>. This man with sickle cell disease has icterus, sickle and target cells, and polychromasia, so every marker should point toward active hemolysis with a working marrow. A low reticulocyte count in such a patient would be a warning sign that the marrow has stopped keeping up.</p>",
+    "table": "<table><tr><th>Test</th><th>In hemolysis</th><th>Why</th></tr><tr><td>Reticulocytes</td><td>high</td><td>marrow replaces destroyed cells</td></tr><tr><td>LDH</td><td>high</td><td>released from broken cells</td></tr><tr><td>Haptoglobin</td><td>low</td><td>used up binding free hemoglobin</td></tr><tr><td>Bilirubin</td><td>high, unconjugated</td><td>heme converted in macrophages before liver conjugation</td></tr></table>",
     "why": [
-     "This pattern describes no hemolysis and no marrow response.",
-     "Lactate dehydrogenase rises and haptoglobin falls in hemolysis, and the bilirubin is mainly unconjugated.",
-     "A low reticulocyte count would mean the marrow is not responding, and bilirubin would rise, not fall.",
+     "This is the pattern of no hemolysis and no marrow response, which does not fit his icterus and polychromasia.",
+     "In hemolysis LDH rises and haptoglobin falls, and the extra bilirubin is unconjugated, not conjugated.",
+     "A low reticulocyte count would mean the marrow is not responding, and bilirubin rises rather than falls with hemolysis.",
      "",
-     "Hemolysis raises unconjugated, not conjugated, bilirubin and raises lactate dehydrogenase."
+     "Hemolysis raises LDH and reticulocytes, and the bilirubin it produces is unconjugated."
     ],
-    "takeaway": "Hemolysis raises reticulocytes, LDH and unconjugated bilirubin and lowers haptoglobin.",
+    "takeaway": "Hemolysis raises the reticulocyte count, LDH and unconjugated bilirubin and lowers haptoglobin.",
     "topic": "Laboratory markers of hemolysis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "This is the pattern of no hemolysis and no marrow response, which does not fit his icterus and polychromasia.",
+      "if_right": "a healthy person with no red cell destruction"
+     },
+     {
+      "choice": 1,
+      "why": "In hemolysis LDH rises and haptoglobin falls, and the extra bilirubin is unconjugated, not conjugated.",
+      "if_right": "conjugated hyperbilirubinemia from bile duct obstruction without hemolysis"
+     },
+     {
+      "choice": 2,
+      "why": "A low reticulocyte count would mean the marrow is not responding, and bilirubin rises rather than falls with hemolysis.",
+      "if_right": "a sickle cell patient whose marrow has temporarily stopped making red cells"
+     },
+     {
+      "choice": 4,
+      "why": "Hemolysis raises LDH and reticulocytes, and the bilirubin it produces is unconjugated.",
+      "if_right": "cholestatic liver disease with a normal red cell lifespan"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with hematologic disorders",
+    "slides": {
+     "stem": [
+      28,
+      29
+     ],
+     "answer": [
+      18,
+      19,
+      15
+     ],
+     "distractors": [
+      18,
+      18,
+      15,
+      18
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -138,20 +261,68 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Teardrop cells with nucleated red cells and immature granulocytes (a leukoerythroblastic picture), a massive spleen and a dry marrow tap point to marrow fibrosis, such as primary myelofibrosis. In the application session scheme this is an extrinsic cause: the red cells are normal but are deformed by their surroundings.</p><p>Scarred marrow pushes cells out prematurely and distorts them, and blood formation shifts to the spleen (extramedullary hematopoiesis), which enlarges it and causes early satiety.</p>",
-    "table": null,
+    "html": "<p><b>Teardrop cells</b> (dacrocytes) are red cells with a single tapered tail, and they form when cells are <b>squeezed and deformed leaving a scarred marrow</b>. In marrow fibrosis, such as primary myelofibrosis, the cells themselves are normal; the problem is the environment they are made in. A fibrotic marrow cannot be aspirated, so the tap is <b>dry</b>, and immature cells are pushed out early, giving <b>nucleated red cells and immature granulocytes</b> on the smear (a leukoerythroblastic picture). Blood formation shifts to the spleen, which grows very large and presses on the stomach, causing <b>early satiety</b>. This 60-year-old has every piece: fatigue, a spleen 12 cm below the costal margin, teardrops, nucleated red cells, immature granulocytes and a dry tap. His red cells are misshapen by the scarred marrow, not by antibody, oxidants, spectrin or hemoglobin S.</p>",
+    "table": "<table><tr><th>Cell</th><th>What it looks like</th><th>Typical cause</th></tr><tr><td>Hypochromic microcytes, pencil cells</td><td>small, pale, varied size</td><td>iron deficiency</td></tr><tr><td>Target cells</td><td>dark center, pale ring, dark rim</td><td>thalassemia, hemoglobin C</td></tr><tr><td>Spherocytes</td><td>small, round, dense, no central pallor</td><td>hereditary spherocytosis, warm autoimmune hemolysis</td></tr><tr><td>Acanthocytes</td><td>few irregular, unevenly spaced spicules</td><td>abetalipoproteinemia, liver disease</td></tr><tr><td>Schistocytes</td><td>helmet cells, triangles, fragments</td><td>TTP, DIC, heart valve prosthesis</td></tr><tr><td>Teardrop cells</td><td>single tapered tail</td><td>marrow fibrosis</td></tr><tr><td>Sickle cells</td><td>pointed ends at both poles</td><td>sickle cell disease</td></tr></table>",
     "why": [
      "",
-     "Antibody-mediated membrane loss produces spherocytes.",
-     "Oxidant hemoglobin precipitation produces bite cells and Heinz bodies.",
-     "Weak spectrin links produce elliptocytes, usually in well patients.",
-     "Hemoglobin polymerization produces sickle cells."
+     "Antibody-mediated membrane loss in the spleen produces spherocytes, not teardrops.",
+     "Oxidant precipitation of hemoglobin produces Heinz bodies and bite cells after an oxidant drug.",
+     "Weak spectrin links make uniform elliptocytes, usually in healthy people, not teardrops with a dry tap.",
+     "Hemoglobin S polymerization makes sickle cells with two pointed ends, not one tail."
     ],
-    "takeaway": "Teardrop cells with nucleated red cells, immature granulocytes, splenomegaly and a dry tap suggest marrow fibrosis, an extrinsic cause of red cell deformity.",
+    "takeaway": "Teardrop cells with nucleated red cells, immature granulocytes, a massive spleen and a dry tap mean marrow fibrosis deforming normal red cells, with extramedullary hematopoiesis in the spleen.",
     "topic": "Teardrop cells: marrow fibrosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Antibody-mediated membrane loss in the spleen produces spherocytes, not teardrops.",
+      "if_right": "spherocytes and a positive direct antiglobulin test"
+     },
+     {
+      "choice": 2,
+      "why": "Oxidant precipitation of hemoglobin produces Heinz bodies and bite cells after an oxidant drug.",
+      "if_right": "bite cells after a sulfonamide in a G6PD-deficient man"
+     },
+     {
+      "choice": 3,
+      "why": "Weak spectrin links make uniform elliptocytes, usually in healthy people, not teardrops with a dry tap.",
+      "if_right": "an asymptomatic adult with uniform oval cells and an affected parent"
+     },
+     {
+      "choice": 4,
+      "why": "Hemoglobin S polymerization makes sickle cells with two pointed ends, not one tail.",
+      "if_right": "a young adult with pain crises and cells pointed at both poles"
+     }
+    ],
+    "objective": "Utilize abnormal erythrocyte morphology to develop a differential diagnosis",
+    "slides": {
+     "stem": [
+      34,
+      35,
+      36
+     ],
+     "answer": [
+      10,
+      34
+     ],
+     "distractors": [
+      10,
+      10,
+      10,
+      28
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-app-01b/q04_fig.jpg",
+     "slide": 34,
+     "caption": "Teardrop cells: red cells with a single tapered tail."
+    }
+   ]
   },
   {
    "id": "heme-w01-app-01b-q05",
@@ -168,18 +339,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Ring forms inside red cells in a febrile child from western Africa are malaria parasites (Plasmodium). Inclusions are one of the smear features the session teaches to look for, and these rings sit inside the red cells rather than on top of them.</p><p>The parasite multiplies inside red cells and ruptures them on a cycle, which explains the periodic fevers. Infected and damaged cells are also removed by the spleen, which enlarges. The anemia is hemolytic and extrinsic to the red cell.</p>",
+    "html": "<p>Part of reading a smear is looking for <b>inclusions inside red cells</b>, and parasites are among the most important. <b>Malaria</b> (Plasmodium) appears as delicate blue <b>ring forms with one or two dark chromatin dots</b> inside the cell, and P. falciparum can also show banana-shaped gametocytes. The parasite multiplies inside red cells and ruptures them on a cycle, which causes <b>periodic fevers</b> and hemolysis, and the spleen enlarges as it clears infected and damaged cells. The red cells are normal; the injury comes from outside, so this is an <b>extrinsic hemolytic anemia</b>. This boy recently arrived from western Africa with fevers that come and go, icterus, a palpable spleen and rings inside his red cells. His anemia is from hemolysis of infected cells, not iron loss, failed DNA synthesis, a membrane defect or reduced globin.</p>",
     "table": null,
     "why": [
-     "Iron deficiency causes small pale cells without inclusions or fever.",
-     "Impaired DNA synthesis causes megaloblastic anemia without ring inclusions.",
-     "Membrane skeleton defects cause spherocytes or elliptocytes and are not acquired by travel.",
-     "Reduced globin synthesis causes thalassemia with target cells, not intracellular rings.",
+     "Iron deficiency makes small pale cells without fever, jaundice or inclusions.",
+     "Impaired DNA synthesis causes a megaloblastic anemia with large cells, not ring inclusions.",
+     "A membrane skeleton defect is inherited and gives spherocytes or elliptocytes, not parasites inside cells.",
+     "Reduced globin synthesis is thalassemia, with target cells and microcytosis, not intracellular rings.",
      ""
     ],
-    "takeaway": "Ring-shaped inclusions inside red cells in a febrile patient from an endemic area indicate malaria, an extrinsic cause of hemolysis.",
+    "takeaway": "Ring-shaped inclusions inside red cells in a febrile patient from an endemic area mean malaria, an extrinsic hemolytic anemia with cyclic fevers and splenomegaly.",
     "topic": "Intraerythrocytic parasites: malaria",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Iron deficiency makes small pale cells without fever, jaundice or inclusions.",
+      "if_right": "a microcytic anemia with pencil cells and gastrointestinal blood loss"
+     },
+     {
+      "choice": 1,
+      "why": "Impaired DNA synthesis causes a megaloblastic anemia with large cells, not ring inclusions.",
+      "if_right": "macro-ovalocytes and hypersegmented neutrophils with numb feet"
+     },
+     {
+      "choice": 2,
+      "why": "A membrane skeleton defect is inherited and gives spherocytes or elliptocytes, not parasites inside cells.",
+      "if_right": "lifelong spherocytes with gallstones and an affected parent"
+     },
+     {
+      "choice": 3,
+      "why": "Reduced globin synthesis is thalassemia, with target cells and microcytosis, not intracellular rings.",
+      "if_right": "a Mediterranean child with severe microcytic anemia and target cells"
+     }
+    ],
+    "objective": "Identify and distinguish on a morphologic basis, the abnormal features of erythrocytes in various disease states",
+    "slides": {
+     "stem": [
+      39
+     ],
+     "answer": [
+      6,
+      39
+     ],
+     "distractors": [
+      20,
+      21,
+      30,
+      31
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -198,18 +409,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A very low MCV with only mild anemia, a high red cell count, a normal RDW, target cells and a normal ferritin describe thalassemia trait. The marrow makes plenty of cells, but each one carries less hemoglobin because globin synthesis is reduced.</p><p>Iron deficiency is excluded by the normal ferritin, so iron and a bleeding workup are not needed. Hemoglobin electrophoresis characterizes the defect (for example, a raised hemoglobin A2 in beta-thalassemia trait) and avoids years of unnecessary iron therapy.</p>",
-    "table": null,
+    "html": "<p>When a CBC is microcytic, the first split is <b>iron deficiency versus thalassemia</b>, and the indices do much of the work. In iron deficiency the marrow is short of raw material, so it makes fewer cells, the sizes vary and the <b>RDW rises</b>. In thalassemia trait globin synthesis is reduced but the marrow is otherwise healthy, so it makes <b>plenty of small, uniform cells</b>: a very low MCV with only mild anemia, a <b>high red cell count</b> and a normal RDW. Target cells and basophilic stippling on the smear fit thalassemia as well. This man's MCV of 64 with a hemoglobin of 12.9, a red cell count of 6.3 million, a normal RDW and a <b>normal ferritin</b> rule out iron deficiency. The next step is hemoglobin electrophoresis to characterize the globin defect. Getting this right prevents years of iron pills and a needless bleeding workup.</p>",
+    "table": "<table><tr><th>Feature</th><th>Iron deficiency</th><th>Thalassemia trait</th></tr><tr><td>Anemia for the MCV</td><td>often marked</td><td>mild despite a very low MCV</td></tr><tr><td>Red cell count</td><td>low</td><td>normal or high</td></tr><tr><td>RDW</td><td>high</td><td>usually normal</td></tr><tr><td>Ferritin</td><td>low</td><td>normal</td></tr><tr><td>Smear</td><td>pale cells of mixed size, pencil cells</td><td>uniform microcytes, target cells, stippling</td></tr><tr><td>Next step</td><td>find the blood loss</td><td>hemoglobin electrophoresis</td></tr></table>",
     "why": [
-     "Iron would not help a patient with normal ferritin and could add to iron load over time.",
-     "Colonoscopy evaluates blood loss, and this patient is not iron deficient.",
-     "Intrinsic factor antibodies evaluate B12 deficiency, a macrocytic anemia.",
+     "Iron does nothing for a patient with a normal ferritin and only adds to the body's iron over time.",
+     "Colonoscopy looks for gut blood loss, and he is not iron deficient.",
+     "Intrinsic factor antibodies evaluate B12 deficiency, which causes a high, not low, MCV.",
      "",
-     "Phlebotomy treats iron overload, not a microcytic anemia."
+     "Phlebotomy removes excess iron or red cells, and he has neither iron overload nor polycythemia from a marrow disorder."
     ],
-    "takeaway": "Thalassemia trait shows marked microcytosis with mild anemia, a high red cell count, normal RDW and normal ferritin; confirm with hemoglobin electrophoresis.",
+    "takeaway": "A very low MCV with mild anemia, a high red cell count, normal RDW and normal ferritin points to thalassemia trait, confirmed by hemoglobin electrophoresis rather than treated with iron.",
     "topic": "Thalassemia trait versus iron deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Iron does nothing for a patient with a normal ferritin and only adds to the body's iron over time.",
+      "if_right": "a low ferritin with a high RDW and a low red cell count"
+     },
+     {
+      "choice": 1,
+      "why": "Colonoscopy looks for gut blood loss, and he is not iron deficient.",
+      "if_right": "an older adult with iron deficiency anemia and no obvious source of bleeding"
+     },
+     {
+      "choice": 2,
+      "why": "Intrinsic factor antibodies evaluate B12 deficiency, which causes a high, not low, MCV.",
+      "if_right": "a macrocytic anemia with hypersegmented neutrophils and numb feet"
+     },
+     {
+      "choice": 4,
+      "why": "Phlebotomy removes excess iron or red cells, and he has neither iron overload nor polycythemia from a marrow disorder.",
+      "if_right": "a very high ferritin with liver and heart iron loading"
+     }
+    ],
+    "objective": "Utilize abnormal erythrocyte morphology to develop a differential diagnosis",
+    "slides": {
+     "stem": [
+      24
+     ],
+     "answer": [
+      10,
+      12
+     ],
+     "distractors": [
+      20,
+      20,
+      21,
+      31
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -252,20 +503,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Fat malabsorption with steatorrhea and failure to thrive in an infant with almost no plasma cholesterol or triglycerides suggests abetalipoproteinemia, in which lipoproteins cannot be assembled to carry dietary fat.</p><p>Red cell membranes exchange lipids with plasma, so the abnormal plasma lipid environment changes the composition of the bilayer. The result is acanthocytes: dense cells with a few irregular, unevenly spaced spiny projections. Advanced liver disease produces similar spur cells by the same general mechanism.</p>",
-    "table": null,
+    "html": "<p>The red cell membrane is a lipid bilayer that <b>exchanges lipids with the plasma</b>, so when plasma lipids are abnormal, the membrane changes too. That is the mechanism behind <b>acanthocytes</b>: dense cells with a <b>few irregular, thorny projections of uneven length spaced unevenly around the cell</b>. Two settings produce them: <b>abetalipoproteinemia</b>, in which lipoproteins cannot be assembled to carry dietary fat, and advanced liver disease. In abetalipoproteinemia, fat cannot be absorbed, so infants present with greasy, foul-smelling stools and failure to thrive, and serum cholesterol and triglycerides are extremely low. This 3-month-old has exactly that triad of steatorrhea, poor growth and near-absent plasma lipids, with acanthocytes on the smear. The shape comes from the membrane's altered lipid content, not from antibody, shear, abnormal hemoglobin or failed DNA synthesis.</p>",
+    "table": "<table><tr><th>Cell</th><th>What it looks like</th><th>Typical cause</th></tr><tr><td>Hypochromic microcytes, pencil cells</td><td>small, pale, varied size</td><td>iron deficiency</td></tr><tr><td>Target cells</td><td>dark center, pale ring, dark rim</td><td>thalassemia, hemoglobin C</td></tr><tr><td>Spherocytes</td><td>small, round, dense, no central pallor</td><td>hereditary spherocytosis, warm autoimmune hemolysis</td></tr><tr><td>Acanthocytes</td><td>few irregular, unevenly spaced spicules</td><td>abetalipoproteinemia, liver disease</td></tr><tr><td>Schistocytes</td><td>helmet cells, triangles, fragments</td><td>TTP, DIC, heart valve prosthesis</td></tr><tr><td>Teardrop cells</td><td>single tapered tail</td><td>marrow fibrosis</td></tr><tr><td>Sickle cells</td><td>pointed ends at both poles</td><td>sickle cell disease</td></tr></table>",
     "why": [
-     "Antibody removal of membrane creates spherocytes.",
+     "Antibody-mediated membrane removal in the spleen makes smooth spherocytes, not spiny cells.",
      "",
-     "Shearing makes schistocytes, not cells with thorny projections.",
-     "Abnormal hemoglobin polymerization makes sickle cells.",
-     "Impaired thymidine synthesis causes macrocytes and megaloblasts."
+     "Shearing on fibrin strands tears cells into helmet cells and triangles, not intact cells with thorns.",
+     "Abnormal hemoglobin polymerization makes sickle cells with pointed ends.",
+     "Impaired thymidine synthesis makes large megaloblastic cells, not acanthocytes."
     ],
-    "takeaway": "Acanthocytes (irregular, unevenly spaced spicules) arise when abnormal plasma lipids alter the red cell membrane, as in abetalipoproteinemia or liver disease.",
+    "takeaway": "Acanthocytes (few, irregular, unevenly spaced spicules) form when abnormal plasma lipids change the red cell membrane, as in abetalipoproteinemia with fat malabsorption or in liver disease.",
     "topic": "Acanthocytes: abetalipoproteinemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antibody-mediated membrane removal in the spleen makes smooth spherocytes, not spiny cells.",
+      "if_right": "small round dense cells with a strongly positive direct antiglobulin test"
+     },
+     {
+      "choice": 2,
+      "why": "Shearing on fibrin strands tears cells into helmet cells and triangles, not intact cells with thorns.",
+      "if_right": "fragmented helmet cells with thrombocytopenia, fever and confusion"
+     },
+     {
+      "choice": 3,
+      "why": "Abnormal hemoglobin polymerization makes sickle cells with pointed ends.",
+      "if_right": "elongated cells with pointed ends at both poles and pain crises"
+     },
+     {
+      "choice": 4,
+      "why": "Impaired thymidine synthesis makes large megaloblastic cells, not acanthocytes.",
+      "if_right": "macro-ovalocytes and hypersegmented neutrophils from B12 or folate deficiency"
+     }
+    ],
+    "objective": "Utilize abnormal erythrocyte morphology to develop a differential diagnosis",
+    "slides": {
+     "stem": [
+      25
+     ],
+     "answer": [
+      10,
+      25
+     ],
+     "distractors": [
+      10,
+      10,
+      28,
+      21
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-app-01b/q07_fig.jpg",
+     "slide": 25,
+     "caption": "Acanthocytes: dense cells with a few irregular, unevenly spaced spiny projections."
+    }
+   ]
   },
   {
    "id": "heme-w01-app-01b-q08",
@@ -282,18 +579,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Fever, neurologic changes, purpura from a very low platelet count, and a hemolytic anemia with schistocytes and a negative antiglobulin test describe thrombotic thrombocytopenic purpura (TTP), a microangiopathic hemolytic anemia.</p><p>Platelet-rich microthrombi form in small vessels throughout the body, consuming platelets. Red cells forced past these strands are sliced into fragments, an extrinsic, intravascular hemolysis that releases hemoglobin and lactate dehydrogenase and uses up haptoglobin. The thrombi in the brain explain the headache and confusion.</p>",
-    "table": null,
+    "html": "<p>Red cells can be destroyed by an intrinsic defect or by something outside the cell, and <b>schistocytes</b> (helmet cells, triangles and other fragments) mark the outside, mechanical kind. In a <b>microangiopathic hemolytic anemia</b>, platelet-rich microthrombi form in small vessels, which uses up platelets, and red cells forced past the <b>platelet and fibrin strands</b> are sliced apart. Because the cells break inside vessels, <b>LDH rises and haptoglobin disappears</b>, and the marrow responds with polychromasia. Thrombotic thrombocytopenic purpura (TTP) is the classic example, and microthrombi in the brain explain its headache and confusion. This woman has fever, confusion, purpura from a platelet count of 14,000, schistocytes, high LDH, absent haptoglobin and a <b>negative direct antiglobulin test</b>, so antibody is not the cause. TTP is a medical emergency, which is why schistocytes with a falling platelet count deserve immediate attention.</p>",
+    "table": "<table><tr><th>Cell</th><th>What it looks like</th><th>Typical cause</th></tr><tr><td>Hypochromic microcytes, pencil cells</td><td>small, pale, varied size</td><td>iron deficiency</td></tr><tr><td>Target cells</td><td>dark center, pale ring, dark rim</td><td>thalassemia, hemoglobin C</td></tr><tr><td>Spherocytes</td><td>small, round, dense, no central pallor</td><td>hereditary spherocytosis, warm autoimmune hemolysis</td></tr><tr><td>Acanthocytes</td><td>few irregular, unevenly spaced spicules</td><td>abetalipoproteinemia, liver disease</td></tr><tr><td>Schistocytes</td><td>helmet cells, triangles, fragments</td><td>TTP, DIC, heart valve prosthesis</td></tr><tr><td>Teardrop cells</td><td>single tapered tail</td><td>marrow fibrosis</td></tr><tr><td>Sickle cells</td><td>pointed ends at both poles</td><td>sickle cell disease</td></tr></table>",
     "why": [
-     "Antibody-coated cell removal is autoimmune hemolysis, which would give spherocytes and a positive antiglobulin test.",
-     "Oxidant damage from G6PD deficiency causes bite cells, not schistocytes with thrombocytopenia.",
-     "Ineffective erythropoiesis destroys precursors in the marrow and would not cause schistocytes.",
-     "A weak membrane skeleton causes spherocytes or elliptocytes and does not consume platelets.",
+     "Splenic removal of antibody-coated cells is autoimmune hemolysis, which gives spherocytes and a positive antiglobulin test.",
+     "Oxidant damage from G6PD deficiency makes bite cells after a drug and does not consume platelets.",
+     "Ineffective erythropoiesis destroys precursors inside the marrow and does not make schistocytes or drop the platelets.",
+     "A weak membrane skeleton makes spherocytes or elliptocytes from birth and does not cause thrombocytopenia.",
      ""
     ],
-    "takeaway": "TTP causes microangiopathic hemolysis: schistocytes, thrombocytopenia, high LDH, low haptoglobin, negative antiglobulin test, often with fever and neurologic signs.",
+    "takeaway": "Schistocytes with thrombocytopenia, high LDH, absent haptoglobin and a negative antiglobulin test mean microangiopathic hemolysis, as in TTP, where red cells are sheared on platelet and fibrin strands.",
     "topic": "Schistocytes with neurologic signs: thrombotic thrombocytopenic purpura",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Splenic removal of antibody-coated cells is autoimmune hemolysis, which gives spherocytes and a positive antiglobulin test.",
+      "if_right": "spherocytes with a strongly positive direct antiglobulin test in a patient with lupus"
+     },
+     {
+      "choice": 1,
+      "why": "Oxidant damage from G6PD deficiency makes bite cells after a drug and does not consume platelets.",
+      "if_right": "bite cells and Heinz bodies after a sulfonamide"
+     },
+     {
+      "choice": 2,
+      "why": "Ineffective erythropoiesis destroys precursors inside the marrow and does not make schistocytes or drop the platelets.",
+      "if_right": "beta-thalassemia major with nucleated red cells and expanded marrow"
+     },
+     {
+      "choice": 3,
+      "why": "A weak membrane skeleton makes spherocytes or elliptocytes from birth and does not cause thrombocytopenia.",
+      "if_right": "lifelong spherocytes with splenomegaly and an affected parent"
+     }
+    ],
+    "objective": "Utilize abnormal erythrocyte morphology to develop a differential diagnosis",
+    "slides": {
+     "stem": [
+      27
+     ],
+     "answer": [
+      10,
+      19
+     ],
+     "distractors": [
+      10,
+      10,
+      31,
+      10
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -312,18 +649,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Severe lifelong microcytic anemia with hemolysis, target cells and many nucleated red cells in a Mediterranean child describes beta-thalassemia major. Without enough beta-globin, the unpaired alpha chains precipitate and destroy red cell precursors in the marrow (ineffective erythropoiesis), and the surviving cells are hemolyzed in the spleen.</p><p>The resulting anemia drives intense erythropoietin stimulation. The marrow expands to make more red cells, widening the bones of the skull and face, and erythroid precursors spill into the blood as nucleated red cells. Ineffective erythropoiesis is also one of the listed causes of secondary iron overload.</p>",
-    "table": null,
+    "html": "<p>In <b>beta-thalassemia major</b>, too little beta-globin leaves <b>unpaired alpha chains</b> that precipitate and destroy red cell precursors in the marrow, which is <b>ineffective erythropoiesis</b>, and the cells that do escape are hemolyzed in the spleen. The resulting severe anemia drives intense erythropoietin stimulation. The marrow responds by <b>expanding</b>, widening the bones of the skull and face, and erythroid precursors spill into the blood as <b>nucleated red cells</b>. Blood formation also moves into the spleen, which enlarges. This 3-year-old of Cypriot descent has lifelong severe anemia, an MCV of 60, icterus, splenomegaly, target cells, stippling, many nucleated red cells and prominent cheekbones and forehead. His facial bones are wide because the marrow inside them is working overtime to make up for cells it cannot finish.</p>",
+    "table": "<table><tr><th>Finding</th><th>Mechanism in beta-thalassemia major</th></tr><tr><td>Microcytosis, target cells</td><td>too little hemoglobin in each cell</td></tr><tr><td>Ineffective erythropoiesis</td><td>unpaired alpha chains destroy precursors in the marrow</td></tr><tr><td>Prominent facial bones</td><td>marrow expansion driven by erythropoietin</td></tr><tr><td>Nucleated red cells</td><td>precursors spill from a stressed marrow</td></tr><tr><td>Splenomegaly</td><td>hemolysis and extramedullary hematopoiesis</td></tr></table>",
     "why": [
-     "Transfusional iron loads the liver, heart and endocrine organs; it does not expand facial bones.",
+     "Transfusional iron loads the liver, heart and endocrine glands; it does not widen facial bones.",
      "",
-     "Plasma cell infiltration is myeloma, an adult disease.",
-     "Marrow fibrosis produces teardrop cells in older adults and does not enlarge the bones.",
-     "Antibody-coated red cells cause autoimmune hemolysis, not bone changes."
+     "Malignant plasma cell infiltration is multiple myeloma, a disease of older adults.",
+     "Marrow fibrosis makes teardrop cells in older adults and does not expand the bones.",
+     "Antibody-coated red cells cause autoimmune hemolysis with spherocytes, not bone changes."
     ],
-    "takeaway": "In beta-thalassemia major, ineffective erythropoiesis drives marrow expansion (prominent facial bones) and nucleated red cells in the blood.",
+    "takeaway": "In beta-thalassemia major, unpaired alpha chains cause ineffective erythropoiesis, and the anemia drives marrow expansion that widens facial bones and releases nucleated red cells.",
     "topic": "Beta-thalassemia major",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Transfusional iron loads the liver, heart and endocrine glands; it does not widen facial bones.",
+      "if_right": "heart failure and diabetes after years of transfusions without chelation"
+     },
+     {
+      "choice": 2,
+      "why": "Malignant plasma cell infiltration is multiple myeloma, a disease of older adults.",
+      "if_right": "an older adult with lytic bone lesions and a monoclonal protein"
+     },
+     {
+      "choice": 3,
+      "why": "Marrow fibrosis makes teardrop cells in older adults and does not expand the bones.",
+      "if_right": "a 60-year-old with teardrop cells, a massive spleen and a dry marrow tap"
+     },
+     {
+      "choice": 4,
+      "why": "Antibody-coated red cells cause autoimmune hemolysis with spherocytes, not bone changes.",
+      "if_right": "spherocytes with a positive direct antiglobulin test"
+     }
+    ],
+    "objective": "Utilize abnormal erythrocyte morphology to develop a differential diagnosis",
+    "slides": {
+     "stem": [
+      31,
+      32,
+      33
+     ],
+     "answer": [
+      31
+     ],
+     "distractors": [
+      31,
+      17,
+      34,
+      10
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -342,20 +720,68 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Automated analyzers count and size red cells by impedance: each particle passing an aperture produces a pulse proportional to its volume. When red cells stick together, each clump passes as one very large particle, so the red cell count falls and the MCV rises falsely. The MCHC (hemoglobin divided by hematocrit) then becomes impossibly high, above 40 g/dL, because the hemoglobin itself is measured correctly.</p><p>Clumping at room temperature in a patient with autoimmune disease suggests cold-reacting autoantibodies (cold agglutinins). Warming the sample to 37 C disperses the clumps and allows accurate indices.</p>",
-    "table": null,
+    "html": "<p>Automated analyzers count and size red cells by the <b>Coulter (impedance) principle</b>: cells drawn through a small aperture each displace saline and create a voltage pulse <b>proportional to their volume</b>. If red cells stick together, each clump passes as one very large particle, so the <b>red cell count falls and the MCV rises falsely</b>. Hemoglobin is measured on lysed blood, so it stays correct, and the hematocrit is calculated as RBC count times MCV. The MCHC (hemoglobin divided by hematocrit) then comes out <b>impossibly high, above 40</b>. Clumps on a room-temperature smear in a patient with an autoimmune disease suggest <b>cold-reacting antibodies (cold agglutinins)</b>. This woman's count of 1.6 million, MCV of 128 and MCHC of 44 with visible clumps fit that artifact, and warming the sample to body temperature breaks up the clumps so the indices can be measured accurately.</p>",
+    "table": "<table><tr><th>Index</th><th>How it is derived</th><th>What it tells you</th><th>Normal (men)</th></tr><tr><td>MCV</td><td>measured pulse size on the analyzer</td><td>cell size</td><td>82 to 96 fL</td></tr><tr><td>Hematocrit</td><td>RBC count times MCV</td><td>red cell volume fraction</td><td>39 to 49%</td></tr><tr><td>MCH</td><td>hemoglobin divided by RBC count</td><td>hemoglobin per cell</td><td>27 to 33 pg</td></tr><tr><td>MCHC</td><td>hemoglobin divided by hematocrit</td><td>hemoglobin concentration inside cells</td><td>33 to 37 g/dL</td></tr><tr><td>RDW</td><td>spread of cell sizes</td><td>anisocytosis</td><td>11.5 to 14.5</td></tr></table>",
     "why": [
-     "B12 deficiency raises the MCV but never produces an MCHC above 40 or visible clumps.",
-     "Spherocytosis raises the MCHC modestly, not to 44, and does not cause clumping.",
+     "B12 deficiency raises the MCV but never makes an MCHC above 40 or visible clumps.",
+     "Spherocytosis raises the MCHC only modestly and does not clump cells.",
      "",
-     "Iron overload does not change red cell counting.",
+     "Iron overload does not change how the analyzer counts or sizes cells.",
      "Platelet clumping falsely lowers the platelet count, not the red cell indices."
     ],
-    "takeaway": "Cold agglutinins clump red cells, which impedance counters read as single large cells: falsely low RBC count, high MCV and MCHC above 40; warming the sample corrects it.",
+    "takeaway": "Cold agglutinins clump red cells that impedance counters read as single large cells, giving a falsely low RBC count, high MCV and an MCHC above 40, corrected by warming the sample.",
     "topic": "Cold agglutinins and automated counts",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "B12 deficiency raises the MCV but never makes an MCHC above 40 or visible clumps.",
+      "if_right": "a high MCV with hypersegmented neutrophils and a normal MCHC"
+     },
+     {
+      "choice": 1,
+      "why": "Spherocytosis raises the MCHC only modestly and does not clump cells.",
+      "if_right": "an MCHC near 38 with dense spherocytes and a negative Coombs test"
+     },
+     {
+      "choice": 3,
+      "why": "Iron overload does not change how the analyzer counts or sizes cells.",
+      "if_right": "high ferritin with liver and heart iron after many transfusions"
+     },
+     {
+      "choice": 4,
+      "why": "Platelet clumping falsely lowers the platelet count, not the red cell indices.",
+      "if_right": "a falsely low platelet count with platelet clumps on an EDTA smear"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with hematologic disorders",
+    "slides": {
+     "stem": [
+      37,
+      38
+     ],
+     "answer": [
+      13,
+      11,
+      38
+     ],
+     "distractors": [
+      21,
+      10,
+      12,
+      14
+     ]
+    },
+    "deck": "01B Red Blood Cell Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-app-01b/q10_fig.jpg",
+     "slide": 38,
+     "caption": "Red cell agglutination: large irregular clumps of red cells on the smear."
+    }
+   ]
   }
  ]
 }

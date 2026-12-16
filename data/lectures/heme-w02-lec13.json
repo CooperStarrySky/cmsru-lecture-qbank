@@ -20,18 +20,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The tumor immunosurveillance hypothesis holds that malignant cells arise often in normal individuals but are kept in check by the immune system. If that is true, weakening immunity should let more cancers through.</p><p>Epidemiology bears this out: immunocompromised patients, including those with primary immunodeficiencies, AIDS, or transplant immunosuppression, have increased cancer risk. Experimental support comes from animals that reject syngeneic tumors after sensitization and from transfer of anti-tumor CD8+ T cells, which points to cell-mediated rather than antibody-mediated protection.</p>",
+    "html": "<p>The <b>tumor immunosurveillance hypothesis</b> holds that in normal people the <b>immune system restrains</b> the growth of tumor cells that arise all the time. Experimental support comes from animals: they can reject syngeneic tumors after sensitization, tumor-specific lymphocytes can be isolated from immunized animals, and immunity can be transferred with anti-tumor CD8+ T cells. The epidemiological support is that <b>immunocompromised people have more cancer</b>: kidney transplant recipients on immunosuppression, people with AIDS, and people with primary immunodeficiencies all show increased rates. Ehrlich's original idea was that this protection is <b>cellular</b> rather than antibody mediated. This registry shows exactly that pattern across three different causes of weakened T-cell function, which is the epidemiological case for surveillance. The excess of virus-linked cancers fits too, because viral proteins are tumor-specific antigens the immune system normally attacks.</p>",
     "table": null,
     "why": [
-     "Cancer occurs in immunocompetent people too; immunodeficiency raises risk, it is not required.",
+     "Transplant recipients and people with AIDS have acquired, not inherited, immune defects, and tumors also arise in immunocompetent people.",
      "",
-     "Tumors express recognizable antigens, which is why immune control is possible.",
-     "The lecture emphasizes that anti-tumor immunity is primarily cell-mediated.",
-     "The data compare immune status, and the cancer increase spans many tissues, not only the kidney."
+     "Many tumor antigens differ from self (mutated proteins, viral proteins), and the rise in cancer when immunity falls shows they are recognized.",
+     "Anti-tumor immunity is primarily cell mediated, and the drugs in this registry suppress T-cell function.",
+     "The pattern appears across three unrelated causes of immune weakness, not only in drug-treated kidneys, which points to lost immunity rather than direct mutagenesis."
     ],
-    "takeaway": "Increased cancer in immunocompromised patients (transplant, AIDS, primary immunodeficiency) supports tumor immunosurveillance, which is mainly cell-mediated.",
+    "takeaway": "Higher cancer rates in transplant recipients, AIDS and primary immunodeficiency support immunosurveillance: the immune system normally restrains developing tumors.",
     "topic": "Tumor immunosurveillance: evidence",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Transplant recipients and people with AIDS have acquired, not inherited, immune defects, and tumors also arise in immunocompetent people.",
+      "if_right": "the excess cancer were seen only in children with inherited immunodeficiency syndromes"
+     },
+     {
+      "choice": 2,
+      "why": "Many tumor antigens differ from self (mutated proteins, viral proteins), and the rise in cancer when immunity falls shows they are recognized.",
+      "if_right": "tumors arose at the same rate whether or not immunity was suppressed"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-tumor immunity is primarily cell mediated, and the drugs in this registry suppress T-cell function.",
+      "if_right": "cancer rates rose mainly in patients with isolated antibody deficiency"
+     },
+     {
+      "choice": 4,
+      "why": "The pattern appears across three unrelated causes of immune weakness, not only in drug-treated kidneys, which points to lost immunity rather than direct mutagenesis.",
+      "if_right": "the excess cancers were confined to the transplanted kidney and absent in AIDS"
+     }
+    ],
+    "objective": "Define the concept of tumor immune surveillance, and discuss examples of clinical and experimental evidence supporting it",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      5,
+      7
+     ],
+     "distractors": [
+      7,
+      10,
+      5,
+      7
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +90,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Tumor-specific antigens (TSAs) are restricted to tumor cells: products of mutated genes (mutated RAS, mutated p53, BCR-ABL, often called neoantigens) and proteins of oncogenic viruses (HPV E6 and E7, EBV EBNA-1).</p><p>Tumor-associated antigens (TAAs) are unmutated proteins also found in normal cells, in restricted tissues or developmental stages. Tyrosinase (normally in melanocytes) and cancer/testis antigens such as MAGE (normally in testis and placenta) are both TAAs, as are oncofetal antigens like CEA and AFP and overexpressed HER2.</p>",
-    "table": null,
+    "html": "<p>Tumor antigens fall into two groups. <b>Tumor-specific antigens (TSAs)</b> are restricted to tumor cells: <b>mutated</b> endogenous proteins (neoantigens) such as mutated p53, RAS or BCR-ABL, and proteins of <b>oncogenic viruses</b> such as HPV E6 and E7. <b>Tumor-associated antigens (TAAs)</b> are <b>unmutated</b> proteins that the tumor makes but that normal cells also make, in certain tissues or at certain developmental stages. Tyrosinase is a normal melanocyte enzyme overexpressed in melanoma, and cancer/testis antigens such as MAGE are normally made only in testis and placenta, so both are TAAs. In this catalog, antigen 1 (an HPV protein in cervical cancer cells) and antigen 4 (mutated p53 found only in the tumor) are the TSAs. The distinction is mutated or foreign versus normal but misplaced or overexpressed.</p>",
+    "table": "<table><tr><th>Category</th><th>Type</th><th>Examples</th></tr><tr><td>Tumor-specific (TSA)</td><td>Mutated oncogene or tumor suppressor products</td><td>RAS, beta-catenin, BCR-ABL, mutated p53</td></tr><tr><td>Tumor-specific (TSA)</td><td>Oncogenic virus products</td><td>HPV E6 and E7, EBV EBNA-1</td></tr><tr><td>Tumor-associated (TAA)</td><td>Unmutated, overexpressed oncogene product</td><td>HER2/Neu</td></tr><tr><td>Tumor-associated (TAA)</td><td>Genes silent in most normal tissue</td><td>Cancer/testis antigens (MAGE)</td></tr><tr><td>Tumor-associated (TAA)</td><td>Normal proteins of the cell of origin</td><td>Tyrosinase, gp100, MART; PSA; CD20</td></tr><tr><td>Tumor-associated (TAA)</td><td>Oncofetal antigens</td><td>CEA, alpha-fetoprotein</td></tr></table>",
     "why": [
-     "Cancer/testis antigens are normally expressed in testis and placenta, so they are tumor-associated.",
-     "Tyrosinase and cancer/testis antigens are unmutated proteins also present in some normal tissues, so they are tumor-associated.",
-     "Tyrosinase is an unmutated melanocyte protein, so it is tumor-associated.",
+     "Antigen 3 is a cancer/testis antigen, which is a normal unmutated protein expressed outside its usual tissues, so it is a TAA.",
+     "Tyrosinase and cancer/testis antigens are both unmutated normal proteins, so both are TAAs, not TSAs.",
+     "Tyrosinase is an unmutated melanocyte enzyme, which makes it a TAA even though melanoma overexpresses it.",
      "",
-     "Only two of the four are restricted to tumor cells."
+     "Two of the four (tyrosinase and the cancer/testis protein) are normal proteins also made by normal cells, so they are TAAs."
     ],
-    "takeaway": "Tumor-specific antigens come from mutated genes or oncogenic viruses; tumor-associated antigens are unmutated proteins shared with some normal tissues (tyrosinase, MAGE, CEA, AFP, HER2).",
+    "takeaway": "Tumor-specific antigens are mutated (neoantigens) or viral proteins found only in tumor; tumor-associated antigens are unmutated proteins also made by some normal cells.",
     "topic": "Tumor-specific versus tumor-associated antigens",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antigen 3 is a cancer/testis antigen, which is a normal unmutated protein expressed outside its usual tissues, so it is a TAA.",
+      "if_right": "antigen 3 were a mutated protein found in no normal tissue"
+     },
+     {
+      "choice": 1,
+      "why": "Tyrosinase and cancer/testis antigens are both unmutated normal proteins, so both are TAAs, not TSAs.",
+      "if_right": "the question asked which antigens are tumor-associated"
+     },
+     {
+      "choice": 2,
+      "why": "Tyrosinase is an unmutated melanocyte enzyme, which makes it a TAA even though melanoma overexpresses it.",
+      "if_right": "antigen 2 were a mutated form of tyrosinase seen only in the tumor"
+     },
+     {
+      "choice": 4,
+      "why": "Two of the four (tyrosinase and the cancer/testis protein) are normal proteins also made by normal cells, so they are TAAs.",
+      "if_right": "all four antigens were mutated or viral proteins absent from normal tissue"
+     }
+    ],
+    "objective": "Define and list examples of tumor-specific antigens (TSAs) and tumor-associated antigens (TAAs), and their main functional types. Understand the use of tumor antigens as clinical markers.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      10,
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      11
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +160,60 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Tumor cells shape their microenvironment to counter immune attack. They secrete immunoregulatory factors (IL-10, TGF-beta), recruit and drive differentiation of regulatory cells such as T-regs, M2-like tumor-associated macrophages and myeloid-derived suppressor cells (MDSCs), and create immunosuppressive metabolic conditions, for example IDO-1 depleting tryptophan.</p><p>These cells resemble those that normally resolve inflammation and repair tissue, and in the tumor they suppress immunity and promote angiogenesis, invasion and metastasis. In contrast, dense infiltration of T cells at the center and invasive margin of colorectal cancers correlates with better survival.</p>",
+    "html": "<p>Solid tumors contain a diverse <b>tumor microenvironment</b> of T cells, B cells, dendritic cells, macrophages, myeloid-derived suppressor cells and stromal cells, and some of these inhibit the tumor while others help it. Tumor cells actively reshape this environment to escape immunity. They secrete <b>immunoregulatory factors (IL-10, TGF-beta)</b>, recruit regulatory cells such as Tregs, <b>M2-like tumor-associated macrophages</b> and <b>MDSCs</b>, exclude cytotoxic T cells, and create immunosuppressive metabolism, for example <b>IDO-1</b> breaking down tryptophan. In colorectal cancer, many T cells at the center and invasive margin go with long-term survival, so few T cells is a poor sign. This tumor shows few T cells, M2-like macrophages, suppressive myeloid cells, IL-10, TGF-beta and IDO, which together are tumor-driven immune escape. That combination explains its rapid progression.</p>",
     "table": null,
     "why": [
      "",
-     "High T-cell infiltration predicts better survival; M2-like macrophages and MDSCs do the opposite.",
-     "Antigen loss is a separate escape mechanism and is not shown by these findings.",
-     "Complement-dependent cytotoxicity is an anti-tumor effector mechanism, not a source of suppressive cells.",
-     "The tumor is heavily infiltrated, just by the wrong cells."
+     "An effective response would show many cytotoxic T cells at the center and invasive margin, which this tumor lacks.",
+     "Nothing in the biopsy shows loss of antigens; these features are active suppression of the immune response.",
+     "Complement-dependent cytotoxicity kills tumor cells and does not generate suppressive macrophages, MDSCs or IL-10.",
+     "The tumor is full of immune cells; they are simply the suppressive kind."
     ],
-    "takeaway": "Tumors promote immune escape through IL-10, TGF-beta, IDO, T-regs, M2-like tumor-associated macrophages and MDSCs in the tumor microenvironment.",
+    "takeaway": "Tumors escape immunity by secreting IL-10 and TGF-beta, recruiting Tregs, M2-like macrophages and MDSCs, and using metabolic suppression such as IDO-1.",
     "topic": "Tumor microenvironment: immunosuppressive cells and factors",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "An effective response would show many cytotoxic T cells at the center and invasive margin, which this tumor lacks.",
+      "if_right": "biopsies showed dense cytotoxic T-cell infiltrates at the tumor center and invasive margin"
+     },
+     {
+      "choice": 2,
+      "why": "Nothing in the biopsy shows loss of antigens; these features are active suppression of the immune response.",
+      "if_right": "the tumor cells had stopped expressing the antigens that T cells recognize"
+     },
+     {
+      "choice": 3,
+      "why": "Complement-dependent cytotoxicity kills tumor cells and does not generate suppressive macrophages, MDSCs or IL-10.",
+      "if_right": "an antibody such as rituximab had been given and killed tumor cells through complement"
+     },
+     {
+      "choice": 4,
+      "why": "The tumor is full of immune cells; they are simply the suppressive kind.",
+      "if_right": "biopsies showed no immune cells of any type within or around the tumor"
+     }
+    ],
+    "objective": "Know the key types of immune system cells found in the tumor microenvironment, and discuss their significance.",
+    "slides": {
+     "stem": [
+      8,
+      16,
+      17
+     ],
+     "answer": [
+      16,
+      17
+     ],
+     "distractors": [
+      8,
+      17,
+      9,
+      8
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +232,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Therapeutic antibodies work in different ways. Rituximab (Patient 1) binds CD20 and depletes B cells by antibody-dependent cellular cytotoxicity (ADCC) and complement-dependent cytotoxicity. Trastuzumab (Patient 2) is a HER2 receptor antagonist that blocks growth signals.</p><p>Bevacizumab (Patient 3) binds vascular endothelial growth factor (VEGF), a soluble factor, preventing it from activating its receptor. This inhibits angiogenesis, starving the tumor of new blood vessels, oxygen and nutrients.</p>",
-    "table": null,
+    "html": "<p>Therapeutic monoclonal antibodies are <b>passive immunotherapy</b>, and they work in several different ways depending on their target. <b>Rituximab</b> binds CD20 on B cells and depletes them by ADCC and complement, so it is used for non-Hodgkin lymphoma. <b>Trastuzumab</b> binds HER2 and acts as a receptor antagonist that blocks growth signals in breast cancer. <b>Bevacizumab</b> binds the soluble growth factor <b>VEGF</b> and <b>inhibits angiogenesis</b>, and it is used in colon, kidney and other cancers. Other designs deliver a drug or radionuclide (conjugated antibodies) or tether T cells to tumor cells (bispecific antibodies). Patient 3's antibody binds a soluble factor rather than the tumor cell itself, and the factor relevant to metastatic colon cancer is VEGF, so it works by starving the tumor of new blood vessels.</p>",
+    "table": "<table><tr><th>Antibody</th><th>Target</th><th>How it works</th><th>Use</th></tr><tr><td>Rituximab</td><td>CD20 on B cells</td><td>Depletes cells by ADCC and complement</td><td>Non-Hodgkin lymphoma</td></tr><tr><td>Trastuzumab</td><td>HER2 receptor</td><td>Receptor antagonist, blocks growth signals</td><td>Breast cancer</td></tr><tr><td>Bevacizumab</td><td>Soluble VEGF</td><td>Inhibits angiogenesis</td><td>Colon, kidney, others</td></tr><tr><td>Bispecific antibodies</td><td>Two different antigens</td><td>Tether T cells to tumor cells</td><td>Various</td></tr><tr><td>Conjugated antibodies</td><td>Tumor antigen</td><td>Deliver a chemotherapy drug or radionuclide</td><td>Various</td></tr></table>",
     "why": [
      "",
-     "Receptor antagonism on the tumor describes trastuzumab against HER2.",
-     "Depletion by ADCC and complement describes rituximab against CD20.",
-     "PD-1 blockade describes checkpoint inhibitors such as nivolumab.",
-     "Two-armed tethering describes bispecific antibodies."
+     "Receptor antagonism on the tumor cell is how trastuzumab works, but Patient 3's antibody binds a soluble factor, not a cell-surface receptor.",
+     "Depletion by ADCC and complement requires binding to the tumor cell, which is how rituximab treats Patient 1.",
+     "PD-1 is a receptor on T cells, not a soluble growth factor, and blocking it is checkpoint inhibition.",
+     "Tethering T cells to tumor cells is the design of bispecific antibodies with two different V regions."
     ],
-    "takeaway": "Rituximab depletes CD20+ cells (ADCC, CDC); trastuzumab antagonizes HER2; bevacizumab neutralizes VEGF to block angiogenesis.",
+    "takeaway": "Bevacizumab neutralizes soluble VEGF to inhibit angiogenesis; rituximab depletes CD20+ cells by ADCC and complement; trastuzumab antagonizes HER2.",
     "topic": "Therapeutic antibodies: mechanisms",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Receptor antagonism on the tumor cell is how trastuzumab works, but Patient 3's antibody binds a soluble factor, not a cell-surface receptor.",
+      "if_right": "the antibody bound HER2 on breast cancer cells and blocked growth signaling"
+     },
+     {
+      "choice": 2,
+      "why": "Depletion by ADCC and complement requires binding to the tumor cell, which is how rituximab treats Patient 1.",
+      "if_right": "the antibody bound CD20 on lymphoma cells and recruited NK cells and complement"
+     },
+     {
+      "choice": 3,
+      "why": "PD-1 is a receptor on T cells, not a soluble growth factor, and blocking it is checkpoint inhibition.",
+      "if_right": "the antibody bound an inhibitory receptor on T cells to restore their activity"
+     },
+     {
+      "choice": 4,
+      "why": "Tethering T cells to tumor cells is the design of bispecific antibodies with two different V regions.",
+      "if_right": "the antibody had two binding sites, one for a T-cell molecule and one for a tumor antigen"
+     }
+    ],
+    "objective": "Discuss the immunological basis of cancer immunotherapy approaches: monoclonal antibodies; immune checkpoint inhibitors; cytokines and adjuvants; adoptive cell transfer therapy (focusing on CAR-T cells); cancer vaccines.",
+    "slides": {
+     "stem": [
+      21
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      21,
+      21,
+      27,
+      21
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +301,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Checkpoint receptors such as CTLA-4 and PD-1 help keep self-reactive T cells in check. Blocking them unleashes anti-tumor T cells but can also release responses against normal tissues.</p><p>The resulting immune-related adverse events are off-target, inflammatory and autoimmune, often organ-specific: colitis, thyroiditis, hepatitis, dermatitis and others, involving T-regs, Th17 cells and autoantibodies. Lymphocytic colitis plus hypothyroidism during combined checkpoint blockade fits this pattern, and combination therapy carries a higher rate than either drug alone.</p>",
+    "html": "<p>Checkpoint inhibitors work by <b>removing the brakes</b> (PD-1, PD-L1, CTLA-4, LAG3) that normally turn activated T cells off. Those same brakes also keep self-reactive responses in check, so releasing them produces <b>off-target immune-related adverse events</b>. These are <b>inflammatory and autoimmune</b>, often organ specific, and involve shifts in Tregs, Th17 cells and autoantibodies. They differ from CAR-T cytokine release syndrome, which is an on-target cytokine storm. This woman, responding well to combined anti-PD-1 and anti-CTLA-4, now has <b>colitis</b> with lymphocytic infiltration and negative infection workup plus a high TSH from <b>thyroid</b> involvement. Both are classic autoimmune inflammation from released T-cell restraint, and they are more common with combination checkpoint therapy.</p>",
     "table": null,
     "why": [
-     "Cytokine release syndrome is the on-target storm of CAR-T therapy, not organ-specific colitis and thyroiditis.",
-     "Checkpoint inhibitors do not typically cause neutropenia, and cultures are negative.",
-     "Direct epithelial toxicity is typical of cytotoxic chemotherapy, not antibodies that act on T cells.",
-     "Biopsy shows inflammation rather than tumor, and her tumor is responding.",
+     "Cytokine release from on-target killing describes CAR-T cytokine release syndrome, a systemic storm, not organ-specific colitis and hypothyroidism.",
+     "Checkpoint inhibitors are not myelosuppressive, and her stool studies and infection workup are negative.",
+     "Direct injury to dividing epithelium is a cytotoxic chemotherapy effect; colonoscopy here shows lymphocytic inflammation instead.",
+     "Her tumor is responding, and colitis with lymphocytic infiltrates plus a high TSH is inflammation, not metastasis.",
      ""
     ],
-    "takeaway": "Checkpoint inhibitors cause off-target, organ-specific autoimmune adverse events (colitis, thyroiditis, hepatitis) by removing T-cell restraint.",
+    "takeaway": "Checkpoint inhibitors cause organ-specific autoimmune adverse events, such as colitis and thyroiditis, because releasing T-cell brakes also releases self-reactive T cells.",
     "topic": "Checkpoint inhibitor immune-related adverse events",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cytokine release from on-target killing describes CAR-T cytokine release syndrome, a systemic storm, not organ-specific colitis and hypothyroidism.",
+      "if_right": "she had received CAR-T cells and developed fever, hypotension and high IL-6"
+     },
+     {
+      "choice": 1,
+      "why": "Checkpoint inhibitors are not myelosuppressive, and her stool studies and infection workup are negative.",
+      "if_right": "she had received cytotoxic chemotherapy and developed fever with a low neutrophil count"
+     },
+     {
+      "choice": 2,
+      "why": "Direct injury to dividing epithelium is a cytotoxic chemotherapy effect; colonoscopy here shows lymphocytic inflammation instead.",
+      "if_right": "she were on a cytotoxic drug such as 5-fluorouracil with mucositis and diarrhea"
+     },
+     {
+      "choice": 3,
+      "why": "Her tumor is responding, and colitis with lymphocytic infiltrates plus a high TSH is inflammation, not metastasis.",
+      "if_right": "biopsies of the colon and thyroid showed melanoma cells"
+     }
+    ],
+    "objective": "Discuss the immunological basis of cancer immunotherapy approaches: monoclonal antibodies; immune checkpoint inhibitors; cytokines and adjuvants; adoptive cell transfer therapy (focusing on CAR-T cells); cancer vaccines.",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      31,
+      28
+     ],
+     "distractors": [
+      24,
+      25,
+      25,
+      31
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +371,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>This is sipuleucel-T, a therapeutic cancer vaccine for hormone therapy-resistant prostate cancer. The patient's own antigen-presenting cells are activated and loaded with a prostate tumor antigen outside the body, then returned to present that antigen and prime an anti-tumor T-cell response.</p><p>It is active immunotherapy: the patient's immune system generates the response. Passive approaches such as antibodies or adoptive transfer of T cells instead provide the effector molecule or cell directly. Preventive vaccines (HPV, hepatitis B) differ again, since they prevent infections with oncogenic viruses.</p>",
-    "table": null,
+    "html": "<p>Cancer immunotherapy is either <b>passive</b>, giving ready-made effectors such as antibodies or transferred cells, or <b>active</b>, stimulating the patient's own immune system. <b>Cancer vaccines</b> are active: preventive vaccines such as HPV and HBV stop virus-driven cancers, and <b>therapeutic vaccines</b> try to <b>prime a response</b> against an existing tumor. <b>Sipuleucel-T</b> is the example for hormone therapy-resistant prostate cancer: the patient's blood mononuclear cells are collected, antigen-presenting cells are activated in the laboratory and loaded with <b>prostatic acid phosphatase (PAP)</b>, and the cells are reinfused. The loaded APCs then present the antigen to his T cells. This man's treatment matches that sequence exactly, so the goal is his own T-cell response against PAP, not direct killing by the infused cells.</p>",
+    "table": "<table><tr><th>Approach</th><th>Passive or active</th><th>Example</th></tr><tr><td>Therapeutic antibodies</td><td>Passive</td><td>Rituximab, trastuzumab, bevacizumab</td></tr><tr><td>Adoptive cell transfer</td><td>Passive</td><td>TIL therapy, CAR-T cells</td></tr><tr><td>Cytokines and adjuvants</td><td>Active</td><td>IFN, high-dose IL-2, imiquimod, BCG</td></tr><tr><td>Cancer vaccines</td><td>Active</td><td>HPV and HBV (preventive); sipuleucel-T (therapeutic)</td></tr><tr><td>Oncolytic viruses</td><td>Active</td><td>T-Vec in melanoma</td></tr><tr><td>Checkpoint inhibitors</td><td>Active</td><td>Anti-PD-1, anti-PD-L1, anti-CTLA-4, anti-LAG3</td></tr></table>",
     "why": [
-     "No antibody is given; the patient's antigen-presenting cells are reinfused.",
-     "Tumor-infiltrating lymphocyte therapy expands T cells from the tumor, not antigen-presenting cells from blood.",
-     "Checkpoint inhibitors are antibodies that block PD-1, PD-L1, CTLA-4 or LAG3.",
+     "No antibody is given; his own antigen-presenting cells are loaded with antigen and returned.",
+     "TIL therapy expands lymphocytes taken from the tumor itself, whereas here antigen-presenting cells from blood are loaded with an antigen.",
+     "Checkpoint inhibitors are blocking antibodies to PD-1, PD-L1 or CTLA-4, not reinfused cells.",
      "",
-     "Oncolytic viruses such as T-Vec infect and lyse tumor cells; no virus is used here."
+     "An oncolytic virus is an engineered virus that infects and lyses tumor cells, as T-Vec does in melanoma."
     ],
-    "takeaway": "Sipuleucel-T is a therapeutic vaccine: the patient's antigen-presenting cells are loaded with prostatic acid phosphatase and reinfused to prime anti-tumor T cells.",
+    "takeaway": "Sipuleucel-T is a therapeutic cancer vaccine: the patient's antigen-presenting cells are loaded with PAP and reinfused to prime his own T cells against prostate cancer.",
     "topic": "Therapeutic cancer vaccines: sipuleucel-T",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "No antibody is given; his own antigen-presenting cells are loaded with antigen and returned.",
+      "if_right": "he received an anti-tumor monoclonal antibody that recruits NK cells to prostate cells"
+     },
+     {
+      "choice": 1,
+      "why": "TIL therapy expands lymphocytes taken from the tumor itself, whereas here antigen-presenting cells from blood are loaded with an antigen.",
+      "if_right": "lymphocytes were isolated from his resected tumor, expanded and reinfused"
+     },
+     {
+      "choice": 2,
+      "why": "Checkpoint inhibitors are blocking antibodies to PD-1, PD-L1 or CTLA-4, not reinfused cells.",
+      "if_right": "he received an antibody that blocks PD-1 on his T cells"
+     },
+     {
+      "choice": 4,
+      "why": "An oncolytic virus is an engineered virus that infects and lyses tumor cells, as T-Vec does in melanoma.",
+      "if_right": "an engineered herpes virus were injected into his tumors to lyse them"
+     }
+    ],
+    "objective": "Discuss the immunological basis of cancer immunotherapy approaches: monoclonal antibodies; immune checkpoint inhibitors; cytokines and adjuvants; adoptive cell transfer therapy (focusing on CAR-T cells); cancer vaccines.",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33,
+      20
+     ],
+     "distractors": [
+      21,
+      22,
+      28,
+      26
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +441,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>An oncofetal protein of fetal liver and yolk sac origin, elevated with a germ cell tumor, is alpha-fetoprotein (AFP), a tumor-associated antigen.</p><p>Many tumor antigens do not drive protective immune responses but are useful clinically. Secreted or shed antigens measured in serum (AFP for liver and germ cell tumors, CEA for colorectal cancer, PSA for prostate, CA125 for ovarian) help with diagnosis, staging, monitoring response to therapy and detecting recurrence, exactly as the falling and then rising AFP did here.</p>",
+    "html": "<p>Some tumor antigens do not drive useful immune responses but serve as <b>clinical markers</b> for diagnosis, staging, monitoring response and screening. Secreted or shed markers are measured in serum: CEA for colorectal cancer, <b>alpha-fetoprotein (AFP)</b> for liver and <b>germ cell tumors</b>, PSA for prostate cancer, immunoglobulin for myeloma, and CA125 for ovarian cancer. AFP and CEA are <b>oncofetal antigens</b>, tumor-associated antigens normally made during fetal development. In this man a testicular mass raised the marker, removal of the tumor brought it to normal, and its later rise came before imaging found a retroperitoneal mass. That is the marker doing its main job, <b>monitoring for recurrence</b> after treatment. A marker that falls with treatment and rises with relapse lets recurrence be detected early.</p>",
     "table": null,
     "why": [
-     "PSA is a prostate marker, not a germ cell marker, and serum markers are not used to target T cells.",
-     "CEA is mainly a colorectal marker; neuroendocrine tumors are identified by stains such as synaptophysin.",
-     "MAGE is a cancer/testis antigen; checkpoint inhibitors target T-cell receptors, not tumor antigens.",
-     "CD20 is a B-cell surface antigen targeted by rituximab, not a serum marker of testicular tumors.",
+     "PSA is a marker of prostate carcinoma, not a testicular germ cell tumor, and it is not an oncofetal protein.",
+     "CEA is an oncofetal marker mainly for colorectal cancer, and neuroendocrine tumors are identified by staining such as synaptophysin.",
+     "MAGE is a cancer/testis antigen recognized by T cells in melanoma, not a serum marker of testicular tumors.",
+     "CD20 is a cell-surface antigen of B-cell lymphoma targeted by rituximab, not a secreted serum marker.",
      ""
     ],
-    "takeaway": "Shed tumor antigens such as AFP (germ cell, liver), CEA, PSA and CA125 serve as serum markers for diagnosis, monitoring response and detecting recurrence.",
+    "takeaway": "Serum tumor markers such as alpha-fetoprotein (germ cell and liver tumors) fall after effective treatment and rise again at recurrence, so they are used for monitoring.",
     "topic": "Tumor antigens as clinical markers",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "PSA is a marker of prostate carcinoma, not a testicular germ cell tumor, and it is not an oncofetal protein.",
+      "if_right": "a man treated for prostate cancer had a rising serum level after prostatectomy"
+     },
+     {
+      "choice": 1,
+      "why": "CEA is an oncofetal marker mainly for colorectal cancer, and neuroendocrine tumors are identified by staining such as synaptophysin.",
+      "if_right": "a patient treated for colorectal cancer had a rising serum marker during follow-up"
+     },
+     {
+      "choice": 2,
+      "why": "MAGE is a cancer/testis antigen recognized by T cells in melanoma, not a serum marker of testicular tumors.",
+      "if_right": "the question asked about an antigen in melanoma that T cells can target"
+     },
+     {
+      "choice": 3,
+      "why": "CD20 is a cell-surface antigen of B-cell lymphoma targeted by rituximab, not a secreted serum marker.",
+      "if_right": "a patient with B-cell non-Hodgkin lymphoma were being treated with a depleting antibody"
+     }
+    ],
+    "objective": "Define and list examples of tumor-specific antigens (TSAs) and tumor-associated antigens (TAAs), and their main functional types. Understand the use of tumor antigens as clinical markers.",
+    "slides": {
+     "stem": [
+      11,
+      13
+     ],
+     "answer": [
+      13
+     ],
+     "distractors": [
+      11,
+      13,
+      11,
+      21
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +511,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>CD8+ cytotoxic T lymphocytes recognize tumor peptides only when presented on MHC class I. Down-regulating MHC (along with target antigens and costimulatory molecules) is one of the listed ways tumors escape the immune system, so the trained T cells can no longer see the tumor even though the antigen is still inside.</p><p>Natural killer (NK) cells, an innate anti-tumor effector, do not need MHC to recognize their targets, and loss of MHC class I removes an inhibitory signal that normally restrains them. NK cells are therefore the effector best placed to attack MHC class I-negative tumor cells.</p>",
+    "html": "<p>Anti-tumor immunity is <b>primarily cell mediated</b>, and its two main killers work in complementary ways. <b>CD8+ cytotoxic T cells</b> recognize a tumor peptide only when it is presented on <b>MHC class I</b>, so they need the tumor to keep displaying that molecule. Tumors evade them through immunoediting, for example by <b>downregulating target antigens, MHC</b> and costimulatory molecules. <b>Natural killer cells</b> kill tumor cells without that MHC-restricted recognition, which makes them the backup when MHC class I is lost. In this relapse the mutated protein is still there, but the cells have almost stopped expressing MHC class I, so the transferred T cells can no longer see it. NK cytotoxicity is the remaining mechanism that can still destroy these cells.</p>",
     "table": null,
     "why": [
-     "CD8+ T cells need peptide presented on MHC class I, which these cells have lost.",
-     "Regulatory T cells suppress anti-tumor responses rather than killing tumor cells.",
+     "These T cells recognize the mutated protein only on MHC class I, which the relapsed cells have almost stopped expressing.",
+     "Regulatory T cells suppress anti-tumor responses and are part of how tumors escape, not how they are killed.",
      "",
-     "M2-like tumor-associated macrophages are immunoregulatory and pro-tumoral.",
-     "Myeloid-derived suppressor cells suppress immune responses and support tumor growth."
+     "M2-like tumor-associated macrophages are immunoregulatory cells that promote tumor growth, angiogenesis and invasion.",
+     "Myeloid-derived suppressor cells suppress T-cell responses and help the tumor, rather than killing it."
     ],
-    "takeaway": "Tumors evade CD8+ T cells by down-regulating MHC class I, which leaves them vulnerable to NK cells.",
+    "takeaway": "Tumors that lose MHC class I escape CD8+ T cells, but natural killer cells can still kill them without MHC-restricted recognition.",
     "topic": "Immune evasion: MHC class I loss and NK cells",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "These T cells recognize the mutated protein only on MHC class I, which the relapsed cells have almost stopped expressing.",
+      "if_right": "the relapsed cells still expressed MHC class I but had lost the mutated antigen's costimulation"
+     },
+     {
+      "choice": 1,
+      "why": "Regulatory T cells suppress anti-tumor responses and are part of how tumors escape, not how they are killed.",
+      "if_right": "the question asked which cells tumors recruit to suppress immunity"
+     },
+     {
+      "choice": 3,
+      "why": "M2-like tumor-associated macrophages are immunoregulatory cells that promote tumor growth, angiogenesis and invasion.",
+      "if_right": "the question asked which infiltrating cells promote tumor progression"
+     },
+     {
+      "choice": 4,
+      "why": "Myeloid-derived suppressor cells suppress T-cell responses and help the tumor, rather than killing it.",
+      "if_right": "the question asked which immature myeloid cells suppress T-cell proliferation in the tumor"
+     }
+    ],
+    "objective": "Describe the basic mechanisms of anti-tumor immunity, focusing on the activity of cytotoxic T cells and NK cells.",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      9,
+      17
+     ],
+     "distractors": [
+      17,
+      17,
+      16,
+      16
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,20 +581,66 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Chimeric antigen receptor (CAR) T cells carry a receptor built from antibody variable regions plus T-cell signaling domains, so they recognize their target (here CD19) directly, without MHC presentation. Once infused, they attack the leukemia cells.</p><p>Massive activation of CAR-T cells and macrophages can cause cytokine release syndrome, a systemic inflammatory response with fever, myalgia, tachycardia, and in severe cases neurologic symptoms, shock and organ failure. Management moves from supportive care to tocilizumab, an antibody against the IL-6 receptor.</p>",
+    "html": "<p><b>CAR-T cell therapy</b> is adoptive cell transfer with engineered T cells. The <b>chimeric antigen receptor</b> joins the <b>variable regions of an antibody</b> against a tumor antigen, such as CD19 or BCMA, to intracellular T-cell signaling domains. The patient's own blood T cells are transduced with a viral vector carrying the CAR and reinfused, where they attack cancer cells; several are approved for lymphoid malignancies. Its main immune-related adverse event is <b>cytokine release syndrome</b>, an on-target cytokine storm from activated T cells and macrophages that causes fever, myalgia, tachycardia and can progress to shock, neurologic symptoms and organ failure. Management moves from symptomatic care to the <b>anti-IL-6 receptor antibody tocilizumab</b>. This man has fever of 40 C, hypotension and a high IL-6 four days after anti-CD19 CAR-T cells, so blocking IL-6 signaling is the treatment.</p>",
     "table": null,
     "why": [
-     "Ipilimumab blocks CTLA-4 and would further activate T cells.",
-     "Rituximab depletes CD20+ B cells and does not treat cytokine storm.",
-     "High-dose IL-2 expands and activates T and NK cells, worsening inflammation.",
+     "Ipilimumab blocks CTLA-4 and would release more T-cell activity, worsening an already excessive immune response.",
+     "Rituximab depletes CD20+ B cells and does nothing to block the cytokines driving this syndrome.",
+     "High-dose IL-2 expands and activates T cells and NK cells, which would add to the cytokine storm.",
      "",
-     "G-CSF stimulates neutrophil production and has no role in cytokine storm."
+     "G-CSF treats chemotherapy-induced neutropenia and does not counter IL-6-driven inflammation."
     ],
-    "takeaway": "CAR-T cells use antibody-derived variable regions to recognize antigens such as CD19 without MHC; cytokine release syndrome is treated with the anti-IL-6 receptor antibody tocilizumab.",
+    "takeaway": "CAR-T cells (antibody V regions joined to T-cell signaling domains) can cause cytokine release syndrome, which is treated with the anti-IL-6 receptor antibody tocilizumab.",
     "topic": "CAR-T cells: design and cytokine release syndrome",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ipilimumab blocks CTLA-4 and would release more T-cell activity, worsening an already excessive immune response.",
+      "if_right": "the goal were to boost priming of new tumor-specific T cells in melanoma"
+     },
+     {
+      "choice": 1,
+      "why": "Rituximab depletes CD20+ B cells and does nothing to block the cytokines driving this syndrome.",
+      "if_right": "the patient had a CD20-positive B-cell non-Hodgkin lymphoma needing antibody therapy"
+     },
+     {
+      "choice": 2,
+      "why": "High-dose IL-2 expands and activates T cells and NK cells, which would add to the cytokine storm.",
+      "if_right": "the patient had metastatic renal cell carcinoma or melanoma needing cytokine therapy"
+     },
+     {
+      "choice": 4,
+      "why": "G-CSF treats chemotherapy-induced neutropenia and does not counter IL-6-driven inflammation.",
+      "if_right": "the patient had severe neutropenia after cytotoxic chemotherapy"
+     }
+    ],
+    "objective": "Discuss the immunological basis of cancer immunotherapy approaches: monoclonal antibodies; immune checkpoint inhibitors; cytokines and adjuvants; adoptive cell transfer therapy (focusing on CAR-T cells); cancer vaccines.",
+    "slides": {
+     "stem": [
+      23,
+      24
+     ],
+     "answer": [
+      24
+     ],
+     "distractors": [
+      27,
+      21,
+      25,
+      25
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec13/q09_fig.jpg",
+     "slide": 23,
+     "caption": "A chimeric antigen receptor joins antibody-derived variable regions (outside the cell) to T-cell signaling domains (inside)."
+    }
+   ]
   },
   {
    "id": "heme-w02-lec13-q10",
@@ -290,20 +657,65 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Activated T cells express inhibitory checkpoint receptors that turn them off. CTLA-4 acts mainly at the T cell to antigen-presenting cell interaction in lymph nodes, where it competes with CD28 for B7 and dampens priming. Blocking it (ipilimumab) increases activation and expansion of new T cells.</p><p>PD-1 acts at the effector T cell to tumor cell interaction inside the tumor, where tumor cells display PD-L1. Blocking PD-1 (nivolumab) or PD-L1 restores the activity of T cells already at the tumor. LAG3 is another inhibitory co-receptor with an approved blocking antibody.</p>",
-    "table": null,
+    "html": "<p>Activated T cells carry <b>checkpoint receptors</b> that switch them off, and tumors exploit these to suppress anti-tumor responses. <b>CTLA-4</b> binds <b>B7 on antigen-presenting cells</b> and acts at the T cell and APC synapse, mainly in the <b>draining lymph node</b>, where new T-cell responses are primed. <b>PD-1</b> binds <b>PD-L1 or PD-L2 on tumor cells</b> and acts at the synapse between an effector T cell and its tumor target, <b>inside the tumor</b>. Checkpoint inhibitors are blocking antibodies that prevent these signals from turning off activated T cells. In this mouse model, blocking X boosts priming and expansion in the lymph node, which is CTLA-4, and blocking Y restores killing by already-activated T cells in a tumor that expresses its ligand, which is PD-1. Ipilimumab targets CTLA-4 and nivolumab targets PD-1, and combining them works on both steps.</p>",
+    "table": "<table><tr><th></th><th>CTLA-4</th><th>PD-1</th></tr><tr><td>Ligand</td><td>B7 on antigen-presenting cells</td><td>PD-L1 or PD-L2 on tumor cells (and APCs)</td></tr><tr><td>Where it acts</td><td>T cell and APC synapse, mainly in the draining lymph node</td><td>Effector T cell and tumor cell synapse, in the tumor</td></tr><tr><td>Effect of blocking it</td><td>More priming and expansion of new T cells</td><td>Restores killing by already-activated T cells</td></tr><tr><td>Blocking antibody</td><td>Ipilimumab</td><td>Nivolumab (anti-PD-L1 antibodies also exist)</td></tr></table>",
     "why": [
-     "The locations are reversed: CTLA-4 acts in the lymph node and PD-1 in the tumor.",
+     "This reverses the two receptors: PD-1 acts on effector T cells in the tumor, and CTLA-4 acts during priming in the lymph node.",
      "",
-     "CD28 is stimulatory, and blocking it would not restore killing in the tumor.",
-     "CD28 is the stimulatory partner of B7, not an inhibitory checkpoint.",
-     "PD-L1 is the ligand on tumor cells, not a T-cell receptor acting in the lymph node."
+     "CD28 is the stimulatory receptor for B7, so blocking it would reduce T-cell activation rather than restore killing.",
+     "CD28 is a costimulatory receptor, not a checkpoint, so blocking it would weaken priming in the node.",
+     "PD-L1 is a ligand on tumor cells, not a lymph node priming checkpoint, and LAG3 is a separate inhibitory co-receptor."
     ],
-    "takeaway": "CTLA-4 inhibits T-cell priming at the APC interaction in lymph nodes; PD-1 inhibits effector T cells at the tumor cell interaction.",
+    "takeaway": "CTLA-4 inhibits T-cell priming by APCs in the lymph node, while PD-1 inhibits effector T cells at the tumor cell synapse; blocking each releases a different step.",
     "topic": "Checkpoint receptors: CTLA-4 versus PD-1",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "This reverses the two receptors: PD-1 acts on effector T cells in the tumor, and CTLA-4 acts during priming in the lymph node.",
+      "if_right": "blocking X restored killing inside the tumor and blocking Y boosted priming in the node"
+     },
+     {
+      "choice": 2,
+      "why": "CD28 is the stimulatory receptor for B7, so blocking it would reduce T-cell activation rather than restore killing.",
+      "if_right": "blocking Y reduced T-cell activation because the costimulatory signal was lost"
+     },
+     {
+      "choice": 3,
+      "why": "CD28 is a costimulatory receptor, not a checkpoint, so blocking it would weaken priming in the node.",
+      "if_right": "blocking X lowered priming of new T cells by removing costimulation"
+     },
+     {
+      "choice": 4,
+      "why": "PD-L1 is a ligand on tumor cells, not a lymph node priming checkpoint, and LAG3 is a separate inhibitory co-receptor.",
+      "if_right": "blocking X acted on tumor cells' PD-1 ligand and Y were another inhibitory co-receptor"
+     }
+    ],
+    "objective": "Discuss the immunological basis of cancer immunotherapy approaches: monoclonal antibodies; immune checkpoint inhibitors; cytokines and adjuvants; adoptive cell transfer therapy (focusing on CAR-T cells); cancer vaccines.",
+    "slides": {
+     "stem": [
+      27
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      27,
+      27,
+      27,
+      28
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec13/q10_fig.jpg",
+     "slide": 27,
+     "caption": "CTLA-4 binds B7 on antigen-presenting cells in the lymph node; PD-1 binds PD-L1 or PD-L2 on tumor cells. Both send an inhibitory signal (marked with a minus sign) to the T cell."
+    }
+   ]
   },
   {
    "id": "heme-w02-lec13-q11",
@@ -320,18 +732,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Mutations in tumor genes produce altered proteins, the neoantigens that make up tumor-specific antigens. The more mutations a tumor carries, the more neoantigens are available for T cells to recognize.</p><p>High tumor mutational burden (above about 10 mutations per megabase) and microsatellite instability correlate with a positive response to immunotherapy such as checkpoint inhibitors. Checkpoint blockade works by releasing T cells, so it helps most when there are many targets for those T cells to attack.</p>",
+    "html": "<p>T cells recognize tumors through antigens, and the best tumor-specific antigens are <b>neoantigens</b> made by mutations in the tumor's own genes. The more mutations a tumor carries, the more neoantigens it can display and the more targets reactive T cells have. Sequencing is now routine to measure <b>tumor mutational burden (TMB)</b>, and a <b>high TMB (more than 10 mutations per megabase)</b> and <b>microsatellite instability</b> correlate with response to immunotherapy such as checkpoint inhibitors. A checkpoint inhibitor only works if there are T cells able to recognize the tumor once the brake is released. Tumor 1, with mismatch repair deficiency, microsatellite instability and about 45 mutations per megabase, is far above that threshold, while Tumor 2 at 3 per megabase is not. Low immunogenicity is itself a listed cause of no response to checkpoint blockade.</p>",
     "table": null,
     "why": [
-     "Fewer mutations means fewer neoantigens and usually a weaker response to checkpoint blockade.",
-     "Intact mismatch repair does not predict a better response; the low mutation count predicts a worse one.",
+     "Fewer mutations mean fewer neoantigens for T cells to recognize, which predicts a weaker response to checkpoint blockade.",
+     "Intact repair means a low mutational burden, and low tumor immunogenicity is a cause of no response to checkpoint inhibitors.",
      "",
-     "Anti-PD-1 antibodies act on T cells, not directly on dividing tumor cells.",
-     "Colorectal tumors express antigens, and mismatch repair-deficient ones express many."
+     "Anti-PD-1 antibodies do not kill tumor cells directly; they release T cells, which need neoantigens to recognize the tumor.",
+     "Colorectal cancers express tumor antigens, and mismatch repair deficient ones carry many neoantigens."
     ],
-    "takeaway": "High tumor mutational burden and microsatellite instability predict response to checkpoint inhibitors because they generate more neoantigens.",
+    "takeaway": "High tumor mutational burden and microsatellite instability predict response to checkpoint inhibitors because more mutations create more neoantigens for T cells.",
     "topic": "Tumor mutational burden and response to immunotherapy",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Fewer mutations mean fewer neoantigens for T cells to recognize, which predicts a weaker response to checkpoint blockade.",
+      "if_right": "the question asked which tumor has fewer potential targets for an immune response"
+     },
+     {
+      "choice": 1,
+      "why": "Intact repair means a low mutational burden, and low tumor immunogenicity is a cause of no response to checkpoint inhibitors.",
+      "if_right": "the question asked which tumor is likely to be poorly immunogenic"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-PD-1 antibodies do not kill tumor cells directly; they release T cells, which need neoantigens to recognize the tumor.",
+      "if_right": "the drug were a cytotoxic agent that kills rapidly dividing cells"
+     },
+     {
+      "choice": 4,
+      "why": "Colorectal cancers express tumor antigens, and mismatch repair deficient ones carry many neoantigens.",
+      "if_right": "neither tumor carried any mutated or tumor-associated protein"
+     }
+    ],
+    "objective": "Discuss the immunological basis of cancer immunotherapy approaches: monoclonal antibodies; immune checkpoint inhibitors; cytokines and adjuvants; adoptive cell transfer therapy (focusing on CAR-T cells); cancer vaccines.",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34,
+      10
+     ],
+     "distractors": [
+      34,
+      30,
+      34,
+      10
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -350,18 +802,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Tumors evolve under pressure from the immune system, a process called tumor immunoediting. Cells that are recognized are eliminated, and any variant that loses its target antigen, or its MHC molecules, survives and grows. That is the escape phase.</p><p>The slides list loss of tumor antigen expression among the causes of an initial response followed by relapse on checkpoint inhibitors, alongside upregulation of other co-inhibitory molecules and T-cell exhaustion. Low immunogenicity, by contrast, explains failure to respond at all.</p>",
+    "html": "<p>Tumors and the immune system shape each other in a process called <b>tumor immunoediting</b>: the immune response kills the cells it can recognize, and the survivors are those that <b>evolve to escape</b>. Escape routes include <b>epitope mutation and down-regulation of target antigens</b>, loss of MHC and costimulatory molecules, and upregulation of other inhibitory molecules. With checkpoint inhibitors this shows up as three patterns: no response, long-term remission, or an <b>initial response followed by relapse</b>. Loss of tumor antigen expression is one of the listed causes of that relapse. In this patient the original tumor expressed the mutated antigen recognized by the dominant T-cell clone, the regrowing lesion no longer does, and the relapse came after 14 months of response. The T cells selected for variants they cannot see.</p>",
     "table": null,
     "why": [
-     "Tumor-specific antibodies do not block T-cell killing in this way; the finding is loss of the antigen itself.",
-     "Low immunogenicity explains no initial response, but this tumor responded for 14 months.",
-     "Cytokine release syndrome is a CAR-T toxicity, not a mechanism of relapse.",
-     "Checkpoint antibodies do not typically suppress the marrow, and myelosuppression would not explain antigen loss.",
+     "Antibodies blocking T cells is not a resistance mechanism shown here; the change found is loss of the antigen itself.",
+     "Low baseline immunogenicity predicts no response at all, but this tumor responded deeply for 14 months.",
+     "Cytokine release is a CAR-T adverse event, and the patient received an anti-PD-1 antibody, not CAR-T cells.",
+     "Anti-PD-1 antibodies are not myelosuppressive, and low blood counts would not make a lesion lose its antigen.",
      ""
     ],
-    "takeaway": "Tumor immunoediting selects variants that lose antigen or MHC expression, a cause of relapse after an initial response to immunotherapy.",
+    "takeaway": "Immunoediting selects tumor variants that escape recognition, for example by losing the targeted antigen, which explains relapse after an initial response to checkpoint blockade.",
     "topic": "Tumor immunoediting and acquired resistance",
-    "subject": "Immunology"
+    "subject": "Immunology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antibodies blocking T cells is not a resistance mechanism shown here; the change found is loss of the antigen itself.",
+      "if_right": "the relapsed lesion still expressed the antigen but T cells were blocked by a soluble factor"
+     },
+     {
+      "choice": 1,
+      "why": "Low baseline immunogenicity predicts no response at all, but this tumor responded deeply for 14 months.",
+      "if_right": "the tumor never shrank on anti-PD-1 from the start"
+     },
+     {
+      "choice": 2,
+      "why": "Cytokine release is a CAR-T adverse event, and the patient received an anti-PD-1 antibody, not CAR-T cells.",
+      "if_right": "the patient had received CAR-T cells and developed fever, hypotension and organ failure"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-PD-1 antibodies are not myelosuppressive, and low blood counts would not make a lesion lose its antigen.",
+      "if_right": "the patient had received cytotoxic chemotherapy and developed severe cytopenias"
+     }
+    ],
+    "objective": "Understand the interaction between tumors and the immune system, describing basic mechanisms of tumor immune evasion",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      18,
+      30
+     ],
+     "distractors": [
+      30,
+      30,
+      24,
+      30
+     ]
+    },
+    "deck": "13 Tumor Immunology",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

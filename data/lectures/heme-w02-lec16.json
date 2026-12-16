@@ -20,18 +20,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The features the lecture lists for transformation of CML are increased blasts in blood, marrow or tissue, basophils above 20%, a falling or rising platelet count, an increasing white count and spleen size, and clonal cytogenetic evolution. She has all of them.</p><p>Chronic phase lasts roughly 2 to 8 years or longer. Additional chromosomal changes on top of the Philadelphia chromosome drive the clone toward the accelerated and then blast phase, which behaves like acute leukemia. Stopping the tyrosine kinase inhibitor allowed the clone to expand and evolve.</p>",
+    "html": "<p>Most patients with CML are diagnosed in the <b>chronic phase</b>, which lasts 2 to 8 or more years. Over time the clone picks up <b>additional chromosomal changes</b> on top of the Philadelphia chromosome, and this <b>clonal cytogenetic evolution</b> drives the disease into the <b>accelerated or blast phase</b>. The signs of transformation are increasing blasts in the blood, marrow or tissues, <b>basophils above 20%</b>, platelets that fall (or rise sharply), and a rising white count with a growing spleen. Eradicating the clone with a tyrosine kinase inhibitor is what holds patients in chronic phase. This woman stopped her daily medication, and now has fever, bone pain, a larger spleen, 24% basophils, more blasts, platelets of 60,000 and new karyotype changes. Every one of those findings is on the list of transformation criteria, so her CML has progressed.</p>",
     "table": null,
     "why": [
-     "Teardrop cells and fibrosis are the picture of primary myelofibrosis, not of rising blasts and basophils.",
+     "Teardrop cells and a dry tap describe primary myelofibrosis, which is not what new blasts, basophilia and karyotype changes signal.",
      "",
-     "CML is BCR-ABL driven and does not convert into polycythemia vera.",
-     "Aplastic anemia gives an empty marrow and a low white count, the opposite of this picture.",
-     "Acquired von Willebrand deficiency occurs with extreme thrombocytosis in essential thrombocythemia, and her platelets are falling."
+     "Polycythemia vera is a separate JAK2 disorder of red cells; CML does not convert into it, and her problem is blasts, not red cells.",
+     "Aplastic anemia empties the marrow and lowers all counts; her white count is 210,000.",
+     "Acquired von Willebrand deficiency comes with extreme thrombocytosis, but her platelets have fallen."
     ],
-    "takeaway": "CML transforms from chronic to accelerated or blast phase with increased blasts, basophils above 20%, changing platelets, a growing spleen and clonal cytogenetic evolution.",
+    "takeaway": "CML progresses from chronic phase to accelerated or blast phase through clonal cytogenetic evolution, signaled by rising blasts, basophils over 20%, falling or soaring platelets and a growing spleen.",
     "topic": "CML: accelerated and blast phase",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Teardrop cells and a dry tap describe primary myelofibrosis, which is not what new blasts, basophilia and karyotype changes signal.",
+      "if_right": "an older adult with massive splenomegaly, teardrop cells, nucleated red cells and a fibrotic marrow"
+     },
+     {
+      "choice": 2,
+      "why": "Polycythemia vera is a separate JAK2 disorder of red cells; CML does not convert into it, and her problem is blasts, not red cells.",
+      "if_right": "a ruddy patient with hemoglobin above 18.5 g/dL, normal oxygen saturation and low erythropoietin"
+     },
+     {
+      "choice": 3,
+      "why": "Aplastic anemia empties the marrow and lowers all counts; her white count is 210,000.",
+      "if_right": "a young adult with pancytopenia, low reticulocytes and a fatty marrow under 25% cellular"
+     },
+     {
+      "choice": 4,
+      "why": "Acquired von Willebrand deficiency comes with extreme thrombocytosis, but her platelets have fallen.",
+      "if_right": "a patient with essential thrombocythemia, platelets near 2,000,000 and mucosal bleeding"
+     }
+    ],
+    "objective": "Clinical manifestations",
+    "slides": {
+     "stem": [
+      20,
+      25
+     ],
+     "answer": [
+      17,
+      25
+     ],
+     "distractors": [
+      51,
+      30,
+      8,
+      46
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,20 +91,67 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A high hemoglobin with normal oxygen saturation, splenomegaly, raised white cells and platelets, and hyperviscosity symptoms (headache, visual disturbance) is polycythemia vera. About 95% of cases carry an activating JAK2 mutation, which turns on signaling downstream of the erythropoietin receptor even when no hormone is bound.</p><p>The red cell precursors therefore proliferate independently of erythropoietin. The expanded red cell mass delivers plenty of oxygen to the kidney, which turns erythropoietin production down, so the serum level is low. In secondary polycythemia the opposite holds: erythropoietin drives the increase and is normal or high.</p>",
-    "table": null,
+    "html": "<p>Normally, erythropoietin binds its receptor and signals through <b>JAK2</b> to drive red cell production, and rising red cell mass feeds back to lower erythropoietin. In <b>polycythemia vera</b>, an <b>activating JAK2 mutation</b> (present in 95%) switches the pathway on by itself, so red cells proliferate <b>independently of erythropoietin</b>. The rising red cell mass then suppresses the kidney's erythropoietin output, which is why a <b>low erythropoietin</b> separates PV from secondary polycythemia. PV is defined by hemoglobin above 18.5 g/dL in men with <b>normal arterial oxygen saturation</b>, and as a myeloproliferative disorder it often raises white cells and platelets and enlarges the spleen. This man has hemoglobin 20.1, a ruddy face, headaches and blurred vision from hyperviscosity, a palpable spleen, high white cells and platelets, and 98% saturation. Every secondary cause would raise erythropoietin, but his is low.</p>",
+    "table": "<table><tr><th>Cause of polycythemia</th><th>Erythropoietin</th><th>Clue</th></tr><tr><td>Spurious (dehydration)</td><td>Normal</td><td>Plasma volume low, red cell mass normal</td></tr><tr><td>Polycythemia vera</td><td>Low</td><td>JAK2, splenomegaly, high WBC and platelets, normal O2 saturation</td></tr><tr><td>Hypoxia (lung disease, altitude)</td><td>High</td><td>Low O2 saturation</td></tr><tr><td>Tumor (renal cell or hepatocellular carcinoma)</td><td>High</td><td>Normal O2 saturation, flank mass or hematuria</td></tr><tr><td>Renal disease, testosterone, SGLT2 inhibitors</td><td>High or normal</td><td>Renal artery stenosis, cystic kidneys, drug history</td></tr></table>",
     "why": [
-     "A tumor secreting erythropoietin (renal or hepatocellular carcinoma) would give a high erythropoietin level, which is secondary polycythemia.",
-     "BCR-ABL is the fusion kinase of chronic myeloid leukemia, which mainly expands granulocytes.",
-     "Hypoxia raises erythropoietin, and his oxygen saturation is normal.",
-     "Spurious polycythemia from dehydration does not raise white cells and platelets or enlarge the spleen.",
+     "A secreting tumor raises the serum erythropoietin level; it cannot explain a low level.",
+     "A fusion tyrosine kinase is BCR-ABL in CML, which raises granulocytes, not a hemoglobin of 20.",
+     "Hypoxia drives erythropoietin up, and his oxygen saturation is normal.",
+     "Dehydration concentrates the blood without changing erythropoietin or causing splenomegaly and high platelets.",
      ""
     ],
-    "takeaway": "Polycythemia vera (JAK2 mutation in about 95%) is erythropoietin-independent red cell proliferation with normal oxygen saturation, so erythropoietin is low.",
+    "takeaway": "In polycythemia vera an activating JAK2 mutation makes red cell growth erythropoietin-independent, so erythropoietin is low with normal oxygen saturation, unlike secondary polycythemia.",
     "topic": "Polycythemia vera: JAK2 and erythropoietin",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A secreting tumor raises the serum erythropoietin level; it cannot explain a low level.",
+      "if_right": "polycythemia with normal oxygen saturation, high erythropoietin and a renal or liver mass"
+     },
+     {
+      "choice": 1,
+      "why": "A fusion tyrosine kinase is BCR-ABL in CML, which raises granulocytes, not a hemoglobin of 20.",
+      "if_right": "a very high white count with all stages of maturation, basophilia and the Philadelphia chromosome"
+     },
+     {
+      "choice": 2,
+      "why": "Hypoxia drives erythropoietin up, and his oxygen saturation is normal.",
+      "if_right": "polycythemia with low oxygen saturation from lung disease or life at high altitude, with high erythropoietin"
+     },
+     {
+      "choice": 3,
+      "why": "Dehydration concentrates the blood without changing erythropoietin or causing splenomegaly and high platelets.",
+      "if_right": "a volume-depleted patient whose hemoglobin falls back to normal after intravenous fluids"
+     }
+    ],
+    "objective": "Pathophysiology, including molecular basis of disease",
+    "slides": {
+     "stem": [
+      30,
+      32
+     ],
+     "answer": [
+      10,
+      30
+     ],
+     "distractors": [
+      31,
+      16,
+      31,
+      31
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/heme-w02-lec16/q02_fig.jpg",
+     "slide": 11,
+     "caption": "Normal erythropoietin-regulated JAK2 signaling compared with unregulated signaling from the mutant JAK2 in polycythemia vera"
+    }
+   ],
    "labs": [
     [
      [
@@ -100,18 +188,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Erythrocytosis with normal oxygen saturation, a JAK2 mutation, hyperviscosity symptoms and a hypercellular marrow with panmyelosis and absent iron is polycythemia vera. Its main dangers are thrombotic (deep vein thrombosis, myocardial infarction, stroke) because the expanded red cell mass makes blood viscous.</p><p>The first goal of treatment is to lower viscosity with phlebotomy to a hematocrit below 45%, plus low-dose aspirin (81 mg) and management of cardiovascular risk factors such as her smoking and hypertension. Hydroxyurea or the JAK1/JAK2 inhibitor ruxolitinib is added to slow marrow proliferation. Absent marrow iron is expected in PV and is not replaced.</p>",
-    "table": null,
+    "html": "<p>Polycythemia vera harms patients mainly through <b>hyperviscosity</b> (headache, dizziness, visual changes) and through <b>thrombosis</b> such as DVT, myocardial infarction and stroke. Treatment therefore starts by <b>lowering blood viscosity with phlebotomy to a hematocrit below 45%</b>, together with <b>low-dose aspirin (81 mg)</b> and control of cardiovascular risk factors. Hydroxyurea is added to slow marrow proliferation, and ruxolitinib, a JAK1/JAK2 inhibitor, is another option. Her absent marrow iron is a typical PV finding, and phlebotomy keeps her iron-limited on purpose. This woman has a hematocrit of 56%, a prior DVT, hypertension and smoking, so her clot risk is high. The fastest way to lower it is phlebotomy plus aspirin, with risk-factor control such as stopping smoking.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Treatment</th></tr><tr><td>CML</td><td>Tyrosine kinase inhibitor (imatinib, dasatinib); hydroxyurea to control counts; allogeneic transplant</td></tr><tr><td>Polycythemia vera</td><td>Phlebotomy to hematocrit under 45%, aspirin 81 mg, hydroxyurea, ruxolitinib</td></tr><tr><td>Essential thrombocythemia</td><td>Aspirin 81 mg, cytoreduction (hydroxyurea, interferon, anagrelide), plateletpheresis rarely</td></tr><tr><td>Primary myelofibrosis</td><td>Hydroxyurea for spleen, transfusion, ruxolitinib, transplant in younger patients</td></tr></table>",
     "why": [
-     "Imatinib targets BCR-ABL in chronic myeloid leukemia, which PV does not have.",
-     "Iron would fuel more red cell production; absent stainable iron is a typical PV finding.",
+     "Imatinib targets BCR-ABL in CML, and she has a JAK2-mutated disorder with no Philadelphia chromosome.",
+     "Absent marrow iron is expected in PV, and giving iron would fuel more red cell production and raise the hematocrit.",
      "",
-     "Splenectomy is not part of PV management in the lecture and does not lower viscosity.",
-     "Plateletpheresis is a rare emergency measure in essential thrombocythemia, not first-line in PV."
+     "Splenectomy is reserved for rare cases of symptomatic myelofibrosis and does not lower the hematocrit.",
+     "Plateletpheresis is used rarely in essential thrombocythemia for acute life-threatening hemostatic problems, not to lower a high hematocrit."
     ],
-    "takeaway": "Polycythemia vera is treated by lowering viscosity (phlebotomy to hematocrit below 45%), low-dose aspirin and cardiovascular risk control, with hydroxyurea or ruxolitinib to reduce proliferation.",
+    "takeaway": "First-line management of polycythemia vera is phlebotomy to a hematocrit below 45% plus low-dose aspirin, adding hydroxyurea or ruxolitinib to suppress the marrow.",
     "topic": "Polycythemia vera: treatment",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Imatinib targets BCR-ABL in CML, and she has a JAK2-mutated disorder with no Philadelphia chromosome.",
+      "if_right": "a patient with massive leukocytosis, basophilia and a 9;22 translocation"
+     },
+     {
+      "choice": 1,
+      "why": "Absent marrow iron is expected in PV, and giving iron would fuel more red cell production and raise the hematocrit.",
+      "if_right": "a patient with a low MCV and ferritin from chronic blood loss and no red cell disorder"
+     },
+     {
+      "choice": 3,
+      "why": "Splenectomy is reserved for rare cases of symptomatic myelofibrosis and does not lower the hematocrit.",
+      "if_right": "a patient with myelofibrosis whose massive spleen causes refractory pain despite drug therapy"
+     },
+     {
+      "choice": 4,
+      "why": "Plateletpheresis is used rarely in essential thrombocythemia for acute life-threatening hemostatic problems, not to lower a high hematocrit.",
+      "if_right": "a patient with essential thrombocythemia and an acute stroke with platelets near 2,000,000"
+     }
+    ],
+    "objective": "Therapeutic options for management",
+    "slides": {
+     "stem": [
+      32,
+      35
+     ],
+     "answer": [
+      38
+     ],
+     "distractors": [
+      28,
+      35,
+      57,
+      47
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -130,18 +258,60 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Massive splenomegaly, leukoerythroblastosis (circulating immature granulocytes and nucleated red cells), teardrop cells, a dry tap and reticulin and collagen fibrosis with osteosclerosis are primary myelofibrosis. The extramedullary hematopoiesis in the spleen and liver is the body's response to a marrow that can no longer house blood production.</p><p>The fibrosis is secondary and non-clonal. Neoplastic megakaryocytes and granulocytes in the marrow release fibroblast growth factors, and normal fibroblasts respond by laying down reticulin and then collagen. Cells squeezed through the fibrotic marrow and the spleen emerge as teardrop cells.</p>",
-    "table": null,
+    "html": "<p>In <b>primary myelofibrosis</b>, the clonal megakaryocytes and granulocytes proliferate in the marrow and <b>secrete fibroblast growth factors</b>. These stimulate the marrow's own fibroblasts, which are <b>not part of the clone</b>, to lay down reticulin and then collagen; this is <b>secondary non-clonal fibrosis</b>. As fibrosis replaces the marrow, blood production moves to the spleen, liver and lymph nodes as <b>extramedullary hematopoiesis</b>, causing a massive spleen and a leukoerythroblastic smear with teardrop cells, nucleated red cells and immature granulocytes. Early marrow is hypercellular with atypical megakaryocytes; later it is fibrotic with osteosclerosis, and an aspirate is often a dry tap. This man has a spleen reaching the pelvis, early satiety, teardrop cells, nucleated red cells, a dry tap, dense fibrosis and clustered atypical megakaryocytes. The fibrosis is a reaction to growth factors from the neoplastic cells.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Main cell expanded</th><th>Molecular basis</th><th>Key features</th></tr><tr><td>CML</td><td>Granulocytes</td><td>BCR-ABL (Philadelphia chromosome, p210 tyrosine kinase)</td><td>Very high WBC with all stages, basophils, low LAP, splenomegaly</td></tr><tr><td>Polycythemia vera</td><td>Red cells</td><td>JAK2 (95%)</td><td>Hgb over 18.5 (men) or 16.5 (women), normal O2 saturation, low EPO, absent marrow iron</td></tr><tr><td>Essential thrombocythemia</td><td>Megakaryocytes</td><td>JAK2 (60%), CALR (20%), MPL (5%)</td><td>Platelets over 450,000 for 6 months, no secondary cause</td></tr><tr><td>Primary myelofibrosis</td><td>Megakaryocytes and granulocytes</td><td>JAK2 and others</td><td>Fibrosis, teardrop cells, leukoerythroblastosis, massive spleen</td></tr></table>",
     "why": [
-     "The lecture states the fibrosis is secondary and non-clonal; the fibroblasts are normal cells responding to signals.",
-     "T cell destruction with fatty replacement is aplastic anemia, which has no fibrosis or splenomegaly.",
+     "The fibroblasts are normal reactive cells; the clone is the megakaryocytes and granulocytes, and the fibrosis is secondary and non-clonal.",
+     "Immune destruction of stem cells with fatty replacement is aplastic anemia, which has no fibrosis and no splenomegaly.",
      "",
-     "Dysplastic maturation with apoptosis in the marrow is myelodysplastic syndrome, which has a hypercellular marrow without dense fibrosis.",
-     "Transfusion iron is not the cause of the fibrosis in this disorder."
+     "Dysplastic maturation with death in the marrow is MDS, which gives a hypercellular marrow, not dense collagen and a dry tap.",
+     "Transfusion iron collects in macrophages and organs but does not cause reticulin and collagen fibrosis with atypical megakaryocytes."
     ],
-    "takeaway": "Primary myelofibrosis: neoplastic megakaryocytes secrete fibroblast growth factors causing secondary non-clonal fibrosis, giving teardrop cells, leukoerythroblastosis and extramedullary hematopoiesis with splenomegaly.",
+    "takeaway": "In primary myelofibrosis, clonal megakaryocytes secrete fibroblast growth factors that drive non-clonal reticulin and collagen fibrosis, pushing hematopoiesis to the spleen and liver.",
     "topic": "Primary myelofibrosis: mechanism",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The fibroblasts are normal reactive cells; the clone is the megakaryocytes and granulocytes, and the fibrosis is secondary and non-clonal.",
+      "if_right": "a sarcoma in which the malignant spindle cells themselves produce collagen"
+     },
+     {
+      "choice": 1,
+      "why": "Immune destruction of stem cells with fatty replacement is aplastic anemia, which has no fibrosis and no splenomegaly.",
+      "if_right": "a young adult with pancytopenia and a fatty marrow under 25% cellular"
+     },
+     {
+      "choice": 3,
+      "why": "Dysplastic maturation with death in the marrow is MDS, which gives a hypercellular marrow, not dense collagen and a dry tap.",
+      "if_right": "an older adult with macrocytic cytopenias, a hypercellular dysplastic marrow and under 20% blasts"
+     },
+     {
+      "choice": 4,
+      "why": "Transfusion iron collects in macrophages and organs but does not cause reticulin and collagen fibrosis with atypical megakaryocytes.",
+      "if_right": "a heavily transfused patient with high ferritin and iron in the liver and heart"
+     }
+    ],
+    "objective": "Pathophysiology, including molecular basis of disease",
+    "slides": {
+     "stem": [
+      49,
+      51,
+      54
+     ],
+     "answer": [
+      7,
+      48
+     ],
+     "distractors": [
+      7,
+      15,
+      15,
+      51
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -160,18 +330,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Both patients have acquired clonal disorders of multipotential stem cells, but the clones behave differently. In the chronic myeloproliferative disorders (Patient X, panmyelosis like polycythemia vera), the clone proliferates and matures normally, so hematopoiesis is effective and red cells, granulocytes and platelets rise in the blood.</p><p>In myelodysplastic syndrome (Patient Y), the clone cannot mature properly and its progeny die by apoptosis inside the marrow. The marrow is full but the blood is empty: ineffective hematopoiesis, with dysplastic features in each line.</p>",
-    "table": null,
+    "html": "<p>The myeloproliferative disorders and the myelodysplastic syndromes are both <b>acquired clonal disorders of the multipotential stem cell</b>, and both give a hypercellular marrow. The difference is what happens to the cells. In a myeloproliferative disorder, hematopoiesis is <b>effective</b>: the clone matures fully, and red cells, granulocytes and platelets pour into the blood, so counts go up. In MDS, hematopoiesis is <b>ineffective</b>: the clonal cells cannot mature properly and <b>die by apoptosis in the marrow</b>, so the blood shows cytopenias and dysplastic forms. Patient X has high counts in all three lines with full maturation and no dysplasia, a myeloproliferative picture. Patient Y has low counts in all three lines with binucleated erythroid precursors and hypogranular neutrophils, the dysplasia of MDS. Same busy marrow, opposite blood counts.</p>",
+    "table": "<table><tr><th>Feature</th><th>Myeloproliferative disorder</th><th>Myelodysplastic syndrome</th></tr><tr><td>Origin</td><td>Clonal multipotential stem cell</td><td>Clonal multipotential stem cell</td></tr><tr><td>Marrow</td><td>Hypercellular</td><td>Hypercellular</td></tr><tr><td>Hematopoiesis</td><td>Effective, full maturation</td><td>Ineffective, apoptosis in the marrow</td></tr><tr><td>Blood</td><td>High red cells, granulocytes and/or platelets</td><td>Cytopenias with dysplastic cells</td></tr><tr><td>Molecular clue</td><td>BCR-ABL, JAK2, CALR, MPL</td><td>del(5q), monosomy 7, +8, complex karyotype</td></tr></table>",
     "why": [
-     "Marrow fibrosis and fatty replacement are not described; both marrows are hypercellular.",
-     "Hypoxia would not raise white cells and platelets, and vitamin deficiency does not explain the dysplasia in a clonal picture.",
-     "Immune destruction of stem cells gives a hypocellular marrow, and complement lysis is PNH.",
-     "Neither patient is described as having a blast excess, and 20% or more blasts would be acute leukemia.",
+     "Neither marrow is fibrotic or fatty; both are described as hypercellular.",
+     "Hypoxia raises only red cells, not white cells and platelets, and vitamin deficiency would not explain hypogranular clonal neutrophils.",
+     "Immune destruction would empty Patient X's marrow and lower his counts, and complement lysis is PNH hemolysis.",
+     "Twenty percent or more blasts defines acute leukemia, which crowds out normal cells and lowers counts rather than raising all three lines.",
      ""
     ],
-    "takeaway": "Chronic MPDs are clonal stem cell disorders with effective hematopoiesis (high counts); MDS has ineffective hematopoiesis (hypercellular marrow, cytopenias, dysplasia).",
+    "takeaway": "Myeloproliferative disorders have effective clonal hematopoiesis that raises blood counts; MDS has ineffective hematopoiesis in which clonal cells die in a hypercellular marrow.",
     "topic": "MPD vs MDS: effective vs ineffective hematopoiesis",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Neither marrow is fibrotic or fatty; both are described as hypercellular.",
+      "if_right": "Patient X with a dry tap and teardrop cells and Patient Y with a fat-filled marrow under 25% cellular"
+     },
+     {
+      "choice": 1,
+      "why": "Hypoxia raises only red cells, not white cells and platelets, and vitamin deficiency would not explain hypogranular clonal neutrophils.",
+      "if_right": "Patient X with lung disease and isolated erythrocytosis, and Patient Y with a low B12 and hypersegmented neutrophils"
+     },
+     {
+      "choice": 2,
+      "why": "Immune destruction would empty Patient X's marrow and lower his counts, and complement lysis is PNH hemolysis.",
+      "if_right": "Patient X with a fatty empty marrow after a sulfa drug and Patient Y with Coombs-negative hemolysis"
+     },
+     {
+      "choice": 3,
+      "why": "Twenty percent or more blasts defines acute leukemia, which crowds out normal cells and lowers counts rather than raising all three lines.",
+      "if_right": "Patient X with 30% myeloblasts in the marrow and falling blood counts"
+     }
+    ],
+    "objective": "Classification",
+    "slides": {
+     "stem": [
+      5,
+      35
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      51,
+      31,
+      10,
+      25
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -190,18 +400,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A sustained, unexplained thrombocytosis with a JAK2 mutation and megakaryocytic hyperplasia is essential thrombocythemia. His transient weakness and digital ischemia are vascular occlusion from abnormal platelet function, one of the main symptomatic complications.</p><p>Treatment in the lecture is low-dose aspirin (81 mg daily) plus cytoreduction with hydroxyurea, interferon or anagrelide to bring the platelet count down. Plateletpheresis is rare and reserved for acute life-threatening events. With normal von Willebrand activity, aspirin is reasonable.</p>",
-    "table": null,
+    "html": "<p>Essential thrombocythemia usually follows a long course, with median survival of 10 to 15 years, but abnormal platelet function causes <b>vascular occlusion</b> (stroke, digital ischemia) or mucosal bleeding in some patients. Treatment uses <b>low-dose aspirin (81 mg daily)</b> to reduce clotting and <b>cytoreduction</b> with <b>hydroxyurea</b>, interferon or anagrelide to bring the platelet count down. Plateletpheresis is rare and reserved for acute life-threatening hemostatic problems. Before aspirin, patients with extreme counts are screened for acquired von Willebrand deficiency, which this man does not have. He has a platelet count near 1,100,000, a JAK2 mutation, no secondary cause, megakaryocytic hyperplasia without fibrosis, a transient episode of hand weakness and painful dusky fingertips. Those are <b>thrombotic complications</b>, so he needs aspirin plus cytoreduction rather than observation.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Treatment</th></tr><tr><td>CML</td><td>Tyrosine kinase inhibitor (imatinib, dasatinib); hydroxyurea to control counts; allogeneic transplant</td></tr><tr><td>Polycythemia vera</td><td>Phlebotomy to hematocrit under 45%, aspirin 81 mg, hydroxyurea, ruxolitinib</td></tr><tr><td>Essential thrombocythemia</td><td>Aspirin 81 mg, cytoreduction (hydroxyurea, interferon, anagrelide), plateletpheresis rarely</td></tr><tr><td>Primary myelofibrosis</td><td>Hydroxyurea for spleen, transfusion, ruxolitinib, transplant in younger patients</td></tr></table>",
     "why": [
-     "Phlebotomy lowers red cell mass in polycythemia vera; it does not lower the platelet count.",
-     "Removing the spleen raises the platelet count, since asplenia is itself a cause of thrombocytosis.",
-     "Imatinib targets BCR-ABL in chronic myeloid leukemia.",
+     "Phlebotomy lowers the hematocrit in polycythemia vera and does nothing for a high platelet count.",
+     "Splenectomy is not a treatment for ET, and asplenia itself raises the platelet count.",
+     "Imatinib targets BCR-ABL, and his driver is JAK2.",
      "",
-     "Observation is inappropriate after thrombotic symptoms such as a transient neurologic event and digital ischemia."
+     "Observation fits an asymptomatic patient, but he already has a transient neurologic event and digital ischemia."
     ],
-    "takeaway": "Essential thrombocythemia is treated with low-dose aspirin and cytoreduction (hydroxyurea, interferon, anagrelide); plateletpheresis is rare.",
+    "takeaway": "Essential thrombocythemia with thrombotic symptoms is treated with low-dose aspirin plus cytoreduction (hydroxyurea, interferon or anagrelide); screen for acquired von Willebrand deficiency first when counts are extreme.",
     "topic": "ET: treatment",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Phlebotomy lowers the hematocrit in polycythemia vera and does nothing for a high platelet count.",
+      "if_right": "a patient with polycythemia vera and a hematocrit above 45%"
+     },
+     {
+      "choice": 1,
+      "why": "Splenectomy is not a treatment for ET, and asplenia itself raises the platelet count.",
+      "if_right": "a patient with myelofibrosis and a massive painful spleen that does not respond to drugs"
+     },
+     {
+      "choice": 2,
+      "why": "Imatinib targets BCR-ABL, and his driver is JAK2.",
+      "if_right": "a patient with a Philadelphia chromosome and granulocytosis with basophilia"
+     },
+     {
+      "choice": 4,
+      "why": "Observation fits an asymptomatic patient, but he already has a transient neurologic event and digital ischemia.",
+      "if_right": "an incidental mild thrombocytosis in a young woman with no symptoms or thrombosis"
+     }
+    ],
+    "objective": "Therapeutic options for management",
+    "slides": {
+     "stem": [
+      39,
+      41,
+      44
+     ],
+     "answer": [
+      47
+     ],
+     "distractors": [
+      38,
+      40,
+      28,
+      46
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -220,20 +471,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Massive splenomegaly, leukocytosis with myeloid cells at every stage of maturation, basophilia, eosinophilia, thrombocytosis and a low leukocyte alkaline phosphatase is chronic myeloid leukemia. CML is defined by the Philadelphia chromosome, the 9;22 translocation that fuses BCR to ABL and produces a 210 kd protein with constant tyrosine kinase activity, giving the clone proliferative and survival advantages.</p><p>Hydroxyurea can control the counts, but the goal is to eradicate the Philadelphia-positive clone. Tyrosine kinase inhibitors such as imatinib and dasatinib block the BCR-ABL kinase and are the backbone of therapy, with allogeneic transplant as the other route.</p>",
-    "table": null,
+    "html": "<p>Chronic myeloid leukemia is defined by the <b>Philadelphia chromosome</b>, a reciprocal translocation between chromosome 9 (ABL) and chromosome 22 (BCR). The fusion gene makes a <b>p210 protein with constant tyrosine kinase activity</b>, which gives the clone a growth advantage, and it also raises MYC and BCL-2, protecting the cells from apoptosis. The result is a huge rise in granulocytes at every stage of maturation, with basophils and eosinophils, <b>low leukocyte alkaline phosphatase</b>, thrombocytosis and splenomegaly. Hydroxyurea only controls the counts; to <b>eradicate the Ph-positive clone</b>, patients take a <b>tyrosine kinase inhibitor</b> such as imatinib or dasatinib, or undergo allogeneic transplant. Imatinib sits in the ATP-binding site of the BCR-ABL kinase so it cannot phosphorylate its targets. This man's white count of 148,000 with all stages of myeloid maturation, basophilia, low LAP and a large spleen is chronic-phase CML.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Treatment</th></tr><tr><td>CML</td><td>Tyrosine kinase inhibitor (imatinib, dasatinib); hydroxyurea to control counts; allogeneic transplant</td></tr><tr><td>Polycythemia vera</td><td>Phlebotomy to hematocrit under 45%, aspirin 81 mg, hydroxyurea, ruxolitinib</td></tr><tr><td>Essential thrombocythemia</td><td>Aspirin 81 mg, cytoreduction (hydroxyurea, interferon, anagrelide), plateletpheresis rarely</td></tr><tr><td>Primary myelofibrosis</td><td>Hydroxyurea for spleen, transfusion, ruxolitinib, transplant in younger patients</td></tr></table>",
     "why": [
      "",
-     "Ribonucleotide reductase inhibition is how hydroxyurea works; it lowers counts but does not target the Philadelphia clone.",
-     "JAK1/JAK2 inhibition (ruxolitinib) is used in polycythemia vera and myelofibrosis, which lack BCR-ABL.",
-     "Hypomethylating agents such as azacitidine are used in higher-risk myelodysplasia.",
-     "C5 blockade is eculizumab for paroxysmal nocturnal hemoglobinuria."
+     "Slowing DNA synthesis is how hydroxyurea controls counts, but it lowers the WBC without eradicating the Philadelphia clone.",
+     "JAK1 and JAK2 inhibition is ruxolitinib for the JAK2-driven disorders; CML is driven by BCR-ABL, not JAK2.",
+     "DNA methyltransferase inhibition is azacitidine for higher-risk myelodysplasia, not a proliferative leukemia.",
+     "C5 blockade with eculizumab treats PNH hemolysis and has no effect on a myeloid kinase."
     ],
-    "takeaway": "CML is defined by BCR-ABL (Philadelphia chromosome, t(9;22)), a constitutive p210 tyrosine kinase; tyrosine kinase inhibitors such as imatinib eradicate the clone.",
+    "takeaway": "CML is driven by the BCR-ABL fusion tyrosine kinase from t(9;22); tyrosine kinase inhibitors such as imatinib block the kinase's ATP site and eradicate the Ph-positive clone.",
     "topic": "CML: BCR-ABL and imatinib",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Slowing DNA synthesis is how hydroxyurea controls counts, but it lowers the WBC without eradicating the Philadelphia clone.",
+      "if_right": "a patient who needs rapid control of a very high white count or platelet count before definitive therapy"
+     },
+     {
+      "choice": 2,
+      "why": "JAK1 and JAK2 inhibition is ruxolitinib for the JAK2-driven disorders; CML is driven by BCR-ABL, not JAK2.",
+      "if_right": "a patient with myelofibrosis or polycythemia vera with a large spleen and a JAK2 mutation"
+     },
+     {
+      "choice": 3,
+      "why": "DNA methyltransferase inhibition is azacitidine for higher-risk myelodysplasia, not a proliferative leukemia.",
+      "if_right": "an older patient with higher-risk MDS, excess blasts and cytopenias"
+     },
+     {
+      "choice": 4,
+      "why": "C5 blockade with eculizumab treats PNH hemolysis and has no effect on a myeloid kinase.",
+      "if_right": "Coombs-negative hemolysis with hemoglobinuria and cells lacking CD55 and CD59"
+     }
+    ],
+    "objective": "Therapeutic options for management",
+    "slides": {
+     "stem": [
+      20,
+      21
+     ],
+     "answer": [
+      28,
+      29
+     ],
+     "distractors": [
+      28,
+      38,
+      8,
+      8
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec16/q07_fig.jpg",
+     "slide": 29,
+     "caption": "Imatinib (Gleevec) occupies the ATP site of the BCR-ABL kinase so it cannot activate its substrate"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec16-q08",
@@ -250,18 +548,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Isolated erythrocytosis with a high erythropoietin, normal oxygen saturation, normal white cells and platelets and no splenomegaly is secondary polycythemia, not polycythemia vera. Flank pain and hematuria point to the kidney.</p><p>The lecture lists the secondary causes: hypoxia (lung disease, altitude), tumors (renal cell and hepatocellular carcinoma), renal disease (renal artery stenosis, severe cystic disease), and drugs (SGLT2 inhibitors, androgens). A renal tumor that secretes erythropoietin fits his history and lab pattern.</p>",
-    "table": null,
+    "html": "<p>A high hemoglobin has three broad causes: <b>spurious</b> (dehydration concentrating the blood), <b>primary</b> (polycythemia vera), and <b>secondary</b>. Secondary polycythemia comes from hypoxia (lung disease, altitude), <b>erythropoietin-producing tumors</b> such as <b>renal cell carcinoma</b> or hepatocellular carcinoma, renal disease such as renal artery stenosis or severe cystic disease, and drugs such as SGLT2 inhibitors and testosterone. Polycythemia vera has a low erythropoietin, while hypoxic and tumor-driven causes have a high one. This man has isolated erythrocytosis with normal white cells and platelets, no splenomegaly, <b>normal oxygen saturation</b>, a <b>high erythropoietin</b>, and flank pain with painless gross hematuria. Normal saturation removes hypoxia, and high erythropoietin removes PV, leaving a renal tumor secreting erythropoietin. It matters because the polycythemia is the clue to a cancer that needs imaging.</p>",
+    "table": "<table><tr><th>Cause of polycythemia</th><th>Erythropoietin</th><th>Clue</th></tr><tr><td>Spurious (dehydration)</td><td>Normal</td><td>Plasma volume low, red cell mass normal</td></tr><tr><td>Polycythemia vera</td><td>Low</td><td>JAK2, splenomegaly, high WBC and platelets, normal O2 saturation</td></tr><tr><td>Hypoxia (lung disease, altitude)</td><td>High</td><td>Low O2 saturation</td></tr><tr><td>Tumor (renal cell or hepatocellular carcinoma)</td><td>High</td><td>Normal O2 saturation, flank mass or hematuria</td></tr><tr><td>Renal disease, testosterone, SGLT2 inhibitors</td><td>High or normal</td><td>Renal artery stenosis, cystic kidneys, drug history</td></tr></table>",
     "why": [
-     "Polycythemia vera would give a low erythropoietin and usually raised white cells, platelets and a large spleen.",
-     "Dehydration gives a relative rise without a high erythropoietin and would not explain hematuria.",
-     "Hypoxia is ruled out by a normal oxygen saturation in a nonsmoker.",
+     "A JAK2 clone makes red cells erythropoietin-independent and lowers erythropoietin; his is high, and his other counts and spleen are normal.",
+     "Dehydration raises the hemoglobin only by losing plasma and would not raise erythropoietin or cause hematuria.",
+     "Hypoxemic lung disease lowers oxygen saturation, and his is 98% on room air without a smoking history.",
      "",
-     "CALR mutations drive essential thrombocythemia, a platelet disorder."
+     "A CALR mutation drives essential thrombocythemia, which raises platelets, and his platelets are normal."
     ],
-    "takeaway": "Secondary polycythemia has a high erythropoietin; causes include hypoxia, EPO-secreting tumors (renal cell, hepatocellular carcinoma), renal disease and drugs such as androgens and SGLT2 inhibitors.",
+    "takeaway": "Polycythemia with normal oxygen saturation and high erythropoietin points to an erythropoietin-secreting tumor such as renal cell carcinoma; PV has low erythropoietin.",
     "topic": "Secondary polycythemia",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A JAK2 clone makes red cells erythropoietin-independent and lowers erythropoietin; his is high, and his other counts and spleen are normal.",
+      "if_right": "a ruddy patient with splenomegaly, high white cells and platelets, and a low erythropoietin"
+     },
+     {
+      "choice": 1,
+      "why": "Dehydration raises the hemoglobin only by losing plasma and would not raise erythropoietin or cause hematuria.",
+      "if_right": "an elevated hemoglobin that corrects after fluids in a patient with vomiting or diuretic use"
+     },
+     {
+      "choice": 2,
+      "why": "Hypoxemic lung disease lowers oxygen saturation, and his is 98% on room air without a smoking history.",
+      "if_right": "a long-time smoker with chronic lung disease, low oxygen saturation and high erythropoietin"
+     },
+     {
+      "choice": 4,
+      "why": "A CALR mutation drives essential thrombocythemia, which raises platelets, and his platelets are normal.",
+      "if_right": "a platelet count above 450,000 for over 6 months with no secondary cause and a CALR mutation"
+     }
+    ],
+    "objective": "Classification",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      31
+     ],
+     "distractors": [
+      30,
+      31,
+      31,
+      39
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -280,18 +617,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Patient 1 has microcytic anemia from menstrual blood loss, and iron deficiency is a classic secondary cause of thrombocytosis. Patient 2 has a platelet count above 450,000/µL sustained for more than 6 months with no secondary cause and megakaryocytic hyperplasia, which is essential thrombocythemia. ET has a bimodal incidence, with one peak around age 30.</p><p>ET is clonal, and its driver mutations are JAK2 (about 60%), CALR (about 20%) and MPL (about 5%). Finding one of these confirms a myeloproliferative neoplasm. The other choices point to secondary causes: iron deficiency, inflammation and asplenia.</p>",
-    "table": null,
+    "html": "<p><b>Essential thrombocythemia</b> is a clonal proliferation of megakaryocytes defined by a platelet count above 450,000 sustained for more than 6 months with <b>no secondary cause</b>. Secondary (reactive) thrombocytosis follows <b>iron deficiency</b> from chronic blood loss, chronic inflammation or infection, asplenia, malignancy and del(5q) myelodysplasia. Because both can give the same platelet count, the clonal marker is what settles it: ET carries a <b>JAK2 mutation in 60%</b>, a <b>CALR mutation in 20%</b> and an MPL mutation in 5%. The ET marrow shows increased cellularity with megakaryocytic hyperplasia, no significant fibrosis, and stainable iron. Patient 1 has heavy bleeding and microcytic anemia, which is reactive thrombocytosis from iron deficiency. Patient 2 has a sustained rise with clustered abnormal megakaryocytes and no reactive cause, and a CALR mutation proves the process is clonal.</p>",
+    "table": "<table><tr><th>Feature</th><th>Essential thrombocythemia</th><th>Reactive thrombocytosis</th></tr><tr><td>Cause</td><td>Clonal megakaryocyte proliferation</td><td>Iron deficiency, inflammation, asplenia, malignancy</td></tr><tr><td>Duration</td><td>Sustained over 6 months above 450,000</td><td>Follows the underlying cause</td></tr><tr><td>Mutation</td><td>JAK2, CALR or MPL</td><td>None</td></tr><tr><td>Marrow</td><td>Megakaryocytic hyperplasia, abnormal platelets, stainable iron</td><td>No clonal change</td></tr></table>",
     "why": [
-     "Low ferritin would indicate iron deficiency, a secondary cause of thrombocytosis like Patient 1's.",
+     "Low ferritin points to iron deficiency, which is a cause of reactive thrombocytosis and fits Patient 1, not a clonal disorder.",
      "",
-     "An elevated C-reactive protein points to chronic inflammation, another reactive cause.",
-     "Howell-Jolly bodies suggest asplenia, a secondary cause, and her spleen is intact.",
-     "Erythropoietin concerns red cell production and does not separate clonal from reactive thrombocytosis."
+     "An elevated C-reactive protein marks inflammation, a reactive cause of thrombocytosis.",
+     "Howell-Jolly bodies show an absent or nonfunctioning spleen, another reactive cause, and her spleen is intact.",
+     "Erythropoietin concerns red cell production and helps sort polycythemia, not platelet disorders."
     ],
-    "takeaway": "Essential thrombocythemia is a sustained platelet count above 450,000/µL with no secondary cause (iron deficiency, inflammation, asplenia, malignancy), driven by JAK2, CALR or MPL mutations.",
+    "takeaway": "Essential thrombocythemia is sustained platelets above 450,000 for 6 months with no reactive cause; a JAK2, CALR or MPL mutation proves the process is clonal.",
     "topic": "Essential thrombocythemia vs reactive thrombocytosis",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low ferritin points to iron deficiency, which is a cause of reactive thrombocytosis and fits Patient 1, not a clonal disorder.",
+      "if_right": "a woman with heavy menstrual bleeding, microcytic anemia and a high platelet count"
+     },
+     {
+      "choice": 2,
+      "why": "An elevated C-reactive protein marks inflammation, a reactive cause of thrombocytosis.",
+      "if_right": "a patient with active rheumatoid arthritis or infection and a raised platelet count"
+     },
+     {
+      "choice": 3,
+      "why": "Howell-Jolly bodies show an absent or nonfunctioning spleen, another reactive cause, and her spleen is intact.",
+      "if_right": "a patient after splenectomy with persistent thrombocytosis"
+     },
+     {
+      "choice": 4,
+      "why": "Erythropoietin concerns red cell production and helps sort polycythemia, not platelet disorders.",
+      "if_right": "a patient with a high hemoglobin and normal oxygen saturation being tested for a secondary cause"
+     }
+    ],
+    "objective": "Laboratory findings and diagnostic features",
+    "slides": {
+     "stem": [
+      39,
+      44
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      40,
+      40,
+      40,
+      31
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -310,18 +687,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A JAK2-mutated disorder with a very high platelet count is essential thrombocythemia. Abnormal platelet function causes symptoms in 20 to 40% of patients, either vascular occlusion or mucosal bleeding. Bleeding becomes more likely, not less, as the count climbs.</p><p>With extreme thrombocytosis, the huge platelet mass binds and clears large von Willebrand factor multimers, producing an acquired von Willebrand deficiency. The lecture advises screening for it in patients with extreme thrombocytosis, which explains his mucosal bleeding with a normal PT and PTT.</p>",
-    "table": null,
+    "html": "<p>In essential thrombocythemia, <b>abnormal platelet function</b> causes symptoms in 20 to 40% of patients, as either <b>mucosal bleeding</b> or vascular occlusion such as stroke or digital ischemia. Very high platelet counts can paradoxically cause bleeding, because the mass of platelets binds and clears large von Willebrand factor multimers. For that reason, patients with <b>extreme thrombocytosis</b> should be <b>screened for acquired von Willebrand deficiency</b>, especially before procedures and before aspirin is started. This man has ET with a platelet count of 1,900,000, nosebleeds and gum bleeding, normal PT and PTT, and large abnormal platelets. Normal clotting times argue against a coagulation factor problem, and the bleeding pattern is mucosal, which fits a von Willebrand defect. Missing it can turn aspirin or surgery into a serious bleed.</p>",
+    "table": "<table><tr><th>Feature</th><th>Essential thrombocythemia</th><th>Reactive thrombocytosis</th></tr><tr><td>Cause</td><td>Clonal megakaryocyte proliferation</td><td>Iron deficiency, inflammation, asplenia, malignancy</td></tr><tr><td>Duration</td><td>Sustained over 6 months above 450,000</td><td>Follows the underlying cause</td></tr><tr><td>Mutation</td><td>JAK2, CALR or MPL</td><td>None</td></tr><tr><td>Marrow</td><td>Megakaryocytic hyperplasia, abnormal platelets, stainable iron</td><td>No clonal change</td></tr></table>",
     "why": [
-     "Red cell antibodies cause hemolysis and do not explain mucosal bleeding with very high platelets.",
-     "Loss of GPI-anchored regulators is PNH, a hemolytic disorder.",
-     "Vitamin K deficiency would prolong the prothrombin time, which is normal.",
+     "Red cell antibodies cause autoimmune hemolysis and have nothing to do with mucosal bleeding from a high platelet count.",
+     "Loss of GPI-anchored regulators is PNH, which causes hemolysis and clotting, not bleeding from thrombocytosis.",
+     "Vitamin K deficiency prolongs the PT, and his PT and PTT are normal.",
      "",
-     "Hepatic vein thrombosis is a clotting complication and does not explain bleeding."
+     "Hepatic vein thrombosis is a clot, not a cause of nosebleeds, and he has no history of clotting."
     ],
-    "takeaway": "In essential thrombocythemia with extreme thrombocytosis, screen for acquired von Willebrand deficiency, which causes mucosal bleeding.",
+    "takeaway": "Extreme thrombocytosis in essential thrombocythemia can cause acquired von Willebrand deficiency and mucosal bleeding, so screen for it before procedures or aspirin.",
     "topic": "ET: acquired von Willebrand deficiency",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Red cell antibodies cause autoimmune hemolysis and have nothing to do with mucosal bleeding from a high platelet count.",
+      "if_right": "a Coombs-positive anemia with spherocytes"
+     },
+     {
+      "choice": 1,
+      "why": "Loss of GPI-anchored regulators is PNH, which causes hemolysis and clotting, not bleeding from thrombocytosis.",
+      "if_right": "Coombs-negative hemolysis, dark morning urine and hepatic vein thrombosis"
+     },
+     {
+      "choice": 2,
+      "why": "Vitamin K deficiency prolongs the PT, and his PT and PTT are normal.",
+      "if_right": "a malnourished patient on antibiotics with a prolonged PT and bleeding"
+     },
+     {
+      "choice": 4,
+      "why": "Hepatic vein thrombosis is a clot, not a cause of nosebleeds, and he has no history of clotting.",
+      "if_right": "a PNH or polycythemia patient with tender hepatomegaly and ascites"
+     }
+    ],
+    "objective": "Clinical manifestations",
+    "slides": {
+     "stem": [
+      41,
+      44
+     ],
+     "answer": [
+      46
+     ],
+     "distractors": [
+      41,
+      41,
+      41,
+      32
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -340,18 +757,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Teardrop cells, leukoerythroblastosis, collagen fibrosis with atypical megakaryocytes and massive splenomegaly from extramedullary hematopoiesis are primary myelofibrosis. Like polycythemia vera and essential thrombocythemia, it is a non-CML myeloproliferative disorder, and the activating kinase mutation in this group is JAK2.</p><p>Ruxolitinib inhibits JAK1 and JAK2 and is listed for myelofibrosis to reduce spleen size and symptoms. Hydroxyurea can also be used for splenomegaly, transfusion supports anemia, and allogeneic transplant is the option for younger patients.</p>",
-    "table": null,
+    "html": "<p>The non-CML myeloproliferative disorders share an <b>activating JAK2 mutation</b>, which turns on cytokine receptor signaling without the usual growth factor. <b>Ruxolitinib</b> is a <b>JAK1/JAK2 inhibitor</b> and directly targets that signaling, and it is used in primary myelofibrosis and polycythemia vera. Treatment of myelofibrosis is mostly <b>symptomatic</b>: hydroxyurea for splenomegaly, transfusion when anemia dominates, JAK inhibitors, splenectomy rarely, and <b>allogeneic transplant</b> for younger patients. This woman has a massive spleen with early satiety, teardrop cells, nucleated red cells, collagen fibrosis with atypical megakaryocytes and an activating kinase mutation downstream of cytokine receptors, which is JAK2. She cannot be transplanted, so the goal is symptom control, and ruxolitinib shrinks the spleen and relieves symptoms by blocking the driver pathway.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Treatment</th></tr><tr><td>CML</td><td>Tyrosine kinase inhibitor (imatinib, dasatinib); hydroxyurea to control counts; allogeneic transplant</td></tr><tr><td>Polycythemia vera</td><td>Phlebotomy to hematocrit under 45%, aspirin 81 mg, hydroxyurea, ruxolitinib</td></tr><tr><td>Essential thrombocythemia</td><td>Aspirin 81 mg, cytoreduction (hydroxyurea, interferon, anagrelide), plateletpheresis rarely</td></tr><tr><td>Primary myelofibrosis</td><td>Hydroxyurea for spleen, transfusion, ruxolitinib, transplant in younger patients</td></tr></table>",
     "why": [
      "",
-     "Imatinib inhibits BCR-ABL, the fusion kinase of chronic myeloid leukemia.",
-     "Eculizumab blocks C5 in paroxysmal nocturnal hemoglobinuria.",
-     "Azacitidine is a hypomethylating agent for higher-risk myelodysplasia.",
-     "Lenalidomide is used for lower-risk myelodysplasia with del(5q)."
+     "Imatinib blocks BCR-ABL, which is absent here; her driver is JAK2.",
+     "Eculizumab blocks C5 and treats PNH hemolysis, not marrow fibrosis or splenomegaly.",
+     "Azacitidine is a hypomethylating agent for higher-risk MDS, not a JAK pathway inhibitor.",
+     "Lenalidomide treats lower-risk del(5q) MDS, which causes anemia without fibrosis or a massive spleen."
     ],
-    "takeaway": "Primary myelofibrosis (a JAK2-pathway MPD) is treated with the JAK1/JAK2 inhibitor ruxolitinib or hydroxyurea for splenomegaly, transfusions, and transplant in younger patients.",
+    "takeaway": "Ruxolitinib inhibits JAK1/JAK2 and is used in myelofibrosis and polycythemia vera to shrink the spleen and relieve symptoms; transplant is the option for younger patients.",
     "topic": "Myelofibrosis: treatment",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Imatinib blocks BCR-ABL, which is absent here; her driver is JAK2.",
+      "if_right": "a patient with chronic phase CML and a Philadelphia chromosome"
+     },
+     {
+      "choice": 2,
+      "why": "Eculizumab blocks C5 and treats PNH hemolysis, not marrow fibrosis or splenomegaly.",
+      "if_right": "Coombs-negative hemolysis with hemoglobinuria and cells lacking CD55 and CD59"
+     },
+     {
+      "choice": 3,
+      "why": "Azacitidine is a hypomethylating agent for higher-risk MDS, not a JAK pathway inhibitor.",
+      "if_right": "an older patient with higher-risk MDS and excess blasts who cannot be transplanted"
+     },
+     {
+      "choice": 4,
+      "why": "Lenalidomide treats lower-risk del(5q) MDS, which causes anemia without fibrosis or a massive spleen.",
+      "if_right": "a transfusion-dependent woman with isolated del(5q) and dysplastic megakaryocytes"
+     }
+    ],
+    "objective": "Therapeutic options for management",
+    "slides": {
+     "stem": [
+      49,
+      51,
+      54
+     ],
+     "answer": [
+      57
+     ],
+     "distractors": [
+      28,
+      10,
+      10,
+      40
+     ]
+    },
+    "deck": "16 Chronic Myeloproliferaive Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

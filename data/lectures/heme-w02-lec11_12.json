@@ -20,18 +20,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Growth fraction is the percentage of tumor cells actively proliferating. Most cytotoxic drugs, especially cell cycle-specific ones, kill dividing cells, so a tumor with a high growth fraction is far more sensitive than one with mostly resting cells.</p><p>Burkitt lymphoma, with nearly 100% of cells dividing, is highly responsive (and is a classic setting for tumor lysis syndrome). Colon carcinoma, with a growth fraction under 5%, is comparatively resistant, although its fresh liver metastases start with a high growth fraction and are more susceptible.</p>",
+    "html": "<p>Tumors are made of a <b>proliferating pool and a resting pool</b> of cells, and the <b>growth fraction</b> is the percentage that is actively dividing. Most cytotoxic drugs, and cell cycle-specific drugs in particular, kill cells only while they are cycling, so the larger the growth fraction, the more cells each dose can reach. Hematologic tumors such as leukemias and lymphomas grow close to exponentially with most cells dividing, while solid tumors follow Gompertzian growth and slow down as they enlarge, leaving many cells resting. In this pair, <b>Burkitt lymphoma has nearly 100% of cells dividing</b>, which makes it highly responsive, while primary colon carcinoma, with a <b>growth fraction under 5%</b>, is comparatively insensitive. A fresh colon cancer metastasis to the liver starts with a high growth fraction and is more drug sensitive than the primary. The same high growth fraction is why Burkitt lymphoma carries a high risk of tumor lysis syndrome once treatment starts.</p>",
     "table": null,
     "why": [
-     "The log kill idea applies to susceptible cells; resting cells are not killed at the same rate by cycle-active drugs.",
-     "Resting (G0) cells are the least sensitive to most cytotoxic drugs.",
-     "Most cytotoxic drugs act on cycling cells; only cell cycle-nonspecific agents also reach G0 cells.",
+     "The constant-fraction (log kill) rule applies to susceptible cells, and resting cells are not susceptible to cycle-active drugs, so the two tumors do not respond equally.",
+     "Resting G0 cells are the least sensitive cells to drugs that act on dividing cells, so a mostly resting tumor responds worse, not better.",
+     "Cytotoxic drugs act mainly on cycling cells; only cell cycle-nonspecific agents also reach cells in G0.",
      "",
-     "Solid tumors follow Gompertzian growth, slowing as they enlarge; hematologic tumors grow closer to exponentially."
+     "Solid tumors such as colon carcinoma follow Gompertzian growth that slows as they enlarge; exponential growth describes leukemias and lymphomas."
     ],
-    "takeaway": "Tumors with a high growth fraction (Burkitt lymphoma) are much more chemosensitive than tumors with a low growth fraction (primary colon carcinoma).",
+    "takeaway": "Chemosensitivity rises with growth fraction: Burkitt lymphoma (nearly all cells cycling) responds far better to cytotoxic drugs than primary colon carcinoma (under 5% cycling).",
     "topic": "Growth fraction and chemosensitivity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The constant-fraction (log kill) rule applies to susceptible cells, and resting cells are not susceptible to cycle-active drugs, so the two tumors do not respond equally.",
+      "if_right": "both tumors had a similarly high growth fraction and the question asked about kill per dose"
+     },
+     {
+      "choice": 1,
+      "why": "Resting G0 cells are the least sensitive cells to drugs that act on dividing cells, so a mostly resting tumor responds worse, not better.",
+      "if_right": "the drugs were cell cycle-nonspecific alkylating agents that also reach resting cells"
+     },
+     {
+      "choice": 2,
+      "why": "Cytotoxic drugs act mainly on cycling cells; only cell cycle-nonspecific agents also reach cells in G0.",
+      "if_right": "the question asked which drugs remain active against cells resting in G0"
+     },
+     {
+      "choice": 4,
+      "why": "Solid tumors such as colon carcinoma follow Gompertzian growth that slows as they enlarge; exponential growth describes leukemias and lymphomas.",
+      "if_right": "the tumor were a leukemia or lymphoma growing exponentially with most cells cycling"
+     }
+    ],
+    "objective": "2. Review the determinants of responsiveness to CCT.",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      17,
+      12,
+      12,
+      10
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -42,7 +81,7 @@
    "stem": "A research group grows a tumor cell line and then withdraws growth factors so that more than 90% of cells enter the resting G0 phase. They expose separate dishes to equal-toxicity concentrations of five drugs and measure the fraction of cells killed over 24 hours, before any cells re-enter the cycle.\n\nWhich drug would kill the largest fraction of these resting cells?",
    "choices": [
     "Methotrexate",
-    "Cyclophosphamide",
+    "Mechlorethamine",
     "Cytosine arabinoside",
     "Vincristine",
     "Hydroxyurea"
@@ -50,18 +89,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Cell cycle-specific drugs work only when cells are in a particular phase: antimetabolites such as methotrexate, cytarabine and hydroxyurea need cells in S phase, and vinca alkaloids such as vincristine act in M phase. A dish of resting G0 cells gives them little to act on.</p><p>Alkylating agents such as cyclophosphamide are cell cycle-nonspecific. They crosslink DNA (mainly at the N7 position of guanine) whether or not the cell is cycling, so they can damage cells in G0 as well as in active division.</p>",
-    "table": null,
+    "html": "<p>Anticancer drugs split into <b>cell cycle-specific</b> drugs, which work only when cells are in a particular phase, and <b>cell cycle-nonspecific</b> drugs, which damage cells whether they are cycling or resting in G0. Antimetabolites such as methotrexate, cytarabine and hydroxyurea act in <b>S phase</b> because they block DNA synthesis, and vinca alkaloids act in <b>M phase</b> by preventing spindle formation. Alkylating agents crosslink DNA directly, mainly at the N7 position of guanine, so they <b>reach resting G0 cells</b> as well, even though cells in G1 and S are the most susceptible. In this dish more than 90% of cells are in G0 and none re-enter the cycle during the experiment, so only a nonspecific drug can kill a large fraction. Mechlorethamine, a nitrogen mustard that alkylates DNA without needing activation, is that drug. This is also why tumors with a low growth fraction depend on nonspecific agents to be reached at all.</p>",
+    "table": "<table><tr><th>Drug</th><th>Class</th><th>Cell cycle activity</th></tr><tr><td>Mechlorethamine, cyclophosphamide</td><td>Alkylating agents (nitrogen mustards)</td><td>Nonspecific: cycling and resting (G0) cells</td></tr><tr><td>Methotrexate</td><td>Folate antimetabolite</td><td>S phase</td></tr><tr><td>Cytarabine</td><td>Cytidine antimetabolite</td><td>S phase</td></tr><tr><td>Hydroxyurea</td><td>Ribonucleotide reductase inhibitor</td><td>S phase</td></tr><tr><td>Vincristine, vinblastine, taxanes</td><td>Mitosis inhibitors</td><td>M phase</td></tr><tr><td>Bleomycin</td><td>Antitumor antibiotic</td><td>G2 phase</td></tr></table>",
     "why": [
-     "Methotrexate inhibits dihydrofolate reductase and acts in S phase, so it spares resting cells.",
+     "Methotrexate blocks dihydrofolate reductase and acts only in S phase, so resting cells that are not making DNA are spared.",
      "",
-     "Cytosine arabinoside (cytarabine) is incorporated into DNA during S phase.",
-     "Vincristine blocks microtubule assembly in M phase and needs dividing cells.",
-     "Hydroxyurea inhibits ribonucleotide reductase during S phase."
+     "Cytarabine is incorporated into DNA during synthesis and arrests cells in S phase, so it does little to cells resting in G0.",
+     "Vincristine blocks microtubule polymerization during mitosis, so it kills only cells reaching M phase.",
+     "Hydroxyurea inhibits ribonucleotide reductase and impairs DNA synthesis in S phase, which resting cells are not doing."
     ],
-    "takeaway": "Alkylating agents are cell cycle-nonspecific and act on resting (G0) cells; antimetabolites (S phase) and mitotic inhibitors (M phase) are cell cycle-specific.",
+    "takeaway": "Alkylating agents are cell cycle-nonspecific and can kill resting G0 cells; antimetabolites (S phase) and vinca alkaloids (M phase) need cycling cells.",
     "topic": "Cell cycle-specific versus nonspecific drugs",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Methotrexate blocks dihydrofolate reductase and acts only in S phase, so resting cells that are not making DNA are spared.",
+      "if_right": "the cells were actively synthesizing DNA in S phase"
+     },
+     {
+      "choice": 2,
+      "why": "Cytarabine is incorporated into DNA during synthesis and arrests cells in S phase, so it does little to cells resting in G0.",
+      "if_right": "the culture were a rapidly dividing acute myeloid leukemia line in S phase"
+     },
+     {
+      "choice": 3,
+      "why": "Vincristine blocks microtubule polymerization during mitosis, so it kills only cells reaching M phase.",
+      "if_right": "the cells were dividing and the drug's effect were measured as mitotic arrest"
+     },
+     {
+      "choice": 4,
+      "why": "Hydroxyurea inhibits ribonucleotide reductase and impairs DNA synthesis in S phase, which resting cells are not doing.",
+      "if_right": "the cells were highly proliferative and dependent on large deoxyribonucleotide pools"
+     }
+    ],
+    "objective": "3. Describe the effects of antineoplastic drugs on the cell cycle and cell cycle regulation.",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12,
+      24,
+      26
+     ],
+     "distractors": [
+      34,
+      42,
+      57,
+      59
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +160,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Nitrosoureas such as carmustine (BCNU) and lomustine alkylate and crosslink DNA and are lipophilic enough to cross the blood-brain barrier, which is why they are used for brain tumors (including wafers placed in a resection cavity).</p><p>Their dose-limiting toxicity is delayed myelosuppression, with recovery taking 4 to 6 weeks, compared with the more typical nadir around days 8 to 10 and recovery by days 17 to 21. CNS depression and kidney and lung toxicity are also listed.</p>",
-    "table": null,
+    "html": "<p>Alkylating agents are a family that includes nitrogen mustards, <b>nitrosoureas</b> and platinum drugs, and each has a feature that sets it apart. The nitrosoureas carmustine (BCNU) and lomustine (CCNU) alkylate and crosslink DNA like the others, but they are lipid soluble enough to <b>cross the blood-brain barrier</b>, which is why carmustine is used for brain tumors, including as wafers placed in the resection cavity of a glioblastoma. Their signature toxicity is <b>delayed myelosuppression</b>, with recovery taking <b>4 to 6 weeks</b> instead of the usual rebound by about day 17 to 21. Carmustine also causes CNS depression and kidney and lung toxicity. In this patient the two decisive clues are an alkylator chosen for brain penetration and a late, slow blood count nadir. Those clues point only to carmustine, and they also mean his counts must be followed for longer than after most regimens.</p>",
+    "table": "<table><tr><th>Alkylating agent</th><th>Distinguishing feature</th><th>Key toxicity</th></tr><tr><td>Mechlorethamine</td><td>First nitrogen mustard used clinically</td><td>Nausea, myelosuppression, alopecia, pulmonary fibrosis</td></tr><tr><td>Cyclophosphamide</td><td>Prodrug activated by hepatic P450</td><td>Hemorrhagic cystitis (acrolein)</td></tr><tr><td>Carmustine (BCNU)</td><td>Nitrosourea, crosses the blood-brain barrier</td><td>Delayed myelosuppression (4 to 6 weeks), CNS, kidney and lung toxicity</td></tr><tr><td>Cisplatin</td><td>Platinum, intra- and interstrand crosslinks</td><td>Nephrotoxicity, ototoxicity, neuropathy</td></tr><tr><td>Oxaliplatin</td><td>Platinum</td><td>Cold-induced peripheral neuropathy</td></tr></table>",
     "why": [
      "",
-     "Cisplatin is a platinum crosslinker whose distinctive toxicities are nephrotoxicity, ototoxicity and neuropathy.",
-     "Doxorubicin is an anthracycline whose distinctive toxicity is cardiomyopathy.",
-     "Vincristine is a mitotic inhibitor whose key toxicity is peripheral neuropathy.",
-     "Methotrexate is an antimetabolite whose main toxicities are marrow suppression and mucositis."
+     "Cisplatin is a platinum alkylator whose hallmark toxicities are nephrotoxicity, ototoxicity and neuropathy, not brain penetration or delayed marrow suppression.",
+     "Doxorubicin is an anthracycline antibiotic that intercalates DNA, not an alkylating agent, and its signature toxicity is cardiomyopathy.",
+     "Vincristine is a mitosis inhibitor, not an alkylator, and it causes peripheral neuropathy rather than delayed myelosuppression.",
+     "Methotrexate is a folate antimetabolite, not an alkylator, and its marrow toxicity is not delayed in this way."
     ],
-    "takeaway": "Nitrosoureas (carmustine, lomustine) cross the blood-brain barrier for brain tumors and cause delayed myelosuppression.",
+    "takeaway": "Carmustine (a nitrosourea) crosses the blood-brain barrier for brain tumors and causes delayed myelosuppression with recovery over 4 to 6 weeks.",
     "topic": "Nitrosoureas: brain tumors and delayed myelosuppression",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Cisplatin is a platinum alkylator whose hallmark toxicities are nephrotoxicity, ototoxicity and neuropathy, not brain penetration or delayed marrow suppression.",
+      "if_right": "a patient with testicular or lung cancer developed tinnitus and a rising creatinine"
+     },
+     {
+      "choice": 2,
+      "why": "Doxorubicin is an anthracycline antibiotic that intercalates DNA, not an alkylating agent, and its signature toxicity is cardiomyopathy.",
+      "if_right": "a patient treated years earlier developed heart failure with a dilated left ventricle"
+     },
+     {
+      "choice": 3,
+      "why": "Vincristine is a mitosis inhibitor, not an alkylator, and it causes peripheral neuropathy rather than delayed myelosuppression.",
+      "if_right": "a child on induction for leukemia developed foot drop and lost ankle reflexes"
+     },
+     {
+      "choice": 4,
+      "why": "Methotrexate is a folate antimetabolite, not an alkylator, and its marrow toxicity is not delayed in this way.",
+      "if_right": "a patient on high-dose therapy needed leucovorin rescue for mucositis and low counts"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      26,
+      28
+     ],
+     "answer": [
+      26,
+      28
+     ],
+     "distractors": [
+      26,
+      51,
+      57,
+      34
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +231,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>BEP (bleomycin, etoposide, cisplatin) is a standard testicular cancer regimen. Of its three drugs, cisplatin is the one whose distinctive toxicities are nephrotoxicity and ototoxicity, along with peripheral neuropathy, nausea and vomiting.</p><p>Cisplatin is classed with the alkylating agents: it forms intrastrand and interstrand crosslinks at the N7 position of guanine, blocking DNA replication. Aggressive hydration is used to protect the kidney.</p>",
+    "html": "<p>Platinum analogs such as <b>cisplatin</b>, carboplatin and oxaliplatin are grouped with the alkylating agents because they bind guanine N7 and form <b>intrastrand and interstrand DNA crosslinks</b> that block replication. Cisplatin is a backbone of combination regimens for testicular cancer, including BEP (bleomycin, etoposide, cisplatin), where each drug has its own mechanism and its own toxicity. Cisplatin's characteristic adverse effects are <b>nephrotoxicity</b>, <b>ototoxicity</b>, peripheral neuropathy, nausea and myelosuppression. This patient has tinnitus with trouble hearing in noise and a creatinine that climbed from 0.9 to 1.6 mg/dL despite hydration, which is the cisplatin pattern. Bleomycin would show up in the lungs and etoposide in the blood counts and hair. Recognizing which drug in a regimen causes a given toxicity lets the team adjust that one drug.</p>",
     "table": null,
     "why": [
-     "Bleomycin does cleave DNA oxidatively, but its key toxicity is pulmonary fibrosis, not hearing loss or kidney injury.",
-     "Etoposide stabilizes the topoisomerase II complex, but its toxicities are myelosuppression and alopecia.",
+     "Bleomycin does work by iron-dependent oxidative DNA cleavage, but its dose-limiting toxicity is pulmonary fibrosis, not hearing loss and kidney injury.",
+     "Etoposide does stabilize the topoisomerase II and DNA complex, but its toxicities are myelosuppression and alopecia, not ototoxicity or nephrotoxicity.",
      "",
-     "Cisplatin crosslinks DNA; tubulin inhibition describes vinca alkaloids.",
-     "Etoposide is a topoisomerase II inhibitor, not an alkylating agent."
+     "Cisplatin is the right drug, but tubulin inhibition is the vinca alkaloid mechanism; cisplatin crosslinks DNA.",
+     "Etoposide inhibits topoisomerase II rather than alkylating guanine, and it does not damage the ear or kidney."
     ],
-    "takeaway": "Cisplatin forms DNA crosslinks and causes nephrotoxicity, ototoxicity and neuropathy; it is a backbone of testicular cancer regimens (BEP, EP).",
+    "takeaway": "Cisplatin forms intra- and interstrand DNA crosslinks, and its signature toxicities are nephrotoxicity and ototoxicity, plus neuropathy.",
     "topic": "Cisplatin toxicity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bleomycin does work by iron-dependent oxidative DNA cleavage, but its dose-limiting toxicity is pulmonary fibrosis, not hearing loss and kidney injury.",
+      "if_right": "the patient developed dry cough, dyspnea and pulmonary infiltrates during BEP"
+     },
+     {
+      "choice": 1,
+      "why": "Etoposide does stabilize the topoisomerase II and DNA complex, but its toxicities are myelosuppression and alopecia, not ototoxicity or nephrotoxicity.",
+      "if_right": "the patient's main problem after BEP were neutropenia and hair loss"
+     },
+     {
+      "choice": 3,
+      "why": "Cisplatin is the right drug, but tubulin inhibition is the vinca alkaloid mechanism; cisplatin crosslinks DNA.",
+      "if_right": "the drug were vinblastine, which blocks tubulin polymerization in M phase"
+     },
+     {
+      "choice": 4,
+      "why": "Etoposide inhibits topoisomerase II rather than alkylating guanine, and it does not damage the ear or kidney.",
+      "if_right": "the drug named were a platinum compound or nitrogen mustard"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      26,
+      65
+     ],
+     "answer": [
+      26,
+      69
+     ],
+     "distractors": [
+      52,
+      49,
+      57,
+      49
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +302,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Thymidylate synthase converts dUMP into dTMP. A selective drop in dTMP with buildup of dUMP means that this specific step is blocked. 5-Fluorouracil (5-FU) is converted in cells to 5-fluoro-2'-deoxyuridine monophosphate (5-FdUMP), which inhibits thymidylate synthase.</p><p>5-FU also forms 5-fluorouridine triphosphate (FUTP), which is incorporated into RNA and disrupts RNA processing, explaining the smaller RNA effect. Its main toxicities are marrow suppression, mucositis and diarrhea.</p>",
-    "table": null,
+    "html": "<p>Antimetabolites mimic normal building blocks and block a specific step in nucleotide synthesis, so each one leaves a recognizable fingerprint. <b>5-Fluorouracil</b> is a pyrimidine analog that the cell converts to <b>5-FdUMP</b>, which inhibits <b>thymidylate synthase</b>, the enzyme that turns dUMP into dTMP. With that enzyme blocked, <b>dTMP falls while dUMP piles up</b>, and DNA synthesis stops. 5-FU also forms a second metabolite, <b>FUTP</b>, which disrupts RNA processing, so a smaller RNA effect rides along with the main DNA effect. In this culture the drug is a pyrimidine analog, dTMP drops, dUMP accumulates, and RNA processing is also affected, which together identify 5-FU. Its main toxicities are severe myelosuppression, mucositis and diarrhea, and resistance comes from a thymidylate synthase that is less sensitive to the drug.</p>",
+    "table": "<table><tr><th>Antimetabolite</th><th>Target</th><th>Main toxicity</th></tr><tr><td>Methotrexate</td><td>Dihydrofolate reductase (less THF for purines and dTMP)</td><td>Myelosuppression, mucositis</td></tr><tr><td>5-Fluorouracil</td><td>Thymidylate synthase (FdUMP); RNA processing (FUTP)</td><td>Myelosuppression, mucositis, diarrhea</td></tr><tr><td>Cytarabine</td><td>DNA polymerase, chain elongation</td><td>Myelosuppression, GI</td></tr><tr><td>6-MP, 6-TG</td><td>Purine synthesis, DNA incorporation (after HGPRT)</td><td>Myelosuppression, hepatotoxicity</td></tr><tr><td>Hydroxyurea</td><td>Ribonucleotide reductase</td><td>Myelosuppression</td></tr></table>",
     "why": [
-     "Methotrexate lowers dTMP indirectly by depleting tetrahydrofolate, but it also blocks purine synthesis and does not act directly on RNA processing.",
-     "Hydroxyurea inhibits ribonucleotide reductase, lowering all deoxyribonucleotides, not dTMP selectively.",
-     "Cytarabine is incorporated into DNA and inhibits DNA polymerase.",
+     "Methotrexate is a folic acid analog, not a pyrimidine analog, and it acts by inhibiting dihydrofolate reductase.",
+     "Hydroxyurea is not a pyrimidine analog; it inhibits ribonucleotide reductase and lowers all deoxyribonucleotides.",
+     "Cytarabine is a pyrimidine analog but it acts by incorporating into DNA and inhibiting DNA polymerase, not by lowering dTMP.",
      "",
-     "Etoposide inhibits topoisomerase II and does not change nucleotide pools."
+     "Etoposide is a topoisomerase II inhibitor that causes DNA breaks, not a pyrimidine analog that alters nucleotide pools."
     ],
-    "takeaway": "5-Fluorouracil inhibits thymidylate synthase via 5-FdUMP (blocking dTMP synthesis) and disrupts RNA via FUTP.",
+    "takeaway": "5-Fluorouracil (as FdUMP) inhibits thymidylate synthase, so dTMP falls and dUMP rises; FUTP also disrupts RNA processing.",
     "topic": "5-Fluorouracil: thymidylate synthase",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Methotrexate is a folic acid analog, not a pyrimidine analog, and it acts by inhibiting dihydrofolate reductase.",
+      "if_right": "the drug were a folate analog that blocked dihydrofolate reductase and both purine and dTMP synthesis"
+     },
+     {
+      "choice": 1,
+      "why": "Hydroxyurea is not a pyrimidine analog; it inhibits ribonucleotide reductase and lowers all deoxyribonucleotides.",
+      "if_right": "all deoxyribonucleotide pools fell because ribonucleotides could not be reduced"
+     },
+     {
+      "choice": 2,
+      "why": "Cytarabine is a pyrimidine analog but it acts by incorporating into DNA and inhibiting DNA polymerase, not by lowering dTMP.",
+      "if_right": "the analog were phosphorylated to a triphosphate that stopped DNA chain elongation"
+     },
+     {
+      "choice": 4,
+      "why": "Etoposide is a topoisomerase II inhibitor that causes DNA breaks, not a pyrimidine analog that alters nucleotide pools.",
+      "if_right": "DNA double-strand breaks accumulated because topoisomerase II could not reseal them"
+     }
+    ],
+    "objective": "4. Identify the mechanisms of action of the drugs that fall into these drug classes.",
+    "slides": {
+     "stem": [
+      45
+     ],
+     "answer": [
+      45,
+      69
+     ],
+     "distractors": [
+      34,
+      59,
+      42,
+      49
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +372,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The drug described is cytarabine (cytosine arabinoside, Ara-C), the key pyrimidine analog for inducing remission in acute myeloid leukemia. Its active metabolite, cytarabine triphosphate, is incorporated into DNA during synthesis and blocks DNA polymerase.</p><p>Because it acts only while DNA is being made, it is S phase specific and arrests cells in S phase. Its primary toxicities are myelosuppression and gastrointestinal effects.</p>",
-    "table": null,
+    "html": "<p>Cytarabine (cytosine arabinoside, Ara-C) is a <b>cytidine analog</b> and the <b>most effective agent for inducing remission in AML</b>. After entering the cell it is phosphorylated to <b>cytarabine triphosphate</b>, the active form, which is incorporated into DNA during synthesis and inhibits <b>DNA polymerase</b>, halting chain elongation. Because it only works while DNA is being copied, it is cell cycle-specific and arrests cells in <b>S phase</b>. Its primary toxicity is <b>myelosuppression</b>, with GI effects as well, which is the price of acting on any rapidly dividing cell including marrow precursors. This stem describes the drug's whole path, from phosphorylation to chain termination, so the question is really which phase that action requires and what normal tissue it hits hardest. Expect deep count drops during AML induction.</p>",
+    "table": "<table><tr><th>Drug</th><th>Class</th><th>Cell cycle activity</th></tr><tr><td>Mechlorethamine, cyclophosphamide</td><td>Alkylating agents (nitrogen mustards)</td><td>Nonspecific: cycling and resting (G0) cells</td></tr><tr><td>Methotrexate</td><td>Folate antimetabolite</td><td>S phase</td></tr><tr><td>Cytarabine</td><td>Cytidine antimetabolite</td><td>S phase</td></tr><tr><td>Hydroxyurea</td><td>Ribonucleotide reductase inhibitor</td><td>S phase</td></tr><tr><td>Vincristine, vinblastine, taxanes</td><td>Mitosis inhibitors</td><td>M phase</td></tr><tr><td>Bleomycin</td><td>Antitumor antibiotic</td><td>G2 phase</td></tr></table>",
     "why": [
      "",
-     "G2 phase action with pulmonary fibrosis describes bleomycin.",
-     "M phase action with neuropathy describes vincristine.",
-     "Action in any phase with hemorrhagic cystitis describes cyclophosphamide.",
-     "Cumulative cardiomyopathy is the hallmark of anthracyclines such as doxorubicin."
+     "G2 phase activity and pulmonary fibrosis describe bleomycin, an antitumor antibiotic, not a nucleoside analog.",
+     "M phase action and peripheral neuropathy describe vinca alkaloids and taxanes, which act on microtubules.",
+     "Action in any phase including G0 and hemorrhagic cystitis describe cyclophosphamide, an alkylating agent.",
+     "Cytarabine does act in S phase, but cumulative cardiomyopathy is the anthracycline toxicity, not cytarabine's."
     ],
-    "takeaway": "Cytarabine, a cytidine analog used in AML, is incorporated into DNA and inhibits DNA polymerase in S phase; main toxicity is myelosuppression.",
+    "takeaway": "Cytarabine is a cytidine analog used for AML induction; its triphosphate inhibits DNA polymerase in S phase, and myelosuppression is its main toxicity.",
     "topic": "Cytarabine in acute myeloid leukemia",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "G2 phase activity and pulmonary fibrosis describe bleomycin, an antitumor antibiotic, not a nucleoside analog.",
+      "if_right": "the drug generated iron-dependent oxidative DNA damage and caused lung fibrosis"
+     },
+     {
+      "choice": 2,
+      "why": "M phase action and peripheral neuropathy describe vinca alkaloids and taxanes, which act on microtubules.",
+      "if_right": "the drug bound beta-tubulin and blocked mitotic spindle formation"
+     },
+     {
+      "choice": 3,
+      "why": "Action in any phase including G0 and hemorrhagic cystitis describe cyclophosphamide, an alkylating agent.",
+      "if_right": "the drug were a prodrug alkylator whose metabolite acrolein injured the bladder"
+     },
+     {
+      "choice": 4,
+      "why": "Cytarabine does act in S phase, but cumulative cardiomyopathy is the anthracycline toxicity, not cytarabine's.",
+      "if_right": "the drug intercalated DNA, inhibited topoisomerase II and generated free radicals"
+     }
+    ],
+    "objective": "4. Identify the mechanisms of action of the drugs that fall into these drug classes.",
+    "slides": {
+     "stem": [
+      42
+     ],
+     "answer": [
+      42,
+      43
+     ],
+     "distractors": [
+      52,
+      57,
+      26,
+      51
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +442,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Topoisomerase I cuts one strand of DNA and topoisomerase II cuts both. Topoisomerase I inhibitors, irinotecan and topotecan, bind the topoisomerase I and DNA complex and prevent resealing, so single-strand breaks accumulate and replication fails.</p><p>Irinotecan is used for advanced colorectal cancer, and its dose-limiting toxicities are myelosuppression and gastrointestinal effects, especially severe diarrhea. Etoposide acts on topoisomerase II, producing double-strand breaks.</p>",
-    "table": null,
+    "html": "<p>Topoisomerases relieve torsional strain during replication by making temporary nicks in DNA and then resealing them. <b>Topoisomerase I cuts one strand</b>, and <b>topoisomerase II cuts both strands</b>. Inhibitors bind the DNA and enzyme complex and <b>prevent resealing</b>, so breaks accumulate and the cell dies. Irinotecan and topotecan are the <b>topoisomerase I inhibitors</b>, used for colorectal, ovarian and small cell lung cancer, while etoposide and teniposide inhibit topoisomerase II. Both groups cause myelosuppression, but <b>severe diarrhea is characteristic of irinotecan</b>. This patient has colorectal cancer, a drug acting on the single-strand enzyme, and watery stools with neutropenia about 10 days in, which fits irinotecan.</p>",
+    "table": "<table><tr><th></th><th>Topoisomerase I inhibitors</th><th>Topoisomerase II inhibitors</th></tr><tr><td>Drugs</td><td>Irinotecan, topotecan</td><td>Etoposide, teniposide</td></tr><tr><td>Enzyme normally cuts</td><td>One DNA strand</td><td>Both DNA strands</td></tr><tr><td>Result of blocking resealing</td><td>Single-strand breaks</td><td>Double-strand breaks</td></tr><tr><td>Uses</td><td>Colorectal, ovarian, small cell lung cancer</td><td>Testicular and small cell lung cancer, childhood leukemia</td></tr><tr><td>Toxicity</td><td>Myelosuppression, severe diarrhea (irinotecan)</td><td>Myelosuppression, alopecia</td></tr></table>",
     "why": [
-     "Bleomycin causes oxidative DNA breaks and pulmonary toxicity.",
-     "Etoposide inhibits topoisomerase II, the enzyme that cuts both strands.",
-     "Doxorubicin intercalates and inhibits topoisomerase II, with cardiotoxicity as its signature.",
-     "Paclitaxel stabilizes microtubules.",
+     "Bleomycin causes oxidative DNA cleavage without trapping topoisomerase, and its key toxicity is pulmonary fibrosis.",
+     "Etoposide traps topoisomerase II, the enzyme that cuts both strands, and its toxicities are myelosuppression and alopecia rather than prominent diarrhea.",
+     "Doxorubicin inhibits topoisomerase II while intercalating DNA, and its signature toxicity is cardiomyopathy.",
+     "Paclitaxel stabilizes microtubules in M phase; it does not act on topoisomerase and causes neuropathy rather than diarrhea.",
      ""
     ],
-    "takeaway": "Topoisomerase I inhibitors (irinotecan, topotecan) prevent resealing of single-strand nicks; irinotecan causes severe diarrhea and myelosuppression.",
+    "takeaway": "Topoisomerase I inhibitors (irinotecan, topotecan) block resealing of single-strand nicks; irinotecan's hallmark toxicity is severe diarrhea with myelosuppression.",
     "topic": "Topoisomerase I versus II inhibitors",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bleomycin causes oxidative DNA cleavage without trapping topoisomerase, and its key toxicity is pulmonary fibrosis.",
+      "if_right": "the patient developed lung infiltrates and the drug cleaved DNA through iron and oxygen"
+     },
+     {
+      "choice": 1,
+      "why": "Etoposide traps topoisomerase II, the enzyme that cuts both strands, and its toxicities are myelosuppression and alopecia rather than prominent diarrhea.",
+      "if_right": "the drug blocked the enzyme that cuts both DNA strands in a testicular or small cell lung cancer regimen"
+     },
+     {
+      "choice": 2,
+      "why": "Doxorubicin inhibits topoisomerase II while intercalating DNA, and its signature toxicity is cardiomyopathy.",
+      "if_right": "the drug intercalated DNA and the concern were a falling ejection fraction"
+     },
+     {
+      "choice": 3,
+      "why": "Paclitaxel stabilizes microtubules in M phase; it does not act on topoisomerase and causes neuropathy rather than diarrhea.",
+      "if_right": "the drug stabilized microtubules and the patient developed numb feet"
+     }
+    ],
+    "objective": "4. Identify the mechanisms of action of the drugs that fall into these drug classes.",
+    "slides": {
+     "stem": [
+      48,
+      49
+     ],
+     "answer": [
+      49,
+      69
+     ],
+     "distractors": [
+      52,
+      49,
+      51,
+      57
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +513,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The two vinca alkaloids share a mechanism, binding beta-tubulin to block microtubule polymerization, but their dose-limiting toxicities differ. Vincristine's is neurotoxicity: peripheral neuropathy, loss of deep tendon reflexes, foot drop and muscle wasting, with relatively little marrow suppression.</p><p>Vinblastine, in contrast, is mainly myelosuppressive. A child with foot drop and absent reflexes but near-normal counts fits vincristine.</p>",
-    "table": null,
+    "html": "<p>The two vinca alkaloids share a mechanism, binding beta-tubulin to block spindle formation in M phase, but they differ in their <b>dose-limiting toxicity</b>. <b>Vincristine</b> is <b>neurotoxic</b>: it causes peripheral neuropathy with <b>loss of deep tendon reflexes, foot drop</b> and muscle wasting, while sparing the marrow relatively. <b>Vinblastine</b> instead is limited by <b>myelosuppression</b>. Vincristine is part of many regimens for lymphoid cancers, including ALL induction. This child trips with slapping feet, weak dorsiflexion and absent ankle reflexes after weekly doses, and his counts are only mildly low, which is the vincristine pattern. Telling the two apart by toxicity is a common way these drugs are tested.</p>",
+    "table": "<table><tr><th></th><th>Vinca alkaloids</th><th>Taxanes</th></tr><tr><td>Drugs</td><td>Vincristine, vinblastine</td><td>Paclitaxel, docetaxel, cabazitaxel</td></tr><tr><td>Effect on microtubules</td><td>Bind beta-tubulin, block polymerization</td><td>Stabilize microtubules, block disassembly</td></tr><tr><td>Phase</td><td>M phase</td><td>M phase</td></tr><tr><td>Toxicity</td><td>Vincristine: neuropathy; vinblastine: myelosuppression</td><td>Myelosuppression and peripheral neuropathy</td></tr><tr><td>Resistance</td><td>P-glycoprotein</td><td>P-glycoprotein</td></tr></table>",
     "why": [
-     "Vinblastine's main toxicity is myelosuppression, not neuropathy.",
+     "Vinblastine has the same mechanism, but its dose-limiting toxicity is myelosuppression, and his counts are only mildly reduced.",
      "",
-     "Methotrexate mainly causes marrow suppression and mucositis.",
-     "Cytarabine mainly causes myelosuppression and gastrointestinal effects.",
-     "Prednisone causes hyperglycemia and immunosuppression, not foot drop with areflexia."
+     "Methotrexate causes myelosuppression and mucositis, not a motor neuropathy with foot drop.",
+     "Cytarabine's main toxicity is myelosuppression, which does not explain absent reflexes and foot drop.",
+     "Prednisone kills lymphoid blasts by apoptosis and causes hyperglycemia and immunosuppression, not a peripheral neuropathy."
     ],
-    "takeaway": "Vincristine is neurotoxic (areflexia, foot drop); vinblastine is myelosuppressive.",
+    "takeaway": "Vincristine's dose-limiting toxicity is peripheral neuropathy (areflexia, foot drop), while vinblastine's is myelosuppression.",
     "topic": "Vincristine versus vinblastine toxicity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Vinblastine has the same mechanism, but its dose-limiting toxicity is myelosuppression, and his counts are only mildly reduced.",
+      "if_right": "the child had marked neutropenia and thrombocytopenia without neurologic findings"
+     },
+     {
+      "choice": 2,
+      "why": "Methotrexate causes myelosuppression and mucositis, not a motor neuropathy with foot drop.",
+      "if_right": "the child had mouth sores and low counts after a high-dose infusion without leucovorin"
+     },
+     {
+      "choice": 3,
+      "why": "Cytarabine's main toxicity is myelosuppression, which does not explain absent reflexes and foot drop.",
+      "if_right": "the child had severe cytopenias during induction for AML"
+     },
+     {
+      "choice": 4,
+      "why": "Prednisone kills lymphoid blasts by apoptosis and causes hyperglycemia and immunosuppression, not a peripheral neuropathy.",
+      "if_right": "the child developed high blood glucose during induction"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      57
+     ],
+     "answer": [
+      57,
+      69
+     ],
+     "distractors": [
+      57,
+      35,
+      42,
+      62
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,18 +583,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Glucocorticoids bind the glucocorticoid receptor, which translocates to the nucleus and activates or represses genes through glucocorticoid response elements. In lymphocytes (and eosinophils) this triggers caspase activation through the mitochondrial pathway, causing apoptosis.</p><p>That is why glucocorticoids are used against malignant lymphoid cancers such as acute lymphoblastic leukemia and chronic lymphocytic leukemia. They are also used to reduce tumor-related edema and as supportive care. Their adverse effects, immunosuppression and hyperglycemia, are not dose limiting.</p>",
+    "html": "<p>Glucocorticoids such as <b>prednisone</b> and dexamethasone act <b>genomically</b>. They bind the <b>glucocorticoid receptor</b> in the cytoplasm, the complex moves into the nucleus, and it activates or represses genes by binding glucocorticoid-response elements or tethering to other transcription factors. In lymphocytes and eosinophils this signaling activates caspases through the <b>mitochondrial pathway</b>, which drives <b>apoptosis</b>. That is why glucocorticoids are used to kill malignant lymphoid cells in ALL and CLL, and why they are part of so many lymphoid regimens. In this child the lymphoblast count falls within days and the blasts show receptor binding, nuclear translocation and caspase activation, which is lymphoid apoptosis. Glucocorticoids also reduce tumor edema in the brain and spinal cord and lessen side effects of chemotherapy, and their adverse effects (immunosuppression, hyperglycemia) are not dose limiting.</p>",
     "table": null,
     "why": [
-     "DHFR inhibition is the mechanism of methotrexate.",
-     "Microtubule blockade describes vinca alkaloids.",
-     "Guanine N7 crosslinking describes alkylating agents and platinum drugs.",
+     "Inhibiting dihydrofolate reductase is the methotrexate mechanism, not a receptor-driven change in transcription.",
+     "Blocking microtubule assembly is how vinca alkaloids work, and it does not involve a nuclear receptor.",
+     "Crosslinking DNA at guanine N7 is the alkylating agent mechanism, which needs no receptor.",
      "",
-     "Thymidylate synthase inhibition describes 5-fluorouracil."
+     "Thymidylate synthase inhibition is the 5-fluorouracil mechanism, not a glucocorticoid effect."
     ],
-    "takeaway": "Glucocorticoids induce apoptosis of lymphoid cells via the glucocorticoid receptor and mitochondrial caspase activation, which is why they are used in ALL and CLL.",
+    "takeaway": "Glucocorticoids bind an intracellular receptor that alters transcription and triggers caspase-mediated apoptosis of lymphoid cells, which is their use in ALL and CLL.",
     "topic": "Glucocorticoids in lymphoid cancers",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Inhibiting dihydrofolate reductase is the methotrexate mechanism, not a receptor-driven change in transcription.",
+      "if_right": "the drug were a folate analog that blocked tetrahydrofolate synthesis"
+     },
+     {
+      "choice": 1,
+      "why": "Blocking microtubule assembly is how vinca alkaloids work, and it does not involve a nuclear receptor.",
+      "if_right": "the drug bound beta-tubulin and arrested cells in M phase"
+     },
+     {
+      "choice": 2,
+      "why": "Crosslinking DNA at guanine N7 is the alkylating agent mechanism, which needs no receptor.",
+      "if_right": "the drug were a nitrogen mustard or platinum compound"
+     },
+     {
+      "choice": 4,
+      "why": "Thymidylate synthase inhibition is the 5-fluorouracil mechanism, not a glucocorticoid effect.",
+      "if_right": "the drug were a pyrimidine analog that lowered dTMP and raised dUMP"
+     }
+    ],
+    "objective": "4. Identify the mechanisms of action of the drugs that fall into these drug classes.",
+    "slides": {
+     "stem": [
+      61,
+      62
+     ],
+     "answer": [
+      61,
+      62
+     ],
+     "distractors": [
+      34,
+      57,
+      25,
+      45
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -290,18 +654,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Methotrexate blocks dihydrofolate reductase (DHFR), so cells cannot regenerate tetrahydrofolate for purine and thymidylate synthesis. Its primary toxicities are bone marrow suppression and mucositis.</p><p>Leucovorin (folinic acid) is already a reduced folate, metabolized to 5,10-methylenetetrahydrofolate without needing DHFR, so it bypasses the blocked enzyme and rescues normal cells. Hydration and urine alkalinization are separate measures that help clear the drug and protect the kidneys.</p>",
+    "html": "<p>Methotrexate blocks <b>dihydrofolate reductase</b>, so cells cannot regenerate tetrahydrofolate, and its primary toxicities are <b>bone marrow suppression</b> and <b>mucositis</b>. High-dose methotrexate is therefore given with three supportive measures. <b>Hydration</b> during and for 48 hours after the infusion and <b>urine alkalinization</b> with sodium bicarbonate to a pH above 7 help the kidneys clear the drug. <b>Leucovorin</b> (folinic acid) is the rescue agent: it is already a reduced folate, so it <b>bypasses the blocked enzyme</b> and is metabolized to 5,10-methylenetetrahydrofolate. Timed doses after the infusion rescue normal marrow and gut cells. The reduced folate in this order set is leucovorin, and its protection comes from supplying folate downstream of DHFR, not from removing methotrexate.</p>",
     "table": null,
     "why": [
      "",
-     "Urine alkalinization is the sodium bicarbonate's job, not the reduced folate's.",
-     "Leucovorin does not bind methotrexate; it bypasses the blocked step.",
-     "Stimulating neutrophil production is the action of G-CSF (filgrastim).",
-     "Thymidylate synthase inhibition is the action of 5-fluorouracil, not a rescue agent."
+     "Urine alkalinization is done by the sodium bicarbonate in the same order set; leucovorin does not change urine pH.",
+     "Leucovorin does not bind or inactivate methotrexate; it works around the blocked enzyme.",
+     "Stimulating neutrophil production is what filgrastim (G-CSF) does, and it does not prevent folate depletion.",
+     "Inhibiting thymidylate synthase is the 5-fluorouracil mechanism and would add toxicity rather than protect."
     ],
-    "takeaway": "High-dose methotrexate needs hydration, urine alkalinization and leucovorin rescue; leucovorin is a reduced folate that bypasses blocked DHFR.",
+    "takeaway": "Leucovorin rescues normal cells after high-dose methotrexate because it is a reduced folate that bypasses the blocked dihydrofolate reductase; hydration and urine alkalinization speed clearance.",
     "topic": "High-dose methotrexate supportive care",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Urine alkalinization is done by the sodium bicarbonate in the same order set; leucovorin does not change urine pH.",
+      "if_right": "the question asked about the role of sodium bicarbonate in the order set"
+     },
+     {
+      "choice": 2,
+      "why": "Leucovorin does not bind or inactivate methotrexate; it works around the blocked enzyme.",
+      "if_right": "a drug were given that directly cleared or neutralized methotrexate in plasma"
+     },
+     {
+      "choice": 3,
+      "why": "Stimulating neutrophil production is what filgrastim (G-CSF) does, and it does not prevent folate depletion.",
+      "if_right": "the patient had established chemotherapy-induced neutropenia and needed white cell recovery"
+     },
+     {
+      "choice": 4,
+      "why": "Inhibiting thymidylate synthase is the 5-fluorouracil mechanism and would add toxicity rather than protect.",
+      "if_right": "the drug were a pyrimidine analog added to treat the tumor"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      35
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      35,
+      35,
+      37,
+      45
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -320,20 +723,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Cyclophosphamide is a prodrug. Hepatic cytochrome P450 enzymes convert it to 4-hydroxycyclophosphamide and aldophosphamide, which splits into two products: phosphoramide mustard, the alkylating species responsible for cytotoxicity to cancer cells, and acrolein, which is responsible for toxicity.</p><p>Acrolein is excreted in the urine and injures the bladder lining, causing hemorrhagic cystitis, the adverse effect that sets cyclophosphamide apart from mechlorethamine, which otherwise shares its toxicities.</p>",
+    "html": "<p>Cyclophosphamide is a nitrogen mustard given as an <b>inactive prodrug</b>. <b>Hepatic cytochrome P450</b> enzymes convert it to 4-hydroxycyclophosphamide and aldophosphamide, which then split into two products. <b>Phosphoramide mustard</b> is the alkylating product that crosslinks DNA and kills tumor cells, while <b>acrolein</b> is a byproduct that carries the toxicity. Acrolein is excreted in the urine and injures the urothelium, which produces <b>hemorrhagic cystitis</b>: painful urination and gross hematuria days after a high dose, with a negative culture. That pattern in this patient, together with the note that the infused drug itself is inactive, points to the hepatic metabolite rather than the parent drug. MESNA binds acrolein in the bladder and forms a product that does not react with urothelial cells, which is why it is given with high-dose cyclophosphamide.</p>",
     "table": null,
     "why": [
-     "The parent drug is inactive; it must be activated in the liver.",
-     "Iron-dependent oxidative DNA damage describes bleomycin, which is not this drug.",
-     "Phosphoramide mustard is the metabolite that kills cancer cells; acrolein is the one tied to bladder toxicity.",
-     "Thymidylate synthase inhibition is the mechanism of 5-fluorouracil.",
+     "The parent drug is inactive until the liver converts it, so it cannot crosslink DNA in the bladder directly.",
+     "Iron-dependent oxidative DNA damage is how bleomycin works, and its main toxicity is in the lung, not the bladder.",
+     "Phosphoramide mustard is the cytotoxic product that kills cancer cells; the bladder injury comes from the other metabolite.",
+     "Thymidylate synthase inhibition is the action of 5-fluorouracil, which causes mucositis and myelosuppression rather than cystitis.",
      ""
     ],
-    "takeaway": "Cyclophosphamide is activated by hepatic P450 to phosphoramide mustard (cytotoxic) and acrolein (hemorrhagic cystitis).",
+    "takeaway": "Cyclophosphamide is a prodrug activated by hepatic P450: phosphoramide mustard kills tumor cells, and acrolein in the urine causes hemorrhagic cystitis, prevented by MESNA.",
     "topic": "Cyclophosphamide: hemorrhagic cystitis",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The parent drug is inactive until the liver converts it, so it cannot crosslink DNA in the bladder directly.",
+      "if_right": "the drug were mechlorethamine, a nitrogen mustard that alkylates DNA without activation"
+     },
+     {
+      "choice": 1,
+      "why": "Iron-dependent oxidative DNA damage is how bleomycin works, and its main toxicity is in the lung, not the bladder.",
+      "if_right": "a patient on bleomycin developed cough, dyspnea and pulmonary infiltrates"
+     },
+     {
+      "choice": 2,
+      "why": "Phosphoramide mustard is the cytotoxic product that kills cancer cells; the bladder injury comes from the other metabolite.",
+      "if_right": "the question asked which metabolite crosslinks DNA in tumor cells"
+     },
+     {
+      "choice": 3,
+      "why": "Thymidylate synthase inhibition is the action of 5-fluorouracil, which causes mucositis and myelosuppression rather than cystitis.",
+      "if_right": "a patient on 5-fluorouracil developed mucositis, diarrhea and low blood counts"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      26,
+      27
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      27,
+      52,
+      27,
+      45
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec11_12/q11_fig.jpg",
+     "slide": 27,
+     "caption": "Cyclophosphamide is activated in the liver; phosphoramide mustard kills tumor cells, while acrolein injures the bladder and is neutralized by MESNA."
+    }
+   ]
   },
   {
    "id": "heme-w02-lec11_12-q12",
@@ -350,18 +799,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Resistance to alkylating agents develops quickly when they are used alone. Listed mechanisms include better DNA repair, decreased drug transport into the cell, and increased glutathione with increased glutathione S-transferase activity.</p><p>Glutathione is a thiol that conjugates the reactive alkylating drug, and glutathione S-transferase catalyzes that inactivation. Normal uptake and normal efflux with faster cytoplasmic inactivation point to this drug-trapping mechanism.</p>",
-    "table": null,
+    "html": "<p>Tumors become resistant by defeating the specific step each drug depends on, so <b>resistance follows mechanism of action</b>. For alkylating agents, which develop resistance quickly when used alone, the main routes are more DNA repair, less drug transport into the cell, and <b>increased glutathione</b> with more <b>glutathione S-transferase</b> activity. Glutathione is a thiol that conjugates the reactive alkylating drug, and glutathione S-transferase catalyzes that conjugation, so the drug is <b>inactivated before it reaches DNA</b>. In these regrown cells, uptake and efflux pumps are unchanged, which removes the transport and P-glycoprotein explanations, and the drug is found conjugated and inactivated in the cytoplasm. That observation pins the resistance on the glutathione system, the drug-trapping thiol mechanism. Combination therapy with drugs of different mechanisms is used partly to keep any single resistance route from making treatment fail.</p>",
+    "table": "<table><tr><th>Drug</th><th>Resistance mechanism</th></tr><tr><td>Alkylating agents</td><td>More DNA repair, less uptake, more glutathione and glutathione S-transferase (inactivation by conjugation)</td></tr><tr><td>Methotrexate</td><td>Less uptake, less polyglutamylation, altered DHFR, DHFR gene amplification, MRP efflux</td></tr><tr><td>6-Mercaptopurine, 6-thioguanine</td><td>Loss of HGPRT activation</td></tr><tr><td>5-Fluorouracil</td><td>Thymidylate synthase less sensitive to the drug</td></tr><tr><td>Vinca alkaloids, taxanes</td><td>P-glycoprotein (MDR1) overexpression</td></tr></table>",
     "why": [
-     "DHFR amplification causes resistance to methotrexate, not alkylating agents.",
-     "Loss of HGPRT prevents activation of 6-mercaptopurine and thioguanine.",
+     "Dihydrofolate reductase amplification causes methotrexate resistance and would not affect an alkylating agent.",
+     "Loss of HGPRT blocks activation of 6-mercaptopurine and 6-thioguanine, which alkylating agents do not need.",
      "",
-     "Tubulin mutations affect vinca alkaloids and taxanes.",
-     "Lower topoisomerase II affects topoisomerase II inhibitors such as etoposide."
+     "Beta-tubulin is the binding site of vinca alkaloids, not of alkylating agents, which act on DNA.",
+     "Topoisomerase II is the target of etoposide and anthracyclines; alkylators crosslink DNA directly and do not need it."
     ],
-    "takeaway": "Tumors resist alkylating agents by increasing DNA repair, decreasing uptake, or raising glutathione and glutathione S-transferase, which inactivate the drug.",
+    "takeaway": "Alkylating-agent resistance includes more DNA repair, less uptake, and more glutathione plus glutathione S-transferase, which conjugate and inactivate the drug.",
     "topic": "Resistance to alkylating agents",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Dihydrofolate reductase amplification causes methotrexate resistance and would not affect an alkylating agent.",
+      "if_right": "the regrown tumor had failed methotrexate and carried many copies of the DHFR gene"
+     },
+     {
+      "choice": 1,
+      "why": "Loss of HGPRT blocks activation of 6-mercaptopurine and 6-thioguanine, which alkylating agents do not need.",
+      "if_right": "the tumor were resistant to a thiopurine that could no longer be converted to its nucleotide"
+     },
+     {
+      "choice": 3,
+      "why": "Beta-tubulin is the binding site of vinca alkaloids, not of alkylating agents, which act on DNA.",
+      "if_right": "the resistant drug were a vinca alkaloid that binds beta-tubulin"
+     },
+     {
+      "choice": 4,
+      "why": "Topoisomerase II is the target of etoposide and anthracyclines; alkylators crosslink DNA directly and do not need it.",
+      "if_right": "the resistant drug were etoposide, which acts by trapping topoisomerase II on DNA"
+     }
+    ],
+    "objective": "6. Identify mechanisms of resistance based on mechanisms of drug action.",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29,
+      20
+     ],
+     "distractors": [
+      36,
+      40,
+      57,
+      20
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -380,18 +869,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Methotrexate is a folic acid analog that binds the catalytic site of dihydrofolate reductase (DHFR), blocking tetrahydrofolate production and therefore purine and thymidylate synthesis in S phase.</p><p>The slides list several resistance mechanisms: decreased transport, decreased polyglutamate formation, altered DHFR with lower affinity, increased DHFR through gene amplification, and increased efflux. Here every step is normal except the gene copy number, so the cells simply make so much DHFR that the usual drug concentration leaves plenty of enzyme working.</p>",
+    "html": "<p>Methotrexate is a folic acid analog that binds the catalytic site of <b>dihydrofolate reductase (DHFR)</b> and blocks the making of tetrahydrofolate, which is needed for purine and dTMP synthesis. Cells resist it in five ways: less transport into the cell, less conversion to polyglutamates, an altered DHFR that binds the drug poorly, <b>increased DHFR through gene amplification</b>, and efflux by an MRP-class transporter. Because the drug works by occupying a fixed number of enzyme molecules, making many more copies of the enzyme leaves <b>enough uninhibited DHFR</b> to keep producing tetrahydrofolate at the doses that can be given. In these relapsed blasts, uptake, polyglutamylation and binding affinity are all normal, and the only change is a DHFR gene repeated many times. That isolates <b>gene amplification</b> as the cause. Resistance mechanisms trace back to the drug's target, which is how they can be predicted.</p>",
     "table": null,
     "why": [
-     "Microtubule changes relate to taxanes and vinca alkaloids.",
-     "Efflux pumps are another resistance mechanism, but nothing here suggests altered transport.",
-     "Methotrexate is not converted to a nucleotide; that activation step applies to purine analogs.",
-     "DNA crosslink repair is a resistance mechanism for alkylating agents.",
+     "Stabilizing microtubules is the taxane mechanism; microtubule changes have nothing to do with a folate antagonist.",
+     "Efflux would lower intracellular drug, but these cells take up and hold methotrexate normally and the change found is in the target gene.",
+     "Methotrexate does not need conversion to a nucleotide; that activation step belongs to thiopurines through HGPRT.",
+     "Repair of DNA crosslinks is a resistance route for alkylating agents, which methotrexate is not.",
      ""
     ],
-    "takeaway": "Tumors resist methotrexate by decreased uptake or polyglutamation, altered DHFR, DHFR gene amplification, or increased efflux.",
+    "takeaway": "Methotrexate resistance includes DHFR gene amplification: more enzyme than the drug can inhibit, so tetrahydrofolate synthesis continues.",
     "topic": "Methotrexate resistance",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Stabilizing microtubules is the taxane mechanism; microtubule changes have nothing to do with a folate antagonist.",
+      "if_right": "the resistant drug were a taxane or vinca alkaloid acting on microtubules"
+     },
+     {
+      "choice": 1,
+      "why": "Efflux would lower intracellular drug, but these cells take up and hold methotrexate normally and the change found is in the target gene.",
+      "if_right": "the cells accumulated less methotrexate and overexpressed an MRP-class efflux transporter"
+     },
+     {
+      "choice": 2,
+      "why": "Methotrexate does not need conversion to a nucleotide; that activation step belongs to thiopurines through HGPRT.",
+      "if_right": "the cells were resistant to 6-mercaptopurine after losing HGPRT activity"
+     },
+     {
+      "choice": 3,
+      "why": "Repair of DNA crosslinks is a resistance route for alkylating agents, which methotrexate is not.",
+      "if_right": "the cells resisted an alkylating agent and showed increased DNA repair capacity"
+     }
+    ],
+    "objective": "6. Identify mechanisms of resistance based on mechanisms of drug action.",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      36,
+      34
+     ],
+     "distractors": [
+      57,
+      19,
+      40,
+      29
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -410,18 +939,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>6-Mercaptopurine and thioguanine are prodrugs. Hypoxanthine-guanine phosphoribosyltransferase (HGPRT) converts them into thioguanine nucleotides, which are incorporated into DNA (the main source of cytotoxicity) and inhibit purine synthesis.</p><p>The slides note that neoplastic cells become resistant by blocking this activation by HGPRT. Without the enzyme, the drug stays an inactive base. Methotrexate does not depend on HGPRT, which is why the cells still respond to it.</p>",
-    "table": null,
+    "html": "<p>Thiopurines are <b>prodrugs</b> that must be activated inside the cell. 6-Mercaptopurine and 6-thioguanine (and azathioprine, which becomes mercaptopurine) are converted by <b>hypoxanthine-guanine phosphoribosyltransferase (HGPRT)</b> into thioguanine nucleotides. Those nucleotides are incorporated into DNA, which is their main cytotoxic action, and a methylated mercaptopurine product made by thiopurine methyltransferase also inhibits purine synthesis. Tumor cells become resistant by <b>blocking activation by HGPRT</b>, so the drug stays an inactive base. This child's relapsed blasts lost the enzyme that attaches a phosphoribosyl group to hypoxanthine and guanine, which is HGPRT, and they still respond to methotrexate, which does not need HGPRT. A resistance that removes an activating enzyme spares drugs that are already active, which is why switching mechanism can still work.</p>",
+    "table": "<table><tr><th>Drug</th><th>Resistance mechanism</th></tr><tr><td>Alkylating agents</td><td>More DNA repair, less uptake, more glutathione and glutathione S-transferase (inactivation by conjugation)</td></tr><tr><td>Methotrexate</td><td>Less uptake, less polyglutamylation, altered DHFR, DHFR gene amplification, MRP efflux</td></tr><tr><td>6-Mercaptopurine, 6-thioguanine</td><td>Loss of HGPRT activation</td></tr><tr><td>5-Fluorouracil</td><td>Thymidylate synthase less sensitive to the drug</td></tr><tr><td>Vinca alkaloids, taxanes</td><td>P-glycoprotein (MDR1) overexpression</td></tr></table>",
     "why": [
-     "Efflux is not the mechanism described here; the cells lost an activating enzyme.",
+     "Export depends on efflux pumps such as P-glycoprotein, not on a salvage enzyme, so losing HGPRT does not change export.",
      "",
-     "Thiopurine methyltransferase is a separate enzyme; nothing indicates it is increased.",
-     "Thymidylate synthase is the target of 5-fluorouracil, not the thiopurines.",
-     "Nothing here suggests altered drug uptake."
+     "Thiopurine methyltransferase methylation is a separate pathway that does not depend on HGPRT, and the stem describes loss of activation.",
+     "Thymidylate synthase is the target of 5-fluorouracil, not of 6-mercaptopurine.",
+     "The stem describes loss of an intracellular activating enzyme, not a change in uptake."
     ],
-    "takeaway": "6-Mercaptopurine and thioguanine require activation by HGPRT; loss of HGPRT causes resistance.",
+    "takeaway": "6-Mercaptopurine and 6-thioguanine need HGPRT to become active nucleotides; losing HGPRT makes tumor cells resistant.",
     "topic": "Thiopurines: activation and resistance",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Export depends on efflux pumps such as P-glycoprotein, not on a salvage enzyme, so losing HGPRT does not change export.",
+      "if_right": "the cells overexpressed an efflux transporter and accumulated less drug"
+     },
+     {
+      "choice": 2,
+      "why": "Thiopurine methyltransferase methylation is a separate pathway that does not depend on HGPRT, and the stem describes loss of activation.",
+      "if_right": "the cells showed increased thiopurine methyltransferase activity and faster drug inactivation"
+     },
+     {
+      "choice": 3,
+      "why": "Thymidylate synthase is the target of 5-fluorouracil, not of 6-mercaptopurine.",
+      "if_right": "the resistant drug were 5-fluorouracil with a less sensitive thymidylate synthase"
+     },
+     {
+      "choice": 4,
+      "why": "The stem describes loss of an intracellular activating enzyme, not a change in uptake.",
+      "if_right": "the cells showed decreased drug transport into the cell, as in methotrexate resistance"
+     }
+    ],
+    "objective": "6. Identify mechanisms of resistance based on mechanisms of drug action.",
+    "slides": {
+     "stem": [
+      40
+     ],
+     "answer": [
+      40
+     ],
+     "distractors": [
+      19,
+      40,
+      45,
+      36
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -440,18 +1008,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The regimen described is ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine), and the drug that intercalates, inhibits topoisomerase II and generates free radicals is doxorubicin, an anthracycline.</p><p>Anthracycline cardiotoxicity includes acute, reversible ECG changes and a chronic, cumulative cardiomyopathy leading to heart failure that develops slowly, typically becoming symptomatic 5 to 15 years after treatment. Her dilated, poorly contracting left ventricle a decade later fits that pattern.</p>",
+    "html": "<p>Anthracyclines such as <b>doxorubicin</b> and daunorubicin are antitumor antibiotics with three actions: they <b>intercalate between DNA base pairs</b>, inhibit topoisomerase II, and generate free radicals that cause strand breaks and membrane damage. Besides myelosuppression, their signature toxicity is <b>cardiotoxicity</b>, which comes in two forms: acute ECG changes that reverse, and a <b>chronic cumulative cardiomyopathy</b> that leads to heart failure. The chronic form develops slowly and typically becomes symptomatic <b>5 to 15 years after therapy</b> ends. This woman received ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for Hodgkin lymphoma, and 12 years later has heart failure with a dilated, poorly contracting left ventricle and no other risk factors. That timing and phenotype point to delayed doxorubicin cardiomyopathy. Survivors of anthracycline therapy need long-term attention to heart symptoms for this reason.</p>",
     "table": null,
     "why": [
-     "Bleomycin causes pulmonary fibrosis, which would not produce a dilated left ventricle with reduced ejection fraction.",
-     "Vinblastine's main toxicity is myelosuppression, and neuropathy would not cause heart failure.",
+     "Bleomycin injures the lung, not the heart, and her echocardiogram shows a dilated, weak left ventricle.",
+     "Vinblastine's main toxicity is myelosuppression, and neuropathy would not cause orthopnea, edema and a low ejection fraction.",
      "",
-     "Myelosuppression occurs during treatment and does not cause heart failure years later.",
-     "Cyclophosphamide is not in ABVD, and cystitis does not explain heart failure."
+     "Myelosuppression is an early, reversible effect during treatment and does not produce heart failure years later.",
+     "Cyclophosphamide was not in her regimen, and hemorrhagic cystitis is a bladder injury, not heart failure."
     ],
-    "takeaway": "Anthracyclines (doxorubicin) intercalate DNA, inhibit topoisomerase II, generate free radicals, and cause cumulative cardiomyopathy that may appear 5 to 15 years later.",
+    "takeaway": "Doxorubicin (an anthracycline) causes a cumulative cardiomyopathy that can present as heart failure 5 to 15 years after treatment.",
     "topic": "Anthracyclines: cardiotoxicity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bleomycin injures the lung, not the heart, and her echocardiogram shows a dilated, weak left ventricle.",
+      "if_right": "she had dry cough, dyspnea and pulmonary infiltrates during treatment"
+     },
+     {
+      "choice": 1,
+      "why": "Vinblastine's main toxicity is myelosuppression, and neuropathy would not cause orthopnea, edema and a low ejection fraction.",
+      "if_right": "she had numbness and weakness in her hands and feet"
+     },
+     {
+      "choice": 3,
+      "why": "Myelosuppression is an early, reversible effect during treatment and does not produce heart failure years later.",
+      "if_right": "her problem were low blood counts during the treatment cycles"
+     },
+     {
+      "choice": 4,
+      "why": "Cyclophosphamide was not in her regimen, and hemorrhagic cystitis is a bladder injury, not heart failure.",
+      "if_right": "she had painful hematuria days after a high-dose cyclophosphamide infusion"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      51,
+      54
+     ],
+     "answer": [
+      51,
+      69
+     ],
+     "distractors": [
+      52,
+      57,
+      24,
+      26
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -470,18 +1079,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Vinca alkaloids and taxanes both block normal microtubule function in M phase, but with opposite effects. Vinca alkaloids (vincristine, vinblastine) bind beta-tubulin at the plus end and prevent polymerization, so new microtubules cannot form.</p><p>Taxanes (paclitaxel, docetaxel) do the reverse: they promote microtubule stability and retard disassembly, freezing the spindle so mitosis cannot complete. A drug that makes microtubules form readily and resist breakdown is a taxane, and paclitaxel's toxicities are myelosuppression and peripheral neuropathy. Resistance to both classes involves P-glycoprotein overexpression.</p>",
-    "table": null,
+    "html": "<p>Vinca alkaloids and taxanes both act on microtubules in <b>M phase</b>, but they have <b>opposite effects</b>. Microtubules form by polymerization of alpha and beta tubulin at the plus end; <b>vinca alkaloids bind beta-tubulin and block polymerization</b>, so the spindle cannot form. <b>Taxanes</b> such as paclitaxel, docetaxel and cabazitaxel do the reverse: they <b>promote microtubule stability and retard disassembly</b>, so the spindle forms but cannot work. In this lab test the drug makes microtubules form readily and resist breaking down, and cells arrest in mitosis with abnormally stable spindles, which is the taxane signature. Paclitaxel is used for breast and ovarian carcinoma, and its toxicities, myelosuppression and peripheral neuropathy, match her falling neutrophils and numb feet. Both drug groups lose activity when tumor cells overexpress P-glycoprotein.</p>",
+    "table": "<table><tr><th></th><th>Vinca alkaloids</th><th>Taxanes</th></tr><tr><td>Drugs</td><td>Vincristine, vinblastine</td><td>Paclitaxel, docetaxel, cabazitaxel</td></tr><tr><td>Effect on microtubules</td><td>Bind beta-tubulin, block polymerization</td><td>Stabilize microtubules, block disassembly</td></tr><tr><td>Phase</td><td>M phase</td><td>M phase</td></tr><tr><td>Toxicity</td><td>Vincristine: neuropathy; vinblastine: myelosuppression</td><td>Myelosuppression and peripheral neuropathy</td></tr><tr><td>Resistance</td><td>P-glycoprotein</td><td>P-glycoprotein</td></tr></table>",
     "why": [
      "",
-     "Vinblastine also blocks polymerization and is mainly myelosuppressive.",
-     "Etoposide inhibits topoisomerase II and does not act on tubulin.",
-     "Vincristine prevents tubulin polymerization rather than stabilizing microtubules.",
-     "Hydroxyurea inhibits ribonucleotide reductase in S phase."
+     "Vinblastine blocks tubulin polymerization, so microtubules would fail to form rather than become abnormally stable.",
+     "Etoposide inhibits topoisomerase II and causes DNA breaks; it has no direct effect on tubulin.",
+     "Vincristine prevents microtubule formation, the opposite of what the lab test shows.",
+     "Hydroxyurea inhibits ribonucleotide reductase in S phase and does not touch microtubules."
     ],
-    "takeaway": "Vinca alkaloids block tubulin polymerization; taxanes stabilize microtubules and block disassembly. Both arrest cells in M phase.",
+    "takeaway": "Taxanes stabilize microtubules and block disassembly, while vinca alkaloids block tubulin polymerization; both arrest cells in M phase.",
     "topic": "Vinca alkaloids versus taxanes",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Vinblastine blocks tubulin polymerization, so microtubules would fail to form rather than become abnormally stable.",
+      "if_right": "purified tubulin failed to polymerize and cells arrested in mitosis without a spindle"
+     },
+     {
+      "choice": 2,
+      "why": "Etoposide inhibits topoisomerase II and causes DNA breaks; it has no direct effect on tubulin.",
+      "if_right": "the drug stabilized the topoisomerase II and DNA complex and caused double-strand breaks"
+     },
+     {
+      "choice": 3,
+      "why": "Vincristine prevents microtubule formation, the opposite of what the lab test shows.",
+      "if_right": "microtubule assembly were blocked and the patient developed foot drop and lost reflexes"
+     },
+     {
+      "choice": 4,
+      "why": "Hydroxyurea inhibits ribonucleotide reductase in S phase and does not touch microtubules.",
+      "if_right": "the drug lowered deoxyribonucleotide pools and stopped DNA synthesis"
+     }
+    ],
+    "objective": "4. Identify the mechanisms of action of the drugs that fall into these drug classes.",
+    "slides": {
+     "stem": [
+      56,
+      57
+     ],
+     "answer": [
+      56,
+      57
+     ],
+     "distractors": [
+      57,
+      49,
+      57,
+      59
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -500,18 +1150,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Hydroxyurea inhibits ribonucleotide reductase, the enzyme that makes the deoxyribonucleotides needed for DNA. It acts during S phase and exploits the dependence of myeloproliferative neoplasms and leukemias on large dNTP pools.</p><p>Because normal marrow precursors also need dNTPs, its main adverse effect is myelosuppression, which is monitored with regular blood counts. Gastrointestinal upset also occurs.</p>",
+    "html": "<p>Ribonucleotide reductase converts ribonucleotides into <b>deoxyribonucleotides</b>, the building blocks of DNA. <b>Hydroxyurea</b> inhibits this enzyme and impairs DNA synthesis in <b>S phase</b>. It works well in <b>myeloproliferative neoplasms</b> and leukemias because these highly proliferative clones need large deoxyribonucleotide pools to keep dividing quickly. The same dependence exists in normal marrow precursors, so the main adverse effect is <b>myelosuppression</b>, with GI upset as a lesser problem. This man has a myeloproliferative neoplasm treated with the oral ribonucleotide reductase inhibitor, so the blood count is the thing to watch. The goal is to bring the elevated count down without driving it too low.</p>",
     "table": null,
     "why": [
-     "Hemorrhagic cystitis is caused by acrolein from cyclophosphamide.",
-     "Pulmonary fibrosis is the signature of bleomycin.",
-     "Ototoxicity is a feature of cisplatin.",
+     "Hemorrhagic cystitis comes from acrolein, a cyclophosphamide metabolite, not from hydroxyurea.",
+     "Pulmonary fibrosis is the dose-limiting toxicity of bleomycin, not hydroxyurea.",
+     "Ototoxicity is a cisplatin toxicity, not a hydroxyurea one.",
      "",
-     "Cumulative cardiomyopathy is caused by anthracyclines."
+     "Cumulative cardiomyopathy is the anthracycline toxicity, not a ribonucleotide reductase effect."
     ],
-    "takeaway": "Hydroxyurea inhibits ribonucleotide reductase (S phase), is used in myeloproliferative neoplasms, and mainly causes myelosuppression.",
+    "takeaway": "Hydroxyurea inhibits ribonucleotide reductase (S phase), is used in myeloproliferative neoplasms, and its main adverse effect is myelosuppression.",
     "topic": "Hydroxyurea: ribonucleotide reductase",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hemorrhagic cystitis comes from acrolein, a cyclophosphamide metabolite, not from hydroxyurea.",
+      "if_right": "he were receiving high-dose cyclophosphamide and developed painful hematuria"
+     },
+     {
+      "choice": 1,
+      "why": "Pulmonary fibrosis is the dose-limiting toxicity of bleomycin, not hydroxyurea.",
+      "if_right": "he were receiving bleomycin and developed cough and lung infiltrates"
+     },
+     {
+      "choice": 2,
+      "why": "Ototoxicity is a cisplatin toxicity, not a hydroxyurea one.",
+      "if_right": "he were receiving cisplatin and reported tinnitus and hearing loss"
+     },
+     {
+      "choice": 4,
+      "why": "Cumulative cardiomyopathy is the anthracycline toxicity, not a ribonucleotide reductase effect.",
+      "if_right": "he had received doxorubicin and later developed heart failure"
+     }
+    ],
+    "objective": "5. Identify unique adverse effects of CCT drugs.",
+    "slides": {
+     "stem": [
+      59
+     ],
+     "answer": [
+      59
+     ],
+     "distractors": [
+      26,
+      52,
+      26,
+      51
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -530,18 +1219,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>High potassium, phosphate and uric acid with acute kidney injury soon after starting chemotherapy is tumor lysis syndrome: rapid breakdown of malignant cells releases their contents, which damages the kidneys and causes arrhythmias.</p><p>The slides name non-Hodgkin lymphoma, Burkitt lymphoma and acute leukemias as the most common settings. These tumors have a very high growth fraction (nearly 100% of cells dividing in Burkitt), so cycle-active drugs kill a huge number of cells at once.</p>",
+    "html": "<p><b>Tumor lysis syndrome</b> is the rapid breakdown of malignant cells after treatment starts, which floods the blood with cell contents and can cause <b>renal damage or arrhythmias</b>. It is most common in non-Hodgkin lymphoma, <b>Burkitt lymphoma</b> and acute leukemias. What these tumors share is a <b>very high growth fraction</b>: in Burkitt lymphoma nearly all cells are dividing at once, so a cycle-active regimen kills an enormous number of cells within a day or two. Bulk matters too, since a large tumor releases more. This boy has a large abdominal Burkitt lymphoma and, 36 hours into chemotherapy, a potassium of 6.8, phosphate of 8.9, uric acid of 14 and a creatinine of 2.9 with low urine output and palpitations. The same property that makes his tumor so chemosensitive is what put him at risk.</p>",
     "table": null,
     "why": [
-     "A low growth fraction means few cells are killed at once, which lowers the risk.",
-     "Gompertzian slowing with a necrotic core describes many solid tumors, which are less chemosensitive.",
-     "High glutathione S-transferase inactivates alkylating agents and would reduce cell kill.",
-     "P-glycoprotein overexpression causes drug resistance, which would reduce cell kill.",
+     "A low growth fraction makes a tumor less chemosensitive, so fewer cells die at once and lysis is less likely.",
+     "Gompertzian growth with a necrotic core describes large solid tumors that have slowed down, not a rapidly lysing lymphoma.",
+     "High glutathione S-transferase activity makes cells resistant to alkylating agents, which would reduce cell kill.",
+     "P-glycoprotein overexpression pumps drug out and causes resistance, which would protect cells from lysis.",
      ""
     ],
-    "takeaway": "Tumor lysis syndrome (high potassium, phosphate, uric acid, kidney injury) is most common in highly chemosensitive, high growth fraction tumors such as Burkitt lymphoma and acute leukemias.",
+    "takeaway": "Tumor lysis syndrome (hyperkalemia, hyperphosphatemia, hyperuricemia, kidney injury) is most likely in tumors with a very high growth fraction such as Burkitt lymphoma and acute leukemias.",
     "topic": "Tumor lysis syndrome",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A low growth fraction makes a tumor less chemosensitive, so fewer cells die at once and lysis is less likely.",
+      "if_right": "the question asked why a primary colon carcinoma responds poorly to cytotoxic drugs"
+     },
+     {
+      "choice": 1,
+      "why": "Gompertzian growth with a necrotic core describes large solid tumors that have slowed down, not a rapidly lysing lymphoma.",
+      "if_right": "the tumor were a large solid tumor whose growth had plateaued"
+     },
+     {
+      "choice": 2,
+      "why": "High glutathione S-transferase activity makes cells resistant to alkylating agents, which would reduce cell kill.",
+      "if_right": "the tumor regrew despite an alkylating agent because the drug was being conjugated"
+     },
+     {
+      "choice": 3,
+      "why": "P-glycoprotein overexpression pumps drug out and causes resistance, which would protect cells from lysis.",
+      "if_right": "the tumor became resistant to vinca alkaloids and anthracyclines at the same time"
+     }
+    ],
+    "objective": "2. Review the determinants of responsiveness to CCT.",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      11,
+      16
+     ],
+     "distractors": [
+      11,
+      10,
+      29,
+      19
+     ]
+    },
+    "deck": "11-12 Principles of Chemotherapy",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [

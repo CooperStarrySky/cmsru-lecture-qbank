@@ -20,18 +20,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>He started with a myelodysplastic picture: ineffective hematopoiesis, a hypercellular dysplastic marrow and peripheral cytopenias. The pathologic definition of acute leukemia is maturation arrest at the level of the precursor cell (myeloblast or lymphoblast), defined by at least 20% blasts in the marrow.</p><p>When his blasts rose to 34%, the diagnosis became acute leukemia, here acute myeloid leukemia, supported by the cytoplasmic rods (Auer rods). Macrocytosis, dysplasia, hypercellularity and a few circulating blasts can all be seen in myelodysplasia, so none of them alone marks the transition.</p>",
-    "table": null,
+    "html": "<p>Acute leukemia has a clinical and a pathologic definition. Clinically it is a life-threatening accumulation of immature white cells in the marrow that needs immediate treatment. Pathologically it is <b>maturation arrest at the level of precursor cells</b> (myeloblasts or lymphoblasts), defined by <b>at least 20% blasts in the bone marrow</b>. That threshold is what separates it from myelodysplasia, in which the marrow is hypercellular and dysplastic, the blood shows cytopenias, and blasts stay <b>under 20%</b>. Dysplasia, macrocytosis, a hypercellular marrow and a few circulating blasts all occur in MDS, so none of them marks the change. This man first had MDS; two months later his marrow holds 34% blasts, some with <b>Auer rods</b>, so his disease has transformed into acute myeloid leukemia. The blast percentage alone moves the diagnosis.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Hematopoiesis</th><th>Marrow</th><th>Blood</th></tr><tr><td>Acute leukemia</td><td>Maturation arrest</td><td>At least 20% blasts</td><td>Blasts, cytopenias</td></tr><tr><td>Myeloproliferative disease (CML)</td><td>Effective, abnormal</td><td>Hypercellular</td><td>Leukocytosis</td></tr><tr><td>Myelodysplasia</td><td>Ineffective, abnormal</td><td>Hypercellular, under 20% blasts</td><td>Cytopenias</td></tr></table>",
     "why": [
-     "Macrocytosis is common in myelodysplasia and does not define leukemia.",
-     "Both myelodysplasia and acute leukemia can have a hypercellular marrow.",
+     "Macrocytic red cells were already present while he had MDS, so they cannot mark the change.",
+     "Both MDS and acute leukemia have hypercellular marrows, so cellularity does not separate them.",
      "",
-     "Multilineage dysplasia is a classification feature of myelodysplasia.",
-     "Occasional circulating blasts occur in myelodysplasia and in chronic phase CML."
+     "Multilineage dysplasia is a feature of MDS and helps classify it, but does not define acute leukemia.",
+     "Occasional circulating blasts occurred before the change; the defining count is in the marrow."
     ],
-    "takeaway": "Acute leukemia is maturation arrest at the precursor level, defined pathologically by at least 20% blasts in the bone marrow; below that, a dysplastic clone is myelodysplasia.",
+    "takeaway": "Acute leukemia is defined pathologically by at least 20% blasts in the marrow (maturation arrest); MDS has dysplasia with fewer than 20% blasts.",
     "topic": "Definition of acute leukemia",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Macrocytic red cells were already present while he had MDS, so they cannot mark the change.",
+      "if_right": "a question asking which blood finding is typical of myelodysplasia"
+     },
+     {
+      "choice": 1,
+      "why": "Both MDS and acute leukemia have hypercellular marrows, so cellularity does not separate them.",
+      "if_right": "a choice between aplastic anemia, with a fatty marrow, and MDS"
+     },
+     {
+      "choice": 3,
+      "why": "Multilineage dysplasia is a feature of MDS and helps classify it, but does not define acute leukemia.",
+      "if_right": "a question about how myelodysplastic syndromes are classified by number of dysplastic lines"
+     },
+     {
+      "choice": 4,
+      "why": "Occasional circulating blasts occurred before the change; the defining count is in the marrow.",
+      "if_right": "an MDS patient with a few circulating blasts and under 20% marrow blasts"
+     }
+    ],
+    "objective": "Learn about definition of acute leukemia",
+    "slides": {
+     "stem": [
+      11,
+      21
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      11
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -39,31 +79,94 @@
    "id": "heme-w02-lec17-q02",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 17 slides",
-   "stem": "A 3-year-old girl is brought in for 2 weeks of pallor, bruising, fever and refusal to walk because of leg pain. Examination shows petechiae and scattered lymphadenopathy. Blood counts show hemoglobin 6.9 g/dL, platelets 21,000/µL and a white count of 38,000/µL with many small immature cells with scant cytoplasm and no cytoplasmic granules or rods. Bone marrow is replaced by these cells.\n\nFlow cytometry of the marrow cells is most likely to show which of the following?",
+   "stem": "A 3-year-old girl is brought in for 2 weeks of pallor, bruising, fever and refusal to walk because of leg pain. Examination shows petechiae and scattered lymphadenopathy. Her blood shows many small immature cells with scant cytoplasm and no cytoplasmic granules or rods. Bone marrow is replaced by these cells.\n\n[[labs 0]]\n\nFlow cytometry of the marrow cells is most likely to show which of the following?",
    "choices": [
-    "Myeloperoxidase positive, CD19 negative",
-    "TdT positive with T cell markers and a mediastinal mass",
-    "TdT negative, CD19 positive, surface immunoglobulin positive",
+    "Myeloperoxidase positive, TdT negative, CD19 negative",
+    "TdT positive with T cell markers, CD19 negative",
+    "TdT negative, CD19 and CD22 positive, surface immunoglobulin positive",
     "TdT positive, CD19 and CD10 positive, surface immunoglobulin negative",
-    "Mature granulocytes at all stages with low alkaline phosphatase"
+    "Myeloperoxidase positive, CD10 negative, surface immunoglobulin negative"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A preschool child with marrow failure (anemia, bruising, infection) and a marrow full of small blasts without granules or Auer rods has acute lymphoblastic leukemia of B cell type, the most common cancer in children, peaking at about age 3.</p><p>The blasts are immature B cells. TdT (terminal deoxynucleotidyl transferase) marks the immature lymphoblast, CD19, CD10 and CD22 mark B lineage, and by definition they lack surface immunoglobulin, since they have not reached the stage of expressing a complete B cell receptor. Childhood B-ALL is a therapeutic success: about 95% enter remission and 85% are cured.</p>",
-    "table": null,
+    "html": "<p><b>B-lymphoblastic leukemia</b> is the most common cancer in children, peaking at <b>age 3</b>, and it usually presents as leukemia rather than as a tumor. Its blasts are <b>precursor B cells</b>, so they carry <b>TdT</b>, the enzyme of immature lymphocytes, along with B cell markers <b>CD19, CD10 and CD22</b>. By definition they are <b>negative for surface immunoglobulin</b>, because they have not yet matured to a B cell that displays its receptor. Symptoms come from blasts crowding out normal marrow: anemia, bleeding from low platelets, fever, and bone pain. This girl is 3 with pallor, petechiae, fever, leg pain, and marrow replaced by small blasts with scant cytoplasm and no granules or rods, which argues against a myeloid process. Childhood ALL is a treatment success: 95% reach complete remission and 85% are cured.</p>",
+    "table": "<table><tr><th>Feature</th><th>B-ALL</th><th>T-ALL</th><th>AML</th></tr><tr><td>Typical patient</td><td>Young child (peak age 3)</td><td>Adolescent male</td><td>Adult</td></tr><tr><td>Markers</td><td>TdT, CD19, CD10, CD22; no surface Ig</td><td>TdT with T cell markers</td><td>Myeloperoxidase; Auer rods in some</td></tr><tr><td>Tumor</td><td>Presents as leukemia, not tumor</td><td>Leukemia and/or thymic (mediastinal) mass</td><td>Myeloid sarcoma, gums, leukemia cutis</td></tr><tr><td>CNS involvement</td><td>More common</td><td>More common</td><td>Less common</td></tr></table>",
     "why": [
-     "Myeloperoxidase marks myeloid blasts of acute myeloid leukemia, which often contain granules or Auer rods.",
-     "T-ALL is TdT positive with T markers, typically in adolescent males with a thymic mass.",
-     "TdT negative cells with surface immunoglobulin are mature B cells, not lymphoblasts.",
+     "Myeloperoxidase marks myeloid blasts in AML, and her blasts have no granules or Auer rods.",
+     "T cell markers without CD19 fit T-ALL, which is most common in adolescent males and often has a thymic mass.",
+     "Surface immunoglobulin with no TdT marks a mature B cell, which is not a lymphoblast by definition.",
      "",
-     "A full spectrum of maturing granulocytes with low alkaline phosphatase is chronic myeloid leukemia."
+     "Lacking TdT and CD19 together with myeloperoxidase describes a myeloid blast, not her B cell lymphoblasts."
     ],
-    "takeaway": "B-ALL, the most common childhood cancer (peak age 3), has TdT-positive blasts expressing CD19, CD10 and CD22 and lacking surface immunoglobulin.",
+    "takeaway": "B-ALL is the most common childhood cancer (peak age 3); blasts are TdT, CD19, CD10 and CD22 positive and, by definition, surface immunoglobulin negative.",
     "topic": "B-ALL: immunophenotype",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Myeloperoxidase marks myeloid blasts in AML, and her blasts have no granules or Auer rods.",
+      "if_right": "an adult with large blasts containing Auer rods and gum infiltration"
+     },
+     {
+      "choice": 1,
+      "why": "T cell markers without CD19 fit T-ALL, which is most common in adolescent males and often has a thymic mass.",
+      "if_right": "a 16-year-old boy with a large anterior mediastinal mass and a high white count"
+     },
+     {
+      "choice": 2,
+      "why": "Surface immunoglobulin with no TdT marks a mature B cell, which is not a lymphoblast by definition.",
+      "if_right": "a mature B cell lymphoma or leukemia rather than a precursor B cell process"
+     },
+     {
+      "choice": 4,
+      "why": "Lacking TdT and CD19 together with myeloperoxidase describes a myeloid blast, not her B cell lymphoblasts.",
+      "if_right": "an adult acute myeloid leukemia with myeloperoxidase-positive blasts"
+     }
+    ],
+    "objective": "Learn about characteristic features of acute lymphoblastic leukemia of B cell type",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      21,
+      17,
+      14,
+      21
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
+      "Hemoglobin",
+      "6.9 g/dL",
+      "11.5-13.5 g/dL"
+     ],
+     [
+      "Platelets",
+      "21,000/µL",
+      "150,000-400,000/µL"
+     ],
+     [
+      "White cells",
+      "38,000/µL",
+      "5,500-15,500/µL"
+     ]
+    ]
+   ]
   },
   {
    "id": "heme-w02-lec17-q03",
@@ -80,20 +183,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Blasts above 20% make this acute leukemia, and the needle-like inclusions are Auer rods, a myeloid feature. Gum involvement and skin nodules (leukemia cutis) are extramedullary myeloid tumors, which can form in acute myeloid leukemia, especially with monocytic differentiation.</p><p>AML blasts are positive for myeloperoxidase, the stain that separates them from lymphoblasts. The lecture also contrasts the two: CNS involvement is more common in ALL, while tissue tumors such as gingival or skin infiltration are a feature of AML.</p>",
-    "table": null,
+    "html": "<p>Acute myeloid leukemia causes symptoms the same way ALL does, by <b>displacing normal marrow cells</b>, so patients have anemia, infections and bleeding. Unlike ALL, AML can also form <b>extramedullary tumors</b> (myeloid or monocytic sarcoma), seen as <b>leukemia cutis</b> in the skin or infiltration of the gums, while CNS involvement is less common. Its blasts are <b>positive for myeloperoxidase</b>, the enzyme of myeloid granules, and some contain <b>Auer rods</b>, needle-like pink inclusions made of fused granules. Lymphoblasts, by contrast, are TdT positive and lack myeloperoxidase. This woman has swollen bleeding gums, violet skin nodules, 58% marrow blasts and needle-like inclusions, which is AML with tissue infiltration. Myeloperoxidase staining confirms the myeloid lineage.</p>",
+    "table": "<table><tr><th>Feature</th><th>B-ALL</th><th>T-ALL</th><th>AML</th></tr><tr><td>Typical patient</td><td>Young child (peak age 3)</td><td>Adolescent male</td><td>Adult</td></tr><tr><td>Markers</td><td>TdT, CD19, CD10, CD22; no surface Ig</td><td>TdT with T cell markers</td><td>Myeloperoxidase; Auer rods in some</td></tr><tr><td>Tumor</td><td>Presents as leukemia, not tumor</td><td>Leukemia and/or thymic (mediastinal) mass</td><td>Myeloid sarcoma, gums, leukemia cutis</td></tr><tr><td>CNS involvement</td><td>More common</td><td>More common</td><td>Less common</td></tr></table>",
     "why": [
-     "TdT marks lymphoblasts in ALL.",
+     "TdT marks lymphoblasts in ALL, and her gum infiltration, skin nodules and Auer rods are myeloid features.",
      "",
-     "Surface immunoglobulin is a mature B cell marker.",
-     "CD10 is a marker of B-ALL lymphoblasts.",
-     "Low leukocyte alkaline phosphatase is a feature of chronic myeloid leukemia, not of acute leukemia lineage."
+     "Surface immunoglobulin marks mature B cells and is absent even from B lymphoblasts.",
+     "CD10 is a marker of precursor B lymphoblasts, not of myeloid blasts with Auer rods.",
+     "Low leukocyte alkaline phosphatase is a feature of CML, a chronic disorder with maturing granulocytes, not 58% blasts."
     ],
-    "takeaway": "AML blasts are myeloperoxidase positive and may contain Auer rods; AML can form extramedullary tumors such as gingival infiltration and leukemia cutis.",
+    "takeaway": "AML blasts are myeloperoxidase positive and may contain Auer rods; AML can form extramedullary tumors (leukemia cutis, gum infiltration) and involves the CNS less often than ALL.",
     "topic": "AML: myeloperoxidase, Auer rods, extramedullary tumor",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "TdT marks lymphoblasts in ALL, and her gum infiltration, skin nodules and Auer rods are myeloid features.",
+      "if_right": "a child with lymphoblasts lacking granules that are CD19 and CD10 positive"
+     },
+     {
+      "choice": 2,
+      "why": "Surface immunoglobulin marks mature B cells and is absent even from B lymphoblasts.",
+      "if_right": "a mature B cell neoplasm in an older adult with enlarged lymph nodes"
+     },
+     {
+      "choice": 3,
+      "why": "CD10 is a marker of precursor B lymphoblasts, not of myeloid blasts with Auer rods.",
+      "if_right": "a young child with B-ALL whose blasts are TdT, CD19 and CD10 positive"
+     },
+     {
+      "choice": 4,
+      "why": "Low leukocyte alkaline phosphatase is a feature of CML, a chronic disorder with maturing granulocytes, not 58% blasts.",
+      "if_right": "a patient with a very high white count of maturing granulocytes, basophilia and splenomegaly"
+     }
+    ],
+    "objective": "Learn about the principles of the WHO classification of acute myeloid leukemia",
+    "slides": {
+     "stem": [
+      9,
+      21
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      14,
+      14,
+      14,
+      11
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec17/q03_fig.jpg",
+     "slide": 9,
+     "caption": "Myeloid blasts in the marrow, arrows marking Auer rods"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec17-q04",
@@ -110,18 +259,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Many blasts in the blood and marrow with few mature neutrophils is acute leukemia, a maturation arrest at the precursor level. The symptoms come from displacement of normal hematopoiesis: the marrow fills with blasts that do not mature, leaving no room for normal precursors.</p><p>The lecture maps each symptom to a lost lineage: displaced myelopoiesis causes infections, displaced megakaryopoiesis causes bleeding, and displaced erythropoiesis causes anemia. A normal or even low total white count does not rule leukemia out, because the count reflects blasts, not functioning neutrophils.</p>",
-    "table": null,
+    "html": "<p>The symptoms of acute leukemia come from <b>displacement of normal hematopoietic elements</b> in the marrow by blasts. Each lost lineage gives its own problem: <b>displaced myelopoiesis causes infections</b>, <b>displaced megakaryopoiesis causes bleeding</b>, and <b>displaced erythropoiesis causes anemia</b>. The white count itself can be high, normal or low, because the blasts may or may not spill into the blood; what matters is that normal mature cells are missing. This woman has a persistent sore throat with fever, nosebleeds and hemoglobin of 7.4, with platelets of 12,000, 40% circulating blasts, very few neutrophils and a packed marrow, and no splenomegaly. Her low neutrophils, low platelets and low hemoglobin are all explained by blasts crowding out the precursors that should make them. That is why acute leukemia needs immediate treatment.</p>",
+    "table": "<table><tr><th>Lineage displaced by blasts</th><th>Result</th></tr><tr><td>Myelopoiesis (neutrophils)</td><td>Infections</td></tr><tr><td>Megakaryopoiesis (platelets)</td><td>Bleeding</td></tr><tr><td>Erythropoiesis (red cells)</td><td>Anemia</td></tr></table>",
     "why": [
-     "She has no splenomegaly, and the cytopenias come from failed production rather than peripheral destruction.",
-     "A fusion kinase with effective production of mature cells describes chronic myeloid leukemia.",
-     "Leukemic blasts do not destroy blood cells by antibody; that would be an immune hemolysis or thrombocytopenia.",
-     "Fatty replacement after immune attack is aplastic anemia, and her marrow is packed with blasts.",
+     "Her spleen is not enlarged, and the cytopenias come from failed production in a packed marrow, not peripheral trapping.",
+     "A fusion kinase with effective production is CML, which raises mature cell counts rather than lowering them.",
+     "Blasts do not make antibodies against blood cells; antibody destruction would also leave the marrow normal.",
+     "Fatty replacement after immune attack is aplastic anemia, but her marrow is packed with blasts.",
      ""
     ],
-    "takeaway": "Acute leukemia symptoms come from blasts displacing normal hematopoiesis: infections from lost myelopoiesis, bleeding from lost megakaryopoiesis, anemia from lost erythropoiesis.",
+    "takeaway": "Acute leukemia causes infection, bleeding and anemia because blasts displace normal myeloid, megakaryocytic and erythroid precursors in the marrow.",
     "topic": "Acute leukemia: clinical presentation",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Her spleen is not enlarged, and the cytopenias come from failed production in a packed marrow, not peripheral trapping.",
+      "if_right": "pancytopenia with a massive spleen and a normal marrow"
+     },
+     {
+      "choice": 1,
+      "why": "A fusion kinase with effective production is CML, which raises mature cell counts rather than lowering them.",
+      "if_right": "a very high white count of maturing granulocytes with basophilia and a large spleen"
+     },
+     {
+      "choice": 2,
+      "why": "Blasts do not make antibodies against blood cells; antibody destruction would also leave the marrow normal.",
+      "if_right": "a Coombs-positive anemia or immune thrombocytopenia with a normal marrow"
+     },
+     {
+      "choice": 3,
+      "why": "Fatty replacement after immune attack is aplastic anemia, but her marrow is packed with blasts.",
+      "if_right": "a young adult with pancytopenia and a fatty marrow under 25% cellular with no blasts"
+     }
+    ],
+    "objective": "Learn about the clinical presentation of acute leukemia",
+    "slides": {
+     "stem": [
+      8,
+      9
+     ],
+     "answer": [
+      9
+     ],
+     "distractors": [
+      11,
+      11,
+      9,
+      11
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +329,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>TdT, CD19 and CD10 positive blasts without myeloperoxidase are B cell acute lymphoblastic leukemia, the most common childhood cancer. The lecture contrasts the two acute leukemias: CNS involvement is more common in ALL than in AML.</p><p>Because blasts can hide in the central nervous system, treatment of childhood ALL includes evaluating and treating the cerebrospinal fluid even without symptoms. This is part of why childhood ALL is a therapeutic success, with about 85% permanently cured.</p>",
-    "table": null,
+    "html": "<p>The two major acute leukemias differ in where they spread. <b>CNS involvement is more common in ALL than in AML</b>, so even a child with no neurologic symptoms gets <b>cerebrospinal fluid sampling</b> and drug given directly into it to treat or prevent leukemia hiding there. AML, by contrast, more often forms extramedullary tumors such as leukemia cutis and gum infiltration, and its promyelocytic form presents with DIC. This 5-year-old has blasts that are <b>TdT, CD19 and CD10 positive</b> and myeloperoxidase negative, which is <b>B-ALL</b>, the most common childhood cancer. His plan includes the CNS because of where B-ALL tends to go. That CNS-directed treatment is part of why childhood ALL reaches 95% remission and 85% cure.</p>",
+    "table": "<table><tr><th>Feature</th><th>B-ALL</th><th>T-ALL</th><th>AML</th></tr><tr><td>Typical patient</td><td>Young child (peak age 3)</td><td>Adolescent male</td><td>Adult</td></tr><tr><td>Markers</td><td>TdT, CD19, CD10, CD22; no surface Ig</td><td>TdT with T cell markers</td><td>Myeloperoxidase; Auer rods in some</td></tr><tr><td>Tumor</td><td>Presents as leukemia, not tumor</td><td>Leukemia and/or thymic (mediastinal) mass</td><td>Myeloid sarcoma, gums, leukemia cutis</td></tr><tr><td>CNS involvement</td><td>More common</td><td>More common</td><td>Less common</td></tr></table>",
     "why": [
      "",
-     "Gum and skin tumors are extramedullary myeloid tumors of AML.",
-     "DIC at presentation is characteristic of acute promyelocytic leukemia.",
-     "A thymic mass is typical of T-ALL in adolescents, and his blasts are B lineage.",
-     "A chronic phase that transforms describes chronic myeloid leukemia."
+     "Gum and skin tumors are extramedullary myeloid sarcoma, a feature of AML, and his blasts are myeloperoxidase negative.",
+     "DIC is the presentation of acute promyelocytic leukemia, a myeloid leukemia with t(15;17).",
+     "A thymic origin with airway compression is T-ALL, and his blasts carry the B cell markers CD19 and CD10.",
+     "A long chronic phase before transformation describes CML, not a de novo acute leukemia in a child."
     ],
-    "takeaway": "CNS involvement is more common in ALL than in AML, whereas AML more often forms extramedullary tumors (gums, skin).",
+    "takeaway": "ALL involves the CNS more often than AML, so children with B-ALL receive CSF sampling and intrathecal therapy even without neurologic symptoms.",
     "topic": "ALL vs AML: CNS involvement",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Gum and skin tumors are extramedullary myeloid sarcoma, a feature of AML, and his blasts are myeloperoxidase negative.",
+      "if_right": "an adult with myeloperoxidase-positive blasts, swollen gums and violet skin nodules"
+     },
+     {
+      "choice": 2,
+      "why": "DIC is the presentation of acute promyelocytic leukemia, a myeloid leukemia with t(15;17).",
+      "if_right": "an adult with bleeding, low fibrinogen and granular promyelocytes with Auer rod bundles"
+     },
+     {
+      "choice": 3,
+      "why": "A thymic origin with airway compression is T-ALL, and his blasts carry the B cell markers CD19 and CD10.",
+      "if_right": "an adolescent boy with an anterior mediastinal mass and TdT-positive T cell blasts"
+     },
+     {
+      "choice": 4,
+      "why": "A long chronic phase before transformation describes CML, not a de novo acute leukemia in a child.",
+      "if_right": "an adult with years of chronic-phase CML who develops rising blasts and basophils"
+     }
+    ],
+    "objective": "Learn about characteristic features of acute lymphoblastic leukemia of B cell type",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      21,
+      25,
+      17,
+      11
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -170,18 +398,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>An adolescent male with a high white count, circulating blasts and an anterior mediastinal mass compressing the airway and great veins has acute lymphoblastic leukemia/lymphoma of T cell type. It can arise in the bone marrow or the thymus, which sits in the anterior mediastinum, and it can present as leukemia, as a tumor, or both.</p><p>Like all lymphoblasts, T-ALL blasts are TdT positive, and they carry T cell rather than B cell markers. It is an aggressive malignancy, most common in adolescent males.</p>",
-    "table": null,
+    "html": "<p><b>T-lymphoblastic leukemia/lymphoma</b> arises from T cell precursors in the <b>bone marrow or the thymus</b>. It is most common in <b>adolescent males</b>, is aggressive, and can present as leukemia, as a tumor, or both. Because the thymus sits in the anterior mediastinum, a <b>thymic mass</b> may compress the airway and great vessels, causing cough, orthopnea and facial swelling. Like all lymphoblasts the cells are <b>TdT positive</b>, and they carry T cell markers rather than B cell markers such as CD19. This 16-year-old boy has an anterior mediastinal mass, a white count of 92,000 with blasts, and blasts that lack myeloperoxidase (so not myeloid) and CD19 (so not B cell). TdT with T cell markers fits a precursor T cell from the thymus. A mediastinal mass with orthopnea is an emergency because lying flat can close the airway.</p>",
+    "table": "<table><tr><th>Feature</th><th>B-ALL</th><th>T-ALL</th><th>AML</th></tr><tr><td>Typical patient</td><td>Young child (peak age 3)</td><td>Adolescent male</td><td>Adult</td></tr><tr><td>Markers</td><td>TdT, CD19, CD10, CD22; no surface Ig</td><td>TdT with T cell markers</td><td>Myeloperoxidase; Auer rods in some</td></tr><tr><td>Tumor</td><td>Presents as leukemia, not tumor</td><td>Leukemia and/or thymic (mediastinal) mass</td><td>Myeloid sarcoma, gums, leukemia cutis</td></tr><tr><td>CNS involvement</td><td>More common</td><td>More common</td><td>Less common</td></tr></table>",
     "why": [
      "",
-     "Myeloperoxidase is negative here, which argues against acute myeloid leukemia.",
-     "Surface immunoglobulin marks mature B cells, and these are blasts.",
-     "CD19 is negative, so this is not B-ALL.",
-     "PML-RARA defines acute promyelocytic leukemia, a myeloid leukemia presenting with DIC."
+     "His blasts are myeloperoxidase negative, which rules out a myeloid origin.",
+     "Surface immunoglobulin marks a mature B cell, and his blasts lack the B cell marker CD19.",
+     "CD10 and CD19 define precursor B-ALL, and his blasts do not express CD19.",
+     "PML-RARA is the 15;17 fusion of acute promyelocytic leukemia, whose granular cells are myeloperoxidase positive."
     ],
-    "takeaway": "T-ALL arises in the marrow or thymus, is most common in adolescent males, often presents with a mediastinal mass, and has TdT-positive blasts with T cell markers.",
+    "takeaway": "T-ALL arises in the marrow or thymus, is most common in adolescent males, and shows TdT-positive blasts with T cell markers, often with an anterior mediastinal mass.",
     "topic": "T-ALL",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "His blasts are myeloperoxidase negative, which rules out a myeloid origin.",
+      "if_right": "an adult with large blasts containing Auer rods, gum infiltration and skin nodules"
+     },
+     {
+      "choice": 2,
+      "why": "Surface immunoglobulin marks a mature B cell, and his blasts lack the B cell marker CD19.",
+      "if_right": "a mature B cell lymphoma presenting with lymph node masses in an older adult"
+     },
+     {
+      "choice": 3,
+      "why": "CD10 and CD19 define precursor B-ALL, and his blasts do not express CD19.",
+      "if_right": "a 3-year-old with bone pain, petechiae and a marrow replaced by lymphoblasts"
+     },
+     {
+      "choice": 4,
+      "why": "PML-RARA is the 15;17 fusion of acute promyelocytic leukemia, whose granular cells are myeloperoxidase positive.",
+      "if_right": "an adult with DIC and granular promyelocytes with bundles of Auer rods"
+     }
+    ],
+    "objective": "Learn about characteristic features of acute lymphoblastic leukemia of T cell type",
+    "slides": {
+     "stem": [
+      17
+     ],
+     "answer": [
+      17
+     ],
+     "distractors": [
+      21,
+      14,
+      14,
+      25
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,20 +467,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Bleeding and clotting at the same time with low platelets, prolonged clotting times, low fibrinogen and high D-dimer is disseminated intravascular coagulation (DIC). With granular immature cells, Auer rods and t(15;17), this is acute promyelocytic leukemia, which classically presents with DIC.</p><p>The t(15;17) creates the PML-RARA fusion, which blocks maturation at the promyelocyte stage, the maturation arrest that defines acute leukemia. All-trans retinoic acid acts on the abnormal retinoic acid receptor and lets the promyelocytes mature, which is why APL carries an excellent prognosis, about 85% curable.</p>",
+    "html": "<p><b>Acute promyelocytic leukemia</b> is a form of AML in which cells stop maturing at the <b>promyelocyte</b> stage. It is normally driven by the <b>t(15;17) translocation</b>, which fuses <b>PML</b> with the retinoic acid receptor alpha gene (<b>RARA</b>); the fusion protein blocks the maturation signal. The promyelocytes are packed with coarse granules and often bundles of Auer rods, and their contents set off <b>DIC</b>, so patients present with both clotting and bleeding. Treatment is unique: <b>all-trans retinoic acid</b> releases the block so the promyelocytes mature, and about 85% of patients are cured. This man has gum bleeding, bruising, a calf clot, low platelets, prolonged PT and PTT, low fibrinogen, high D-dimer, granular cells with Auer rod bundles and a 15;17 translocation. That is APL with DIC, which is why it is treated as an emergency.</p>",
     "table": null,
     "why": [
-     "Fusion tyrosine kinase inhibitors such as imatinib target BCR-ABL in chronic myeloid leukemia.",
-     "Ribonucleotide reductase inhibition is how hydroxyurea lowers counts in myeloproliferative disorders.",
-     "Terminal complement blockade (eculizumab) treats paroxysmal nocturnal hemoglobinuria.",
-     "DNA methyltransferase inhibition (azacitidine) is used in higher-risk myelodysplasia.",
+     "Inhibiting a fusion tyrosine kinase is how imatinib treats BCR-ABL CML, not the PML-RARA fusion.",
+     "Killing dividing cells by blocking DNA synthesis is how hydroxyurea lowers counts, not what makes APL curable.",
+     "Terminal complement blockade is eculizumab for PNH, which has nothing to do with promyelocytes.",
+     "Inhibiting DNA methyltransferase is how azacitidine treats higher-risk myelodysplasia.",
      ""
     ],
-    "takeaway": "Acute promyelocytic leukemia presents with DIC, carries t(15;17) PML-RARA, and is about 85% curable with all-trans retinoic acid, which relieves the maturation block.",
+    "takeaway": "APL, driven by t(15;17) PML-RARA, presents with DIC and is about 85% curable with all-trans retinoic acid, which releases the maturation block of promyelocytes.",
     "topic": "APL: DIC and all-trans retinoic acid",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Inhibiting a fusion tyrosine kinase is how imatinib treats BCR-ABL CML, not the PML-RARA fusion.",
+      "if_right": "a patient with chronic-phase CML and a 9;22 translocation"
+     },
+     {
+      "choice": 1,
+      "why": "Killing dividing cells by blocking DNA synthesis is how hydroxyurea lowers counts, not what makes APL curable.",
+      "if_right": "a patient with a myeloproliferative disorder needing control of a high white or platelet count"
+     },
+     {
+      "choice": 2,
+      "why": "Terminal complement blockade is eculizumab for PNH, which has nothing to do with promyelocytes.",
+      "if_right": "Coombs-negative hemolysis with hemoglobinuria and cells lacking CD55 and CD59"
+     },
+     {
+      "choice": 3,
+      "why": "Inhibiting DNA methyltransferase is how azacitidine treats higher-risk myelodysplasia.",
+      "if_right": "an older patient with higher-risk MDS and excess blasts who cannot be transplanted"
+     }
+    ],
+    "objective": "Learn about acute promyelocytic leukemia and its unique approach to treatment",
+    "slides": {
+     "stem": [
+      25,
+      26
+     ],
+     "answer": [
+      25
+     ],
+     "distractors": [
+      25,
+      25,
+      25,
+      25
+     ]
+    },
+    "deck": "17 Acute Leukemia",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec17/q07_fig.jpg",
+     "slide": 26,
+     "caption": "Acute promyelocytic leukemia: abnormal promyelocytes packed with coarse granules"
+    }
+   ]
   }
  ]
 }

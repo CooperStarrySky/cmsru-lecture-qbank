@@ -20,18 +20,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypercalcemia with suppressed PTH, low vitamin D and no bone metastases in a patient with a non-small cell (squamous) lung cancer is humoral hypercalcemia of malignancy. About 80% of malignancy-associated hypercalcemia is caused by parathyroid hormone-related peptide (PTHrP), a 16 kD protein with homology to PTH that acts on the PTH receptor in bone and kidney.</p><p>The lecture's table separates the causes by three labs. Humoral: PTH low, vitamin D low, PTHrP high. Osteolysis: all three low. Primary hyperparathyroidism: PTH normal or high. Vitamin D-mediated (Hodgkin lymphoma): vitamin D high. His symptoms (constipation, nausea, confusion, thirst from nephrogenic diabetes insipidus) are typical of high calcium.</p>",
-    "table": null,
+    "html": "<p>Malignancy-associated hypercalcemia has a few mechanisms. About <b>80% is humoral</b>, from <b>parathyroid hormone-related peptide (PTHrP)</b>, a protein with homology to PTH that classically comes from <b>non-small cell lung cancer</b>. About 20% comes from <b>osteolytic metastases</b> that resorb bone locally, including osteoclast activating factor in multiple myeloma. Rarer causes are ectopic PTH and tumor production of 1,25-dihydroxyvitamin D, as in Hodgkin lymphoma. PTHrP acts like PTH on bone and kidney, so calcium rises and feedback <b>suppresses the patient's own PTH and vitamin D</b>. This smoker has a keratinizing (squamous) non-small cell carcinoma, no bone metastases, calcium of 14.2 with constipation, nausea, thirst and confusion, and low PTH and low vitamin D. That pattern is humoral hypercalcemia from PTHrP.</p>",
+    "table": "<table><tr><th>Cause of hypercalcemia</th><th>PTH</th><th>1,25-vitamin D</th><th>PTHrP</th><th>Typical tumor</th></tr><tr><td>Humoral (PTHrP), about 80%</td><td>Low</td><td>Low</td><td>High</td><td>Non-small cell (squamous) lung cancer</td></tr><tr><td>Osteolysis, about 20%</td><td>Low</td><td>Low</td><td>Low</td><td>Bone metastases, multiple myeloma</td></tr><tr><td>Vitamin D production</td><td>Low</td><td>High</td><td>Low</td><td>Hodgkin lymphoma</td></tr><tr><td>Primary hyperparathyroidism</td><td>Normal or high</td><td>Normal or high</td><td>Low</td><td>Parathyroid adenoma (not cancer)</td></tr></table>",
     "why": [
-     "Tumor production of 1,25-dihydroxyvitamin D (as in Hodgkin lymphoma) would give a high vitamin D level.",
+     "Tumor vitamin D production raises 1,25-dihydroxyvitamin D, and his level is low.",
      "",
-     "Osteolytic hypercalcemia requires bone involvement, and his bone scan is negative.",
-     "Primary hyperparathyroidism gives a normal or high PTH, not a suppressed one.",
-     "Ectopic ACTH causes hypercortisolism with hypokalemia, not hypercalcemia."
+     "Osteolytic hypercalcemia needs bone metastases, and his bone scan is clean.",
+     "A parathyroid adenoma raises PTH, and his PTH is low.",
+     "Ectopic ACTH causes Cushing syndrome with hypokalemia and hypertension, not hypercalcemia."
     ],
-    "takeaway": "About 80% of malignancy-associated hypercalcemia is humoral, from PTHrP (classically non-small cell lung cancer), with low PTH, low vitamin D and high PTHrP.",
+    "takeaway": "About 80% of malignancy-associated hypercalcemia is humoral from PTHrP, classically squamous non-small cell lung cancer, with low PTH and low 1,25-dihydroxyvitamin D.",
     "topic": "Hypercalcemia: humoral (PTHrP)",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tumor vitamin D production raises 1,25-dihydroxyvitamin D, and his level is low.",
+      "if_right": "a young adult with Hodgkin lymphoma, hypercalcemia, suppressed PTH and high 1,25-dihydroxyvitamin D"
+     },
+     {
+      "choice": 2,
+      "why": "Osteolytic hypercalcemia needs bone metastases, and his bone scan is clean.",
+      "if_right": "a woman with breast cancer and multiple lytic bone lesions or a patient with multiple myeloma"
+     },
+     {
+      "choice": 3,
+      "why": "A parathyroid adenoma raises PTH, and his PTH is low.",
+      "if_right": "hypercalcemia with a normal or high PTH in a patient with no cancer"
+     },
+     {
+      "choice": 4,
+      "why": "Ectopic ACTH causes Cushing syndrome with hypokalemia and hypertension, not hypercalcemia.",
+      "if_right": "a small cell lung cancer patient with hypertension, hypokalemia and hyperglycemia"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      13,
+      15
+     ],
+     "answer": [
+      13,
+      16
+     ],
+     "distractors": [
+      13,
+      13,
+      16,
+      12
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -66,18 +107,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A central hilar mass with bulky nodes in a smoker suggests small cell lung cancer. She is euvolemic with low sodium and low serum osmolality, yet her urine is concentrated (urine osmolality above 100 mOsm/kg). The kidney is holding free water even though the blood is dilute, which means ADH is being released inappropriately.</p><p>The lecture lists SCLC as the malignancy most associated with SIADH (10 to 45% of patients). Symptoms range from fatigue to headache, delirium and seizures. Assessment includes excluding offending medications, a bedside volume assessment, and electrolytes with serum and urine osmolality.</p>",
-    "table": null,
+    "html": "<p>Small cell lung cancer is the cancer most often linked to <b>SIADH</b>, which appears in <b>10 to 45% of patients with SCLC</b>. The tumor makes antidiuretic hormone inappropriately, so the kidneys keep reabsorbing water even as the blood becomes dilute. The lab picture is <b>low sodium in a euvolemic patient</b>, <b>low serum osmolality</b>, and <b>urine osmolality above 100 mOsm/kg</b>, meaning the urine is too concentrated for the plasma. Symptoms range from fatigue and lethargy to headache, delirium and seizures. The workup includes a medication history, a bedside volume check, and electrolytes, osmolality, urine studies and renal function. This smoker has a central hilar mass with bulky nodes, sodium 116, serum osmolality 245, urine osmolality 520, normal creatinine, no edema or dehydration, no drugs and no brain metastases, with a seizure. That is SIADH from SCLC.</p>",
+    "table": "<table><tr><th>Ectopic product</th><th>Syndrome</th><th>Classic tumor</th></tr><tr><td>PTHrP</td><td>Hypercalcemia</td><td>Non-small cell lung cancer</td></tr><tr><td>Insulin or insulin-like factor</td><td>Hypoglycemia</td><td>Hepatocellular carcinoma, mesenchymal tumors</td></tr><tr><td>ADH</td><td>SIADH (euvolemic hyponatremia)</td><td>Small cell lung cancer</td></tr><tr><td>ACTH</td><td>Cushing syndrome</td><td>Small cell lung cancer, thymus, pancreas</td></tr><tr><td>Erythropoietin</td><td>Erythrocytosis</td><td>Renal cell, hepatocellular carcinoma</td></tr></table>",
     "why": [
      "",
-     "PTHrP causes hypercalcemia, not euvolemic hyponatremia.",
-     "Presynaptic calcium channel antibodies cause Lambert-Eaton syndrome, which produces weakness, not hyponatremia.",
-     "An insulin-like factor causes hypoglycemia.",
-     "Ectopic ACTH causes hypokalemia and hypertension, and would not concentrate the urine against low serum osmolality."
+     "PTHrP causes hypercalcemia with constipation and confusion, not hyponatremia with concentrated urine.",
+     "Presynaptic calcium channel antibodies cause Lambert-Eaton weakness, not a low sodium.",
+     "An insulin-like factor causes hypoglycemia, which would not lower sodium or osmolality.",
+     "Ectopic ACTH causes hypertension, hypokalemia and hyperglycemia, not a sodium of 116 with concentrated urine."
     ],
-    "takeaway": "SIADH, most often from small cell lung cancer, gives euvolemic hyponatremia with low serum osmolality and high urine osmolality (above 100 mOsm/kg).",
+    "takeaway": "SIADH, most often from small cell lung cancer, causes euvolemic hyponatremia with low serum osmolality and inappropriately concentrated urine (over 100 mOsm/kg).",
     "topic": "SIADH in small cell lung cancer",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "PTHrP causes hypercalcemia with constipation and confusion, not hyponatremia with concentrated urine.",
+      "if_right": "a smoker with squamous lung cancer, calcium of 14, low PTH and no bone lesions"
+     },
+     {
+      "choice": 2,
+      "why": "Presynaptic calcium channel antibodies cause Lambert-Eaton weakness, not a low sodium.",
+      "if_right": "a smoker with proximal weakness that improves with effort, dry mouth and absent reflexes"
+     },
+     {
+      "choice": 3,
+      "why": "An insulin-like factor causes hypoglycemia, which would not lower sodium or osmolality.",
+      "if_right": "a patient with a large liver cancer found sweaty and unresponsive with a low blood glucose"
+     },
+     {
+      "choice": 4,
+      "why": "Ectopic ACTH causes hypertension, hypokalemia and hyperglycemia, not a sodium of 116 with concentrated urine.",
+      "if_right": "a small cell lung cancer patient with a buffalo hump, potassium of 2.6 and blood pressure of 180/100"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      17,
+      20
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      13,
+      25,
+      10,
+      22
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -116,18 +197,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Proximal weakness that improves with repeated or sustained effort, absent reflexes that return after contraction, and autonomic symptoms (dry mouth, impotence) in a smoker with a hilar mass is Lambert-Eaton myasthenic syndrome, most often associated with small cell lung cancer.</p><p>The antibody targets presynaptic voltage-gated calcium channels, so less calcium enters the nerve terminal and less acetylcholine is released. Repeated stimulation lets calcium build up in the terminal, which is why strength and reflexes improve with use and why the EMG shows increased muscle action potential amplitude after exercise. Myasthenia gravis is the opposite: antibodies to the postsynaptic acetylcholine receptor, with weakness that worsens with use.</p>",
-    "table": null,
+    "html": "<p><b>Lambert-Eaton myasthenic syndrome</b> is caused by <b>antibodies against presynaptic calcium channels</b>, which reduce the release of acetylcholine from the nerve ending. About half of cases are linked to cancer, most often <b>small cell lung cancer</b>. Patients have <b>proximal weakness</b>, absent deep tendon reflexes, and autonomic symptoms such as dry mouth, impotence and sluggish pupils. The signature is <b>post-exercise facilitation</b>: sustained effort lets calcium build up in the nerve terminal, so strength and reflexes briefly improve, and the EMG shows a rising action potential amplitude after exercise. Treatment includes acetylcholinesterase inhibitors, IVIG, steroids, immunosuppression and plasma exchange, along with treating the tumor. This heavy smoker has a hilar mass, hip and shoulder weakness, dry mouth, erectile dysfunction, and strength and reflexes that improve after 10 seconds of effort. That is Lambert-Eaton.</p>",
+    "table": "<table><tr><th>Feature</th><th>Lambert-Eaton</th><th>Myasthenia gravis</th></tr><tr><td>Antibody target</td><td>Presynaptic calcium channels</td><td>Postsynaptic acetylcholine receptors</td></tr><tr><td>Associated tumor</td><td>Small cell lung cancer (about 50% have cancer)</td><td>Thymoma (15%) or thymic hyperplasia (66%)</td></tr><tr><td>With repeated use</td><td>Strength and reflexes improve</td><td>Weakness worsens, recovers with rest</td></tr><tr><td>Other clues</td><td>Proximal weakness, absent reflexes, dry mouth, impotence</td><td>Ptosis, double vision, tiring jaw</td></tr><tr><td>EMG</td><td>Amplitude rises after exercise</td><td>Not the post-exercise rise</td></tr></table>",
     "why": [
-     "Postsynaptic acetylcholine receptor antibodies cause myasthenia gravis, where weakness worsens with use.",
-     "Anti-Purkinje antibodies cause paraneoplastic cerebellar degeneration with ataxia.",
+     "Postsynaptic receptor antibodies cause myasthenia gravis, in which weakness worsens with use rather than improving.",
+     "Purkinje cell antibodies cause cerebellar degeneration with ataxia and slurred speech, not proximal weakness.",
      "",
-     "Acetylcholinesterase is the target of drugs used to treat these syndromes, not of the antibodies.",
-     "Antibodies against peripheral myelin would not improve with repeated muscle contraction or cause dry mouth."
+     "Acetylcholinesterase is a drug target used to treat Lambert-Eaton, not the target of the antibodies.",
+     "Myelin antibodies would cause a neuropathy, which does not explain strength that improves with sustained effort."
     ],
-    "takeaway": "Lambert-Eaton syndrome (usually small cell lung cancer) is caused by antibodies to presynaptic calcium channels; strength and reflexes improve with use, with autonomic dysfunction.",
+    "takeaway": "Lambert-Eaton is caused by antibodies to presynaptic calcium channels, usually with small cell lung cancer, giving proximal weakness, absent reflexes and autonomic signs that improve after exercise.",
     "topic": "Lambert-Eaton syndrome",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Postsynaptic receptor antibodies cause myasthenia gravis, in which weakness worsens with use rather than improving.",
+      "if_right": "a woman with ptosis and double vision that worsen through the day and a thymoma"
+     },
+     {
+      "choice": 1,
+      "why": "Purkinje cell antibodies cause cerebellar degeneration with ataxia and slurred speech, not proximal weakness.",
+      "if_right": "a woman with ovarian cancer and rapidly worsening truncal and limb ataxia"
+     },
+     {
+      "choice": 3,
+      "why": "Acetylcholinesterase is a drug target used to treat Lambert-Eaton, not the target of the antibodies.",
+      "if_right": "a question asking which drug class improves strength in neuromuscular junction disorders"
+     },
+     {
+      "choice": 4,
+      "why": "Myelin antibodies would cause a neuropathy, which does not explain strength that improves with sustained effort.",
+      "if_right": "a patient with sensory loss and distal weakness from a demyelinating neuropathy"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      24,
+      25
+     ],
+     "answer": [
+      25
+     ],
+     "distractors": [
+      26,
+      30,
+      25,
+      28
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -146,18 +267,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Fatigable ptosis, diplopia and chewing weakness that worsen with use and recover with rest, plus an anterior mediastinal mass, is myasthenia gravis with a thymoma. MG is an acquired autoimmune disorder caused by circulating antibodies to the acetylcholine receptor on the muscle side of the junction.</p><p>The lecture's numbers: about 66% of MG patients have thymic lymphoid hyperplasia and about 15% have a thymoma, while about a third of patients with thymoma have MG. Thymomas that present with MG tend to be less aggressive with a favorable prognosis. Lambert-Eaton is the presynaptic counterpart, and its weakness improves with use.</p>",
-    "table": null,
+    "html": "<p>The neuromuscular junction can be attacked from either side. <b>Myasthenia gravis</b> is an acquired autoimmune disorder caused by <b>antibodies against postsynaptic acetylcholine receptors</b>. Fewer working receptors mean weakness that <b>worsens with repeated use</b> and recovers with rest, often in the eyes (ptosis, double vision) and chewing muscles. It is tied to the thymus: about 66% of patients have thymic lymphoid hyperplasia and about 15% have a <b>thymoma</b>, and about a third of thymoma patients have MG. Lambert-Eaton is the presynaptic counterpart, with calcium channel antibodies, small cell lung cancer and strength that improves with effort. This woman has evening-worse ptosis and double vision, jaw fatigue, strength that fades with repeated use, and an <b>anterior mediastinal mass</b>, the location of the thymus. That is myasthenia gravis with a likely thymoma, which tends to be less aggressive and to carry a favorable prognosis.</p>",
+    "table": "<table><tr><th>Feature</th><th>Lambert-Eaton</th><th>Myasthenia gravis</th></tr><tr><td>Antibody target</td><td>Presynaptic calcium channels</td><td>Postsynaptic acetylcholine receptors</td></tr><tr><td>Associated tumor</td><td>Small cell lung cancer (about 50% have cancer)</td><td>Thymoma (15%) or thymic hyperplasia (66%)</td></tr><tr><td>With repeated use</td><td>Strength and reflexes improve</td><td>Weakness worsens, recovers with rest</td></tr><tr><td>Other clues</td><td>Proximal weakness, absent reflexes, dry mouth, impotence</td><td>Ptosis, double vision, tiring jaw</td></tr><tr><td>EMG</td><td>Amplitude rises after exercise</td><td>Not the post-exercise rise</td></tr></table>",
     "why": [
-     "Presynaptic calcium channel antibodies cause Lambert-Eaton, where weakness improves with repeated effort.",
+     "Presynaptic calcium channel antibodies cause Lambert-Eaton, in which strength improves with use, the opposite of her pattern.",
      "",
-     "Anti-Purkinje antibodies cause cerebellar degeneration with ataxia, not fatigable ptosis.",
-     "SIADH causes hyponatremia with confusion or seizures.",
-     "Ectopic ACTH gives proximal weakness with hypertension and hypokalemia, not fatigable eye findings."
+     "Purkinje cell antibodies cause ataxia and slurred speech, not fatigable ptosis and double vision.",
+     "Ectopic ADH causes hyponatremia with confusion or seizures, not fatigable eye and jaw weakness.",
+     "Ectopic ACTH weakens proximal muscles through cortisol but does not cause ptosis that worsens with use."
     ],
-    "takeaway": "Myasthenia gravis is caused by acetylcholine receptor antibodies; about 15% of MG patients have a thymoma and about one third of thymoma patients have MG.",
+    "takeaway": "Myasthenia gravis is caused by antibodies to postsynaptic acetylcholine receptors, giving fatigable ocular and bulbar weakness; about 15% of patients have a thymoma.",
     "topic": "Myasthenia gravis and thymoma",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Presynaptic calcium channel antibodies cause Lambert-Eaton, in which strength improves with use, the opposite of her pattern.",
+      "if_right": "a smoker with a hilar mass whose proximal strength and reflexes improve after sustained effort"
+     },
+     {
+      "choice": 2,
+      "why": "Purkinje cell antibodies cause ataxia and slurred speech, not fatigable ptosis and double vision.",
+      "if_right": "a woman with breast or ovarian cancer and rapidly progressive truncal ataxia"
+     },
+     {
+      "choice": 3,
+      "why": "Ectopic ADH causes hyponatremia with confusion or seizures, not fatigable eye and jaw weakness.",
+      "if_right": "a small cell lung cancer patient with a sodium of 116 and concentrated urine"
+     },
+     {
+      "choice": 4,
+      "why": "Ectopic ACTH weakens proximal muscles through cortisol but does not cause ptosis that worsens with use.",
+      "if_right": "a small cell lung cancer patient with a buffalo hump, hypertension and hypokalemia"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      25,
+      30,
+      18,
+      22
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -176,18 +336,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Clubbing, pain over the distal arms and legs and adjacent joints, synovial effusions and periosteal new bone formation in a patient with non-small cell lung cancer is hypertrophic (pulmonary) osteoarthropathy, a paraneoplastic syndrome rather than bone metastasis. A bone scan detects it earlier than x-ray and shows diffuse uptake.</p><p>Because paraneoplastic syndromes usually parallel the tumor, the lecture's management is NSAIDs for pain relief and treatment of the underlying cancer. Treating each painful site as a metastasis would be a misdiagnosis.</p>",
+    "html": "<p><b>Hypertrophic osteoarthropathy</b> is a paraneoplastic syndrome seen most commonly with <b>non-small cell lung cancer</b>. It causes <b>digital clubbing</b>, pain over the distal third of the arms and legs and the nearby joints, and synovial effusions. X-rays show <b>periosteal new bone formation</b> along the long bones, and a bone scan picks it up earlier and more sensitively. Management is <b>NSAIDs for pain</b> while <b>treating the underlying cancer</b>, because a paraneoplastic syndrome usually follows the course of its tumor. This smoker has clubbing, aching forearms and shins, knee effusions, new bone along the distal radius, ulna, tibia and fibula, and a non-small cell carcinoma. The bone changes are a remote effect of the tumor, not metastases, so the right approach is pain control and cancer treatment.</p>",
     "table": null,
     "why": [
      "",
-     "The new bone is periosteal and paraneoplastic, not metastatic, so local radiation is not the treatment.",
-     "Bisphosphonates target osteolytic disease; this is new bone formation along the periosteum.",
-     "High-dose glucocorticoids are not the lecture's treatment and this is not a primary inflammatory arthritis.",
-     "Migratory thrombophlebitis (Trousseau syndrome) is a hypercoagulable syndrome, not a cause of clubbing."
+     "The new bone along the shafts is periosteal reaction from osteoarthropathy, not metastases, so radiating each bone treats the wrong problem.",
+     "Bisphosphonates block bone resorption, but his problem is new bone formation, not osteolysis.",
+     "High-dose steroids treat inflammatory arthritis or myositis, and this pain comes from periosteal new bone with clubbing.",
+     "Migratory thrombophlebitis is Trousseau syndrome, which causes tender cord-like veins, not clubbing and periosteal new bone."
     ],
-    "takeaway": "Hypertrophic osteoarthropathy (non-small cell lung cancer) gives clubbing, distal limb pain, effusions and periosteal new bone; treat with NSAIDs and the underlying cancer.",
+    "takeaway": "Hypertrophic osteoarthropathy, most often with non-small cell lung cancer, causes clubbing, distal long-bone pain and periosteal new bone; treat with NSAIDs and treatment of the cancer.",
     "topic": "Hypertrophic osteoarthropathy",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The new bone along the shafts is periosteal reaction from osteoarthropathy, not metastases, so radiating each bone treats the wrong problem.",
+      "if_right": "a lung cancer patient with focal lytic lesions on imaging and localized bone pain"
+     },
+     {
+      "choice": 2,
+      "why": "Bisphosphonates block bone resorption, but his problem is new bone formation, not osteolysis.",
+      "if_right": "a cancer patient with lytic bone metastases and hypercalcemia"
+     },
+     {
+      "choice": 3,
+      "why": "High-dose steroids treat inflammatory arthritis or myositis, and this pain comes from periosteal new bone with clubbing.",
+      "if_right": "an inflammatory arthritis with morning stiffness and joint destruction in a non-smoker"
+     },
+     {
+      "choice": 4,
+      "why": "Migratory thrombophlebitis is Trousseau syndrome, which causes tender cord-like veins, not clubbing and periosteal new bone.",
+      "if_right": "a patient with pancreatic cancer and recurrent tender superficial vein clots at different sites"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32,
+      8
+     ],
+     "distractors": [
+      32,
+      13,
+      33,
+      40
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -206,18 +406,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Recurrent superficial thrombophlebitis that moves from site to site, followed by deep vein thrombosis, in a patient with a pancreatic mass is migratory thrombophlebitis, or Trousseau syndrome. It is classically tied to gastrointestinal malignancies, particularly pancreas, stomach and colon.</p><p>The tumor releases procoagulant molecules such as tissue factor directly into the bloodstream, with platelets, neutrophils, monocytes and endothelial cells contributing. Patients develop venous and arterial thrombosis. Thromboses are managed like other DVTs, but anticoagulation is usually prolonged because the driver persists while the cancer is present.</p>",
+    "html": "<p><b>Trousseau syndrome</b> is <b>migratory superficial thrombophlebitis</b> linked to cancer, most often <b>gastrointestinal cancers of the pancreas, stomach and colon</b>. The tumor releases <b>procoagulant molecules directly into the bloodstream</b>, and platelets, neutrophils, monocytes, endothelial cells and tissue factor all add to the clotting drive. Patients go on to develop deep venous and arterial thrombosis. These clots are managed like other DVTs, but usually with <b>prolonged anticoagulation</b>, since the stimulus persists while the cancer does. This man has tender cord-like superficial clots that moved from arm to thigh to calf, weight loss, epigastric pain radiating to the back, a new DVT and a pancreatic body mass. That is Trousseau syndrome from pancreatic cancer, and the clots may be the first sign of the tumor.</p>",
     "table": null,
     "why": [
-     "Antibody-mediated platelet consumption after heparin is not what the lecture describes for cancer-associated clotting.",
-     "Immune destruction of stem cells is aplastic anemia, which causes cytopenias, not thrombosis.",
-     "Loss of complement regulators is PNH, which also clots but has hemolysis and no pancreatic tumor.",
+     "Antibody-mediated platelet activation from heparin needs prior heparin exposure, which he has not had.",
+     "Immune destruction of stem cells causes aplastic anemia with pancytopenia, not migratory clots.",
+     "Loss of complement regulators is PNH, which clots in hepatic veins with hemolysis, not migratory superficial phlebitis with a pancreatic mass.",
      "",
-     "Hyperviscosity from erythrocytosis is polycythemia, and nothing here suggests a high red cell mass."
+     "Erythrocytosis thickens blood in polycythemia or erythropoietin-secreting tumors, and nothing here suggests a high red cell count."
     ],
-    "takeaway": "Trousseau syndrome (migratory thrombophlebitis) is linked to GI cancers such as pancreas; tumor procoagulants cause venous and arterial clots that need prolonged anticoagulation.",
+    "takeaway": "Trousseau syndrome is migratory superficial thrombophlebitis from tumor procoagulants, classically pancreatic, gastric or colon cancer, managed with prolonged anticoagulation.",
     "topic": "Trousseau syndrome",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antibody-mediated platelet activation from heparin needs prior heparin exposure, which he has not had.",
+      "if_right": "a hospitalized patient whose platelets fall and new clots form 5 to 10 days after starting heparin"
+     },
+     {
+      "choice": 1,
+      "why": "Immune destruction of stem cells causes aplastic anemia with pancytopenia, not migratory clots.",
+      "if_right": "a young adult with pancytopenia and a fatty marrow after a sulfa drug"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of complement regulators is PNH, which clots in hepatic veins with hemolysis, not migratory superficial phlebitis with a pancreatic mass.",
+      "if_right": "Coombs-negative hemolysis, dark morning urine and Budd-Chiari syndrome"
+     },
+     {
+      "choice": 4,
+      "why": "Erythrocytosis thickens blood in polycythemia or erythropoietin-secreting tumors, and nothing here suggests a high red cell count.",
+      "if_right": "a patient with renal cell carcinoma and a hemoglobin of 20 with headaches"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      40
+     ],
+     "answer": [
+      40
+     ],
+     "distractors": [
+      40,
+      39,
+      40,
+      38
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -236,18 +475,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A large liver mass in a cirrhotic patient with hepatitis B is likely hepatocellular carcinoma. Morning diaphoresis, confusion and lethargy in a man not taking diabetes drugs suggest hypoglycemia, so the first step at the bedside is checking the blood sugar.</p><p>Non-islet cell tumor hypoglycemia occurs with hepatocellular carcinoma, fibromas, carcinoid and mesenchymal tumors. The lecture's proposed mechanisms are secretion of insulin or an insulin-like factor, increased glucose use by the tumor, and inhibition of glucose release from the liver. Symptoms depend on how low and how long, ranging from sweating and confusion to coma.</p>",
-    "table": null,
+    "html": "<p>Paraneoplastic hypoglycemia has three proposed mechanisms: <b>secretion of insulin or an insulin-like factor</b>, <b>increased glucose use by the tumor</b>, and inhibition of glucose release from the liver. The tumors are usually not islet cell tumors, so it is called <b>non-islet cell tumor hypoglycemia</b>, and the classic causes are <b>hepatocellular carcinoma</b> and large fibromas, carcinoids and mesenchymal tumors. The signs depend on how deep and how long the hypoglycemia is: diaphoresis, confusion, lethargy and coma. That is why the first step for an unresponsive patient with a large liver mass is to <b>check the blood sugar</b>. This man has hepatitis B cirrhosis, a 12 cm liver mass, weight loss and an early morning episode of sweating and confusion, and he takes no diabetes drugs. A huge liver tumor making an insulin-like factor and consuming glucose, while the diseased liver releases less, explains it.</p>",
+    "table": "<table><tr><th>Ectopic product</th><th>Syndrome</th><th>Classic tumor</th></tr><tr><td>PTHrP</td><td>Hypercalcemia</td><td>Non-small cell lung cancer</td></tr><tr><td>Insulin or insulin-like factor</td><td>Hypoglycemia</td><td>Hepatocellular carcinoma, mesenchymal tumors</td></tr><tr><td>ADH</td><td>SIADH (euvolemic hyponatremia)</td><td>Small cell lung cancer</td></tr><tr><td>ACTH</td><td>Cushing syndrome</td><td>Small cell lung cancer, thymus, pancreas</td></tr><tr><td>Erythropoietin</td><td>Erythrocytosis</td><td>Renal cell, hepatocellular carcinoma</td></tr></table>",
     "why": [
      "",
-     "SIADH causes confusion from hyponatremia, but is classically tied to small cell lung cancer and does not cause sweating.",
-     "Excess cortisol raises blood sugar rather than lowering it.",
-     "Hypercalcemia causes lethargy and confusion but not diaphoresis, and it is not the classic syndrome of this tumor.",
-     "Limbic encephalitis develops over weeks and would not explain episodic early-morning sweating."
+     "SIADH causes hyponatremia with confusion, but it does not cause sweating and is tied to small cell lung cancer, not a liver mass.",
+     "Excess cortisol raises blood glucose, so it would cause hyperglycemia, not a sweaty, confused hypoglycemic episode.",
+     "PTHrP hypercalcemia causes confusion with constipation, nausea and thirst, not sudden early morning sweating.",
+     "Limbic encephalitis develops over weeks as memory and behavior change, not a sudden early morning episode with sweating."
     ],
-    "takeaway": "Non-islet cell tumor hypoglycemia (hepatocellular carcinoma, mesenchymal tumors) results from insulin-like factors, tumor glucose consumption and inhibited hepatic glucose release; check the glucose first.",
+    "takeaway": "Non-islet cell tumor hypoglycemia, classically from hepatocellular carcinoma or large mesenchymal tumors, comes from insulin-like factor secretion, tumor glucose use and reduced hepatic glucose release.",
     "topic": "Paraneoplastic hypoglycemia",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "SIADH causes hyponatremia with confusion, but it does not cause sweating and is tied to small cell lung cancer, not a liver mass.",
+      "if_right": "a smoker with a hilar mass, sodium of 116, serum osmolality 245 and a seizure"
+     },
+     {
+      "choice": 2,
+      "why": "Excess cortisol raises blood glucose, so it would cause hyperglycemia, not a sweaty, confused hypoglycemic episode.",
+      "if_right": "a small cell lung cancer patient with hypertension, hypokalemia and new diabetes"
+     },
+     {
+      "choice": 3,
+      "why": "PTHrP hypercalcemia causes confusion with constipation, nausea and thirst, not sudden early morning sweating.",
+      "if_right": "a smoker with squamous lung cancer, calcium of 14 and low PTH"
+     },
+     {
+      "choice": 4,
+      "why": "Limbic encephalitis develops over weeks as memory and behavior change, not a sudden early morning episode with sweating.",
+      "if_right": "a patient with small cell lung cancer, subacute memory loss and onconeural antibodies"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      9,
+      11
+     ],
+     "answer": [
+      10,
+      11
+     ],
+     "distractors": [
+      18,
+      22,
+      13,
+      28
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -259,25 +539,64 @@
    "choices": [
     "Metastatic tumor has replaced the marrow",
     "The mass secretes erythropoietin and exhausts red cell precursors",
-    "The mass is a thymoma associated with paraneoplastic pure red cell aplasia",
+    "The mass is a thymoma linked to paraneoplastic pure red cell aplasia",
     "The mass is a small cell lung cancer causing SIADH and dilutional anemia",
     "The mass releases procoagulants causing marrow infarction"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Isolated anemia with no reticulocytes, normal white cells and platelets, and a marrow missing only its erythroid precursors is pure red cell aplasia. Only one lineage is gone, so this is not a stem cell failure such as aplastic anemia.</p><p>An anterior mediastinal mass points to the thymus, and the lecture lists pure red cell aplasia as the hematologic paraneoplastic syndrome of thymoma. Like other paraneoplastic syndromes, it is not caused by direct tumor invasion of the marrow, and it may be the first sign of the tumor.</p>",
-    "table": null,
+    "html": "<p>Paraneoplastic syndromes can involve the blood, and specific tumors pair with specific changes: <b>erythrocytosis</b> from erythropoietin made by renal cell or hepatocellular carcinoma, hemangioblastoma, uterine fibroids or pheochromocytoma; <b>granulocytosis</b> from lung, gastrointestinal, breast, renal and gynecologic cancers; <b>eosinophilia</b> with Hodgkin lymphoma; <b>thrombocytosis</b> with most malignancies; and <b>pure red cell aplasia with thymoma</b>. In pure red cell aplasia, only the red cell line fails: the anemia is normocytic, reticulocytes are nearly absent, white cells and platelets are normal, and the marrow lacks erythroid precursors while myeloid cells and megakaryocytes are normal. This woman has exactly that picture with an anterior mediastinal mass, the site of the thymus. The mass is a thymoma, and the anemia is its paraneoplastic effect.</p>",
+    "table": "<table><tr><th>Blood change</th><th>Associated tumor</th></tr><tr><td>Erythrocytosis (erythropoietin)</td><td>Renal cell, hepatocellular carcinoma, hemangioblastoma, fibroids, pheochromocytoma</td></tr><tr><td>Granulocytosis</td><td>Lung, GI, breast, renal, gynecologic cancers</td></tr><tr><td>Eosinophilia</td><td>Hodgkin lymphoma</td></tr><tr><td>Pure red cell aplasia</td><td>Thymoma</td></tr><tr><td>Thrombocytosis</td><td>Most malignancies</td></tr></table>",
     "why": [
-     "Marrow replacement by tumor would affect all lineages and give leukoerythroblastosis, not loss of red cell precursors alone.",
-     "Erythropoietin-secreting tumors (renal cell, hepatocellular carcinoma) cause erythrocytosis, not aplasia.",
+     "Marrow replacement by tumor would lower all lines, but her white cells, platelets, myeloid cells and megakaryocytes are normal.",
+     "Erythropoietin from a tumor causes erythrocytosis, the opposite of her severe anemia.",
      "",
-     "SIADH lowers sodium; it does not remove erythroid precursors from the marrow.",
-     "Procoagulant release causes venous and arterial thrombosis, not selective erythroid loss."
+     "SIADH lowers sodium, not red cells, and small cell lung cancer usually forms a central hilar mass, not an isolated red cell aplasia.",
+     "Procoagulant release causes Trousseau syndrome with venous clots, not selective loss of erythroid precursors."
     ],
-    "takeaway": "Hematologic paraneoplastic syndromes include pure red cell aplasia with thymoma, eosinophilia with Hodgkin lymphoma, erythrocytosis with EPO-secreting tumors, and thrombocytosis with most cancers.",
+    "takeaway": "Thymoma is associated with paraneoplastic pure red cell aplasia: normocytic anemia, near-absent reticulocytes, normal white cells and platelets, and a marrow without erythroid precursors.",
     "topic": "Hematologic paraneoplasia: thymoma and pure red cell aplasia",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Marrow replacement by tumor would lower all lines, but her white cells, platelets, myeloid cells and megakaryocytes are normal.",
+      "if_right": "a patient with breast cancer, pancytopenia and tumor cells filling the marrow"
+     },
+     {
+      "choice": 1,
+      "why": "Erythropoietin from a tumor causes erythrocytosis, the opposite of her severe anemia.",
+      "if_right": "a patient with a renal or liver tumor and a hemoglobin above 18"
+     },
+     {
+      "choice": 3,
+      "why": "SIADH lowers sodium, not red cells, and small cell lung cancer usually forms a central hilar mass, not an isolated red cell aplasia.",
+      "if_right": "a smoker with a hilar mass, a sodium of 116 and concentrated urine"
+     },
+     {
+      "choice": 4,
+      "why": "Procoagulant release causes Trousseau syndrome with venous clots, not selective loss of erythroid precursors.",
+      "if_right": "a pancreatic cancer patient with migratory superficial thrombophlebitis and a DVT"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      39
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      38,
+      38,
+      18,
+      40
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -296,20 +615,67 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A sudden eruption of many itchy seborrheic keratoses is the Leser-Trelat sign, and velvety hyperpigmented skin on the neck and axilla is acanthosis nigricans. Both are hyperkeratotic, proliferative paraneoplastic dermatoses.</p><p>The lecture links the Leser-Trelat sign to gastrointestinal malignancies and lymphoma, and acanthosis nigricans, when it is paraneoplastic, most commonly to gastric adenocarcinoma. With weight loss and epigastric symptoms in a nonobese man without diabetes, the skin is a signal to look for a gastric cancer.</p>",
-    "table": null,
+    "html": "<p>Several skin changes are paraneoplastic and can be the first sign of a cancer. The <b>Leser-Trelat sign</b> is the <b>rapid onset of multiple itchy seborrheic keratoses</b>, linked to <b>gastrointestinal cancers</b> and lymphoma. <b>Acanthosis nigricans</b> is velvety, darkened skin of the neck and axillae; it is rarely tied to cancer, but when it is, the cancer is most commonly <b>gastric adenocarcinoma</b>. Other dermatologic syndromes include palmoplantar keratoderma, Sweet syndrome, erythroderma and paraneoplastic pemphigus. This man had dozens of waxy, stuck-on lesions erupt within 6 weeks, new acanthosis nigricans without obesity or diabetes (the usual benign causes), weight loss, early satiety and epigastric pain. Together these point to an underlying gastric adenocarcinoma, and finding it is the priority because the skin changes usually follow the tumor's course.</p>",
+    "table": "<table><tr><th>Skin or muscle sign</th><th>Associated cancer</th></tr><tr><td>Leser-Trelat (sudden many seborrheic keratoses)</td><td>Gastrointestinal cancers, lymphoma</td></tr><tr><td>Acanthosis nigricans</td><td>Gastric adenocarcinoma (rarely)</td></tr><tr><td>Palmoplantar keratoderma (tylosis)</td><td>Esophageal squamous cell carcinoma</td></tr><tr><td>Erythroderma</td><td>Cutaneous T-cell lymphoma</td></tr><tr><td>Paraneoplastic pemphigus</td><td>Non-Hodgkin lymphoma, CLL, Castleman disease</td></tr><tr><td>Dermatomyositis (heliotrope, Gottron)</td><td>Adenocarcinomas of cervix, lung, ovary, pancreas, bladder, stomach</td></tr></table>",
     "why": [
-     "Seborrheic keratoses are benign; their sudden appearance is the clue, not each lesion.",
-     "Acetylcholine receptor antibodies are for myasthenia gravis and thymoma.",
-     "Reassurance would miss a likely cancer that the skin is signaling.",
+     "Seborrheic keratoses are benign, and dozens appearing at once are a marker of internal cancer, not many separate skin cancers.",
+     "Acetylcholine receptor antibodies test for myasthenia gravis, which has no skin findings.",
+     "Reassurance misses the sudden eruption, acanthosis without obesity, and weight loss that signal an internal cancer.",
      "",
-     "Nothing in his presentation suggests a high red cell mass."
+     "Phlebotomy treats erythrocytosis, which nothing in his presentation suggests."
     ],
-    "takeaway": "Sudden multiple seborrheic keratoses (Leser-Trelat) and paraneoplastic acanthosis nigricans signal an underlying GI adenocarcinoma, most often gastric.",
+    "takeaway": "A sudden eruption of seborrheic keratoses (Leser-Trelat) and acanthosis nigricans without a benign cause signal internal malignancy, most often gastric adenocarcinoma.",
     "topic": "Dermatologic paraneoplasia: Leser-Trelat and acanthosis nigricans",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Seborrheic keratoses are benign, and dozens appearing at once are a marker of internal cancer, not many separate skin cancers.",
+      "if_right": "a single changing pigmented lesion with irregular borders that needs biopsy for melanoma"
+     },
+     {
+      "choice": 1,
+      "why": "Acetylcholine receptor antibodies test for myasthenia gravis, which has no skin findings.",
+      "if_right": "a woman with fatigable ptosis, double vision and an anterior mediastinal mass"
+     },
+     {
+      "choice": 2,
+      "why": "Reassurance misses the sudden eruption, acanthosis without obesity, and weight loss that signal an internal cancer.",
+      "if_right": "an obese diabetic with long-standing acanthosis nigricans and no weight loss or GI symptoms"
+     },
+     {
+      "choice": 4,
+      "why": "Phlebotomy treats erythrocytosis, which nothing in his presentation suggests.",
+      "if_right": "a patient with a hemoglobin of 20 from an erythropoietin-secreting renal tumor"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      46,
+      48
+     ],
+     "answer": [
+      46,
+      48
+     ],
+     "distractors": [
+      48,
+      26,
+      8,
+      38
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec18/q09_fig.jpg",
+     "slide": 47,
+     "caption": "Leser-Trelat sign: many seborrheic keratoses erupting over the back"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec18-q10",
@@ -319,25 +685,66 @@
    "choices": [
     "Low 1,25-dihydroxyvitamin D",
     "High urine osmolality with low serum sodium",
-    "High parathyroid hormone",
+    "High ACTH with low serum potassium",
     "High 1,25-dihydroxyvitamin D",
-    "Low serum phosphate with high PTH"
+    "Normal 1,25-dihydroxyvitamin D and high PTHrP"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Her lymphoma is Hodgkin lymphoma, and her eosinophilia is one of its hematologic paraneoplastic findings. Her hypercalcemia has a suppressed PTH, no PTHrP and no bone lesions, which excludes humoral and osteolytic causes.</p><p>The remaining mechanism listed for Hodgkin lymphoma is overproduction of 1,25-dihydroxyvitamin D, which increases calcium absorption from the gut. In the lecture's table this pattern is PTH low, vitamin D high, PTHrP low.</p>",
-    "table": null,
+    "html": "<p>Cancer raises calcium by three main routes: <b>PTHrP</b> (humoral, about 80%), <b>osteolytic metastases</b> (about 20%), and less commonly <b>tumor production of 1,25-dihydroxyvitamin D</b>. The vitamin D route is the classic one for <b>Hodgkin lymphoma</b>. Active vitamin D increases calcium absorption from the gut, and the high calcium then suppresses PTH. So the lab pattern separates the causes: humoral hypercalcemia has high PTHrP with low PTH and low vitamin D, osteolysis has all three low, and the vitamin D mechanism has <b>low PTH, low PTHrP and high 1,25-dihydroxyvitamin D</b>. This woman has Hodgkin lymphoma with B symptoms and eosinophilia, calcium of 13.1 with polyuria, constipation and confusion, suppressed PTH, undetectable PTHrP and no lytic lesions. With the other routes ruled out, her tumor is making active vitamin D.</p>",
+    "table": "<table><tr><th>Cause of hypercalcemia</th><th>PTH</th><th>1,25-vitamin D</th><th>PTHrP</th><th>Typical tumor</th></tr><tr><td>Humoral (PTHrP), about 80%</td><td>Low</td><td>Low</td><td>High</td><td>Non-small cell (squamous) lung cancer</td></tr><tr><td>Osteolysis, about 20%</td><td>Low</td><td>Low</td><td>Low</td><td>Bone metastases, multiple myeloma</td></tr><tr><td>Vitamin D production</td><td>Low</td><td>High</td><td>Low</td><td>Hodgkin lymphoma</td></tr><tr><td>Primary hyperparathyroidism</td><td>Normal or high</td><td>Normal or high</td><td>Low</td><td>Parathyroid adenoma (not cancer)</td></tr></table>",
     "why": [
-     "A low vitamin D with low PTH and PTHrP would point to osteolysis, and she has no bone lesions.",
-     "Low sodium with concentrated urine is SIADH, not a cause of high calcium.",
-     "PTH is already stated to be suppressed, as expected in any non-parathyroid cause.",
+     "Low vitamin D fits humoral or osteolytic hypercalcemia, but she has no PTHrP and no bone lesions.",
+     "High urine osmolality with low sodium is SIADH, typically from small cell lung cancer, not a cause of hypercalcemia.",
+     "Ectopic ACTH causes Cushing syndrome with hypokalemia, not hypercalcemia, and is linked to small cell lung cancer.",
      "",
-     "Low phosphate with high PTH describes primary hyperparathyroidism."
+     "Her PTHrP is undetectable, and a normal vitamin D level would leave her hypercalcemia unexplained with no bone lesions."
     ],
-    "takeaway": "Hodgkin lymphoma causes hypercalcemia through 1,25-dihydroxyvitamin D production (PTH low, vitamin D high, PTHrP low); it can also cause eosinophilia.",
+    "takeaway": "Hodgkin lymphoma causes hypercalcemia by producing 1,25-dihydroxyvitamin D, with low PTH and low PTHrP; humoral hypercalcemia instead has high PTHrP.",
     "topic": "Hypercalcemia: vitamin D in Hodgkin lymphoma",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low vitamin D fits humoral or osteolytic hypercalcemia, but she has no PTHrP and no bone lesions.",
+      "if_right": "a smoker with squamous lung cancer, high PTHrP, low PTH and no bone metastases"
+     },
+     {
+      "choice": 1,
+      "why": "High urine osmolality with low sodium is SIADH, typically from small cell lung cancer, not a cause of hypercalcemia.",
+      "if_right": "a small cell lung cancer patient with confusion, euvolemic hyponatremia and concentrated urine"
+     },
+     {
+      "choice": 2,
+      "why": "Ectopic ACTH causes Cushing syndrome with hypokalemia, not hypercalcemia, and is linked to small cell lung cancer.",
+      "if_right": "a smoker with small cell lung cancer, hypertension, hyperglycemia and severe hypokalemia"
+     },
+     {
+      "choice": 4,
+      "why": "Her PTHrP is undetectable, and a normal vitamin D level would leave her hypercalcemia unexplained with no bone lesions.",
+      "if_right": "a smoker with squamous lung cancer, high PTHrP and no bone lesions"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      39,
+      13
+     ],
+     "answer": [
+      13,
+      16
+     ],
+     "distractors": [
+      16,
+      18,
+      22,
+      16
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -348,26 +755,65 @@
    "stem": "A 58-year-old man has 6 weeks of weakness climbing stairs, new diabetes, darkening of his skin and swelling of both legs. Blood pressure is 176/98 mm Hg. Potassium is 2.4 mEq/L. A 24-hour urine free cortisol is markedly elevated, and a low-dose overnight dexamethasone test does not suppress his cortisol. Plasma ACTH is very high. No cancer has been diagnosed.\n\nWhich result would most strongly favor an ectopic tumor source over a pituitary source of ACTH?",
    "choices": [
     "Cortisol suppression after high-dose dexamethasone",
-    "An elevated PTHrP level",
-    "A low plasma ACTH level",
-    "A suppressed urine free cortisol",
-    "Failure of cortisol to suppress after high-dose dexamethasone"
+    "No cortisol suppression after low-dose dexamethasone",
+    "A markedly elevated 24-hour urine free cortisol level",
+    "Severe hypokalemia together with new hypertension",
+    "No cortisol suppression after high-dose dexamethasone"
    ],
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Hypercortisolism (proximal weakness, diabetes, hypertension, hypokalemia, positive urine cortisol, no low-dose suppression) with high ACTH and hyperpigmentation is ACTH-dependent Cushing syndrome. When no cancer is known, the dilemma is pituitary Cushing disease versus ectopic ACTH production, most often from small cell lung cancer (about half of all ectopic cases), and less often thymic or pancreatic tumors.</p><p>The lecture names the high-dose dexamethasone suppression test for this decision. A pituitary adenoma still partly responds to cortisol feedback and suppresses at high doses, whereas an ectopic tumor ignores feedback and does not suppress. Ectopic ACTH often comes on quickly with severe hypokalemia and pigmentation, as here.</p>",
-    "table": null,
+    "html": "<p>Ectopic ACTH comes most often from <b>small cell lung cancer</b> (which accounts for half of all cases), and also from thymic and pancreatic tumors. Patients often show <b>hypercortisolism before the cancer is found</b>: proximal weakness, diabetes, hypertension, <b>hypokalemia</b>, and darkened skin. Hypercortisolism is confirmed with a 24-hour urine free cortisol and the 1 mg dexamethasone suppression test, but those tests cannot tell where the ACTH comes from. When no cancer is known, the dilemma is <b>Cushing disease (a pituitary tumor) versus ectopic ACTH</b>, and the <b>high-dose dexamethasone suppression test</b> separates them. A pituitary tumor still responds partly to feedback, so high-dose dexamethasone lowers its ACTH and cortisol, while an ectopic tumor ignores feedback and cortisol <b>fails to suppress</b>. This man has very high ACTH, high urine cortisol, failed low-dose suppression, severe hypokalemia and hyperpigmentation with no known cancer. Failure to suppress after high dose would point to an ectopic source.</p>",
+    "table": "<table><tr><th>Test</th><th>Cushing disease (pituitary)</th><th>Ectopic ACTH</th></tr><tr><td>24-hour urine free cortisol</td><td>High</td><td>High</td></tr><tr><td>1 mg (low-dose) dexamethasone</td><td>No suppression</td><td>No suppression</td></tr><tr><td>Plasma ACTH</td><td>High</td><td>High (often very high)</td></tr><tr><td>High-dose dexamethasone</td><td>Suppresses</td><td>Does not suppress</td></tr></table>",
     "why": [
-     "Suppression after high-dose dexamethasone favors a pituitary adenoma (Cushing disease).",
-     "PTHrP causes hypercalcemia and does not separate ACTH sources.",
-     "A low ACTH would point to an adrenal source, not an ectopic or pituitary one, and his ACTH is high.",
-     "A suppressed urine cortisol would argue against hypercortisolism altogether.",
+     "Suppression after high-dose dexamethasone shows a pituitary tumor still under feedback, which favors Cushing disease.",
+     "Failed low-dose suppression only confirms hypercortisolism and is already present; both sources fail it.",
+     "A high urine free cortisol confirms excess cortisol from either source and cannot locate the ACTH.",
+     "Hypokalemia with hypertension occurs with either source, though it tends to be more severe with ectopic ACTH.",
      ""
     ],
-    "takeaway": "Ectopic ACTH (half from small cell lung cancer) causes rapid hypercortisolism with hypokalemia and pigmentation; high-dose dexamethasone suppression distinguishes it (no suppression) from Cushing disease (suppression).",
+    "takeaway": "In ACTH-dependent Cushing syndrome, high-dose dexamethasone suppresses cortisol from a pituitary tumor but not from an ectopic ACTH tumor such as small cell lung cancer.",
     "topic": "Ectopic ACTH vs Cushing disease",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Suppression after high-dose dexamethasone shows a pituitary tumor still under feedback, which favors Cushing disease.",
+      "if_right": "a patient with hypercortisolism and high ACTH whose cortisol falls after high-dose dexamethasone"
+     },
+     {
+      "choice": 1,
+      "why": "Failed low-dose suppression only confirms hypercortisolism and is already present; both sources fail it.",
+      "if_right": "a question asking which test confirms hypercortisolism in the first place"
+     },
+     {
+      "choice": 2,
+      "why": "A high urine free cortisol confirms excess cortisol from either source and cannot locate the ACTH.",
+      "if_right": "a patient with suspected Cushing syndrome who needs a first screening test"
+     },
+     {
+      "choice": 3,
+      "why": "Hypokalemia with hypertension occurs with either source, though it tends to be more severe with ectopic ACTH.",
+      "if_right": "a question asking which metabolic findings hypercortisolism produces"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      22
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      22,
+      22,
+      22,
+      22
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -386,18 +832,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Subacute ataxia, dysarthria and dysphagia with no structural lesion and an anti-Purkinje cell antibody (anti-Yo type) is paraneoplastic cerebellar degeneration. It is rare in cancer patients, but a person who develops it has a greater than 50% chance of having cancer, mostly breast, ovarian or small cell lung cancer.</p><p>Most neurologic paraneoplastic syndromes are autoimmune. The tumor expresses an antigen that normal neurons also carry, the immune response produces onconeural antibodies (anti-Hu, anti-Yo, anti-Ri), and those antibodies and T cells damage the matching neurons. The lecture notes that 80% are detected before the cancer itself and that the syndrome may run a course independent of the tumor.</p>",
+    "html": "<p>Most neurologic paraneoplastic syndromes are <b>autoimmune</b>. A tumor expresses an antigen normally found in neurons, the immune system makes <b>onconeural antibodies</b> against it, and those antibodies <b>cross-react with normal neuronal antigens</b> (anti-Hu, anti-Yo, anti-Ri). The damage happens without the tumor ever reaching the nervous system, and 80% of these syndromes are found before the cancer is diagnosed. <b>Paraneoplastic cerebellar degeneration</b> is the cerebellar version: antibodies such as anti-Yo bind Purkinje cells, causing truncal and limb ataxia, dysarthria and dysphagia, most often with <b>breast, ovarian or small cell lung cancer</b>. Although under 1% of cancer patients develop it, a person who develops cerebellar degeneration has over a 50% chance of having cancer. This woman has rapid ataxia, slurred speech and trouble swallowing, a clean MRI with no drugs, a Purkinje cell antibody and an adnexal mass. Her ovarian tumor triggered the antibodies that are attacking her cerebellum.</p>",
     "table": null,
     "why": [
-     "By definition, paraneoplastic symptoms are not caused by direct invasion, and imaging shows no metastasis.",
-     "Presynaptic calcium channel antibodies cause Lambert-Eaton weakness, not ataxia.",
-     "Hormone production explains endocrine syndromes such as SIADH or ectopic ACTH, not cerebellar degeneration.",
-     "Hyponatremia causes diffuse confusion and seizures rather than a focal cerebellar syndrome with Purkinje antibodies.",
+     "Her MRI shows no mass or metastasis, and paraneoplastic syndromes by definition are not caused by direct tumor invasion.",
+     "Calcium channel blockade at the neuromuscular junction is Lambert-Eaton, which causes proximal weakness, not ataxia and slurred speech.",
+     "Tumors do not secrete hormones that dissolve myelin; the injury here is antibody-mediated.",
+     "Hyponatremia causes confusion and seizures from SIADH, not a selective antibody attack on Purkinje cells.",
      ""
     ],
-    "takeaway": "Paraneoplastic cerebellar degeneration (anti-Yo, anti-Purkinje; breast, ovary, small cell lung) arises from tumor antigens that provoke onconeural antibodies cross-reacting with normal neurons.",
+    "takeaway": "Paraneoplastic neurologic syndromes are mostly autoimmune: tumor antigens trigger onconeural antibodies (such as anti-Yo against Purkinje cells) that cross-react with normal neurons.",
     "topic": "Paraneoplastic cerebellar degeneration",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Her MRI shows no mass or metastasis, and paraneoplastic syndromes by definition are not caused by direct tumor invasion.",
+      "if_right": "a cancer patient whose MRI shows a cerebellar metastasis causing ataxia"
+     },
+     {
+      "choice": 1,
+      "why": "Calcium channel blockade at the neuromuscular junction is Lambert-Eaton, which causes proximal weakness, not ataxia and slurred speech.",
+      "if_right": "a smoker with small cell lung cancer and proximal weakness that improves after exercise"
+     },
+     {
+      "choice": 2,
+      "why": "Tumors do not secrete hormones that dissolve myelin; the injury here is antibody-mediated.",
+      "if_right": "a patient whose MRI shows white matter loss from a demyelinating disease"
+     },
+     {
+      "choice": 3,
+      "why": "Hyponatremia causes confusion and seizures from SIADH, not a selective antibody attack on Purkinje cells.",
+      "if_right": "a small cell lung cancer patient with a sodium of 116, headache and a seizure"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      27,
+      30
+     ],
+     "distractors": [
+      5,
+      25,
+      27,
+      18
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -416,20 +902,65 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Proximal muscle weakness and pain, dysphagia and a high creatine kinase with a heliotrope rash of the eyelids and Gottron papules over the knuckles is dermatomyositis. The skin findings are what separate it from polymyositis.</p><p>Both carry an increased risk of malignancy, and the risk is higher with dermatomyositis. The lecture lists adenocarcinomas of the cervix, lung, ovaries, pancreas, bladder and stomach. Because a paraneoplastic syndrome can be the first sign of a cancer, a new diagnosis of dermatomyositis in an adult should prompt a search for an occult tumor.</p>",
-    "table": null,
+    "html": "<p>Polymyositis and dermatomyositis cause <b>proximal muscle weakness</b>, muscle pain, swallowing difficulty and an <b>elevated creatine kinase</b>. When skin changes are present the diagnosis is dermatomyositis, marked by the <b>heliotrope rash</b> (violet discoloration of the upper eyelids) and <b>Gottron's papules</b> (raised scaly papules over the knuckles). Both carry an increased risk of malignancy, more so <b>dermatomyositis than polymyositis</b>. The associated cancers are <b>adenocarcinomas of the cervix, lung, ovaries, pancreas, bladder and stomach</b>. This woman has proximal arm and thigh weakness with sore muscles, choking on solids, a high CK, a heliotrope rash and Gottron's papules, and she is overdue for cancer screening. Because dermatomyositis may be the first sign of a hidden cancer, an age-appropriate search for an underlying adenocarcinoma is the priority.</p>",
+    "table": "<table><tr><th>Skin or muscle sign</th><th>Associated cancer</th></tr><tr><td>Leser-Trelat (sudden many seborrheic keratoses)</td><td>Gastrointestinal cancers, lymphoma</td></tr><tr><td>Acanthosis nigricans</td><td>Gastric adenocarcinoma (rarely)</td></tr><tr><td>Palmoplantar keratoderma (tylosis)</td><td>Esophageal squamous cell carcinoma</td></tr><tr><td>Erythroderma</td><td>Cutaneous T-cell lymphoma</td></tr><tr><td>Paraneoplastic pemphigus</td><td>Non-Hodgkin lymphoma, CLL, Castleman disease</td></tr><tr><td>Dermatomyositis (heliotrope, Gottron)</td><td>Adenocarcinomas of cervix, lung, ovary, pancreas, bladder, stomach</td></tr></table>",
     "why": [
-     "A thymoma is linked to myasthenia gravis, where weakness is fatigable and creatine kinase is normal.",
-     "SIADH causes hyponatremia, not an inflammatory myopathy with rash.",
+     "A thymoma with receptor antibodies causes myasthenia gravis, which has fatigable ptosis and normal CK, not a rash and myositis.",
+     "SIADH from small cell lung cancer causes hyponatremia, not myositis with a heliotrope rash.",
      "",
-     "Erythropoietin-secreting tumors cause erythrocytosis.",
-     "Mucin-producing cancers are linked to TTP-type microangiopathy, not to myositis."
+     "An erythropoietin-secreting renal tumor causes erythrocytosis, not muscle inflammation.",
+     "A mucin-producing cancer with microangiopathy causes schistocytes and low platelets, not a rash with proximal myositis."
     ],
-    "takeaway": "Dermatomyositis (heliotrope rash, Gottron papules, proximal weakness, high CK) carries a higher malignancy risk than polymyositis, mainly adenocarcinomas, so an occult cancer should be sought.",
+    "takeaway": "Dermatomyositis (heliotrope rash, Gottron's papules, proximal weakness, high CK) carries a higher cancer risk than polymyositis, mainly adenocarcinomas of the ovary, lung, cervix, pancreas, bladder and stomach.",
     "topic": "Dermatomyositis and occult malignancy",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A thymoma with receptor antibodies causes myasthenia gravis, which has fatigable ptosis and normal CK, not a rash and myositis.",
+      "if_right": "a woman with evening-worse ptosis, double vision and an anterior mediastinal mass"
+     },
+     {
+      "choice": 1,
+      "why": "SIADH from small cell lung cancer causes hyponatremia, not myositis with a heliotrope rash.",
+      "if_right": "a smoker with confusion, a sodium of 116 and a central hilar mass"
+     },
+     {
+      "choice": 3,
+      "why": "An erythropoietin-secreting renal tumor causes erythrocytosis, not muscle inflammation.",
+      "if_right": "a patient with a high hemoglobin, normal oxygen saturation and hematuria"
+     },
+     {
+      "choice": 4,
+      "why": "A mucin-producing cancer with microangiopathy causes schistocytes and low platelets, not a rash with proximal myositis.",
+      "if_right": "a gastric cancer patient with fever, confusion, schistocytes and severe thrombocytopenia"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      33
+     ],
+     "distractors": [
+      26,
+      18,
+      38,
+      36
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec18/q13_fig.jpg",
+     "slide": 35,
+     "caption": "Gottron's papules over the knuckles in dermatomyositis"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec18-q14",
@@ -441,25 +972,70 @@
     "Normal PT/INR and partial thromboplastin time",
     "Very low fibrinogen",
     "Markedly elevated D-dimer with prolonged clotting times",
-    "Absent schistocytes on the smear"
+    "Platelet count below 20,000/µL"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Fragmented red cells with hemolysis and thrombocytopenia is a microangiopathic hemolytic anemia. With fever, renal dysfunction and neurologic change, the picture fits thrombotic thrombocytopenic purpura, which the lecture ties most commonly to mucin-producing malignancies such as gastric cancer. Some chemotherapies (mitomycin C, gemcitabine) can also cause it.</p><p>The lecture gives two ways to separate TTP from DIC. TTP has a normal PTT and INR, because clotting factors are not being consumed. DIC usually has prolonged clotting times and little or no renal or CNS involvement. A normal coagulation panel is therefore the result that points to TTP.</p>",
-    "table": null,
+    "html": "<p>Cancer can cause <b>microangiopathic hemolytic anemia</b> through either <b>TTP</b> or <b>DIC</b>. TTP is seen most often with <b>mucin-producing cancers such as gastric cancer</b> and with chemotherapy such as mitomycin C and gemcitabine. It gives the pentad of microangiopathic hemolytic anemia, thrombocytopenia, fever, renal dysfunction and neurologic changes. Both TTP and DIC fragment red cells and lower platelets, so the coagulation tests are what separate them: <b>TTP has a normal PTT and INR</b>, because clotting factors are not being consumed, while DIC prolongs them. DIC also usually has little or no renal impairment or CNS findings. This man has mucin-producing gastric cancer, fever, confusion, rising creatinine, schistocytes, platelets of 18,000, high LD and absent haptoglobin. Normal clotting times would confirm TTP.</p>",
+    "table": "<table><tr><th>Feature</th><th>TTP</th><th>DIC</th></tr><tr><td>Schistocytes, low platelets</td><td>Yes</td><td>Yes</td></tr><tr><td>PT/INR and PTT</td><td>Normal</td><td>Prolonged</td></tr><tr><td>Renal and CNS findings</td><td>Common</td><td>Usually minimal or none</td></tr><tr><td>Cancer link</td><td>Mucin-producing (gastric), mitomycin C, gemcitabine</td><td>Many cancers, APL</td></tr></table>",
     "why": [
-     "Prolonged clotting times reflect factor consumption and favor DIC.",
+     "Prolonged PT and PTT reflect factor consumption, which is the pattern of DIC, not TTP.",
      "",
-     "Very low fibrinogen reflects consumption and favors DIC.",
-     "High D-dimer with prolonged clotting times is the DIC pattern.",
-     "Schistocytes are present in both microangiopathies, and their absence would argue against either."
+     "Very low fibrinogen reflects consumption of clotting factors in DIC.",
+     "A high D-dimer with prolonged clotting times is the consumptive picture of DIC.",
+     "Severe thrombocytopenia occurs in both TTP and DIC, so it cannot tell them apart."
     ],
-    "takeaway": "Cancer-associated TTP (mucin-producing tumors such as gastric cancer, or mitomycin C and gemcitabine) has a normal PT/INR and PTT, unlike DIC, and more often has renal and CNS findings.",
+    "takeaway": "TTP and DIC both cause microangiopathic hemolysis and thrombocytopenia; TTP (mucin-producing gastric cancer, mitomycin C, gemcitabine) has normal PT and PTT, DIC prolongs them.",
     "topic": "Microangiopathy: TTP vs DIC in cancer",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Prolonged PT and PTT reflect factor consumption, which is the pattern of DIC, not TTP.",
+      "if_right": "a cancer patient with bleeding, schistocytes, low fibrinogen and prolonged clotting times"
+     },
+     {
+      "choice": 2,
+      "why": "Very low fibrinogen reflects consumption of clotting factors in DIC.",
+      "if_right": "an acute promyelocytic leukemia patient with bleeding and a fibrinogen under 100"
+     },
+     {
+      "choice": 3,
+      "why": "A high D-dimer with prolonged clotting times is the consumptive picture of DIC.",
+      "if_right": "a septic or cancer patient who bleeds from line sites with prolonged PT and PTT"
+     },
+     {
+      "choice": 4,
+      "why": "Severe thrombocytopenia occurs in both TTP and DIC, so it cannot tell them apart.",
+      "if_right": "a question asking which finding TTP and DIC share"
+     }
+    ],
+    "objective": "Discuss various paraneoplastic syndromes that may be associated with underlying malignancy",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      36
+     ],
+     "distractors": [
+      36,
+      36,
+      36,
+      36
+     ]
+    },
+    "deck": "18 Paraneoplasia",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec18/q14_fig.jpg",
+     "slide": 37,
+     "caption": "Schistocytes (fragmented red cells, arrows) in microangiopathic hemolytic anemia"
+    }
+   ]
   }
  ]
 }

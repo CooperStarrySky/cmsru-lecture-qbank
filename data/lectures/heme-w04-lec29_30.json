@@ -20,20 +20,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Arachidonic acid is converted by platelet cyclooxygenase (COX-1) into thromboxane A2 (TxA2), the major product that activates platelets and triggers granule release. Absent aggregation to arachidonic acid with a very low thromboxane product means that step is blocked. The weakened second wave with ADP reflects the loss of TxA2 and granule release amplification.</p><p>This is aspirin, which inhibits platelet cyclooxygenase and is used for prophylaxis after myocardial infarction. The other agonists still work because their receptors (thrombin receptors, the vWF receptor used by ristocetin) are untouched.</p>",
-    "table": null,
+    "html": "<p>Each platelet agonist works through its own pathway: collagen through GPVI, von Willebrand factor through GPIb, thrombin through PAR-1 and PAR-4, and ADP through P2Y1 and P2Y12. Arachidonic acid is different because it is a substrate rather than a receptor ligand: <b>platelet cyclooxygenase-1 converts it to thromboxane A2</b>, the major product that activates platelets and drives the granule release reaction. All of these signals end on <b>GPIIb/IIIa</b>, which binds fibrinogen to link platelets together.</p><p>In this man aggregation fails only with arachidonic acid, and <b>thromboxane B2 is very low</b>, so the block sits at cyclooxygenase. The ADP second wave is weak because that wave depends on thromboxane and released granule contents, while the thrombin receptor and ristocetin responses are untouched. A daily drug after myocardial infarction with this pattern is <b>aspirin</b>, which <b>inhibits platelet cyclooxygenase</b> and is used as prophylaxis against MI and transient ischemic attack.</p>",
+    "table": "<table><thead><tr><th>Class</th><th>Drugs</th><th>Target</th><th>What it blocks</th></tr></thead><tbody><tr><td>Cyclooxygenase inhibitor</td><td>Aspirin</td><td>Platelet COX-1</td><td>Thromboxane A2 formation and the granule release reaction</td></tr><tr><td>Phosphodiesterase inhibitors</td><td>Dipyridamole, cilostazol</td><td>Platelet phosphodiesterase</td><td>cAMP breakdown, so aggregability falls (weak effect)</td></tr><tr><td>ADP receptor (P2Y12) blockers</td><td>Ticlopidine, clopidogrel, prasugrel (covalent); ticagrelor, cangrelor (reversible)</td><td>P2Y12</td><td>ADP-dependent activation</td></tr><tr><td>GPIIb/IIIa antagonists</td><td>Abciximab, eptifibatide, tirofiban</td><td>GPIIb/IIIa</td><td>Fibrinogen binding, the final step of aggregation for every agonist</td></tr><tr><td>PAR-1 antagonist</td><td>Vorapaxar</td><td>Protease-activated receptor 1</td><td>Thrombin-induced platelet activation</td></tr></tbody></table>",
     "why": [
-     "A P2Y12 blocker would abolish ADP-induced aggregation, not arachidonic acid aggregation.",
+     "A P2Y12 blocker would leave the arachidonic acid response intact and instead abolish the sustained ADP response.",
      "",
-     "A GPIIb/IIIa blocker stops aggregation to every agonist, because fibrinogen bridging is the final step.",
-     "A PAR-1 antagonist (vorapaxar) would blunt the thrombin receptor response, which is normal.",
-     "Phosphodiesterase inhibitors raise cAMP and weakly reduce aggregation without abolishing thromboxane production."
+     "GPIIb/IIIa blockade stops aggregation to every agonist, but his ADP and thrombin receptor responses are still present.",
+     "A PAR-1 antagonist such as vorapaxar blunts the thrombin receptor response, which is normal here.",
+     "Phosphodiesterase inhibitors raise platelet cAMP and weakly lower aggregability without abolishing thromboxane production."
     ],
-    "takeaway": "Aspirin inhibits platelet cyclooxygenase, blocking thromboxane A2 formation, so arachidonic acid cannot trigger aggregation.",
+    "takeaway": "Aspirin inhibits platelet COX-1, so thromboxane A2 is not made and arachidonic acid cannot trigger aggregation, while receptor-driven responses (ADP, thrombin, vWF) persist.",
     "topic": "Aspirin mechanism",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A P2Y12 blocker would leave the arachidonic acid response intact and instead abolish the sustained ADP response.",
+      "if_right": "absent ADP aggregation with a normal arachidonic acid response and normal thromboxane after stenting"
+     },
+     {
+      "choice": 2,
+      "why": "GPIIb/IIIa blockade stops aggregation to every agonist, but his ADP and thrombin receptor responses are still present.",
+      "if_right": "no aggregation to any agonist during an IV infusion given at percutaneous coronary intervention"
+     },
+     {
+      "choice": 3,
+      "why": "A PAR-1 antagonist such as vorapaxar blunts the thrombin receptor response, which is normal here.",
+      "if_right": "a selective loss of aggregation to a thrombin receptor agonist with normal arachidonic acid and ADP responses"
+     },
+     {
+      "choice": 4,
+      "why": "Phosphodiesterase inhibitors raise platelet cAMP and weakly lower aggregability without abolishing thromboxane production.",
+      "if_right": "a mild overall drop in aggregation with normal thromboxane in a patient on a vasodilating antiplatelet drug"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      17,
+      41
+     ],
+     "answer": [
+      17,
+      12
+     ],
+     "distractors": [
+      19,
+      21,
+      22,
+      18
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec29_30/q01_fig.jpg",
+     "slide": 12,
+     "caption": "Platelet receptors and the drug targets: COX-1 makes thromboxane A2, P2Y12 binds ADP, PAR-1 binds thrombin, GPIIb/IIIa binds fibrinogen"
+    }
+   ]
   },
   {
    "id": "heme-w04-lec29_30-q02",
@@ -50,18 +97,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Both drugs act on the platelet ADP receptor (P2Y12). An effect that persists after washing means covalent, irreversible binding; an effect that disappears means reversible binding. Ticlopidine, clopidogrel and prasugrel covalently modify the receptor, while ticagrelor and cangrelor are reversible inhibitors.</p><p>Of the reversible pair, ticagrelor is the oral one; cangrelor is given IV. Ticagrelor's therapeutic considerations on the slides fit drug 2: twice-daily dosing and a requirement that co-administered aspirin be low dose (100 mg or less).</p>",
-    "table": null,
+    "html": "<p>The P2Y12 ADP receptor blockers split by how they bind. <b>Ticlopidine, clopidogrel and prasugrel covalently modify the receptor</b>, so a platelet that has met the drug stays blocked for the rest of its life. <b>Ticagrelor and cangrelor are reversible inhibitors</b>, so the block lasts only while drug is bound. Washing platelets in drug-free plasma separates the two groups: a reversible drug washes off and the ADP response returns, while a covalent drug stays attached.</p><p>Drug 2 regains ADP responsiveness within minutes after washing, so it binds reversibly. The other clues match the ticagrelor label: it is <b>given twice daily</b>, and any aspirin given with it must be <b>100 mg or less</b>. Cangrelor is also reversible, but it is not among the choices, and drug 1 behaves like any of the covalent blockers.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>Binding</th><th>Key points</th></tr></thead><tbody><tr><td>Ticlopidine</td><td>Covalent (irreversible)</td><td>Aspirin-intolerant stroke prevention; myelotoxic (neutropenia, aplastic anemia, TTP); loading dose; largely replaced</td></tr><tr><td>Clopidogrel</td><td>Covalent (irreversible)</td><td>Secondary prevention after MI, stroke, PVD; ACS; stents with aspirin; much less myelotoxic; loading dose</td></tr><tr><td>Prasugrel</td><td>Covalent (irreversible)</td><td>ACS with PCI; more complete inhibition and more bleeding than clopidogrel; contraindicated after TIA or stroke</td></tr><tr><td>Ticagrelor</td><td>Reversible</td><td>Oral, twice daily; ACS and PCI; aspirin with it must be 100 mg or less</td></tr><tr><td>Cangrelor</td><td>Reversible</td><td>Reversible P2Y12 inhibitor</td></tr></tbody></table>",
     "why": [
-     "Clopidogrel covalently modifies the receptor, so its effect would persist after washing.",
-     "Prasugrel is also irreversible and is given once daily.",
-     "Ticlopidine is irreversible and is limited by bone marrow toxicity.",
+     "Clopidogrel covalently modifies P2Y12, so washed platelets would stay unresponsive like drug 1.",
+     "Prasugrel also binds covalently, so its effect survives washing.",
+     "Ticlopidine is an irreversible P2Y12 blocker, so washing would not restore the ADP response.",
      "",
-     "Eptifibatide is an IV GPIIb/IIIa antagonist, not an ADP receptor antagonist."
+     "Eptifibatide is an IV GPIIb/IIIa antagonist, not an oral ADP receptor blocker."
     ],
-    "takeaway": "Ticagrelor (oral) and cangrelor (IV) reversibly block P2Y12; ticlopidine, clopidogrel and prasugrel bind it irreversibly.",
+    "takeaway": "Ticlopidine, clopidogrel and prasugrel block P2Y12 covalently and irreversibly; ticagrelor (oral, twice daily, aspirin at most 100 mg) and cangrelor bind reversibly.",
     "topic": "Reversible versus irreversible P2Y12 inhibitors",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Clopidogrel covalently modifies P2Y12, so washed platelets would stay unresponsive like drug 1.",
+      "if_right": "the drug whose platelets stayed blocked after washing, needing a loading dose and given with aspirin after a stent"
+     },
+     {
+      "choice": 1,
+      "why": "Prasugrel also binds covalently, so its effect survives washing.",
+      "if_right": "an irreversible ADP blocker that gives more complete inhibition than clopidogrel in ACS with PCI"
+     },
+     {
+      "choice": 2,
+      "why": "Ticlopidine is an irreversible P2Y12 blocker, so washing would not restore the ADP response.",
+      "if_right": "an irreversible ADP blocker in an aspirin-intolerant stroke patient who then develops neutropenia"
+     },
+     {
+      "choice": 4,
+      "why": "Eptifibatide is an IV GPIIb/IIIa antagonist, not an oral ADP receptor blocker.",
+      "if_right": "an IV synthetic peptide given during PCI that prevents fibrinogen from binding GPIIb/IIIa"
+     }
+    ],
+    "objective": "Differing pharmacokinetics (absorption, distribution, metabolism, excretion) between drugs within each class",
+    "slides": {
+     "stem": [
+      19,
+      44
+     ],
+     "answer": [
+      44,
+      20
+     ],
+     "distractors": [
+      43,
+      44,
+      43,
+      45
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -69,48 +157,96 @@
    "id": "heme-w04-lec29_30-q03",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 29-30 slides",
-   "stem": "A 70-year-old man had a thrombotic stroke 2 months ago and cannot tolerate aspirin. He was started on an oral antiplatelet drug that required a loading dose and that covalently modifies the platelet ADP receptor. He now has a fever and sore throat. Labs are shown.\n\n[[labs 0]]\n\nWhich of the following drugs is he most likely taking?",
+   "stem": "A 70-year-old man had a thrombotic stroke 2 months ago and cannot tolerate aspirin. He was started on an oral antiplatelet drug, given with a loading dose, as his aspirin alternative for secondary stroke prevention. He now has a fever and sore throat. Labs are shown.\n\n[[labs 0]]\n\nWhich of the following drugs is he most likely taking?",
    "choices": [
+    "Clopidogrel",
     "Ticlopidine",
+    "Prasugrel",
     "Ticagrelor",
-    "Dipyridamole",
-    "Vorapaxar",
-    "Cangrelor"
+    "Dipyridamole"
    ],
-   "answer": 0,
+   "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>An oral, irreversible ADP receptor blocker used for secondary stroke prevention in a patient intolerant of aspirin narrows the choice to ticlopidine or clopidogrel. Severe neutropenia points to ticlopidine.</p><p>The slides list ticlopidine's serious adverse effects as aplastic anemia, neutropenia and thrombotic thrombocytopenic purpura. Its use is limited by this myelotoxicity, and it has largely been replaced by clopidogrel, which is significantly less myelotoxic.</p>",
-    "table": null,
+    "html": "<p>The irreversible P2Y12 blockers share a mechanism but differ in toxicity. <b>Ticlopidine</b> is used for <b>secondary prevention of thrombotic stroke in patients intolerant of aspirin</b> and needs a loading dose, but its use is limited by <b>myelotoxicity</b>: aplastic anemia, neutropenia and thrombotic thrombocytopenic purpura. Clopidogrel, which has largely replaced it, is <b>significantly less myelotoxic</b>, and prasugrel is contraindicated after a stroke or transient ischemic attack.</p><p>This man is an aspirin-intolerant stroke patient on an oral antiplatelet drug with a loading dose, and he now has fever and a sore throat with an <b>absolute neutrophil count of 300/&micro;L</b>. Severe neutropenia on an ADP receptor blocker in this setting points to ticlopidine. Neutropenia with fever is an emergency because the patient cannot fight infection, so the drug is stopped.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>Binding</th><th>Key points</th></tr></thead><tbody><tr><td>Ticlopidine</td><td>Covalent (irreversible)</td><td>Aspirin-intolerant stroke prevention; myelotoxic (neutropenia, aplastic anemia, TTP); loading dose; largely replaced</td></tr><tr><td>Clopidogrel</td><td>Covalent (irreversible)</td><td>Secondary prevention after MI, stroke, PVD; ACS; stents with aspirin; much less myelotoxic; loading dose</td></tr><tr><td>Prasugrel</td><td>Covalent (irreversible)</td><td>ACS with PCI; more complete inhibition and more bleeding than clopidogrel; contraindicated after TIA or stroke</td></tr><tr><td>Ticagrelor</td><td>Reversible</td><td>Oral, twice daily; ACS and PCI; aspirin with it must be 100 mg or less</td></tr><tr><td>Cangrelor</td><td>Reversible</td><td>Reversible P2Y12 inhibitor</td></tr></tbody></table>",
     "why": [
+     "Clopidogrel shares the mechanism and indication but is significantly less myelotoxic, so severe neutropenia points away from it.",
      "",
-     "Ticagrelor binds the receptor reversibly and is used mainly in acute coronary syndromes.",
-     "Dipyridamole is a phosphodiesterase inhibitor, not an ADP receptor blocker.",
-     "Vorapaxar blocks the thrombin receptor PAR-1, and its main risk is bleeding.",
-     "Cangrelor is an IV, reversible ADP receptor blocker."
+     "Prasugrel is contraindicated after a stroke or TIA, and its use is ACS with PCI, not secondary stroke prevention.",
+     "Ticagrelor's listed adverse effects are bleeding, dyspnea and a rising creatinine, not marrow toxicity.",
+     "Dipyridamole is a weak phosphodiesterase inhibitor whose problems are vasodilation, headache and angina from coronary steal."
     ],
-    "takeaway": "Ticlopidine, an irreversible P2Y12 blocker, can cause neutropenia, aplastic anemia and TTP, which is why clopidogrel replaced it.",
+    "takeaway": "Ticlopidine, an irreversible P2Y12 blocker for aspirin-intolerant stroke patients, is limited by myelotoxicity (neutropenia, aplastic anemia, TTP), which is why clopidogrel replaced it.",
     "topic": "Ticlopidine myelotoxicity",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Clopidogrel shares the mechanism and indication but is significantly less myelotoxic, so severe neutropenia points away from it.",
+      "if_right": "a patient on aspirin plus an irreversible ADP blocker after a stent who presents with gastrointestinal bleeding"
+     },
+     {
+      "choice": 2,
+      "why": "Prasugrel is contraindicated after a stroke or TIA, and its use is ACS with PCI, not secondary stroke prevention.",
+      "if_right": "an ACS patient undergoing PCI with no prior stroke who needs more complete platelet inhibition than clopidogrel"
+     },
+     {
+      "choice": 3,
+      "why": "Ticagrelor's listed adverse effects are bleeding, dyspnea and a rising creatinine, not marrow toxicity.",
+      "if_right": "an ACS patient on a reversible twice-daily ADP blocker who develops dyspnea"
+     },
+     {
+      "choice": 4,
+      "why": "Dipyridamole is a weak phosphodiesterase inhibitor whose problems are vasodilation, headache and angina from coronary steal.",
+      "if_right": "a patient on a vasodilating antiplatelet drug with aspirin who develops headache, flushing and chest pain"
+     }
+    ],
+    "objective": "Common and serious adverse events",
+    "slides": {
+     "stem": [
+      43
+     ],
+     "answer": [
+      43
+     ],
+     "distractors": [
+      43,
+      44,
+      44,
+      42
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
     [
      [
+      "Test",
+      "Result",
+      "Normal"
+     ],
+     [
       "Hemoglobin",
-      "13.4 g/dL (13.5 to 17.5)"
+      "13.4 g/dL",
+      "13.5 to 17.5"
      ],
      [
       "White blood cell count",
-      "1,900/µL (4,500 to 11,000)"
+      "1,900/µL",
+      "4,500 to 11,000"
      ],
      [
       "Absolute neutrophil count",
-      "300/µL (above 1,500)"
+      "300/µL",
+      "above 1,500"
      ],
      [
       "Platelet count",
-      "190,000/µL (150,000 to 400,000)"
+      "190,000/µL",
+      "150,000 to 400,000"
      ]
     ]
    ]
@@ -130,18 +266,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The stem describes dipyridamole: an alternative to exercise in thallium myocardial perfusion imaging, a vasodilator that can paradoxically cause angina by coronary artery steal, and a weak antiplatelet drug usually given with warfarin or aspirin.</p><p>Dipyridamole, like cilostazol, is a phosphodiesterase inhibitor. Blocking phosphodiesterase slows the breakdown of cAMP in platelets, and higher cAMP makes platelets less able to aggregate.</p>",
-    "table": null,
+    "html": "<p>Phosphodiesterase inhibitors (<b>dipyridamole and cilostazol</b>) <b>inhibit platelet cAMP degradation</b>, and the higher cAMP lowers platelet aggregability. Dipyridamole is only a <b>weak antiplatelet</b> drug, so it is usually given in combination with warfarin or aspirin. It also has vasodilatory properties, which gives it a second use as an alternative to exercise in thallium myocardial perfusion imaging.</p><p>The same vasodilation explains this man's chest pain: dilating normal coronary arteries diverts blood away from narrowed ones, a <b>coronary artery steal</b> that can paradoxically induce angina. The drug that both dilates coronaries for stress imaging and serves as a weak oral antiplatelet with aspirin is dipyridamole, and its antiplatelet mechanism is slowing cAMP breakdown.</p>",
+    "table": "<table><thead><tr><th>Class</th><th>Drugs</th><th>Target</th><th>What it blocks</th></tr></thead><tbody><tr><td>Cyclooxygenase inhibitor</td><td>Aspirin</td><td>Platelet COX-1</td><td>Thromboxane A2 formation and the granule release reaction</td></tr><tr><td>Phosphodiesterase inhibitors</td><td>Dipyridamole, cilostazol</td><td>Platelet phosphodiesterase</td><td>cAMP breakdown, so aggregability falls (weak effect)</td></tr><tr><td>ADP receptor (P2Y12) blockers</td><td>Ticlopidine, clopidogrel, prasugrel (covalent); ticagrelor, cangrelor (reversible)</td><td>P2Y12</td><td>ADP-dependent activation</td></tr><tr><td>GPIIb/IIIa antagonists</td><td>Abciximab, eptifibatide, tirofiban</td><td>GPIIb/IIIa</td><td>Fibrinogen binding, the final step of aggregation for every agonist</td></tr><tr><td>PAR-1 antagonist</td><td>Vorapaxar</td><td>Protease-activated receptor 1</td><td>Thrombin-induced platelet activation</td></tr></tbody></table>",
     "why": [
-     "Blocking fibrinogen binding is the action of the GPIIb/IIIa antagonists.",
-     "Covalent modification of the ADP receptor describes ticlopidine, clopidogrel and prasugrel.",
-     "Inhibiting thromboxane A2 production is how aspirin works.",
+     "Blocking fibrinogen binding is GPIIb/IIIa antagonism, and those drugs have no vasodilator role in stress imaging.",
+     "Covalent ADP receptor blockade describes clopidogrel, prasugrel and ticlopidine, which do not dilate coronary arteries.",
+     "Inhibiting thromboxane A2 production is aspirin's mechanism, and aspirin is not used for pharmacologic stress imaging.",
      "",
-     "Blocking the thrombin receptor PAR-1 is the action of vorapaxar."
+     "The platelet thrombin receptor is PAR-1, blocked by vorapaxar, which has no role in perfusion imaging."
     ],
-    "takeaway": "Dipyridamole inhibits phosphodiesterase, raising platelet cAMP; it is a weak antiplatelet drug and a vasodilator that can cause coronary steal.",
+    "takeaway": "Dipyridamole and cilostazol inhibit platelet phosphodiesterase and raise cAMP; dipyridamole is a weak antiplatelet and a coronary vasodilator that can cause angina by coronary steal.",
     "topic": "Dipyridamole and phosphodiesterase inhibition",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Blocking fibrinogen binding is GPIIb/IIIa antagonism, and those drugs have no vasodilator role in stress imaging.",
+      "if_right": "an IV antiplatelet drug given during PCI that abolishes aggregation to every agonist"
+     },
+     {
+      "choice": 1,
+      "why": "Covalent ADP receptor blockade describes clopidogrel, prasugrel and ticlopidine, which do not dilate coronary arteries.",
+      "if_right": "an oral loading-dose antiplatelet drug given with aspirin to prevent stent thrombosis"
+     },
+     {
+      "choice": 2,
+      "why": "Inhibiting thromboxane A2 production is aspirin's mechanism, and aspirin is not used for pharmacologic stress imaging.",
+      "if_right": "a daily drug after MI that abolishes arachidonic acid aggregation and lowers thromboxane"
+     },
+     {
+      "choice": 4,
+      "why": "The platelet thrombin receptor is PAR-1, blocked by vorapaxar, which has no role in perfusion imaging.",
+      "if_right": "an add-on drug in a patient with prior MI on aspirin and clopidogrel that blocks PAR-1"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      42
+     ],
+     "answer": [
+      18,
+      42
+     ],
+     "distractors": [
+      21,
+      19,
+      17,
+      22
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -160,18 +336,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>When aggregation fails to every agonist but platelets still activate, the block is at the common final step: GPIIb/IIIa, the receptor that binds fibrinogen and other adhesion ligands to link platelets together. Each agonist pathway converges on activating GPIIb/IIIa, so blocking it stops them all.</p><p>A chimeric mouse-human monoclonal antibody is abciximab; eptifibatide is a synthetic peptide and tirofiban is a nonpeptide analogue of the same class. Thrombocytopenia is a serious adverse effect listed for all three, along with major bleeding.</p>",
-    "table": null,
+    "html": "<p>Whatever starts platelet activation, aggregation finishes at one receptor: <b>GPIIb/IIIa</b>, which binds fibrinogen and other adhesion ligands to bridge platelets together. Drugs that block it therefore stop aggregation to <b>every agonist</b> while upstream events such as shape change and granule release still happen. The three GPIIb/IIIa antagonists differ in what they are: <b>abciximab is a chimeric mouse-human monoclonal antibody</b>, eptifibatide is a synthetic peptide and tirofiban is a nonpeptide tyrosine analogue.</p><p>This man's platelets activate but fail to aggregate to ADP, collagen, arachidonic acid and a thrombin receptor agonist, so the block is at the final fibrinogen-binding step. The drug is an antibody given IV during PCI, which is abciximab. His fall to 35,000/&micro;L fits <b>thrombocytopenia</b>, a listed serious adverse effect, and bleeding risk is why arterial and venous punctures are kept to a minimum on these drugs.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>What it is</th><th>Shared points</th></tr></thead><tbody><tr><td>Abciximab</td><td>Chimeric mouse-human monoclonal antibody</td><td>Adjunct to PCI; reduces ischemic events in high-risk angioplasty</td></tr><tr><td>Eptifibatide</td><td>Synthetic peptide, parenteral</td><td>ACS and PCI; do not combine with a second GPIIb/IIIa antagonist</td></tr><tr><td>Tirofiban</td><td>Nonpeptide tyrosine analogue</td><td>ACS with angioplasty or medical management</td></tr><tr><td>All three</td><td>Block fibrinogen binding to GPIIb/IIIa</td><td>Major bleeding, thrombocytopenia; minimize punctures, catheters and tubes</td></tr></tbody></table>",
     "why": [
      "",
-     "Blocking the collagen receptor would spare aggregation to ADP and thrombin agonists.",
-     "GPIb binds von Willebrand factor for adhesion, not for platelet-to-platelet aggregation.",
-     "A P2Y12 block would mainly impair the ADP response.",
-     "A cyclooxygenase block would mainly impair the arachidonic acid response."
+     "Blocking the collagen receptor would mainly impair the collagen response, while ADP, arachidonic acid and thrombin responses would remain.",
+     "GPIb anchors platelets to von Willebrand factor for adhesion; it is not the receptor that bridges platelets for every agonist.",
+     "P2Y12 blockade weakens the ADP response but leaves arachidonic acid and thrombin receptor aggregation intact, and those drugs are not antibodies.",
+     "COX-1 inhibition removes only the arachidonic acid response, while ADP and thrombin receptor aggregation remain."
     ],
-    "takeaway": "GPIIb/IIIa antagonists (abciximab, eptifibatide, tirofiban) block the final common receptor for aggregation, and thrombocytopenia is a key adverse effect.",
+    "takeaway": "GPIIb/IIIa antagonists (abciximab, eptifibatide, tirofiban) block fibrinogen binding, the final common step, so no agonist can cause aggregation; thrombocytopenia and bleeding are the key risks.",
     "topic": "GPIIb/IIIa antagonists",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Blocking the collagen receptor would mainly impair the collagen response, while ADP, arachidonic acid and thrombin responses would remain.",
+      "if_right": "a selective loss of collagen-induced aggregation with normal responses to ADP and arachidonic acid"
+     },
+     {
+      "choice": 2,
+      "why": "GPIb anchors platelets to von Willebrand factor for adhesion; it is not the receptor that bridges platelets for every agonist.",
+      "if_right": "absent ristocetin agglutination with normal aggregation to ADP, collagen and arachidonic acid"
+     },
+     {
+      "choice": 3,
+      "why": "P2Y12 blockade weakens the ADP response but leaves arachidonic acid and thrombin receptor aggregation intact, and those drugs are not antibodies.",
+      "if_right": "an oral drug that abolishes ADP aggregation while the arachidonic acid response stays normal"
+     },
+     {
+      "choice": 4,
+      "why": "COX-1 inhibition removes only the arachidonic acid response, while ADP and thrombin receptor aggregation remain.",
+      "if_right": "absent arachidonic acid aggregation and very low thromboxane in a patient on daily aspirin"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      46,
+      21
+     ],
+     "answer": [
+      21,
+      12
+     ],
+     "distractors": [
+      12,
+      12,
+      19,
+      17
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -190,18 +407,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Gamma-carboxylation turns prozymogens into zymogens that bind calcium and anionic phospholipid. The carboxylase needs reduced vitamin K as a cofactor and converts it to vitamin K epoxide in the process. The epoxide must be recycled back to the reduced form by vitamin K epoxide reductase (VKOR, encoded by VKORC1).</p><p>Epoxide accumulating and rescue by the reduced form (which bypasses the recycling step) show that the recycling enzyme is blocked. That is warfarin's mechanism. It reduces functional factors II, VII, IX and X and the anticoagulant proteins C and S.</p>",
+    "html": "<p>Factors II, VII, IX and X and proteins C and S become functional only after <b>gamma-carboxylation</b>, which lets them bind calcium and anionic phospholipid. The <b>gamma-glutamyl carboxylase</b> needs <b>reduced vitamin K (hydroquinone)</b> as its cofactor, and in the reaction vitamin K is oxidized to vitamin K epoxide. <b>Vitamin K epoxide reductase (VKOR, encoded by VKORC1)</b> then regenerates the reduced form so the cycle can continue. Warfarin blocks VKOR.</p><p>In these hepatocytes the factors are still made but come out uncarboxylated, <b>epoxide builds up</b>, and supplying hydroquinone directly restores function. That places the block at the recycling step, upstream of the carboxylase, which is VKOR. Polymorphisms in VKORC1 and in CYP2C9, which metabolizes S-warfarin, change how much warfarin a patient needs, which is one reason it is monitored with the PT and INR.</p>",
     "table": null,
     "why": [
-     "If the carboxylase itself were blocked, adding reduced vitamin K would not restore function.",
-     "CYP2C9 metabolizes S-warfarin; it is not the drug's target.",
+     "If the carboxylase itself were blocked, adding reduced vitamin K would not restore carboxylation, and epoxide would not pile up.",
+     "CYP2C9 metabolizes S-warfarin; it is not the drug's target and does not carboxylate factors.",
      "",
-     "Direct thrombin inhibitors block thrombin, which would not change factor carboxylation.",
-     "Heparins work through antithrombin; this drug acts in the liver on factor synthesis."
+     "Direct thrombin inhibitors act on thrombin in plasma; they do not change factor carboxylation inside hepatocytes.",
+     "Antithrombin is the plasma protein that heparins work through, not an enzyme of vitamin K recycling."
     ],
-    "takeaway": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), so factors II, VII, IX, X and proteins C and S are made without the gamma-carboxylation they need.",
+    "takeaway": "Warfarin inhibits vitamin K epoxide reductase (VKORC1), so reduced vitamin K is not regenerated and factors II, VII, IX, X and proteins C and S are secreted without gamma-carboxylation.",
     "topic": "Warfarin mechanism",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "If the carboxylase itself were blocked, adding reduced vitamin K would not restore carboxylation, and epoxide would not pile up.",
+      "if_right": "factors that stay uncarboxylated even after reduced vitamin K is added, with no epoxide buildup"
+     },
+     {
+      "choice": 1,
+      "why": "CYP2C9 metabolizes S-warfarin; it is not the drug's target and does not carboxylate factors.",
+      "if_right": "the enzyme whose genetic variants change S-warfarin metabolism and the dose a patient needs"
+     },
+     {
+      "choice": 3,
+      "why": "Direct thrombin inhibitors act on thrombin in plasma; they do not change factor carboxylation inside hepatocytes.",
+      "if_right": "an oral prodrug such as dabigatran whose active form binds the thrombin active site"
+     },
+     {
+      "choice": 4,
+      "why": "Antithrombin is the plasma protein that heparins work through, not an enzyme of vitamin K recycling.",
+      "if_right": "an injectable drug that needs a cofactor protein to inactivate thrombin and factor Xa"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      27
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      27,
+      27,
+      33,
+      28
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -220,18 +476,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>An oral, twice-daily drug that binds the factor Xa active site for atrial fibrillation is apixaban (rivaroxaban is the once-daily member of the class). These drugs do not need antithrombin, so heparin reversal does not apply.</p><p>Andexanet alfa is a recombinant analogue of factor Xa that acts as a decoy: it binds the oral Xa inhibitor (rivaroxaban, apixaban or edoxaban) so the patient's own factor Xa is freed to work. It is given as an IV bolus followed by a 2-hour infusion.</p>",
-    "table": null,
+    "html": "<p>Each anticoagulant has its own reversal agent, matched to how it works. <b>Idarucizumab</b>, a humanized Fab fragment, binds and reverses <b>dabigatran</b>. <b>Andexanet alfa</b> is a <b>recombinant analogue of factor Xa</b> that acts as a <b>decoy</b> for the oral Xa inhibitors (rivaroxaban, apixaban, edoxaban), given as an IV bolus followed by a 2-hour infusion. Vitamin K reverses warfarin and protamine reverses heparin.</p><p>This woman takes a twice-daily oral drug that binds the factor Xa active site, which describes apixaban, and she has an intracranial hemorrhage 3 hours after her last dose. The agent designed for this is andexanet alfa, because the decoy soaks up the drug and frees her own factor Xa. Choosing the wrong reversal agent in a brain bleed wastes time on a drug that cannot touch the anticoagulant.</p>",
+    "table": "<table><thead><tr><th>Anticoagulant</th><th>Reversal agent</th><th>How it works</th></tr></thead><tbody><tr><td>Dabigatran</td><td>Idarucizumab</td><td>Humanized Fab fragment that binds dabigatran; IV bolus</td></tr><tr><td>Rivaroxaban, apixaban, edoxaban</td><td>Andexanet alfa</td><td>Recombinant factor Xa analogue that acts as a decoy; IV bolus then 2-hour infusion</td></tr><tr><td>Dabigatran and the oral Xa inhibitors</td><td>Ciraparantag</td><td>Synthetic small molecule that binds the drug</td></tr><tr><td>Warfarin</td><td>Vitamin K (fresh frozen plasma for severe hemorrhage)</td><td>Restores synthesis of functional factors</td></tr><tr><td>Heparin</td><td>Protamine sulfate</td><td>Binds long heparin chains; partial for LMWH; none for fondaparinux</td></tr></tbody></table>",
     "why": [
      "",
-     "Idarucizumab is a Fab fragment that reverses dabigatran, a thrombin inhibitor.",
-     "Protamine binds heparin and has no effect on direct oral Xa inhibitors.",
-     "Vitamin K reverses warfarin by restoring factor synthesis.",
-     "Tranexamic acid inhibits fibrinolysis and is not a reversal agent for a Xa inhibitor."
+     "Idarucizumab is a Fab fragment that binds dabigatran only, not factor Xa inhibitors.",
+     "Protamine binds long heparin chains and has no effect on oral factor Xa inhibitors.",
+     "Vitamin K restores synthesis of factors blocked by warfarin, while apixaban inhibits factor Xa that is already made.",
+     "Tranexamic acid inhibits fibrinolysis; it is not designed to neutralize any anticoagulant."
     ],
-    "takeaway": "Andexanet alfa, a recombinant decoy factor Xa, reverses the oral factor Xa inhibitors; idarucizumab reverses dabigatran.",
+    "takeaway": "Andexanet alfa is a recombinant factor Xa decoy that reverses apixaban, rivaroxaban and edoxaban; idarucizumab reverses dabigatran, protamine reverses heparin and vitamin K reverses warfarin.",
     "topic": "Reversal of oral factor Xa inhibitors",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Idarucizumab is a Fab fragment that binds dabigatran only, not factor Xa inhibitors.",
+      "if_right": "intracranial bleeding in a patient on an oral prodrug whose active form binds the thrombin active site"
+     },
+     {
+      "choice": 2,
+      "why": "Protamine binds long heparin chains and has no effect on oral factor Xa inhibitors.",
+      "if_right": "bleeding after an overdose of unfractionated heparin"
+     },
+     {
+      "choice": 3,
+      "why": "Vitamin K restores synthesis of factors blocked by warfarin, while apixaban inhibits factor Xa that is already made.",
+      "if_right": "bleeding with a high INR in a patient taking a vitamin K antagonist"
+     },
+     {
+      "choice": 4,
+      "why": "Tranexamic acid inhibits fibrinolysis; it is not designed to neutralize any anticoagulant.",
+      "if_right": "heavy menstrual bleeding from increased fibrinolysis in a woman not on hormonal contraception"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      54,
+      32
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      39,
+      52,
+      39,
+      61
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -243,27 +539,72 @@
    "choices": [
     "It acts only on fibrin-bound plasminogen",
     "It cannot convert plasminogen to plasmin",
-    "It works only in the presence of antithrombin",
+    "It works only after binding to circulating antithrombin III",
     "Prior exposure risks an antibody-driven anaphylaxis",
     "It irreversibly blocks platelet ADP receptors"
    ],
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Thrombolytics proteolytically activate plasminogen to plasmin, which digests fibrin into fibrin degradation products. Streptokinase is a foreign bacterial protein, so it can provoke antibodies; the slides list prior streptokinase administration as a contraindication because of the risk of anaphylaxis.</p><p>Alteplase, recombinant t-PA, is a human protein that binds fresh thrombi with high affinity and causes fibrinolysis at the clot site, while streptokinase acts nonspecifically and can cause systemic fibrinolysis. Both still carry the risk of serious bleeding, including intracranial hemorrhage.</p>",
-    "table": null,
+    "html": "<p>Thrombolytic agents <b>proteolytically activate plasminogen to form plasmin</b>, which digests fibrin to degradation products. <b>Streptokinase</b> does this by forming a streptokinase-plasminogen complex, and because it is a <b>foreign bacterial protein</b> it can elicit <b>antigenic responses</b> on repeated use. For that reason <b>prior administration of streptokinase is a contraindication</b> to giving it again, because of the risk of anaphylaxis; its action is also relatively nonspecific and can cause systemic fibrinolysis.</p><p>This man received a bacterial-protein thrombolytic for an MI two years ago, so he has likely made antibodies against it. Recombinant tissue plasminogen activator (alteplase) is a human protein that binds fresh thrombi with high affinity, so it avoids that antibody-driven reaction. The engineered variants tenecteplase and reteplase are more fibrin-specific and have longer half-lives.</p>",
+    "table": "<table><thead><tr><th>Agent</th><th>What it is</th><th>Key points</th></tr></thead><tbody><tr><td>Streptokinase</td><td>Foreign bacterial protein</td><td>Antigenic; prior use is a contraindication (anaphylaxis); relatively nonspecific, systemic fibrinolysis</td></tr><tr><td>Alteplase (rt-PA)</td><td>Recombinant tissue plasminogen activator</td><td>Binds fresh thrombi with high affinity; MI, stroke, PE, catheter occlusion</td></tr><tr><td>Tenecteplase, reteplase</td><td>Engineered t-PA variants</td><td>More fibrin-specific, longer half-life; single bolus (tenecteplase) or double bolus (reteplase)</td></tr></tbody></table>",
     "why": [
-     "Fibrin selectivity describes t-PA; streptokinase is relatively nonspecific.",
-     "Streptokinase does activate plasminogen to plasmin; that is how all thrombolytics work.",
-     "Antithrombin is needed by heparins, not by thrombolytics.",
+     "Preferring fibrin-bound plasminogen describes alteplase and its variants, and streptokinase is relatively nonspecific.",
+     "Streptokinase does activate plasminogen to plasmin, through its complex with plasminogen.",
+     "Working through antithrombin is a property of heparins and fondaparinux, not of thrombolytics.",
      "",
-     "Irreversible ADP receptor block is the action of clopidogrel and related antiplatelet drugs."
+     "Irreversible ADP receptor block belongs to clopidogrel or prasugrel, antiplatelet drugs that do not lyse clots."
     ],
-    "takeaway": "Thrombolytics convert plasminogen to plasmin; streptokinase is antigenic and contraindicated after prior use, while alteplase is fibrin-selective.",
+    "takeaway": "Streptokinase is a foreign bacterial protein that is antigenic, so prior exposure contraindicates repeat use because of anaphylaxis; recombinant t-PA is used instead.",
     "topic": "Streptokinase versus alteplase",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Preferring fibrin-bound plasminogen describes alteplase and its variants, and streptokinase is relatively nonspecific.",
+      "if_right": "recombinant t-PA, the drug chosen this time, which binds fresh thrombi with high affinity"
+     },
+     {
+      "choice": 1,
+      "why": "Streptokinase does activate plasminogen to plasmin, through its complex with plasminogen.",
+      "if_right": "an antifibrinolytic such as tranexamic acid, which keeps plasminogen from forming plasmin"
+     },
+     {
+      "choice": 2,
+      "why": "Working through antithrombin is a property of heparins and fondaparinux, not of thrombolytics.",
+      "if_right": "an injectable anticoagulant such as unfractionated heparin given for the infarction"
+     },
+     {
+      "choice": 4,
+      "why": "Irreversible ADP receptor block belongs to clopidogrel or prasugrel, antiplatelet drugs that do not lyse clots.",
+      "if_right": "an oral loading-dose antiplatelet drug given with aspirin after a coronary stent"
+     }
+    ],
+    "objective": "Common and serious adverse events",
+    "slides": {
+     "stem": [
+      58
+     ],
+     "answer": [
+      58
+     ],
+     "distractors": [
+      59,
+      36,
+      28,
+      19
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec29_30/q08_fig.jpg",
+     "slide": 36,
+     "caption": "Streptokinase acts through a complex with plasminogen; alteplase, tenecteplase and reteplase activate plasminogen directly, and tranexamic acid blocks the pathway"
+    }
+   ]
   },
   {
    "id": "heme-w04-lec29_30-q09",
@@ -280,18 +621,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Tranexamic acid is the drug used for menorrhagia, and it is 10 times more potent than aminocaproic acid. Both are lysine analogues. The slides list concomitant hormonal contraceptives as a contraindication for tranexamic acid, which is why her lack of hormonal contraception matters.</p><p>These drugs bind plasminogen and block it from binding to fibrin and being converted to plasmin, so fibrinolysis is inhibited and clots that form at the bleeding site are not broken down. At high doses they also directly inhibit plasmin activity.</p>",
+    "html": "<p>The antifibrinolytic <b>lysine analogues</b>, <b>aminocaproic acid and tranexamic acid</b>, <b>bind to plasminogen and block its binding to fibrin</b> and its conversion to plasmin, so clots are not broken down; at high doses they also directly inhibit plasmin. <b>Tranexamic acid is about 10 times more potent</b> than aminocaproic acid. Both treat hemorrhage from increased fibrinolysis; <b>menorrhagia is a tranexamic acid indication</b>, while hematuria is listed for aminocaproic acid.</p><p>This woman has heavy menstrual bleeding with iron deficiency and takes a drug only during menses that is 10 times more potent than its class partner, which is tranexamic acid. The note that she does not use hormonal contraception matters because concomitant hormonal contraceptives are a tranexamic acid contraindication, along with acquired defective color vision and subarachnoid hemorrhage. Both lysine analogues are contraindicated in DIC, where clotting is already out of control.</p>",
     "table": null,
     "why": [
-     "Activating plasminogen is the action of thrombolytics, the opposite effect.",
+     "Activating plasminogen is what thrombolytics do, and it would make her bleeding worse.",
      "",
-     "Factor replacement treats factor deficiencies, not heavy menstrual bleeding from normal hemostasis.",
-     "Phosphodiesterase inhibition is an antiplatelet mechanism (dipyridamole, cilostazol).",
-     "Ionic neutralization of heparin is how protamine works."
+     "Factor replacement treats a factor deficiency, and nothing here points to a missing clotting factor.",
+     "Phosphodiesterase inhibition is an antiplatelet action that would increase bleeding.",
+     "Ionic binding of heparin is protamine's action, and she is not on heparin."
     ],
-    "takeaway": "Tranexamic acid and aminocaproic acid are lysine analogues that block plasminogen binding to fibrin, inhibiting fibrinolysis; tranexamic acid is used for menorrhagia.",
+    "takeaway": "Tranexamic acid and aminocaproic acid are lysine analogues that block plasminogen from binding fibrin; tranexamic acid is about 10 times more potent and is used for menorrhagia.",
     "topic": "Antifibrinolytic lysine analogues",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Activating plasminogen is what thrombolytics do, and it would make her bleeding worse.",
+      "if_right": "an acute ST elevation MI or pulmonary embolism treated with alteplase"
+     },
+     {
+      "choice": 2,
+      "why": "Factor replacement treats a factor deficiency, and nothing here points to a missing clotting factor.",
+      "if_right": "a boy with hemophilia and joint bleeding who is given factor concentrate"
+     },
+     {
+      "choice": 3,
+      "why": "Phosphodiesterase inhibition is an antiplatelet action that would increase bleeding.",
+      "if_right": "a weak vasodilating antiplatelet drug given with aspirin for thromboembolism prophylaxis"
+     },
+     {
+      "choice": 4,
+      "why": "Ionic binding of heparin is protamine's action, and she is not on heparin.",
+      "if_right": "bleeding after an overdose of unfractionated heparin"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      61,
+      38
+     ],
+     "answer": [
+      38,
+      37
+     ],
+     "distractors": [
+      35,
+      7,
+      18,
+      52
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -310,18 +692,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Asthma, rhinitis and nasal polyps with a reaction to an over-the-counter pain reliever describe the syndrome the lecture lists as a contraindication to aspirin, along with NSAID-induced sensitivity reactions. The trigger is the cyclooxygenase inhibition itself, so lowering the dose does not make it safe.</p><p>She needs an antiplatelet drug that works through a different pathway. Clopidogrel irreversibly blocks the P2Y12 ADP receptor, is used for secondary prevention and for preventing stent thrombosis, and has no cyclooxygenase effect.</p>",
+    "html": "<p>Aspirin is the default antiplatelet drug for acute coronary syndromes and stents, but its contraindications list <b>NSAID-induced sensitivity reactions</b> and the <b>syndrome of asthma, rhinitis and nasal polyps</b>, along with children with chickenpox or flu-like illness and bleeding disorders. In these patients aspirin itself is the problem, so the fix is a drug that reaches the platelet by a different pathway. <b>Clopidogrel</b> blocks the platelet <b>P2Y12 ADP receptor</b>; it is used for acute coronary syndromes, for secondary prevention after MI, stroke or peripheral vascular disease, and to prevent stent thrombosis.</p><p>This woman has asthma, nasal polyps and an asthma attack within an hour of an over-the-counter pain reliever, which is the aspirin-sensitive syndrome. She needs long-term oral antiplatelet therapy after a stent, and clopidogrel gives that without the cyclooxygenase effect that triggers her airway reaction. Clopidogrel needs a loading dose for an immediate effect and has a better adverse effect profile than ticlopidine.</p>",
     "table": null,
     "why": [
-     "The reaction comes from cyclooxygenase inhibition, so any dose of aspirin is contraindicated.",
+     "The asthma, rhinitis and nasal polyp syndrome is a contraindication to aspirin itself, so a lower dose does not remove the risk.",
      "",
-     "Ibuprofen is another cyclooxygenase inhibitor and would carry the same risk.",
-     "Abciximab is an IV GPIIb/IIIa antibody used around the procedure, not a long-term oral drug.",
-     "Alteplase is a thrombolytic, not a maintenance antiplatelet drug."
+     "Ibuprofen is an NSAID that can trigger the same airway reaction, and it is not used as a long-term antiplatelet drug.",
+     "Abciximab is an IV antibody given only as an adjunct during percutaneous coronary intervention, not a long-term oral drug.",
+     "Alteplase is a thrombolytic that dissolves fresh clots; it does not prevent platelet aggregation over the long term."
     ],
-    "takeaway": "The syndrome of asthma, rhinitis and nasal polyps contraindicates aspirin; an ADP receptor blocker such as clopidogrel is the alternative.",
+    "takeaway": "Aspirin is contraindicated in NSAID sensitivity and the asthma, rhinitis and nasal polyp syndrome; an oral P2Y12 blocker such as clopidogrel replaces it for long-term antiplatelet therapy.",
     "topic": "Aspirin contraindication and alternative",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The asthma, rhinitis and nasal polyp syndrome is a contraindication to aspirin itself, so a lower dose does not remove the risk.",
+      "if_right": "an ACS patient with no asthma, polyps or NSAID sensitivity who needs aspirin after a stent"
+     },
+     {
+      "choice": 2,
+      "why": "Ibuprofen is an NSAID that can trigger the same airway reaction, and it is not used as a long-term antiplatelet drug.",
+      "if_right": "mild arthritis pain in a patient with no NSAID sensitivity and no antiplatelet need"
+     },
+     {
+      "choice": 3,
+      "why": "Abciximab is an IV antibody given only as an adjunct during percutaneous coronary intervention, not a long-term oral drug.",
+      "if_right": "unstable angina in a patient about to undergo high-risk angioplasty who needs IV GPIIb/IIIa blockade"
+     },
+     {
+      "choice": 4,
+      "why": "Alteplase is a thrombolytic that dissolves fresh clots; it does not prevent platelet aggregation over the long term.",
+      "if_right": "an acute ST elevation MI or acute ischemic stroke in a patient with no bleeding contraindication"
+     }
+    ],
+    "objective": "Clinical uses",
+    "slides": {
+     "stem": [
+      41
+     ],
+     "answer": [
+      43,
+      19
+     ],
+     "distractors": [
+      41,
+      41,
+      46,
+      59
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -333,25 +755,65 @@
    "choices": [
     "The new drug induced faster warfarin metabolism",
     "Higher free warfarin from displacement and slower metabolism",
-    "The new drug acted directly on platelet cyclooxygenase",
+    "The new drug inhibited platelet cyclooxygenase and thromboxane",
     "Increased vitamin K absorption from the gut",
     "Antibodies against vitamin K dependent factors"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The slides list two warfarin interaction routes. Warfarin is highly albumin bound, so another albumin-bound drug can raise the free (unbound) concentration of both drugs. Warfarin is also cleared by P450 enzymes, so a drug that competes for them slows its metabolism.</p><p>Both routes raise active warfarin, further lowering functional factors II, VII, IX and X, and the INR, measured from the PT, climbs. Bleeding with a high INR is the expected result. For severe hemorrhage from warfarin the slides recommend prompt fresh frozen plasma, with vitamin K as the reversal agent.</p>",
+    "html": "<p>Warfarin's effect depends on how much <b>free (unbound) drug</b> reaches the liver. Warfarin is <b>highly albumin-bound</b>, and S-warfarin is <b>metabolized by CYP2C9</b>. A second albumin-bound drug can displace warfarin and raise its free concentration, and a drug that competes for the same P450 enzymes slows its clearance; both changes raise the anticoagulant effect. That is why drug-drug interactions must be weighed every time a warfarin patient starts something new, and why the <b>INR</b> is monitored.</p><p>This woman was stable at an INR of 2 to 3 for two years and then started a highly albumin-bound drug that competes for her P450 enzymes. Her INR rose to 6.8 and she is bleeding, which is the expected result of more free warfarin cleared more slowly. Severe hemorrhage from warfarin is treated promptly with fresh frozen plasma, and vitamin K reverses it.</p>",
     "table": null,
     "why": [
-     "Induced metabolism would lower warfarin levels and the INR, raising clot risk instead.",
+     "Induction speeds warfarin clearance, which would lower the INR and raise clot risk, the opposite of her bleeding.",
      "",
-     "A platelet effect would not raise the INR, which tracks the vitamin K dependent factors.",
-     "More vitamin K would counteract warfarin and lower the INR.",
-     "Antibodies against factors are not how drug interactions alter warfarin."
+     "An antiplatelet effect would impair platelets but would not push her INR from a stable 2 to 3 up to 6.8.",
+     "More vitamin K would oppose warfarin and lower the INR, not raise it.",
+     "An acquired factor inhibitor is an autoimmune event and is not explained by a new albumin-bound P450 substrate."
     ],
-    "takeaway": "Drugs that displace warfarin from albumin or compete for its P450 metabolism raise free warfarin, increasing the INR and bleeding risk.",
+    "takeaway": "Warfarin is highly albumin-bound and cleared by CYP2C9, so a drug that displaces it or competes for P450 raises free warfarin and the INR, causing bleeding.",
     "topic": "Warfarin drug interactions",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Induction speeds warfarin clearance, which would lower the INR and raise clot risk, the opposite of her bleeding.",
+      "if_right": "a stable patient whose INR falls below 2 after starting a drug that induces P450 enzymes"
+     },
+     {
+      "choice": 2,
+      "why": "An antiplatelet effect would impair platelets but would not push her INR from a stable 2 to 3 up to 6.8.",
+      "if_right": "a patient with a normal INR who bruises easily after adding daily aspirin"
+     },
+     {
+      "choice": 3,
+      "why": "More vitamin K would oppose warfarin and lower the INR, not raise it.",
+      "if_right": "an INR that falls below target after a warfarin patient begins taking vitamin K"
+     },
+     {
+      "choice": 4,
+      "why": "An acquired factor inhibitor is an autoimmune event and is not explained by a new albumin-bound P450 substrate.",
+      "if_right": "an older patient with new bleeding and a prolonged aPTT that does not correct on a 1:1 mix"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      49
+     ],
+     "answer": [
+      49,
+      27
+     ],
+     "distractors": [
+      49,
+      41,
+      39,
+      49
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -370,20 +832,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Drug X is unfractionated heparin, which combines with antithrombin and inactivates thrombin, Xa, IXa, XIa and XIIa nonselectively. Drug Y is a low-molecular-weight heparin (enoxaparin, dalteparin, tinzaparin), roughly threefold selective for Xa. Drug Z is fondaparinux, a pentasaccharide made of the five sugars needed to bind antithrombin, giving highly selective, indirect Xa inhibition with negligible anti-thrombin activity.</p><p>The slides note that fondaparinux has not been associated with heparin-induced thrombocytopenia, while HIT is more common with unfractionated heparin than with LMWH. Protamine reverses unfractionated heparin, only partially reverses LMWH and has no effect on fondaparinux. Fondaparinux should be avoided in severe renal impairment.</p>",
-    "table": null,
+    "html": "<p>Heparin, the low-molecular-weight heparins and fondaparinux all work by <b>combining with antithrombin III</b>; what differs is chain length. <b>Unfractionated heparin</b> has long chains that bridge antithrombin to thrombin, so it inactivates thrombin and factor Xa (and IXa, XIa, XIIa) nonselectively. <b>LMW heparins</b> are shorter and about <b>threefold selective for Xa</b>. <b>Fondaparinux</b> is the <b>pentasaccharide</b>, the five sugars needed to bind antithrombin, so it inactivates Xa with negligible anti-thrombin activity.</p><p>Drug Z is the synthetic five-sugar molecule that hits Xa almost exclusively, which is fondaparinux. It <b>has not been associated with heparin-induced thrombocytopenia</b>, which makes it useful when HIT is a concern. Protamine cannot reverse it, and it is avoided in severe renal impairment and in patients under 50 kg.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>Needs antithrombin</th><th>Thrombin (IIa) vs factor Xa</th><th>Protamine</th><th>HIT</th></tr></thead><tbody><tr><td>Unfractionated heparin</td><td>Yes</td><td>Both, nonselectively (also IXa, XIa, XIIa)</td><td>Reverses</td><td>Highest risk</td></tr><tr><td>LMW heparins (enoxaparin, dalteparin, tinzaparin)</td><td>Yes</td><td>About threefold selective for Xa</td><td>Partial reversal</td><td>Lower than unfractionated</td></tr><tr><td>Fondaparinux</td><td>Yes</td><td>Xa only, negligible anti-IIa</td><td>No effect</td><td>Not associated</td></tr></tbody></table>",
     "why": [
-     "Protamine has no effect on fondaparinux; it fully reverses only unfractionated heparin.",
-     "HIT is most often linked to unfractionated heparin (drug X).",
-     "Oral drugs that bind the Xa active site directly are apixaban, rivaroxaban and edoxaban, which do not need antithrombin.",
-     "Fondaparinux is contraindicated in severe renal impairment; biliary clearance describes argatroban.",
+     "Protamine binds only long heparin chains, so it partly reverses LMWH and has no effect on fondaparinux.",
+     "Heparin-induced thrombocytopenia is most common with unfractionated heparin, drug X, not with the pentasaccharide.",
+     "Apixaban, rivaroxaban and edoxaban bind the Xa active site directly without antithrombin, unlike all three drugs here.",
+     "Biliary clearance describes argatroban, while fondaparinux needs care in renal insufficiency and is contraindicated when it is severe.",
      ""
     ],
-    "takeaway": "Unfractionated heparin inhibits thrombin and Xa via antithrombin, LMWH favors Xa, and fondaparinux is nearly pure indirect anti-Xa, not reversed by protamine and not linked to HIT.",
+    "takeaway": "Fondaparinux is a synthetic pentasaccharide that works through antithrombin to inactivate only factor Xa; it is not linked to HIT and is not reversed by protamine.",
     "topic": "Heparins versus fondaparinux",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Protamine binds only long heparin chains, so it partly reverses LMWH and has no effect on fondaparinux.",
+      "if_right": "drug X, unfractionated heparin, given in excess before an urgent procedure"
+     },
+     {
+      "choice": 1,
+      "why": "Heparin-induced thrombocytopenia is most common with unfractionated heparin, drug X, not with the pentasaccharide.",
+      "if_right": "the long-chain drug X that inactivates thrombin and factor Xa about equally"
+     },
+     {
+      "choice": 2,
+      "why": "Apixaban, rivaroxaban and edoxaban bind the Xa active site directly without antithrombin, unlike all three drugs here.",
+      "if_right": "an oral anticoagulant for non-valvular AF that inhibits factor Xa without antithrombin"
+     },
+     {
+      "choice": 3,
+      "why": "Biliary clearance describes argatroban, while fondaparinux needs care in renal insufficiency and is contraindicated when it is severe.",
+      "if_right": "an IV direct thrombin inhibitor for HIT that needs dose adjustment in liver disease"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      28,
+      53
+     ],
+     "answer": [
+      53
+     ],
+     "distractors": [
+      52,
+      50,
+      32,
+      56
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec29_30/q12_fig.jpg",
+     "slide": 30,
+     "caption": "Unfractionated heparin bridges antithrombin to thrombin and factor Xa; LMW heparin and the pentasaccharide act mainly on factor Xa"
+    }
+   ]
   },
   {
    "id": "heme-w04-lec29_30-q13",
@@ -400,18 +908,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A falling platelet count with new thrombosis about a week into heparin is heparin-induced thrombocytopenia (HIT). Heparin must be stopped and replaced by an anticoagulant that does not act through heparin, and the slides list direct thrombin inhibitors (argatroban, and the hirudin-related agents lepirudin and bivalirudin) for HIT.</p><p>Elimination decides the choice here. The hirudin-related drugs are excreted by the kidneys and need dose adjustment in renal insufficiency. Argatroban binds the thrombin active site and is excreted in the bile, so its dose is adjusted for liver disease instead. With dialysis-dependent kidneys and a normal liver, argatroban fits.</p>",
-    "table": null,
+    "html": "<p>In <b>heparin-induced thrombocytopenia</b>, the platelet count falls days into heparin and new clots form, so all heparin is stopped and a non-heparin anticoagulant is needed. <b>Direct thrombin inhibitors bind thrombin directly</b> and need no antithrombin. They differ in clearance: the hirudin-related agents (lepirudin, desirudin, bivalirudin) are <b>excreted by the kidneys</b> and need renal dose adjustment, while <b>argatroban is excreted in the bile</b> and needs adjustment in liver disease.</p><p>This man has HIT (platelets 230,000 to 88,000 on day 7 with a new arm clot) and <b>end-stage kidney disease</b> with normal liver tests. Argatroban is listed for HIT and does not depend on the kidneys, so it fits him best. Bivalirudin also treats HIT, but in a dialysis patient its renal clearance makes it the harder drug to dose.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>Binds thrombin at</th><th>Cleared by</th><th>Uses</th></tr></thead><tbody><tr><td>Lepirudin, desirudin, bivalirudin (hirudin-related)</td><td>Active site and exosite</td><td>Kidneys (adjust in renal insufficiency)</td><td>HIT (lepirudin, bivalirudin); DVT prophylaxis (desirudin); angioplasty (bivalirudin)</td></tr><tr><td>Argatroban</td><td>Active site only</td><td>Bile (adjust in liver disease)</td><td>HIT; coronary thrombosis; PCI prophylaxis</td></tr><tr><td>Dabigatran (oral prodrug)</td><td>Active site only</td><td>P-glycoprotein substrate; rifampin speeds elimination</td><td>Non-valvular AF; DVT and PE</td></tr></tbody></table>",
     "why": [
-     "Enoxaparin is a heparin and is also cleared by the kidneys, so it is not appropriate in HIT.",
-     "Bivalirudin treats HIT but is excreted by the kidneys, a problem in end-stage kidney disease.",
+     "Enoxaparin is still a heparin that works through antithrombin, heparins are avoided once HIT develops, and it accumulates in renal insufficiency.",
+     "Bivalirudin is a direct thrombin inhibitor used in HIT, but it is cleared by the kidneys and needs renal dose adjustment.",
      "",
-     "Protamine reverses heparin; it does not treat a new thrombosis.",
-     "Warfarin alone is not the immediate treatment for an active clot in HIT."
+     "Protamine reverses heparin; it is not an anticoagulant and would not treat the new clot.",
+     "Warfarin is an oral vitamin K antagonist whose effect takes days to build, so it cannot be the immediate IV anticoagulant he needs."
     ],
-    "takeaway": "Direct thrombin inhibitors treat HIT; argatroban is cleared in the bile (adjust for liver disease), while hirudin-related agents such as bivalirudin are cleared by the kidneys.",
+    "takeaway": "Direct thrombin inhibitors work without antithrombin and are used in HIT; argatroban is cleared in bile (adjust for liver disease), while bivalirudin and other hirudins are cleared by the kidneys.",
     "topic": "Direct thrombin inhibitor choice in HIT",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Enoxaparin is still a heparin that works through antithrombin, heparins are avoided once HIT develops, and it accumulates in renal insufficiency.",
+      "if_right": "a patient with normal kidneys and platelets who needs weight-based subcutaneous DVT treatment"
+     },
+     {
+      "choice": 1,
+      "why": "Bivalirudin is a direct thrombin inhibitor used in HIT, but it is cleared by the kidneys and needs renal dose adjustment.",
+      "if_right": "a patient with HIT and normal kidney function, or one needing anticoagulation during coronary angioplasty"
+     },
+     {
+      "choice": 3,
+      "why": "Protamine reverses heparin; it is not an anticoagulant and would not treat the new clot.",
+      "if_right": "a patient bleeding after an excess dose of unfractionated heparin"
+     },
+     {
+      "choice": 4,
+      "why": "Warfarin is an oral vitamin K antagonist whose effect takes days to build, so it cannot be the immediate IV anticoagulant he needs.",
+      "if_right": "long-term oral anticoagulation for atrial fibrillation or a prosthetic mechanical heart valve"
+     }
+    ],
+    "objective": "Patient specific factors that alter the pharmacokinetics/pharmacodynamics of a drug",
+    "slides": {
+     "stem": [
+      50,
+      55,
+      56
+     ],
+     "answer": [
+      56
+     ],
+     "distractors": [
+      51,
+      55,
+      52,
+      49
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -430,18 +979,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>An oral prodrug whose metabolite binds the thrombin active site is dabigatran, used to prevent thromboembolism in non-valvular atrial fibrillation. The tuberculosis regimen with a potent P-glycoprotein inducer contains rifampin.</p><p>The slides warn against combining them: rifampin induces P-glycoprotein and increases elimination of dabigatran, so the plasma level falls and the patient is under-anticoagulated. In atrial fibrillation that leaves him unprotected against an embolic stroke.</p>",
-    "table": null,
+    "html": "<p><b>Dabigatran</b> is an <b>orally available prodrug</b> whose active metabolite binds the active site, but not the exosite, of thrombin. It is used to prevent thromboembolism in non-valvular atrial fibrillation and to treat DVT and PE. Its plasma level depends on the drug efflux pump <b>P-glycoprotein</b>, so co-administration with <b>rifampin</b>, which <b>induces P-glycoprotein and increases elimination of dabigatran</b>, is to be avoided.</p><p>This man with atrial fibrillation started a four-drug tuberculosis regimen, which includes rifampin, and six weeks later had an embolic stroke. Faster elimination dropped his dabigatran below a protective level, so the atrium was effectively unprotected. When a patient on a P-glycoprotein substrate starts an inducer, the result is treatment failure and clotting, not bleeding.</p>",
+    "table": "<table><thead><tr><th>Drug</th><th>Binds thrombin at</th><th>Cleared by</th><th>Uses</th></tr></thead><tbody><tr><td>Lepirudin, desirudin, bivalirudin (hirudin-related)</td><td>Active site and exosite</td><td>Kidneys (adjust in renal insufficiency)</td><td>HIT (lepirudin, bivalirudin); DVT prophylaxis (desirudin); angioplasty (bivalirudin)</td></tr><tr><td>Argatroban</td><td>Active site only</td><td>Bile (adjust in liver disease)</td><td>HIT; coronary thrombosis; PCI prophylaxis</td></tr><tr><td>Dabigatran (oral prodrug)</td><td>Active site only</td><td>P-glycoprotein substrate; rifampin speeds elimination</td><td>Non-valvular AF; DVT and PE</td></tr></tbody></table>",
     "why": [
-     "Rifampin increases dabigatran elimination; it does not make a more active form.",
-     "Blocking thrombin would anticoagulate, not cause a stroke; neither drug acts this way.",
-     "Inhibiting vitamin K recycling is warfarin's mechanism and would increase anticoagulation.",
-     "Dabigatran works without antithrombin, so antithrombin levels would not change its effect.",
+     "More active drug would increase anticoagulation and cause bleeding, not an embolic stroke.",
+     "Dabigatran binds only the thrombin active site, and the tuberculosis drug does not act on thrombin at all.",
+     "Blocking vitamin K recycling is warfarin's action and would deepen anticoagulation, not cause a clot.",
+     "Dabigatran works without antithrombin, so antithrombin levels do not change its effect.",
      ""
     ],
-    "takeaway": "Rifampin induces P-glycoprotein and speeds dabigatran elimination, which can leave a patient with atrial fibrillation unprotected from stroke.",
+    "takeaway": "Dabigatran is an oral prodrug cleared with the help of P-glycoprotein; rifampin induces P-glycoprotein, speeds dabigatran elimination and can cause thrombosis, so the two should not be combined.",
     "topic": "Dabigatran and P-glycoprotein induction",
-    "subject": "Pharmacology"
+    "subject": "Pharmacology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "More active drug would increase anticoagulation and cause bleeding, not an embolic stroke.",
+      "if_right": "a dabigatran patient who develops major hemorrhage after a change that raises active drug levels"
+     },
+     {
+      "choice": 1,
+      "why": "Dabigatran binds only the thrombin active site, and the tuberculosis drug does not act on thrombin at all.",
+      "if_right": "bleeding from a hirudin-related agent that occupies both the active site and the exosite of thrombin"
+     },
+     {
+      "choice": 2,
+      "why": "Blocking vitamin K recycling is warfarin's action and would deepen anticoagulation, not cause a clot.",
+      "if_right": "a rising INR and bleeding in a patient on a vitamin K antagonist"
+     },
+     {
+      "choice": 3,
+      "why": "Dabigatran works without antithrombin, so antithrombin levels do not change its effect.",
+      "if_right": "heparin failing to prolong the aPTT in a patient with low antithrombin activity"
+     }
+    ],
+    "objective": "Mechanisms of drug action and interaction",
+    "slides": {
+     "stem": [
+      56
+     ],
+     "answer": [
+      56
+     ],
+     "distractors": [
+      56,
+      55,
+      27,
+      33
+     ]
+    },
+    "deck": "29 30 Anticoagulant Antiplatelet and Thrombolytic Therapy",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

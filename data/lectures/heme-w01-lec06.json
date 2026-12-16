@@ -20,18 +20,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>All hemolysis raises reticulocytes, lactate dehydrogenase, and unconjugated bilirubin. The site of destruction determines the rest. In intravascular hemolysis, cells break open in the circulation, releasing free hemoglobin that binds and consumes haptoglobin, then spills into plasma (hemoglobinemia) and urine (hemoglobinuria).</p><p>In extravascular hemolysis, fixed tissue macrophages, mostly in the spleen, ingest red cells and process hemoglobin internally, so haptoglobin stays near normal and no free hemoglobin reaches plasma or urine. Patient 1 is intravascular; patient 2 is extravascular.</p>",
-    "table": null,
+    "html": "<p>Every hemolytic anemia raises the <b>reticulocyte count, lactate dehydrogenase and unconjugated bilirubin</b>, because the marrow compensates and the hemoglobin released from dead cells is broken down to bilirubin. The site of destruction decides what else appears. In <b>extravascular hemolysis</b>, fixed tissue macrophages, mostly in the spleen, swallow the red cells whole and process the hemoglobin inside the macrophage, so nothing free reaches the plasma. In <b>intravascular hemolysis</b>, cells break open in the circulation, and the free hemoglobin first binds and uses up haptoglobin, then accumulates in plasma (hemoglobinemia) and spills into the urine (hemoglobinuria).</p><p>Patient 1 has <b>absent haptoglobin, free plasma hemoglobin and a heme-positive dipstick with no red cells</b> on microscopy, which is the intravascular triad. Patient 2 has the shared hemolysis markers with normal haptoglobin and no free hemoglobin, which fits splenic destruction. The distinction points the workup in different directions, for example toward mechanical or complement-mediated causes when the destruction is intravascular.</p>",
+    "table": "<table><tr><th>Finding</th><th>Extravascular</th><th>Intravascular</th></tr><tr><td>Reticulocytes, LDH, indirect bilirubin</td><td>Increased</td><td>Increased</td></tr><tr><td>Haptoglobin</td><td>Near normal</td><td>Decreased or absent</td></tr><tr><td>Hemoglobinemia</td><td>Absent</td><td>Present</td></tr><tr><td>Hemoglobinuria</td><td>Absent</td><td>Present</td></tr><tr><td>Where</td><td>Fixed macrophages, mostly spleen</td><td>In the circulation</td></tr></table>",
     "why": [
-     "Absent haptoglobin and free plasma hemoglobin indicate intravascular, not splenic, destruction.",
-     "Patient 2 has normal haptoglobin and no hemoglobinemia, which fits extravascular destruction.",
+     "Splenic destruction keeps hemoglobin inside macrophages, so it cannot explain patient 1's absent haptoglobin and hemoglobinuria.",
+     "Patient 2 has normal haptoglobin and no free hemoglobin, the opposite of destruction in the circulation.",
      "",
-     "Patient 2 has reticulocytosis, so production is not decreased.",
-     "A heme-positive dipstick with no red cells on microscopy is hemoglobinuria, not bleeding."
+     "Both patients have reticulocytosis, so the marrow is responding and production is not the problem.",
+     "Bleeding into the urinary tract puts intact red cells in the urine, but microscopy shows none."
     ],
-    "takeaway": "Low haptoglobin, hemoglobinemia, and hemoglobinuria distinguish intravascular hemolysis from splenic extravascular hemolysis.",
+    "takeaway": "Low haptoglobin, hemoglobinemia and hemoglobinuria mark intravascular hemolysis; extravascular (splenic) hemolysis shares reticulocytosis, high LDH and high indirect bilirubin but keeps haptoglobin near normal.",
     "topic": "Intravascular versus extravascular hemolysis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Splenic destruction keeps hemoglobin inside macrophages, so it cannot explain patient 1's absent haptoglobin and hemoglobinuria.",
+      "if_right": "patient 1 had normal haptoglobin, no free plasma hemoglobin and a negative urine dipstick"
+     },
+     {
+      "choice": 1,
+      "why": "Patient 2 has normal haptoglobin and no free hemoglobin, the opposite of destruction in the circulation.",
+      "if_right": "patient 2 had absent haptoglobin with hemoglobinemia and hemoglobinuria"
+     },
+     {
+      "choice": 3,
+      "why": "Both patients have reticulocytosis, so the marrow is responding and production is not the problem.",
+      "if_right": "patient 2 had a low reticulocyte count with normal bilirubin and lactate dehydrogenase"
+     },
+     {
+      "choice": 4,
+      "why": "Bleeding into the urinary tract puts intact red cells in the urine, but microscopy shows none.",
+      "if_right": "urine microscopy showed many intact red cells with a normal haptoglobin"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      5,
+      7,
+      8
+     ],
+     "distractors": [
+      5,
+      6,
+      63,
+      68
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -74,18 +115,63 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The lecture contrasts two spectrin disorders. Hereditary spherocytosis is a quantitative deficiency causing a vertical defect (cytoskeleton to lipid bilayer), with progressive membrane loss and spherocytes. Hereditary elliptocytosis is a qualitative defect causing a horizontal defect within the cytoskeleton, with no membrane loss.</p><p>Family 2 describes elliptocytosis: the cells deform into ovals and ellipses, hemolysis is mild, and many patients are asymptomatic or only mildly anemic, generally milder than spherocytosis.</p>",
-    "table": null,
+    "html": "<p>Spectrin defects are sorted by which connection fails. A <b>vertical defect</b> (between the cytoskeleton and the lipid bilayer) lets the membrane bleb off, so the cell loses surface area and becomes a spherocyte: hereditary spherocytosis, with moderate anemia and splenomegaly. A <b>horizontal defect</b> (side-to-side contacts within the spectrin lattice) leaves the bilayer attached, so <b>no membrane is lost</b>, but the skeleton cannot spring back after the cell is stretched in the circulation. The cell stays stretched into an oval, and the smear shows <b>elliptocytes and ovalocytes</b>.</p><p>Family 1 has the vertical defect with membrane loss, which is spherocytosis. Family 2 has the horizontal defect, no membrane loss and mostly asymptomatic members, which is <b>hereditary elliptocytosis</b>, usually milder than spherocytosis with only mild extravascular hemolysis.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Defect</th><th>Smear</th><th>Hemolysis</th></tr><tr><td>Hereditary spherocytosis</td><td>Quantitative spectrin deficiency, vertical defect, membrane loss</td><td>Spherocytes</td><td>Extravascular, moderate</td></tr><tr><td>Hereditary elliptocytosis</td><td>Qualitative spectrin defect, horizontal defect, no membrane loss</td><td>Elliptocytes</td><td>Extravascular, mild</td></tr><tr><td>Hereditary pyropoikilocytosis</td><td>Qualitative defect, thermal instability</td><td>Marked anisopoikilocytosis</td><td>Most severe in childhood</td></tr><tr><td>Acanthocytosis</td><td>Excess outer leaflet cholesterol, rigid membrane</td><td>Spur cells</td><td>Extravascular, mild</td></tr></table>",
     "why": [
-     "Spherocytes come from membrane loss through a vertical defect, which is family 1.",
+     "Small round cells without pallor come from membrane loss, which family 2 does not have; that describes family 1.",
      "",
-     "Spiky cells are acanthocytes, from excess membrane cholesterol.",
-     "Bite cells come from oxidative damage in G6PD deficiency.",
-     "Fragmented cells are schistocytes from mechanical trauma."
+     "Spiky projections come from excess outer-leaflet cholesterol in acanthocytosis, not a spectrin contact defect.",
+     "Bite cells come from macrophages removing oxidized hemoglobin in G6PD deficiency, not from spectrin.",
+     "Helmet-shaped fragments come from mechanical shear on intact cells, not an inherited skeleton defect."
     ],
-    "takeaway": "Hereditary spherocytosis is a vertical spectrin defect with membrane loss; hereditary elliptocytosis is a milder horizontal defect without membrane loss.",
+    "takeaway": "Hereditary spherocytosis is a vertical spectrin defect with membrane loss (spherocytes); hereditary elliptocytosis is a milder horizontal defect without membrane loss (elliptocytes).",
     "topic": "Elliptocytosis versus spherocytosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Small round cells without pallor come from membrane loss, which family 2 does not have; that describes family 1.",
+      "if_right": "the defect weakened the cytoskeleton's attachment to the bilayer with progressive membrane loss"
+     },
+     {
+      "choice": 2,
+      "why": "Spiky projections come from excess outer-leaflet cholesterol in acanthocytosis, not a spectrin contact defect.",
+      "if_right": "liver disease or abetalipoproteinemia with cholesterol excess in the outer leaflet"
+     },
+     {
+      "choice": 3,
+      "why": "Bite cells come from macrophages removing oxidized hemoglobin in G6PD deficiency, not from spectrin.",
+      "if_right": "episodic hemolysis after an oxidant drug with Heinz bodies on supravital stain"
+     },
+     {
+      "choice": 4,
+      "why": "Helmet-shaped fragments come from mechanical shear on intact cells, not an inherited skeleton defect.",
+      "if_right": "a prosthetic heart valve or microvascular thrombi tearing red cells"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      11,
+      12,
+      18,
+      19
+     ],
+     "answer": [
+      18,
+      20,
+      21,
+      22
+     ],
+     "distractors": [
+      11,
+      25,
+      32,
+      58
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -104,18 +190,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>An autosomal recessive pattern (consanguineous, unaffected parents), low red cell ATP, and echinocytes point to pyruvate kinase deficiency. Pyruvate kinase converts phosphoenolpyruvate to pyruvate, a glycolytic step that generates ATP, and red cells rely on glycolysis alone.</p><p>Without enough ATP, membrane pumps fail, potassium leaks out and water follows, and the dehydrated, rigid cells are destroyed in the spleen (extravascular hemolysis). G6PD deficiency, by contrast, harms cells through oxidative damage and Heinz bodies.</p>",
-    "table": null,
+    "html": "<p>Mature red cells have no mitochondria, so they <b>rely on glycolysis for ATP</b>. Pyruvate kinase catalyzes the last ATP-producing step, phosphoenolpyruvate to pyruvate. When it is deficient, ATP falls and the <b>Na/K membrane pumps fail</b>; the cell loses potassium, then water, and shrinks into a spiculated <b>echinocyte</b> that the spleen removes, giving extravascular hemolysis. The disorder is <b>autosomal recessive</b>, so carrier parents are well and consanguinity raises the risk.</p><p>This boy has lifelong hemolysis, healthy parents who are first cousins, short evenly spaced projections and <b>low red cell ATP</b>. The negative DAT, normal osmotic fragility and absent Heinz bodies exclude antibody, spectrin and oxidant causes, which leaves a glycolytic enzyme defect.</p>",
+    "table": "<table><tr><th>Feature</th><th>G6PD deficiency</th><th>Pyruvate kinase deficiency</th></tr><tr><td>Inheritance</td><td>X-linked recessive</td><td>Autosomal recessive</td></tr><tr><td>Pathway</td><td>Hexose monophosphate shunt</td><td>Glycolysis (phosphoenolpyruvate to pyruvate)</td></tr><tr><td>What fails</td><td>Reduced glutathione, so oxidant damage to hemoglobin</td><td>ATP, so membrane pumps fail with potassium and water loss</td></tr><tr><td>Smear</td><td>Heinz bodies, bite cells</td><td>Echinocytes</td></tr><tr><td>Course</td><td>Episodic, after oxidant stress</td><td>Chronic, variable</td></tr></table>",
     "why": [
-     "Oxidative damage with Heinz bodies is G6PD deficiency; no Heinz bodies are seen.",
+     "NADPH loss with oxidant damage is G6PD deficiency, which shows Heinz bodies, and his are absent.",
      "",
-     "Spectrin loss causes spherocytes and increased osmotic fragility, which is normal here.",
-     "IgG coating would give a positive direct antiglobulin test.",
-     "Excess membrane cholesterol produces acanthocytes, typically from liver disease."
+     "Spectrin loss would raise osmotic fragility and make spherocytes, but his fragility is normal.",
+     "IgG coating would give a positive direct antiglobulin test, and his is negative.",
+     "Excess outer-leaflet cholesterol makes irregular spur cells in liver disease, not a glycolytic ATP defect."
     ],
-    "takeaway": "Pyruvate kinase deficiency (autosomal recessive) reduces glycolytic ATP, causing pump failure, potassium and water loss, echinocytes, and extravascular hemolysis.",
+    "takeaway": "Pyruvate kinase deficiency (autosomal recessive) cuts glycolytic ATP, so membrane pumps fail, cells lose potassium and water and become echinocytes removed in the spleen.",
     "topic": "Pyruvate kinase deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NADPH loss with oxidant damage is G6PD deficiency, which shows Heinz bodies, and his are absent.",
+      "if_right": "an X-linked defect with Heinz bodies and bite cells after an oxidant drug"
+     },
+     {
+      "choice": 2,
+      "why": "Spectrin loss would raise osmotic fragility and make spherocytes, but his fragility is normal.",
+      "if_right": "an autosomal dominant family with spherocytes and increased osmotic fragility"
+     },
+     {
+      "choice": 3,
+      "why": "IgG coating would give a positive direct antiglobulin test, and his is negative.",
+      "if_right": "an adult with CLL, spherocytes and an IgG-positive DAT"
+     },
+     {
+      "choice": 4,
+      "why": "Excess outer-leaflet cholesterol makes irregular spur cells in liver disease, not a glycolytic ATP defect.",
+      "if_right": "cirrhosis with irregular spiky acanthocytes and normal red cell ATP"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      35,
+      37,
+      38
+     ],
+     "answer": [
+      35,
+      36
+     ],
+     "distractors": [
+      30,
+      11,
+      41,
+      25
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -134,18 +262,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Abrupt intravascular hemolysis (absent haptoglobin, hemoglobinemia, hemoglobinuria) in a child after a viral illness and cold exposure, without agglutination and with a complement-only direct antiglobulin test, is paroxysmal cold hemoglobinuria.</p><p>Its Donath-Landsteiner antibody is a biphasic IgG directed against the P antigen: it binds red cells in the cold extremities and activates complement when the cells return to warm central blood, lysing them in the circulation. Because it is IgG, it does not agglutinate cells the way IgM cold agglutinins do.</p>",
-    "table": null,
+    "html": "<p>Paroxysmal cold hemoglobinuria is caused by the <b>Donath-Landsteiner antibody</b>, a <b>biphasic IgG</b> against the P antigen. It binds red cells in the cold, in the fingers and toes, then <b>activates complement when the blood rewarms</b> in the body core, and the membrane attack complex punches holes in the cells. That makes the hemolysis <b>intravascular</b>, with absent haptoglobin, hemoglobinemia and hemoglobinuria, and the DAT shows only complement. Because the antibody is IgG, it does not agglutinate red cells.</p><p>This child has the typical setting: a <b>viral illness</b> a week earlier, cold exposure, sudden severe anemia, dark red urine, no agglutination and a complement-only DAT. Management is cold avoidance and transfusion.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Antibody and target</th><th>Complement</th><th>Site of hemolysis</th><th>Direct antiglobulin test</th></tr><tr><td>Warm autoimmune hemolysis</td><td>IgG, Rh proteins, binds at 37 C</td><td>Does not fix</td><td>Extravascular (spherocytes)</td><td>IgG positive</td></tr><tr><td>Cold agglutinin disease</td><td>IgM, i/I antigens, binds at 4 C</td><td>May fix</td><td>Extravascular (liver, spleen), occasionally intravascular</td><td>Complement only</td></tr><tr><td>Paroxysmal cold hemoglobinuria</td><td>Biphasic IgG (Donath-Landsteiner), P antigen</td><td>Fixes on warming</td><td>Intravascular</td><td>Complement only</td></tr></table>",
     "why": [
-     "IgM agglutination describes cold agglutinin disease, and no agglutination is seen.",
-     "Warm-reactive IgG against Rh proteins describes warm autoimmune hemolysis with spherocytes and IgG on the cells.",
-     "He has not been transfused, so a transfusion reaction is unlikely.",
+     "IgM cold agglutinins clump cells on the smear, and this smear shows no agglutination.",
+     "IgG against Rh at body temperature is warm AIHA, which gives an IgG-positive DAT and spherocytes.",
+     "Antibody against donor ABO antigens requires a transfusion, and he has had none.",
      "",
-     "An antibody that does not fix complement would not cause complement-positive intravascular lysis."
+     "An IgM that does not fix complement could not leave complement on the cells or lyse them in the circulation."
     ],
-    "takeaway": "Paroxysmal cold hemoglobinuria is caused by a biphasic IgG (Donath-Landsteiner) against P antigen that fixes complement on warming, causing intravascular hemolysis after viral infection.",
+    "takeaway": "Paroxysmal cold hemoglobinuria is a biphasic IgG (Donath-Landsteiner) against P antigen that binds in the cold and fixes complement on warming, causing intravascular hemolysis after viral infection.",
     "topic": "Paroxysmal cold hemoglobinuria",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "IgM cold agglutinins clump cells on the smear, and this smear shows no agglutination.",
+      "if_right": "red cell clumps on the smear, Raynaud phenomenon and a falsely high MCV"
+     },
+     {
+      "choice": 1,
+      "why": "IgG against Rh at body temperature is warm AIHA, which gives an IgG-positive DAT and spherocytes.",
+      "if_right": "a positive DAT for IgG with spherocytes and no link to cold"
+     },
+     {
+      "choice": 2,
+      "why": "Antibody against donor ABO antigens requires a transfusion, and he has had none.",
+      "if_right": "dark urine and fever within minutes of a mismatched transfusion"
+     },
+     {
+      "choice": 4,
+      "why": "An IgM that does not fix complement could not leave complement on the cells or lyse them in the circulation.",
+      "if_right": "a non-complement-fixing antibody with only mild extravascular clearance"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      55
+     ],
+     "answer": [
+      53,
+      54,
+      55
+     ],
+     "distractors": [
+      47,
+      41,
+      40,
+      47
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -164,20 +333,68 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Turbulent flow and high shear stress across a prosthetic heart valve fragment red cells in the circulation, causing intravascular hemolysis (absent haptoglobin, dark urine). This is macroangiopathic hemolysis, from a large-vessel cause; vascular grafts, vigorous exercise, malignant hypertension, and vasculitis do the same.</p><p>The hallmark on the smear is schistocytes, fragmented cells with sharp edges. Normal platelets and clotting times distinguish it from microangiopathic causes such as DIC, TTP, and HUS, which consume platelets, and only DIC prolongs clotting times.</p>",
+    "html": "<p><b>Mechanical hemolysis</b> happens when turbulent flow or high shear stress tears red cells into fragments, so the destruction is <b>intravascular</b>. It comes in two forms. <b>Macroangiopathic</b> causes involve large vessels or the heart: prosthetic valves, vascular grafts, vigorous exercise, malignant hypertension and vasculitis. <b>Microangiopathic</b> causes are platelet and fibrin thrombi in capillaries (DIC, TTP, HUS), which also drop the platelet count. Either way the smear shows <b>schistocytes</b>, fragmented cells with sharp edges such as helmet cells, and haptoglobin falls.</p><p>This man has a mechanical aortic valve, dark urine, absent haptoglobin and a negative DAT, with normal platelets and clotting times, so the fragmentation comes from the valve rather than microvascular thrombi.</p>",
     "table": null,
     "why": [
      "",
-     "The direct antiglobulin test is negative, so antibody-mediated spherocytes are not expected.",
-     "Bite cells and Heinz bodies come from oxidative damage.",
-     "Agglutinated clusters occur with cold agglutinins.",
-     "Target cells and nucleated red cells suggest thalassemia, not valve trauma."
+     "Antibody-coated spherocytes would give a positive DAT, and his is negative.",
+     "Bite cells and Heinz bodies come from oxidant injury in G6PD deficiency, not from a valve.",
+     "Clumped cells come from cold IgM agglutinins, not from shear across a valve.",
+     "Nucleated red cells with marrow disruption fit myelophthisis, not intravascular shear hemolysis."
     ],
-    "takeaway": "Mechanical (macroangiopathic) hemolysis from prosthetic valves fragments red cells into schistocytes with intravascular hemolysis.",
+    "takeaway": "Prosthetic valves cause macroangiopathic mechanical hemolysis: schistocytes, low haptoglobin and intravascular hemolysis with normal platelets and a negative DAT.",
     "topic": "Mechanical hemolysis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Antibody-coated spherocytes would give a positive DAT, and his is negative.",
+      "if_right": "a positive direct antiglobulin test for IgG in a patient with CLL"
+     },
+     {
+      "choice": 2,
+      "why": "Bite cells and Heinz bodies come from oxidant injury in G6PD deficiency, not from a valve.",
+      "if_right": "an X-linked enzyme defect with hemolysis after an oxidant drug"
+     },
+     {
+      "choice": 3,
+      "why": "Clumped cells come from cold IgM agglutinins, not from shear across a valve.",
+      "if_right": "Raynaud phenomenon and a falsely high MCV after Mycoplasma infection"
+     },
+     {
+      "choice": 4,
+      "why": "Nucleated red cells with marrow disruption fit myelophthisis, not intravascular shear hemolysis.",
+      "if_right": "metastatic tumor in the marrow with teardrop cells and immature granulocytes"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      56,
+      58
+     ],
+     "answer": [
+      56,
+      58,
+      59
+     ],
+     "distractors": [
+      43,
+      32,
+      49,
+      67
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec06/q05_fig.jpg",
+     "slide": 59,
+     "caption": "Schistocytes: fragmented, sharp-edged red cells from mechanical shear."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec06-q06",
@@ -194,18 +411,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A normocytic, normochromic anemia with a low reticulocyte count in advanced kidney disease, with normal iron, B12, and folate, is anemia of chronic renal disease. The damaged kidneys make too little erythropoietin, so the marrow is understimulated.</p><p>Treatment replaces the missing hormone with recombinant erythropoietin; a kidney transplant, when feasible, corrects the underlying problem.</p>",
-    "table": null,
+    "html": "<p>The kidney is the main source of <b>erythropoietin</b>, the hormone that drives red cell precursors to proliferate. As kidney function falls, erythropoietin synthesis falls, and the marrow makes fewer red cells even though iron, B12 and folate are adequate. The result is a <b>normochromic, normocytic anemia</b> with normal-looking cells and a <b>low reticulocyte count</b>. Treatment replaces the missing hormone with <b>recombinant erythropoietin</b>, and a kidney transplant, when feasible, corrects the underlying cause.</p><p>This man has advanced diabetic kidney disease, a normocytic anemia with normal cells, low reticulocytes and normal nutrient studies, so the defect is the missing hormone signal rather than a missing building block.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Mechanism</th><th>Distinguishing finding</th></tr><tr><td>Anemia of chronic renal disease</td><td>Decreased erythropoietin synthesis</td><td>Normal-appearing cells, treated with recombinant erythropoietin</td></tr><tr><td>Pure red cell aplasia</td><td>Selective suppression of erythropoiesis (parvovirus B19, thymoma)</td><td>Only the red cell line falls</td></tr><tr><td>Myelophthisic anemia</td><td>Marrow replaced by an infiltrate, marrow-blood barrier disrupted</td><td>Leukoerythroblastosis, teardrop cells</td></tr></table>",
     "why": [
-     "Iron studies are normal, so iron does not address the cause.",
-     "Splenectomy helps some hemolytic anemias, not a production problem.",
-     "Immunosuppression treats autoimmune hemolysis, which is absent.",
+     "Oral iron treats iron deficiency, and his iron studies are normal.",
+     "Splenectomy helps disorders with splenic destruction, but he has low reticulocytes and no hemolysis.",
+     "Steroids treat immune hemolysis, and nothing suggests an antibody.",
      "",
-     "Pyridoxine helps some sideroblastic anemias, not renal anemia."
+     "High-dose pyridoxine helps some sideroblastic anemias, which are microcytic with high iron."
     ],
-    "takeaway": "Anemia of chronic renal disease is a normocytic anemia with low reticulocytes from decreased erythropoietin, treated with recombinant erythropoietin.",
+    "takeaway": "Anemia of chronic kidney disease is a normocytic anemia with low reticulocytes from decreased erythropoietin, treated with recombinant erythropoietin (or transplant).",
     "topic": "Anemia of chronic renal disease",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Oral iron treats iron deficiency, and his iron studies are normal.",
+      "if_right": "a microcytic anemia with low ferritin and high TIBC"
+     },
+     {
+      "choice": 1,
+      "why": "Splenectomy helps disorders with splenic destruction, but he has low reticulocytes and no hemolysis.",
+      "if_right": "hereditary spherocytosis with splenomegaly and gallstones"
+     },
+     {
+      "choice": 2,
+      "why": "Steroids treat immune hemolysis, and nothing suggests an antibody.",
+      "if_right": "a positive direct antiglobulin test for IgG with spherocytes"
+     },
+     {
+      "choice": 4,
+      "why": "High-dose pyridoxine helps some sideroblastic anemias, which are microcytic with high iron.",
+      "if_right": "ringed sideroblasts and high serum iron after isoniazid"
+     }
+    ],
+    "objective": "Anemia of chronic renal disease results from decreased erythropoietin synthesis and is treated with recombinant erythropoietin.",
+    "slides": {
+     "stem": [
+      62
+     ],
+     "answer": [
+      62
+     ],
+     "distractors": [
+      62,
+      16,
+      45,
+      62
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -224,18 +480,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>In acute blood loss, plasma and cells are lost together, so the concentration of hemoglobin in the remaining blood is initially unchanged. The lecture notes that the degree of anemia may not be apparent at first.</p><p>As fluid moves into the vessels or is given intravenously, the blood dilutes and the hemoglobin falls, revealing the anemia. Transfusion may be needed; one unit of red cells should raise the hematocrit by about 3 percent and hemoglobin by about 1 g/dL.</p>",
+    "html": "<p>Hemoglobin is a <b>concentration</b>: grams of hemoglobin per deciliter of blood. In <b>acute blood loss</b>, the patient loses <b>whole blood</b>, red cells and plasma together in the same proportion, so the concentration in the blood that remains does not change at first. The anemia becomes visible only over the next hours to days, as fluid shifts in from the tissues or IV fluids <b>restore the volume and dilute</b> the remaining red cells. That is why the degree of anemia may not be apparent early and why vital signs, not the first hemoglobin, show the size of the bleed.</p><p>This man lost about 1.5 L in 30 minutes and is tachycardic and hypotensive, yet his hemoglobin matches last month's. Transfusion may be needed, and one unit of red cells should raise the hemoglobin by about 1 g/dL and the hematocrit by about 3%.</p>",
     "table": null,
     "why": [
      "",
-     "The marrow takes days to increase output; 30 minutes is far too soon.",
-     "Splenic release of stored cells is not the explanation the lecture gives.",
-     "Erythropoietin acts over days, not minutes.",
-     "Nothing suggests a tumor; his hemoglobin matches his baseline."
+     "The marrow cannot replace red cells within 30 minutes; a reticulocyte response takes days.",
+     "Red cell storage and release from the spleen is not the explanation for a stable concentration after whole blood loss.",
+     "Erythropoietin takes days to raise red cell output, not 30 minutes.",
+     "His hemoglobin is the same as his baseline, so there is no excess red cell mass."
     ],
-    "takeaway": "In acute blood loss, hemoglobin is initially near normal because whole blood is lost; anemia appears as the volume is replaced.",
+    "takeaway": "In acute blood loss the hemoglobin starts near normal because whole blood is lost; anemia appears as volume is replaced, so vital signs judge the bleed early.",
     "topic": "Acute blood loss anemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The marrow cannot replace red cells within 30 minutes; a reticulocyte response takes days.",
+      "if_right": "the hemoglobin were checked a week after the bleed with reticulocytosis"
+     },
+     {
+      "choice": 2,
+      "why": "Red cell storage and release from the spleen is not the explanation for a stable concentration after whole blood loss.",
+      "if_right": "the hemoglobin rose above his baseline right after the bleed"
+     },
+     {
+      "choice": 3,
+      "why": "Erythropoietin takes days to raise red cell output, not 30 minutes.",
+      "if_right": "the hemoglobin were rechecked days later with a reticulocyte response"
+     },
+     {
+      "choice": 4,
+      "why": "His hemoglobin is the same as his baseline, so there is no excess red cell mass.",
+      "if_right": "a hemoglobin well above his prior normal value"
+     }
+    ],
+    "objective": "In acute blood loss, the degree of anemia may not initially be apparent because whole blood is lost.",
+    "slides": {
+     "stem": [
+      68
+     ],
+     "answer": [
+      68
+     ],
+     "distractors": [
+      68,
+      68,
+      62,
+      68
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -248,24 +543,66 @@
     "Pigmented gallstones",
     "Hemoglobinuria after cold exposure",
     "Hemolysis after oxidant drugs",
-    "Iron overload from gut hyperabsorption only",
+    "Iron overload from gut hyperabsorption",
     "Raynaud phenomenon"
    ],
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Spherocytes, increased osmotic fragility, high MCHC, splenomegaly, a negative direct antiglobulin test, and an affected parent point to hereditary spherocytosis, an autosomal dominant quantitative deficiency of spectrin. The vertical defect between cytoskeleton and lipid bilayer causes progressive membrane loss, and the spleen destroys the stiff spherocytes (extravascular hemolysis).</p><p>Chronic hemolysis produces a steady excess of unconjugated bilirubin, which precipitates in bile as pigmented gallstones (cholelithiasis). Splenectomy helps some patients.</p>",
-    "table": null,
+    "html": "<p>Hereditary spherocytosis is an <b>autosomal dominant</b>, quantitative deficiency of spectrin that weakens the <b>vertical link between the cytoskeleton and the lipid bilayer</b>. The cell sheds membrane bit by bit, loses surface area faster than volume, and becomes a small sphere with no central pallor and a high MCHC. Spheres cannot deform through the splenic cords, so macrophages remove them: the hemolysis is <b>extravascular</b>, with splenomegaly, jaundice and erythroid hyperplasia. The steady breakdown of hemoglobin produces a chronic excess of bilirubin, which is why <b>pigmented gallstones</b> are a characteristic complication.</p><p>This girl has the full picture: a father who needed a splenectomy, spherocytes, a high MCHC and <b>increased osmotic fragility</b> with a negative direct antiglobulin test, which rules out antibody-coated spherocytes. Splenectomy is used in some patients because it removes the site of destruction.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Defect</th><th>Smear</th><th>Hemolysis</th></tr><tr><td>Hereditary spherocytosis</td><td>Quantitative spectrin deficiency, vertical defect, membrane loss</td><td>Spherocytes</td><td>Extravascular, moderate</td></tr><tr><td>Hereditary elliptocytosis</td><td>Qualitative spectrin defect, horizontal defect, no membrane loss</td><td>Elliptocytes</td><td>Extravascular, mild</td></tr><tr><td>Hereditary pyropoikilocytosis</td><td>Qualitative defect, thermal instability</td><td>Marked anisopoikilocytosis</td><td>Most severe in childhood</td></tr><tr><td>Acanthocytosis</td><td>Excess outer leaflet cholesterol, rigid membrane</td><td>Spur cells</td><td>Extravascular, mild</td></tr></table>",
     "why": [
      "",
-     "Cold-triggered hemoglobinuria is paroxysmal cold hemoglobinuria, an antibody disorder with a positive direct antiglobulin test.",
-     "Oxidant-triggered hemolysis is the pattern of G6PD deficiency.",
-     "Iron overload from gut hyperabsorption is described for beta thalassemia major in this block, not as the key risk here.",
-     "Raynaud phenomenon accompanies cold agglutinin disease."
+     "Hemoglobinuria after cold points to a complement-fixing cold antibody, and her direct antiglobulin test is negative.",
+     "Oxidant-triggered episodes come from G6PD deficiency, which shows bite cells and Heinz bodies, not spherocytes.",
+     "Gut iron hyperabsorption belongs to ineffective erythropoiesis, as in beta thalassemia major, not to splenic spherocyte removal.",
+     "Raynaud phenomenon comes from cold agglutinins clumping red cells peripherally, not from a membrane defect."
     ],
-    "takeaway": "Hereditary spherocytosis (autosomal dominant spectrin deficiency) causes spherocytes, increased osmotic fragility, splenomegaly, and pigmented gallstones.",
+    "takeaway": "Hereditary spherocytosis (autosomal dominant spectrin deficiency) gives spherocytes, high MCHC, increased osmotic fragility, a negative DAT, splenomegaly and pigmented gallstones from chronic extravascular hemolysis.",
     "topic": "Hereditary spherocytosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Hemoglobinuria after cold points to a complement-fixing cold antibody, and her direct antiglobulin test is negative.",
+      "if_right": "a child after a viral illness with complement-only DAT and intravascular hemolysis after cold exposure"
+     },
+     {
+      "choice": 2,
+      "why": "Oxidant-triggered episodes come from G6PD deficiency, which shows bite cells and Heinz bodies, not spherocytes.",
+      "if_right": "an X-linked enzyme defect with Heinz bodies and bite cells after a drug or fava beans"
+     },
+     {
+      "choice": 3,
+      "why": "Gut iron hyperabsorption belongs to ineffective erythropoiesis, as in beta thalassemia major, not to splenic spherocyte removal.",
+      "if_right": "a transfusion-dependent child with ineffective erythropoiesis and marked hemoglobin F"
+     },
+     {
+      "choice": 4,
+      "why": "Raynaud phenomenon comes from cold agglutinins clumping red cells peripherally, not from a membrane defect.",
+      "if_right": "IgM cold agglutinins after Mycoplasma with red cell clumps on the smear"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      11,
+      13,
+      15
+     ],
+     "answer": [
+      16,
+      17
+     ],
+     "distractors": [
+      55,
+      34,
+      19,
+      52
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -284,20 +621,68 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Episodic hemolysis after an oxidant trigger, Heinz bodies, and bite cells indicate glucose-6-phosphate dehydrogenase deficiency. Without G6PD, the hexose monophosphate shunt cannot generate NADPH to keep glutathione reduced, so oxidized hemoglobin precipitates. The Mediterranean variant has essentially absent enzyme activity, causes more severe hemolysis, and is the one associated with favism.</p><p>G6PD deficiency is X-linked recessive: males express the disease and females are carriers, which explains why his sister was unaffected.</p>",
-    "table": null,
+    "html": "<p>G6PD is the first enzyme of the <b>hexose monophosphate shunt</b>, which makes the NADPH that keeps glutathione reduced. Without reduced glutathione the red cell cannot neutralize oxidants, so after an oxidant stress (drugs, infection, fava beans) hemoglobin is oxidized and denatured. The denatured hemoglobin precipitates as <b>Heinz bodies</b>, which show on a supravital stain, and splenic macrophages pluck them out, leaving <b>bite cells</b>. The gene is on the X chromosome and the inheritance is <b>X-linked recessive</b>, so males express the disease and females are usually carriers.</p><p>This man has episodic hemolysis two days after fava beans, Heinz bodies and bite cells, and he is of Mediterranean descent. The <b>Mediterranean variant</b> has essentially absent enzyme activity and causes favism, while the A(-) variant in about 10 to 15% of African Americans keeps about 10% activity and gives milder episodes. His unaffected sister fits an X-linked pattern.</p>",
+    "table": "<table><tr><th>Feature</th><th>G6PD deficiency</th><th>Pyruvate kinase deficiency</th></tr><tr><td>Inheritance</td><td>X-linked recessive</td><td>Autosomal recessive</td></tr><tr><td>Pathway</td><td>Hexose monophosphate shunt</td><td>Glycolysis (phosphoenolpyruvate to pyruvate)</td></tr><tr><td>What fails</td><td>Reduced glutathione, so oxidant damage to hemoglobin</td><td>ATP, so membrane pumps fail with potassium and water loss</td></tr><tr><td>Smear</td><td>Heinz bodies, bite cells</td><td>Echinocytes</td></tr><tr><td>Course</td><td>Episodic, after oxidant stress</td><td>Chronic, variable</td></tr></table>",
     "why": [
-     "G6PD hemolysis is not antibody mediated, so the direct antiglobulin test is negative.",
-     "Increased osmotic fragility is the hallmark of hereditary spherocytosis.",
-     "Echinocytes from ATP depletion characterize pyruvate kinase deficiency.",
+     "An IgG-positive DAT means warm antibody hemolysis with spherocytes, not oxidant injury with bite cells.",
+     "Increased osmotic fragility from spectrin loss is hereditary spherocytosis, a chronic disorder, not a meal-triggered episode.",
+     "Echinocytes from pump failure come from pyruvate kinase deficiency, which has no Heinz bodies or oxidant trigger.",
      "",
-     "Schistocytes with thrombocytopenia suggest microangiopathic hemolysis, such as TTP or DIC."
+     "Schistocytes with thrombocytopenia mean microangiopathic hemolysis, not an enzyme defect."
     ],
-    "takeaway": "G6PD deficiency is X-linked recessive, with oxidant-triggered episodic hemolysis, Heinz bodies, and bite cells; the Mediterranean variant causes favism.",
+    "takeaway": "G6PD deficiency is X-linked recessive; oxidant stress (drugs, infection, fava beans) causes episodic hemolysis with Heinz bodies and bite cells, most severe in the Mediterranean variant.",
     "topic": "G6PD deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An IgG-positive DAT means warm antibody hemolysis with spherocytes, not oxidant injury with bite cells.",
+      "if_right": "a woman with lupus or CLL and spherocytes on the smear"
+     },
+     {
+      "choice": 1,
+      "why": "Increased osmotic fragility from spectrin loss is hereditary spherocytosis, a chronic disorder, not a meal-triggered episode.",
+      "if_right": "lifelong anemia with spherocytes, splenomegaly and a parent who needed splenectomy"
+     },
+     {
+      "choice": 2,
+      "why": "Echinocytes from pump failure come from pyruvate kinase deficiency, which has no Heinz bodies or oxidant trigger.",
+      "if_right": "a child of consanguineous parents with low red cell ATP and spiculated cells"
+     },
+     {
+      "choice": 4,
+      "why": "Schistocytes with thrombocytopenia mean microangiopathic hemolysis, not an enzyme defect.",
+      "if_right": "septic shock with oozing and prolonged clotting times"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      32,
+      33,
+      34
+     ],
+     "answer": [
+      30,
+      34
+     ],
+     "distractors": [
+      43,
+      13,
+      35,
+      58
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec06/q09_fig.jpg",
+     "slide": 33,
+     "caption": "Bite cells on the routine smear (left) and Heinz bodies on a supravital stain (right) in G6PD deficiency."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec06-q10",
@@ -314,18 +699,60 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Spherocytic hemolysis in a patient with a lymphoproliferative disease (CLL), unaffected by cold, fits warm antibody autoimmune hemolytic anemia, which makes up 80 percent of autoimmune hemolytic anemia. Warm antibodies are IgG, bind at body temperature to Rh proteins, and do not fix complement.</p><p>Splenic macrophages nibble away the antibody-coated membrane, producing spherocytes and extravascular hemolysis. The direct antiglobulin (Coombs) test detects IgG on the red cells. Cold agglutinins and paroxysmal cold hemoglobinuria, by contrast, leave only complement on the cells.</p>",
-    "table": null,
+    "html": "<p>Immune hemolysis is sorted by the antibody's class and the temperature at which it binds. <b>Warm autoimmune hemolytic anemia</b> is caused by <b>IgG</b> that binds Rh proteins at 37 C and does not fix complement. Splenic macrophages nibble the antibody-coated membrane, so the cells lose surface area and become <b>spherocytes</b>, and the hemolysis is mostly extravascular. The <b>direct antiglobulin test</b> detects the IgG sitting on the patient's red cells. It is the most common form (80% of AIHA), more frequent in women, and associated with <b>CLL</b>, SLE, infections and drugs.</p><p>This woman has CLL, spherocytes with polychromasia and symptoms unrelated to cold, so the expected DAT is positive for IgG. Treatment is immunosuppression and transfusion, with splenectomy for refractory cases.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Antibody and target</th><th>Complement</th><th>Site of hemolysis</th><th>Direct antiglobulin test</th></tr><tr><td>Warm autoimmune hemolysis</td><td>IgG, Rh proteins, binds at 37 C</td><td>Does not fix</td><td>Extravascular (spherocytes)</td><td>IgG positive</td></tr><tr><td>Cold agglutinin disease</td><td>IgM, i/I antigens, binds at 4 C</td><td>May fix</td><td>Extravascular (liver, spleen), occasionally intravascular</td><td>Complement only</td></tr><tr><td>Paroxysmal cold hemoglobinuria</td><td>Biphasic IgG (Donath-Landsteiner), P antigen</td><td>Fixes on warming</td><td>Intravascular</td><td>Complement only</td></tr></table>",
     "why": [
-     "Complement-only positivity from IgM is cold agglutinin disease, which worsens in the cold.",
-     "Complement-only positivity from a biphasic IgG is paroxysmal cold hemoglobinuria, with intravascular hemolysis.",
+     "Complement-only from IgM is cold agglutinin disease, which clumps cells and worsens in the cold.",
+     "A biphasic IgG is paroxysmal cold hemoglobinuria, with intravascular hemolysis after cold exposure in a child.",
      "",
-     "Spectrin defects cause hereditary spherocytosis with a negative test, but CLL and new onset at 68 fit autoimmune disease.",
-     "Fragmented cells (schistocytes) are not described; the cells are spherocytes."
+     "A negative DAT from spectrin loss fits hereditary spherocytosis, but a new anemia at 68 with CLL points to an antibody.",
+     "Fragmented cells mean mechanical hemolysis, but her smear shows round spherocytes."
     ],
-    "takeaway": "Warm autoimmune hemolytic anemia is IgG mediated (often with CLL or SLE), causes spherocytes and extravascular hemolysis, and gives an IgG-positive direct antiglobulin test.",
+    "takeaway": "Warm AIHA is IgG against Rh proteins that does not fix complement, causing spherocytes, extravascular hemolysis and an IgG-positive DAT, often with CLL or SLE.",
     "topic": "Warm autoimmune hemolytic anemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Complement-only from IgM is cold agglutinin disease, which clumps cells and worsens in the cold.",
+      "if_right": "Raynaud phenomenon and red cell agglutination on a smear after Mycoplasma"
+     },
+     {
+      "choice": 1,
+      "why": "A biphasic IgG is paroxysmal cold hemoglobinuria, with intravascular hemolysis after cold exposure in a child.",
+      "if_right": "a child with hemoglobinuria after a viral illness and playing in the snow"
+     },
+     {
+      "choice": 3,
+      "why": "A negative DAT from spectrin loss fits hereditary spherocytosis, but a new anemia at 68 with CLL points to an antibody.",
+      "if_right": "lifelong anemia since childhood with a family history and increased osmotic fragility"
+     },
+     {
+      "choice": 4,
+      "why": "Fragmented cells mean mechanical hemolysis, but her smear shows round spherocytes.",
+      "if_right": "a mechanical valve with schistocytes and absent haptoglobin"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      43,
+      45
+     ],
+     "answer": [
+      41,
+      43,
+      44
+     ],
+     "distractors": [
+      49,
+      55,
+      13,
+      58
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -344,18 +771,63 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Raynaud-like symptoms after a Mycoplasma infection with red cell clumping point to cold antibody autoimmune hemolytic anemia (cold agglutinins). These IgM antibodies bind i/I antigens at cold temperatures, agglutinate red cells in cool peripheral vessels, and may fix complement, so the direct antiglobulin test shows only complement.</p><p>Clumps of cells are counted by the analyzer as single large cells, falsely changing red cell count, MCV, hematocrit, MCH, and MCHC. Warming the blood sample disperses the agglutinates and gives accurate values.</p>",
-    "table": null,
+    "html": "<p><b>Cold agglutinins</b> are <b>IgM</b> antibodies against the i/I antigens that bind best at 4 C. Because IgM is a pentamer, it bridges neighboring red cells and clumps them where the blood cools, in the fingers and toes, which causes Raynaud phenomenon and agglutinates on the smear. Clumps also confuse the automated counter, which counts a cluster as one large cell, so the RBC count, MCV, hematocrit, MCH and MCHC are all unreliable. The fix is to <b>warm the blood sample</b> so the IgM lets go before the count is run. Cold agglutinins follow infections such as <b>Mycoplasma</b> and EBV.</p><p>This student had Mycoplasma pneumonia, cold-induced finger pallor, a falsely high MCV and MCHC and clumped cells, so the antibody is IgM and the accurate count requires warming to 37 C. The DAT in cold agglutinin disease shows only complement, since IgM falls off as the cells warm.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Antibody and target</th><th>Complement</th><th>Site of hemolysis</th><th>Direct antiglobulin test</th></tr><tr><td>Warm autoimmune hemolysis</td><td>IgG, Rh proteins, binds at 37 C</td><td>Does not fix</td><td>Extravascular (spherocytes)</td><td>IgG positive</td></tr><tr><td>Cold agglutinin disease</td><td>IgM, i/I antigens, binds at 4 C</td><td>May fix</td><td>Extravascular (liver, spleen), occasionally intravascular</td><td>Complement only</td></tr><tr><td>Paroxysmal cold hemoglobinuria</td><td>Biphasic IgG (Donath-Landsteiner), P antigen</td><td>Fixes on warming</td><td>Intravascular</td><td>Complement only</td></tr></table>",
     "why": [
-     "Hypotonic saline tests osmotic fragility and would not fix the count.",
-     "Chilling would worsen agglutination, and the antibody is IgM.",
-     "Adding complement does not correct agglutination artifact, and the antibody is not IgG.",
-     "Warming is right, but the antibody class is IgM, not IgG.",
+     "Hypotonic saline lyses cells and measures osmotic fragility; it does not release a cold antibody.",
+     "Chilling makes the IgM bind more and worsens the clumping, and the antibody is not IgG.",
+     "Adding complement does not separate clumps, and IgG does not agglutinate cells this way.",
+     "Warming is the right step, but the clumping antibody is IgM, not IgG.",
      ""
     ],
-    "takeaway": "Cold agglutinins are IgM antibodies against i/I that agglutinate red cells in the cold (often after Mycoplasma or EBV), interfere with automated counts, and leave complement only on the cells.",
+    "takeaway": "Cold agglutinins are IgM against i/I that clump red cells in the cold (after Mycoplasma or EBV), falsely raise MCV and MCHC, and require warming the sample for an accurate count.",
     "topic": "Cold agglutinin disease",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hypotonic saline lyses cells and measures osmotic fragility; it does not release a cold antibody.",
+      "if_right": "a child with spherocytes whose cells are tested for increased osmotic fragility"
+     },
+     {
+      "choice": 1,
+      "why": "Chilling makes the IgM bind more and worsens the clumping, and the antibody is not IgG.",
+      "if_right": "the lab wanted to show cold agglutination on the smear rather than count the cells"
+     },
+     {
+      "choice": 2,
+      "why": "Adding complement does not separate clumps, and IgG does not agglutinate cells this way.",
+      "if_right": "a warm IgG antibody coating cells without clumping"
+     },
+     {
+      "choice": 3,
+      "why": "Warming is the right step, but the clumping antibody is IgM, not IgG.",
+      "if_right": "a warm IgG antibody with spherocytes and an IgG-positive DAT"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      47,
+      49,
+      50,
+      51,
+      52
+     ],
+     "answer": [
+      47,
+      49,
+      51
+     ],
+     "distractors": [
+      15,
+      47,
+      43,
+      41
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -374,18 +846,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Schistocytes with low haptoglobin indicate mechanical hemolysis. Thrombocytopenia places it in the microangiopathic group, where platelet and fibrin thrombi in the microcirculation slice red cells as they pass: DIC, TTP, and HUS.</p><p>Among these, only DIC also causes coagulation abnormalities, because clotting factors are consumed; that explains her prolonged prothrombin and partial thromboplastin times and the oozing. Sepsis is a classic trigger.</p>",
-    "table": null,
+    "html": "<p>Microangiopathic hemolysis comes from <b>platelet and fibrin thrombi in capillaries</b> that slice red cells as they pass, producing schistocytes and intravascular hemolysis with low haptoglobin. Three disorders share it: <b>DIC, TTP and HUS</b>. All three consume platelets, so thrombocytopenia is expected. The difference is the clotting cascade: only <b>DIC</b> consumes coagulation factors widely, so only DIC adds <b>coagulation abnormalities</b> such as a prolonged PT and PTT.</p><p>This woman is in septic shock, oozes from IV sites, and has schistocytes, low platelets and a prolonged PT and PTT, which places her in DIC. Recognizing the coagulation pattern matters, because the PT and PTT are what separate DIC from TTP and HUS at the bedside.</p>",
+    "table": "<table><tr><th>Type</th><th>Examples</th><th>Platelets</th><th>PT and PTT</th></tr><tr><td>Macroangiopathic</td><td>Prosthetic valve, graft, vigorous exercise, malignant hypertension, vasculitis</td><td>Normal</td><td>Normal</td></tr><tr><td>Microangiopathic</td><td>TTP, HUS</td><td>Low</td><td>Normal</td></tr><tr><td>Microangiopathic</td><td>DIC</td><td>Low</td><td>Prolonged</td></tr></table>",
     "why": [
-     "Large-vessel shear is macroangiopathic and would not explain low platelets and prolonged clotting times.",
-     "Hereditary pyropoikilocytosis is a childhood membrane disorder, not a sepsis complication.",
-     "Warm autoimmune hemolysis produces spherocytes and does not prolong clotting times.",
-     "Paroxysmal cold hemoglobinuria does not fragment cells or consume clotting factors.",
+     "Large-vessel shear from a valve does not lower platelets or prolong the PT and PTT.",
+     "Thermal spectrin instability is an inherited disorder of childhood, not an acute event in septic shock.",
+     "IgG coating makes spherocytes with a positive DAT, not fragments with prolonged clotting times.",
+     "PCH follows cold exposure after a viral illness and does not cause schistocytes or coagulopathy.",
      ""
     ],
-    "takeaway": "Microangiopathic hemolysis (DIC, TTP, HUS) causes schistocytes and thrombocytopenia; only DIC adds coagulation abnormalities.",
+    "takeaway": "DIC, TTP and HUS all cause microangiopathic schistocytes with thrombocytopenia; only DIC adds coagulation abnormalities (prolonged PT and PTT).",
     "topic": "Microangiopathic hemolysis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Large-vessel shear from a valve does not lower platelets or prolong the PT and PTT.",
+      "if_right": "a prosthetic valve with schistocytes, normal platelets and normal clotting times"
+     },
+     {
+      "choice": 1,
+      "why": "Thermal spectrin instability is an inherited disorder of childhood, not an acute event in septic shock.",
+      "if_right": "a child with severe anemia and marked anisopoikilocytosis resembling a burn"
+     },
+     {
+      "choice": 2,
+      "why": "IgG coating makes spherocytes with a positive DAT, not fragments with prolonged clotting times.",
+      "if_right": "spherocytes and an IgG-positive direct antiglobulin test"
+     },
+     {
+      "choice": 3,
+      "why": "PCH follows cold exposure after a viral illness and does not cause schistocytes or coagulopathy.",
+      "if_right": "a child with hemoglobinuria after playing in the snow and a complement-only DAT"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphologic and laboratory features, and clinical presentation of the various types of hemolytic anemias including: membrane cytoskeleton defects, enzyme defects, immune-mediated hemolysis, mechanical hemolysis",
+    "slides": {
+     "stem": [
+      58
+     ],
+     "answer": [
+      56,
+      58
+     ],
+     "distractors": [
+      56,
+      23,
+      41,
+      53
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -428,18 +940,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>His reticulocyte count fell from high to almost zero while white cells and platelets stayed normal, so red cell production has stopped selectively. After a febrile illness with a rash on the cheeks, the likely cause is parvovirus B19, one of the causes of pure red cell aplasia that the lecture lists.</p><p>Patients with chronic hemolysis depend on a constant high output of new red cells, so even a brief pause causes a steep fall in hemoglobin (an aplastic crisis). The anemia is normocytic and normochromic with a low reticulocyte count.</p>",
-    "table": null,
+    "html": "<p>In a chronic hemolytic anemia the hemoglobin stays stable only because the marrow is working very hard, so the <b>reticulocyte count is high</b>. Anything that switches off red cell production drops the hemoglobin fast, because short-lived red cells keep being destroyed. <b>Pure red cell aplasia</b> is <b>selective suppression of erythropoiesis</b>; the white cells and platelets are spared. Causes include <b>parvovirus B19</b> (the aplastic crisis), thymic lesions, Diamond-Blackfan syndrome and transient erythroblastopenia of childhood.</p><p>This boy with spherocytosis had a febrile illness with a bright red rash on his cheeks, then his hemoglobin halved and his <b>reticulocyte count fell from 8% to 0.2%</b> while white cells and platelets stayed normal. Faster hemolysis would push reticulocytes up, not down, so the drop comes from lost production.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Mechanism</th><th>Distinguishing finding</th></tr><tr><td>Anemia of chronic renal disease</td><td>Decreased erythropoietin synthesis</td><td>Normal-appearing cells, treated with recombinant erythropoietin</td></tr><tr><td>Pure red cell aplasia</td><td>Selective suppression of erythropoiesis (parvovirus B19, thymoma)</td><td>Only the red cell line falls</td></tr><tr><td>Myelophthisic anemia</td><td>Marrow replaced by an infiltrate, marrow-blood barrier disrupted</td><td>Leukoerythroblastosis, teardrop cells</td></tr></table>",
     "why": [
-     "Faster splenic destruction would raise, not abolish, the reticulocyte count.",
+     "Faster splenic destruction would raise the reticulocyte count further, but his has collapsed.",
      "",
-     "Antibody-mediated hemolysis would leave a high reticulocyte response.",
-     "Marrow infiltration would also affect white cells and platelets and cause leukoerythroblastosis.",
-     "Loss of erythropoietin from kidney disease develops gradually and is not suggested by a viral rash."
+     "A cold antibody would leave the marrow working and the reticulocytes high.",
+     "Marrow infiltration would also lower white cells and platelets and put immature cells in the blood.",
+     "Losing erythropoietin causes a slow anemia with kidney failure, not a sudden drop after a viral rash."
     ],
-    "takeaway": "Pure red cell aplasia (for example parvovirus B19) selectively suppresses erythropoiesis; in chronic hemolysis it causes an aplastic crisis with very low reticulocytes.",
+    "takeaway": "Pure red cell aplasia (for example parvovirus B19) selectively stops red cell production; in chronic hemolysis it causes an aplastic crisis with a sudden fall in hemoglobin and very low reticulocytes.",
     "topic": "Pure red cell aplasia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Faster splenic destruction would raise the reticulocyte count further, but his has collapsed.",
+      "if_right": "the hemoglobin fell with a rising reticulocyte count and a growing spleen"
+     },
+     {
+      "choice": 2,
+      "why": "A cold antibody would leave the marrow working and the reticulocytes high.",
+      "if_right": "hemoglobinuria after cold exposure with a complement-only DAT"
+     },
+     {
+      "choice": 3,
+      "why": "Marrow infiltration would also lower white cells and platelets and put immature cells in the blood.",
+      "if_right": "bone lesions with nucleated red cells, immature granulocytes and teardrop cells"
+     },
+     {
+      "choice": 4,
+      "why": "Losing erythropoietin causes a slow anemia with kidney failure, not a sudden drop after a viral rash.",
+      "if_right": "long-standing chronic kidney disease with a stable low reticulocyte count"
+     }
+    ],
+    "objective": "Pure red cell aplasia is selective suppression of erythropoiesis, as in parvovirus B19 aplastic crisis, with a low reticulocyte count.",
+    "slides": {
+     "stem": [
+      13,
+      63
+     ],
+     "answer": [
+      63,
+      64
+     ],
+     "distractors": [
+      11,
+      47,
+      65,
+      62
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -458,20 +1011,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Nucleated red cells plus immature granulocytes (leukoerythroblastosis), teardrop cells, a low reticulocyte count, and bone lesions point to myelophthisic anemia: the marrow is being replaced by an infiltrating process, here metastatic carcinoma. Myelofibrosis and granulomatous disease do the same.</p><p>The infiltrate disrupts the marrow-blood barrier, so immature cells escape into the blood, while effective production falls. Blood formation shifts to the spleen and liver (extramedullary hematopoiesis), enlarging them.</p>",
-    "table": null,
+    "html": "<p>The marrow normally holds back immature cells behind a <b>marrow-blood barrier</b> until they mature. In <b>myelophthisic anemia</b>, an infiltrating process (myelofibrosis, primary or metastatic malignancy, granulomatous disease) replaces the marrow and breaks that barrier. Immature cells leak out, giving <b>leukoerythroblastosis</b>: circulating nucleated red cells and immature granulocytes. Red cells squeezed through the distorted marrow appear as <b>teardrop cells</b>, and the crowded-out marrow makes too few red cells, so the reticulocyte count is low. Blood formation moves to the spleen and liver (<b>extramedullary hematopoiesis</b>), which enlarges them.</p><p>This man has prostate cancer with multiple bone lesions, nucleated red cells, myelocytes, teardrop cells and hepatosplenomegaly, so tumor in the marrow explains why immature cells are circulating.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Mechanism</th><th>Distinguishing finding</th></tr><tr><td>Anemia of chronic renal disease</td><td>Decreased erythropoietin synthesis</td><td>Normal-appearing cells, treated with recombinant erythropoietin</td></tr><tr><td>Pure red cell aplasia</td><td>Selective suppression of erythropoiesis (parvovirus B19, thymoma)</td><td>Only the red cell line falls</td></tr><tr><td>Myelophthisic anemia</td><td>Marrow replaced by an infiltrate, marrow-blood barrier disrupted</td><td>Leukoerythroblastosis, teardrop cells</td></tr></table>",
     "why": [
-     "Ectopic erythropoietin raises the hematocrit; he is anemic with a low reticulocyte count.",
-     "Parvovirus selectively stops red cell production and does not release immature granulocytes.",
+     "Extra erythropoietin would raise reticulocytes, and his count is low.",
+     "Parvovirus suppresses only red cell precursors and does not release immature granulocytes or teardrop cells.",
      "",
-     "Hemolysis raises reticulocytes, which are low here.",
-     "Mitochondrial iron describes ringed sideroblasts, not leukoerythroblastosis."
+     "A hemolytic response raises the reticulocyte count, but his is low.",
+     "Iron trapped in mitochondria makes ringed sideroblasts with a microcytic anemia, not leukoerythroblastosis."
     ],
-    "takeaway": "Myelophthisic anemia from marrow infiltration causes leukoerythroblastosis, teardrop cells, low reticulocytes, and extramedullary hematopoiesis.",
+    "takeaway": "Marrow infiltration (myelophthisis) disrupts the marrow-blood barrier, causing leukoerythroblastosis, teardrop cells, low reticulocytes and extramedullary hematopoiesis.",
     "topic": "Myelophthisic anemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Extra erythropoietin would raise reticulocytes, and his count is low.",
+      "if_right": "a kidney tumor with a high hematocrit"
+     },
+     {
+      "choice": 1,
+      "why": "Parvovirus suppresses only red cell precursors and does not release immature granulocytes or teardrop cells.",
+      "if_right": "a child with chronic hemolysis whose reticulocytes collapse after a facial rash"
+     },
+     {
+      "choice": 3,
+      "why": "A hemolytic response raises the reticulocyte count, but his is low.",
+      "if_right": "high LDH, low haptoglobin and reticulocytosis"
+     },
+     {
+      "choice": 4,
+      "why": "Iron trapped in mitochondria makes ringed sideroblasts with a microcytic anemia, not leukoerythroblastosis.",
+      "if_right": "a microcytic anemia with high serum iron after isoniazid"
+     }
+    ],
+    "objective": "Myelophthisic anemia results from bone marrow replacement by an infiltrating process with disruption of the bone marrow-blood barrier.",
+    "slides": {
+     "stem": [
+      65,
+      66
+     ],
+     "answer": [
+      65,
+      66
+     ],
+     "distractors": [
+      62,
+      63,
+      8,
+      8
+     ]
+    },
+    "deck": "06 Hemolytic Anemias II and Other Anemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec06/q14_fig.jpg",
+     "slide": 67,
+     "caption": "Leukoerythroblastic smear with teardrop cells, a metamyelocyte and a nucleated red cell."
+    }
+   ]
   }
  ]
 }

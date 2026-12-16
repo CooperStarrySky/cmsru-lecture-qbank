@@ -20,18 +20,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Pancytopenia with low reticulocytes, an empty fatty marrow, no organomegaly and no dysplasia is aplastic anemia. The trigger here is a sulfa drug taken at an ordinary dose weeks earlier, which fits the most common mechanism: an idiosyncratic, dose-independent, immune-mediated attack on the stem cell compartment. Mild macrocytosis is typical of aplastic anemia.</p><p>The lecture divides aplastic anemia into immune-mediated injury (idiopathic cases, chloramphenicol, sulfa drugs, viruses), which is unpredictable and unrelated to dose, and toxic injury (chemotherapy, radiation, benzene), which is predictable and dose-dependent. Because the mechanism is usually immune, the treatment that restores hematopoiesis is immunosuppression.</p>",
-    "table": null,
+    "html": "<p>Aplastic anemia is failure of the multipotential stem cell, so <b>all three lineages fall</b> and the marrow empties into fat. Its causes sort into two mechanisms. <b>Immune-mediated injury</b> is the most common: it is <b>idiosyncratic and dose-independent</b>, and it covers idiopathic cases, chloramphenicol, sulfa drugs and viral infections. <b>Toxic injury</b> is predictable and dose-dependent, from chemotherapy, ionizing radiation and benzene. Here a standard course of trimethoprim-sulfamethoxazole, which most people tolerate, was followed weeks later by pancytopenia, low reticulocytes, a <b>5% cellular fatty marrow</b> with no dysplasia, and no organomegaly. That pattern points to an unpredictable immune attack on the stem cells, and mild macrocytosis is typical of aplastic anemia. Because the mechanism is usually immune, the treatment that restores blood counts is immunosuppression with anti-thymocyte globulin and cyclosporine.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Stem cell problem</th><th>Marrow</th><th>Key test or clue</th></tr><tr><td>Aplastic anemia</td><td>Too few stem cells, usually immune attack</td><td>Hypocellular, fatty, under 25%</td><td>Pancytopenia, low reticulocytes, no organomegaly</td></tr><tr><td>Fanconi anemia</td><td>Inherited DNA repair defect</td><td>Hypocellular</td><td>Chromosome breakage with alkylating agents, first decade, dysmorphic features</td></tr><tr><td>PNH</td><td>Acquired PIG-A clone lacking GPI anchor</td><td>Variable</td><td>Flow cytometry: cells lacking CD55 and CD59</td></tr><tr><td>MDS</td><td>Clonal stem cell with failed maturation</td><td>Hypercellular, dysplastic, blasts under 20%</td><td>Older adult, macrocytosis, dysplasia, cytogenetics</td></tr></table>",
     "why": [
-     "Toxic, dose-dependent injury fits chemotherapy, radiation or benzene, not a standard course of an antibiotic that most people tolerate.",
-     "Complement lysis of GPI-deficient cells is paroxysmal nocturnal hemoglobinuria, which shows hemolysis with reticulocytosis and high LD.",
-     "A clonal stem cell with ineffective maturation is myelodysplasia, which gives a hypercellular, dysplastic marrow in an older patient.",
+     "A standard antibiotic course is not a predictable marrow toxin; dose-dependent injury comes from chemotherapy, radiation or benzene.",
+     "Complement lysis of GPI-deficient cells is PNH, which causes hemolysis with reticulocytosis, not a low reticulocyte count.",
+     "A clonal stem cell with failed maturation is MDS, which gives a hypercellular dysplastic marrow, not 5% cellularity with no dysplasia.",
      "",
-     "An inherited DNA repair defect is Fanconi anemia, which presents in the first decade with dysmorphic features."
+     "An inherited DNA repair defect is Fanconi anemia, which presents in the first decade with skeletal, skin or renal anomalies."
     ],
-    "takeaway": "Most aplastic anemia is idiosyncratic and immune-mediated (idiopathic, sulfa drugs, chloramphenicol, viruses), whereas toxic injury from chemotherapy, radiation and benzene is dose-dependent.",
+    "takeaway": "Most aplastic anemia is idiosyncratic, dose-independent immune destruction of stem cells (idiopathic, sulfa drugs, chloramphenicol, viruses); chemotherapy, radiation and benzene cause predictable dose-dependent toxic injury.",
     "topic": "Aplastic anemia: mechanism",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A standard antibiotic course is not a predictable marrow toxin; dose-dependent injury comes from chemotherapy, radiation or benzene.",
+      "if_right": "pancytopenia with an empty marrow two weeks after high-dose chemotherapy or heavy benzene exposure"
+     },
+     {
+      "choice": 1,
+      "why": "Complement lysis of GPI-deficient cells is PNH, which causes hemolysis with reticulocytosis, not a low reticulocyte count.",
+      "if_right": "dark morning urine, high LD, absent haptoglobin and cells lacking CD55 and CD59"
+     },
+     {
+      "choice": 2,
+      "why": "A clonal stem cell with failed maturation is MDS, which gives a hypercellular dysplastic marrow, not 5% cellularity with no dysplasia.",
+      "if_right": "an older adult with macrocytosis, a hypercellular dysplastic marrow and fewer than 20% blasts"
+     },
+     {
+      "choice": 4,
+      "why": "An inherited DNA repair defect is Fanconi anemia, which presents in the first decade with skeletal, skin or renal anomalies.",
+      "if_right": "a young child with an absent thumb, café-au-lait spots and chromosome breakage with alkylating agents"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of aplastic anemia",
+    "slides": {
+     "stem": [
+      13,
+      16,
+      23
+     ],
+     "answer": [
+      13
+     ],
+     "distractors": [
+      13,
+      29,
+      40,
+      18
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -74,20 +115,65 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A child in the first decade with aplastic anemia, skeletal (thumb), skin and renal anomalies, and consanguineous parents has Fanconi anemia, the congenital form of aplastic anemia. Most forms are autosomal recessive, caused by mutations in the Fanconi anemia complementation genes that repair DNA cross-links.</p><p>The defining laboratory feature is chromosomal instability: when the cells are exposed to alkylating agents or radiation, chromosomes break far more than normal. That same instability explains the increased risk of malignancy in these patients.</p>",
+    "html": "<p><b>Fanconi anemia</b> is the congenital form of aplastic anemia. Most forms are <b>autosomal recessive</b>, caused by mutations in the Fanconi anemia complementation genes, which repair DNA. Patients usually present in the <b>first decade</b> with marrow failure and <b>dysmorphic features</b> of the skeleton, skin and kidneys. Because DNA repair is defective, their chromosomes show <b>instability with exposure to alkylating agents or radiation</b>, and they carry an increased risk of cancers later. This boy has the full picture: pancytopenia with a hypocellular marrow at age 7, short stature, café-au-lait spots, a hypoplastic thumb, a horseshoe kidney and consanguineous parents (pointing to recessive inheritance). The test that confirms it is a chromosome breakage study, in which his cultured cells break far more than normal cells when exposed to an alkylating agent.</p>",
     "table": null,
     "why": [
-     "Loss of CD55 and CD59 is the flow cytometry finding in paroxysmal nocturnal hemoglobinuria, an acquired clonal disorder.",
-     "The 9;22 translocation is the Philadelphia chromosome of chronic myeloid leukemia.",
+     "Loss of CD55 and CD59 is PNH, an acquired clonal disorder of adults with hemolysis, not a congenital syndrome with anomalies.",
+     "The 9;22 translocation is the Philadelphia chromosome of CML, which raises the white count rather than emptying the marrow.",
      "",
-     "Del(5q) is a clonal cytogenetic change of myelodysplastic syndrome in older adults.",
-     "T cell suppression with normal chromosomes describes acquired immune-mediated aplastic anemia, which would not explain the dysmorphic features."
+     "Loss of 5q in one clone is an acquired MDS finding in older adults with a hypercellular dysplastic marrow.",
+     "Normal chromosomes with suppressive T cells describe acquired immune aplastic anemia, which would not explain the birth anomalies."
     ],
-    "takeaway": "Fanconi anemia is an autosomal recessive congenital aplastic anemia with skeletal, skin and renal anomalies and chromosomal instability on exposure to alkylating agents or radiation, which raises cancer risk.",
+    "takeaway": "Fanconi anemia is autosomal recessive congenital aplastic anemia with skeletal, skin and renal anomalies in the first decade, confirmed by excess chromosome breakage with alkylating agents.",
     "topic": "Fanconi anemia",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Loss of CD55 and CD59 is PNH, an acquired clonal disorder of adults with hemolysis, not a congenital syndrome with anomalies.",
+      "if_right": "an adult with dark morning urine, intravascular hemolysis and a hepatic vein thrombosis"
+     },
+     {
+      "choice": 1,
+      "why": "The 9;22 translocation is the Philadelphia chromosome of CML, which raises the white count rather than emptying the marrow.",
+      "if_right": "a middle-aged adult with marked leukocytosis, basophilia and a large spleen"
+     },
+     {
+      "choice": 3,
+      "why": "Loss of 5q in one clone is an acquired MDS finding in older adults with a hypercellular dysplastic marrow.",
+      "if_right": "an older woman with macrocytic anemia, normal or high platelets and dysplastic megakaryocytes"
+     },
+     {
+      "choice": 4,
+      "why": "Normal chromosomes with suppressive T cells describe acquired immune aplastic anemia, which would not explain the birth anomalies.",
+      "if_right": "a previously healthy young adult with pancytopenia weeks after a sulfa drug and no anomalies"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of aplastic anemia",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      18
+     ],
+     "distractors": [
+      34,
+      8,
+      44,
+      13
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec15/q02_fig.jpg",
+     "slide": 20,
+     "caption": "Chromosome breakage in Fanconi anemia compared with a normal metaphase"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec15-q03",
@@ -104,18 +190,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Intravascular hemolysis (hemoglobinuria, high LD, absent haptoglobin) that is Coombs negative, plus mild cytopenias and cells missing complement regulators, is paroxysmal nocturnal hemoglobinuria. It is an acquired clonal disorder of a multipotential stem cell, so all non-lymphoid lines are affected.</p><p>The mutation is in PIG-A (phosphatidylinositol glycan class A), which is needed to build the glycosyl phosphatidylinositol (GPI) anchor. Without the anchor, the cell cannot display GPI-anchored proteins, including CD55 and CD59, which normally break down complement on the cell surface. Unchecked complement then lyses red cells and injures stem cells and platelets.</p>",
-    "table": null,
+    "html": "<p><b>Paroxysmal nocturnal hemoglobinuria</b> is an acquired clonal disorder of the multipotential stem cell. The clone carries a <b>mutation in PIG-A</b>, a gene needed to build the <b>glycosyl phosphatidylinositol (GPI) anchor</b> that tethers certain proteins to the cell membrane. Without the anchor, the cell loses its GPI-anchored proteins, including <b>CD55 and CD59</b>, which normally break down complement on the cell surface. Complement then lyses the red cells inside the vessels, causing anemia, hemoglobinuria and, over time, iron deficiency, and it also damages stem cells, causing mild pancytopenia. This woman has <b>Coombs-negative intravascular hemolysis</b> with dark morning urine, low neutrophils and platelets, and flow cytometry showing cells missing two complement-limiting proteins. All of that traces back to one acquired defect in anchor synthesis, not to the complement proteins themselves.</p>",
+    "table": "<table><tr><th>Feature of PNH</th><th>Cause</th></tr><tr><td>Intravascular hemolysis, hemoglobinuria</td><td>Red cells lack CD55 and CD59, so complement lyses them</td></tr><tr><td>Iron deficiency over time</td><td>Iron lost in the urine as hemoglobin</td></tr><tr><td>Pancytopenia, infection</td><td>Complement-mediated destruction of stem cells</td></tr><tr><td>Venous thrombosis (Budd-Chiari)</td><td>Platelet activation; the major cause of death</td></tr></table>",
     "why": [
-     "A cytoskeleton defect causes an inherited membrane disorder with extravascular hemolysis, not loss of complement regulators on several cell lines.",
+     "Cytoskeleton defects cause inherited spherocytosis with extravascular hemolysis, not loss of surface complement inhibitors.",
      "",
-     "Complement itself is normal in this disease; the defect is in the cell's protection from it.",
-     "DNA cross-link repair defects cause Fanconi anemia, a congenital marrow failure without hemolysis.",
-     "An activated cytoplasmic tyrosine kinase drives myeloproliferative neoplasms, which raise counts rather than causing hemolysis."
+     "The complement proteins are normal in PNH; the cell lacks the anchored inhibitors that protect it from them.",
+     "A DNA cross-link repair defect is inherited Fanconi anemia, which causes marrow failure, not complement lysis.",
+     "An acquired tyrosine kinase mutation drives myeloproliferative disorders, which raise blood counts rather than causing hemolysis."
     ],
-    "takeaway": "PNH is caused by an acquired PIG-A mutation in a stem cell, which blocks the GPI anchor and removes CD55 and CD59, leaving cells open to complement lysis.",
+    "takeaway": "PNH comes from an acquired PIG-A mutation that blocks GPI anchor synthesis, so cells lose CD55 and CD59 and complement lyses them.",
     "topic": "PNH: mechanism",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Cytoskeleton defects cause inherited spherocytosis with extravascular hemolysis, not loss of surface complement inhibitors.",
+      "if_right": "a family history of anemia, spherocytes on the smear and splenomegaly"
+     },
+     {
+      "choice": 2,
+      "why": "The complement proteins are normal in PNH; the cell lacks the anchored inhibitors that protect it from them.",
+      "if_right": "a patient with recurrent Neisseria infections from a terminal complement deficiency"
+     },
+     {
+      "choice": 3,
+      "why": "A DNA cross-link repair defect is inherited Fanconi anemia, which causes marrow failure, not complement lysis.",
+      "if_right": "a child with absent thumbs, short stature and chromosome breakage with alkylating agents"
+     },
+     {
+      "choice": 4,
+      "why": "An acquired tyrosine kinase mutation drives myeloproliferative disorders, which raise blood counts rather than causing hemolysis.",
+      "if_right": "an adult with high red cells, white cells and platelets and a JAK2 mutation"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of paroxysmal nocturnal hemoglobinuria",
+    "slides": {
+     "stem": [
+      32,
+      34
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      34,
+      36,
+      18,
+      8
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -134,20 +260,67 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>An older man with pancytopenia, macrocytosis without reticulocytosis, normal B12 and folate, and a hypercellular marrow with dysplasia in all three lines (binucleated erythroid cells, hypogranular pseudo Pelger-Huet neutrophils, mononuclear dwarf megakaryocytes) has myelodysplastic syndrome. Blasts are under 20%, so it is not acute leukemia.</p><p>The key paradox is a full marrow with empty blood. That is ineffective hematopoiesis: a clonally abnormal stem cell cannot mature properly, and its progeny die by apoptosis inside the marrow. It resembles megaloblastic anemia, but the cause is the abnormal stem cell rather than a vitamin deficiency.</p>",
-    "table": null,
+    "html": "<p>The <b>myelodysplastic syndromes</b> are acquired clonal disorders of the multipotential stem cell in which the clone is <b>incapable of proper maturation</b>. Its maturing progeny undergo <b>increased apoptosis inside the marrow</b>, so the marrow is <b>hypercellular</b> while the blood shows cytopenias: this is <b>ineffective hematopoiesis</b>, similar to megaloblastic anemia but caused by an abnormal stem cell. The blood shows macrocytic or dimorphic red cells without reticulocytosis and dysplastic forms such as hypogranular, pseudo-Pelger-Huet neutrophils. The marrow shows binucleated erythroid precursors, ringed sideroblasts, small mononuclear megakaryocytes and increased blasts, but <b>fewer than 20%</b>. This 76-year-old has normal B12 and folate, dysplasia in all three lineages, a hypercellular marrow and 4% blasts, which is MDS. His cells are being made but dying before release, which is why his counts are low.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Stem cell problem</th><th>Marrow</th><th>Key test or clue</th></tr><tr><td>Aplastic anemia</td><td>Too few stem cells, usually immune attack</td><td>Hypocellular, fatty, under 25%</td><td>Pancytopenia, low reticulocytes, no organomegaly</td></tr><tr><td>Fanconi anemia</td><td>Inherited DNA repair defect</td><td>Hypocellular</td><td>Chromosome breakage with alkylating agents, first decade, dysmorphic features</td></tr><tr><td>PNH</td><td>Acquired PIG-A clone lacking GPI anchor</td><td>Variable</td><td>Flow cytometry: cells lacking CD55 and CD59</td></tr><tr><td>MDS</td><td>Clonal stem cell with failed maturation</td><td>Hypercellular, dysplastic, blasts under 20%</td><td>Older adult, macrocytosis, dysplasia, cytogenetics</td></tr></table>",
     "why": [
-     "Immune destruction of stem cells is aplastic anemia, which leaves a fatty, hypocellular marrow rather than a hypercellular one.",
-     "At 20% blasts or more the diagnosis becomes acute leukemia, and he has 4%.",
-     "Splenic consumption does not produce trilineage dysplasia in the marrow.",
-     "Vitamin deficiency is excluded by normal B12 and folate; MDS mimics megaloblastic anemia from a stem cell defect instead.",
+     "An empty fatty marrow from immune destruction is aplastic anemia; his marrow is hypercellular and dysplastic.",
+     "Twenty percent or more blasts defines acute leukemia; he has only 4% blasts.",
+     "Splenic consumption would leave a normal marrow, and nothing in the stem describes splenomegaly.",
+     "Vitamin deficiency causes megaloblastic anemia, but his B12 and folate are normal and the dysplasia is clonal.",
      ""
     ],
-    "takeaway": "MDS is a clonal stem cell disorder of ineffective hematopoiesis: a hypercellular, dysplastic marrow with blood cytopenias, macrocytosis, no reticulocytosis and fewer than 20% blasts.",
+    "takeaway": "MDS is a clonal stem cell disorder with ineffective hematopoiesis: a hypercellular, dysplastic marrow whose precursors die by apoptosis, giving cytopenias with fewer than 20% blasts.",
     "topic": "MDS: morphology and mechanism",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An empty fatty marrow from immune destruction is aplastic anemia; his marrow is hypercellular and dysplastic.",
+      "if_right": "a young adult with pancytopenia and a fatty marrow under 25% cellular with no dysplasia"
+     },
+     {
+      "choice": 1,
+      "why": "Twenty percent or more blasts defines acute leukemia; he has only 4% blasts.",
+      "if_right": "an older patient with pancytopenia and myeloblasts making up 30% of marrow cells"
+     },
+     {
+      "choice": 2,
+      "why": "Splenic consumption would leave a normal marrow, and nothing in the stem describes splenomegaly.",
+      "if_right": "pancytopenia with a markedly enlarged spleen and a normal-appearing marrow"
+     },
+     {
+      "choice": 3,
+      "why": "Vitamin deficiency causes megaloblastic anemia, but his B12 and folate are normal and the dysplasia is clonal.",
+      "if_right": "macrocytic pancytopenia with hypersegmented neutrophils and a low vitamin B12 level"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of the myelodysplastic syndromes",
+    "slides": {
+     "stem": [
+      44,
+      46
+     ],
+     "answer": [
+      38,
+      40
+     ],
+     "distractors": [
+      13,
+      42,
+      40,
+      38
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec15/q04_fig.jpg",
+     "slide": 39,
+     "caption": "Ineffective erythropoiesis: precursors die in the marrow before reaching the blood"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec15-q05",
@@ -164,18 +337,59 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>An older woman with macrocytic anemia, dysplasia and an isolated deletion of the long arm of chromosome 5, del(5q), has a lower-risk myelodysplastic syndrome. Cytogenetics, marrow blast percentage and the number of affected cell lines drive the prognostic score, and del(5q) alone is a favorable finding.</p><p>Treatment in MDS is mostly non-curative: lower transfusion needs, fewer infections, fewer blasts. For the lower-risk del(5q) group the lecture names lenalidomide, which produces responses in about 40 to 80% of patients. Azacitidine is reserved for higher-risk disease to delay transformation to acute leukemia.</p>",
-    "table": null,
+    "html": "<p>MDS is scored by <b>cytogenetics, marrow blast percentage and the number of cell lines affected</b>, and that score decides treatment. Treatment is <b>not curative</b> for most patients; the goals are fewer marrow blasts, fewer transfusions and fewer infections. In the <b>lower-risk group with del(5q)</b>, <b>lenalidomide</b> gives a 40 to 80% response. In the higher-risk group, azacitidine lowers blasts in 20 to 40% and delays transformation to acute leukemia, and bone marrow transplant cures about 40% of the few patients who are eligible. This woman has a lower-risk score, 2% blasts, dysplastic small non-lobulated megakaryocytes, normal or high platelets and an <b>isolated deletion of the long arm of chromosome 5</b>. That is the group in which lenalidomide most often frees patients from transfusions.</p>",
+    "table": "<table><tr><th>MDS group</th><th>Drug</th><th>Goal</th></tr><tr><td>Lower risk, del(5q)</td><td>Lenalidomide</td><td>Fewer transfusions (40 to 80% respond)</td></tr><tr><td>Higher risk</td><td>Azacitidine (hypomethylating agent)</td><td>Fewer blasts and transfusions, delays transformation to AML</td></tr><tr><td>Fit patient</td><td>Bone marrow transplant</td><td>About 40% cure, high transplant mortality over age 55</td></tr></table>",
     "why": [
-     "Azacitidine, a hypomethylating agent, is used for higher-risk MDS to lower blasts and delay leukemic transformation.",
+     "Azacitidine is chosen for higher-risk MDS to lower blasts and delay leukemia; she is lower risk with del(5q).",
      "",
-     "Eculizumab blocks complement in paroxysmal nocturnal hemoglobinuria.",
-     "Anti-thymocyte globulin restores hematopoiesis in immune-mediated aplastic anemia.",
-     "Transplant can cure about 40% but carries high mortality over age 55, and most patients her age are not eligible."
+     "Eculizumab blocks C5 to stop hemolysis in PNH; she has dysplasia, not complement lysis.",
+     "Anti-thymocyte globulin restores hematopoiesis in immune aplastic anemia, which has an empty marrow and no clonal deletion.",
+     "Transplant is the only cure but carries high mortality in older patients and is not the first choice for lower-risk del(5q)."
     ],
-    "takeaway": "Lower-risk MDS with del(5q) responds to lenalidomide; higher-risk MDS is treated with azacitidine, and transplant is the only curative option but is limited by age.",
+    "takeaway": "Lower-risk MDS with del(5q) is treated with lenalidomide (40 to 80% response); higher-risk MDS gets azacitidine to lower blasts and delay transformation to AML.",
     "topic": "MDS: del(5q) and lenalidomide",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Azacitidine is chosen for higher-risk MDS to lower blasts and delay leukemia; she is lower risk with del(5q).",
+      "if_right": "an older patient with higher-risk MDS, excess blasts and loss of chromosome 7"
+     },
+     {
+      "choice": 2,
+      "why": "Eculizumab blocks C5 to stop hemolysis in PNH; she has dysplasia, not complement lysis.",
+      "if_right": "Coombs-negative hemolysis with hemoglobinuria and cells lacking CD55 and CD59"
+     },
+     {
+      "choice": 3,
+      "why": "Anti-thymocyte globulin restores hematopoiesis in immune aplastic anemia, which has an empty marrow and no clonal deletion.",
+      "if_right": "a young adult with severe pancytopenia and a fatty hypocellular marrow with normal cytogenetics"
+     },
+     {
+      "choice": 4,
+      "why": "Transplant is the only cure but carries high mortality in older patients and is not the first choice for lower-risk del(5q).",
+      "if_right": "a fit younger patient with higher-risk MDS and a matched donor"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of the myelodysplastic syndromes",
+    "slides": {
+     "stem": [
+      44,
+      46,
+      51
+     ],
+     "answer": [
+      53
+     ],
+     "distractors": [
+      53,
+      36,
+      25,
+      53
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -194,18 +408,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Years after alkylating chemotherapy she has cytopenias, a hypercellular dysplastic marrow with ringed sideroblasts, under 20% blasts and a complex karyotype: therapy-related myelodysplastic syndrome. Most MDS is idiopathic, but some is secondary to chemical exposure (benzene, pesticides) or chemotherapy, particularly alkylating agents.</p><p>The drug damaged stem cell DNA and selected a clonally abnormal stem cell that cannot mature properly. Previous chemotherapy or radiation is part of how MDS is classified, and these cases often carry complex karyotypes and a worse outlook.</p>",
+    "html": "<p>Most MDS is idiopathic, but it may be <b>secondary to prior chemical exposure</b> (pesticides, benzene) or to <b>chemotherapy, especially alkylating agents</b>. These agents damage the DNA of stem cells and can create an <b>abnormal clone</b> that cannot mature properly, which is why prior chemotherapy or radiation is one of the axes used to classify MDS. The result looks like any MDS: cytopenias without reticulocytosis, macrocytosis, a hypercellular dysplastic marrow with ringed sideroblasts, hypogranular neutrophils and increased blasts under 20%, and often a <b>complex karyotype</b>. This woman developed exactly that picture 5 years after alkylating-agent chemotherapy, a long delay that fits a new clone rather than direct toxicity. Direct marrow toxicity from chemotherapy gives an empty marrow soon after treatment that recovers, whereas therapy-related MDS is a lasting clonal disease.</p>",
     "table": null,
     "why": [
-     "Dose-dependent toxic aplasia occurs during or shortly after treatment and gives an empty marrow, not a hypercellular clonal one years later.",
-     "An inherited cross-link repair defect is Fanconi anemia, which presents in childhood with dysmorphic features.",
-     "Idiosyncratic immune attack describes aplastic anemia after drugs such as sulfa or chloramphenicol.",
+     "Dose-dependent aplasia appears soon after treatment with an empty marrow and recovers; hers is hypercellular and clonal years later.",
+     "An inherited repair defect is Fanconi anemia, which shows itself in childhood, not at 58 after a normal adult life.",
+     "Idiosyncratic immune attack causes aplastic anemia with an empty marrow, not a hypercellular marrow with dysplasia and blasts.",
      "",
-     "Her B12 status is not the issue; ringed sideroblasts, blasts and a complex karyotype point to a clonal disorder."
+     "B12 deficiency gives megaloblastic changes that resolve with replacement, not ringed sideroblasts, blasts and a complex karyotype."
     ],
-    "takeaway": "MDS can be secondary to benzene, pesticides or prior chemotherapy (especially alkylating agents), producing a clonal dysplastic stem cell disorder often with a complex karyotype.",
+    "takeaway": "Alkylating agents and other mutagens can cause therapy-related MDS years later, a clonal disorder with a hypercellular dysplastic marrow, often complex cytogenetics.",
     "topic": "MDS: therapy-related",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Dose-dependent aplasia appears soon after treatment with an empty marrow and recovers; hers is hypercellular and clonal years later.",
+      "if_right": "pancytopenia with a fatty hypocellular marrow two weeks after chemotherapy that recovers when it stops"
+     },
+     {
+      "choice": 1,
+      "why": "An inherited repair defect is Fanconi anemia, which shows itself in childhood, not at 58 after a normal adult life.",
+      "if_right": "a child with skeletal anomalies whose cells break excessively with alkylating agents"
+     },
+     {
+      "choice": 2,
+      "why": "Idiosyncratic immune attack causes aplastic anemia with an empty marrow, not a hypercellular marrow with dysplasia and blasts.",
+      "if_right": "a young adult with a fatty empty marrow weeks after a sulfa drug or chloramphenicol"
+     },
+     {
+      "choice": 4,
+      "why": "B12 deficiency gives megaloblastic changes that resolve with replacement, not ringed sideroblasts, blasts and a complex karyotype.",
+      "if_right": "macrocytic anemia with hypersegmented neutrophils and a low B12 after gastric surgery"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of the myelodysplastic syndromes",
+    "slides": {
+     "stem": [
+      44,
+      46
+     ],
+     "answer": [
+      40,
+      42
+     ],
+     "distractors": [
+      13,
+      18,
+      13,
+      38
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -224,20 +479,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>New Coombs-negative intravascular hemolysis (morning dark urine, high LD, low haptoglobin) in a patient with prior aplastic anemia suggests paroxysmal nocturnal hemoglobinuria. The lecture notes that aplastic anemia can evolve into clonal disorders, including PNH, myelodysplasia and acute myeloid leukemia.</p><p>The proposed link is escape from immune attack. Stem cells that lack GPI-anchored proteins appear to be spared by the T cells that destroy normal stem cells in aplastic anemia, so the PIG-A mutant clone survives and expands until its complement-sensitive progeny cause hemolysis.</p>",
+    "html": "<p>Stem cell disorders overlap because they share the same target cell. In <b>immune aplastic anemia</b>, T cells attack the stem cell compartment. A stem cell that has acquired a <b>PIG-A mutation</b> lacks GPI-anchored proteins on its surface, and that clone can <b>escape the T cell attack</b> and expand while normal stem cells are suppressed. That is why <b>aplastic anemia in some patients evolves into clonal disorders</b>: PNH, myelodysplasia or acute myeloid leukemia. This man, 3 years after aplastic anemia and a partial response to immunosuppression, now has dark morning urine, high LD, low haptoglobin, a negative Coombs test and rising reticulocytes. That is <b>Coombs-negative intravascular hemolysis</b>, which means a PNH clone has emerged. Flow cytometry for cells lacking CD55 and CD59 confirms it, and follow-up of aplastic anemia includes watching for these clones.</p>",
     "table": null,
     "why": [
-     "Antibody-mediated destruction would give a positive direct antiglobulin test.",
+     "Antibody-mediated destruction would make the Coombs test positive, and his is negative.",
      "",
-     "Transformation to leukemia would bring rising blasts and worsening cytopenias, not intravascular hemolysis with reticulocytosis.",
-     "Hereditary spherocytosis is inherited and causes extravascular hemolysis, not a new acquired picture.",
-     "Anti-thymocyte globulin targets T cells and is not a cause of delayed hemoglobinuria years later."
+     "Twenty percent or more blasts would be AML, which causes falling counts, not hemolysis with rising reticulocytes and dark urine.",
+     "Hereditary spherocytosis is inherited, not acquired after immunosuppression.",
+     "Anti-thymocyte globulin targets T cells, not red cells, and it was given years ago."
     ],
-    "takeaway": "Aplastic anemia can evolve into clonal disorders (PNH, MDS, AML); PNH arises when a GPI-deficient clone escapes the T cell attack on stem cells.",
+    "takeaway": "Aplastic anemia can evolve into clonal disorders (PNH, MDS, AML); a PIG-A mutant clone escapes the immune attack, so new Coombs-negative hemolysis signals PNH.",
     "topic": "Aplastic anemia evolving to clonal disease",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antibody-mediated destruction would make the Coombs test positive, and his is negative.",
+      "if_right": "a positive direct antiglobulin test with spherocytes after starting a new drug"
+     },
+     {
+      "choice": 2,
+      "why": "Twenty percent or more blasts would be AML, which causes falling counts, not hemolysis with rising reticulocytes and dark urine.",
+      "if_right": "a patient with prior aplastic anemia whose counts fall and whose marrow now has 30% myeloblasts"
+     },
+     {
+      "choice": 3,
+      "why": "Hereditary spherocytosis is inherited, not acquired after immunosuppression.",
+      "if_right": "a child with lifelong anemia, spherocytes, splenomegaly and an affected parent"
+     },
+     {
+      "choice": 4,
+      "why": "Anti-thymocyte globulin targets T cells, not red cells, and it was given years ago.",
+      "if_right": "a reaction within hours of an infusion, not hemolysis appearing three years later"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of aplastic anemia",
+    "slides": {
+     "stem": [
+      27,
+      34
+     ],
+     "answer": [
+      27,
+      29
+     ],
+     "distractors": [
+      34,
+      53,
+      7,
+      25
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec15/q07_fig.jpg",
+     "slide": 9,
+     "caption": "Overlap between aplastic anemia, PNH, myelodysplasia and acute myeloid leukemia"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec15-q08",
@@ -254,18 +556,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Severe pancytopenia with a fatty, hypocellular marrow, normal cytogenetics and no PNH clone is very severe aplastic anemia (neutrophils under 200/µL). Because the usual mechanism is immune attack on stem cells, therapy aims to remove the attack (anti-thymocyte globulin and cyclosporine) and, when possible, replace the stem cell pool.</p><p>The lecture ranks outcomes: untreated, about 20% survive one year; supportive care alone, about 25% at two years; immunosuppression, 50 to 70% at five years; and in young patients with an HLA-matched donor, immunosuppression followed by allogeneic transplant gives 80 to 90% long-term survival. A 19-year-old with a matched sibling is the ideal transplant candidate.</p>",
-    "table": null,
+    "html": "<p>Treatment of aplastic anemia has three layers: <b>remove the suspected cause</b>, give <b>supportive care</b> (red cells, platelets, antibiotics), and <b>restore hematopoiesis</b>. Hematopoiesis is restored either with immunotherapy (anti-thymocyte globulin and cyclosporine) or with a stem cell transplant. Survival climbs with each step: about 20% at 1 year untreated, 25% at 2 years with supportive care alone, 50 to 70% at 5 years with immunosuppression, and <b>80 to 90% long-term survival</b> for young patients who get <b>immunosuppression followed by an HLA-matched allogeneic transplant</b>. This patient has severe disease (neutrophils under 500, platelets under 20,000, hypocellular marrow), normal cytogenetics that argue against MDS, and normal CD55 and CD59 that rule out PNH. She is 19 and has a <b>fully matched sibling</b>, so she is the patient who gets the best outcome from immunosuppression plus transplant. Transfusion keeps her alive in the short term but does nothing for the empty marrow.</p>",
+    "table": "<table><tr><th>Approach</th><th>Outcome</th></tr><tr><td>No treatment</td><td>About 20% alive at 1 year</td></tr><tr><td>Supportive care only</td><td>About 25% alive at 2 years</td></tr><tr><td>Immunosuppression (ATG, cyclosporine)</td><td>50 to 70% alive at 5 years</td></tr><tr><td>Immunosuppression then HLA-matched allogeneic transplant, young patient</td><td>80 to 90% long-term survival</td></tr></table>",
     "why": [
-     "Supportive care keeps her alive in the short term but only about a quarter of patients survive two years on it alone.",
-     "Lenalidomide is used for lower-risk myelodysplasia with del(5q), not for an empty marrow.",
-     "Azacitidine is a hypomethylating agent for higher-risk myelodysplasia, which has a hypercellular marrow.",
-     "Eculizumab treats paroxysmal nocturnal hemoglobinuria, and her CD55/CD59 flow is normal.",
+     "Supportive care alone leaves only about 25% alive at 2 years because it never restores the stem cells.",
+     "Lenalidomide treats lower-risk MDS with del(5q); her cytogenetics are normal and the marrow is empty, not dysplastic.",
+     "Azacitidine lowers blasts in higher-risk MDS; she has no blasts and no clonal disorder.",
+     "Eculizumab blocks C5 in PNH, and her flow cytometry for CD55 and CD59 is normal.",
      ""
     ],
-    "takeaway": "Aplastic anemia is treated by restoring hematopoiesis: immunosuppression (ATG, cyclosporine), and in young patients with an HLA-matched donor, allogeneic stem cell transplant, which gives 80 to 90% long-term survival.",
+    "takeaway": "In a young patient with severe aplastic anemia and an HLA-matched sibling, immunosuppression followed by allogeneic stem cell transplant gives 80 to 90% long-term survival.",
     "topic": "Aplastic anemia: treatment",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Supportive care alone leaves only about 25% alive at 2 years because it never restores the stem cells.",
+      "if_right": "an older patient who is not fit for immunosuppression or transplant and needs symptom control only"
+     },
+     {
+      "choice": 1,
+      "why": "Lenalidomide treats lower-risk MDS with del(5q); her cytogenetics are normal and the marrow is empty, not dysplastic.",
+      "if_right": "a transfusion-dependent older woman with isolated del(5q) and lower-risk MDS"
+     },
+     {
+      "choice": 2,
+      "why": "Azacitidine lowers blasts in higher-risk MDS; she has no blasts and no clonal disorder.",
+      "if_right": "an older patient with higher-risk MDS, excess blasts and complex cytogenetics who cannot be transplanted"
+     },
+     {
+      "choice": 3,
+      "why": "Eculizumab blocks C5 in PNH, and her flow cytometry for CD55 and CD59 is normal.",
+      "if_right": "hemoglobinuria and hemolysis with a large clone of cells lacking CD55 and CD59"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of aplastic anemia",
+    "slides": {
+     "stem": [
+      22,
+      23
+     ],
+     "answer": [
+      25,
+      26
+     ],
+     "distractors": [
+      25,
+      53,
+      53,
+      36
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -284,18 +627,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Hepatic vein thrombosis (Budd-Chiari syndrome) in a young adult with Coombs-negative intravascular hemolysis, morning hemoglobinuria and low platelets points to paroxysmal nocturnal hemoglobinuria. Platelet activation by complement drives venous thrombosis in unusual sites, and thrombosis is the major cause of death in PNH, which is why these patients are anticoagulated.</p><p>The diagnostic, gold-standard test is flow cytometry showing a clone of cells that lack the GPI-anchored proteins CD55 and CD59. The sucrose and acid hemolysis tests were screening tests used in the past and have been replaced.</p>",
+    "html": "<p>PNH causes three groups of problems: <b>complement-mediated intravascular hemolysis</b> (anemia, hemoglobinuria, iron deficiency), complement-mediated destruction of stem cells (pancytopenia, infection), and <b>platelet activation with venous thrombosis</b>, classically in the hepatic veins as <b>Budd-Chiari syndrome</b>. The labs show reticulocytosis, low haptoglobin, high LD and hemoglobinuria, with low granulocytes and platelets. The <b>gold standard test is flow cytometry</b> to detect clones of cells <b>lacking CD55 and CD59</b>. The sucrose and acid hemolysis tests were screening tests used in the past. This man has hepatic vein thrombosis, morning dark urine, Coombs-negative hemolysis and low platelets, which together point to PNH, and flow cytometry is the test that confirms it. Recognizing it matters because thrombosis is the major cause of death and is treated with anticoagulation.</p>",
     "table": null,
     "why": [
      "",
-     "Marrow cellularity can be low or variable in PNH and does not identify the GPI-deficient clone.",
-     "Spherocytes point toward hereditary spherocytosis or warm antibody hemolysis, and his Coombs test is negative.",
-     "Chromosome breakage studies diagnose Fanconi anemia in children with dysmorphic features.",
-     "The sucrose hemolysis test is an older screening test, not the confirmatory gold standard."
+     "Marrow cellularity can be low or normal in PNH and cannot show the missing surface proteins that define the clone.",
+     "Spherocytes point to hereditary spherocytosis or antibody-mediated hemolysis, which does not explain hepatic vein thrombosis.",
+     "Chromosome breakage testing confirms Fanconi anemia, a childhood marrow failure syndrome with anomalies.",
+     "Sucrose hemolysis is an older screening test for PNH, replaced by flow cytometry as the confirmatory standard."
     ],
-    "takeaway": "PNH causes thrombosis in unusual veins such as the hepatic veins (Budd-Chiari), the major cause of death, and is diagnosed by flow cytometry showing loss of CD55 and CD59.",
+    "takeaway": "Flow cytometry showing cells lacking CD55 and CD59 is the gold standard for PNH; suspect it in Coombs-negative intravascular hemolysis with venous thrombosis such as Budd-Chiari.",
     "topic": "PNH: diagnosis and thrombosis",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Marrow cellularity can be low or normal in PNH and cannot show the missing surface proteins that define the clone.",
+      "if_right": "pancytopenia with low reticulocytes where aplastic anemia must be confirmed by a marrow under 25% cellular"
+     },
+     {
+      "choice": 2,
+      "why": "Spherocytes point to hereditary spherocytosis or antibody-mediated hemolysis, which does not explain hepatic vein thrombosis.",
+      "if_right": "a Coombs-positive patient or a family history of anemia with splenomegaly"
+     },
+     {
+      "choice": 3,
+      "why": "Chromosome breakage testing confirms Fanconi anemia, a childhood marrow failure syndrome with anomalies.",
+      "if_right": "a child with pancytopenia, short stature and an underdeveloped thumb"
+     },
+     {
+      "choice": 4,
+      "why": "Sucrose hemolysis is an older screening test for PNH, replaced by flow cytometry as the confirmatory standard.",
+      "if_right": "a question asking for the historical screening test used before flow cytometry"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of paroxysmal nocturnal hemoglobinuria",
+    "slides": {
+     "stem": [
+      32,
+      34
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      23,
+      44,
+      18,
+      34
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -314,20 +697,66 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Loss of CD55 and CD59 is paroxysmal nocturnal hemoglobinuria, where red cells and platelets are destroyed because they cannot shut down complement on their surface. CD59 normally blocks formation of the membrane attack complex, so the lytic end of the pathway is what does the damage.</p><p>Eculizumab is a humanized monoclonal antibody against C5, a terminal complement inhibitor. By blocking C5 cleavage it stops formation of C5b-9 (the membrane attack complex), so intravascular hemolysis falls. It does not fix the clone; stem cell transplant is reserved for severe cases.</p>",
+    "html": "<p>In PNH, red cells lack the GPI-anchored complement inhibitors CD55 and CD59, so complement runs to completion on the cell surface. The classical, lectin and alternative pathways all converge on <b>C5</b>, which is cleaved so that C5b can join C6 to C9 and form the <b>membrane attack complex</b> that punches holes in the red cell. <b>Eculizumab</b> is a <b>humanized monoclonal antibody against C5</b>, a terminal complement inhibitor, so it stops the cascade before the attack complex forms. Treatment of PNH also includes transfusion and iron as needed, <b>anticoagulation for thrombosis</b> (the major cause of death), and stem cell transplant for severe cases. This patient's falling LD and clearing urine on an intravenous antibody show that intravascular hemolysis has stopped. The antibody does not fix the clone itself; the cells still lack the GPI anchor.</p>",
     "table": null,
     "why": [
-     "IgG coating red cells is immune hemolysis with a positive Coombs test, which is not the problem in PNH.",
-     "Blocking T cell attack on stem cells is the role of anti-thymocyte globulin and cyclosporine in aplastic anemia.",
-     "No drug restores the GPI anchor; the PIG-A mutation in the clone persists.",
+     "IgG binding to red cells is warm autoimmune hemolysis, which is Coombs-positive; PNH lysis does not involve antibody.",
+     "Blocking T cells that attack stem cells is how anti-thymocyte globulin and cyclosporine treat aplastic anemia.",
+     "No drug restores GPI anchor synthesis; eculizumab acts downstream on complement, so the clone stays GPI-deficient.",
      "",
-     "Blocking DNA methylation is how azacitidine acts in myelodysplastic syndrome."
+     "Blocking DNA methylation is how azacitidine treats higher-risk MDS."
     ],
-    "takeaway": "Eculizumab, a humanized anti-C5 monoclonal antibody, treats PNH by blocking terminal complement, alongside anticoagulation, transfusion, iron replacement and, in severe cases, stem cell transplant.",
+    "takeaway": "Eculizumab is an anti-C5 monoclonal antibody that blocks membrane attack complex formation and stops intravascular hemolysis in PNH; thrombosis still needs anticoagulation.",
     "topic": "PNH: treatment",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "IgG binding to red cells is warm autoimmune hemolysis, which is Coombs-positive; PNH lysis does not involve antibody.",
+      "if_right": "a Coombs-positive hemolytic anemia with spherocytes treated first with steroids"
+     },
+     {
+      "choice": 1,
+      "why": "Blocking T cells that attack stem cells is how anti-thymocyte globulin and cyclosporine treat aplastic anemia.",
+      "if_right": "a young adult with pancytopenia and a fatty hypocellular marrow given immunosuppression"
+     },
+     {
+      "choice": 2,
+      "why": "No drug restores GPI anchor synthesis; eculizumab acts downstream on complement, so the clone stays GPI-deficient.",
+      "if_right": "a curative stem cell transplant that replaces the PIG-A mutant clone in a severe case"
+     },
+     {
+      "choice": 4,
+      "why": "Blocking DNA methylation is how azacitidine treats higher-risk MDS.",
+      "if_right": "an older patient with higher-risk MDS and excess blasts given a monthly hypomethylating agent"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of paroxysmal nocturnal hemoglobinuria",
+    "slides": {
+     "stem": [
+      34,
+      36
+     ],
+     "answer": [
+      36
+     ],
+     "distractors": [
+      13,
+      25,
+      29,
+      53
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-lec15/q10_fig.jpg",
+     "slide": 37,
+     "caption": "Complement pathways in normal cells, PNH cells, and PNH cells with eculizumab blocking C5"
+    }
+   ]
   },
   {
    "id": "heme-w02-lec15-q11",
@@ -344,18 +773,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>In PNH, red cells are lysed inside blood vessels, so free hemoglobin is filtered by the kidney and lost in the urine. Each episode carries iron out of the body, and over years these patients can become iron deficient, which turns an ongoing hemolytic anemia microcytic with a very low ferritin.</p><p>The lecture lists iron deficiency as a feature of PNH that develops over time and lists iron replacement as part of treatment when the patient is deficient. His high LD and absent haptoglobin show the hemolysis is still active.</p>",
+    "html": "<p>PNH destroys red cells by <b>intravascular hemolysis</b>, so free hemoglobin is released into the plasma, binds and uses up haptoglobin, and is then <b>filtered by the kidney into the urine</b>. Each episode of hemoglobinuria carries iron out of the body. Over years, this steady loss produces <b>iron deficiency</b> that is a recognized clinical and laboratory finding of PNH. This man has years of frequent dark urine, ongoing hemolysis (LD 1,450, absent haptoglobin), and now a <b>low MCV with a ferritin of 6</b>, which is true iron depletion rather than iron trapped by inflammation. Treatment includes iron replacement when patients become deficient, alongside transfusion and complement blockade.</p>",
     "table": null,
     "why": [
      "",
-     "Inflammatory iron trapping raises ferritin, whereas his ferritin is very low.",
-     "Myelodysplasia typically gives macrocytic red cells, and low ferritin points to true iron loss.",
-     "Antibody-coated red cells removed in the spleen is extravascular immune hemolysis, which does not cause urinary iron loss.",
-     "Hemolytic anemia raises erythropoietin rather than suppressing it."
+     "Inflammation traps iron in macrophages and raises ferritin, but his ferritin of 6 shows empty iron stores.",
+     "Ringed sideroblasts in MDS come with a dimorphic, usually macrocytic picture and iron loading, not a ferritin of 6.",
+     "Antibody-coated cells are removed in the spleen in Coombs-positive hemolysis; PNH is Coombs-negative and intravascular.",
+     "Complement does not suppress erythropoietin, and suppressed erythropoietin would give a low-reticulocyte normocytic anemia, not low ferritin."
     ],
-    "takeaway": "Intravascular hemolysis in PNH loses iron through hemoglobinuria, so patients become iron deficient over time and may need iron replacement.",
+    "takeaway": "Chronic intravascular hemolysis in PNH loses iron in the urine as hemoglobin, so patients become iron deficient over time and may need iron replacement.",
     "topic": "PNH: iron deficiency",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Inflammation traps iron in macrophages and raises ferritin, but his ferritin of 6 shows empty iron stores.",
+      "if_right": "a patient with chronic inflammation, low serum iron and a normal or high ferritin"
+     },
+     {
+      "choice": 2,
+      "why": "Ringed sideroblasts in MDS come with a dimorphic, usually macrocytic picture and iron loading, not a ferritin of 6.",
+      "if_right": "an older adult with a hypercellular dysplastic marrow showing ringed sideroblasts and a normal ferritin"
+     },
+     {
+      "choice": 3,
+      "why": "Antibody-coated cells are removed in the spleen in Coombs-positive hemolysis; PNH is Coombs-negative and intravascular.",
+      "if_right": "a positive direct antiglobulin test with spherocytes and splenomegaly"
+     },
+     {
+      "choice": 4,
+      "why": "Complement does not suppress erythropoietin, and suppressed erythropoietin would give a low-reticulocyte normocytic anemia, not low ferritin.",
+      "if_right": "a patient with chronic kidney disease and a normocytic anemia with low reticulocytes"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of paroxysmal nocturnal hemoglobinuria",
+    "slides": {
+     "stem": [
+      32
+     ],
+     "answer": [
+      32,
+      34
+     ],
+     "distractors": [
+      34,
+      46,
+      34,
+      29
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -398,18 +867,60 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A hypercellular, trilineage-dysplastic marrow with blasts under 20% is myelodysplastic syndrome, and a high blast percentage with monosomy 7 and a complex karyotype puts him in a higher-risk group. The prognostic score is built from exactly these features: cytogenetics, marrow blasts and how many lines are affected.</p><p>A drug that inhibits DNA methylation is azacitidine (a hypomethylating agent). The lecture lists it for higher-risk MDS, with 20 to 40% response and a delay in transformation to acute leukemia, which happens in 20 to 40% of MDS overall.</p>",
-    "table": null,
+    "html": "<p>Prognosis in MDS rests on three things: <b>cytogenetics</b>, the <b>percentage of marrow blasts</b>, and the number and degree of cell lines affected. Unfavorable features include loss of chromosome 7, complex karyotypes and blasts approaching 20%. The feared outcome is <b>transformation to acute leukemia</b>, which happens in 20 to 40% of patients. For <b>higher-risk</b> disease, <b>azacitidine</b>, a hypomethylating agent that inhibits DNA methyltransferase, gives a 20 to 40% response, lowers blasts and transfusion needs, and <b>delays transformation to acute leukemia</b>. This man has trilineage dysplasia, 14% blasts and a complex karyotype with monosomy 7, so he is higher risk, and without transplant eligibility the main aim of azacitidine is to hold off AML. The blast count is what separates MDS from AML: once marrow blasts reach 20%, the disease is acute leukemia.</p>",
+    "table": "<table><tr><th>MDS group</th><th>Drug</th><th>Goal</th></tr><tr><td>Lower risk, del(5q)</td><td>Lenalidomide</td><td>Fewer transfusions (40 to 80% respond)</td></tr><tr><td>Higher risk</td><td>Azacitidine (hypomethylating agent)</td><td>Fewer blasts and transfusions, delays transformation to AML</td></tr><tr><td>Fit patient</td><td>Bone marrow transplant</td><td>About 40% cure, high transplant mortality over age 55</td></tr></table>",
     "why": [
-     "A fatty, hypocellular marrow is aplastic anemia, not the expected course of MDS.",
-     "A GPI-deficient clone is PNH, which can emerge from aplastic anemia rather than from high-risk MDS.",
+     "A fatty hypocellular marrow is aplastic anemia; MDS progresses toward more blasts, not an empty marrow.",
+     "A GPI-deficient clone is PNH, which can emerge from aplastic anemia, not the outcome azacitidine targets.",
      "",
-     "Hepatic vein thrombosis is a complication of PNH.",
-     "Marrow fibrosis is a feature of primary myelofibrosis, a myeloproliferative disorder."
+     "Hepatic vein thrombosis is a complication of PNH, treated with anticoagulation and eculizumab.",
+     "Marrow fibrosis with extramedullary hematopoiesis is primary myelofibrosis, a myeloproliferative disorder."
     ],
-    "takeaway": "Higher-risk MDS (more blasts, poor karyotype such as -7 or complex) is treated with azacitidine, which lowers blasts and delays transformation to AML (20 to 40% of MDS).",
+    "takeaway": "Higher-risk MDS (excess blasts, monosomy 7, complex karyotype) transforms to AML in 20 to 40%; azacitidine lowers blasts and delays that transformation.",
     "topic": "MDS: higher risk and transformation",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A fatty hypocellular marrow is aplastic anemia; MDS progresses toward more blasts, not an empty marrow.",
+      "if_right": "a young adult with immune pancytopenia whose marrow is under 25% cellular and fatty"
+     },
+     {
+      "choice": 1,
+      "why": "A GPI-deficient clone is PNH, which can emerge from aplastic anemia, not the outcome azacitidine targets.",
+      "if_right": "a patient with prior aplastic anemia who develops Coombs-negative hemolysis and dark morning urine"
+     },
+     {
+      "choice": 3,
+      "why": "Hepatic vein thrombosis is a complication of PNH, treated with anticoagulation and eculizumab.",
+      "if_right": "a PNH patient with tender hepatomegaly and ascites from Budd-Chiari syndrome"
+     },
+     {
+      "choice": 4,
+      "why": "Marrow fibrosis with extramedullary hematopoiesis is primary myelofibrosis, a myeloproliferative disorder.",
+      "if_right": "an older adult with massive splenomegaly, teardrop cells and a fibrotic dry-tap marrow"
+     }
+    ],
+    "objective": "The pathogenesis, morphologic features, clinical presentation, and management of the myelodysplastic syndromes",
+    "slides": {
+     "stem": [
+      44,
+      46,
+      51
+     ],
+     "answer": [
+      51,
+      53
+     ],
+     "distractors": [
+      23,
+      29,
+      32,
+      8
+     ]
+    },
+    "deck": "15 Stem Cell Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

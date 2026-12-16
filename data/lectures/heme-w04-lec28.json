@@ -20,18 +20,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The clue is a normal PT and aPTT together with a low aPTT ratio after adding activated protein C (APC). Normally APC lengthens the aPTT by more than twofold because it destroys factors Va and VIIIa; a ratio under 2.0 means the plasma resists APC. Factor V Leiden causes 90 to 95% of APC resistance and is confirmed by PCR.</p><p>Factor V Leiden is a single amino acid change (Arg506Gln) at the site where APC cuts factor Va. The mutant factor Va clots normally, which is why the PT and aPTT are normal, but it is inactivated about 10 times more slowly, so thrombin generation runs on longer. The estrogen pill is a classic precipitating event that multiplies the risk carried by the mutation.</p>",
-    "table": null,
+    "html": "<p>Activated protein C (APC), with protein S, shuts clotting down by cleaving factors Va and VIIIa. <b>Activated protein C resistance</b> is reduced anticoagulant activity of APC, so more fibrin forms, and <b>factor V Leiden</b> accounts for 90 to 95 percent of cases. The mutation (<b>Factor V Arg506Gln</b>) makes factor Va <b>resistant to APC inactivation</b>, which is about 10 times slower than normal, while its clotting function is normal, so the <b>PT and aPTT are normal</b>. The screening test compares the aPTT with added APC to the aPTT alone: a ratio <b>above 2.0 is normal and under 2.0 means APCR</b>, and PCR confirms the mutation. This woman's DVT on an estrogen pill, with a father who had a PE, normal PT and aPTT and a ratio of 1.4, fits factor V Leiden. Heterozygotes carry about a 7-fold VTE risk, and combined with an oral contraceptive the risk climbs to about 35-fold.</p>",
+    "table": "<table><tr><th>Thrombophilia</th><th>Defect</th><th>Key test</th></tr><tr><td>Factor V Leiden</td><td>Factor Va (Arg506Gln) resists APC, 10x slower inactivation</td><td>APC resistance ratio under 2.0; PCR confirms</td></tr><tr><td>Prothrombin 20210</td><td>3' UTR G to A, more normal prothrombin (over 125%)</td><td>PCR</td></tr><tr><td>Protein C deficiency</td><td>Less APC to degrade Va and VIIIa</td><td>Protein C antigen and activity</td></tr><tr><td>Protein S deficiency</td><td>Less cofactor for APC</td><td>Total, free protein S and activity</td></tr><tr><td>Antithrombin deficiency</td><td>Less inactivation of IIa, Xa and others; heparin resistance</td><td>AT activity under 50%</td></tr></table>",
     "why": [
      "",
-     "Excess prothrombin is the prothrombin 20210 mutation; it does not change the aPTT ratio with added APC.",
-     "Antithrombin deficiency leaves the APC response intact and would not lower the APC ratio.",
-     "Protein C deficiency lowers the amount of APC made in the body, but added APC in the test still works normally.",
-     "Antiphospholipid antibodies typically prolong the aPTT itself and are not confirmed by PCR."
+     "Excess prothrombin is the prothrombin 20210 mutation, which leaves the APC resistance ratio normal.",
+     "Antithrombin deficiency does not lower the APC resistance ratio and typically shows heparin resistance.",
+     "Low protein C synthesis reduces APC amount, not the response of factor Va to APC, so the ratio test is not the clue.",
+     "Antiphospholipid antibodies usually prolong the aPTT and cause arterial as well as venous clots, with miscarriages."
     ],
-    "takeaway": "Factor V Leiden makes factor Va resistant to inactivation by activated protein C, so clotting tests are normal but the APC resistance ratio is low; PCR confirms it.",
+    "takeaway": "Factor V Leiden (Arg506Gln) makes factor Va resistant to activated protein C, so PT and aPTT are normal but the APC resistance ratio is under 2.0; PCR confirms it, and estrogen multiplies the risk.",
     "topic": "Factor V Leiden mechanism",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Excess prothrombin is the prothrombin 20210 mutation, which leaves the APC resistance ratio normal.",
+      "if_right": "a venous clot with normal PT, aPTT and APC resistance ratio and a G to A change at nucleotide 20210"
+     },
+     {
+      "choice": 2,
+      "why": "Antithrombin deficiency does not lower the APC resistance ratio and typically shows heparin resistance.",
+      "if_right": "a young patient with a severe DVT in whom heparin fails to raise the aPTT and AT activity is under 50%"
+     },
+     {
+      "choice": 3,
+      "why": "Low protein C synthesis reduces APC amount, not the response of factor Va to APC, so the ratio test is not the clue.",
+      "if_right": "a DVT with protein C antigen and activity both near 45% measured off anticoagulants"
+     },
+     {
+      "choice": 4,
+      "why": "Antiphospholipid antibodies usually prolong the aPTT and cause arterial as well as venous clots, with miscarriages.",
+      "if_right": "a woman with DVT, stroke, recurrent miscarriage and a non-correcting prolonged aPTT"
+     }
+    ],
+    "objective": "Explain how factor V Leiden causes activated protein C resistance and how it is diagnosed",
+    "slides": {
+     "stem": [
+      18,
+      19
+     ],
+     "answer": [
+      15,
+      19
+     ],
+     "distractors": [
+      21,
+      35,
+      26,
+      40
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -70,18 +111,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>She is an asymptomatic heterozygous carrier of factor V Leiden. The risk this mutation carries is lifelong but modest, and it acts mostly when a precipitating event stacks on top of it: surgery, immobilization, pregnancy and the postpartum period, or estrogen.</p><p>The lecture's rules for carriers are: do not anticoagulate asymptomatic carriers, give DVT prophylaxis in high-risk situations such as surgery, and avoid estrogen-containing contraceptives when there is a strong personal or family history of clots. So she needs prophylaxis around the operation and nothing continuous.</p>",
+    "html": "<p>Carrying factor V Leiden raises lifelong VTE risk, but most carriers never clot, so treatment follows events, not genotype. Patients who have had a clot are anticoagulated (VKA, heparin, LMWH or a DOAC). <b>Asymptomatic carriers are not treated</b> with standing anticoagulation. Instead they get <b>DVT prophylaxis in high-risk situations</b> such as surgery or the post-partum period, and they should <b>avoid estrogen-containing contraceptives</b>, mostly when there is a strong family or personal history of clots. Testing of first-degree relatives is done after puberty and only when a high-risk setting such as planned OCP use or pregnancy is coming and the family history is strong. This healthy heterozygote has never clotted and faces knee surgery, a provoking event, so she needs <b>prophylaxis around the surgery only</b>.</p>",
     "table": null,
     "why": [
-     "Long-term anticoagulation is for patients who have had a thrombosis, not for asymptomatic carriers.",
-     "Aspirin is an antiplatelet drug and is not the recommended approach for an inherited venous thrombophilia.",
+     "Lifelong warfarin is not given to an asymptomatic carrier who has never had a clot.",
+     "Standing aspirin is not part of factor V Leiden management, which uses anticoagulants only around high-risk events.",
      "",
-     "Protein C concentrate is used for protein C deficiency, not factor V Leiden.",
-     "Estrogen is a precipitating event; with her family history, estrogen pills should be avoided."
+     "Protein C concentrate is used for protein C deficiency with VTE or purpura fulminans, not factor V Leiden.",
+     "Estrogen pills raise the risk sharply in carriers (about 35-fold with factor V Leiden), so they are avoided, not given."
     ],
-    "takeaway": "Asymptomatic factor V Leiden carriers are not anticoagulated; they get DVT prophylaxis in high-risk situations and should avoid estrogen when the family history is strong.",
+    "takeaway": "Asymptomatic factor V Leiden carriers are not anticoagulated; they get DVT prophylaxis in high-risk situations (surgery, post-partum) and avoid estrogen, especially with a strong family history.",
     "topic": "Factor V Leiden carrier management",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Lifelong warfarin is not given to an asymptomatic carrier who has never had a clot.",
+      "if_right": "a carrier with recurrent unprovoked VTE"
+     },
+     {
+      "choice": 1,
+      "why": "Standing aspirin is not part of factor V Leiden management, which uses anticoagulants only around high-risk events.",
+      "if_right": "a patient whose clotting risk is arterial plaque rather than an inherited venous thrombophilia"
+     },
+     {
+      "choice": 3,
+      "why": "Protein C concentrate is used for protein C deficiency with VTE or purpura fulminans, not factor V Leiden.",
+      "if_right": "a newborn homozygous for protein C deficiency with purpura fulminans"
+     },
+     {
+      "choice": 4,
+      "why": "Estrogen pills raise the risk sharply in carriers (about 35-fold with factor V Leiden), so they are avoided, not given.",
+      "if_right": "a woman with no thrombophilia and no clot history seeking contraception"
+     }
+    ],
+    "objective": "Manage an asymptomatic factor V Leiden carrier",
+    "slides": {
+     "stem": [
+      20
+     ],
+     "answer": [
+      20
+     ],
+     "distractors": [
+      20,
+      20,
+      30,
+      18
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -100,18 +180,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Normal APC resistance testing rules out factor V Leiden, and normal natural anticoagulant levels rule out deficiencies of antithrombin, protein C and protein S. The DNA change at 20210 in a 3' untranslated region identifies the prothrombin (factor II) gene mutation.</p><p>Because the change sits outside the coding sequence, the prothrombin protein itself is normal. The mutation increases expression, giving prothrombin activity above about 125% of normal, so more thrombin is generated whenever clotting starts. It raises venous risk, including DVT, PE and cerebral sinus thrombosis, and is diagnosed by PCR because factor II assays are unreliable.</p>",
-    "table": null,
+    "html": "<p>The <b>prothrombin 20210 mutation</b> (factor II mutation) is a <b>G to A substitution at nucleotide 20210 in the 3' untranslated region</b> of the prothrombin gene. Because it sits outside the coding sequence, the protein itself is normal; the change <b>increases promoter activity</b>, raising <b>prothrombin activity above 125 percent of normal</b> and increasing thrombin generation. It is autosomal dominant and raises the risk of <b>venous thrombosis</b>, including DVT, PE and <b>cerebral sinus thrombosis</b>. PT, PTT and thrombin time are normal, factor II assays are unreliable for diagnosis, and <b>PCR</b> makes it. This man has a cerebral venous sinus thrombosis, a mother with DVTs, normal clotting times and a normal APC resistance ratio, and DNA shows the 20210 change, so the direct consequence is simply more prothrombin.</p>",
+    "table": "<table><tr><th>Thrombophilia</th><th>Defect</th><th>Key test</th></tr><tr><td>Factor V Leiden</td><td>Factor Va (Arg506Gln) resists APC, 10x slower inactivation</td><td>APC resistance ratio under 2.0; PCR confirms</td></tr><tr><td>Prothrombin 20210</td><td>3' UTR G to A, more normal prothrombin (over 125%)</td><td>PCR</td></tr><tr><td>Protein C deficiency</td><td>Less APC to degrade Va and VIIIa</td><td>Protein C antigen and activity</td></tr><tr><td>Protein S deficiency</td><td>Less cofactor for APC</td><td>Total, free protein S and activity</td></tr><tr><td>Antithrombin deficiency</td><td>Less inactivation of IIa, Xa and others; heparin resistance</td><td>AT activity under 50%</td></tr></table>",
     "why": [
-     "Resistance to activated protein C is factor V Leiden, which this normal APC ratio excludes.",
+     "Resistance to activated protein C is factor V Leiden, and his APC resistance ratio of 2.6 is normal.",
      "",
-     "Antithrombin function was normal, and this mutation is not in the antithrombin gene.",
-     "Protein S levels were normal; increased binding to C4b-binding protein would lower free protein S.",
-     "Plasmin-resistant fibrinogen is not part of this mutation; the protein made is normal prothrombin in larger amount."
+     "An antithrombin defect would show low AT activity and heparin resistance, and his antithrombin is normal.",
+     "Protein S stuck to C4b-binding protein is type III protein S deficiency, and his protein S is normal.",
+     "Fibrinogen is not the gene involved; the 20210 mutation is in prothrombin and raises its amount."
     ],
-    "takeaway": "The prothrombin 20210 mutation lies in the 3' untranslated region and increases the amount of normal prothrombin, raising venous thrombosis risk with normal clotting times.",
+    "takeaway": "The prothrombin 20210 mutation (3' UTR G to A) increases promoter activity and the amount of normal prothrombin, raising venous thrombosis risk (including cerebral sinus) with normal clotting times; PCR diagnoses it.",
     "topic": "Prothrombin 20210 mutation",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Resistance to activated protein C is factor V Leiden, and his APC resistance ratio of 2.6 is normal.",
+      "if_right": "a DVT with an APC resistance ratio under 2.0 and an Arg506Gln mutation"
+     },
+     {
+      "choice": 2,
+      "why": "An antithrombin defect would show low AT activity and heparin resistance, and his antithrombin is normal.",
+      "if_right": "a patient whose heparin infusion fails to raise the aPTT with AT activity under 50%"
+     },
+     {
+      "choice": 3,
+      "why": "Protein S stuck to C4b-binding protein is type III protein S deficiency, and his protein S is normal.",
+      "if_right": "normal total protein S with low free protein S and low activity"
+     },
+     {
+      "choice": 4,
+      "why": "Fibrinogen is not the gene involved; the 20210 mutation is in prothrombin and raises its amount.",
+      "if_right": "a mutation reported in a fibrinogen gene with abnormal fibrin breakdown"
+     }
+    ],
+    "objective": "Describe the mechanism, clinical consequences and diagnosis of the prothrombin 20210 mutation",
+    "slides": {
+     "stem": [
+      21,
+      24
+     ],
+     "answer": [
+      21
+     ],
+     "distractors": [
+      15,
+      35,
+      34,
+      21
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -130,18 +250,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Protein C and protein S are vitamin K dependent, and both fall with warfarin. Both also drop in the setting of an acute thrombosis, when they are consumed. The lecture warns that levels should not be checked while patients are on oral anticoagulants or during an acute clot, because the result will be falsely low.</p><p>So these results cannot separate an inherited deficiency from an acquired one. The correct move is to repeat functional testing once she is off warfarin and out of the acute phase. The PCR tests read DNA and are not affected by anticoagulants, so the negative factor V Leiden and prothrombin results stand.</p>",
-    "table": null,
+    "html": "<p>Protein C and protein S are vitamin K-dependent proteins whose levels drop for many acquired reasons, so a low value is only meaningful at the right time. Both fall in <b>acute thrombosis</b>, with <b>warfarin</b>, vitamin K deficiency, liver disease, DIC, sepsis and malignancy, and protein S also falls in pregnancy and with estrogen. The rule is that protein C and S levels <b>should not be checked on oral anticoagulants or during acute thrombosis</b>, because they will be <b>falsely low</b>. <b>DNA tests</b> such as factor V Leiden and prothrombin 20210 PCR read the genes, not the plasma, so they remain valid in those settings. This woman was tested on day 2 of a large DVT, already receiving warfarin, so her low protein C and free protein S cannot be called inherited. The right move is to repeat them after the acute event and off therapy.</p>",
+    "table": "<table><tr><th>Test</th><th>Valid during acute clot or on warfarin?</th><th>Why</th></tr><tr><td>Protein C, protein S</td><td>No, falsely low</td><td>Consumed by the clot; vitamin K dependent</td></tr><tr><td>Antithrombin</td><td>Unreliable during acute thrombosis</td><td>Consumed and lowered by heparin</td></tr><tr><td>Factor V Leiden, prothrombin 20210 PCR</td><td>Yes</td><td>Genetic test, not a plasma level</td></tr></table>",
     "why": [
-     "A combined diagnosis cannot be made from levels drawn during acute thrombosis and warfarin, which lower both proteins.",
-     "Low levels at this moment are expected from warfarin and clot consumption, so they prove nothing about inheritance.",
-     "Protein C concentrate is for proven protein C deficiency with clots or purpura fulminans, not an uninterpretable level.",
+     "Levels drawn during an acute clot on warfarin are falsely low, so combined hereditary deficiency cannot be diagnosed from them.",
+     "Low levels here have an acquired explanation, so they prove nothing about inheritance.",
+     "Protein C concentrate treats proven protein C deficiency with VTE or purpura fulminans; she has no confirmed deficiency.",
      "",
-     "PCR reads the genes directly and is not changed by anticoagulants."
+     "PCR reads DNA, so factor V Leiden and prothrombin 20210 results remain valid on warfarin."
     ],
-    "takeaway": "Protein C and S levels are falsely low during acute thrombosis and on warfarin; test them later, while DNA tests for factor V Leiden and prothrombin 20210 remain valid.",
+    "takeaway": "Protein C and S levels are falsely low during acute thrombosis and on warfarin, so test them later; DNA tests for factor V Leiden and prothrombin 20210 remain valid.",
     "topic": "Timing of protein C and S testing",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Levels drawn during an acute clot on warfarin are falsely low, so combined hereditary deficiency cannot be diagnosed from them.",
+      "if_right": "the same low protein C and S levels on repeat testing off anticoagulants months after the clot"
+     },
+     {
+      "choice": 1,
+      "why": "Low levels here have an acquired explanation, so they prove nothing about inheritance.",
+      "if_right": "persistently low levels in her and in several first-degree relatives tested off therapy"
+     },
+     {
+      "choice": 2,
+      "why": "Protein C concentrate treats proven protein C deficiency with VTE or purpura fulminans; she has no confirmed deficiency.",
+      "if_right": "a newborn homozygous for protein C deficiency with purpura fulminans"
+     },
+     {
+      "choice": 4,
+      "why": "PCR reads DNA, so factor V Leiden and prothrombin 20210 results remain valid on warfarin.",
+      "if_right": "a plasma functional assay, such as protein C activity, drawn on warfarin"
+     }
+    ],
+    "objective": "Recognize when protein C and protein S levels are falsely low and when thrombophilia testing remains valid",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      29,
+      32
+     ],
+     "distractors": [
+      29,
+      29,
+      30,
+      19
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -180,18 +340,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Protein S circulates in two forms: about 60% is bound to C4b-binding protein and inactive, and about 40% is free and works as the cofactor for activated protein C. Only the free form counts functionally.</p><p>Here total protein S is normal but free protein S and activity are low. That is the type III pattern: enough protein S is made, but too much of it sits in the bound, inactive pool. Type I would lower total, free and activity together; type II would leave total and free normal with low activity only.</p>",
-    "table": null,
+    "html": "<p>Protein S is a vitamin K-dependent cofactor for activated protein C, and it circulates in <b>two forms</b>: about 60 percent is <b>bound to C4b-binding protein (C4BP)</b> and inactive, and about 40 percent is <b>free</b> and active. Measuring total antigen, free antigen and activity separates three types. <b>Type I</b>, the common one, has all three low because too little is made. <b>Type II</b>, rare, has normal total and free protein S but low activity because the protein is made but does not work. <b>Type III</b> has <b>normal total protein S with low free protein S and low activity</b>, because more of it is held in the bound form. This man was tested properly, off anticoagulants and not acutely ill, and his total is 96 percent while free protein S and activity are near 30 percent, which is type III. Treatment for any type is anticoagulation.</p>",
+    "table": "<table><tr><th>Type</th><th>Total PS</th><th>Free PS</th><th>Activity</th><th>Meaning</th></tr><tr><td>I (common)</td><td>Low</td><td>Low</td><td>Low</td><td>Too little made</td></tr><tr><td>II (rare)</td><td>Normal</td><td>Normal</td><td>Low</td><td>Made but dysfunctional</td></tr><tr><td>III (less common)</td><td>Normal</td><td>Low</td><td>Low</td><td>More held bound to C4BP</td></tr></table>",
     "why": [
-     "Reduced production is type I, where total protein S would also be low.",
+     "Too little synthesis is type I, which would lower the total protein S, and his total is normal.",
      "",
-     "Antibody clearance would lower total protein S, which is normal here.",
-     "A normal amount that cannot work is type II, where free protein S would be normal.",
-     "Vitamin K deficiency would also lower other vitamin K dependent proteins, and protein C is normal."
+     "Antibodies against protein S are a cause of activated protein C resistance and would not leave total protein S normal while free falls.",
+     "A normal amount that cannot work is type II, where free protein S is normal; his free protein S is low.",
+     "Vitamin K deficiency lowers all vitamin K-dependent proteins, including total protein S and protein C, which are normal here."
     ],
-    "takeaway": "Type III protein S deficiency shows normal total protein S with low free protein S and activity, because more protein S is bound to C4b-binding protein.",
+    "takeaway": "Type III protein S deficiency shows normal total protein S with low free protein S and activity, because more protein S is bound to C4b-binding protein; type I is all low, type II only activity low.",
     "topic": "Protein S deficiency types",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Too little synthesis is type I, which would lower the total protein S, and his total is normal.",
+      "if_right": "total, free protein S and activity all low"
+     },
+     {
+      "choice": 2,
+      "why": "Antibodies against protein S are a cause of activated protein C resistance and would not leave total protein S normal while free falls.",
+      "if_right": "a patient with an acquired inhibitor and low total protein S"
+     },
+     {
+      "choice": 3,
+      "why": "A normal amount that cannot work is type II, where free protein S is normal; his free protein S is low.",
+      "if_right": "normal total and free protein S with low activity"
+     },
+     {
+      "choice": 4,
+      "why": "Vitamin K deficiency lowers all vitamin K-dependent proteins, including total protein S and protein C, which are normal here.",
+      "if_right": "a malnourished patient with low protein C and low total protein S"
+     }
+    ],
+    "objective": "Classify protein S deficiency types by total protein S, free protein S and activity",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      34,
+      14,
+      34,
+      32
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -226,18 +425,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Activity below 50% with a strong early-onset family history is hereditary antithrombin deficiency, an autosomal dominant disorder. Antithrombin normally inactivates thrombin, factor Xa and several other serine proteases. The lecture describes its thrombosis as more severe than factor V Leiden, prothrombin 20210, or protein C and S deficiency, with a high risk in pregnancy.</p><p>Heparin works only when enough antithrombin is present (above about 50%). When it is not, the options are antithrombin concentrate or an alternative anticoagulant such as a direct oral anticoagulant or a direct thrombin inhibitor. Because the risk of recurrence is high, anticoagulation is usually lifelong.</p>",
-    "table": null,
+    "html": "<p>Hereditary <b>antithrombin deficiency</b> is autosomal dominant, and about a 50 percent fall in antithrombin is enough to cause VTE. Its clots are <b>more severe</b> than those of factor V Leiden, prothrombin 20210, protein C or protein S deficiency, they usually start after puberty, risk is high in pregnancy, and <b>heparin resistance</b> is a hallmark because heparin works through antithrombin. Diagnosis is <b>antithrombin activity below 50 percent</b>. Heparin can be used only if enough activity is present (above 50 percent); otherwise the options are <b>antithrombin concentrate</b> or an <b>alternative anticoagulant</b> such as a DOAC or direct thrombin inhibitor. Because recurrence risk is high, <b>life-long anticoagulation is usually needed</b>. This young woman with a strong early family history, a DVT on estrogen, difficulty reaching therapeutic heparin levels and activity of 41 percent fits hereditary deficiency, so she needs long-term anticoagulation with an agent that does not depend on antithrombin.</p>",
+    "table": "<table><tr><th>Thrombophilia</th><th>Defect</th><th>Key test</th></tr><tr><td>Factor V Leiden</td><td>Factor Va (Arg506Gln) resists APC, 10x slower inactivation</td><td>APC resistance ratio under 2.0; PCR confirms</td></tr><tr><td>Prothrombin 20210</td><td>3' UTR G to A, more normal prothrombin (over 125%)</td><td>PCR</td></tr><tr><td>Protein C deficiency</td><td>Less APC to degrade Va and VIIIa</td><td>Protein C antigen and activity</td></tr><tr><td>Protein S deficiency</td><td>Less cofactor for APC</td><td>Total, free protein S and activity</td></tr><tr><td>Antithrombin deficiency</td><td>Less inactivation of IIa, Xa and others; heparin resistance</td><td>AT activity under 50%</td></tr></table>",
     "why": [
-     "A short course ignores the high recurrence risk that usually makes treatment lifelong in this disorder.",
-     "With low antithrombin, more heparin cannot overcome the missing cofactor.",
-     "Protein C concentrate treats protein C deficiency, which she does not have.",
-     "Aspirin is an antiplatelet drug and is not adequate for a severe venous thrombophilia.",
+     "Recurrence risk in hereditary antithrombin deficiency is high, so anticoagulation is usually life-long, not 3 months.",
+     "With only 41 percent activity there is too little antithrombin for heparin to amplify, so higher doses will not work reliably.",
+     "Protein C concentrate treats protein C deficiency, not antithrombin deficiency.",
+     "Aspirin alone does not prevent recurrence of venous clots from an inherited anticoagulant deficiency.",
      ""
     ],
-    "takeaway": "Hereditary antithrombin deficiency causes severe venous clots and heparin resistance; treat with antithrombin concentrate or a non-antithrombin anticoagulant, usually for life.",
+    "takeaway": "Hereditary antithrombin deficiency causes severe venous clots and heparin resistance; with activity under 50 percent, use antithrombin concentrate or a non-antithrombin anticoagulant (DOAC, DTI), usually for life.",
     "topic": "Antithrombin deficiency treatment",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Recurrence risk in hereditary antithrombin deficiency is high, so anticoagulation is usually life-long, not 3 months.",
+      "if_right": "a first provoked DVT in a patient with no thrombophilia"
+     },
+     {
+      "choice": 1,
+      "why": "With only 41 percent activity there is too little antithrombin for heparin to amplify, so higher doses will not work reliably.",
+      "if_right": "a patient with antithrombin activity above 50 percent who is simply underdosed"
+     },
+     {
+      "choice": 2,
+      "why": "Protein C concentrate treats protein C deficiency, not antithrombin deficiency.",
+      "if_right": "a newborn with homozygous protein C deficiency and purpura fulminans"
+     },
+     {
+      "choice": 3,
+      "why": "Aspirin alone does not prevent recurrence of venous clots from an inherited anticoagulant deficiency.",
+      "if_right": "secondary stroke prevention where warfarin and aspirin performed the same"
+     }
+    ],
+    "objective": "Diagnose and treat hereditary antithrombin deficiency",
+    "slides": {
+     "stem": [
+      38,
+      39
+     ],
+     "answer": [
+      39
+     ],
+     "distractors": [
+      39,
+      39,
+      30,
+      49
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -256,18 +495,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A prolonged aPTT that does not correct when mixed with normal plasma means an inhibitor is present, because adding normal factors does not fix it. Hexagonal phase phospholipid binds antiphospholipid antibodies; when it absorbs them and the aPTT shortens by more than 8 seconds, the inhibitor is proven to be phospholipid dependent. This is the lupus anticoagulant.</p><p>The name misleads: the lupus anticoagulant prolongs clotting times in the test tube, where phospholipid is limited, but in the body it promotes thrombosis. A long aPTT with no bleeding history is exactly when the lecture says to think of it. Antiphospholipid antibodies are found in about half of patients with lupus. With no prior clot she needs no ongoing anticoagulation, but DVT prophylaxis is advised for the surgery.</p>",
+    "html": "<p>A prolonged aPTT is worked up with a <b>mixing study</b>: if a 1:1 mix with normal plasma corrects it, a factor is missing; if it <b>does not correct</b>, an <b>inhibitor</b> is present. The <b>hexagonal phase confirmation</b> then asks whether that inhibitor is phospholipid dependent: the plasma is incubated with hexagonal phase phospholipid, which binds antiphospholipid antibodies, the phospholipid is spun out and the aPTT is repeated, and a <b>shortening of more than 8 seconds is positive</b> for a lupus anticoagulant. The key point is that a <b>lupus anticoagulant prolongs clotting tests in the lab but causes clots, not bleeding</b>, in the patient. It is suspected with any thrombosis or a prolonged aPTT with no bleeding history, and it often accompanies connective tissue disease such as lupus. This woman with SLE has an aPTT of 58 seconds that stays at 56 on mixing, shortens by 14 seconds after hexagonal phase, and she has never bled, so this is a lupus anticoagulant.</p>",
     "table": null,
     "why": [
-     "A factor deficiency would correct with mixing, because normal plasma supplies the missing factor.",
-     "A factor VIII inhibitor causes bleeding and would not be removed by phospholipid absorption.",
+     "A factor deficiency corrects on a 1:1 mix, and her aPTT stayed prolonged.",
+     "A factor VIII inhibitor is not phospholipid dependent, and it causes bleeding, while she has never bled.",
      "",
-     "Heparin contamination would not be neutralized by hexagonal phase phospholipid.",
-     "Factor XIII deficiency leaves the PT and aPTT normal; it is found with clot solubility testing."
+     "Heparin contamination would not shorten specifically after hexagonal phase phospholipid, and she is not on heparin.",
+     "Factor XIII deficiency does not prolong the aPTT at all, since cross-linking happens after fibrin forms."
     ],
-    "takeaway": "A non-correcting prolonged aPTT that shortens with hexagonal phase phospholipid identifies a lupus anticoagulant, which prolongs tests but causes clots, not bleeding.",
+    "takeaway": "A prolonged aPTT that does not correct on mixing and shortens by more than 8 seconds with hexagonal phase phospholipid identifies a lupus anticoagulant, which prolongs tests but causes clots, not bleeding.",
     "topic": "Lupus anticoagulant testing",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A factor deficiency corrects on a 1:1 mix, and her aPTT stayed prolonged.",
+      "if_right": "a prolonged aPTT that normalizes after mixing with normal plasma"
+     },
+     {
+      "choice": 1,
+      "why": "A factor VIII inhibitor is not phospholipid dependent, and it causes bleeding, while she has never bled.",
+      "if_right": "an acquired inhibitor in a patient with new large bruises and a low factor VIII level"
+     },
+     {
+      "choice": 3,
+      "why": "Heparin contamination would not shorten specifically after hexagonal phase phospholipid, and she is not on heparin.",
+      "if_right": "a sample drawn through a heparinized line in a patient with no prior abnormal tests"
+     },
+     {
+      "choice": 4,
+      "why": "Factor XIII deficiency does not prolong the aPTT at all, since cross-linking happens after fibrin forms.",
+      "if_right": "a patient with delayed bleeding and normal PT and aPTT"
+     }
+    ],
+    "objective": "Interpret mixing study and hexagonal phase results that identify a lupus anticoagulant",
+    "slides": {
+     "stem": [
+      42,
+      43
+     ],
+     "answer": [
+      43,
+      45
+     ],
+     "distractors": [
+      42,
+      42,
+      42,
+      42
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -286,20 +566,66 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A left-sided iliofemoral DVT in a young woman with negative thrombophilia testing and narrowing where an artery crosses a pelvic vein describes May-Thurner syndrome. The right common iliac artery passes over the left common iliac vein and presses it against the spine, causing stasis, one limb of Virchow's triad.</p><p>The lecture groups this with other congenital vascular anomalies that are somewhat hereditary. Compression at the thoracic outlet causes a different picture, Paget-Schroetter syndrome, a spontaneous upper extremity DVT. An absent inferior vena cava also causes DVT in young people but would not show a crossing artery.</p>",
+    "html": "<p>Some DVTs come from anatomy rather than blood chemistry, through <b>venous stasis</b> at a point of compression. In <b>May-Thurner syndrome</b> the <b>left common iliac vein is compressed by the overlying right common iliac artery</b>, so clots form in the <b>left iliofemoral</b> system. Paget-Schroetter syndrome is the upper-limb counterpart: spontaneous upper extremity DVT from compression of the subclavian vein at the thoracic outlet, between the first rib and a hypertrophied scalene or subclavius tendon. Absence of the inferior vena cava is another congenital anomaly, accounting for about 5 percent of DVT in young adults. This young woman has a whole-left-leg DVT reaching the iliac veins after a long car trip, negative thrombophilia testing and a pelvic vein narrowed where an artery crosses it, which is May-Thurner anatomy.</p>",
     "table": null,
     "why": [
      "",
-     "Thoracic outlet compression of the subclavian vein causes upper extremity DVT (Paget-Schroetter).",
-     "Compression of the left renal vein by the superior mesenteric artery is a different syndrome and does not cause a leg DVT.",
-     "An absent inferior vena cava is an anomaly, but imaging would show no vessel, not a crossing artery.",
-     "The anatomy is reversed; the left vein is compressed by the right artery."
+     "Thoracic outlet compression of the subclavian vein is Paget-Schroetter syndrome, which causes an arm DVT, not a leg DVT.",
+     "Renal vein compression by the superior mesenteric artery would not produce an iliofemoral clot.",
+     "An absent IVC is a congenital cause of young DVT, but imaging here shows a vein narrowed by a crossing artery.",
+     "The classic compression is of the left common iliac vein by the right common iliac artery, not the reverse side."
     ],
-    "takeaway": "May-Thurner syndrome is compression of the left common iliac vein by the right common iliac artery, causing left iliofemoral DVT through stasis.",
+    "takeaway": "May-Thurner syndrome is compression of the left common iliac vein by the right common iliac artery, causing left iliofemoral DVT through stasis; Paget-Schroetter is the upper-extremity counterpart at the thoracic outlet.",
     "topic": "May-Thurner syndrome",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Thoracic outlet compression of the subclavian vein is Paget-Schroetter syndrome, which causes an arm DVT, not a leg DVT.",
+      "if_right": "a young athlete with spontaneous swelling of the dominant arm and a subclavian vein clot"
+     },
+     {
+      "choice": 2,
+      "why": "Renal vein compression by the superior mesenteric artery would not produce an iliofemoral clot.",
+      "if_right": "a patient with hematuria and a left renal vein narrowed between the aorta and superior mesenteric artery"
+     },
+     {
+      "choice": 3,
+      "why": "An absent IVC is a congenital cause of young DVT, but imaging here shows a vein narrowed by a crossing artery.",
+      "if_right": "imaging showing no inferior vena cava below the renal veins with bilateral leg clots"
+     },
+     {
+      "choice": 4,
+      "why": "The classic compression is of the left common iliac vein by the right common iliac artery, not the reverse side.",
+      "if_right": "a right leg DVT with the right common iliac vein pinned by an overlying artery"
+     }
+    ],
+    "objective": "Recognize May-Thurner syndrome and other congenital vascular anomalies that cause DVT",
+    "slides": {
+     "stem": [
+      55
+     ],
+     "answer": [
+      55,
+      56
+     ],
+     "distractors": [
+      55,
+      55,
+      55,
+      55
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-lec28/q08_fig.jpg",
+     "slide": 56,
+     "caption": "May-Thurner anatomy: the circled area is where the right common iliac artery (red) crosses and compresses the left common iliac vein (blue)."
+    }
+   ]
   },
   {
    "id": "heme-w04-lec28-q09",
@@ -316,18 +642,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The stem combines an arterial event (a transient ischemic attack) with a venous one (DVT), pregnancy loss after 10 weeks, livedo reticularis and a prolonged aPTT that does not correct with mixing, which means an inhibitor rather than a factor deficiency. The inherited thrombophilias (factor V Leiden, prothrombin 20210, protein C, protein S and antithrombin deficiency) cause venous clots; antiphospholipid syndrome causes both arterial and venous clots.</p><p>Antiphospholipid syndrome is diagnosed by a clinical event plus a lab criterion (lupus anticoagulant, anticardiolipin or anti-beta-2 glycoprotein I antibodies) present on two tests 12 weeks apart. Anti-beta-2 glycoprotein I antibodies are not linked to infection, so persistence supports true disease.</p>",
-    "table": null,
+    "html": "<p>The site of a clot narrows the differential. <b>Factor V Leiden, prothrombin 20210, protein C, protein S and antithrombin deficiency</b> cause <b>venous</b> thrombosis, while <b>antiphospholipid syndrome</b>, HIT, malignancy or MPD, PNH and IBD cause <b>both arterial and venous</b> clots. Antiphospholipid syndrome is an autoimmune hypercoagulable state with antibodies against phospholipid-binding proteins: lupus anticoagulant, anticardiolipin and <b>anti-beta-2 glycoprotein I</b>. It causes venous and arterial thrombosis, recurrent miscarriage, livedo reticularis and sometimes thrombocytopenia, and the lupus anticoagulant gives a <b>prolonged aPTT that does not correct on mixing</b>. The Sydney criteria require a clinical event (thrombosis, or 3 miscarriages under 10 weeks or 1 over 10 weeks) plus antibodies <b>present 12 weeks apart</b>. This woman has a TIA (arterial), a prior DVT (venous), two miscarriages after 10 weeks, a lacy rash, low platelets and a non-correcting aPTT, so persistent anti-beta-2 glycoprotein I antibodies are expected.</p>",
+    "table": "<table><tr><th>Thrombophilia</th><th>Arterial</th><th>Venous</th></tr><tr><td>Factor V Leiden</td><td>Not an independent risk</td><td>Yes</td></tr><tr><td>Prothrombin 20210</td><td>No</td><td>Yes</td></tr><tr><td>Protein C, protein S, antithrombin deficiency</td><td>No</td><td>Yes</td></tr><tr><td>Antiphospholipid syndrome</td><td>Yes</td><td>Yes</td></tr><tr><td>HIT, malignancy/MPD, PNH, IBD</td><td>Yes</td><td>Yes</td></tr></table>",
     "why": [
-     "Factor V Leiden is a venous thrombophilia with normal clotting times; it does not prolong the aPTT or cause arterial events.",
-     "Antithrombin deficiency causes venous clots and heparin resistance, not a non-correcting aPTT.",
+     "Factor V Leiden causes venous clots only and leaves the aPTT normal.",
+     "Antithrombin deficiency causes venous, not arterial, clots and does not prolong the aPTT or cause the rash.",
      "High prothrombin from the 20210 mutation causes venous clots with normal clotting times.",
      "",
-     "Protein C deficiency causes venous thrombosis with normal PT and aPTT, not arterial events."
+     "Protein C deficiency gives venous clots and normal clotting times, not a TIA with a non-correcting aPTT."
     ],
-    "takeaway": "A thrombophilia that causes both arterial and venous clots, with miscarriage and a non-correcting prolonged aPTT, is antiphospholipid syndrome, confirmed by antibodies persistent 12 weeks apart.",
+    "takeaway": "Antiphospholipid syndrome causes both arterial and venous clots with miscarriage and a non-correcting prolonged aPTT, confirmed by antibodies persistent 12 weeks apart; inherited thrombophilias cause venous clots only.",
     "topic": "Arterial versus venous thrombophilia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Factor V Leiden causes venous clots only and leaves the aPTT normal.",
+      "if_right": "an isolated DVT with normal PT and aPTT and an APC resistance ratio under 2.0"
+     },
+     {
+      "choice": 1,
+      "why": "Antithrombin deficiency causes venous, not arterial, clots and does not prolong the aPTT or cause the rash.",
+      "if_right": "a young woman with a severe DVT and heparin resistance"
+     },
+     {
+      "choice": 2,
+      "why": "High prothrombin from the 20210 mutation causes venous clots with normal clotting times.",
+      "if_right": "a cerebral sinus thrombosis with normal PT and aPTT and a 3' UTR mutation"
+     },
+     {
+      "choice": 4,
+      "why": "Protein C deficiency gives venous clots and normal clotting times, not a TIA with a non-correcting aPTT.",
+      "if_right": "a DVT with protein C antigen and activity both low, measured off anticoagulants"
+     }
+    ],
+    "objective": "Identify which thrombophilias cause arterial as well as venous thrombosis and recognize antiphospholipid syndrome",
+    "slides": {
+     "stem": [
+      41,
+      10
+     ],
+     "answer": [
+      44,
+      47
+     ],
+     "distractors": [
+      15,
+      39,
+      21,
+      29
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -359,25 +726,66 @@
    "choices": [
     "Warfarin directly activates platelets in dermal capillaries",
     "Factor II falls faster than factor VII after warfarin starts",
-    "Protein C activity falls faster than the procoagulant factors",
+    "Protein C activity falls before factors II, IX and X",
     "Warfarin antibodies form immune complexes in skin vessels",
     "Antithrombin is consumed as warfarin levels rise"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The pre-treatment assay shows a type I protein C deficiency (antigen and activity both reduced), and the family history fits this autosomal dominant disorder. Warfarin blocks vitamin K recycling, so it lowers every vitamin K dependent protein: factors II, VII, IX and X, and the anticoagulant proteins C and S.</p><p>Protein C has a short half-life (8 to 10 hours), so its activity falls within the first day or two, while prothrombin and the other procoagulant factors take days to fall. In a person who starts with half the normal protein C, warfarin briefly creates a deeper protein C deficit than procoagulant deficit, and thrombi form in the skin microvasculature. This is warfarin skin necrosis, listed under protein C deficiency as purpura fulminans in heterozygotes treated with warfarin.</p>",
+    "html": "<p>Warfarin lowers every vitamin K-dependent protein, both the procoagulants (factors II, VII, IX, X) and the anticoagulant <b>protein C</b>, but they fall at different speeds. Protein C has a <b>short half-life of 8 to 10 hours</b>, while prothrombin (about 3 days), factor X (36 hours) and factor IX (24 hours) linger. In the first days of warfarin alone, protein C activity therefore drops <b>before the procoagulant factors</b>, creating a <b>transient hypercoagulable state</b>. A patient who already has <b>protein C deficiency</b> falls lowest, and small dermal vessels fill with fibrin thrombi, the skin necrosis of <b>purpura fulminans in heterozygotes treated with warfarin</b>. This man's protein C was about 45 percent before treatment, and on day 3 of warfarin without a heparin bridge he developed sharply bordered purple patches progressing to necrosis with thrombi on biopsy. That is why warfarin is started under heparin cover in these patients.</p>",
     "table": null,
     "why": [
-     "Warfarin does not act on platelets; it acts on vitamin K dependent protein synthesis.",
-     "Factor II has a long half-life and is among the slowest factors to fall, so this sequence is backward.",
+     "Warfarin acts on vitamin K-dependent factor synthesis and does not activate platelets.",
+     "Factor II has a half-life of about 3 days, much longer than factor VII, so this ordering is backward and still would not cause clotting.",
      "",
-     "An immune complex mechanism is not how warfarin necrosis happens; the lesions are microvascular thrombi from protein C loss.",
-     "Warfarin does not consume antithrombin; heparin is the drug that works through antithrombin."
+     "Warfarin does not cause immune complex vasculitis; the biopsy shows fibrin thrombi, not inflammation.",
+     "Warfarin does not consume antithrombin, which is not vitamin K dependent."
     ],
-    "takeaway": "Starting warfarin in protein C deficiency can cause skin necrosis because protein C (half-life 8 to 10 hours) falls before the procoagulant vitamin K dependent factors.",
+    "takeaway": "Starting warfarin without heparin in protein C deficiency causes skin necrosis because protein C (half-life 8 to 10 hours) falls before the longer-lived procoagulant vitamin K-dependent factors.",
     "topic": "Warfarin skin necrosis and protein C half-life",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Warfarin acts on vitamin K-dependent factor synthesis and does not activate platelets.",
+      "if_right": "a patient on heparin with platelet-activating antibodies and new thrombosis"
+     },
+     {
+      "choice": 1,
+      "why": "Factor II has a half-life of about 3 days, much longer than factor VII, so this ordering is backward and still would not cause clotting.",
+      "if_right": "a patient whose PT rises within a day of warfarin from the early loss of factor VII"
+     },
+     {
+      "choice": 3,
+      "why": "Warfarin does not cause immune complex vasculitis; the biopsy shows fibrin thrombi, not inflammation.",
+      "if_right": "a biopsy showing immune complex deposition with vessel wall inflammation"
+     },
+     {
+      "choice": 4,
+      "why": "Warfarin does not consume antithrombin, which is not vitamin K dependent.",
+      "if_right": "a nephrotic patient losing antithrombin in the urine"
+     }
+    ],
+    "objective": "Explain why starting warfarin in protein C deficiency causes skin necrosis",
+    "slides": {
+     "stem": [
+      27,
+      28
+     ],
+     "answer": [
+      27,
+      28
+     ],
+     "distractors": [
+      27,
+      27,
+      28,
+      35
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -396,18 +804,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Heavy proteinuria with low albumin and edema describe nephrotic syndrome, which the lecture lists as an acquired cause of antithrombin deficiency and of VTE. Antithrombin is a relatively small plasma protein that is lost in the urine along with albumin.</p><p>Heparin has no anticoagulant activity of its own: it binds antithrombin and speeds its inactivation of thrombin and factor Xa about 1,000-fold. With antithrombin depleted, heparin has nothing to accelerate, so the aPTT does not prolong. This is heparin resistance, a hallmark of antithrombin deficiency, and the fix is antithrombin concentrate or an anticoagulant that does not need antithrombin.</p>",
+    "html": "<p><b>Antithrombin</b> inactivates thrombin (IIa), Xa, IXa, XIa, XIIa and other proteases, and <b>heparin works by increasing its activity about 1,000-fold</b>. When antithrombin is low, clots form more easily and heparin has little to amplify, which shows up as <b>heparin resistance</b>: escalating doses fail to prolong the aPTT. Antithrombin can be lost through several acquired routes, including OCP use, liver disease, burns, DIC, malignancy, asparaginase and <b>nephrotic syndrome</b>, where the protein leaks out <b>in the urine</b>. This boy has nephrotic syndrome (periorbital and leg edema, 4+ protein, albumin 1.8 g/dL) with a renal vein thrombosis, and after 24 hours of rising heparin doses his aPTT is still 30 seconds. Urinary antithrombin loss explains both the clot and the failure of heparin. Such patients need antithrombin concentrate or an anticoagulant that does not rely on antithrombin.</p>",
     "table": null,
     "why": [
      "",
-     "Protein C loss would add to clot risk but does not stop heparin from prolonging the aPTT.",
-     "The aPTT failed to rise during a continuous infusion, which points to a missing cofactor rather than fast drug clearance.",
-     "Heparin-induced thrombocytopenia antibodies cause low platelets and clots, not a flat aPTT on day 1.",
-     "Factor VIII elevation is a separate risk factor and does not explain complete heparin failure."
+     "Protein C loss would add to clot risk but would not stop heparin from working, since heparin acts through antithrombin.",
+     "Heparin resistance here comes from missing antithrombin, not from the kidney clearing the drug.",
+     "Heparin-PF4 antibodies cause HIT, which needs days of heparin and a falling platelet count, not immediate resistance.",
+     "Elevated factor VIII is a controversial VTE risk factor and is not the cause of nephrotic heparin resistance."
     ],
-    "takeaway": "Nephrotic syndrome causes acquired antithrombin deficiency through urinary loss, producing thrombosis and resistance to heparin.",
+    "takeaway": "Nephrotic syndrome causes acquired antithrombin deficiency through urinary loss, producing thrombosis (such as renal vein thrombosis) and resistance to heparin, which depends on antithrombin.",
     "topic": "Acquired antithrombin deficiency and heparin resistance",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Protein C loss would add to clot risk but would not stop heparin from working, since heparin acts through antithrombin.",
+      "if_right": "a patient with recurrent venous clots and low protein C who responds normally to heparin"
+     },
+     {
+      "choice": 2,
+      "why": "Heparin resistance here comes from missing antithrombin, not from the kidney clearing the drug.",
+      "if_right": "a patient whose aPTT rises normally on heparin but falls quickly between doses"
+     },
+     {
+      "choice": 3,
+      "why": "Heparin-PF4 antibodies cause HIT, which needs days of heparin and a falling platelet count, not immediate resistance.",
+      "if_right": "a patient whose platelets fall over 50 percent 5 to 10 days into heparin with new thrombosis"
+     },
+     {
+      "choice": 4,
+      "why": "Elevated factor VIII is a controversial VTE risk factor and is not the cause of nephrotic heparin resistance.",
+      "if_right": "an adult with recurrent VTE and factor VIII above 150 percent"
+     }
+    ],
+    "objective": "Recognize acquired antithrombin deficiency and heparin resistance",
+    "slides": {
+     "stem": [
+      37,
+      38
+     ],
+     "answer": [
+      37,
+      38
+     ],
+     "distractors": [
+      27,
+      35,
+      9,
+      54
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -426,18 +875,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Recurrent venous thrombosis with all three antiphospholipid tests persistently positive 12 weeks apart meets the criteria for antiphospholipid syndrome, a high-risk (triple positive) form. Once thrombosis has occurred, the syndrome needs long-term anticoagulation, because recurrence risk is high.</p><p>The lecture reviews two trials. In the TRAPS trial of high-risk patients, rivaroxaban had more thrombotic events than warfarin (12% vs 0%), which supports warfarin. The target INR is 2 to 3; high-intensity regimens (INR 3 to 4) have not shown benefit.</p>",
+    "html": "<p>Antiphospholipid syndrome with thrombosis has a high recurrence risk, so <b>long-term anticoagulation</b> is required once a clot has occurred. The trial evidence shapes the choice. In WARSS, warfarin and aspirin 325 mg performed the same for secondary prevention in an older population, and an <b>INR goal of 2 to 3</b> is standard, since <b>high-intensity regimens (INR 3 to 4) were not proven beneficial</b>. In <b>TRAPS</b>, rivaroxaban was compared with warfarin in 120 high-risk patients and had 12 percent events against 0 percent with warfarin, which <b>supports warfarin in APLS</b>. This woman is <b>triple positive</b> (lupus anticoagulant, anticardiolipin and anti-beta-2 glycoprotein I, persistent at 12 weeks) with a second DVT, the high-risk group in which the factor Xa inhibitor did worse. She needs warfarin with an INR goal of 2 to 3, even though it requires monitoring.</p>",
     "table": null,
     "why": [
-     "In high-risk antiphospholipid syndrome, rivaroxaban had more clots than warfarin in the TRAPS trial.",
-     "Aspirin is not adequate after venous thrombosis in a patient who meets the criteria.",
+     "In high-risk triple-positive patients rivaroxaban had 12 percent events against 0 percent with warfarin, so convenience does not justify it.",
+     "Aspirin alone does not give the long-term venous protection she needs after two DVTs.",
      "",
-     "High-intensity INR targets of 3 to 4 have not been shown to add benefit.",
-     "Persistent antibodies with recurrent clots call for long-term anticoagulation, not waiting."
+     "High-intensity warfarin (INR 3 to 4) was not proven better than INR 2 to 3.",
+     "Her antibodies have already persisted 12 weeks apart, and with recurrent thrombosis she needs long-term anticoagulation."
     ],
-    "takeaway": "Thrombotic antiphospholipid syndrome needs long-term warfarin at INR 2 to 3; a factor Xa inhibitor did worse in high-risk patients.",
+    "takeaway": "Thrombotic antiphospholipid syndrome needs long-term warfarin at an INR of 2 to 3; higher-intensity targets add nothing, and rivaroxaban did worse than warfarin in high-risk (triple-positive) patients.",
     "topic": "Antiphospholipid syndrome treatment",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "In high-risk triple-positive patients rivaroxaban had 12 percent events against 0 percent with warfarin, so convenience does not justify it.",
+      "if_right": "a patient with an ordinary provoked DVT and no antiphospholipid antibodies"
+     },
+     {
+      "choice": 1,
+      "why": "Aspirin alone does not give the long-term venous protection she needs after two DVTs.",
+      "if_right": "an older patient for secondary stroke prevention, where WARSS found no difference"
+     },
+     {
+      "choice": 3,
+      "why": "High-intensity warfarin (INR 3 to 4) was not proven better than INR 2 to 3.",
+      "if_right": "a trial that had shown higher-intensity targets reduced recurrence"
+     },
+     {
+      "choice": 4,
+      "why": "Her antibodies have already persisted 12 weeks apart, and with recurrent thrombosis she needs long-term anticoagulation.",
+      "if_right": "an asymptomatic patient with a lupus anticoagulant and no thrombosis"
+     }
+    ],
+    "objective": "Choose long-term anticoagulation for thrombotic antiphospholipid syndrome",
+    "slides": {
+     "stem": [
+      47
+     ],
+     "answer": [
+      49
+     ],
+     "distractors": [
+      49,
+      49,
+      49,
+      48
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -456,18 +944,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A hepatic vein thrombosis is a clot in an unusual site. The lecture's list for unusual-site or recurrent clots is paroxysmal nocturnal hemoglobinuria (PNH), antiphospholipid syndrome, myeloproliferative disorders with a JAK2 mutation, and malignancy. These acquired conditions can cause both arterial and venous thrombosis.</p><p>Here the high hemoglobin, high platelets, splenomegaly and itching after bathing point to a myeloproliferative disorder, and the normal CD55/CD59 result argues against PNH. Testing for the JAK2 mutation is the most likely to find the cause. The inherited thrombophilias are less likely to explain a clot with this blood count.</p>",
-    "table": null,
+    "html": "<p>Venous thrombosis in <b>unusual sites</b> (hepatic, mesenteric, portal, cerebral or retinal veins) or clots that recur despite therapeutic anticoagulation should make you think of a short list: <b>PNH</b>, antiphospholipid syndrome, <b>myeloproliferative disorders with a JAK2 mutation</b>, and malignancy. These conditions cause both arterial and venous clots, unlike the inherited thrombophilias, which cause ordinary venous clots. This man has a <b>hepatic vein thrombosis</b> with ascites, itching after hot showers, a ruddy face, splenomegaly, a hemoglobin of 19.8 g/dL and platelets of 610,000/uL, the picture of a myeloproliferative disorder. His normal CD55 and CD59 on red cells excludes PNH. The test most likely to reveal the cause is <b>JAK2 mutation analysis</b>.</p>",
+    "table": "<table><tr><th>Think of these for unusual-site or recurrent clots</th><th>Clue</th></tr><tr><td>PNH</td><td>Hemolysis; low CD55 and CD59 on flow cytometry</td></tr><tr><td>Antiphospholipid syndrome</td><td>Arterial plus venous clots, miscarriage, non-correcting aPTT</td></tr><tr><td>MPD with JAK2 mutation</td><td>High hemoglobin or platelets, splenomegaly</td></tr><tr><td>Malignancy</td><td>Trousseau syndrome</td></tr></table>",
     "why": [
-     "Factor V Leiden does not raise the hemoglobin, platelets or spleen size.",
-     "Protein C deficiency causes venous clots with a normal blood count.",
-     "Antithrombin deficiency would not explain erythrocytosis or splenomegaly.",
-     "Hexagonal phase testing confirms a lupus anticoagulant, which would not explain the blood counts.",
+     "Factor V Leiden causes ordinary venous clots and does not explain polycythemia, thrombocytosis and splenomegaly.",
+     "Protein C deficiency does not raise the hemoglobin and platelets or enlarge the spleen.",
+     "Antithrombin deficiency gives severe venous clots with heparin resistance, not a myeloproliferative blood count.",
+     "Hexagonal phase confirms a lupus anticoagulant, and nothing here suggests antiphospholipid syndrome.",
      ""
     ],
-    "takeaway": "Thrombosis in an unusual site such as the hepatic veins should prompt a search for PNH, antiphospholipid syndrome, a JAK2 myeloproliferative disorder or cancer.",
+    "takeaway": "Thrombosis in an unusual site (hepatic, portal, mesenteric, cerebral veins) should prompt a search for PNH, antiphospholipid syndrome, a JAK2-positive myeloproliferative disorder or cancer.",
     "topic": "Unusual-site thrombosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Factor V Leiden causes ordinary venous clots and does not explain polycythemia, thrombocytosis and splenomegaly.",
+      "if_right": "an isolated leg DVT on an estrogen pill with an APC resistance ratio under 2.0"
+     },
+     {
+      "choice": 1,
+      "why": "Protein C deficiency does not raise the hemoglobin and platelets or enlarge the spleen.",
+      "if_right": "a DVT with low protein C antigen and activity measured off anticoagulants"
+     },
+     {
+      "choice": 2,
+      "why": "Antithrombin deficiency gives severe venous clots with heparin resistance, not a myeloproliferative blood count.",
+      "if_right": "a young woman whose heparin infusion fails to prolong the aPTT"
+     },
+     {
+      "choice": 3,
+      "why": "Hexagonal phase confirms a lupus anticoagulant, and nothing here suggests antiphospholipid syndrome.",
+      "if_right": "unusual-site thrombosis with recurrent miscarriage and a non-correcting prolonged aPTT"
+     }
+    ],
+    "objective": "Recognize thrombosis in unusual sites and the disorders it should prompt",
+    "slides": {
+     "stem": [
+      11
+     ],
+     "answer": [
+      11,
+      9
+     ],
+     "distractors": [
+      10,
+      10,
+      10,
+      43
+     ]
+    },
+    "deck": "28 Thrombophilic Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

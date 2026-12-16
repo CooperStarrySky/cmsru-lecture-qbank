@@ -20,18 +20,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Massive burns with shock trigger widespread activation of coagulation. Prolonged PT and aPTT together with a low platelet count and oozing from puncture sites mean platelets and clotting factors are being used up faster than they can be made. This is disseminated intravascular coagulation (DIC).</p><p>Because fibrin is being formed throughout the circulation, fibrinogen is consumed and falls. Because the body then breaks down that fibrin, fibrin degradation products accumulate, so the D-dimer, a marker of fibrinolysis after thrombosis, is high.</p>",
-    "table": null,
+    "html": "<p><b>Disseminated intravascular coagulation (DIC)</b> starts with a trigger, such as massive burns, shock or sepsis, that switches on coagulation throughout the circulation. Fibrin forms in small vessels everywhere, which <b>consumes platelets and clotting factors</b> faster than they can be made, so the platelet count falls and the <b>PT and aPTT are both prolonged</b>. Fibrinogen is used up as it is turned into fibrin, so it falls. The body then breaks down the scattered fibrin, so <b>D-dimer</b>, the marker of fibrinolysis after thrombosis, rises.</p><p>This man has 70% body surface burns, shock, a PT of 18, an aPTT of 49, platelets of 27,000/&micro;L and oozing from every venipuncture site. That combination of consumed platelets and factors with bleeding from puncture sites is DIC, so the expected pair is <b>low fibrinogen and high D-dimer</b>. Treatment centers on the underlying trigger, with blood products to support the patient while it is corrected.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Platelets</th><th>PT and aPTT</th><th>Fibrinogen, D-dimer</th><th>Other clues</th></tr></thead><tbody><tr><td>DIC</td><td>Low</td><td>Prolonged</td><td>Low fibrinogen, high D-dimer</td><td>Trigger (burns, shock, sepsis); oozing; may show schistocytes</td></tr><tr><td>TTP</td><td>Low</td><td>Normal</td><td>Normal</td><td>Schistocytes, high LDH, negative Coombs, neurologic signs; ADAMTS13 deficiency</td></tr><tr><td>ITP</td><td>Low, often severe</td><td>Normal</td><td>Normal</td><td>Otherwise normal CBC and smear except large platelets; no splenomegaly</td></tr></tbody></table>",
     "why": [
-     "Fibrinogen is consumed in DIC, and the D-dimer rises as fibrin is broken down.",
+     "High fibrinogen with a normal D-dimer means fibrin is not being formed and broken down, which cannot fit this much factor and platelet consumption.",
      "",
-     "An isolated factor VIII problem would not prolong the PT or lower platelets.",
-     "A lupus anticoagulant causes clotting, not oozing with a low platelet count and long PT.",
-     "An isolated factor VII deficiency would prolong only the PT, and fibrinogen falls in DIC."
+     "An isolated factor VIII loss prolongs only the aPTT and leaves the PT and platelet count normal.",
+     "A lupus anticoagulant prolongs the aPTT and favors clotting, not oozing with severe thrombocytopenia and a long PT.",
+     "An isolated factor VII loss prolongs only the PT, without thrombocytopenia or a long aPTT."
     ],
-    "takeaway": "DIC consumes platelets, clotting factors and fibrinogen while fibrinolysis raises the D-dimer, giving long PT and aPTT, low platelets and oozing.",
+    "takeaway": "DIC consumes platelets and clotting factors (low platelets, prolonged PT and aPTT, low fibrinogen) while breakdown of widespread fibrin raises D-dimer.",
     "topic": "Disseminated intravascular coagulation in shock",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "High fibrinogen with a normal D-dimer means fibrin is not being formed and broken down, which cannot fit this much factor and platelet consumption.",
+      "if_right": "a patient with normal platelets, normal clotting times and no clot formation"
+     },
+     {
+      "choice": 2,
+      "why": "An isolated factor VIII loss prolongs only the aPTT and leaves the PT and platelet count normal.",
+      "if_right": "a boy with hemarthrosis, a prolonged aPTT that corrects on mixing, and normal PT and platelets"
+     },
+     {
+      "choice": 3,
+      "why": "A lupus anticoagulant prolongs the aPTT and favors clotting, not oozing with severe thrombocytopenia and a long PT.",
+      "if_right": "a young woman with recurrent DVT and pregnancy loss whose aPTT is prolonged and does not correct"
+     },
+     {
+      "choice": 4,
+      "why": "An isolated factor VII loss prolongs only the PT, without thrombocytopenia or a long aPTT.",
+      "if_right": "an isolated prolonged PT with a normal aPTT and platelet count"
+     }
+    ],
+    "objective": "Develop a strategy for the evaluation of patients with a bleeding disorder and formulate a differential based on clinical presentation",
+    "slides": {
+     "stem": [
+      14
+     ],
+     "answer": [
+      8,
+      9
+     ],
+     "distractors": [
+      8,
+      8,
+      9,
+      8
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -66,20 +106,66 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>An isolated, severe drop in platelets in a healthy young woman, with a normal white count, normal hemoglobin, normal red cells, no splenomegaly and a normal neurologic exam, describes immune thrombocytopenia (ITP). Large platelets show the marrow is producing young platelets in response.</p><p>In ITP, autoantibodies coat platelets (classically against surface glycoproteins), and the spleen's macrophages remove the coated platelets early. The result is petechiae and mucosal bleeding from too few platelets, with clotting factors untouched.</p>",
-    "table": null,
+    "html": "<p>A low platelet count has three broad causes: <b>decreased production</b> in the marrow, <b>increased destruction or consumption</b> in the blood, and <b>sequestration</b> in an enlarged spleen. The rest of the picture tells them apart. Marrow failure usually drags down other cell lines, consumption in microthrombi (TTP, DIC) brings hemolysis, schistocytes or abnormal clotting times, and sequestration needs a big spleen.</p><p>This young woman is otherwise well with petechiae and blood blisters in her mouth, platelets of 3,000/&micro;L, a <b>normal white count and hemoglobin</b>, normal red cells, <b>no splenomegaly</b>, a normal neurologic exam and a few <b>large platelets</b>, which show the marrow is pushing out young platelets. That is <b>immune thrombocytopenia (ITP)</b>: <b>autoantibodies coat platelets</b> and splenic macrophages clear them early. Bleeding comes from too few platelets, with clotting factors untouched.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Platelets</th><th>PT and aPTT</th><th>Fibrinogen, D-dimer</th><th>Other clues</th></tr></thead><tbody><tr><td>DIC</td><td>Low</td><td>Prolonged</td><td>Low fibrinogen, high D-dimer</td><td>Trigger (burns, shock, sepsis); oozing; may show schistocytes</td></tr><tr><td>TTP</td><td>Low</td><td>Normal</td><td>Normal</td><td>Schistocytes, high LDH, negative Coombs, neurologic signs; ADAMTS13 deficiency</td></tr><tr><td>ITP</td><td>Low, often severe</td><td>Normal</td><td>Normal</td><td>Otherwise normal CBC and smear except large platelets; no splenomegaly</td></tr></tbody></table>",
     "why": [
-     "Marrow failure would usually lower other cell lines and would not produce large platelets.",
+     "Marrow failure would usually lower other cell lines or show abnormal cells, and large young platelets point to active production.",
      "",
-     "Consumption in microthrombi (TTP) brings anemia with fragmented red cells and often neurologic changes.",
-     "Splenic pooling requires splenomegaly, and her spleen is not palpable.",
-     "Heparin-dependent antibodies cause HIT, which needs heparin exposure."
+     "Platelet consumption in microthrombi (TTP) brings hemolytic anemia with schistocytes and neurologic change, and she has neither.",
+     "Splenic pooling needs an enlarged spleen, and hers is not palpable.",
+     "Heparin-dependent antibodies cause HIT, which needs heparin exposure and causes clotting rather than mucosal bleeding."
     ],
-    "takeaway": "Immune thrombocytopenia is isolated thrombocytopenia from antibody-coated platelets removed by the spleen, with otherwise normal counts and smear.",
+    "takeaway": "ITP is isolated thrombocytopenia from autoantibody-coated platelets cleared by splenic macrophages: normal other cell lines, normal smear apart from large platelets, and no splenomegaly.",
     "topic": "Immune thrombocytopenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Marrow failure would usually lower other cell lines or show abnormal cells, and large young platelets point to active production.",
+      "if_right": "pancytopenia with a hypocellular marrow in a child with short stature and dysmorphic features"
+     },
+     {
+      "choice": 2,
+      "why": "Platelet consumption in microthrombi (TTP) brings hemolytic anemia with schistocytes and neurologic change, and she has neither.",
+      "if_right": "fragmented red cells, a high LDH, confusion and a negative Coombs test with low platelets"
+     },
+     {
+      "choice": 3,
+      "why": "Splenic pooling needs an enlarged spleen, and hers is not palpable.",
+      "if_right": "moderate thrombocytopenia with a spleen palpable well below the costal margin"
+     },
+     {
+      "choice": 4,
+      "why": "Heparin-dependent antibodies cause HIT, which needs heparin exposure and causes clotting rather than mucosal bleeding.",
+      "if_right": "a platelet fall by half on day 7 of heparin with a new DVT"
+     }
+    ],
+    "objective": "Develop a strategy for the evaluation of patients with a bleeding disorder and formulate a differential based on clinical presentation",
+    "slides": {
+     "stem": [
+      24,
+      26
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      7,
+      31,
+      26,
+      7
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-app-04a/q02_fig.jpg",
+     "slide": 27,
+     "caption": "Palatal petechiae and small blood blisters from severe thrombocytopenia"
+    }
+   ]
   },
   {
    "id": "heme-w04-app-04a-q03",
@@ -96,18 +182,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Normal PT and aPTT exclude a clotting factor problem, and a normal platelet count excludes thrombocytopenia. A long bleeding time with a normal count means the platelets are present but not working, a defect of platelet function.</p><p>The most common cause of acquired platelet dysfunction is a drug, and aspirin, which irreversibly inhibits platelet cyclooxygenase, tops the list. Asking about aspirin and other pain relievers comes first. Platelet function testing (PFA-100, platelet aggregation studies) is the next step if no drug explains it.</p>",
-    "table": null,
+    "html": "<p>Reading the screening tests together localizes a bleeding problem. A normal PT and aPTT rule out a clotting factor problem, and a normal platelet count rules out thrombocytopenia, so a <b>long bleeding time with a normal count</b> means the platelets are present but <b>not working</b>. Inherited platelet function disorders exist (von Willebrand disease, Bernard-Soulier, Glanzmann), but the <b>most common cause of acquired platelet dysfunction is a drug</b>.</p><p>This man has a bleeding time above 20 minutes with a normal CBC, PT and aPTT, and he has a painful spine, so <b>aspirin and other over-the-counter pain relievers</b> are the first thing to ask about. Aspirin inhibits platelet cyclooxygenase and blocks thromboxane A2 for the life of the platelet. If a drug explains it, stopping it before spinal surgery may be all he needs; if not, <b>PFA-100 and platelet aggregation studies</b> come next.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Defect</th><th>Platelet count and size</th><th>aPTT</th><th>Aggregation clue</th></tr></thead><tbody><tr><td>Von Willebrand disease</td><td>Low or abnormal vWF</td><td>Normal</td><td>Normal or mildly prolonged (low factor VIII)</td><td>Ristocetin response low, improves with normal plasma</td></tr><tr><td>Bernard-Soulier syndrome</td><td>GPIb-IX</td><td>Low, giant platelets</td><td>Normal</td><td>Absent ristocetin response, not corrected by normal plasma</td></tr><tr><td>Glanzmann thrombasthenia</td><td>GPIIb/IIIa</td><td>Normal</td><td>Normal</td><td>No aggregation to any agonist except ristocetin</td></tr><tr><td>Aspirin or NSAID effect</td><td>Platelet cyclooxygenase</td><td>Normal</td><td>Normal</td><td>Absent arachidonic acid response</td></tr></tbody></table>",
     "why": [
-     "Travel is a risk factor for venous clots, not for a platelet function defect.",
-     "Weight loss does not explain an isolated bleeding time abnormality.",
-     "A family history of heart attacks does not explain abnormal platelet function.",
-     "Unprovoked clots point to thrombophilia, the opposite problem.",
+     "Long travel is a risk factor for venous clots, which do not lengthen the bleeding time.",
+     "Weight loss suggests malignancy or chronic disease, which does not explain an isolated long bleeding time with normal counts.",
+     "Early heart attacks in relatives point to atherosclerotic risk, not a platelet function defect.",
+     "Unprovoked venous clots point to a thrombophilia, the opposite of a bleeding tendency.",
      ""
     ],
-    "takeaway": "A prolonged bleeding time with a normal platelet count, PT and aPTT indicates platelet dysfunction; first look for drugs such as aspirin, then test platelet function.",
+    "takeaway": "A long bleeding time with a normal platelet count, PT and aPTT means platelet dysfunction, and drugs such as aspirin and other NSAIDs are the first cause to ask about.",
     "topic": "Isolated prolonged bleeding time",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Long travel is a risk factor for venous clots, which do not lengthen the bleeding time.",
+      "if_right": "a young man with a swollen leg and a femoral vein clot after a long flight"
+     },
+     {
+      "choice": 1,
+      "why": "Weight loss suggests malignancy or chronic disease, which does not explain an isolated long bleeding time with normal counts.",
+      "if_right": "fatigue, night sweats, splenomegaly and a very high white count in an older adult"
+     },
+     {
+      "choice": 2,
+      "why": "Early heart attacks in relatives point to atherosclerotic risk, not a platelet function defect.",
+      "if_right": "a man with early coronary disease in his family being assessed for preventive antiplatelet therapy"
+     },
+     {
+      "choice": 3,
+      "why": "Unprovoked venous clots point to a thrombophilia, the opposite of a bleeding tendency.",
+      "if_right": "a pregnant woman with a DVT whose brother and uncle have had recurrent leg clots"
+     }
+    ],
+    "objective": "Develop a strategy for the evaluation of patients with a bleeding disorder and formulate a differential based on clinical presentation",
+    "slides": {
+     "stem": [
+      29
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      9,
+      7,
+      29,
+      9
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -126,18 +251,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The thrombin time measures how fast added thrombin converts fibrinogen to fibrin, so it is prolonged by low or abnormal fibrinogen and by anything that inhibits thrombin, such as heparin acting through antithrombin. The reptilase time uses a snake venom enzyme that also clots fibrinogen but is not inhibited by heparin.</p><p>A long thrombin time with a normal reptilase time and normal fibrinogen therefore points to heparin. Lines are often kept open with heparin flushes, so contamination of samples drawn through them is a classic cause.</p>",
-    "table": null,
+    "html": "<p>The <b>thrombin time</b> adds thrombin to plasma and measures how fast fibrinogen turns into fibrin. It is prolonged by <b>low or abnormal fibrinogen</b> and by anything that inhibits thrombin, such as <b>heparin acting through antithrombin</b>. The <b>reptilase time</b> uses a snake venom enzyme that also clots fibrinogen but is <b>not inhibited by heparin</b>, so comparing the two separates a fibrinogen problem from heparin.</p><p>This man has a long aPTT and thrombin time, but a <b>normal reptilase time and normal fibrinogen</b>, and he is not bleeding. Fibrinogen is fine, so something is blocking thrombin in the tube, and the sample came through a central line kept open with a flush, which is often heparin. A repeat sample drawn from a fresh venipuncture should confirm it before anyone treats a lab value.</p>",
+    "table": "<table><thead><tr><th>Test</th><th>What it assesses</th></tr></thead><tbody><tr><td>Platelet count, smear</td><td>Thrombocytopenia</td></tr><tr><td>Bleeding time, PFA-100, aggregation studies</td><td>Platelet function</td></tr><tr><td>PT</td><td>Extrinsic and common pathways</td></tr><tr><td>aPTT</td><td>Intrinsic and common pathways</td></tr><tr><td>Mixing study</td><td>Deficiency (corrects) vs inhibitor (does not)</td></tr><tr><td>Factor assays</td><td>Which specific factor is low</td></tr><tr><td>Thrombin time</td><td>Fibrinogen conversion; prolonged by heparin</td></tr><tr><td>Reptilase time</td><td>Fibrinogen; not affected by heparin</td></tr><tr><td>Stypven time</td><td>Factor VII (per the case review)</td></tr><tr><td>DRVVT</td><td>Phospholipid antibodies, lupus anticoagulant</td></tr><tr><td>Clot solubility</td><td>Factor XIII</td></tr><tr><td>D-dimer</td><td>Fibrinolysis after thrombosis</td></tr></tbody></table>",
     "why": [
      "",
-     "Low fibrinogen would prolong the reptilase time too, and fibrinogen is normal.",
-     "Factor XIII deficiency leaves the thrombin time normal and is found by clot solubility testing.",
-     "A lupus anticoagulant prolongs phospholipid-dependent tests, not the thrombin time.",
-     "Factor VII deficiency prolongs the PT only."
+     "Low fibrinogen would prolong both the thrombin time and the reptilase time, and his fibrinogen is normal.",
+     "Factor XIII cross-links fibrin after it forms, so its deficiency leaves the aPTT and thrombin time normal.",
+     "A lupus anticoagulant prolongs phospholipid-dependent tests such as the aPTT and DRVVT, not the thrombin time.",
+     "Factor VII deficiency prolongs only the PT."
     ],
-    "takeaway": "A prolonged thrombin time with a normal reptilase time indicates heparin, while both are prolonged when fibrinogen is low or abnormal.",
+    "takeaway": "A prolonged thrombin time with a normal reptilase time and normal fibrinogen means heparin, often from blood drawn through a heparin-flushed line.",
     "topic": "Thrombin time and reptilase time",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Low fibrinogen would prolong both the thrombin time and the reptilase time, and his fibrinogen is normal.",
+      "if_right": "a long thrombin time and a long reptilase time with a low fibrinogen level"
+     },
+     {
+      "choice": 2,
+      "why": "Factor XIII cross-links fibrin after it forms, so its deficiency leaves the aPTT and thrombin time normal.",
+      "if_right": "lifelong bleeding from wounds with normal screening tests and an abnormal clot solubility test"
+     },
+     {
+      "choice": 3,
+      "why": "A lupus anticoagulant prolongs phospholipid-dependent tests such as the aPTT and DRVVT, not the thrombin time.",
+      "if_right": "a prolonged aPTT and an abnormal DRVVT in a woman with recurrent clots and pregnancy loss"
+     },
+     {
+      "choice": 4,
+      "why": "Factor VII deficiency prolongs only the PT.",
+      "if_right": "an isolated prolonged PT that corrects on mixing"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with bleeding disorders",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      9,
+      9,
+      9
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -156,20 +320,66 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Deep tissue bleeding after trauma and surgery, rather than mucosal or skin bleeding, points to a defect in secondary hemostasis (clotting factors). An affected maternal uncle suggests X-linked inheritance, which fits hemophilia A (factor VIII) or hemophilia B (factor IX). A normal PT shows the extrinsic and common pathways are intact.</p><p>Factors VIII and IX belong to the intrinsic pathway, measured by the aPTT. A prolonged aPTT that corrects with a 1:1 mix with normal plasma indicates a deficiency rather than an inhibitor, and specific factor assays then identify which factor is low.</p>",
-    "table": null,
+    "html": "<p>The pattern of bleeding points to the part of hemostasis that is failing. <b>Mucosal and skin bleeding</b> (petechiae, epistaxis, gum bleeding) suggests a <b>primary hemostasis</b> problem with platelets or von Willebrand factor, while <b>deep tissue bleeding</b> into muscles and joints and heavy bleeding during and after surgery suggests a <b>secondary hemostasis</b> problem with clotting factors. Screening then narrows it: the PT checks the extrinsic and common pathways, and the <b>aPTT checks the intrinsic and common pathways</b>.</p><p>This boy has a large post-traumatic hematoma, profuse surgical bleeding, a normal PT and a normal platelet count, and his <b>maternal uncle had swollen joints</b>, an X-linked pattern. That fits hemophilia A (factor VIII) or B (factor IX), both intrinsic pathway factors. An aPTT, then a <b>1:1 mixing study</b> that corrects (deficiency, not inhibitor), then <b>factor assays</b> name the missing factor, which decides what gets replaced.</p>",
+    "table": "<table><thead><tr><th>Test</th><th>What it assesses</th></tr></thead><tbody><tr><td>Platelet count, smear</td><td>Thrombocytopenia</td></tr><tr><td>Bleeding time, PFA-100, aggregation studies</td><td>Platelet function</td></tr><tr><td>PT</td><td>Extrinsic and common pathways</td></tr><tr><td>aPTT</td><td>Intrinsic and common pathways</td></tr><tr><td>Mixing study</td><td>Deficiency (corrects) vs inhibitor (does not)</td></tr><tr><td>Factor assays</td><td>Which specific factor is low</td></tr><tr><td>Thrombin time</td><td>Fibrinogen conversion; prolonged by heparin</td></tr><tr><td>Reptilase time</td><td>Fibrinogen; not affected by heparin</td></tr><tr><td>Stypven time</td><td>Factor VII (per the case review)</td></tr><tr><td>DRVVT</td><td>Phospholipid antibodies, lupus anticoagulant</td></tr><tr><td>Clot solubility</td><td>Factor XIII</td></tr><tr><td>D-dimer</td><td>Fibrinolysis after thrombosis</td></tr></tbody></table>",
     "why": [
-     "Bleeding time and PFA-100 test platelet function, which does not fit deep tissue bleeding with X-linked inheritance.",
-     "Thrombin time and reptilase time look at fibrinogen and heparin, not the intrinsic factors.",
-     "The Stypven time assesses factor VII, part of the extrinsic pathway that the normal PT already cleared.",
+     "Bleeding time and PFA-100 test platelet function, which fits mucosal bleeding, not deep hematomas with an X-linked family history.",
+     "Thrombin time and reptilase time assess fibrinogen and heparin effect, and nothing here suggests a fibrinogen problem.",
+     "Stypven time does not test factors VIII or IX, the factors an X-linked deep-tissue bleeder lacks.",
      "",
-     "The clot solubility test detects factor XIII deficiency, which is not X-linked."
+     "Clot solubility detects factor XIII deficiency, which leaves the PT and aPTT normal and does not follow an X-linked pattern."
     ],
-    "takeaway": "Deep tissue bleeding with a normal PT and an X-linked family history calls for an aPTT, a mixing study to confirm deficiency, and factor VIII and IX assays.",
+    "takeaway": "Deep tissue and surgical bleeding with a normal PT and an X-linked family history points to hemophilia; work it up with the aPTT, a 1:1 mixing study, then factor VIII and IX assays.",
     "topic": "Approach to suspected hemophilia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Bleeding time and PFA-100 test platelet function, which fits mucosal bleeding, not deep hematomas with an X-linked family history.",
+      "if_right": "a child with epistaxis and gum bleeding, a normal platelet count, and a normal PT and aPTT"
+     },
+     {
+      "choice": 1,
+      "why": "Thrombin time and reptilase time assess fibrinogen and heparin effect, and nothing here suggests a fibrinogen problem.",
+      "if_right": "a prolonged thrombin time in a sample drawn through a heparin-flushed central line"
+     },
+     {
+      "choice": 2,
+      "why": "Stypven time does not test factors VIII or IX, the factors an X-linked deep-tissue bleeder lacks.",
+      "if_right": "prolonged PT and aPTT that both correct on mixing in a child with dental and joint bleeding"
+     },
+     {
+      "choice": 4,
+      "why": "Clot solubility detects factor XIII deficiency, which leaves the PT and aPTT normal and does not follow an X-linked pattern.",
+      "if_right": "lifelong bleeding from superficial wounds with a normal PT, aPTT, platelet count and bleeding time"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with bleeding disorders",
+    "slides": {
+     "stem": [
+      10,
+      12
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      7,
+      8,
+      9,
+      9
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w04-app-04a/q05_fig.jpg",
+     "slide": 6,
+     "caption": "Coagulation cascade: factors VIII and IX act in the intrinsic arm, which the aPTT measures; factor VII starts the extrinsic arm, which the PT measures"
+    }
+   ]
   },
   {
    "id": "heme-w04-app-04a-q06",
@@ -186,18 +396,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A strikingly prolonged aPTT that corrects with mixing is a factor deficiency in the intrinsic pathway, and the normal PT excludes extrinsic and common pathway factors. The key fact is a lifetime of surgeries and deliveries with no abnormal bleeding.</p><p>Factor XII starts the intrinsic pathway in the test tube, so its absence prolongs the aPTT dramatically, but it is not needed for hemostasis in the body. A severe aPTT abnormality with a negative bleeding history points to factor XII deficiency, which does not need treatment before surgery. Deficiency of factor VIII or IX at this level would have caused serious bleeding with her past procedures.</p>",
+    "html": "<p>The aPTT is a test-tube assay that starts clotting through the <b>contact factors</b>: factor XII is activated on a negatively charged surface and then activates factor XI, IX and so on. In the body, though, coagulation is started by tissue factor and factor VII, so <b>factor XII is needed for the test but not for hemostasis</b>. A <b>mixing study</b> separates a deficiency, which corrects when normal plasma supplies the missing factor, from an inhibitor, which does not.</p><p>This woman has an aPTT above 200 seconds that <b>corrects on a 1:1 mix</b>, a normal PT, a negative lupus anticoagulant, and <b>no abnormal bleeding</b> through deliveries, a tonsillectomy and dental extractions. A deficiency that severe in factor VIII, IX or XI would have shown up as bleeding, so the best fit is <b>factor XII deficiency</b>. She does not need treatment before her cholecystectomy, which is why taking a bleeding history comes before ordering more tests.</p>",
     "table": null,
     "why": [
-     "A hemophilia carrier usually has mild changes, not an aPTT above 200 seconds.",
-     "Factor VII deficiency prolongs the PT, which is normal here.",
+     "A factor VIII deficiency severe enough to push the aPTT above 200 seconds would have caused bleeding with her surgeries and deliveries.",
+     "Factor VII deficiency prolongs the PT, and her PT is normal.",
      "",
-     "An inhibitor would not correct with mixing and would cause bleeding.",
-     "Von Willebrand disease causes mucosal bleeding and a prolonged bleeding time."
+     "An inhibitor keeps the aPTT long after a 1:1 mix and causes bleeding, while her aPTT corrected and she never bled.",
+     "Von Willebrand disease causes mucosal bleeding with a long bleeding time and at most a mildly prolonged aPTT."
     ],
-    "takeaway": "A very long aPTT that corrects with mixing in a patient with no bleeding history suggests factor XII deficiency, a test-tube abnormality without clinical bleeding.",
+    "takeaway": "Factor XII deficiency causes a markedly prolonged aPTT that corrects on mixing but no bleeding, because factor XII is needed for the test, not for hemostasis in the body.",
     "topic": "Prolonged aPTT without bleeding",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A factor VIII deficiency severe enough to push the aPTT above 200 seconds would have caused bleeding with her surgeries and deliveries.",
+      "if_right": "a woman from a hemophilia family with a mildly prolonged aPTT, low factor VIII and bleeding after delivery"
+     },
+     {
+      "choice": 1,
+      "why": "Factor VII deficiency prolongs the PT, and her PT is normal.",
+      "if_right": "an isolated prolonged PT that corrects on mixing with a normal aPTT"
+     },
+     {
+      "choice": 3,
+      "why": "An inhibitor keeps the aPTT long after a 1:1 mix and causes bleeding, while her aPTT corrected and she never bled.",
+      "if_right": "an older patient with new large bruises and a prolonged aPTT that stays long after mixing"
+     },
+     {
+      "choice": 4,
+      "why": "Von Willebrand disease causes mucosal bleeding with a long bleeding time and at most a mildly prolonged aPTT.",
+      "if_right": "a woman with lifelong nosebleeds and heavy periods, a prolonged bleeding time and a normal platelet count"
+     }
+    ],
+    "objective": "Understand and apply common laboratory tests in the evaluation of patients with bleeding disorders",
+    "slides": {
+     "stem": [
+      16
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      9,
+      8,
+      7
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -216,20 +465,66 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Mucosal bleeding (epistaxis), easy bruising and a prolonged bleeding time with a normal platelet count mean platelets are not adhering properly. A mother with heavy periods suggests autosomal inheritance affecting both sexes. Together with a mildly prolonged aPTT, this is von Willebrand disease.</p><p>Von Willebrand factor (vWF) has two jobs: it anchors platelets to exposed subendothelium (primary hemostasis, which explains the long bleeding time), and it carries and stabilizes factor VIII in plasma. When vWF is low, factor VIII is cleared faster, so the intrinsic pathway slows and the aPTT lengthens modestly.</p>",
-    "table": null,
+    "html": "<p><b>Von Willebrand factor (vWF)</b> has two jobs. In primary hemostasis it <b>anchors platelets</b> to exposed subendothelium by binding platelet <b>GPIb</b>, which is why its loss gives mucosal bleeding and a <b>prolonged bleeding time with a normal platelet count</b>. In plasma it is the <b>carrier that protects factor VIII</b> from clearance, so when vWF is low, factor VIII falls too and the aPTT, which runs through factor VIII, lengthens a little.</p><p>This boy has easy bruising, nosebleeds severe enough to need packing and a transfusion, a bleeding time above 10 minutes with a normal count, and a mildly prolonged aPTT of 43 seconds. His mother's heavy periods fit an autosomal disorder that affects both sexes. All of it is von Willebrand disease, and the aPTT is long because factor VIII has lost its protector, not because factor VIII is made poorly.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Defect</th><th>Platelet count and size</th><th>aPTT</th><th>Aggregation clue</th></tr></thead><tbody><tr><td>Von Willebrand disease</td><td>Low or abnormal vWF</td><td>Normal</td><td>Normal or mildly prolonged (low factor VIII)</td><td>Ristocetin response low, improves with normal plasma</td></tr><tr><td>Bernard-Soulier syndrome</td><td>GPIb-IX</td><td>Low, giant platelets</td><td>Normal</td><td>Absent ristocetin response, not corrected by normal plasma</td></tr><tr><td>Glanzmann thrombasthenia</td><td>GPIIb/IIIa</td><td>Normal</td><td>Normal</td><td>No aggregation to any agonist except ristocetin</td></tr><tr><td>Aspirin or NSAID effect</td><td>Platelet cyclooxygenase</td><td>Normal</td><td>Normal</td><td>Absent arachidonic acid response</td></tr></tbody></table>",
     "why": [
      "",
-     "A factor IX inhibitor would not prolong the bleeding time or cause mucosal bleeding.",
-     "A GPIIb/IIIa defect (Glanzmann thrombasthenia) prolongs the bleeding time but leaves the aPTT normal.",
-     "Vitamin K dependent factor deficiency would prolong the PT first.",
-     "Excess fibrinolysis would not explain a prolonged bleeding time with a mildly long aPTT."
+     "Autoantibodies against factor IX would cause deep tissue bleeding with an aPTT that fails to correct on mixing, not a long bleeding time.",
+     "A GPIIb/IIIa defect (Glanzmann) lengthens the bleeding time but leaves the aPTT normal because factor VIII is untouched.",
+     "Low vitamin K dependent factors prolong the PT first, and his PT is normal.",
+     "Excess plasmin breaks down formed clots but does not lower factor VIII or stop platelets adhering."
     ],
-    "takeaway": "Von Willebrand disease causes mucosal bleeding with a long bleeding time, and a mildly prolonged aPTT because vWF carries and protects factor VIII.",
+    "takeaway": "Von Willebrand factor anchors platelets through GPIb and carries factor VIII, so von Willebrand disease gives mucosal bleeding with a long bleeding time and a mildly prolonged aPTT.",
     "topic": "Von Willebrand disease and the aPTT",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Autoantibodies against factor IX would cause deep tissue bleeding with an aPTT that fails to correct on mixing, not a long bleeding time.",
+      "if_right": "an acquired severe bleed with a prolonged aPTT that stays long after a 1:1 mix and a low factor IX"
+     },
+     {
+      "choice": 2,
+      "why": "A GPIIb/IIIa defect (Glanzmann) lengthens the bleeding time but leaves the aPTT normal because factor VIII is untouched.",
+      "if_right": "mucosal bleeding with a normal aPTT and no aggregation to any agonist except ristocetin"
+     },
+     {
+      "choice": 3,
+      "why": "Low vitamin K dependent factors prolong the PT first, and his PT is normal.",
+      "if_right": "an elderly patient finishing antibiotics with poor intake, bruising and a prolonged PT"
+     },
+     {
+      "choice": 4,
+      "why": "Excess plasmin breaks down formed clots but does not lower factor VIII or stop platelets adhering.",
+      "if_right": "bleeding from increased fibrinolysis that responds to tranexamic acid"
+     }
+    ],
+    "objective": "Review the principles of the normal primary and secondary hemostatic mechanism",
+    "slides": {
+     "stem": [
+      18
+     ],
+     "answer": [
+      5,
+      7
+     ],
+     "distractors": [
+      8,
+      5,
+      8,
+      9
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
-   "figures": [],
+   "figures": [
+    {
+     "image": "img/heme-w04-app-04a/q07_fig.jpg",
+     "slide": 5,
+     "caption": "von Willebrand factor tethers platelet GPIb to the subendothelium; GPIIb/IIIa then links platelets through fibrinogen"
+    }
+   ],
    "labs": [
     [
      [
@@ -266,18 +561,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Low platelets with normal PT and aPTT mean the clotting factors are not being consumed, which separates this from DIC. Add a hemolytic anemia with fragmented red cells (schistocytes), a high LDH, a negative Coombs test and fluctuating neurologic symptoms, and the picture is thrombotic thrombocytopenic purpura (TTP).</p><p>In TTP the enzyme ADAMTS13, which normally cuts very large von Willebrand factor multimers, is deficient (usually from an autoantibody). The ultra-large multimers grab platelets and form platelet-rich microthrombi in small vessels. Red cells shear as they pass, platelets are consumed, and brain and kidney ischemia follow. Treatment is plasma exchange.</p>",
-    "table": null,
+    "html": "<p>When platelets are low, the PT and aPTT separate two kinds of microvascular clotting. In DIC the clotting factors are consumed, so the <b>PT and aPTT are prolonged</b>. In <b>thrombotic thrombocytopenic purpura (TTP)</b> the clots are made of platelets, so the <b>PT and aPTT stay normal</b>. TTP comes from deficient <b>ADAMTS13</b>, the protease that normally cleaves very large von Willebrand factor multimers, usually because of an autoantibody.</p><p>Without ADAMTS13, ultra-large multimers grab platelets and build platelet-rich microthrombi; red cells shear as they squeeze past, and brain vessels are often involved. This woman has platelets of 48,000/&micro;L with a normal PT and aPTT, <b>fragmented red cells</b>, an <b>LDH of 1,150</b>, a <b>negative Coombs test</b> and fluctuating confusion, which is TTP. It is an emergency treated with plasma exchange.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Platelets</th><th>PT and aPTT</th><th>Fibrinogen, D-dimer</th><th>Other clues</th></tr></thead><tbody><tr><td>DIC</td><td>Low</td><td>Prolonged</td><td>Low fibrinogen, high D-dimer</td><td>Trigger (burns, shock, sepsis); oozing; may show schistocytes</td></tr><tr><td>TTP</td><td>Low</td><td>Normal</td><td>Normal</td><td>Schistocytes, high LDH, negative Coombs, neurologic signs; ADAMTS13 deficiency</td></tr><tr><td>ITP</td><td>Low, often severe</td><td>Normal</td><td>Normal</td><td>Otherwise normal CBC and smear except large platelets; no splenomegaly</td></tr></tbody></table>",
     "why": [
-     "Antithrombin, the inhibitor of thrombin, when deficient causes venous clots, not a fragmentation anemia with low platelets.",
-     "Factor VIII is the cofactor for factor IXa; low levels cause bleeding with a long aPTT, which is normal here.",
-     "Loss of glycoprotein Ib, the platelet receptor for von Willebrand factor (Bernard-Soulier), impairs adhesion and causes bleeding, not microthrombi.",
-     "Protein C, which inactivates factors Va and VIIIa, when deficient causes venous thrombosis with normal platelet counts.",
+     "Antithrombin deficiency causes venous thrombosis without thrombocytopenia or hemolysis.",
+     "Factor VIII is the cofactor for IXa; its loss prolongs the aPTT and causes deep bleeding, not microangiopathy.",
+     "A GPIb defect is Bernard-Soulier, a lifelong inherited platelet disorder with giant platelets and no hemolysis.",
+     "Protein C deficiency causes venous clots, not schistocytes and thrombocytopenia.",
      ""
     ],
-    "takeaway": "TTP shows thrombocytopenia, schistocytes, high LDH, neurologic signs and normal PT and aPTT, caused by deficient ADAMTS13 cleavage of von Willebrand factor.",
+    "takeaway": "TTP is ADAMTS13 deficiency: ultra-large vWF multimers build platelet microthrombi, giving thrombocytopenia, schistocytes, high LDH, a negative Coombs test and neurologic signs with a normal PT and aPTT.",
     "topic": "Thrombotic thrombocytopenic purpura",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antithrombin deficiency causes venous thrombosis without thrombocytopenia or hemolysis.",
+      "if_right": "a young patient with recurrent DVT and low antithrombin activity, including during asparaginase therapy"
+     },
+     {
+      "choice": 1,
+      "why": "Factor VIII is the cofactor for IXa; its loss prolongs the aPTT and causes deep bleeding, not microangiopathy.",
+      "if_right": "a boy with hemarthrosis and a prolonged aPTT that corrects on mixing"
+     },
+     {
+      "choice": 2,
+      "why": "A GPIb defect is Bernard-Soulier, a lifelong inherited platelet disorder with giant platelets and no hemolysis.",
+      "if_right": "lifelong mucosal bleeding, giant platelets and absent ristocetin aggregation not corrected by normal plasma"
+     },
+     {
+      "choice": 3,
+      "why": "Protein C deficiency causes venous clots, not schistocytes and thrombocytopenia.",
+      "if_right": "a young man with a DVT after a flight whose father died of an early pulmonary embolism"
+     }
+    ],
+    "objective": "Develop a strategy for the evaluation of patients with a bleeding disorder and formulate a differential based on clinical presentation",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      31
+     ],
+     "distractors": [
+      8,
+      8,
+      7,
+      9
+     ]
+    },
+    "deck": "04A Bleeding Disorders Cases",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [

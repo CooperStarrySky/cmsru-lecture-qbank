@@ -20,18 +20,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>With only one functioning alpha gene (alpha -/--), beta chains are made in excess and pair with each other, forming tetramers of four beta chains: hemoglobin H. Hemoglobin H is unstable and precipitates as the red cell ages, forming Heinz bodies.</p><p>Splenic macrophages remove the inclusions, leaving bite cells, and the damaged cells are destroyed, producing a hemolytic anemia with splenomegaly, microcytosis, and a high red cell distribution width. Severity varies, from thalassemia intermedia to major.</p>",
-    "table": null,
+    "html": "<p>Thalassemias are <b>quantitative</b> disorders: the globin chains are normal, but too few of one kind are made, and the excess partner chain causes the damage. With <b>three of four alpha genes deleted</b> (alpha -/--), alpha chains are scarce, and the extra beta chains pair with each other into <b>beta4 tetramers, hemoglobin H</b>. Hemoglobin H is unstable and precipitates as the red cell ages, forming <b>Heinz bodies</b>; splenic macrophages remove them and leave bite cells, so the result is a hemolytic anemia with splenomegaly, a hemoglobin around 7 to 11 g/dL, low MCV and MCH, and a high RDW.</p><p>This teenager has exactly that: three genes deleted, inclusions in older cells on supravital stain and bite cells. The presentation varies, from thalassemia intermedia needing occasional transfusions to a picture like thalassemia major.</p>",
+    "table": "<table><tr><th>Genotype</th><th>Alpha genes left</th><th>Syndrome</th><th>Picture</th></tr><tr><td>alpha alpha/alpha -</td><td>3</td><td>Silent carrier</td><td>No anemia, normal cells</td></tr><tr><td>alpha alpha/-- (cis) or alpha -/alpha - (trans)</td><td>2</td><td>Alpha thalassemia trait</td><td>Mild microcytic anemia, target cells, often normal electrophoresis</td></tr><tr><td>alpha -/--</td><td>1</td><td>Hemoglobin H disease</td><td>Beta4 tetramers, Heinz bodies, bite cells, hemolysis, splenomegaly</td></tr><tr><td>--/--</td><td>0</td><td>Hydrops fetalis</td><td>Gamma4 tetramers (Hb Bart), heart failure, intrauterine death</td></tr></table>",
     "why": [
-     "Polymerization with sickling is the behavior of hemoglobin S.",
-     "Gamma tetramers (hemoglobin Bart) occur when all four alpha genes are lost, in the fetus.",
-     "A vertical spectrin defect causes hereditary spherocytosis.",
-     "Antibody coating causes immune hemolysis, unrelated to alpha gene deletions.",
+     "Sickling needs hemoglobin S, a beta chain point mutation, and his defect is alpha gene deletion.",
+     "Gamma4 tetramers (hemoglobin Bart) form when all four alpha genes are lost, which causes hydrops before birth.",
+     "A vertical spectrin defect is hereditary spherocytosis, a membrane disorder with normal globin genes.",
+     "IgG coating is warm autoimmune hemolysis, which has spherocytes and a positive DAT, not inclusions.",
      ""
     ],
-    "takeaway": "Hemoglobin H disease (three alpha genes deleted) forms unstable beta4 tetramers that precipitate as Heinz bodies, causing bite cells and hemolysis.",
+    "takeaway": "Hemoglobin H disease (three alpha genes deleted) makes unstable beta4 tetramers that precipitate as Heinz bodies in aging cells, causing bite cells, hemolysis and splenomegaly.",
     "topic": "Hemoglobin H disease",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Sickling needs hemoglobin S, a beta chain point mutation, and his defect is alpha gene deletion.",
+      "if_right": "a homozygous Glu6Val beta chain mutation with sickled cells on the smear"
+     },
+     {
+      "choice": 1,
+      "why": "Gamma4 tetramers (hemoglobin Bart) form when all four alpha genes are lost, which causes hydrops before birth.",
+      "if_right": "a fetus with all four alpha genes deleted and generalized edema"
+     },
+     {
+      "choice": 2,
+      "why": "A vertical spectrin defect is hereditary spherocytosis, a membrane disorder with normal globin genes.",
+      "if_right": "an autosomal dominant family with spherocytes and increased osmotic fragility"
+     },
+     {
+      "choice": 3,
+      "why": "IgG coating is warm autoimmune hemolysis, which has spherocytes and a positive DAT, not inclusions.",
+      "if_right": "a positive direct antiglobulin test for IgG in a patient with lupus"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      15
+     ],
+     "answer": [
+      13,
+      15
+     ],
+     "distractors": [
+      27,
+      16,
+      10,
+      10
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,20 +90,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Mild microcytic anemia with target cells and normal iron stores in a Mediterranean woman suggests a thalassemia trait. In beta thalassemia (here likely beta/beta+ or beta/beta0), reduced beta chain production shifts pairing toward delta chains, and the lecture notes that electrophoresis shows an increase in hemoglobin A2 (alpha2 delta2).</p><p>Alpha thalassemia trait, by contrast, often has a normal electrophoresis, and confirmation requires mutation analysis.</p>",
-    "table": null,
+    "html": "<p>A mild microcytic anemia with target cells and normal iron stores in an adult who has never needed transfusion is usually <b>thalassemia trait</b>, and electrophoresis is the next fork. In <b>beta thalassemia</b>, beta chain production is reduced, so more alpha chains pair with delta chains and <b>hemoglobin A2 (alpha2 delta2) rises</b>, a change that shows on electrophoresis. In <b>alpha thalassemia trait</b>, all normal hemoglobins need alpha chains and fall together, so their proportions stay the same and the electrophoresis is <b>often normal</b>; mutation analysis confirms it.</p><p>This woman of Greek descent fits beta thalassemia trait (beta thalassemias cluster in southern Europe, the Middle East, Africa and Southeast Asia). An increased A2 separates it from alpha trait, and both are distinguished from iron deficiency by the normal ferritin.</p>",
+    "table": "<table><tr><th>Feature</th><th>Alpha thalassemia trait</th><th>Beta thalassemia trait</th></tr><tr><td>Chromosome</td><td>16</td><td>11</td></tr><tr><td>CBC</td><td>Mild microcytic anemia, target cells</td><td>Mild microcytic anemia, target cells</td></tr><tr><td>Electrophoresis</td><td>Often normal</td><td>Increased hemoglobin A2</td></tr><tr><td>Confirmation</td><td>Mutation analysis</td><td>Electrophoresis</td></tr></table>",
     "why": [
      "",
-     "Hemoglobin Bart (gamma4) is found when alpha genes are missing, mainly in newborns.",
-     "Hemoglobin S indicates a sickle mutation, not thalassemia trait.",
-     "Hemoglobin F is not absent; it may be normal or raised in beta thalassemia.",
-     "Hemoglobin H indicates three alpha gene deletions."
+     "Hemoglobin Bart (gamma4) forms only when all four alpha genes are lost and appears in a fetus, not a well adult.",
+     "Hemoglobin S would point to a sickle syndrome, which is not microcytic trait with no symptoms.",
+     "Beta thalassemia raises or keeps hemoglobin F, not absent F.",
+     "Hemoglobin H needs three alpha genes deleted and causes hemolysis with bite cells."
     ],
-    "takeaway": "Beta thalassemia shows increased hemoglobin A2 on electrophoresis, while alpha thalassemia trait often has a normal electrophoresis and needs mutation analysis.",
+    "takeaway": "Beta thalassemia shows increased hemoglobin A2 on electrophoresis; alpha thalassemia trait often has a normal electrophoresis and needs mutation analysis.",
     "topic": "Beta thalassemia trait electrophoresis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Hemoglobin Bart (gamma4) forms only when all four alpha genes are lost and appears in a fetus, not a well adult.",
+      "if_right": "a fetus with hydrops and no alpha genes"
+     },
+     {
+      "choice": 2,
+      "why": "Hemoglobin S would point to a sickle syndrome, which is not microcytic trait with no symptoms.",
+      "if_right": "a patient with painful crises and sickled cells on the smear"
+     },
+     {
+      "choice": 3,
+      "why": "Beta thalassemia raises or keeps hemoglobin F, not absent F.",
+      "if_right": "an adult with no gamma chain production at all after the fetal switch"
+     },
+     {
+      "choice": 4,
+      "why": "Hemoglobin H needs three alpha genes deleted and causes hemolysis with bite cells.",
+      "if_right": "a teenager with three alpha genes deleted, Heinz bodies and splenomegaly"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      14,
+      17
+     ],
+     "answer": [
+      17,
+      18
+     ],
+     "distractors": [
+      16,
+      18,
+      19,
+      15
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec07/q02_fig.jpg",
+     "slide": 18,
+     "caption": "Electrophoresis bands: beta thalassemia trait and major shift the A2 and F bands compared with normal."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec07-q03",
@@ -80,18 +167,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hemoglobin S results from a point mutation in the beta globin gene on chromosome 11 that replaces glutamic acid (hydrophilic) with valine (hydrophobic) at position 6. It is a qualitative disorder: the globin is made in normal amounts but behaves abnormally.</p><p>Deoxygenated hemoglobin S is about 50 times less soluble than deoxygenated hemoglobin A, so when oxygen is released in the tissues it polymerizes into fibers that distort the red cell. The changed charge also alters its electrophoretic mobility.</p>",
-    "table": null,
+    "html": "<p>Hemoglobin S comes from a single <b>point mutation, Glu6Val</b>: the sixth amino acid of the beta chain changes from glutamic acid, which is charged and hydrophilic, to valine, which is <b>hydrophobic</b>. That change alters the molecule's electrophoretic mobility. More importantly, when the hemoglobin gives up its oxygen, the hydrophobic valine sticks to a pocket on a neighboring molecule, so <b>deoxy-HbS is about 50 times less soluble than deoxy-HbA</b> and the molecules <b>polymerize</b> into long fibers that distort the cell into a sickle.</p><p>The analysis here shows a hydrophilic-to-hydrophobic swap at position 6 and fibers forming only on deoxygenation, which is Glu6Val acting mainly in the deoxygenated form. This is why low oxygen, the moment hemoglobin unloads in the tissues, is what triggers sickling.</p>",
+    "table": "<table><tr><th>Variant</th><th>Change in beta chain</th><th>Main consequence</th><th>Key lab clue</th></tr><tr><td>HbS</td><td>Glu6Val</td><td>Deoxy-HbS polymerizes, cells sickle</td><td>Abnormal electrophoretic mobility</td></tr><tr><td>HbC</td><td>Glu6Lys</td><td>Crystals, dehydrated cells trapped in spleen</td><td>Comigrates with A2, E and O-Arab; high MCHC, target cells</td></tr><tr><td>HbE</td><td>Glu26Lys</td><td>Cryptic splice site, less beta chain (thalassemic)</td><td>Microcytosis, target cells, no sickling</td></tr></table>",
     "why": [
-     "Glutamic acid to lysine at position 6 is hemoglobin C, which crystallizes in both oxy and deoxy forms.",
-     "Glutamic acid to lysine at position 26 with abnormal splicing is hemoglobin E.",
+     "Glutamic acid to lysine at position 6 is hemoglobin C, which crystallizes in both oxy and deoxy forms but does not form fibers.",
+     "Glu to Lys at position 26 is hemoglobin E, which reduces beta chain production through abnormal splicing and does not polymerize.",
      "",
-     "The direction is reversed: glutamic acid is replaced by valine, and deoxygenation triggers polymerization.",
-     "Absent beta chains with excess alpha chains describe beta thalassemia, a quantitative disorder."
+     "The direction is reversed and the timing is wrong: HbS gains valine and polymerizes when deoxygenated.",
+     "Losing the beta gene is beta thalassemia, a quantitative defect with normal structure, not a single amino acid swap."
     ],
-    "takeaway": "Hemoglobin S is a Glu6Val beta chain substitution; deoxygenated hemoglobin S is much less soluble and polymerizes.",
+    "takeaway": "Hemoglobin S is a Glu6Val beta chain substitution; deoxygenated HbS is about 50 times less soluble than HbA and polymerizes, which sickles the cell.",
     "topic": "Hemoglobin S mutation",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Glutamic acid to lysine at position 6 is hemoglobin C, which crystallizes in both oxy and deoxy forms but does not form fibers.",
+      "if_right": "target cells, intracellular crystals and a high MCHC"
+     },
+     {
+      "choice": 1,
+      "why": "Glu to Lys at position 26 is hemoglobin E, which reduces beta chain production through abnormal splicing and does not polymerize.",
+      "if_right": "a Southeast Asian patient with microcytosis and no sickling"
+     },
+     {
+      "choice": 3,
+      "why": "The direction is reversed and the timing is wrong: HbS gains valine and polymerizes when deoxygenated.",
+      "if_right": "a hydrophobic residue replaced by a charged one with problems only when oxygenated"
+     },
+     {
+      "choice": 4,
+      "why": "Losing the beta gene is beta thalassemia, a quantitative defect with normal structure, not a single amino acid swap.",
+      "if_right": "absent beta chain synthesis with increased HbF and A2"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      27
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      37,
+      35,
+      27,
+      17
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,18 +236,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Sickle cell disease in the United States arises mainly from three genotypes: HbSS, HbSC, and HbS/beta thalassemia. In HbS/beta thalassemia, one beta gene carries the sickle mutation and the other a thalassemia mutation.</p><p>With a beta0 allele, no normal beta chain is made, so there is no hemoglobin A and the disease is clinically indistinguishable from SS. With a beta+ allele, some hemoglobin A is made, and the course is milder and more variable. Increased hemoglobin A2 reflects the thalassemia allele.</p>",
-    "table": null,
+    "html": "<p>Sickle cell disease in the US comes mainly from three genotypes: <b>HbSS, HbSC and HbS/beta thalassemia</b>. In HbS/beta thalassemia, one beta gene makes HbS and the other is a thalassemia allele, and the severity depends on that allele. A <b>beta0</b> allele makes no beta chain, so the patient makes <b>no HbA</b> and is clinically indistinguishable from SS. A <b>beta+</b> allele makes some normal beta chain, so the patient has <b>some HbA</b> and a milder, more variable course. Like other beta thalassemias, both raise A2 and F.</p><p>Patient 1 has HbS, raised A2 and F and no HbA with SS-like severity, which is HbS/beta0. Patient 2 has HbS with about 20% HbA and a milder course, which is HbS/beta+. Neither has HbC, so SC disease is excluded.</p>",
+    "table": "<table><tr><th>Genotype</th><th>Hemoglobin A</th><th>Clinical course</th></tr><tr><td>HbAS (trait)</td><td>Most of the hemoglobin</td><td>Not a sickling disorder; rhabdomyolysis, VTE, renal disease, renal medullary carcinoma</td></tr><tr><td>HbSS</td><td>None</td><td>Sickle cell anemia</td></tr><tr><td>HbS/beta0 thalassemia</td><td>None</td><td>Indistinguishable from SS, most severe anemia</td></tr><tr><td>HbS/beta+ thalassemia</td><td>Some</td><td>Milder than SS, more variable</td></tr><tr><td>HbSC</td><td>None</td><td>SC disease</td></tr></table>",
     "why": [
-     "HbAS (sickle trait) has more hemoglobin A than S and does not cause sickle cell disease; HbSS has no hemoglobin A.",
-     "This reverses them: beta0 makes no hemoglobin A (patient 1), while beta+ makes some (patient 2).",
-     "Neither patient has hemoglobin C, and patient 2 makes hemoglobin A, which beta0 cannot.",
+     "Trait patients have mostly HbA and are not sick, and patient 1 has no HbA.",
+     "This reverses the pair: beta+ makes some HbA, so it fits patient 2, not patient 1.",
+     "HbSC needs hemoglobin C, and neither patient has it.",
      "",
-     "Patient 2 has hemoglobin A and no hemoglobin C, so HbSC does not fit."
+     "HbSS would not show raised A2 with a thalassemic pattern, and patient 2 has no HbC."
     ],
-    "takeaway": "HbS/beta0 thalassemia makes no hemoglobin A and resembles SS; HbS/beta+ makes some hemoglobin A and is milder.",
+    "takeaway": "HbS/beta0 thalassemia makes no hemoglobin A and is as severe as SS; HbS/beta+ makes some hemoglobin A and is milder.",
     "topic": "Sickle cell syndromes: compound heterozygotes",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Trait patients have mostly HbA and are not sick, and patient 1 has no HbA.",
+      "if_right": "patient 1 had 60% HbA and no symptoms"
+     },
+     {
+      "choice": 1,
+      "why": "This reverses the pair: beta+ makes some HbA, so it fits patient 2, not patient 1.",
+      "if_right": "patient 1 had some HbA and the milder course"
+     },
+     {
+      "choice": 2,
+      "why": "HbSC needs hemoglobin C, and neither patient has it.",
+      "if_right": "patient 1 had hemoglobin C with HbS and no HbA"
+     },
+     {
+      "choice": 4,
+      "why": "HbSS would not show raised A2 with a thalassemic pattern, and patient 2 has no HbC.",
+      "if_right": "patient 2 had hemoglobin C on citrate gel electrophoresis"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      29,
+      17
+     ],
+     "answer": [
+      29
+     ],
+     "distractors": [
+      34,
+      29,
+      29,
+      29
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,20 +306,66 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Target cells, irregularly contracted cells, a high MCHC, and mild hemolysis fit homozygous hemoglobin C disease. Hemoglobin C has lysine in place of glutamic acid at position 6 of the beta chain; it is less soluble in both oxy and deoxy forms and forms crystals inside the cell, leaving dehydrated, rigid cells that are trapped in the spleen.</p><p>The lecture stresses that hemoglobin C comigrates with hemoglobin A2, E, and O-Arab on standard electrophoresis, so a band in the A2 position cannot be called C without citrate gel electrophoresis or high-performance liquid chromatography (HPLC).</p>",
-    "table": null,
+    "html": "<p>Hemoglobin C is a <b>Glu6Lys</b> substitution in the beta chain. It is less soluble in both the oxy and deoxy forms and forms <b>crystals inside the red cell</b>; the cells become dehydrated and poorly deformable, with a <b>high MCHC</b>, prominent <b>target cells</b> and irregularly contracted cells, and the spleen traps them, giving a mild hemolytic anemia in HbCC. The lab pitfall is that on standard electrophoresis HbC <b>comigrates with HbA2, HbE and HbO-Arab</b>, so a band in that position cannot be named by position alone. Identifying it needs <b>citrate gel electrophoresis or HPLC</b>.</p><p>This man of West African descent has mild hemolysis, high MCHC, target cells and contracted cells, and a large abnormal band where A2 runs with no HbA. That band could be C, E or O-Arab, so the next step is the test that separates them.</p>",
+    "table": "<table><tr><th>Variant</th><th>Change in beta chain</th><th>Main consequence</th><th>Key lab clue</th></tr><tr><td>HbS</td><td>Glu6Val</td><td>Deoxy-HbS polymerizes, cells sickle</td><td>Abnormal electrophoretic mobility</td></tr><tr><td>HbC</td><td>Glu6Lys</td><td>Crystals, dehydrated cells trapped in spleen</td><td>Comigrates with A2, E and O-Arab; high MCHC, target cells</td></tr><tr><td>HbE</td><td>Glu26Lys</td><td>Cryptic splice site, less beta chain (thalassemic)</td><td>Microcytosis, target cells, no sickling</td></tr></table>",
     "why": [
      "",
-     "Osmotic fragility testing evaluates hereditary spherocytosis, not hemoglobin variants.",
-     "The direct antiglobulin test detects immune hemolysis.",
-     "Heinz bodies point to oxidative damage or unstable hemoglobins such as hemoglobin H.",
-     "Marrow iron stains look for ringed sideroblasts or iron stores, not hemoglobin variants."
+     "Osmotic fragility tests a membrane defect such as spherocytosis, not a hemoglobin variant.",
+     "The direct antiglobulin test looks for antibody on red cells, which would not name a hemoglobin band.",
+     "Supravital staining finds Heinz bodies of G6PD deficiency or HbH, not a comigrating band.",
+     "A marrow iron stain looks for ringed sideroblasts or iron stores, not a hemoglobin variant."
     ],
-    "takeaway": "Hemoglobin C (Glu6Lys) forms intracellular crystals with target cells and high MCHC, and it comigrates with A2, E, and O-Arab, requiring citrate gel or HPLC.",
+    "takeaway": "Hemoglobin C (Glu6Lys) forms crystals with target cells and high MCHC, and it comigrates with A2, E and O-Arab, so citrate gel electrophoresis or HPLC is needed.",
     "topic": "Hemoglobin C",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Osmotic fragility tests a membrane defect such as spherocytosis, not a hemoglobin variant.",
+      "if_right": "a family with spherocytes and suspected hereditary spherocytosis"
+     },
+     {
+      "choice": 2,
+      "why": "The direct antiglobulin test looks for antibody on red cells, which would not name a hemoglobin band.",
+      "if_right": "spherocytes in a patient with suspected autoimmune hemolysis"
+     },
+     {
+      "choice": 3,
+      "why": "Supravital staining finds Heinz bodies of G6PD deficiency or HbH, not a comigrating band.",
+      "if_right": "bite cells after an oxidant drug"
+     },
+     {
+      "choice": 4,
+      "why": "A marrow iron stain looks for ringed sideroblasts or iron stores, not a hemoglobin variant.",
+      "if_right": "a microcytic anemia with high iron and a dimorphic smear"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      37,
+      38
+     ],
+     "answer": [
+      37
+     ],
+     "distractors": [
+      10,
+      10,
+      15,
+      10
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec07/q05_fig.jpg",
+     "slide": 39,
+     "caption": "Hemoglobin C crystal inside a red cell."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec07-q06",
@@ -170,18 +382,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Hemoglobin E substitutes lysine for glutamic acid at position 26 of the beta chain. The single-base change also creates a cryptic splice site, so much of the messenger RNA is processed abnormally and less is translatable. Beta chain production falls, which is why it is called a thalassemic hemoglobinopathy.</p><p>Homozygous HbEE is typically asymptomatic with mild anemia and marked microcytosis (MCV 65 to 70), target cells, and no overt hemolysis or splenomegaly. It is the second most common hemoglobin variant worldwide, most frequent in South and Southeast Asia, and it does not participate in sickling.</p>",
-    "table": null,
+    "html": "<p>Hemoglobin E is a <b>Glu26Lys</b> substitution in the beta chain, the second most common hemoglobin variant worldwide and about 10% of the population in South and Southeast Asia. The single base change does more than swap an amino acid: it creates a <b>cryptic splice site</b>, so some of the beta globin mRNA is processed abnormally and <b>less usable mRNA is translated</b>. Fewer beta chains means less hemoglobin per cell, which is why HbE is called a <b>thalassemic hemoglobinopathy</b>. HbEE patients are asymptomatic with no overt hemolysis or splenomegaly, a mild anemia, <b>microcytosis (MCV 65 to 70)</b>, target cells and contracted cells. HbE does not participate in sickling.</p><p>This woman from Cambodia has homozygous codon 26 changes, an MCV of 67, target cells, normal iron and no hemolysis, so her microcytosis comes from reduced beta chain production through abnormal splicing.</p>",
+    "table": "<table><tr><th>Variant</th><th>Change in beta chain</th><th>Main consequence</th><th>Key lab clue</th></tr><tr><td>HbS</td><td>Glu6Val</td><td>Deoxy-HbS polymerizes, cells sickle</td><td>Abnormal electrophoretic mobility</td></tr><tr><td>HbC</td><td>Glu6Lys</td><td>Crystals, dehydrated cells trapped in spleen</td><td>Comigrates with A2, E and O-Arab; high MCHC, target cells</td></tr><tr><td>HbE</td><td>Glu26Lys</td><td>Cryptic splice site, less beta chain (thalassemic)</td><td>Microcytosis, target cells, no sickling</td></tr></table>",
     "why": [
-     "Polymerization and sickling are features of hemoglobin S; hemoglobin E does not sickle.",
-     "Crystal formation describes hemoglobin C.",
+     "Polymerization on deoxygenation is hemoglobin S (Glu6Val), and HbE does not sickle.",
+     "Crystal formation with dehydrated cells is hemoglobin C at position 6, which gives a high MCHC and hemolysis.",
      "",
-     "Hemoglobin E is a beta chain variant on chromosome 11, not an alpha gene deletion.",
-     "Beta tetramers precipitating in aging cells describe hemoglobin H disease."
+     "Alpha gene deletions on chromosome 16 cause alpha thalassemia, but her change is in the beta genes.",
+     "Beta4 tetramers form when alpha chains are scarce (HbH), the opposite of her beta chain shortage."
     ],
-    "takeaway": "Hemoglobin E (Glu26Lys) creates a cryptic splice site that reduces beta chain production, a thalassemic hemoglobinopathy with microcytosis and no sickling.",
+    "takeaway": "Hemoglobin E (Glu26Lys) creates a cryptic splice site that reduces beta chain mRNA, a thalassemic hemoglobinopathy with microcytosis, target cells and no sickling.",
     "topic": "Hemoglobin E",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Polymerization on deoxygenation is hemoglobin S (Glu6Val), and HbE does not sickle.",
+      "if_right": "a Glu6Val beta chain change with painful crises"
+     },
+     {
+      "choice": 1,
+      "why": "Crystal formation with dehydrated cells is hemoglobin C at position 6, which gives a high MCHC and hemolysis.",
+      "if_right": "a Glu6Lys change with intracellular crystals and mild hemolysis"
+     },
+     {
+      "choice": 3,
+      "why": "Alpha gene deletions on chromosome 16 cause alpha thalassemia, but her change is in the beta genes.",
+      "if_right": "deletion of two alpha genes with a normal electrophoresis"
+     },
+     {
+      "choice": 4,
+      "why": "Beta4 tetramers form when alpha chains are scarce (HbH), the opposite of her beta chain shortage.",
+      "if_right": "three alpha genes deleted with Heinz bodies and bite cells"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      35,
+      36
+     ],
+     "answer": [
+      35
+     ],
+     "distractors": [
+      27,
+      37,
+      13,
+      15
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +452,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>More hemoglobin A than S with a normal blood count and no crises is sickle cell trait (HbAS). The lecture notes that sickle trait is not technically a sickling disorder, but it carries real risks: rhabdomyolysis (as in this player), venous thrombosis and pulmonary embolism, renal disease, and renal medullary carcinoma.</p><p>Complications such as Salmonella osteomyelitis from loss of splenic function belong to sickle cell disease, not trait.</p>",
-    "table": null,
+    "html": "<p><b>Sickle cell trait (HbAS)</b> is not technically a sickling disorder: most of the hemoglobin is HbA, which keeps HbS from polymerizing under ordinary conditions, so carriers have a normal blood count and no pain crises. It is not harmless, though. Trait raises the risk of <b>rhabdomyolysis</b>, especially with intense exertion, of <b>venous thrombosis</b> (about 1.45 times for VTE and 2 times for pulmonary embolism), of <b>renal disease</b> (especially with APOL1 variants) and of <b>renal medullary carcinoma</b>.</p><p>This football player has about 60% HbA and 38% HbS, a normal baseline count and exertional rhabdomyolysis, which is the trait picture. The other kidney-related risk he carries is renal medullary carcinoma.</p>",
+    "table": "<table><tr><th>Genotype</th><th>Hemoglobin A</th><th>Clinical course</th></tr><tr><td>HbAS (trait)</td><td>Most of the hemoglobin</td><td>Not a sickling disorder; rhabdomyolysis, VTE, renal disease, renal medullary carcinoma</td></tr><tr><td>HbSS</td><td>None</td><td>Sickle cell anemia</td></tr><tr><td>HbS/beta0 thalassemia</td><td>None</td><td>Indistinguishable from SS, most severe anemia</td></tr><tr><td>HbS/beta+ thalassemia</td><td>Some</td><td>Milder than SS, more variable</td></tr><tr><td>HbSC</td><td>None</td><td>SC disease</td></tr></table>",
     "why": [
-     "Hydrops fetalis comes from loss of all four alpha genes.",
-     "Salmonella osteomyelitis is a complication of sickle cell disease with splenic loss, not trait.",
-     "He has a normal blood count and needs no transfusions.",
-     "Frontal bossing reflects marrow expansion in beta thalassemia major.",
+     "Hydrops fetalis is a fetus with no alpha genes, which has nothing to do with sickle trait.",
+     "Salmonella osteomyelitis follows splenic loss in sickle cell anemia, which he does not have.",
+     "He has never needed transfusions, so transfusional iron overload does not apply.",
+     "Frontal bossing comes from marrow expansion in beta thalassemia major, not from trait.",
      ""
     ],
-    "takeaway": "Sickle cell trait is not a sickling disorder but increases risk of rhabdomyolysis, venous thrombosis, renal disease, and renal medullary carcinoma.",
+    "takeaway": "Sickle cell trait is not a sickling disorder but raises the risk of rhabdomyolysis, venous thrombosis, renal disease and renal medullary carcinoma.",
     "topic": "Sickle cell trait",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hydrops fetalis is a fetus with no alpha genes, which has nothing to do with sickle trait.",
+      "if_right": "a fetus of two cis alpha thalassemia trait parents"
+     },
+     {
+      "choice": 1,
+      "why": "Salmonella osteomyelitis follows splenic loss in sickle cell anemia, which he does not have.",
+      "if_right": "a child with HbSS disease and a nonpalpable spleen"
+     },
+     {
+      "choice": 2,
+      "why": "He has never needed transfusions, so transfusional iron overload does not apply.",
+      "if_right": "a beta thalassemia major patient transfused every few weeks"
+     },
+     {
+      "choice": 3,
+      "why": "Frontal bossing comes from marrow expansion in beta thalassemia major, not from trait.",
+      "if_right": "a transfusion-dependent child with hepatosplenomegaly and high HbF"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      34
+     ],
+     "answer": [
+      34
+     ],
+     "distractors": [
+      16,
+      31,
+      19,
+      19
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +521,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Loss of two alpha genes is alpha thalassemia trait: lifelong mild microcytic anemia with target cells, often with a normal electrophoresis, so mutation analysis confirms it. The arrangement matters. In the cis form (both deletions on one chromosome, written alpha alpha/--), a parent can pass on a chromosome with no alpha genes; in the trans form (alpha -/alpha -), every chromosome passed on carries one gene.</p><p>When both parents carry the cis deletion, each child has a one in four chance of inheriting two empty chromosomes (--/--). With no alpha chains, gamma chains form tetramers (hemoglobin Bart), causing severe anemia, high-output heart failure, and hydrops fetalis. This is why genetic counseling matters for alpha thalassemia trait.</p>",
-    "table": null,
+    "html": "<p>Each chromosome 16 carries <b>two alpha globin genes</b>, four in all, and the number left decides the syndrome: three is a silent carrier, two is trait, one is hemoglobin H disease and none is hydrops fetalis. Trait can be arranged two ways. In the <b>cis form</b> (alpha alpha/--) both deletions sit on one chromosome, so that chromosome carries no alpha genes at all; in the <b>trans form</b> (alpha -/alpha -) every chromosome still carries one. Trait causes a lifelong mild microcytic anemia with target cells, and the electrophoresis is often normal, so <b>mutation analysis</b> confirms it.</p><p>Both partners here have cis trait, so each can pass on an empty chromosome, and a child has a one in four chance of being --/--. With no alpha chains, gamma chains pair as <b>hemoglobin Bart</b>, which causes severe anemia, high-output heart failure and <b>hydrops fetalis</b>, usually ending in intrauterine death. This is why genetic counseling matters in alpha thalassemia trait.</p>",
+    "table": "<table><tr><th>Genotype</th><th>Alpha genes left</th><th>Syndrome</th><th>Picture</th></tr><tr><td>alpha alpha/alpha -</td><td>3</td><td>Silent carrier</td><td>No anemia, normal cells</td></tr><tr><td>alpha alpha/-- (cis) or alpha -/alpha - (trans)</td><td>2</td><td>Alpha thalassemia trait</td><td>Mild microcytic anemia, target cells, often normal electrophoresis</td></tr><tr><td>alpha -/--</td><td>1</td><td>Hemoglobin H disease</td><td>Beta4 tetramers, Heinz bodies, bite cells, hemolysis, splenomegaly</td></tr><tr><td>--/--</td><td>0</td><td>Hydrops fetalis</td><td>Gamma4 tetramers (Hb Bart), heart failure, intrauterine death</td></tr></table>",
     "why": [
-     "Both partners have alpha gene deletions, not beta globin point mutations.",
-     "Children can inherit more severe genotypes than a silent carrier.",
-     "Beta thalassemia major requires mutations in both beta genes, which neither partner has.",
+     "Sickle cell anemia needs two HbS beta genes, and neither parent has a beta chain variant.",
+     "A silent carrier has three alpha genes, and a cis parent can pass on a chromosome with zero.",
+     "Beta thalassemia major needs two abnormal beta genes on chromosome 11, which these parents do not have.",
      "",
-     "Hemoglobin C is a beta chain variant unrelated to alpha deletions."
+     "Hemoglobin C disease is a beta chain variant and needs two HbC genes."
     ],
-    "takeaway": "In alpha thalassemia trait, cis deletions (alpha alpha/--) can be passed as a chromosome with no alpha genes, so two cis carriers risk hemoglobin Bart hydrops fetalis.",
+    "takeaway": "In alpha thalassemia trait, the cis arrangement (alpha alpha/--) can pass on a chromosome with no alpha genes, so two cis carriers risk a --/-- fetus with hemoglobin Bart hydrops fetalis.",
     "topic": "Alpha thalassemia trait: cis versus trans",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Sickle cell anemia needs two HbS beta genes, and neither parent has a beta chain variant.",
+      "if_right": "both parents had sickle trait with hemoglobin S on electrophoresis"
+     },
+     {
+      "choice": 1,
+      "why": "A silent carrier has three alpha genes, and a cis parent can pass on a chromosome with zero.",
+      "if_right": "both parents carried trans trait, so every chromosome passed on held one gene"
+     },
+     {
+      "choice": 2,
+      "why": "Beta thalassemia major needs two abnormal beta genes on chromosome 11, which these parents do not have.",
+      "if_right": "both parents had beta thalassemia trait with increased hemoglobin A2"
+     },
+     {
+      "choice": 4,
+      "why": "Hemoglobin C disease is a beta chain variant and needs two HbC genes.",
+      "if_right": "both parents had hemoglobin C trait on citrate gel electrophoresis"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      13,
+      14
+     ],
+     "answer": [
+      13,
+      16
+     ],
+     "distractors": [
+      27,
+      13,
+      19,
+      37
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,20 +592,68 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Transfusion dependence from late infancy, microcytic hypochromic cells, target cells, nucleated red cells, and high hemoglobin F describe beta thalassemia major. With little or no beta chain, excess alpha chains form unstable aggregates that destroy red cell precursors in the marrow (ineffective erythropoiesis).</p><p>The anemia drives intense expansion of erythropoiesis in the marrow and outside it (extramedullary erythropoiesis), which deforms the bones of the face and skull (frontal bossing, maxillary prominence) and enlarges the liver and spleen. His transfusions and increased gut iron absorption also cause iron overload, a separate complication.</p>",
+    "html": "<p>In <b>beta thalassemia major</b> there is little or no beta globin, so the excess alpha chains form very unstable aggregates that kill red cell precursors in the marrow. This is <b>ineffective erythropoiesis</b>: the marrow works intensely but releases few cells. Symptoms appear at 6 to 12 months, as gamma chain production (hemoglobin F) falls, and the anemia is moderate to severe and transfusion dependent. The constant drive to make red cells <b>expands the marrow space</b> in the skull and facial bones (<b>frontal bossing, maxillary prominence</b>) and pushes blood formation into the liver and spleen (extramedullary erythropoiesis, hepatosplenomegaly).</p><p>This boy has been transfused since 10 months, has growth retardation, a prominent forehead and upper jaw, hepatosplenomegaly, target cells, nucleated red cells and high hemoglobin F. His facial changes come from marrow expansion. Iron overload, from transfusions plus gut hyperabsorption, is his other major long-term risk.</p>",
     "table": null,
     "why": [
-     "Iron overload damages organs but is not what reshapes the facial bones.",
+     "Transfusional iron loads organs such as the liver and heart; it does not reshape facial bones.",
      "",
-     "Sickling does not occur in beta thalassemia major.",
-     "Oxidant-triggered hemolysis is G6PD deficiency.",
-     "Marrow infiltration by tumor is myelophthisic anemia."
+     "Bone infarction from sickled cells needs hemoglobin S, and his electrophoresis shows high hemoglobin F, not S.",
+     "Oxidant drug hemolysis is G6PD deficiency, which is episodic and does not cause bone changes.",
+     "Metastatic tumor causes myelophthisis in adults, not bone expansion in a transfused child."
     ],
-    "takeaway": "Beta thalassemia major causes ineffective erythropoiesis and extramedullary erythropoiesis (frontal bossing, hepatosplenomegaly), transfusion dependence, high hemoglobin F, and iron overload.",
+    "takeaway": "Beta thalassemia major causes ineffective erythropoiesis, which expands the marrow (frontal bossing, maxillary prominence) and drives extramedullary erythropoiesis; patients are transfusion dependent with high HbF and iron overload.",
     "topic": "Beta thalassemia major",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Transfusional iron loads organs such as the liver and heart; it does not reshape facial bones.",
+      "if_right": "a chronically transfused patient with liver fibrosis and heart failure from iron deposits"
+     },
+     {
+      "choice": 2,
+      "why": "Bone infarction from sickled cells needs hemoglobin S, and his electrophoresis shows high hemoglobin F, not S.",
+      "if_right": "a child with HbSS disease and painful bone crises"
+     },
+     {
+      "choice": 3,
+      "why": "Oxidant drug hemolysis is G6PD deficiency, which is episodic and does not cause bone changes.",
+      "if_right": "an X-linked enzyme defect with bite cells after a sulfa drug"
+     },
+     {
+      "choice": 4,
+      "why": "Metastatic tumor causes myelophthisis in adults, not bone expansion in a transfused child.",
+      "if_right": "an older adult with cancer, bone lesions and teardrop cells"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      19,
+      22
+     ],
+     "answer": [
+      19,
+      20,
+      21
+     ],
+     "distractors": [
+      19,
+      31,
+      10,
+      19
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec07/q09_fig.jpg",
+     "slide": 21,
+     "caption": "Bone changes of beta thalassemia major: facial prominence and a skull film showing the marrow expansion."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec07-q10",
@@ -290,18 +670,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Repeated sickling and infarction destroy the spleen over time, which is why it is no longer palpable and why red cells still carry nuclear remnants the spleen would normally remove. Without splenic function, patients with sickle cell anemia are highly susceptible to infection from encapsulated organisms, and osteomyelitis in sickle cell anemia is classically caused by Salmonella.</p><p>The lecture's treatment list begins with vaccinations against pneumococcus, meningococcus, and Haemophilus influenzae, which directly target the encapsulated organisms. Hydroxyurea and crizanlizumab reduce sickling and pain crises, and chelation addresses iron overload from transfusions.</p>",
-    "table": null,
+    "html": "<p>In <b>sickle cell anemia</b>, repeated sickling and infarction inside the spleen destroy it early in childhood, a process called autosplenectomy. Without a working spleen, the body loses its main filter for bacteria coated with capsules, so patients are at high risk of <b>infection from encapsulated organisms</b>, and infarcted bone is seeded easily, which is why <b>Salmonella osteomyelitis</b> is a classic complication. The marker of a nonfunctioning spleen is the persistence of nuclear remnants in red cells that the spleen would normally remove. The prevention for the infection risk is <b>vaccination against pneumococcus, meningococcus and Haemophilus influenzae</b>.</p><p>This boy has osteomyelitis, a spleen that has not been palpable for years and nuclear remnants on his smear. Hydroxyurea reduces sickling complications overall, but the measure aimed at the encapsulated organism risk from spleen loss is the vaccine series.</p>",
+    "table": "<table><tr><th>Treatment</th><th>What it does</th></tr><tr><td>Vaccines (pneumococcal, meningococcal, H influenzae)</td><td>Protect against encapsulated organisms after spleen loss</td></tr><tr><td>Hydroxyurea</td><td>Raises HbF; fewer strokes, pain and acute chest; better survival</td></tr><tr><td>Crizanlizumab</td><td>Blocks P-selectin; about 50% fewer pain crises</td></tr><tr><td>Exchange transfusion</td><td>Acute chest syndrome, acute stroke, priapism</td></tr><tr><td>Chelation</td><td>Iron overload from transfusion</td></tr><tr><td>Gene therapy (Casgevy, Lyfgenia)</td><td>Raise HbF or add a modified beta globin gene</td></tr></table>",
     "why": [
-     "Hydroxyurea reduces sickling events but is not the measure aimed at encapsulated bacteria.",
-     "Crizanlizumab reduces pain crises by blocking P-selectin adhesion.",
-     "Chelation treats transfusion iron overload, not infection risk.",
-     "Eye examinations screen for retinal damage, not infection.",
+     "Hydroxyurea raises HbF and lowers pain, stroke and acute chest, but it does not replace the spleen's defense against encapsulated bacteria.",
+     "Crizanlizumab blocks P-selectin to cut pain crises, not infections.",
+     "Chelation removes transfusional iron and does nothing for infection risk.",
+     "Annual eye exams screen for retinopathy, not infection.",
      ""
     ],
-    "takeaway": "Sickle cell anemia causes loss of splenic function and infection with encapsulated organisms (and Salmonella osteomyelitis); vaccination is the prevention.",
+    "takeaway": "Sickle cell anemia destroys splenic function, raising risk of encapsulated organism infection and Salmonella osteomyelitis; pneumococcal, meningococcal and H influenzae vaccines are the prevention.",
     "topic": "Sickle cell disease complications",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hydroxyurea raises HbF and lowers pain, stroke and acute chest, but it does not replace the spleen's defense against encapsulated bacteria.",
+      "if_right": "the goal were fewer pain crises and acute chest episodes"
+     },
+     {
+      "choice": 1,
+      "why": "Crizanlizumab blocks P-selectin to cut pain crises, not infections.",
+      "if_right": "the goal were to reduce vaso-occlusive pain crises"
+     },
+     {
+      "choice": 2,
+      "why": "Chelation removes transfusional iron and does nothing for infection risk.",
+      "if_right": "a chronically transfused patient with rising ferritin"
+     },
+     {
+      "choice": 3,
+      "why": "Annual eye exams screen for retinopathy, not infection.",
+      "if_right": "screening for retinal damage in an adult with sickle cell disease"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      31
+     ],
+     "answer": [
+      31,
+      32
+     ],
+     "distractors": [
+      32,
+      32,
+      33,
+      32
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -320,18 +740,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>BCL11A represses gamma globin after infancy. Disrupting it (the Casgevy approach) restores gamma chain production and therefore hemoglobin F (alpha2 gamma2). Hemoglobin F does not join hemoglobin S polymers, so more of it reduces sickling.</p><p>Hydroxyurea also increases hemoglobin F, along with lowering the white cell count and enlarging red cells, and it decreases stroke, pain, and acute chest syndrome and improves survival. Crizanlizumab works differently, by blocking P-selectin adhesion.</p>",
-    "table": null,
+    "html": "<p>Hemoglobin F (alpha2 gamma2) does not join HbS polymers, so every bit of HbF inside a sickle cell <b>dilutes HbS and slows polymerization</b>. After birth the gamma genes are switched off, and <b>BCL11A</b> is one of the repressors that keeps them off. <b>Casgevy</b> uses CRISPR to disrupt BCL11A in the patient's own stem cells, so they make gamma chains and HbF again. <b>Hydroxyurea</b> works toward the same end by a drug route: it <b>increases HbF</b> (and lowers white cells and enlarges the cells), which <b>decreases stroke, pain and acute chest syndrome and improves survival</b>.</p><p>This woman with frequent crises and acute chest syndrome is offered a therapy whose whole point is more HbF, and the oral drug that shares that benefit is hydroxyurea. Folate, crizanlizumab and chelation all help sickle cell patients, but none raises HbF.</p>",
+    "table": "<table><tr><th>Therapy</th><th>Mechanism</th></tr><tr><td>Hydroxyurea</td><td>Increases HbF</td></tr><tr><td>Casgevy</td><td>CRISPR disrupts BCL11A, raising gamma chains and HbF</td></tr><tr><td>Lyfgenia</td><td>Lentiviral vector adds a modified beta globin gene</td></tr><tr><td>Crizanlizumab</td><td>Blocks P-selectin adhesion</td></tr><tr><td>Chelation</td><td>Removes transfusional iron</td></tr></table>",
     "why": [
-     "Folate supports red cell production; it does not raise hemoglobin F and is no longer standard of care.",
-     "Crizanlizumab reduces pain crises by blocking P-selectin, not by raising hemoglobin F.",
+     "Folate supports red cell production but does not change which hemoglobin is made, and it is no longer standard of care.",
+     "Crizanlizumab blocks P-selectin adhesion to reduce pain crises; it does not raise HbF.",
      "",
-     "Deferasirox is an oral iron chelator for iron overload.",
-     "Penicillin prevents infection and does not change hemoglobin composition."
+     "Deferasirox chelates iron in transfused patients and has no effect on globin genes.",
+     "Penicillin prevents infection from encapsulated organisms, not sickling."
     ],
-    "takeaway": "Disrupting BCL11A (gene therapy) and hydroxyurea both increase hemoglobin F, which reduces sickling complications.",
+    "takeaway": "Hydroxyurea and BCL11A-targeted gene therapy both raise hemoglobin F, which dilutes HbS, slows polymerization and reduces sickle cell complications.",
     "topic": "Fetal hemoglobin induction",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Folate supports red cell production but does not change which hemoglobin is made, and it is no longer standard of care.",
+      "if_right": "a patient with documented folate deficiency and macrocytosis"
+     },
+     {
+      "choice": 1,
+      "why": "Crizanlizumab blocks P-selectin adhesion to reduce pain crises; it does not raise HbF.",
+      "if_right": "the goal were to block cell adhesion and halve pain crises"
+     },
+     {
+      "choice": 3,
+      "why": "Deferasirox chelates iron in transfused patients and has no effect on globin genes.",
+      "if_right": "a chronically transfused patient with iron overload"
+     },
+     {
+      "choice": 4,
+      "why": "Penicillin prevents infection from encapsulated organisms, not sickling.",
+      "if_right": "a young child with functional asplenia needing infection prophylaxis"
+     }
+    ],
+    "objective": "Understand the pathogenesis, morphology, clinical presentation and management of Thalassemia syndromes, HbS syndromes, HbE syndromes, HbC syndromes, Hgb Constant Spring",
+    "slides": {
+     "stem": [
+      33
+     ],
+     "answer": [
+      32,
+      33
+     ],
+     "distractors": [
+      32,
+      32,
+      33,
+      32
+     ]
+    },
+    "deck": "07 Hemoglobinopathies and Thalassemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

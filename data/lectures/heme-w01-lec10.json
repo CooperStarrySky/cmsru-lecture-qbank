@@ -20,18 +20,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Neutrophils in the blood sit in two pools: a marginating pool lined up along vessel walls and a freely circulating pool. A routine count samples only the circulating pool. Glucocorticoids are one of the listed drug causes of secondary neutrophilia, largely by shifting cells off the vessel walls into the circulation.</p><p>An abrupt rise to mature neutrophils, with no fever, no immature forms, normal other cell lines, and a normal count a month ago, fits a drug effect. A myeloproliferative disorder would be persistent and usually involves other lines, and infection would typically bring fever and a left shift.</p>",
-    "table": null,
+    "html": "<p>Neutrophilia is an <b>absolute neutrophil count above 7,000 to 7,500/microL</b>, and its causes split into primary (myeloproliferative disorders such as CML, ET and PV, and leukocyte adhesion deficiency) and secondary (infection, inflammation and necrosis, malignancy, stress, smoking, an absent spleen, and <b>drugs such as glucocorticoids</b>, lithium and G-CSF). Once neutrophils leave the marrow they spend only 6 to 10 hours in the blood, split between a <b>marginating pool</b> along vessel walls and a <b>circulating pool</b>, and a CBC counts only the circulating pool. Glucocorticoids raise the count quickly by moving cells off the vessel walls into the circulating pool, so the cells are mature and there is no left shift. In this patient the decisive points are the timing (2 days after starting prednisone), a normal count last month, normal red cells and platelets, and <b>no fever or immature forms</b>. That pattern is a drug effect, not a marrow disorder or an infection. Recognizing it avoids a needless infection or leukemia workup in a patient on steroids.</p>",
+    "table": "<table><tr><th>Type</th><th>Examples</th><th>Pattern</th></tr><tr><td>Primary</td><td>CML, ET, PV; LAD</td><td>persistent, often other cell lines abnormal or lifelong</td></tr><tr><td>Secondary</td><td>infection, inflammation, burns, malignancy, stress, smoking</td><td>infection brings fever and a left shift</td></tr><tr><td>Secondary, drugs</td><td>glucocorticoids, lithium, G/M-CSF</td><td>abrupt rise after the drug, mature cells</td></tr><tr><td>Secondary, spleen</td><td>absent spleen</td><td>history of splenectomy or asplenia</td></tr></table>",
     "why": [
      "",
-     "Leukocyte adhesion deficiency type I causes lifelong neutrophilia beginning in infancy, with severe infections.",
-     "Primary neutrophilia from a myeloproliferative disorder such as chronic myeloid leukemia would not appear 2 days after a new drug with a normal count last month.",
-     "Infection is the most common cause of neutrophilia overall, but this patient is afebrile and improving with no left shift.",
-     "An absent spleen can cause neutrophilia, but nothing here suggests asplenia."
+     "A CD18 defect is LAD type I, a lifelong neutrophilia with severe pus-free infections from infancy, not a new rise in an adult on steroids.",
+     "A clonal myeloproliferative disorder gives a persistent count, often with other lines abnormal, not a jump 2 days after a new drug with a normal count last month.",
+     "He is afebrile and improving, and the smear has no immature forms, so infection does not explain the count.",
+     "Nothing points to an absent or nonfunctioning spleen in this patient."
     ],
-    "takeaway": "Glucocorticoids cause secondary neutrophilia, largely by moving neutrophils from the marginating pool into the circulating pool that the CBC measures.",
+    "takeaway": "Glucocorticoids cause a secondary neutrophilia of mature cells, without a left shift, by shifting neutrophils from the marginating pool into the circulating pool that the CBC measures.",
     "topic": "Secondary neutrophilia: glucocorticoids",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A CD18 defect is LAD type I, a lifelong neutrophilia with severe pus-free infections from infancy, not a new rise in an adult on steroids.",
+      "if_right": "an infant with delayed umbilical cord separation and infections without pus"
+     },
+     {
+      "choice": 2,
+      "why": "A clonal myeloproliferative disorder gives a persistent count, often with other lines abnormal, not a jump 2 days after a new drug with a normal count last month.",
+      "if_right": "a persistently high count with basophilia, splenomegaly and a left shift over months"
+     },
+     {
+      "choice": 3,
+      "why": "He is afebrile and improving, and the smear has no immature forms, so infection does not explain the count.",
+      "if_right": "fever and a left shift with bands in a patient with pneumonia"
+     },
+     {
+      "choice": 4,
+      "why": "Nothing points to an absent or nonfunctioning spleen in this patient.",
+      "if_right": "a patient with neutrophilia years after a splenectomy for trauma"
+     }
+    ],
+    "objective": "Recognize the secondary causes of neutrophilia (ANC above 7,000 to 7,500), including drugs such as glucocorticoids.",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      6,
+      8
+     ],
+     "distractors": [
+      39,
+      8,
+      8,
+      8
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +90,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>A mild, isolated, lifelong low neutrophil count in a healthy person of African ancestry with no unusual infections is Duffy-null associated neutrophil count (DANC), formerly called benign ethnic neutropenia. Roughly 2 in 3 people in the US of African or Middle Eastern ancestry carry the Duffy-null phenotype.</p><p>The cause is a polymorphism in ACKR1, which encodes the Duffy antigen receptor for chemokines. These individuals lack the Duffy (Fy) antigen on their red cells. Neutrophil production is normal; cells are redistributed to the marginating pool or reserves, so infection risk is not increased and no treatment is needed.</p>",
-    "table": null,
+    "html": "<p>Not every low neutrophil count means disease: <b>Duffy-null associated neutrophil count (DANC)</b>, formerly benign ethnic neutropenia, is a benign variant. It comes from a <b>polymorphism in ACKR1</b>, the gene for the Duffy antigen receptor for chemokines (DARC), so these people are <b>negative for the Duffy (Fy) antigen on their red cells</b>. Neutrophil production is normal; the low count reflects redistribution from the circulating to the marginating pool or smaller granulocyte reserves. About 2 in 3 people in the US of African or Middle Eastern ancestry have the Duffy-null phenotype. The diagnosis rests on an <b>isolated, persistent mild neutropenia with no history of unusual or severe infections</b>, and no therapy is needed. This patient has a mild ANC of 1,200, normal other lines, counts in the same range since childhood, and no serious infections, so her red cells will most likely type Duffy-negative. Knowing this spares healthy people repeated workups and marrow biopsies.</p>",
+    "table": "<table><tr><th>Cause</th><th>Mechanism</th><th>Key clue</th><th>Treatment</th></tr><tr><td>DANC</td><td>ACKR1 polymorphism, Duffy-negative red cells, redistribution</td><td>mild, stable, lifelong, no unusual infections</td><td>none</td></tr><tr><td>Cyclic neutropenia</td><td>autosomal dominant ELANE mutation</td><td>nadir about every 21 days, ulcers, fevers</td><td>G-CSF to keep ANC above 1,000</td></tr><tr><td>Drug-induced</td><td>less production or more destruction</td><td>onset 7 to 21 days after a new drug</td><td>stop the drug</td></tr><tr><td>Immune (Felty, alloimmune)</td><td>antibodies against neutrophil antigens</td><td>RA with splenomegaly; newborn with maternal antibody</td><td>treat the cause</td></tr><tr><td>T-cell LGL leukemia</td><td>clonal large granular lymphocytes</td><td>RA, splenomegaly, LGLs, clonal TCR rearrangement</td><td>hematology care</td></tr></table>",
     "why": [
-     "ELANE mutations cause cyclic neutropenia, which brings recurrent fevers, ulcers and infections every 21 days.",
-     "Antineutrophil antibodies cause immune neutropenia, such as in lupus or Felty syndrome, not a lifelong benign variant.",
-     "Absent CD18 is leukocyte adhesion deficiency, which causes neutrophilia and severe infections.",
-     "Clonal T-cell receptor rearrangement suggests large granular lymphocytic leukemia, which causes recurrent infections and splenomegaly.",
+     "ELANE mutations cause cyclic neutropenia, with fevers, ulcers and infections every 21 days rather than a stable mild count.",
+     "Antineutrophil antibodies cause immune neutropenia, usually tied to lupus, RA or a newborn, not a benign lifelong variant.",
+     "Absent CD18 is LAD type I, which raises the neutrophil count and causes severe infections.",
+     "Clonal TCR rearrangement marks T-cell LGL leukemia, which brings lymphocytosis, splenomegaly and infections.",
      ""
     ],
-    "takeaway": "DANC is a benign, lifelong mild neutropenia caused by an ACKR1 polymorphism (Duffy-negative red cells) with no added infection risk and no treatment needed.",
+    "takeaway": "DANC is a mild, stable, isolated neutropenia from an ACKR1 polymorphism (Duffy-negative red cells) with normal production, no added infection risk and no treatment.",
     "topic": "Duffy-null associated neutrophil count",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "ELANE mutations cause cyclic neutropenia, with fevers, ulcers and infections every 21 days rather than a stable mild count.",
+      "if_right": "fevers and mouth ulcers recurring every 3 weeks with matching drops in the ANC"
+     },
+     {
+      "choice": 1,
+      "why": "Antineutrophil antibodies cause immune neutropenia, usually tied to lupus, RA or a newborn, not a benign lifelong variant.",
+      "if_right": "neutropenia with splenomegaly in a patient with long-standing rheumatoid arthritis"
+     },
+     {
+      "choice": 2,
+      "why": "Absent CD18 is LAD type I, which raises the neutrophil count and causes severe infections.",
+      "if_right": "an infant with delayed cord separation, pus-free infections and a very high neutrophil count"
+     },
+     {
+      "choice": 3,
+      "why": "Clonal TCR rearrangement marks T-cell LGL leukemia, which brings lymphocytosis, splenomegaly and infections.",
+      "if_right": "neutropenia, splenomegaly and many large granular lymphocytes on the smear"
+     }
+    ],
+    "objective": "Describe Duffy-null associated neutrophil count (DANC): ACKR1 polymorphism, Duffy-negative red cells, no added infection risk.",
+    "slides": {
+     "stem": [
+      22,
+      23
+     ],
+     "answer": [
+      22
+     ],
+     "distractors": [
+      19,
+      24,
+      37,
+      27
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +160,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Delayed umbilical cord separation, infections without pus, and very high blood neutrophil counts that cannot reach tissue (few cells in the skin window) describe leukocyte adhesion deficiency (LAD) type I, an autosomal recessive defect in CD18.</p><p>CD18 is the shared chain of the CD11/CD18 integrins, which bind ICAM on activated endothelium for firm adhesion. Without it, neutrophils roll but cannot stop and leave the vessel, so they pile up in the blood and are missing at sites of infection. Flow cytometry showing abnormal CD18 confirms it; severe disease is treated with allogeneic stem cell transplantation.</p>",
-    "table": null,
+    "html": "<p>A neutrophil reaches infected tissue in steps: <b>rolling</b> along the endothelium, <b>firm adhesion</b>, diapedesis, chemotaxis, phagocytosis, degranulation and killing, and each step has its own disorder. <b>Leukocyte adhesion deficiency (LAD) type I</b> is an autosomal recessive defect in <b>CD18</b>, the shared chain of the CD11/CD18 integrins, so the integrin cannot bind ICAM and neutrophils cannot firmly adhere. They roll but never stop and leave the vessel, so they pile up in the blood: baseline counts of 15,000 to 60,000 and over 100,000 during infection, with marrow myeloid hyperplasia. At the site of infection there are few neutrophils, so infections are chronic or gangrenous with <b>no pus</b>, wounds heal slowly, and the <b>umbilical cord separates late</b>. The Rebuck skin window test recovers rare neutrophils, and flow cytometry shows abnormal CD18 expression. This infant has every piece of that picture, and severe disease is treated with allogeneic stem cell transplant.</p>",
+    "table": "<table><tr><th>Step</th><th>Disorder</th><th>Defect</th><th>Clue</th></tr><tr><td>Rolling</td><td>LAD type II</td><td>sialyl-Lewis X</td><td>rolling fails</td></tr><tr><td>Firm adhesion</td><td>LAD type I</td><td>CD18 integrin</td><td>delayed cord separation, no pus, marked neutrophilia</td></tr><tr><td>Degranulation</td><td>Chediak-Higashi</td><td>LYST, lysosomal granules</td><td>albinism, neuropathy, giant inclusions</td></tr><tr><td>Killing</td><td>Chronic granulomatous disease</td><td>NADPH oxidase</td><td>catalase-positive infections, abnormal NBT</td></tr><tr><td>Killing</td><td>MPO deficiency</td><td>myeloperoxidase</td><td>usually no symptoms, sometimes Candida</td></tr></table>",
     "why": [
-     "Absent sialyl-Lewis X is LAD type II, a defect of rolling rather than firm adhesion.",
-     "Defective granule trafficking is Chediak-Higashi syndrome, which brings albinism and giant granules.",
-     "Absent NADPH oxidase is chronic granulomatous disease; neutrophils reach tissue and form pus and granulomas.",
+     "Absent sialyl-Lewis X is LAD type II, which breaks the earlier rolling step, not the integrin-driven firm adhesion.",
+     "Defective lysosomal granule trafficking is Chediak-Higashi syndrome, with albinism, neuropathy and giant granules.",
+     "Absent NADPH oxidase is chronic granulomatous disease; neutrophils still reach tissue and form abscesses.",
      "",
-     "Myeloperoxidase deficiency is usually asymptomatic and does not delay cord separation."
+     "Myeloperoxidase deficiency is usually without symptoms and does not delay cord separation or raise the count."
     ],
-    "takeaway": "LAD type I (CD18 defect) impairs firm adhesion: delayed cord separation, pus-free infections, and marked neutrophilia.",
+    "takeaway": "LAD type I is an autosomal recessive CD18 defect that blocks firm adhesion, giving delayed umbilical cord separation, pus-free infections and marked neutrophilia.",
     "topic": "Leukocyte adhesion deficiency type I",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Absent sialyl-Lewis X is LAD type II, which breaks the earlier rolling step, not the integrin-driven firm adhesion.",
+      "if_right": "a defect in the selectin ligand sialyl-Lewis X that stops neutrophil rolling"
+     },
+     {
+      "choice": 1,
+      "why": "Defective lysosomal granule trafficking is Chediak-Higashi syndrome, with albinism, neuropathy and giant granules.",
+      "if_right": "a child with oculocutaneous albinism, nystagmus and giant inclusions in white cells"
+     },
+     {
+      "choice": 2,
+      "why": "Absent NADPH oxidase is chronic granulomatous disease; neutrophils still reach tissue and form abscesses.",
+      "if_right": "recurrent catalase-positive abscesses with an abnormal nitroblue tetrazolium test"
+     },
+     {
+      "choice": 4,
+      "why": "Myeloperoxidase deficiency is usually without symptoms and does not delay cord separation or raise the count.",
+      "if_right": "a healthy adult with thrush and neutrophils lacking peroxidase activity"
+     }
+    ],
+    "objective": "Describe leukocyte adhesion deficiency type I: abnormal CD18, impaired firm adhesion, delayed cord separation, no pus, neutrophilia.",
+    "slides": {
+     "stem": [
+      38,
+      39
+     ],
+     "answer": [
+      31,
+      37
+     ],
+     "distractors": [
+      31,
+      41,
+      46,
+      51
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -99,7 +220,7 @@
    "id": "heme-w01-lec10-q04",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 10 slides",
-   "stem": "A 35-year-old man with type 2 diabetes is evaluated for recurrent oral thrush. He has otherwise been healthy, with no serious bacterial infections. His neutrophil count is normal, a nitroblue tetrazolium test shows normal reduction, and flow cytometry shows normal CD18 expression. On the automated analyzer, his neutrophils fail to stain in the peroxidase channel.\n\nWhich of the following is the most likely diagnosis?",
+   "stem": "A 35-year-old man with type 2 diabetes is evaluated for recurrent oral thrush. He has otherwise been healthy, with no serious bacterial infections. His neutrophil count is normal, a nitroblue tetrazolium test shows normal reduction, and flow cytometry shows normal CD18 expression. A cytochemical stain shows that his neutrophils lack the primary (azurophilic) granule enzyme that combines hydrogen peroxide with halides.\n\nWhich of the following is the most likely diagnosis?",
    "choices": [
     "Chronic granulomatous disease",
     "Leukocyte adhesion deficiency type I",
@@ -110,18 +231,60 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A normal nitroblue tetrazolium test means NADPH oxidase works, so the respiratory burst produces H2O2. What is missing is the next step: myeloperoxidase (MPO), stored in primary (azurophilic) granules, uses H2O2 and halides to make hypochlorous acid. Absent peroxidase staining shows the enzyme is not there.</p><p>MPO deficiency is the most common phagocytic disorder (about 1 in 4,000), autosomal recessive, and most patients have no symptoms. Some, especially with diabetes, develop mucocutaneous Candida infections such as thrush.</p>",
-    "table": null,
+    "html": "<p>Oxygen-dependent killing runs in two steps: <b>NADPH oxidase</b> makes superoxide and H2O2 in the respiratory burst, and then <b>myeloperoxidase (MPO)</b>, stored in the <b>primary (azurophilic) granules</b>, combines H2O2 with halides into stronger oxidants. A normal nitroblue tetrazolium test shows the first step works, so the problem sits downstream at MPO. <b>MPO deficiency</b> is the <b>most common phagocytic disorder</b> (about 1 in 4,000), autosomal recessive, and most patients have no symptoms because the respiratory burst still produces oxidants. Some develop <b>mucocutaneous infections such as thrush (Candida)</b>. This man has normal counts, normal NBT, normal CD18 and neutrophils lacking the primary granule enzyme, with thrush as his only problem, which fits MPO deficiency. Because it is usually silent, it is often found by chance rather than by severe infection.</p>",
+    "table": "<table><tr><th>Step</th><th>Disorder</th><th>Defect</th><th>Clue</th></tr><tr><td>Rolling</td><td>LAD type II</td><td>sialyl-Lewis X</td><td>rolling fails</td></tr><tr><td>Firm adhesion</td><td>LAD type I</td><td>CD18 integrin</td><td>delayed cord separation, no pus, marked neutrophilia</td></tr><tr><td>Degranulation</td><td>Chediak-Higashi</td><td>LYST, lysosomal granules</td><td>albinism, neuropathy, giant inclusions</td></tr><tr><td>Killing</td><td>Chronic granulomatous disease</td><td>NADPH oxidase</td><td>catalase-positive infections, abnormal NBT</td></tr><tr><td>Killing</td><td>MPO deficiency</td><td>myeloperoxidase</td><td>usually no symptoms, sometimes Candida</td></tr></table>",
     "why": [
-     "CGD gives an abnormal nitroblue tetrazolium test and serious catalase-positive infections.",
-     "LAD type I shows abnormal CD18 and neutrophilia, which this patient lacks.",
+     "CGD gives an abnormal NBT test and serious catalase-positive infections, while his NBT is normal.",
+     "LAD type I shows abnormal CD18 and marked neutrophilia, and his CD18 and count are normal.",
      "",
-     "Chediak-Higashi brings albinism, neuropathy and giant granules that stain strongly with peroxidase.",
-     "Cyclic neutropenia causes low counts every 21 days; his counts are normal."
+     "Chediak-Higashi brings albinism, neuropathy and pyogenic infections, with giant granules that are peroxidase-positive.",
+     "Cyclic neutropenia causes a falling count about every 21 days, and his count is normal."
     ],
-    "takeaway": "MPO deficiency is the most common phagocyte disorder: normal NBT, absent peroxidase staining, usually asymptomatic or mild Candida infections.",
+    "takeaway": "MPO deficiency, the most common phagocyte disorder, leaves NADPH oxidase intact (normal NBT) but removes the primary granule enzyme that uses H2O2, so most patients are asymptomatic or get Candida infections.",
     "topic": "Myeloperoxidase deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CGD gives an abnormal NBT test and serious catalase-positive infections, while his NBT is normal.",
+      "if_right": "a boy with Staphylococcus and Aspergillus abscesses and failed nitroblue tetrazolium reduction"
+     },
+     {
+      "choice": 1,
+      "why": "LAD type I shows abnormal CD18 and marked neutrophilia, and his CD18 and count are normal.",
+      "if_right": "an infant with delayed cord separation, no pus and very high neutrophil counts"
+     },
+     {
+      "choice": 3,
+      "why": "Chediak-Higashi brings albinism, neuropathy and pyogenic infections, with giant granules that are peroxidase-positive.",
+      "if_right": "a child with oculocutaneous albinism, photophobia and giant inclusions in white cells"
+     },
+     {
+      "choice": 4,
+      "why": "Cyclic neutropenia causes a falling count about every 21 days, and his count is normal.",
+      "if_right": "a child with fevers and mouth ulcers every 3 weeks during matching ANC nadirs"
+     }
+    ],
+    "objective": "Describe myeloperoxidase deficiency: the most common phagocytic disorder, usually asymptomatic, sometimes Candida infections.",
+    "slides": {
+     "stem": [
+      49,
+      51
+     ],
+     "answer": [
+      51,
+      28,
+      33
+     ],
+     "distractors": [
+      49,
+      37,
+      41,
+      19
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +303,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Neutropenia that recurs every 21 days, beginning in the first years of life, with fever, aphthous ulcers and gingival inflammation during each nadir, is cyclic neutropenia. Serial counts over several weeks are what reveal the cycle; a single CBC can be normal.</p><p>Cyclic neutropenia is autosomal dominant (fitting an affected mother and daughter) and is caused by mutations in ELANE (ELA2), the gene for neutrophil elastase. Treatment is G-CSF to keep the absolute neutrophil count above 1,000, plus supportive care of infections.</p>",
-    "table": null,
+    "html": "<p>Congenital neutropenias show up in the first years of life and include Shwachman-Diamond syndrome, WHIM syndrome, severe congenital neutropenia and <b>cyclic neutropenia</b>. Cyclic neutropenia is <b>autosomal dominant</b> and caused by mutations in <b>ELANE (ELA2)</b>, the neutrophil elastase gene. The count falls to a nadir <b>about every 21 days</b> and then recovers, so a single CBC can look normal and serial counts are needed to catch the cycle. During each nadir patients get fevers, malaise, recurrent infections, <b>aphthous ulcers and gingival inflammation</b>. This girl has exactly that 3-week rhythm since infancy, a normal marrow otherwise, and an affected mother, which fits a dominant ELANE mutation. Treatment is <b>G-CSF to keep the ANC above 1,000</b>, along with treating infections.</p>",
+    "table": "<table><tr><th>Cause</th><th>Mechanism</th><th>Key clue</th><th>Treatment</th></tr><tr><td>DANC</td><td>ACKR1 polymorphism, Duffy-negative red cells, redistribution</td><td>mild, stable, lifelong, no unusual infections</td><td>none</td></tr><tr><td>Cyclic neutropenia</td><td>autosomal dominant ELANE mutation</td><td>nadir about every 21 days, ulcers, fevers</td><td>G-CSF to keep ANC above 1,000</td></tr><tr><td>Drug-induced</td><td>less production or more destruction</td><td>onset 7 to 21 days after a new drug</td><td>stop the drug</td></tr><tr><td>Immune (Felty, alloimmune)</td><td>antibodies against neutrophil antigens</td><td>RA with splenomegaly; newborn with maternal antibody</td><td>treat the cause</td></tr><tr><td>T-cell LGL leukemia</td><td>clonal large granular lymphocytes</td><td>RA, splenomegaly, LGLs, clonal TCR rearrangement</td><td>hematology care</td></tr></table>",
     "why": [
-     "LYST mutations cause Chediak-Higashi syndrome, a recessive granule disorder with albinism.",
-     "ACKR1 polymorphisms cause DANC, a stable mild neutropenia without symptoms.",
-     "NADPH oxidase defects cause chronic granulomatous disease, a functional defect with normal counts.",
+     "LYST mutations cause Chediak-Higashi syndrome, a recessive granule disorder with albinism and neuropathy, not a cyclic count.",
+     "ACKR1 polymorphisms cause DANC, a stable mild neutropenia without symptoms or cycles.",
+     "NADPH oxidase defects cause chronic granulomatous disease, a killing defect with normal counts.",
      "",
-     "CD18 defects cause LAD type I, which raises rather than lowers the neutrophil count."
+     "CD18 defects cause LAD type I, which raises the neutrophil count rather than dropping it on a cycle."
     ],
-    "takeaway": "Cyclic neutropenia is an autosomal dominant ELANE mutation causing neutropenia about every 21 days with fever, ulcers and infections; treat with G-CSF.",
+    "takeaway": "Cyclic neutropenia is an autosomal dominant ELANE mutation that drops the ANC about every 21 days with fever, aphthous ulcers and infections, and is treated with G-CSF.",
     "topic": "Cyclic neutropenia: cause",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "LYST mutations cause Chediak-Higashi syndrome, a recessive granule disorder with albinism and neuropathy, not a cyclic count.",
+      "if_right": "a child with oculocutaneous albinism, neuropathy and giant granules"
+     },
+     {
+      "choice": 1,
+      "why": "ACKR1 polymorphisms cause DANC, a stable mild neutropenia without symptoms or cycles.",
+      "if_right": "a healthy adult of African ancestry with a lifelong stable ANC near 1,200"
+     },
+     {
+      "choice": 2,
+      "why": "NADPH oxidase defects cause chronic granulomatous disease, a killing defect with normal counts.",
+      "if_right": "a boy with catalase-positive abscesses and abnormal NBT reduction"
+     },
+     {
+      "choice": 4,
+      "why": "CD18 defects cause LAD type I, which raises the neutrophil count rather than dropping it on a cycle.",
+      "if_right": "an infant with delayed cord separation and neutrophilia above 100,000 during infection"
+     }
+    ],
+    "objective": "Describe cyclic neutropenia: autosomal dominant ELANE mutation, neutropenia every 21 days, treated with G-CSF.",
+    "slides": {
+     "stem": [
+      19
+     ],
+     "answer": [
+      19
+     ],
+     "distractors": [
+      41,
+      22,
+      46,
+      37
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -159,10 +361,10 @@
    "id": "heme-w01-lec10-q06",
    "source": "practice",
    "source_ref": "Written from the 2025-26 Lecture 10 slides",
-   "stem": "A full-term newborn develops omphalitis and a skin infection on day 5 of life. His absolute neutrophil count is 300/microL (normal for age above 1,500); hemoglobin and platelets are normal. His mother is healthy, takes no medications, and has a normal neutrophil count. Testing finds antibodies in the mother's serum that react with the father's neutrophils and the infant's neutrophils, but not with her own.\n\nWhich of the following best explains the infant's neutropenia?",
+   "stem": "A full-term newborn develops omphalitis and a skin infection on day 5 of life. His absolute neutrophil count is 300/microL (normal for age above 1,500); hemoglobin and platelets are normal. His mother is healthy, takes no medications, and has a normal neutrophil count. Antineutrophil antibodies are found in both the infant's serum and the mother's serum. The mother's antibodies bind the infant's neutrophils but not her own.\n\nWhich of the following best explains the infant's neutropenia?",
    "choices": [
     "Bone marrow suppression from a maternal medication",
-    "The infant's own antibodies against his neutrophils",
+    "The infant's own antibodies against his own neutrophil antigens",
     "An inherited defect in neutrophil elastase",
     "Maternal antibodies against paternal neutrophil antigens",
     "Clonal expansion of large granular lymphocytes"
@@ -170,18 +372,57 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Immune neutropenias are caused by antibodies against neutrophil antigens. In alloimmune neonatal neutropenia, the mother lacks a neutrophil antigen the fetus inherited from the father, she makes antibodies against it, and those antibodies cross the placenta and destroy the baby's neutrophils.</p><p>The test result spells out the mechanism: maternal antibodies bind paternal and infant neutrophils but not her own. The counterpart in adults is autoimmune neutropenia, either idiopathic or secondary to lupus or rheumatoid arthritis.</p>",
-    "table": null,
+    "html": "<p>Immune neutropenia is caused by <b>antibodies against antigens on neutrophils</b>, and the source of the antibody sorts the type. In <b>alloimmune neonatal neutropenia</b>, the fetus inherits a neutrophil antigen from the father that the mother lacks, the mother makes antibodies against it, and those antibodies cross into the baby and destroy its neutrophils. In <b>autoimmune neutropenia</b> the person makes antibodies against their own neutrophils, either idiopathically or secondary to lupus or rheumatoid arthritis. The deciding finding here is that the <b>mother's antibodies bind the baby's neutrophils but not her own</b>: she is reacting to an antigen she does not carry, which the infant could only have inherited from the father. The mother is healthy and unmedicated, so there is no drug to blame. Recognizing the mechanism matters because the antibody came from the mother, not from a disease in the infant.</p>",
+    "table": "<table><tr><th>Cause</th><th>Mechanism</th><th>Key clue</th><th>Treatment</th></tr><tr><td>DANC</td><td>ACKR1 polymorphism, Duffy-negative red cells, redistribution</td><td>mild, stable, lifelong, no unusual infections</td><td>none</td></tr><tr><td>Cyclic neutropenia</td><td>autosomal dominant ELANE mutation</td><td>nadir about every 21 days, ulcers, fevers</td><td>G-CSF to keep ANC above 1,000</td></tr><tr><td>Drug-induced</td><td>less production or more destruction</td><td>onset 7 to 21 days after a new drug</td><td>stop the drug</td></tr><tr><td>Immune (Felty, alloimmune)</td><td>antibodies against neutrophil antigens</td><td>RA with splenomegaly; newborn with maternal antibody</td><td>treat the cause</td></tr><tr><td>T-cell LGL leukemia</td><td>clonal large granular lymphocytes</td><td>RA, splenomegaly, LGLs, clonal TCR rearrangement</td><td>hematology care</td></tr></table>",
     "why": [
-     "The mother takes no medications, so there is no drug to cross the placenta.",
-     "Autoimmune neutropenia arises from a person's own antibodies; this antibody came from the mother.",
-     "ELANE mutations cause cyclic or severe congenital neutropenia, which would not be explained by a maternal antibody.",
+     "The mother takes no medications, so there is no drug to suppress the infant's marrow.",
+     "An infant's own antibodies would be autoimmune neutropenia, but here the antibody comes from the mother and spares her own cells.",
+     "An elastase defect is cyclic or congenital neutropenia and would not explain a maternal antibody against the infant's cells.",
      "",
-     "LGL leukemia is an adult clonal disorder."
+     "LGL leukemia is an adult clonal disorder with splenomegaly and large granular lymphocytes."
     ],
-    "takeaway": "Alloimmune neonatal neutropenia results from maternal antibodies against fetal neutrophil antigens of paternal origin.",
+    "takeaway": "Alloimmune neonatal neutropenia comes from maternal antibodies against fetal neutrophil antigens of paternal origin, unlike autoimmune neutropenia, in which patients make antibodies against their own cells.",
     "topic": "Alloimmune neonatal neutropenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The mother takes no medications, so there is no drug to suppress the infant's marrow.",
+      "if_right": "a mother on an antithyroid drug in late pregnancy with a neutropenic newborn"
+     },
+     {
+      "choice": 1,
+      "why": "An infant's own antibodies would be autoimmune neutropenia, but here the antibody comes from the mother and spares her own cells.",
+      "if_right": "an older child or adult with lupus and antibodies against their own neutrophils"
+     },
+     {
+      "choice": 2,
+      "why": "An elastase defect is cyclic or congenital neutropenia and would not explain a maternal antibody against the infant's cells.",
+      "if_right": "an autosomal dominant ELANE mutation with neutropenia every 21 days"
+     },
+     {
+      "choice": 4,
+      "why": "LGL leukemia is an adult clonal disorder with splenomegaly and large granular lymphocytes.",
+      "if_right": "an adult with RA, splenomegaly and clonal large granular lymphocytes"
+     }
+    ],
+    "objective": "Distinguish alloimmune neonatal neutropenia from autoimmune neutropenia.",
+    "slides": {
+     "stem": [
+      24
+     ],
+     "answer": [
+      24
+     ],
+     "distractors": [
+      17,
+      24,
+      19,
+      26
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +441,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Eosinophilia is an eosinophil count over 500/microL. Its common causes are allergy and atopy, drugs, parasitic infection, adrenal insufficiency, vasculitis, and hematologic malignancies. This patient's workup rules out each of the reversible causes: no atopy, no drugs, negative stool studies, normal cortisol.</p><p>Hypereosinophilic syndrome (HES) is defined on the slides as eosinophils above 1,500/microL plus organ injury. Here the eosinophils have damaged the heart, producing a restrictive pattern, and the skin is involved as well.</p>",
-    "table": null,
+    "html": "<p>Eosinophilia is an <b>eosinophil count above 500/microL</b>. The causes to work through are allergy and atopy (asthma, urticaria, food sensitivity), <b>drugs</b> (penicillins, NSAIDs, ranitidine, aspirin, DRESS), <b>parasites</b> (tapeworm, schistosomiasis, hookworm, filariasis), <b>adrenal insufficiency</b>, vasculitis and serum sickness, and hematologic malignancies such as Hodgkin lymphoma, CML and chronic eosinophilic leukemia. <b>Hypereosinophilic syndrome (HES)</b> is defined as <b>eosinophils above 1,500/microL plus organ injury</b>. This man's workup removes the secondary causes one at a time: no atopy, no drugs, three negative stool studies and a normal cortisol. His count of 4,800 is persistent, and he has <b>organ damage</b>, with a stiff, thickened heart and a rash. That combination meets the definition of HES, and the heart involvement is why it needs prompt treatment.</p>",
+    "table": "<table><tr><th>Cause of eosinophilia</th><th>What rules it in</th></tr><tr><td>Allergy or atopy</td><td>asthma, urticaria, food sensitivity</td></tr><tr><td>Drugs</td><td>penicillins, NSAIDs, ranitidine, aspirin, DRESS</td></tr><tr><td>Parasites</td><td>tapeworm, schistosomiasis, hookworm, filariasis</td></tr><tr><td>Adrenal insufficiency</td><td>low cortisol</td></tr><tr><td>Hypereosinophilic syndrome</td><td>eosinophils above 1,500 plus organ injury, no other cause</td></tr></table>",
     "why": [
-     "A drug reaction needs a culprit drug, and he takes none.",
-     "Parasitic infection such as hookworm is unlikely with three negative stool examinations.",
+     "A drug reaction needs a culprit drug, and he takes no medications.",
+     "Hookworm is unlikely with three negative stool examinations, and it would not explain the cardiac injury.",
      "",
-     "Allergic asthma raises eosinophils, but he has no asthma or atopy, and it would not explain cardiac injury.",
+     "Allergic asthma raises eosinophils, but he has no asthma or atopy and it would not damage the heart.",
      "Adrenal insufficiency causes eosinophilia, but his cortisol is normal."
     ],
-    "takeaway": "Hypereosinophilic syndrome is eosinophils above 1,500/microL with organ injury after allergic, drug, parasitic and adrenal causes are excluded.",
+    "takeaway": "Hypereosinophilic syndrome is eosinophils above 1,500/microL with organ injury once allergic, drug, parasitic, adrenal and malignant causes are excluded.",
     "topic": "Eosinophilia: hypereosinophilic syndrome",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A drug reaction needs a culprit drug, and he takes no medications.",
+      "if_right": "eosinophilia and rash a few weeks after starting a penicillin or an NSAID"
+     },
+     {
+      "choice": 1,
+      "why": "Hookworm is unlikely with three negative stool examinations, and it would not explain the cardiac injury.",
+      "if_right": "eosinophilia with hookworm eggs found in the stool"
+     },
+     {
+      "choice": 3,
+      "why": "Allergic asthma raises eosinophils, but he has no asthma or atopy and it would not damage the heart.",
+      "if_right": "mild eosinophilia in a patient with wheezing, urticaria and food sensitivities"
+     },
+     {
+      "choice": 4,
+      "why": "Adrenal insufficiency causes eosinophilia, but his cortisol is normal.",
+      "if_right": "eosinophilia with a low cortisol and hypotension"
+     }
+    ],
+    "objective": "List the causes of eosinophilia (count above 500) and define hypereosinophilic syndrome.",
+    "slides": {
+     "stem": [
+      12
+     ],
+     "answer": [
+      12
+     ],
+     "distractors": [
+      12,
+      12,
+      12,
+      12
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +510,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Severe neutropenia (agranulocytosis, absolute neutrophil count under 500) appearing within the typical window of 7 to 21 days after starting a drug, with normal red cells and platelets, is drug-induced neutropenia until proven otherwise. The diagnosis is clinical, and the antithyroid drugs methimazole and propylthiouracil (PTU) are both on the list of culprits.</p><p>The core step is to stop the offending drug, after which counts usually recover over 1 to 3 weeks. Switching to PTU is not safe, because PTU belongs to the same class and is also a listed cause.</p>",
-    "table": null,
+    "html": "<p>Drug-induced neutropenia typically appears <b>7 to 21 days after a medication is started</b>, works by decreased production or increased destruction, and is a <b>clinical diagnosis</b>; when the marrow is examined it shows absent precursors or maturation arrest. The listed culprits include H2 antagonists, <b>antithyroid drugs (PTU and methimazole)</b>, NSAIDs and sulfasalazine, carbamazepine and phenytoin, antibiotics, antiarrhythmics, isotretinoin, diuretics and cytotoxic chemotherapy. Severity follows the absolute neutrophil count: under 1,500 is neutropenia and <b>under 500 is severe neutropenia or agranulocytosis</b>. The management that follows from the cause is to <b>stop the offending drug</b>, after which the effect usually lasts 1 to 3 weeks and then resolves. Here a new drug started 16 days ago, an ANC of 150 with normal red cells and platelets, and a normal CBC last year point to methimazole. Switching to PTU keeps her on the same drug class, which is itself a listed cause, so both antithyroid drugs should be avoided. A febrile patient with an ANC this low is at real risk of overwhelming infection, which is why the drug comes off at once.</p>",
+    "table": "<table><tr><th>Cause</th><th>Mechanism</th><th>Key clue</th><th>Treatment</th></tr><tr><td>DANC</td><td>ACKR1 polymorphism, Duffy-negative red cells, redistribution</td><td>mild, stable, lifelong, no unusual infections</td><td>none</td></tr><tr><td>Cyclic neutropenia</td><td>autosomal dominant ELANE mutation</td><td>nadir about every 21 days, ulcers, fevers</td><td>G-CSF to keep ANC above 1,000</td></tr><tr><td>Drug-induced</td><td>less production or more destruction</td><td>onset 7 to 21 days after a new drug</td><td>stop the drug</td></tr><tr><td>Immune (Felty, alloimmune)</td><td>antibodies against neutrophil antigens</td><td>RA with splenomegaly; newborn with maternal antibody</td><td>treat the cause</td></tr><tr><td>T-cell LGL leukemia</td><td>clonal large granular lymphocytes</td><td>RA, splenomegaly, LGLs, clonal TCR rearrangement</td><td>hematology care</td></tr></table>",
     "why": [
-     "PTU is itself a listed cause of drug-induced neutropenia, so switching risks the same reaction.",
+     "PTU is in the same antithyroid class and is itself a listed cause of drug-induced neutropenia, so switching repeats the risk.",
      "",
-     "Continuing the drug keeps the cause in place; G-CSF does not make continued exposure safe.",
-     "Glucocorticoids are not the treatment for drug-induced neutropenia and would further raise infection risk.",
-     "Transplant is for marrow failure syndromes, not a reversible drug reaction."
+     "Continuing methimazole leaves the cause in place, and G-CSF does not make ongoing exposure to the culprit safe.",
+     "Glucocorticoids do not treat drug-induced neutropenia and would add to her infection risk.",
+     "Transplant is for severe or marrow failure disease, not a reversible drug reaction that recovers in weeks."
     ],
-    "takeaway": "Drug-induced neutropenia (for example from methimazole or PTU) is a clinical diagnosis managed by stopping the offending drug; counts usually recover within weeks.",
+    "takeaway": "Drug-induced neutropenia begins 7 to 21 days after a new drug, is diagnosed clinically, and is treated by stopping the drug and avoiding others in the same class.",
     "topic": "Drug-induced neutropenia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "PTU is in the same antithyroid class and is itself a listed cause of drug-induced neutropenia, so switching repeats the risk.",
+      "if_right": "a patient with a mild, non-neutropenic side effect of methimazole such as itching"
+     },
+     {
+      "choice": 2,
+      "why": "Continuing methimazole leaves the cause in place, and G-CSF does not make ongoing exposure to the culprit safe.",
+      "if_right": "an autosomal dominant ELANE mutation with neutropenia recurring every 21 days"
+     },
+     {
+      "choice": 3,
+      "why": "Glucocorticoids do not treat drug-induced neutropenia and would add to her infection risk.",
+      "if_right": "an autoimmune process such as lupus driving the low count"
+     },
+     {
+      "choice": 4,
+      "why": "Transplant is for severe or marrow failure disease, not a reversible drug reaction that recovers in weeks.",
+      "if_right": "severe LAD type I or chronic granulomatous disease in a child"
+     }
+    ],
+    "objective": "Recognize drug-induced neutropenia (onset 7 to 21 days after a drug, a clinical diagnosis) and its common culprits.",
+    "slides": {
+     "stem": [
+      14,
+      17,
+      18
+     ],
+     "answer": [
+      17,
+      18
+     ],
+     "distractors": [
+      18,
+      21,
+      15,
+      39
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -260,18 +582,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The triad of rheumatoid arthritis, splenomegaly and neutropenia, with recurrent infections, is Felty syndrome. The slides describe its pathogenesis as antineutrophil antibodies that coat neutrophils, which are then destroyed (an autoimmune neutropenia secondary to rheumatoid arthritis).</p><p>Large granular lymphocytic (LGL) leukemia can look similar, since 25 to 50% of patients have rheumatoid arthritis, neutropenia and splenomegaly. The normal smear and the absence of a clonal population on flow cytometry argue against LGL here.</p>",
-    "table": null,
+    "html": "<p>Immune neutropenias are caused by <b>antibodies against antigens on neutrophils</b>; they can be alloimmune (maternal antibodies in a newborn) or autoimmune, either idiopathic or secondary to lupus or rheumatoid arthritis. <b>Felty syndrome</b> is the classic secondary form, defined by the triad of <b>rheumatoid arthritis, splenomegaly and neutropenia</b>, with recurrent infections and sometimes portal hypertension. Its pathogenesis is <b>antineutrophil antibodies that coat neutrophils, which are then destroyed</b>. The main look-alike is T-cell large granular lymphocytic (LGL) leukemia, because 25 to 50% of LGL patients have rheumatoid arthritis, neutropenia and splenomegaly too. What separates them is a clonal population of large granular lymphocytes, which is absent in Felty. This patient has long-standing RA, a palpable spleen, an ANC of 600 and recurrent pneumonias, with <b>no increase in LGLs and no clonal population on flow cytometry</b>, which points to Felty syndrome.</p>",
+    "table": "<table><tr><th>Cause</th><th>Mechanism</th><th>Key clue</th><th>Treatment</th></tr><tr><td>DANC</td><td>ACKR1 polymorphism, Duffy-negative red cells, redistribution</td><td>mild, stable, lifelong, no unusual infections</td><td>none</td></tr><tr><td>Cyclic neutropenia</td><td>autosomal dominant ELANE mutation</td><td>nadir about every 21 days, ulcers, fevers</td><td>G-CSF to keep ANC above 1,000</td></tr><tr><td>Drug-induced</td><td>less production or more destruction</td><td>onset 7 to 21 days after a new drug</td><td>stop the drug</td></tr><tr><td>Immune (Felty, alloimmune)</td><td>antibodies against neutrophil antigens</td><td>RA with splenomegaly; newborn with maternal antibody</td><td>treat the cause</td></tr><tr><td>T-cell LGL leukemia</td><td>clonal large granular lymphocytes</td><td>RA, splenomegaly, LGLs, clonal TCR rearrangement</td><td>hematology care</td></tr></table>",
     "why": [
-     "Clonal T or NK cell expansion is LGL leukemia, which the smear and flow cytometry argue against.",
-     "Maternal antibodies against paternal antigens cause alloimmune neonatal neutropenia in newborns.",
+     "Clonal cytotoxic T cells define T-cell LGL leukemia, which her normal smear and flow cytometry argue against.",
+     "Maternal antibodies against paternal neutrophil antigens cause neutropenia in a newborn, not a 63-year-old.",
      "",
-     "DANC causes a mild, benign neutropenia without infections or splenomegaly.",
-     "Defective NADPH oxidase is chronic granulomatous disease, a disorder of neutrophil function, not number."
+     "The Duffy-null phenotype gives a mild benign neutropenia without splenomegaly or recurrent infections.",
+     "Defective NADPH oxidase is chronic granulomatous disease, a disorder of neutrophil killing with normal counts."
     ],
-    "takeaway": "Felty syndrome (rheumatoid arthritis, splenomegaly, neutropenia) is caused by antineutrophil antibodies; LGL leukemia is the look-alike to exclude.",
+    "takeaway": "Felty syndrome (RA, splenomegaly, neutropenia) is an autoimmune neutropenia in which antibodies coat and destroy neutrophils; clonal LGLs instead point to LGL leukemia.",
     "topic": "Felty syndrome",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Clonal cytotoxic T cells define T-cell LGL leukemia, which her normal smear and flow cytometry argue against.",
+      "if_right": "many large granular lymphocytes and a clonal T-cell receptor rearrangement"
+     },
+     {
+      "choice": 1,
+      "why": "Maternal antibodies against paternal neutrophil antigens cause neutropenia in a newborn, not a 63-year-old.",
+      "if_right": "a newborn whose mother makes antibodies against a neutrophil antigen inherited from the father"
+     },
+     {
+      "choice": 3,
+      "why": "The Duffy-null phenotype gives a mild benign neutropenia without splenomegaly or recurrent infections.",
+      "if_right": "a healthy person of African ancestry with a stable mild ANC and no infections"
+     },
+     {
+      "choice": 4,
+      "why": "Defective NADPH oxidase is chronic granulomatous disease, a disorder of neutrophil killing with normal counts.",
+      "if_right": "a child with recurrent catalase-positive infections and an abnormal NBT test"
+     }
+    ],
+    "objective": "Describe Felty syndrome (rheumatoid arthritis, splenomegaly, neutropenia) and its antibody-mediated pathogenesis.",
+    "slides": {
+     "stem": [
+      25,
+      26
+     ],
+     "answer": [
+      24,
+      25
+     ],
+     "distractors": [
+      26,
+      24,
+      22,
+      46
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -290,20 +653,66 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Oculocutaneous albinism, photophobia, nystagmus, neuropathy and recurrent pyogenic infections in a child of consanguineous parents describe Chediak-Higashi syndrome, an autosomal recessive disorder of the LYST (CHS1) gene.</p><p>LYST mutations disrupt protein trafficking and the formation of lysosomal granules, so granules fuse into large inclusions seen in all nucleated cell lines and accentuated by a peroxidase stain. Neutrophils with these abnormal granules cannot degranulate properly, which explains the infections. The same trafficking defect in melanocytes causes the albinism.</p>",
-    "table": null,
+    "html": "<p><b>Chediak-Higashi syndrome</b> is a rare autosomal recessive disorder of the <b>CHS1 (LYST) gene</b> that causes a generalized <b>defect of protein trafficking and lysosomal granule formation</b>. In neutrophils the abnormal granules cannot be delivered properly, so degranulation fails and patients have <b>recurrent pyogenic infections</b>. The same trafficking defect in melanocytes and nerves explains the rest of the picture: <b>oculocutaneous albinism</b>, sable (silvery) hair, sun sensitivity, photophobia and neuropathy. The diagnostic finding is <b>large inclusions in all nucleated cell lines</b>, accentuated by a peroxidase stain. This boy has staphylococcal infections, light skin and hair, photophobia, nystagmus, a new neuropathy and consanguineous parents, which together predict giant granules on his smear. Treatment is supportive, with prophylactic antibiotics.</p>",
+    "table": "<table><tr><th>Step</th><th>Disorder</th><th>Defect</th><th>Clue</th></tr><tr><td>Rolling</td><td>LAD type II</td><td>sialyl-Lewis X</td><td>rolling fails</td></tr><tr><td>Firm adhesion</td><td>LAD type I</td><td>CD18 integrin</td><td>delayed cord separation, no pus, marked neutrophilia</td></tr><tr><td>Degranulation</td><td>Chediak-Higashi</td><td>LYST, lysosomal granules</td><td>albinism, neuropathy, giant inclusions</td></tr><tr><td>Killing</td><td>Chronic granulomatous disease</td><td>NADPH oxidase</td><td>catalase-positive infections, abnormal NBT</td></tr><tr><td>Killing</td><td>MPO deficiency</td><td>myeloperoxidase</td><td>usually no symptoms, sometimes Candida</td></tr></table>",
     "why": [
-     "Hypersegmented neutrophils point to B12 or folate deficiency.",
-     "Failed nitroblue tetrazolium reduction is the test result in chronic granulomatous disease, which has no albinism.",
-     "CD18 defects cause LAD type I with delayed cord separation, not albinism or neuropathy.",
-     "Absent peroxidase staining is myeloperoxidase deficiency; in Chediak-Higashi the peroxidase stain highlights the large granules.",
+     "Hypersegmented neutrophils come from impaired DNA synthesis in B12 or folate deficiency, which does not cause albinism or infections like these.",
+     "Failed NBT reduction is chronic granulomatous disease, which causes catalase-positive infections but no albinism, photophobia or neuropathy.",
+     "Absent CD18 is LAD type I, with neutrophilia, pus-free infections and delayed cord separation rather than albinism.",
+     "MPO deficiency gives neutrophils that lack peroxidase activity, while in Chediak-Higashi the peroxidase stain highlights the large granules.",
      ""
     ],
-    "takeaway": "Chediak-Higashi syndrome (LYST defect) impairs granule trafficking: giant inclusions, albinism, neuropathy and recurrent pyogenic infections.",
+    "takeaway": "Chediak-Higashi syndrome is an autosomal recessive LYST defect in granule trafficking: giant peroxidase-positive inclusions in nucleated cells, oculocutaneous albinism, neuropathy and pyogenic infections.",
     "topic": "Chediak-Higashi syndrome",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Hypersegmented neutrophils come from impaired DNA synthesis in B12 or folate deficiency, which does not cause albinism or infections like these.",
+      "if_right": "a patient with macrocytic anemia and neutrophils with six or more nuclear lobes"
+     },
+     {
+      "choice": 1,
+      "why": "Failed NBT reduction is chronic granulomatous disease, which causes catalase-positive infections but no albinism, photophobia or neuropathy.",
+      "if_right": "a boy with catalase-positive abscesses and granulomas but normal pigmentation"
+     },
+     {
+      "choice": 2,
+      "why": "Absent CD18 is LAD type I, with neutrophilia, pus-free infections and delayed cord separation rather than albinism.",
+      "if_right": "an infant with delayed cord separation and very high neutrophil counts"
+     },
+     {
+      "choice": 3,
+      "why": "MPO deficiency gives neutrophils that lack peroxidase activity, while in Chediak-Higashi the peroxidase stain highlights the large granules.",
+      "if_right": "an otherwise healthy adult with occasional thrush and no albinism"
+     }
+    ],
+    "objective": "Describe Chediak-Higashi syndrome: LYST mutation, defective granule trafficking, albinism, neuropathy and giant inclusions.",
+    "slides": {
+     "stem": [
+      42
+     ],
+     "answer": [
+      41,
+      43
+     ],
+     "distractors": [
+      5,
+      49,
+      37,
+      51
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec10/q10_fig.jpg",
+     "slide": 55,
+     "caption": "Neutrophils in Chediak-Higashi syndrome with large abnormal cytoplasmic granules."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec10-q11",
@@ -320,18 +729,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Recurrent infections with catalase-positive organisms (Staphylococcus, Serratia, Aspergillus) in boys of one family suggest X-linked chronic granulomatous disease (CGD). The defect is in NADPH oxidase, so the respiratory burst fails and neutrophils make little superoxide and hydrogen peroxide (H2O2).</p><p>Catalase-negative bacteria such as streptococci produce their own H2O2, which accumulates inside the phagosome and can be used by the neutrophil's myeloperoxidase system to kill them. Catalase-positive organisms break down their own H2O2 (2 H2O2 to 2 H2O plus O2), leaving the CGD neutrophil with nothing to work with. Diagnosis is by impaired nitroblue tetrazolium reduction or reduced superoxide or H2O2 generation.</p>",
-    "table": null,
+    "html": "<p>Neutrophils kill by oxygen-dependent and oxygen-independent means. The oxygen-dependent path starts with <b>NADPH oxidase</b>, which drives the <b>respiratory burst</b> that makes superoxide and hydrogen peroxide (H2O2), and myeloperoxidase then combines H2O2 with halides into stronger oxidants. In <b>chronic granulomatous disease (CGD)</b>, usually X-linked (male to female 6 to 1), NADPH oxidase activity is low, so the neutrophil makes little H2O2 of its own. Catalase-negative bacteria such as streptococci make H2O2 and leave it in the phagosome, where the neutrophil can use it to kill them. <b>Catalase-positive organisms</b> break down their own H2O2 (2 H2O2 to 2 H2O plus O2), so the CGD neutrophil has nothing to work with and cannot kill them. That is why this boy, with an affected brother and healthy sisters, gets <b>Staphylococcus, Serratia and Aspergillus</b> infections while his strep throat clears normally. The diagnosis is confirmed by <b>impaired nitroblue tetrazolium reduction</b> or reduced superoxide or H2O2 generation.</p>",
+    "table": "<table><tr><th>Organism type</th><th>Own H2O2</th><th>Outcome in CGD</th><th>Examples</th></tr><tr><td>Catalase-negative</td><td>left in the phagosome</td><td>neutrophil borrows it, killing works</td><td>streptococci</td></tr><tr><td>Catalase-positive</td><td>destroyed by catalase</td><td>no H2O2, killing fails</td><td>Staph, Klebsiella, Serratia, E. coli, Pseudomonas, Salmonella, Aspergillus, Candida, Nocardia, Mycobacterium</td></tr></table>",
     "why": [
      "",
-     "CD18 is a neutrophil integrin, not a microbial ligand, and CGD neutrophils have normal adhesion.",
-     "Phagocytes still play a major role against streptococci; complement alone does not explain the pattern.",
-     "Oxygen-independent mechanisms are intact in CGD for all organisms, so they do not explain the difference.",
-     "Antibodies help opsonize, but they do not explain why only catalase-positive organisms cause disease."
+     "CD18 is a neutrophil integrin, not a microbial molecule, and CGD neutrophils adhere and reach tissue normally.",
+     "Neutrophil phagocytosis and killing still matter for streptococci, so complement alone does not explain the split.",
+     "Oxygen-independent killing such as lactoferrin is intact for all organisms in CGD, so it cannot explain why only one group escapes.",
+     "Antibodies help opsonize, but they do not explain why disease is confined to catalase-positive organisms."
     ],
-    "takeaway": "In CGD, absent NADPH oxidase leaves neutrophils unable to kill catalase-positive organisms, which destroy the H2O2 that catalase-negative bacteria supply.",
+    "takeaway": "In CGD, absent NADPH oxidase leaves neutrophils without their own H2O2, so they kill catalase-negative organisms using the microbe's H2O2 but fail against catalase-positive organisms that destroy it.",
     "topic": "Chronic granulomatous disease: catalase-positive organisms",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "CD18 is a neutrophil integrin, not a microbial molecule, and CGD neutrophils adhere and reach tissue normally.",
+      "if_right": "an infant with delayed cord separation and pus-free infections from a CD18 defect"
+     },
+     {
+      "choice": 2,
+      "why": "Neutrophil phagocytosis and killing still matter for streptococci, so complement alone does not explain the split.",
+      "if_right": "a patient with a defect in IgG or C3 who has trouble with phagocytosis of encapsulated bacteria"
+     },
+     {
+      "choice": 3,
+      "why": "Oxygen-independent killing such as lactoferrin is intact for all organisms in CGD, so it cannot explain why only one group escapes.",
+      "if_right": "a defect limited to the oxygen-dependent pathway with absent oxygen-independent mediators"
+     },
+     {
+      "choice": 4,
+      "why": "Antibodies help opsonize, but they do not explain why disease is confined to catalase-positive organisms.",
+      "if_right": "a patient with absent antibody production and infections across many organism types"
+     }
+    ],
+    "objective": "Explain why chronic granulomatous disease causes infections with catalase-positive organisms.",
+    "slides": {
+     "stem": [
+      45,
+      47
+     ],
+     "answer": [
+      46,
+      47
+     ],
+     "distractors": [
+      37,
+      31,
+      33,
+      33
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -350,18 +800,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Neutropenia, recurrent infections, splenomegaly and rheumatoid arthritis with an expansion of large granular lymphocytes describe large granular lymphocytic (LGL) leukemia, a clonal proliferation of T cells or natural killer (NK) cells. The CD3-positive phenotype here points to the T-cell form.</p><p>Diagnosis combines LGLs in blood or marrow, flow cytometry, and a test for clonality: T-cell receptor gene rearrangement studies are positive in T-cell LGL (and negative in the NK-cell form, which has no T-cell receptor to rearrange). Clonality is what separates LGL leukemia from Felty syndrome, which shares the same clinical triad.</p>",
-    "table": null,
+    "html": "<p><b>Large granular lymphocytic (LGL) leukemia</b> is a <b>clonal proliferation</b> of large granular lymphocytes, either <b>T cells or natural killer (NK) cells</b>. It presents with neutropenia, recurrent infections and splenomegaly, and <b>25 to 50% of patients have rheumatoid arthritis</b>, so it overlaps clinically with Felty syndrome. Diagnosis combines LGLs in the blood or marrow, flow cytometry to type them, and a test for clonality. <b>T-cell receptor gene rearrangement</b> is <b>positive in T-cell LGL and negative in NK-cell LGL</b>, since NK cells do not rearrange a T-cell receptor. This man has RA, a large spleen, an ANC of 400, lymphocytosis with granular lymphocytes, and a CD3-positive, CD8-positive population, so the clone is T-cell and a clonal TCR rearrangement confirms it. Proving clonality is what turns a Felty-like picture into a leukemia diagnosis.</p>",
+    "table": "<table><tr><th>Cause</th><th>Mechanism</th><th>Key clue</th><th>Treatment</th></tr><tr><td>DANC</td><td>ACKR1 polymorphism, Duffy-negative red cells, redistribution</td><td>mild, stable, lifelong, no unusual infections</td><td>none</td></tr><tr><td>Cyclic neutropenia</td><td>autosomal dominant ELANE mutation</td><td>nadir about every 21 days, ulcers, fevers</td><td>G-CSF to keep ANC above 1,000</td></tr><tr><td>Drug-induced</td><td>less production or more destruction</td><td>onset 7 to 21 days after a new drug</td><td>stop the drug</td></tr><tr><td>Immune (Felty, alloimmune)</td><td>antibodies against neutrophil antigens</td><td>RA with splenomegaly; newborn with maternal antibody</td><td>treat the cause</td></tr><tr><td>T-cell LGL leukemia</td><td>clonal large granular lymphocytes</td><td>RA, splenomegaly, LGLs, clonal TCR rearrangement</td><td>hematology care</td></tr></table>",
     "why": [
-     "Nitroblue tetrazolium testing evaluates NADPH oxidase for chronic granulomatous disease.",
+     "NBT reduction tests NADPH oxidase for chronic granulomatous disease, and a positive (normal) result says nothing about a lymphocyte clone.",
      "",
-     "A polyclonal immunoglobulin rise reflects inflammation, not a clonal lymphocyte disorder.",
-     "Duffy-negative red cells accompany DANC, a benign neutropenia without lymphocytosis or splenomegaly.",
-     "Elastase gene mutations cause cyclic neutropenia, which starts in early childhood."
+     "A polyclonal immunoglobulin rise reflects inflammation and cannot prove a clonal lymphocyte population.",
+     "Duffy-negative red cells go with DANC, a benign mild neutropenia without lymphocytosis or splenomegaly.",
+     "ELANE mutations cause cyclic neutropenia beginning in early childhood, not an adult lymphocyte expansion."
     ],
-    "takeaway": "T-cell LGL leukemia (neutropenia, splenomegaly, rheumatoid arthritis, large granular lymphocytes) is confirmed by clonal T-cell receptor gene rearrangement.",
+    "takeaway": "T-cell LGL leukemia (neutropenia, splenomegaly, RA, large granular lymphocytes) is confirmed by a clonal T-cell receptor gene rearrangement, which is negative in the NK-cell form.",
     "topic": "Large granular lymphocytic leukemia: diagnosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "NBT reduction tests NADPH oxidase for chronic granulomatous disease, and a positive (normal) result says nothing about a lymphocyte clone.",
+      "if_right": "a child with recurrent catalase-positive infections and suspected CGD"
+     },
+     {
+      "choice": 2,
+      "why": "A polyclonal immunoglobulin rise reflects inflammation and cannot prove a clonal lymphocyte population.",
+      "if_right": "a patient with chronic inflammation and a broad rise in all immunoglobulin classes"
+     },
+     {
+      "choice": 3,
+      "why": "Duffy-negative red cells go with DANC, a benign mild neutropenia without lymphocytosis or splenomegaly.",
+      "if_right": "a healthy person with a stable mild ANC and no unusual infections"
+     },
+     {
+      "choice": 4,
+      "why": "ELANE mutations cause cyclic neutropenia beginning in early childhood, not an adult lymphocyte expansion.",
+      "if_right": "a young child with neutropenia, fevers and ulcers every 21 days"
+     }
+    ],
+    "objective": "Describe large granular lymphocytic leukemia and how T-cell receptor gene rearrangement confirms the T-cell form.",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      27
+     ],
+     "distractors": [
+      49,
+      26,
+      22,
+      19
+     ]
+    },
+    "deck": "10 Non Neoplastic WBC Disorders",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

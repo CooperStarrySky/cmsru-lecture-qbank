@@ -20,18 +20,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Chronic inflammation without blood loss, and a marrow full of iron in macrophages that is not reaching red cell precursors, describes anemia of chronic disease. The problem is not too little iron but impaired use of iron from macrophage storage sites.</p><p>Inflammation traps iron inside macrophages, so serum iron is low. Ferritin, the storage protein and also an inflammation-driven protein, is normal to high. Transferrin (measured as total iron-binding capacity) falls rather than rising. Iron deficiency is the opposite pattern for the last two: low ferritin with high TIBC.</p>",
-    "table": null,
+    "html": "<p>Iron studies follow where the iron is. Serum iron is what is circulating, <b>total iron-binding capacity (TIBC)</b> reflects transferrin, and <b>ferritin</b> reflects storage iron in macrophages. In <b>iron deficiency</b>, stores are empty, so iron and ferritin fall while TIBC rises. In <b>anemia of chronic disease</b>, inflammation <b>traps iron inside macrophages</b>, so stores are full but iron is not released to developing red cells, a problem of <b>impaired use of iron from storage sites</b>.</p><p>This woman has active rheumatoid arthritis, no blood loss, a mild normocytic to slightly microcytic anemia, and a marrow with <b>plenty of macrophage iron but few iron granules in red cell precursors</b>. That is anemia of chronic disease, so her studies show <b>low serum iron, low TIBC and high ferritin</b>. Oral iron will not fix it, because the iron she has cannot get out of storage.</p>",
+    "table": "<table><thead><tr><th>Finding</th><th>Iron deficiency</th><th>Anemia of chronic disease</th></tr></thead><tbody><tr><td>Serum iron</td><td>Low</td><td>Low</td></tr><tr><td>TIBC (transferrin)</td><td>High</td><td>Low</td></tr><tr><td>Ferritin</td><td>Low</td><td>High</td></tr><tr><td>Marrow iron</td><td>Absent</td><td>Present in macrophages, scant in red cell precursors</td></tr></tbody></table>",
     "why": [
-     "Low iron with high TIBC and low ferritin is iron deficiency, which would show absent marrow iron.",
+     "Low iron, high TIBC and low ferritin describe iron deficiency, where marrow iron is absent rather than plentiful.",
      "",
-     "High serum iron would be seen in iron overload, not in anemia of inflammation.",
-     "Low ferritin means depleted stores, but her marrow iron is abundant.",
-     "High iron with high TIBC does not fit any of the common microcytic anemias."
+     "High serum iron does not fit, because inflammation lowers serum iron by holding it in macrophages.",
+     "A low ferritin means depleted stores, which contradicts her abundant marrow iron.",
+     "Inflammation lowers both serum iron and TIBC, so high values of both do not fit her."
     ],
-    "takeaway": "Anemia of chronic disease traps iron in macrophages: low serum iron, low TIBC and normal to high ferritin, with abundant marrow storage iron.",
+    "takeaway": "Anemia of chronic disease traps iron in macrophages: low serum iron, low TIBC and high ferritin, with plentiful macrophage iron but few iron granules in erythroid precursors.",
     "topic": "Anemia of chronic disease iron studies",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Low iron, high TIBC and low ferritin describe iron deficiency, where marrow iron is absent rather than plentiful.",
+      "if_right": "a pregnant woman who craves ice, with microcytic anemia and absent stainable marrow iron"
+     },
+     {
+      "choice": 2,
+      "why": "High serum iron does not fit, because inflammation lowers serum iron by holding it in macrophages.",
+      "if_right": "an anemic patient with ringed sideroblasts and increased stainable marrow iron"
+     },
+     {
+      "choice": 3,
+      "why": "A low ferritin means depleted stores, which contradicts her abundant marrow iron.",
+      "if_right": "early iron deficiency in a woman with heavy periods before serum iron has fallen"
+     },
+     {
+      "choice": 4,
+      "why": "Inflammation lowers both serum iron and TIBC, so high values of both do not fit her.",
+      "if_right": "a patient who has just taken an iron supplement while transferrin is raised"
+     }
+    ],
+    "objective": "Interpret iron studies and marrow iron in microcytic and normocytic anemias",
+    "slides": {
+     "stem": [
+      10
+     ],
+     "answer": [
+      10,
+      5
+     ],
+     "distractors": [
+      5,
+      8,
+      5,
+      5
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -42,7 +82,7 @@
    "stem": "A 7-year-old boy has mild jaundice, splenomegaly and a hemoglobin of 9.8 g/dL (11.5 to 15.5). His father had his spleen and gallbladder removed as a young man. The blood smear shows many small, round red cells without central pallor. Mean corpuscular hemoglobin concentration is increased, reticulocytes are elevated and the direct antiglobulin (Coombs) test is negative.\n\nWhich of the following best explains the shape of his red cells?",
    "choices": [
     "An antibody coating the red cells",
-    "A horizontal defect between spectrin molecules",
+    "A horizontal defect in contacts between spectrin molecules",
     "An oxidant injury to hemoglobin",
     "A vertical defect linking membrane to cytoskeleton",
     "An imbalance in globin chain synthesis"
@@ -50,18 +90,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Spherocytes with a high MCHC, splenomegaly, hemolysis, a negative Coombs test and an affected parent describe hereditary spherocytosis, an autosomal dominant disorder. The negative Coombs test separates it from autoimmune hemolytic anemia, which also shows spherocytes.</p><p>Hereditary spherocytosis is a vertical defect: the proteins that tie the lipid bilayer down to the spectrin skeleton (such as ankyrin, band 3 and spectrin itself) are deficient. Unsupported membrane is lost in small pieces, so the cell rounds up into a sphere that cannot deform, and the spleen traps and destroys it. Horizontal defects within the skeleton cause elliptocytes instead.</p>",
-    "table": null,
+    "html": "<p>The red cell membrane is a lipid bilayer bolted to a spectrin skeleton, and defects come in two directions. <b>Vertical defects</b> weaken the links that tie the bilayer down to the skeleton, so bits of membrane bud off and the cell rounds up into a <b>spherocyte</b>. <b>Horizontal defects</b> weaken the side-to-side links between spectrin molecules, so the skeleton deforms and the cells become <b>elliptocytes</b>. Spherocytes are rigid, so the spleen traps and destroys them.</p><p>This boy has jaundice, splenomegaly, small round cells without central pallor, a <b>high MCHC</b>, a high reticulocyte count and a father who needed his spleen and gallbladder removed. The <b>negative Coombs test</b> rules out antibody-coated spherocytes, so this is <b>hereditary spherocytosis</b>, an inherited vertical defect. Chronic hemolysis is why gallstones and splenectomy run in these families.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Basic defect</th><th>Smear clue</th><th>Key test or trigger</th></tr></thead><tbody><tr><td>Hereditary spherocytosis</td><td>Vertical membrane defect (bilayer to skeleton)</td><td>Spherocytes, high MCHC</td><td>Coombs negative; affected parent</td></tr><tr><td>Hereditary elliptocytosis</td><td>Horizontal skeleton defect (spectrin to spectrin)</td><td>Elliptocytes</td><td>Often mild, found incidentally</td></tr><tr><td>Autoimmune hemolytic anemia</td><td>Antibody on red cells</td><td>Spherocytes</td><td>Positive direct Coombs test</td></tr><tr><td>G6PD deficiency</td><td>Too little NADPH to keep glutathione reduced</td><td>Bite cells, Heinz bodies</td><td>Oxidant drug or fava beans</td></tr><tr><td>Pyruvate kinase deficiency</td><td>Glycolytic enzyme defect, low ATP</td><td>No specific shape</td><td>Chronic hemolysis</td></tr><tr><td>Sickle cell disease</td><td>Beta-globin point mutation</td><td>Sickle and target cells</td><td>Hemoglobin electrophoresis</td></tr><tr><td>Beta thalassemia</td><td>Globin chain imbalance</td><td>Microcytes, target cells</td><td>Raised hemoglobin A2</td></tr></tbody></table>",
     "why": [
-     "An antibody coating red cells would give a positive Coombs test.",
-     "Horizontal defects within the spectrin network cause hereditary elliptocytosis.",
-     "Oxidant injury produces Heinz bodies and bite cells, as in G6PD deficiency.",
+     "Antibody-coated cells also become spherocytes, but the negative Coombs test and an affected father point to an inherited membrane defect.",
+     "A horizontal spectrin defect produces elliptocytes, not round spherocytes.",
+     "Oxidant injury produces Heinz bodies and bite cells in episodes after a trigger, not chronic spherocytes.",
      "",
-     "Globin chain imbalance causes thalassemia with microcytic target cells."
+     "Globin chain imbalance causes microcytosis and target cells, while spherocytes have a high MCHC."
     ],
-    "takeaway": "Hereditary spherocytosis is a vertical membrane-to-skeleton defect that produces Coombs-negative spherocytes with high MCHC and splenic hemolysis.",
+    "takeaway": "Hereditary spherocytosis is a vertical membrane defect, giving spherocytes with a high MCHC, Coombs-negative hemolysis and splenomegaly; horizontal defects give elliptocytes.",
     "topic": "Hereditary spherocytosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antibody-coated cells also become spherocytes, but the negative Coombs test and an affected father point to an inherited membrane defect.",
+      "if_right": "a woman with new anemia, spherocytes and a positive direct antiglobulin test"
+     },
+     {
+      "choice": 1,
+      "why": "A horizontal spectrin defect produces elliptocytes, not round spherocytes.",
+      "if_right": "a man with mild normocytic anemia whose smear shows many oval, elongated red cells"
+     },
+     {
+      "choice": 2,
+      "why": "Oxidant injury produces Heinz bodies and bite cells in episodes after a trigger, not chronic spherocytes.",
+      "if_right": "acute hemolysis with bite cells two days after an oxidant drug"
+     },
+     {
+      "choice": 4,
+      "why": "Globin chain imbalance causes microcytosis and target cells, while spherocytes have a high MCHC.",
+      "if_right": "lifelong microcytic anemia with target cells and a raised hemoglobin A2"
+     }
+    ],
+    "objective": "Identify the cause of a hemolytic anemia from smear morphology and clinical findings",
+    "slides": {
+     "stem": [
+      4
+     ],
+     "answer": [
+      4,
+      7
+     ],
+     "distractors": [
+      3,
+      7,
+      5,
+      6
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -71,7 +151,7 @@
    "source_ref": "Written from the 2025-26 Session 05A slides",
    "stem": "A 30-year-old woman with lifelong moderate anemia comes in with 3 weeks of deep right hip pain that worsens with walking. Imaging shows collapse of the femoral head from bone death. Her blood smear shows elongated, crescent-shaped red cells and target cells. She has had several hospitalizations for severe pain episodes since childhood.\n\nWhich of the following best explains the shape of her red cells?",
    "choices": [
-    "Excess alpha chains precipitating in red cell precursors",
+    "Excess unpaired alpha chains precipitating in red cell precursors",
     "Deficient spectrin in the red cell membrane",
     "A point mutation that lets deoxygenated hemoglobin polymerize",
     "An enzyme defect that leaves cells open to oxidants",
@@ -80,20 +160,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Lifelong anemia, recurrent pain crises, crescent-shaped (sickle) cells and avascular necrosis of the femoral head describe sickle cell disease. Bone infarction happens when sickled cells block small vessels in the bone.</p><p>Sickle hemoglobin results from a point mutation in the beta-globin gene (valine in place of glutamic acid). When it gives up oxygen, the abnormal hemoglobin polymerizes into long fibers that distort the cell into a sickle, make it rigid, and cause both hemolysis and vascular occlusion. Hemoglobin electrophoresis confirms the diagnosis.</p>",
-    "table": null,
+    "html": "<p>Sickle hemoglobin comes from a <b>point mutation in the beta-globin gene</b>. When it gives up oxygen, <b>deoxygenated HbS polymerizes</b> into rigid fibers that bend the red cell into a crescent. Sickled cells are destroyed early (chronic hemolytic anemia) and jam small vessels, which causes recurrent <b>pain crises</b> and infarcts in bone and other organs. The diagnosis is confirmed with <b>hemoglobin electrophoresis</b>.</p><p>This woman has lifelong moderate anemia, several admissions for severe pain since childhood, and now <b>avascular necrosis of the femoral head</b>, which is bone death from blocked vessels. Her smear shows elongated crescent-shaped cells with target cells, so the shape comes from HbS polymerizing when deoxygenated. Hip pain in a young adult with sickle cell disease should raise this concern early.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Basic defect</th><th>Smear clue</th><th>Key test or trigger</th></tr></thead><tbody><tr><td>Hereditary spherocytosis</td><td>Vertical membrane defect (bilayer to skeleton)</td><td>Spherocytes, high MCHC</td><td>Coombs negative; affected parent</td></tr><tr><td>Hereditary elliptocytosis</td><td>Horizontal skeleton defect (spectrin to spectrin)</td><td>Elliptocytes</td><td>Often mild, found incidentally</td></tr><tr><td>Autoimmune hemolytic anemia</td><td>Antibody on red cells</td><td>Spherocytes</td><td>Positive direct Coombs test</td></tr><tr><td>G6PD deficiency</td><td>Too little NADPH to keep glutathione reduced</td><td>Bite cells, Heinz bodies</td><td>Oxidant drug or fava beans</td></tr><tr><td>Pyruvate kinase deficiency</td><td>Glycolytic enzyme defect, low ATP</td><td>No specific shape</td><td>Chronic hemolysis</td></tr><tr><td>Sickle cell disease</td><td>Beta-globin point mutation</td><td>Sickle and target cells</td><td>Hemoglobin electrophoresis</td></tr><tr><td>Beta thalassemia</td><td>Globin chain imbalance</td><td>Microcytes, target cells</td><td>Raised hemoglobin A2</td></tr></tbody></table>",
     "why": [
-     "Alpha chain excess is the mechanism of beta-thalassemia, which causes microcytic target cells, not sickling.",
-     "Spectrin deficiency causes spherocytes.",
+     "Precipitating excess alpha chains is beta thalassemia, which gives microcytosis and target cells with a raised hemoglobin A2, not sickled cells.",
+     "Spectrin deficiency produces spherocytes or elliptocytes, not crescent-shaped cells and vaso-occlusion.",
      "",
-     "An oxidant-sensitive enzyme defect is G6PD deficiency, with bite cells and Heinz bodies.",
-     "Marrow fibrosis produces teardrop cells and splenomegaly."
+     "An oxidant-sensitive enzyme defect (G6PD) gives episodic hemolysis with bite cells, not lifelong pain crises.",
+     "Marrow fibrosis makes teardrop cells and massive splenomegaly in an older adult, not sickled cells since childhood."
     ],
-    "takeaway": "Sickle cell disease is a beta-globin point mutation that makes deoxygenated hemoglobin polymerize, causing hemolysis and vaso-occlusion such as avascular necrosis.",
+    "takeaway": "Sickle cell disease is a beta-globin point mutation; deoxygenated HbS polymerizes and sickles cells, causing hemolysis and vaso-occlusion (pain crises, avascular necrosis), confirmed by hemoglobin electrophoresis.",
     "topic": "Sickle cell disease mechanism",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Precipitating excess alpha chains is beta thalassemia, which gives microcytosis and target cells with a raised hemoglobin A2, not sickled cells.",
+      "if_right": "lifelong microcytic anemia with target cells and an elevated hemoglobin A2"
+     },
+     {
+      "choice": 1,
+      "why": "Spectrin deficiency produces spherocytes or elliptocytes, not crescent-shaped cells and vaso-occlusion.",
+      "if_right": "spherocytes, splenomegaly and a negative Coombs test in a child with an affected parent"
+     },
+     {
+      "choice": 3,
+      "why": "An oxidant-sensitive enzyme defect (G6PD) gives episodic hemolysis with bite cells, not lifelong pain crises.",
+      "if_right": "acute hemolysis with bite cells after eating fava beans"
+     },
+     {
+      "choice": 4,
+      "why": "Marrow fibrosis makes teardrop cells and massive splenomegaly in an older adult, not sickled cells since childhood.",
+      "if_right": "an older adult with teardrop cells, a leukoerythroblastic smear and a dry tap"
+     }
+    ],
+    "objective": "Identify the cause of a hemolytic anemia from smear morphology and clinical findings",
+    "slides": {
+     "stem": [
+      2
+     ],
+     "answer": [
+      3,
+      7
+     ],
+     "distractors": [
+      6,
+      7,
+      5,
+      7
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w05-app-05a/q03_fig.jpg",
+     "slide": 2,
+     "caption": "Sickled (crescent-shaped) red cells scattered among target cells"
+    }
+   ]
   },
   {
    "id": "heme-w05-app-05a-q04",
@@ -110,20 +236,65 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Teardrop red cells, a leukoerythroblastic smear (nucleated red cells and immature granulocytes), massive splenomegaly and a dry tap describe primary myelofibrosis, a clonal myeloproliferative disorder.</p><p>Abnormal megakaryocytes release growth factors that drive fibroblasts to lay down reticulin and collagen, so the marrow is replaced by fibrosis. Blood formation moves to the spleen, which enlarges. Red cells squeezed out through the scarred marrow and spleen take on the teardrop shape.</p>",
+    "html": "<p><b>Primary myelofibrosis</b> is a <b>clonal myeloproliferative disorder</b>: abnormal megakaryocytes release growth factors that drive fibroblasts to lay down fibrous tissue in the marrow. As the marrow scars, blood-forming cells move to the spleen and liver, which produces <b>massive splenomegaly</b>. Red cells squeezed through the fibrotic marrow and the spleen come out as <b>teardrops</b>, and immature cells leak into the blood (a <b>leukoerythroblastic</b> smear).</p><p>This man has early satiety, a spleen down to his pelvis, teardrop cells, nucleated red cells, immature granulocytes and a <b>dry tap</b>, because fibrosis leaves nothing to aspirate. The biopsy is therefore expected to show <b>diffuse fibrosis</b>. A dry tap is the reason a core biopsy, not just an aspirate, is needed in this setting.</p>",
     "table": null,
     "why": [
-     "Absent marrow iron is iron deficiency, which is microcytic without splenomegaly or teardrop cells.",
-     "Ringed sideroblasts are seen in sideroblastic anemia and some myelodysplastic syndromes.",
-     "Megaloblastic marrow is B12 or folate deficiency, with macrocytes and hypersegmented neutrophils.",
-     "Sheets of plasma cells are multiple myeloma, which shows rouleaux rather than teardrop cells.",
+     "Absent stainable iron is iron deficiency, which gives microcytic cells and pica, not teardrops and a dry tap.",
+     "Ringed sideroblasts reflect defective heme synthesis and do not explain teardrops, a leukoerythroblastic smear and a dry tap.",
+     "Megaloblastic erythropoiesis gives macrocytes and hypersegmented neutrophils from impaired DNA synthesis, with a cellular, aspirable marrow.",
+     "Sheets of plasma cells mean multiple myeloma, which shows rouleaux and a monoclonal protein rather than teardrops and massive splenomegaly.",
      ""
     ],
-    "takeaway": "Myelofibrosis replaces marrow with fibrosis (dry tap), shifting hematopoiesis to the spleen and producing teardrop cells and a leukoerythroblastic smear.",
+    "takeaway": "Primary myelofibrosis is a clonal stem cell disorder with marrow fibrosis, so the aspirate is a dry tap and the smear shows teardrop cells, a leukoerythroblastic picture and massive splenomegaly.",
     "topic": "Myelofibrosis and teardrop cells",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Absent stainable iron is iron deficiency, which gives microcytic cells and pica, not teardrops and a dry tap.",
+      "if_right": "a pregnant woman who craves ice, with microcytic hypochromic cells"
+     },
+     {
+      "choice": 1,
+      "why": "Ringed sideroblasts reflect defective heme synthesis and do not explain teardrops, a leukoerythroblastic smear and a dry tap.",
+      "if_right": "an anemic patient whose marrow shows iron-loaded rings around erythroid nuclei"
+     },
+     {
+      "choice": 2,
+      "why": "Megaloblastic erythropoiesis gives macrocytes and hypersegmented neutrophils from impaired DNA synthesis, with a cellular, aspirable marrow.",
+      "if_right": "an elderly man with pancytopenia, macrocytes, neuropathy and hypersegmented neutrophils"
+     },
+     {
+      "choice": 3,
+      "why": "Sheets of plasma cells mean multiple myeloma, which shows rouleaux and a monoclonal protein rather than teardrops and massive splenomegaly.",
+      "if_right": "an older man with back pain, rouleaux and a high total protein with normal albumin"
+     }
+    ],
+    "objective": "Predict bone marrow findings from peripheral smear morphology",
+    "slides": {
+     "stem": [
+      7
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      8,
+      8,
+      8,
+      8
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w05-app-05a/q04_fig.jpg",
+     "slide": 7,
+     "caption": "Teardrop red cells (dacrocytes), squeezed out of a fibrotic marrow"
+    }
+   ]
   },
   {
    "id": "heme-w05-app-05a-q05",
@@ -134,26 +305,71 @@
     "Spectrin in the membrane cytoskeleton",
     "Production of NADPH to keep glutathione reduced",
     "Pyruvate kinase in glycolysis",
-    "Membrane anchors that block complement",
+    "Membrane anchor proteins that protect red cells from complement",
     "Normal beta-globin chains"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Acute hemolysis after an oxidant trigger (a drug, or fava beans in a relative), bite cells and inclusions of denatured hemoglobin (Heinz bodies), with an X-linked pattern through the maternal side, describe glucose-6-phosphate dehydrogenase (G6PD) deficiency.</p><p>G6PD is the first enzyme of the pentose phosphate pathway, the red cell's only source of NADPH. NADPH keeps glutathione reduced, and reduced glutathione neutralizes oxidants. Without it, oxidant stress denatures hemoglobin into Heinz bodies, the spleen bites them out, and cells hemolyze. Between episodes the patient is usually well.</p>",
-    "table": null,
+    "html": "<p>Red cells have no mitochondria and protect themselves from oxidants through the pentose phosphate shunt. <b>Glucose-6-phosphate dehydrogenase (G6PD)</b> makes <b>NADPH</b>, and NADPH keeps <b>glutathione reduced</b> so it can neutralize oxidants. Without enough G6PD, an oxidant stress denatures hemoglobin into <b>Heinz bodies</b>, and splenic macrophages pluck them out, leaving <b>bite cells</b>. The cells then hemolyze in an acute episode.</p><p>This man develops dark urine, jaundice, a reticulocyte count of 6% and undetectable haptoglobin two days after starting an antibiotic. His smear shows bite cells, a supravital stain shows the inclusions, and his <b>maternal uncle</b> had the same thing after <b>fava beans</b>, which fits X-linked G6PD deficiency. The practical lesson is avoiding the triggers, since between episodes these patients can look normal.</p>",
+    "table": "<table><thead><tr><th>Disorder</th><th>Basic defect</th><th>Smear clue</th><th>Key test or trigger</th></tr></thead><tbody><tr><td>Hereditary spherocytosis</td><td>Vertical membrane defect (bilayer to skeleton)</td><td>Spherocytes, high MCHC</td><td>Coombs negative; affected parent</td></tr><tr><td>Hereditary elliptocytosis</td><td>Horizontal skeleton defect (spectrin to spectrin)</td><td>Elliptocytes</td><td>Often mild, found incidentally</td></tr><tr><td>Autoimmune hemolytic anemia</td><td>Antibody on red cells</td><td>Spherocytes</td><td>Positive direct Coombs test</td></tr><tr><td>G6PD deficiency</td><td>Too little NADPH to keep glutathione reduced</td><td>Bite cells, Heinz bodies</td><td>Oxidant drug or fava beans</td></tr><tr><td>Pyruvate kinase deficiency</td><td>Glycolytic enzyme defect, low ATP</td><td>No specific shape</td><td>Chronic hemolysis</td></tr><tr><td>Sickle cell disease</td><td>Beta-globin point mutation</td><td>Sickle and target cells</td><td>Hemoglobin electrophoresis</td></tr><tr><td>Beta thalassemia</td><td>Globin chain imbalance</td><td>Microcytes, target cells</td><td>Raised hemoglobin A2</td></tr></tbody></table>",
     "why": [
-     "A spectrin defect causes hereditary spherocytosis with lifelong spherocytes, not oxidant-triggered episodes with bite cells.",
+     "Spectrin and other cytoskeleton defects cause chronic hemolysis with spherocytes or elliptocytes, not an acute episode after a drug.",
      "",
-     "Pyruvate kinase deficiency is a glycolytic enzyme defect that causes chronic hemolysis without Heinz bodies.",
-     "Loss of complement-blocking anchors is paroxysmal nocturnal hemoglobinuria.",
-     "An abnormal beta-globin causes sickle cell disease, not oxidant-triggered Heinz body hemolysis."
+     "Pyruvate kinase deficiency is a glycolytic defect that causes chronic hemolysis without oxidant triggers, bite cells or Heinz bodies.",
+     "Loss of the membrane anchors that block complement causes complement-mediated hemolysis that is not set off by drugs or foods.",
+     "A beta-globin defect causes lifelong anemia with sickle or target cells, not an episode two days after a drug."
     ],
-    "takeaway": "G6PD deficiency is an X-linked enzyme defect that cuts NADPH production, so oxidant stress causes Heinz bodies, bite cells and episodic hemolysis.",
+    "takeaway": "G6PD deficiency leaves red cells without enough NADPH to keep glutathione reduced, so oxidants (drugs, fava beans) cause Heinz bodies, bite cells and acute hemolysis.",
     "topic": "G6PD deficiency",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Spectrin and other cytoskeleton defects cause chronic hemolysis with spherocytes or elliptocytes, not an acute episode after a drug.",
+      "if_right": "a child with lifelong mild hemolysis, spherocytes, a high MCHC and an affected parent"
+     },
+     {
+      "choice": 2,
+      "why": "Pyruvate kinase deficiency is a glycolytic defect that causes chronic hemolysis without oxidant triggers, bite cells or Heinz bodies.",
+      "if_right": "lifelong hemolytic anemia with no oxidant trigger, no spherocytes and low red cell ATP"
+     },
+     {
+      "choice": 3,
+      "why": "Loss of the membrane anchors that block complement causes complement-mediated hemolysis that is not set off by drugs or foods.",
+      "if_right": "intravascular hemolysis with red cells that are abnormally sensitive to complement"
+     },
+     {
+      "choice": 4,
+      "why": "A beta-globin defect causes lifelong anemia with sickle or target cells, not an episode two days after a drug.",
+      "if_right": "lifelong microcytic anemia with target cells and a raised hemoglobin A2"
+     }
+    ],
+    "objective": "Identify the cause of a hemolytic anemia from smear morphology and clinical findings",
+    "slides": {
+     "stem": [
+      5
+     ],
+     "answer": [
+      5
+     ],
+     "distractors": [
+      4,
+      4,
+      5,
+      6
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w05-app-05a/q05_fig.jpg",
+     "slide": 5,
+     "caption": "Bite cells (arrows): red cells missing a bite from their edge where the spleen removed denatured hemoglobin"
+    }
+   ]
   },
   {
    "id": "heme-w05-app-05a-q06",
@@ -170,18 +386,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A patient with chronic hemolysis depends on a very high reticulocyte output to keep her hemoglobin stable. A sudden fall in hemoglobin with reticulocytes near zero, normal white cells and platelets, and a marrow empty of red cell precursors means erythropoiesis has selectively stopped.</p><p>The giant pronormoblasts with viral inclusions and the exposure to a child with a facial rash point to parvovirus B19, which infects and kills erythroid precursors. In a healthy person a brief pause is unnoticed, but in chronic hemolysis it causes a transient aplastic crisis.</p>",
-    "table": null,
+    "html": "<p>A patient with chronic hemolysis keeps a stable hemoglobin only because the marrow runs at many times its normal red cell output, shown by a <b>high reticulocyte count</b>. <b>Parvovirus B19</b> infects and halts <b>erythroid precursors</b> for several days. In a healthy person that pause goes unnoticed, but in chronic hemolysis, where red cells live only a short time, the hemoglobin plunges: an <b>aplastic crisis</b>. White cells and platelets are spared because the virus targets the red cell line.</p><p>This girl's hemoglobin fell from 9 to 4.2 g/dL and her reticulocytes from 10% to <b>0.2%</b>, a week after her brother had a cold with a facial rash. Her marrow shows almost no erythroid precursors and a few <b>giant pronormoblasts with nuclear inclusions</b>, the viral signature. She needs transfusion support until the marrow restarts on its own.</p>",
+    "table": "<table><thead><tr><th>Cause of anemia</th><th>Reticulocytes</th><th>White cells and platelets</th><th>Marrow</th></tr></thead><tbody><tr><td>Parvovirus aplastic crisis</td><td>Near zero</td><td>Normal</td><td>Few erythroid precursors, giant pronormoblasts</td></tr><tr><td>Aplastic anemia</td><td>Low</td><td>Low</td><td>Hypocellular</td></tr><tr><td>Ongoing hemolysis</td><td>High</td><td>Normal</td><td>Erythroid hyperplasia</td></tr><tr><td>Megaloblastic anemia</td><td>Low</td><td>Often low</td><td>Megaloblasts</td></tr></tbody></table>",
     "why": [
      "",
-     "Splenic sequestration would drop the hemoglobin but the marrow would keep making reticulocytes.",
-     "Autoimmune destruction raises the reticulocyte count and gives a positive Coombs test.",
-     "Injury to multipotential stem cells (aplastic anemia) would lower white cells and platelets too.",
-     "Megaloblastic change would show large precursors of all cell lines, not an absent red cell lineage."
+     "Splenic sequestration drops the hemoglobin with an enlarging spleen and a high reticulocyte count, not an empty erythroid marrow.",
+     "Autoimmune destruction raises the reticulocyte count and gives a positive Coombs test, while her reticulocytes have vanished.",
+     "Immune injury to multipotential stem cells (aplastic anemia) lowers white cells and platelets too, and hers are normal.",
+     "Folate depletion causes megaloblastic change with large precursors, not an absence of erythroid precursors with viral inclusions."
     ],
-    "takeaway": "Parvovirus B19 selectively stops erythropoiesis, causing a transient aplastic crisis with reticulocytopenia in patients with chronic hemolysis.",
+    "takeaway": "Parvovirus B19 infects erythroid precursors and halts red cell production; in chronic hemolysis this causes an aplastic crisis with reticulocytes near zero and giant pronormoblasts.",
     "topic": "Parvovirus B19 aplastic crisis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Splenic sequestration drops the hemoglobin with an enlarging spleen and a high reticulocyte count, not an empty erythroid marrow.",
+      "if_right": "a child with sickle cell disease whose spleen suddenly enlarges while reticulocytes stay high"
+     },
+     {
+      "choice": 2,
+      "why": "Autoimmune destruction raises the reticulocyte count and gives a positive Coombs test, while her reticulocytes have vanished.",
+      "if_right": "new anemia with spherocytes, a positive Coombs test and a high reticulocyte count"
+     },
+     {
+      "choice": 3,
+      "why": "Immune injury to multipotential stem cells (aplastic anemia) lowers white cells and platelets too, and hers are normal.",
+      "if_right": "pancytopenia with a markedly hypocellular marrow"
+     },
+     {
+      "choice": 4,
+      "why": "Folate depletion causes megaloblastic change with large precursors, not an absence of erythroid precursors with viral inclusions.",
+      "if_right": "a hemolytic patient with a rising MCV, hypersegmented neutrophils and megaloblasts in the marrow"
+     }
+    ],
+    "objective": "Recognize selective suppression of erythropoiesis and its causes on bone marrow examination",
+    "slides": {
+     "stem": [
+      3,
+      8
+     ],
+     "answer": [
+      3,
+      8
+     ],
+     "distractors": [
+      7,
+      4,
+      3,
+      1
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +457,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Red cells stacked like coins are rouleaux. They form when large amounts of protein in plasma neutralize the negative surface charge that normally keeps red cells apart. A high total protein with normal albumin means the excess protein is globulin, and back pain suggests bone involvement.</p><p>This points to a clonal plasma cell disorder such as multiple myeloma, which shows a monoclonal protein (M spike) on serum electrophoresis. Clumps caused by a cold autoantibody (as after mycoplasma infection) form irregular agglutinates rather than ordered stacks and break up when the sample is warmed.</p>",
-    "table": null,
+    "html": "<p>Red cells normally carry a negative surface charge that keeps them apart. When plasma holds a <b>large excess of protein</b>, that charge is neutralized and the cells stack face to face like coins, which is <b>rouleaux</b>. <b>Agglutination</b> looks different: antibodies, classically cold-reacting IgM, cross-link cells into <b>irregular clumps</b>, and the clumps <b>break up when the sample is warmed</b> to body temperature.</p><p>This man has anemia, back pain and a <b>high total protein with a normal albumin</b>, so the extra protein is globulin. His red cells form coin-like chains that persist after warming, so this is rouleaux, and the likely source is the <b>monoclonal immunoglobulin of multiple myeloma</b>. Serum protein electrophoresis is the test that shows the monoclonal spike.</p>",
+    "table": "<table><thead><tr><th>Feature</th><th>Rouleaux</th><th>Agglutination</th></tr></thead><tbody><tr><td>Look</td><td>Stacks like coins</td><td>Irregular clumps</td></tr><tr><td>Cause</td><td>Excess plasma protein (monoclonal immunoglobulin)</td><td>Antibody cross-linking cells (cold IgM)</td></tr><tr><td>Warming to body temperature</td><td>Persists</td><td>Disperses</td></tr><tr><td>Associated condition</td><td>Multiple myeloma</td><td>Mycoplasma infection, lymphoproliferative disorders</td></tr></tbody></table>",
     "why": [
      "",
-     "Cold agglutinins make irregular clumps that disperse on warming, unlike these rouleaux.",
-     "DIC produces schistocytes and low platelets, not rouleaux.",
-     "Low CD55 and CD59 is PNH, which causes complement hemolysis, not rouleaux.",
-     "A positive IgG Coombs test is warm autoimmune hemolysis, which shows spherocytes."
+     "Cold agglutinins clump cells into irregular groups that disperse when the sample is warmed, and these stacks persisted.",
+     "Elevated D-dimer and low fibrinogen point to DIC, which shows schistocytes, not stacked cells.",
+     "Reduced CD55 and CD59 means complement-sensitive red cells, which does not raise globulins or stack red cells.",
+     "A positive IgG direct antiglobulin test is warm autoimmune hemolysis, which shows spherocytes, not rouleaux."
     ],
-    "takeaway": "Rouleaux reflect excess plasma protein, classically a monoclonal immunoglobulin from a plasma cell disorder, and unlike cold agglutinates they do not disperse with warming.",
+    "takeaway": "Rouleaux are coin-like red cell stacks caused by excess plasma protein, classically the monoclonal protein of myeloma; agglutination forms irregular clumps that disperse with warming.",
     "topic": "Rouleaux versus agglutination",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Cold agglutinins clump cells into irregular groups that disperse when the sample is warmed, and these stacks persisted.",
+      "if_right": "irregular red cell clumps that disperse on warming in a patient with mycoplasma infection or lymphadenopathy"
+     },
+     {
+      "choice": 2,
+      "why": "Elevated D-dimer and low fibrinogen point to DIC, which shows schistocytes, not stacked cells.",
+      "if_right": "a septic child with purpura, low platelets, prolonged PT and aPTT and schistocytes"
+     },
+     {
+      "choice": 3,
+      "why": "Reduced CD55 and CD59 means complement-sensitive red cells, which does not raise globulins or stack red cells.",
+      "if_right": "intravascular hemolysis with red cells that are abnormally sensitive to complement"
+     },
+     {
+      "choice": 4,
+      "why": "A positive IgG direct antiglobulin test is warm autoimmune hemolysis, which shows spherocytes, not rouleaux.",
+      "if_right": "a woman with anemia, spherocytes and a positive direct antiglobulin test"
+     }
+    ],
+    "objective": "Relate peripheral smear findings to an underlying condition",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      9,
+      8,
+      5,
+      4
+     ]
+    },
+    "deck": "05A Anemia Review",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

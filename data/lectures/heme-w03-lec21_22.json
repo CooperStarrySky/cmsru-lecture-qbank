@@ -20,18 +20,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Multiple intestinal polyps made of lymphocytes (lymphomatous polyposis), Waldeyer ring involvement and widespread nodes in an older man point to mantle cell lymphoma. The phenotype seals it: a B-cell lymphoma (CD20 positive) that also carries CD5, and is CD10 negative, so it is not of germinal center origin.</p><p>Mantle cell lymphoma is defined by t(11;14), which moves the BCL-1 gene (cyclin D1) next to the immunoglobulin heavy chain (IgH) enhancer. Overexpressed cyclin D1 drives cells through the G1 checkpoint. Clinically it is the 'worst of both worlds': it presents sick like an aggressive lymphoma but does not stay in remission like an indolent one.</p>",
+    "html": "<p><b>Mantle cell lymphoma</b> is a peripheral B-cell lymphoma whose cells <b>coexpress CD5</b> with B-cell markers and lack CD10. Its defining lesion is <b>t(11;14)</b>, a reciprocal translocation that places <b>BCL-1 (cyclin D1)</b> next to the immunoglobulin heavy chain locus, shown by FISH. Clinically it is far more common in men, with a median age around 60, and it frequently involves extranodal sites: the <b>GI tract as lymphomatous polyposis</b>, Waldeyer's ring, marrow, blood and CNS. It presents sick like an aggressive lymphoma but does not stay in remission like an indolent one, the <b>worst of both worlds</b>.</p><p>CD5 also marks CLL, so a CD5-positive B-cell clone alone does not settle the diagnosis. In this 63-year-old, the dozens of colonic polyps, enlarged tonsils and CD5-positive, CD10-negative B cells point to mantle cell lymphoma, and FISH would show t(11;14).</p>",
     "table": "<table><tr><th>Lymphoma</th><th>Key markers</th><th>Translocation</th></tr><tr><td>Mantle cell</td><td>CD20+, CD5+, CD10-</td><td>t(11;14), cyclin D1</td></tr><tr><td>CLL/SLL</td><td>CD20+, CD5+</td><td>none defining</td></tr><tr><td>Follicular</td><td>CD20+, CD10+, BCL2+</td><td>t(14;18), BCL2</td></tr><tr><td>Burkitt</td><td>CD20+, CD10+, sIgM+</td><td>t(8;14), MYC</td></tr></table>",
     "why": [
-     "T(14;18) with BCL2 overexpression is the lesion of follicular lymphoma, a CD10-positive germinal center tumor that does not carry CD5.",
-     "T(8;14) involving MYC defines Burkitt lymphoma, a CD10-positive, very rapidly proliferating tumor with a starry sky pattern.",
+     "t(14;18) defines follicular lymphoma, a CD10-positive germinal center tumor, while his cells lack CD10 and express CD5.",
+     "A MYC translocation marks Burkitt lymphoma, a CD10-positive starry sky tumor with near 100 percent proliferation.",
      "",
-     "T-cell receptor rearrangement marks a T-cell clone; this clone expresses the B-cell marker CD20.",
-     "A CD4-positive T-cell clone that has lost CD7 describes mycosis fungoides, a skin-based T-cell lymphoma."
+     "His tumor is a clonal B-cell population, so a clonal T-cell receptor rearrangement would not be the finding.",
+     "Loss of CD7 on CD4-positive cells is the mycosis fungoides phenotype, a T-cell tumor of the skin."
     ],
-    "takeaway": "Mantle cell lymphoma is a CD5-positive B-cell lymphoma defined by t(11;14) and cyclin D1 overexpression, often involving the GI tract as lymphomatous polyposis.",
+    "takeaway": "Mantle cell lymphoma is a CD5-positive, CD10-negative B-cell lymphoma with t(11;14) placing cyclin D1 next to IgH; it involves extranodal sites such as the GI tract (lymphomatous polyposis) and relapses despite an aggressive presentation.",
     "topic": "Mantle cell lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "t(14;18) defines follicular lymphoma, a CD10-positive germinal center tumor, while his cells lack CD10 and express CD5.",
+      "if_right": "a woman with back-to-back follicles of centrocytes and centroblasts that are CD10 and BCL2 positive"
+     },
+     {
+      "choice": 1,
+      "why": "A MYC translocation marks Burkitt lymphoma, a CD10-positive starry sky tumor with near 100 percent proliferation.",
+      "if_right": "a child with a rapidly growing ileocecal mass, a starry sky pattern and CD10-positive B cells"
+     },
+     {
+      "choice": 3,
+      "why": "His tumor is a clonal B-cell population, so a clonal T-cell receptor rearrangement would not be the finding.",
+      "if_right": "a man with long-standing skin patches and plaques from a clonal T-cell infiltrate"
+     },
+     {
+      "choice": 4,
+      "why": "Loss of CD7 on CD4-positive cells is the mycosis fungoides phenotype, a T-cell tumor of the skin.",
+      "if_right": "an older man with erythroderma and cerebriform CD4-positive, CD7-negative cells in the blood"
+     }
+    ],
+    "objective": "Learn the basics about Mantle cell lymphoma",
+    "slides": {
+     "stem": [
+      42,
+      40
+     ],
+     "answer": [
+      41
+     ],
+     "distractors": [
+      48,
+      53,
+      68,
+      68
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,20 +90,67 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>A child with a rapidly growing abdominal mass, a starry sky pattern (tingible body macrophages scattered among sheets of tumor cells) and a germinal center B-cell phenotype (CD10 and surface IgM) with a proliferation index near 100 percent is Burkitt lymphoma. Sporadic (non-endemic) cases tend to involve the abdomen; endemic African cases involve the jaw.</p><p>Burkitt lymphoma is defined by translocation of MYC on chromosome 8, most often t(8;14) with the heavy chain locus. MYC drives continuous cell division, which explains the very high growth fraction, the macrophages clearing dying cells, and the risk of tumor lysis syndrome once treatment starts. It is associated with Epstein-Barr virus and with HIV and other immunodeficiencies.</p>",
-    "table": null,
+    "html": "<p><b>Burkitt lymphoma</b> is a <b>very aggressive</b> B-cell malignancy, probably germinal center derived, with the phenotype <b>CD20, CD10 and surface IgM positive</b>. Its genetic hallmark is <b>t(8;14) involving the MYC oncogene</b> (t(2;8) and t(8;22) also occur). Proliferation is so high that Ki-67 stains nearly every cell, and macrophages clearing dead tumor cells give the <b>starry sky</b> pattern. It comes in three types, endemic (West Africa, jaw involvement), sporadic (more often abdominal) and HIV or other immunodeficiency associated, and it is <b>EBV associated</b> with common extranodal disease. Patients are very sick with a high tumor burden and rapid turnover, and children respond well to therapy while adults do poorly.</p><p>This 9-year-old's ileocecal mass, starry sky pattern, CD10-positive surface IgM B cells and near 100 percent proliferation are sporadic Burkitt lymphoma with a MYC translocation.</p>",
+    "table": "<table><tr><th>Burkitt type</th><th>Typical setting</th></tr><tr><td>Endemic</td><td>West Africa, jaw involvement</td></tr><tr><td>Sporadic</td><td>More often abdominal disease</td></tr><tr><td>Immunodeficiency associated</td><td>HIV, post-transplant (PTLD)</td></tr></table>",
     "why": [
-     "T(11;14) is mantle cell lymphoma, a CD5-positive tumor of older men; Burkitt is CD5 negative.",
-     "Burkitt is very aggressive with a doubling time of days, which is the opposite of an indolent tumor.",
-     "The cells express B-cell markers (CD19, CD20, surface IgM), so this is not a T-cell lymphoma such as mycosis fungoides.",
+     "t(11;14) is mantle cell lymphoma, and discovery on a routine count describes an indolent disease, not a mass that grew in 2 weeks.",
+     "A Ki-67 near 100 percent and 2 weeks of symptoms describe a very aggressive tumor, not an indolent one.",
+     "His tumor cells are B cells (IgM, CD19, CD20) in the bowel, not skin-homing T cells.",
      "",
-     "H. pylori drives gastric MALT lymphoma, an indolent marginal zone tumor, not a starry sky abdominal mass in a child."
+     "An antibiotic-responsive lymphoma is gastric MALT lymphoma, an indolent small B-cell tumor with lymphoepithelial lesions."
     ],
-    "takeaway": "Burkitt lymphoma is a very aggressive germinal center B-cell tumor with a starry sky pattern, near 100 percent proliferation and a MYC translocation, usually t(8;14).",
+    "takeaway": "Burkitt lymphoma is a very aggressive germinal center B-cell tumor (CD20, CD10, sIgM) with a starry sky pattern, Ki-67 near 100 percent and a MYC translocation, usually t(8;14).",
     "topic": "Burkitt lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "t(11;14) is mantle cell lymphoma, and discovery on a routine count describes an indolent disease, not a mass that grew in 2 weeks.",
+      "if_right": "an older man with lymphomatous polyposis and CD5-positive B cells"
+     },
+     {
+      "choice": 1,
+      "why": "A Ki-67 near 100 percent and 2 weeks of symptoms describe a very aggressive tumor, not an indolent one.",
+      "if_right": "an older adult with small mature CD5-positive B cells found incidentally years before symptoms"
+     },
+     {
+      "choice": 2,
+      "why": "His tumor cells are B cells (IgM, CD19, CD20) in the bowel, not skin-homing T cells.",
+      "if_right": "a man with years of scaly patches and CD4-positive, CD7-negative cells in the epidermis"
+     },
+     {
+      "choice": 4,
+      "why": "An antibiotic-responsive lymphoma is gastric MALT lymphoma, an indolent small B-cell tumor with lymphoepithelial lesions.",
+      "if_right": "a woman with gastritis, lymphoepithelial lesions and curved gram-negative rods on the gastric surface"
+     }
+    ],
+    "objective": "Learn the basics about Burkitt lymphoma",
+    "slides": {
+     "stem": [
+      52,
+      51,
+      54
+     ],
+     "answer": [
+      53
+     ],
+     "distractors": [
+      41,
+      58,
+      68,
+      62
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-lec21_22/q02_fig.jpg",
+     "slide": 52,
+     "caption": "Burkitt lymphoma: sheets of tumor cells with pale starry sky macrophages"
+    }
+   ]
   },
   {
    "id": "heme-w03-lec21_22-q03",
@@ -80,18 +167,57 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>An older man with an absolute lymphocytosis of small mature lymphocytes found incidentally, plus mild adenopathy and splenomegaly, has chronic lymphocytic leukemia (CLL), the leukemic form of small lymphocytic lymphoma. It is an indolent disease of the elderly and more common in men.</p><p>The flow cytometry signature of CLL is coexpression of the T-cell associated marker CD5 on B cells that express CD20. Because the cells are a single clone, they all express the same light chain (kappa or lambda only), which is called light chain restriction and is how flow cytometry proves the population is neoplastic rather than reactive.</p>",
-    "table": null,
+    "html": "<p><b>Chronic lymphocytic leukemia</b> and small lymphocytic lymphoma are the <b>same disease</b> of small mature B cells, named for whether it shows mostly in blood or in tissue. It is <b>indolent</b>, a disease of the elderly, more common in men, and it <b>may present on a routine lab</b>. Findings are lymphocytosis, lymphadenopathy, splenomegaly or hepatomegaly, cytopenias, and the risk of Richter transformation to a large cell lymphoma. Flow cytometry shows <b>CD5 and CD20 coexpression</b> (a T-cell marker on a B cell) and <b>light chain restriction</b>, a single kappa or lambda, which proves the cells are one clone.</p><p>This 74-year-old was found on a preoperative count to have 48,000 white cells, 88 percent small mature lymphocytes, small nodes and a spleen tip. Flow cytometry would show CD5 and CD20 together with one light chain.</p>",
+    "table": "<table><tr><th>B-cell lymphoma</th><th>Key markers</th><th>Genetic lesion</th><th>Behavior</th></tr><tr><td>CLL/SLL</td><td>CD20 and CD5 coexpressed, light chain restricted</td><td>None defining</td><td>Indolent</td></tr><tr><td>Mantle cell</td><td>CD20, CD5, CD10 negative</td><td>t(11;14), cyclin D1 with IgH</td><td>Aggressive presentation, relapses</td></tr><tr><td>Follicular</td><td>CD20, CD10, BCL2</td><td>t(14;18), BCL2</td><td>Indolent, can transform</td></tr><tr><td>Burkitt</td><td>CD20, CD10, surface IgM</td><td>t(8;14), MYC</td><td>Very aggressive</td></tr></table>",
     "why": [
-     "A CD4-positive T-cell clone that has lost CD7 describes mycosis fungoides or Sezary syndrome, which presents with skin disease.",
-     "TdT-positive immature blasts describe acute lymphoblastic leukemia, which presents with cytopenias and is not made of small mature cells.",
-     "A normal kappa to lambda ratio indicates a polyclonal, reactive population, and CLL is CD10 negative.",
-     "CD15 and CD30 on large binucleate cells describe Reed-Sternberg cells of classical Hodgkin lymphoma, which does not cause lymphocytosis.",
+     "CD3 and CD4 with loss of CD7 is a T-cell phenotype like mycosis fungoides, and polyclonal light chains argue against any B-cell clone.",
+     "TdT marks immature lymphoblasts, while his cells are small mature lymphocytes with clumped chromatin.",
+     "A normal kappa to lambda ratio means polyclonal B cells, which would not explain a sustained count of 48,000.",
+     "CD15 and CD30 on large binucleate cells are Reed-Sternberg cells, which are rare in a node and do not cause a lymphocytosis.",
      ""
     ],
-    "takeaway": "CLL presents as an incidental lymphocytosis of small mature lymphocytes in an older adult; flow cytometry shows CD5 and CD20 coexpression with light chain restriction.",
+    "takeaway": "CLL/SLL is an indolent clonal proliferation of small mature B cells in an older adult, often found incidentally; flow cytometry shows CD5 and CD20 coexpression with light chain restriction.",
     "topic": "Chronic lymphocytic leukemia",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CD3 and CD4 with loss of CD7 is a T-cell phenotype like mycosis fungoides, and polyclonal light chains argue against any B-cell clone.",
+      "if_right": "an older man with erythroderma and circulating cerebriform CD4-positive, CD7-negative cells"
+     },
+     {
+      "choice": 1,
+      "why": "TdT marks immature lymphoblasts, while his cells are small mature lymphocytes with clumped chromatin.",
+      "if_right": "a child with a high white count, cytopenias and blasts with fine chromatin"
+     },
+     {
+      "choice": 2,
+      "why": "A normal kappa to lambda ratio means polyclonal B cells, which would not explain a sustained count of 48,000.",
+      "if_right": "a reactive lymph node with polyclonal germinal center B cells"
+     },
+     {
+      "choice": 3,
+      "why": "CD15 and CD30 on large binucleate cells are Reed-Sternberg cells, which are rare in a node and do not cause a lymphocytosis.",
+      "if_right": "a young adult with neck adenopathy and pruritus whose node shows rare owl's eye cells"
+     }
+    ],
+    "objective": "Learn the basics about Chronic Lymphocytic Leukemia",
+    "slides": {
+     "stem": [
+      58
+     ],
+     "answer": [
+      57
+     ],
+     "distractors": [
+      68,
+      35,
+      57,
+      81
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -130,18 +256,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Years of patches and plaques mistaken for eczema, epidermal clusters of cerebriform CD4-positive T cells (Pautrier microabscesses) and aberrant loss of CD7 describe mycosis fungoides, an indolent T-cell lymphoma of the skin. The aberrant antigen loss and a clonal T-cell receptor gene rearrangement are what separate it from a benign rash.</p><p>When the disease spreads to the blood with generalized erythroderma, it is called Sezary syndrome, the leukemic phase of mycosis fungoides. The circulating cerebriform cells are Sezary cells. Progression from patches to plaques to tumors and then leukemia can take years.</p>",
+    "html": "<p><b>Mycosis fungoides</b> is an <b>indolent T-cell lymphoma of the skin</b>. The cells are mostly <b>CD3 positive, CD4 positive, CD8 negative and CD7 negative</b>, have irregular nuclei, collect in the epidermis as <b>Pautrier's abscesses</b>, and show a <b>clonal T-cell receptor gene rearrangement</b>. It is more common in men, with a median age of 55, and progresses from erythroderma, patches and plaques to tumors; it may take years after the first rash before the diagnosis is made. Clonality or aberrant antigen loss such as CD7 is what separates it from a bad rash. <b>Sezary syndrome is the leukemic phase</b>, with circulating cerebriform cells.</p><p>This man had 6 years of patches treated as eczema, then plaques, then generalized redness with similar cells in his blood. That is the same clonal skin T-cell lymphoma spreading into the blood.</p>",
     "table": null,
     "why": [
      "",
-     "Richter transformation is CLL/SLL (a B-cell disease) turning into a large cell lymphoma; these cells are T cells.",
-     "Reactive T cells are polyclonal and keep CD7; aberrant antigen loss and circulating cerebriform cells indicate a neoplasm.",
-     "Follicular lymphoma is a B-cell nodal lymphoma, and its transformation produces large B cells, not circulating cerebriform T cells.",
-     "Lymphoblastic leukemia is made of immature TdT-positive blasts and presents acutely, not after years of skin plaques."
+     "Richter transformation is CLL, a B-cell disease, becoming a large cell lymphoma, while his cells are CD3 and CD4 positive T cells.",
+     "Loss of CD7 and spread of the same cells into the blood mark a lymphoma, not a reactive response.",
+     "Follicular lymphoma is a nodal B-cell tumor, and its transformation produces large B cells, not circulating CD4 T cells.",
+     "T-lymphoblastic disease is a TdT-positive precursor tumor of the young, often with a mediastinal mass, not a mature skin lymphoma of many years."
     ],
-    "takeaway": "Mycosis fungoides is an indolent CD4-positive, CD7-negative clonal T-cell lymphoma of the skin with epidermal (Pautrier) clusters; Sezary syndrome is its leukemic phase.",
+    "takeaway": "Mycosis fungoides is an indolent clonal CD4-positive, CD7-negative T-cell lymphoma of the skin with epidermal (Pautrier) collections; Sezary syndrome is its leukemic phase.",
     "topic": "Mycosis fungoides and Sezary syndrome",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Richter transformation is CLL, a B-cell disease, becoming a large cell lymphoma, while his cells are CD3 and CD4 positive T cells.",
+      "if_right": "an older man with long-standing CLL whose node suddenly grows with sheets of large B cells"
+     },
+     {
+      "choice": 2,
+      "why": "Loss of CD7 and spread of the same cells into the blood mark a lymphoma, not a reactive response.",
+      "if_right": "a patient with chronic dermatitis whose skin T cells keep CD7 and show no clonal rearrangement"
+     },
+     {
+      "choice": 3,
+      "why": "Follicular lymphoma is a nodal B-cell tumor, and its transformation produces large B cells, not circulating CD4 T cells.",
+      "if_right": "a woman with years of t(14;18) follicular lymphoma and one node now growing fast with large B cells"
+     },
+     {
+      "choice": 4,
+      "why": "T-lymphoblastic disease is a TdT-positive precursor tumor of the young, often with a mediastinal mass, not a mature skin lymphoma of many years.",
+      "if_right": "a teenager with an anterior mediastinal mass and TdT-positive blasts in the blood"
+     }
+    ],
+    "objective": "Learn the basics about Mycosis fungoides",
+    "slides": {
+     "stem": [
+      69,
+      68
+     ],
+     "answer": [
+      69,
+      68
+     ],
+     "distractors": [
+      58,
+      68,
+      49,
+      65
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -160,18 +327,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>A young adult with pruritus and a painless neck node, and a biopsy showing rare large binucleate cells with owl's eye nucleoli in a rich mixed inflammatory background, has classical Hodgkin lymphoma. The large cells are Reed-Sternberg cells, the malignant cells, and they are required for the diagnosis.</p><p>Reed-Sternberg cells of classical Hodgkin lymphoma have the phenotype of activated lymphocytes: they are positive for CD30 and CD15 and negative for the usual B and T markers, and some harbor Epstein-Barr virus. A defining contrast with non-Hodgkin lymphoma is that the tumor cells are few, and most of the node is reactive lymphocytes and other inflammatory cells. This patient has no B symptoms, so he would be stage A.</p>",
-    "table": null,
+    "html": "<p><b>Hodgkin lymphoma</b> is defined by <b>Reed-Sternberg cells</b>, the malignant cells, which are required for the diagnosis: large cells with at least two nuclei and prominent nucleoli, the <b>owl's eye</b> appearance. In <b>classical Hodgkin lymphoma</b> they have the phenotype of activated lymphocytes, <b>negative for B and T markers and positive for CD30 and CD15</b>, with some association with EBV. The tumor cells are few, set in a background of <b>many reactive lymphocytes</b>; the mixed cellularity subtype adds plasma cells, eosinophils and histiocytes. Clinically it presents as painless adenopathy with B symptoms or <b>pruritus</b>, spreads contiguously, and has a bimodal age distribution (15 to 35 and over 50).</p><p>This 21-year-old with itching, a painless neck mass and scattered mirror-image binucleate cells among reactive cells has classical Hodgkin lymphoma, so the large cells express CD15 and CD30 without B or T markers.</p>",
+    "table": "<table><tr><th>Hodgkin type</th><th>Phenotype</th><th>Note</th></tr><tr><td>Nodular lymphocyte predominant</td><td>B-cell phenotype (CD20)</td><td>Not classical</td></tr><tr><td>Classical (nodular sclerosis, mixed cellularity, lymphocyte rich, lymphocyte depleted)</td><td>CD30 and CD15 positive, B and T markers negative</td><td>Some EBV association; mixed cellularity has plasma cells, eosinophils, histiocytes</td></tr></table>",
     "why": [
-     "CD20 with CD5 and light chain restriction describes CLL/SLL, which is made of sheets of small B cells, not rare giant cells.",
-     "T(14;18) with BCL2 overexpression is follicular lymphoma, a nodular tumor of centrocytes and centroblasts.",
+     "CD20 and CD5 with light chain restriction is the CLL phenotype of small mature B cells, not rare giant cells.",
+     "The BCL2 translocation belongs to follicular lymphoma, a tumor made mostly of malignant follicle cells.",
      "",
-     "In Hodgkin lymphoma the malignant cells are a small minority, surrounded by many reactive cells.",
-     "A CD4-positive T-cell clone that has lost CD7 describes mycosis fungoides of the skin."
+     "Hodgkin cells are few among many reactive cells, the reverse of most non-Hodgkin lymphomas.",
+     "Mature CD4 T cells that lost CD7 describe mycosis fungoides, a skin T-cell lymphoma."
     ],
-    "takeaway": "Classical Hodgkin lymphoma shows rare CD15/CD30-positive Reed-Sternberg cells in a background of many reactive cells, typically in a young adult with painless adenopathy and sometimes pruritus.",
+    "takeaway": "Classical Hodgkin lymphoma shows rare CD15- and CD30-positive Reed-Sternberg cells (B and T markers negative) among many reactive cells, typically in a young adult with painless adenopathy and sometimes pruritus.",
     "topic": "Classical Hodgkin lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CD20 and CD5 with light chain restriction is the CLL phenotype of small mature B cells, not rare giant cells.",
+      "if_right": "an older man with an incidental lymphocytosis of small mature B cells"
+     },
+     {
+      "choice": 1,
+      "why": "The BCL2 translocation belongs to follicular lymphoma, a tumor made mostly of malignant follicle cells.",
+      "if_right": "a woman with back-to-back follicles of centrocytes and centroblasts"
+     },
+     {
+      "choice": 3,
+      "why": "Hodgkin cells are few among many reactive cells, the reverse of most non-Hodgkin lymphomas.",
+      "if_right": "a node effaced by diffuse sheets of tumor cells, as in diffuse large B-cell lymphoma"
+     },
+     {
+      "choice": 4,
+      "why": "Mature CD4 T cells that lost CD7 describe mycosis fungoides, a skin T-cell lymphoma.",
+      "if_right": "a man with years of skin plaques and CD4-positive, CD7-negative cells in the epidermis"
+     }
+    ],
+    "objective": "Learn the basics about Hodgkin lymphoma",
+    "slides": {
+     "stem": [
+      83,
+      82
+     ],
+     "answer": [
+      81,
+      82
+     ],
+     "distractors": [
+      57,
+      48,
+      76,
+      68
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -190,18 +398,59 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>An adolescent with an anterior mediastinal (thymic) mass, leukocytosis with cytopenias and blasts that express TdT and a T-cell marker has precursor T-lymphoblastic leukemia/lymphoma. TdT is an enzyme of immature lymphocytes that are still rearranging their antigen receptor genes, so its presence places the clone early in lymphocyte development, in the thymus for T cells.</p><p>The lecture stresses that lymphoblastic lymphoma and lymphoblastic leukemia are not really different: the same precursor neoplasm is called lymphoma when it forms a mass and leukemia when it fills the marrow and blood. Cytopenias cause bleeding, infection and fatigue, tumor lysis syndrome is common, and children may be cured with standard therapy while adults usually need allogeneic stem cell transplantation.</p>",
+    "html": "<p>Precursor lymphoblastic neoplasms arise early in lymphocyte development and are marked by <b>TdT</b>, and their T or B lineage comes from markers such as <b>cytoplasmic CD3</b> for T cells. <b>Lymphoblastic lymphoma and lymphoblastic leukemia are not really different</b>: the same disease called lymphoma in tissue and leukemia in blood. T-lymphoblastic leukemia/lymphoma has two age peaks (2 to 5 and over 50) and presents with adenopathy, splenomegaly, a <b>high white count with anemia and thrombocytopenia</b>, problems from the cytopenias (bleeding, infection, fever) and tumor lysis syndrome. Children may be cured with standard therapy, while adults usually need allogeneic stem cell transplantation.</p><p>T-cell precursors mature in the thymus, so this disease often forms an <b>anterior mediastinal mass</b>, as in this 16-year-old with blasts of fine chromatin and high nuclear to cytoplasmic ratio that carry TdT and cytoplasmic CD3.</p>",
     "table": null,
     "why": [
      "",
-     "Burkitt lymphoma is a mature B-cell tumor (surface IgM, CD20, CD10) and lacks TdT.",
-     "Mature skin-homing CD4 T cells describe mycosis fungoides, an indolent disease that does not present with a mediastinal mass and blasts.",
-     "CD5-positive small mature B cells describe CLL/SLL, a disease of the elderly without blasts.",
-     "CD15 and CD30 mark Reed-Sternberg cells of classical Hodgkin lymphoma, which can also form a mediastinal mass but does not produce circulating TdT-positive blasts."
+     "Burkitt cells are mature B cells with surface IgM, CD20 and CD10, while these blasts carry the precursor marker TdT and T-cell CD3.",
+     "Mycosis fungoides cells are mature T cells in the skin of older adults, not TdT-positive blasts in a teenager's mediastinum.",
+     "CLL cells are small mature B cells with clumped chromatin, the opposite of these fine-chromatin TdT-positive blasts.",
+     "CD15 and CD30 mark Reed-Sternberg cells, which can form a mediastinal mass but do not flood the blood as blasts."
     ],
-    "takeaway": "T-lymphoblastic leukemia/lymphoma is a TdT-positive precursor T-cell neoplasm, often with an anterior mediastinal mass in adolescents; lymphoma and leukemia are the same disease in different locations.",
+    "takeaway": "T-lymphoblastic leukemia/lymphoma is a TdT-positive precursor T-cell neoplasm (cytoplasmic CD3), often with an anterior mediastinal mass and a high white count; lymphoma and leukemia are the same disease in different places.",
     "topic": "T-lymphoblastic leukemia/lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Burkitt cells are mature B cells with surface IgM, CD20 and CD10, while these blasts carry the precursor marker TdT and T-cell CD3.",
+      "if_right": "a child with an ileocecal mass, a starry sky pattern and CD10-positive surface IgM B cells"
+     },
+     {
+      "choice": 2,
+      "why": "Mycosis fungoides cells are mature T cells in the skin of older adults, not TdT-positive blasts in a teenager's mediastinum.",
+      "if_right": "an older man with years of patches and plaques and CD7-negative CD4 T cells"
+     },
+     {
+      "choice": 3,
+      "why": "CLL cells are small mature B cells with clumped chromatin, the opposite of these fine-chromatin TdT-positive blasts.",
+      "if_right": "an older man with an incidental lymphocytosis of CD5 and CD20 coexpressing cells"
+     },
+     {
+      "choice": 4,
+      "why": "CD15 and CD30 mark Reed-Sternberg cells, which can form a mediastinal mass but do not flood the blood as blasts.",
+      "if_right": "a young adult with a mediastinal mass whose node shows rare large CD15- and CD30-positive cells among reactive cells"
+     }
+    ],
+    "objective": "Learn the basics about T lymphoblastic lymphoma/leukemia",
+    "slides": {
+     "stem": [
+      65
+     ],
+     "answer": [
+      65,
+      36,
+      20
+     ],
+     "distractors": [
+      53,
+      68,
+      57,
+      82
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -220,18 +469,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>The tumor is a starry sky B-cell lymphoma, Burkitt type, arising in a transplant recipient, a post-transplant lymphoproliferative disorder (PTLD). The viral RNA in the tumor cells is Epstein-Barr virus (EBV), which infects B cells and drives their proliferation.</p><p>The lecture lists congenital and acquired immunodeficiency, including immunosuppressive drugs after transplantation and AIDS, as causes of lymphoma. Cytotoxic T cells normally keep EBV-infected B cells in check; drugs such as tacrolimus remove that control, so infected B cells expand and can acquire further lesions such as a MYC translocation. Burkitt lymphoma has endemic, sporadic and immunodeficiency-associated forms.</p>",
-    "table": null,
+    "html": "<p>The etiology of non-Hodgkin lymphoma is mostly unknown, but four groups of causes are known. <b>Infections</b>: EBV in Burkitt, HTLV-1 in adult T-cell leukemia/lymphoma, H. pylori in MALT lymphoma, and HHV8 in primary effusion lymphoma. <b>Congenital and acquired immunodeficiency</b>: immunosuppressive drugs in transplant patients and AIDS. <b>Autoimmune disease</b> (thyroiditis, Sjogren) and <b>ionizing radiation</b> complete the list. Burkitt lymphoma in particular has an <b>immunodeficiency-associated type</b>, including post-transplant lymphoproliferative disorder, and is EBV associated.</p><p>This kidney recipient on tacrolimus and mycophenolate has a starry sky B-cell tumor with viral RNA in nearly every cell, which is EBV in an immunosuppressed host. Drug suppression of T cells removes the <b>immune control of EBV-infected B cells</b>, letting them grow into lymphoma.</p>",
+    "table": "<table><tr><th>Cause</th><th>Lymphoma</th></tr><tr><td>EBV</td><td>Burkitt lymphoma</td></tr><tr><td>HTLV-1</td><td>Adult T-cell leukemia/lymphoma</td></tr><tr><td>H. pylori</td><td>MALT lymphoma</td></tr><tr><td>HHV8</td><td>Primary effusion lymphoma</td></tr><tr><td>Immunodeficiency (transplant drugs, AIDS)</td><td>EBV-driven B-cell lymphomas, Burkitt</td></tr><tr><td>Autoimmune disease (thyroiditis, Sjogren)</td><td>Marginal zone lymphoma</td></tr></table>",
     "why": [
-     "A gastric bacterium (H. pylori) drives MALT lymphoma of the stomach, an indolent tumor without a starry sky pattern.",
-     "A CD4 T-cell retrovirus (HTLV-1) causes adult T-cell leukemia/lymphoma; this tumor is made of B cells.",
-     "Radiation is a risk factor for lymphoma, but nothing here suggests radiation, and the tumor cells carry a virus.",
+     "Chronic H. pylori stimulation drives gastric MALT lymphoma, an indolent small B-cell tumor of the stomach.",
+     "HTLV-1 causes adult T-cell leukemia/lymphoma, while his tumor is made of B cells.",
+     "He has no radiation exposure, and radiation would not explain a virus in every tumor cell.",
      "",
-     "Autoimmune thyroiditis predisposes to marginal zone (MALT) lymphoma, not an EBV-positive starry sky tumor after transplant."
+     "Thyroiditis predisposes to marginal zone lymphoma, and he has no autoimmune disease."
     ],
-    "takeaway": "Immunodeficiency, including transplant immunosuppression, predisposes to EBV-driven B-cell lymphomas such as Burkitt lymphoma because T cells no longer control EBV-infected B cells.",
+    "takeaway": "Immunodeficiency, including transplant immunosuppression and AIDS, predisposes to EBV-driven B-cell lymphomas such as Burkitt; other known causes are HTLV-1, H. pylori, HHV8, autoimmune disease and ionizing radiation.",
     "topic": "Etiology of non-Hodgkin lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Chronic H. pylori stimulation drives gastric MALT lymphoma, an indolent small B-cell tumor of the stomach.",
+      "if_right": "a woman with gastritis and lymphoepithelial lesions of small B cells in the stomach"
+     },
+     {
+      "choice": 1,
+      "why": "HTLV-1 causes adult T-cell leukemia/lymphoma, while his tumor is made of B cells.",
+      "if_right": "a patient with HTLV-1 infection and a T-cell leukemia/lymphoma"
+     },
+     {
+      "choice": 2,
+      "why": "He has no radiation exposure, and radiation would not explain a virus in every tumor cell.",
+      "if_right": "a patient who develops lymphoma years after ionizing radiation exposure"
+     },
+     {
+      "choice": 4,
+      "why": "Thyroiditis predisposes to marginal zone lymphoma, and he has no autoimmune disease.",
+      "if_right": "a woman with chronic thyroiditis or Sjogren syndrome who develops a marginal zone lymphoma"
+     }
+    ],
+    "objective": "Learn about the basics of epidemiology and etiology of lymphomas",
+    "slides": {
+     "stem": [
+      53,
+      26
+     ],
+     "answer": [
+      26,
+      53
+     ],
+     "distractors": [
+      26,
+      26,
+      26,
+      62
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -250,18 +540,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>In Ann Arbor staging, every patient with Hodgkin or non-Hodgkin lymphoma is labeled A or B. B means at least one B symptom is present: fever above 38 degrees C, unexplained weight loss of more than 10 percent of body weight, or night sweats. She has drenching night sweats and lost about 13 percent of her body weight, so she is stage B.</p><p>The number (I to IV) reflects the extent and distribution of disease, such as one or both sides of the diaphragm. Pruritus is a recognized feature of Hodgkin lymphoma and fatigue is common, but neither counts as a B symptom. B symptoms are more frequent in Hodgkin lymphoma (about 40 percent) than in non-Hodgkin lymphoma (about 20 percent).</p>",
-    "table": null,
+    "html": "<p><b>Ann Arbor staging</b> gives every lymphoma patient a number for the extent of disease and a <b>letter, A or B</b>, for the absence or presence of <b>B symptoms</b>. Only three symptoms count as B symptoms: <b>fever over 38 degrees C</b>, <b>weight loss over 10 percent</b> and <b>night sweats</b>. Pruritus and fatigue are common in Hodgkin lymphoma, but they do not change the letter. Where the nodes sit, including the mediastinum or one side of the diaphragm, belongs to the number, not the letter.</p><p>This woman lost 9 kg from 68 kg, about 13 percent of her weight, and has drenching night sweats, so she is staged B even without fever. Her itching and fatigue are typical Hodgkin complaints that do not enter the suffix.</p>",
+    "table": "<table><tr><th>Counts as a B symptom</th><th>Does not count</th></tr><tr><td>Fever over 38 degrees C</td><td>Pruritus</td></tr><tr><td>Weight loss over 10 percent</td><td>Fatigue</td></tr><tr><td>Night sweats</td><td>Site or side of nodal disease</td></tr></table>",
     "why": [
-     "Pruritus is a clinical feature of Hodgkin lymphoma, but it is not one of the three B symptoms.",
-     "Fatigue is common but is not a B symptom.",
-     "Which side of the diaphragm is involved sets the stage number, not the A or B suffix.",
-     "The anatomic site contributes to the stage number, not the suffix.",
+     "Pruritus is a common Hodgkin symptom but is not one of the three B symptoms.",
+     "Fatigue is nonspecific and does not count toward the A or B letter.",
+     "Which side of the diaphragm is involved sets the stage number, not the letter suffix.",
+     "The site of disease is part of the stage number and has no bearing on the letter.",
      ""
     ],
-    "takeaway": "Ann Arbor A or B depends on B symptoms: fever over 38 degrees C, weight loss over 10 percent, and night sweats; pruritus and fatigue do not count.",
+    "takeaway": "The Ann Arbor A or B suffix depends only on B symptoms (fever over 38 degrees C, weight loss over 10 percent, night sweats); pruritus, fatigue and the sites involved do not change it.",
     "topic": "Ann Arbor B symptoms",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Pruritus is a common Hodgkin symptom but is not one of the three B symptoms.",
+      "if_right": "a young adult whose pruritus is the presenting clue to Hodgkin lymphoma, before any staging"
+     },
+     {
+      "choice": 1,
+      "why": "Fatigue is nonspecific and does not count toward the A or B letter.",
+      "if_right": "a lymphoma patient whose fatigue comes from anemia as tumor displaces normal marrow"
+     },
+     {
+      "choice": 2,
+      "why": "Which side of the diaphragm is involved sets the stage number, not the letter suffix.",
+      "if_right": "a patient whose stage number rises because involved nodes sit on both sides of the diaphragm"
+     },
+     {
+      "choice": 3,
+      "why": "The site of disease is part of the stage number and has no bearing on the letter.",
+      "if_right": "a patient whose mediastinal mass, not her symptoms, sets the extent of disease"
+     }
+    ],
+    "objective": "Learn about staging of lymphomas (Ann Arbor)",
+    "slides": {
+     "stem": [
+      83
+     ],
+     "answer": [
+      74,
+      31
+     ],
+     "distractors": [
+      83,
+      83,
+      74,
+      74
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -280,20 +610,66 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The lecture defines lymphoma as any malignant clonal proliferation of lymphocytes. Every normal B cell rearranges its IGH gene differently, so a reactive population of many B cells produces PCR fragments of many different lengths, a broad distribution. A tumor arises from one cell, so all of its descendants share the same rearrangement and the same fragment length, a single dominant peak.</p><p>This is the molecular version of the candy analogy in the lecture: a bag of mixed colors is polyclonal, a bag of one color is clonal. Diagnosis of lymphoma combines morphology, immunophenotyping (flow cytometry or immunohistochemistry, where light chain restriction shows the same idea at the protein level) and cytogenetic and molecular studies such as FISH and clonal IGH rearrangement.</p>",
-    "table": null,
+    "html": "<p>A lymphoma is <b>any malignant clonal proliferation of lymphocytes</b>, so proving clonality is central to the diagnosis. B cells are defined by immunoglobulin, and each B cell rearranges its <b>IGH V-D-J segments</b> in its own way, giving a unique fragment length. A reactive, <b>polyclonal</b> population therefore produces many fragment sizes that spread into a <b>broad bell-shaped distribution</b>, while a <b>clone</b> descended from one cell produces <b>one dominant peak</b>. Lymphoma is diagnosed by morphology, then immunophenotyping by flow cytometry or immunohistochemistry (light chain restriction is the flow version of clonality), then cytogenetic and molecular studies such as FISH, clonal IGH rearrangement and sequencing.</p><p>In this node, where morphology could not separate reaction from early lymphoma, a single sharp IGH peak shows the B cells come from one cell and supports lymphoma.</p>",
+    "table": "<table><tr><th></th><th>Polyclonal (reactive)</th><th>Monoclonal (lymphoma)</th></tr><tr><td>IGH PCR</td><td>Broad bell-shaped spread of sizes</td><td>One dominant peak</td></tr><tr><td>Flow cytometry</td><td>Kappa and lambda in normal ratio</td><td>One light chain only</td></tr></table>",
     "why": [
-     "B cells are defined by immunoglobulin and are exactly the cells that rearrange IGH; T cells rearrange the T-cell receptor gene.",
-     "A polyclonal, reactive population gives a broad spread of fragment sizes, not one sharp peak.",
+     "B cells are the cells that rearrange the immunoglobulin heavy chain gene, so an IGH result speaks to B cells.",
+     "A polyclonal reactive population gives a broad bell-shaped spread of fragment sizes, not one sharp peak.",
      "",
-     "IGH PCR for rearrangement shows clonality, not a specific translocation; t(14;18) is detected by FISH or cytogenetics.",
-     "A single sharp peak is an interpretable clonal result, not a sign of an inadequate sample in this scenario."
+     "IGH PCR shows clonality, not which partner gene is translocated; t(14;18) is shown by FISH or cytogenetics.",
+     "A single sharp peak is a clear, interpretable result, not a failed amplification."
     ],
-    "takeaway": "Lymphoma is a clonal proliferation; clonal IGH rearrangement by PCR (one dominant fragment) or light chain restriction by flow cytometry distinguishes a B-cell lymphoma from a polyclonal reactive process.",
+    "takeaway": "Lymphoma is a clonal proliferation; one dominant IGH fragment by PCR (or light chain restriction by flow) proves a B-cell clone, while a bell-shaped spread means a polyclonal reactive process.",
     "topic": "Proving clonality",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "B cells are the cells that rearrange the immunoglobulin heavy chain gene, so an IGH result speaks to B cells.",
+      "if_right": "a clonal T-cell receptor gene rearrangement found in a suspected skin T-cell lymphoma"
+     },
+     {
+      "choice": 1,
+      "why": "A polyclonal reactive population gives a broad bell-shaped spread of fragment sizes, not one sharp peak.",
+      "if_right": "the electrophoresis had shown a broad bell-shaped distribution of fragment sizes"
+     },
+     {
+      "choice": 3,
+      "why": "IGH PCR shows clonality, not which partner gene is translocated; t(14;18) is shown by FISH or cytogenetics.",
+      "if_right": "FISH had shown fused BCL2 and IGH signals in a node of back-to-back follicles"
+     },
+     {
+      "choice": 4,
+      "why": "A single sharp peak is a clear, interpretable result, not a failed amplification.",
+      "if_right": "the amplification had produced no product at all"
+     }
+    ],
+    "objective": "Learn about the principles how to diagnose lymphoma",
+    "slides": {
+     "stem": [
+      84
+     ],
+     "answer": [
+      85,
+      13
+     ],
+     "distractors": [
+      15,
+      85,
+      84,
+      85
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-lec21_22/q09_fig.jpg",
+     "slide": 85,
+     "caption": "IGH rearrangement by PCR: ladders of many bands are polyclonal, single dominant bands are clonal"
+    }
+   ]
   },
   {
    "id": "heme-w03-lec21_22-q10",
@@ -310,18 +686,58 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Orderly, contiguous spread from one nodal region to the next is a clinical feature of Hodgkin lymphoma. Non-Hodgkin lymphoma spreads unpredictably, and extranodal sites are more common than in Hodgkin lymphoma. A young adult with a painless supraclavicular and mediastinal node fits the first peak of the bimodal Hodgkin age distribution.</p><p>On biopsy, Hodgkin lymphoma shows a small number of tumor cells (Reed-Sternberg and Hodgkin cells) and many reactive lymphocytes, plus plasma cells, eosinophils and histiocytes in some subtypes. Most non-Hodgkin lymphomas, by contrast, replace the node with sheets of tumor cells. Hodgkin lymphoma also has a better prognosis on average.</p>",
-    "table": null,
+    "html": "<p>Hodgkin and non-Hodgkin lymphoma differ in both pattern of spread and what the biopsy shows. <b>Hodgkin lymphoma spreads contiguously</b>, from one nodal group to the next (then spleen, liver, marrow), while the <b>pattern of spread in non-Hodgkin lymphoma is unpredictable</b> and <b>extranodal sites are more common</b>. Under the microscope, Hodgkin lymphoma has <b>Reed-Sternberg and Hodgkin cells</b> that are a <b>small number of tumor cells among many reactive lymphocytes</b>, whereas most non-Hodgkin lymphomas are sheets of tumor cells. Hodgkin lymphoma also carries B symptoms more often (40 versus 20 percent) and has a better prognosis on average.</p><p>This 26-year-old has disease that marches from the left supraclavicular node to the adjacent mediastinum with no skipped regions and no extranodal sites, which favors Hodgkin lymphoma. The biopsy should show a few large malignant cells among many reactive cells.</p>",
+    "table": "<table><tr><th></th><th>Hodgkin lymphoma</th><th>Non-Hodgkin lymphoma</th></tr><tr><td>Spread</td><td>Contiguous</td><td>Unpredictable</td></tr><tr><td>Extranodal sites</td><td>Less common</td><td>More common</td></tr><tr><td>Tumor cells</td><td>Few Reed-Sternberg cells among many reactive cells</td><td>Usually most of the cells</td></tr><tr><td>B symptoms</td><td>About 40 percent</td><td>About 20 percent</td></tr><tr><td>Prognosis</td><td>Better on average</td><td>Varies by type</td></tr></table>",
     "why": [
      "",
-     "Sheets of tumor cells replacing the node are typical of non-Hodgkin lymphoma, which spreads unpredictably.",
-     "Extranodal disease is more common in non-Hodgkin lymphoma (for example MALT lymphoma of the stomach, mycosis fungoides of the skin).",
-     "A leukemic picture of small mature B cells describes CLL, a non-Hodgkin lymphoma of the elderly.",
-     "Epidermal clusters of cerebriform T cells describe mycosis fungoides, a non-Hodgkin T-cell lymphoma."
+     "Diffuse sheets of tumor cells making up the node describe non-Hodgkin lymphomas such as DLBCL.",
+     "Extranodal disease is more typical of non-Hodgkin lymphoma, and hers is purely nodal and contiguous.",
+     "Circulating small mature B cells describe CLL, a non-Hodgkin leukemia of older adults.",
+     "Cerebriform T cells in the epidermis are mycosis fungoides, a non-Hodgkin lymphoma of the skin."
     ],
-    "takeaway": "Hodgkin lymphoma spreads contiguously and shows few malignant cells among many reactive cells; non-Hodgkin lymphoma spreads unpredictably, involves extranodal sites more often, and forms sheets of tumor cells.",
+    "takeaway": "Hodgkin lymphoma spreads contiguously and shows few Reed-Sternberg cells among many reactive cells; non-Hodgkin lymphoma spreads unpredictably, involves extranodal sites more often and forms sheets of tumor cells.",
     "topic": "Hodgkin versus non-Hodgkin lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Diffuse sheets of tumor cells making up the node describe non-Hodgkin lymphomas such as DLBCL.",
+      "if_right": "an older adult with skipped nodal regions and a node effaced by large B cells"
+     },
+     {
+      "choice": 2,
+      "why": "Extranodal disease is more typical of non-Hodgkin lymphoma, and hers is purely nodal and contiguous.",
+      "if_right": "a patient with gastric MALT lymphoma or mycosis fungoides, both extranodal non-Hodgkin lymphomas"
+     },
+     {
+      "choice": 3,
+      "why": "Circulating small mature B cells describe CLL, a non-Hodgkin leukemia of older adults.",
+      "if_right": "a 74-year-old man with an incidental lymphocytosis of CD5- and CD20-positive cells"
+     },
+     {
+      "choice": 4,
+      "why": "Cerebriform T cells in the epidermis are mycosis fungoides, a non-Hodgkin lymphoma of the skin.",
+      "if_right": "a man with years of patches and plaques and CD4-positive, CD7-negative T cells in the skin"
+     }
+    ],
+    "objective": "Learn about the difference between non-Hodgkin and Hodgkin lymphoma",
+    "slides": {
+     "stem": [
+      83
+     ],
+     "answer": [
+      76,
+      83
+     ],
+     "distractors": [
+      76,
+      29,
+      58,
+      68
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -340,20 +756,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Back-to-back follicles of uniform size that lack the features of a reactive follicle (polarity, tingible body macrophages, well formed mantles), built of centrocytes and centroblasts with a germinal center phenotype (CD10), describe follicular lymphoma, one of the most common lymphomas in the United States. It typically presents as painless, widespread adenopathy in a middle-aged adult.</p><p>Follicular lymphoma carries t(14;18), which places BCL2 under the control of the immunoglobulin heavy chain promoter. BCL2 is an inhibitor of apoptosis. Normal germinal center B cells are BCL2 negative and die if they are not selected; the lymphoma cells overexpress BCL2, survive and accumulate. This is why a BCL2 stain separates neoplastic follicles (positive) from reactive ones (negative).</p>",
-    "table": null,
+    "html": "<p><b>Follicular lymphoma</b> is a B-cell lymphoma made of a mixture of <b>centrocytes and centroblasts</b> that mimics normal lymph follicles. Its defining lesion is <b>t(14;18)</b>, which places <b>BCL2</b> next to the immunoglobulin heavy chain locus, and BCL2 is an <b>apoptosis inhibitor</b>. Germinal center B cells that should die by apoptosis therefore survive and accumulate, and a BCL2 stain is positive in the neoplastic follicles while <b>benign germinal centers are BCL2 negative</b>. Reactive follicles also show polarity, tingible body macrophages and well formed mantles, which neoplastic follicles lose. Clinically it is very common in the US (about 35 percent of adult NHL), with a median age of 59, often widespread with marrow involvement, and 25 to 30 percent progress to large cell lymphoma.</p><p>This woman's closely packed follicles without polarity or tingible body macrophages, thin mantles and CD10-positive centrocytes and centroblasts are follicular lymphoma, driven by blocked apoptosis.</p>",
+    "table": "<table><tr><th>Feature</th><th>Reactive follicle</th><th>Follicular lymphoma</th></tr><tr><td>Polarity of germinal center</td><td>Present</td><td>Absent</td></tr><tr><td>Tingible body macrophages</td><td>Present</td><td>Absent</td></tr><tr><td>Mantle zone</td><td>Well formed</td><td>Thin or attenuated</td></tr><tr><td>BCL2 in germinal center</td><td>Negative</td><td>Positive</td></tr></table>",
     "why": [
-     "Unregulated G1 to S progression is the effect of cyclin D1 overexpression in mantle cell lymphoma.",
+     "Driving cells into the cell cycle is the cyclin D1 effect in mantle cell lymphoma, a CD5-positive, CD10-negative tumor without these follicles.",
      "",
-     "Class switching is not the defect in follicular lymphoma; the problem is survival, not antibody isotype.",
-     "MYC-driven proliferation with a near 100 percent growth fraction describes Burkitt lymphoma, a very aggressive tumor.",
-     "Maturation arrest at the lymphoblast stage describes precursor (lymphoblastic) leukemia/lymphoma, not a mature follicle-forming tumor."
+     "The follicles here accumulate cells because apoptosis is blocked, not because class switching fails.",
+     "Nearly universal division is the MYC effect in Burkitt lymphoma, with a starry sky and Ki-67 near 100 percent.",
+     "Arrest at the blast stage makes TdT-positive lymphoblastic leukemia/lymphoma, not mature centrocytes and centroblasts."
     ],
-    "takeaway": "Follicular lymphoma carries t(14;18) and overexpresses the apoptosis inhibitor BCL2, so neoplastic follicles stain BCL2 positive while reactive germinal centers do not.",
+    "takeaway": "Follicular lymphoma carries t(14;18), overexpressing the apoptosis inhibitor BCL2, so neoplastic follicles are BCL2 positive while reactive germinal centers are BCL2 negative.",
     "topic": "Follicular lymphoma and BCL2",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Driving cells into the cell cycle is the cyclin D1 effect in mantle cell lymphoma, a CD5-positive, CD10-negative tumor without these follicles.",
+      "if_right": "an older man with lymphomatous polyposis and CD5-positive B cells carrying t(11;14)"
+     },
+     {
+      "choice": 2,
+      "why": "The follicles here accumulate cells because apoptosis is blocked, not because class switching fails.",
+      "if_right": "a patient with recurrent infections who makes IgM but no IgG from a germinal center switching defect"
+     },
+     {
+      "choice": 3,
+      "why": "Nearly universal division is the MYC effect in Burkitt lymphoma, with a starry sky and Ki-67 near 100 percent.",
+      "if_right": "a child with a starry sky tumor and a Ki-67 index near 100 percent"
+     },
+     {
+      "choice": 4,
+      "why": "Arrest at the blast stage makes TdT-positive lymphoblastic leukemia/lymphoma, not mature centrocytes and centroblasts.",
+      "if_right": "a child with a high white count and TdT-positive blasts in the blood"
+     }
+    ],
+    "objective": "Learn the basics about Follicular lymphoma",
+    "slides": {
+     "stem": [
+      48,
+      49
+     ],
+     "answer": [
+      48,
+      47
+     ],
+     "distractors": [
+      41,
+      48,
+      53,
+      35
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w03-lec21_22/q11_fig.jpg",
+     "slide": 47,
+     "caption": "BCL2 stain: a benign germinal center is negative, while follicular lymphoma is positive"
+    }
+   ]
   },
   {
    "id": "heme-w03-lec21_22-q12",
@@ -370,18 +833,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>The tumor described is Burkitt lymphoma, a very aggressive lymphoma with enormous cell turnover. When chemotherapy destroys many tumor cells at once, their contents spill into the blood: this is tumor lysis syndrome, a known cause of death at presentation or during therapy for very aggressive lymphomas.</p><p>Cells are rich in potassium (hyperkalemia, which causes peaked T waves and arrhythmias), phosphate (hyperphosphatemia, which binds calcium and causes hypocalcemia with cramps) and nucleic acids that are broken down to uric acid (hyperuricemia, which precipitates in the kidney and lowers urine output). Lactate dehydrogenase rises and acidemia develops. Prevention is vigorous hydration and allopurinol with frequent lab checks.</p>",
-    "table": null,
+    "html": "<p><b>Tumor lysis syndrome</b> comes from rapid turnover and destruction of cells, so it is the early danger of the <b>very aggressive lymphomas</b> (Burkitt, lymphoblastic) and can follow aggressive ones like DLBCL, often once treatment starts. The breaking cells release their contents into the blood: <b>hyperkalemia</b> with its arrhythmias, <b>hyperphosphatemia</b>, <b>hypocalcemia</b>, acidemia, and <b>hyperuricemia</b> with uric acid nephropathy, while LDH may exceed 100 times normal. Prophylaxis and therapy are <b>vigorous hydration and allopurinol</b>, with labs every 6 to 8 hours or more often.</p><p>This boy started induction for a starry sky B-cell lymphoma 36 hours ago and now has peaked T waves and palpitations (high potassium), muscle cramps (low calcium) and falling urine output (uric acid injury to the kidney). The expected set is high potassium, low calcium, high phosphate and high uric acid.</p>",
+    "table": "<table><tr><th>Lab in tumor lysis</th><th>Direction</th><th>Consequence</th></tr><tr><td>Potassium</td><td>High</td><td>Arrhythmias</td></tr><tr><td>Phosphate</td><td>High</td><td></td></tr><tr><td>Calcium</td><td>Low</td><td>Cramps</td></tr><tr><td>Uric acid</td><td>High</td><td>Uric acid nephropathy</td></tr><tr><td>Acid-base</td><td>Acidemia</td><td></td></tr><tr><td>LDH</td><td>High, may be over 100 times normal</td><td></td></tr></table>",
     "why": [
      "",
-     "Lysis releases intracellular potassium and phosphate, so both rise rather than fall, and calcium falls.",
-     "Phosphate rises in tumor lysis and drives calcium down; uric acid rises from nucleic acid breakdown.",
-     "Potassium and uric acid both rise when tumor cells break open.",
-     "Calcium falls because released phosphate binds it, and uric acid rises from purine breakdown."
+     "Lysing cells release potassium and phosphate, so both rise, and calcium falls rather than rises.",
+     "Potassium fits, but phosphate and uric acid both rise when cells break open, and calcium falls.",
+     "Calcium and phosphate fit, but lysis raises potassium, which his peaked T waves show, and raises uric acid.",
+     "Potassium and phosphate fit, but calcium falls in tumor lysis and uric acid rises."
     ],
-    "takeaway": "Tumor lysis syndrome after treatment of a very aggressive lymphoma causes hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia and acidemia; it is prevented with hydration and allopurinol.",
+    "takeaway": "Tumor lysis syndrome after treating a very aggressive lymphoma causes high potassium, high phosphate, low calcium, high uric acid and acidemia; it is prevented with vigorous hydration and allopurinol.",
     "topic": "Tumor lysis syndrome",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Lysing cells release potassium and phosphate, so both rise, and calcium falls rather than rises.",
+      "if_right": "a patient losing potassium and phosphate with a high calcium from a cause unrelated to cell lysis"
+     },
+     {
+      "choice": 2,
+      "why": "Potassium fits, but phosphate and uric acid both rise when cells break open, and calcium falls.",
+      "if_right": "a patient with a high calcium and low phosphate who is not breaking down tumor cells"
+     },
+     {
+      "choice": 3,
+      "why": "Calcium and phosphate fit, but lysis raises potassium, which his peaked T waves show, and raises uric acid.",
+      "if_right": "an ECG with flattened T waves in a patient with no breakdown of nucleic acids"
+     },
+     {
+      "choice": 4,
+      "why": "Potassium and phosphate fit, but calcium falls in tumor lysis and uric acid rises.",
+      "if_right": "a patient with a high calcium and no rise in uric acid despite cell breakdown"
+     }
+    ],
+    "objective": "Learn about clinical signs and symptoms of lymphomas",
+    "slides": {
+     "stem": [
+      30
+     ],
+     "answer": [
+      19
+     ],
+     "distractors": [
+      19,
+      19,
+      19,
+      19
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -400,18 +902,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Small B cells invading gastric glands (lymphoepithelial lesions) in a background of chronic gastritis describe extranodal marginal zone lymphoma of mucosa-associated lymphoid tissue (MALT) type. The organisms seen are Helicobacter pylori. The stomach is the most common site, and MALT lymphoma accounts for about half of primary gastric lymphomas.</p><p>The tumor arises because chronic antigenic stimulation by H. pylori drives B-cell proliferation in acquired gastric lymphoid tissue. Removing the stimulus with triple antibiotic therapy is the first step for localized, H. pylori-positive gastric disease. It is an indolent lymphoma and is also sensitive to radiation; chemoimmunotherapy is used otherwise.</p>",
+    "html": "<p><b>Extranodal marginal zone B-cell lymphoma of MALT type</b> is an <b>indolent</b> B-cell lymphoma that usually arises in epithelial sites. The <b>stomach is the most common</b> site (GI about 50 percent, and MALT lymphoma makes up half of primary gastric lymphoma), followed by lung, head and neck, ocular adnexa, skin, thyroid and breast. The small B cells invade epithelium to form <b>lymphoepithelial lesions</b>. Gastric disease is <b>associated with H. pylori infection</b>, and autoimmune disease (thyroiditis, Sjogren) predisposes to the other sites. For gastric disease, therapy includes <b>triple antibiotic therapy if H. pylori positive</b>; the tumor is sensitive to radiation, with R-CHOP or R-CVP otherwise.</p><p>This woman has localized gastric disease with lymphoepithelial lesions and curved gram-negative rods on the mucosa, so the first step is treating the H. pylori.</p>",
     "table": null,
     "why": [
-     "Allogeneic transplant is reserved for diseases such as adult lymphoblastic leukemia, not localized indolent gastric lymphoma.",
+     "Allogeneic transplant is reserved for diseases such as adult lymphoblastic leukemia, not a localized indolent tumor.",
      "",
-     "Tumor lysis prophylaxis and intensive chemotherapy fit very aggressive lymphomas such as Burkitt, not an indolent MALT lymphoma.",
-     "Anti-CD30 therapy targets CD30-positive tumors such as classical Hodgkin lymphoma; MALT lymphoma is a CD20-positive B-cell tumor.",
-     "Indolent lymphomas still progress and need therapy; here the driving infection is treatable."
+     "Intensive chemotherapy with tumor lysis prophylaxis fits a very aggressive tumor such as Burkitt, not a localized indolent one driven by bacteria.",
+     "An anti-CD30 conjugate targets the CD30 on Hodgkin cells, not small marginal zone B cells.",
+     "Observation ignores a bacterial driver that antibiotics can remove, and MALT lymphoma is indolent, not harmless."
     ],
-    "takeaway": "Gastric MALT lymphoma is an indolent marginal zone B-cell lymphoma driven by H. pylori, forms lymphoepithelial lesions, and is treated first with antibiotics when localized and H. pylori positive.",
+    "takeaway": "Gastric MALT lymphoma is an indolent marginal zone B-cell lymphoma with lymphoepithelial lesions driven by H. pylori; localized H. pylori-positive disease is treated first with triple antibiotic therapy.",
     "topic": "Gastric MALT lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Allogeneic transplant is reserved for diseases such as adult lymphoblastic leukemia, not a localized indolent tumor.",
+      "if_right": "an adult with acute lymphoblastic leukemia who is unlikely to be cured with standard therapy"
+     },
+     {
+      "choice": 2,
+      "why": "Intensive chemotherapy with tumor lysis prophylaxis fits a very aggressive tumor such as Burkitt, not a localized indolent one driven by bacteria.",
+      "if_right": "a child with a starry sky tumor and near 100 percent proliferation"
+     },
+     {
+      "choice": 3,
+      "why": "An anti-CD30 conjugate targets the CD30 on Hodgkin cells, not small marginal zone B cells.",
+      "if_right": "a young adult with relapsed Hodgkin lymphoma whose Reed-Sternberg cells are CD30 positive"
+     },
+     {
+      "choice": 4,
+      "why": "Observation ignores a bacterial driver that antibiotics can remove, and MALT lymphoma is indolent, not harmless.",
+      "if_right": "an older adult with symptom-free indolent disease and no treatable cause"
+     }
+    ],
+    "objective": "Learn the basics about Marginal Zone Lymphoma",
+    "slides": {
+     "stem": [
+      61
+     ],
+     "answer": [
+      62
+     ],
+     "distractors": [
+      38,
+      30,
+      88,
+      62
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -430,18 +971,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Patient 1 has chronic lymphocytic leukemia/small lymphocytic lymphoma, the model indolent lymphoma. Patient 2 has endemic-pattern Burkitt lymphoma (jaw involvement, starry sky, near 100 percent proliferation), a very aggressive lymphoma.</p><p>The lecture's natural history rule is counterintuitive: indolent lymphomas grow and spread slowly and respond to therapy but are rarely cured, because slowly dividing cells escape drugs that kill dividing cells. Very aggressive lymphomas grow and spread very rapidly but are often cured with chemotherapy, especially in children; their danger is early death at presentation or during therapy, for example from tumor lysis syndrome. Aggressive lymphomas such as diffuse large B-cell lymphoma sit in between and may be cured.</p>",
-    "table": null,
+    "html": "<p>Non-Hodgkin lymphomas are grouped by how fast they grow, and growth speed predicts curability in a way that surprises students. <b>Indolent lymphomas</b> grow and spread slowly and respond to therapy (radiation with or without chemotherapy) but are <b>rarely cured</b>, for example SLL/CLL. <b>Aggressive lymphomas</b> grow rapidly and <b>may be cured</b> with standard chemotherapy, for example diffuse large B-cell lymphoma. <b>Very aggressive lymphomas</b> grow and spread very rapidly but are <b>often cured with chemotherapy</b>, for example ALL and Burkitt, although patients may die at presentation or during therapy from <b>tumor lysis syndrome</b>.</p><p>Patient 1 has CLL found years before symptoms, so treatment controls it without curing it. Patient 2 has a starry sky jaw mass doubling in 10 days, endemic-pattern Burkitt in a child, which is dangerous early and often cured.</p>",
+    "table": "<table><tr><th>Group</th><th>Growth</th><th>With treatment</th><th>Examples</th></tr><tr><td>Indolent</td><td>Slow</td><td>Responds, rarely cured</td><td>SLL/CLL</td></tr><tr><td>Aggressive</td><td>Rapid</td><td>May be cured</td><td>Diffuse large B-cell lymphoma</td></tr><tr><td>Very aggressive</td><td>Very rapid</td><td>Often cured; tumor lysis risk</td><td>ALL, Burkitt</td></tr></table>",
     "why": [
-     "Burkitt lymphoma grows extremely fast, and indolent lymphomas are rarely cured.",
-     "This reverses the rule: the indolent lymphoma is rarely cured, and the very aggressive one is often cured.",
-     "CLL is rarely cured, and tumor lysis is a risk of the very aggressive lymphoma (patient 2), not the indolent one.",
+     "The jaw mass doubling in 10 days is very aggressive, and CLL responds to therapy but is rarely cured.",
+     "This reverses the rule: indolent CLL is rarely cured, while very aggressive Burkitt in a child is often cured.",
+     "Tumor lysis is the danger of the fast tumor in patient 2, and CLL is rarely cured.",
      "",
-     "Both lymphomas respond to therapy; patient 2 in particular needs urgent chemotherapy."
+     "Both respond to treatment; the difference is whether the response becomes a cure."
     ],
-    "takeaway": "Indolent lymphomas (CLL/SLL) grow slowly and are rarely cured; very aggressive lymphomas (Burkitt, lymphoblastic) grow fast but are often cured, with tumor lysis as an early danger.",
+    "takeaway": "Indolent lymphomas (CLL/SLL) grow slowly and respond but are rarely cured; aggressive (DLBCL) may be cured; very aggressive (ALL, Burkitt) grow fastest, are often cured, and carry early tumor lysis risk.",
     "topic": "Indolent versus very aggressive lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The jaw mass doubling in 10 days is very aggressive, and CLL responds to therapy but is rarely cured.",
+      "if_right": "two patients with slow-growing lymphomas that respond to radiation"
+     },
+     {
+      "choice": 1,
+      "why": "This reverses the rule: indolent CLL is rarely cured, while very aggressive Burkitt in a child is often cured.",
+      "if_right": "patient 1 had a curable aggressive lymphoma and patient 2 were an adult with Burkitt, who does poorly"
+     },
+     {
+      "choice": 2,
+      "why": "Tumor lysis is the danger of the fast tumor in patient 2, and CLL is rarely cured.",
+      "if_right": "patient 1 had a rapidly dividing tumor and patient 2 a slowly growing one"
+     },
+     {
+      "choice": 4,
+      "why": "Both respond to treatment; the difference is whether the response becomes a cure.",
+      "if_right": "two patients whose lymphomas had failed every line of therapy"
+     }
+    ],
+    "objective": "Learn about indolent, aggressive and very aggressive lymphomas",
+    "slides": {
+     "stem": [
+      58,
+      54
+     ],
+     "answer": [
+      30
+     ],
+     "distractors": [
+      30,
+      30,
+      30,
+      30
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -460,18 +1041,60 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>The original disease is follicular lymphoma (BCL2-positive follicles, t(14;18)). The lecture notes that 25 to 30 percent of follicular lymphomas progress to a large cell lymphoma. Rapid growth of one node, new B symptoms and a diffuse sheet of large B cells describe transformation to diffuse large B-cell lymphoma (DLBCL).</p><p>DLBCL is the most common of the aggressive lymphomas. Aggressive lymphomas grow rapidly and may be cured with standard chemotherapy, with or without radiation, which separates them from indolent lymphomas (slow but rarely cured). Tumor lysis can occur and circulating lymphoma cells may prompt therapy aimed at the central nervous system.</p>",
-    "table": null,
+    "html": "<p><b>Follicular lymphoma</b> is indolent, but <b>25 to 30 percent progress to large cell lymphoma</b>. The product is <b>diffuse large B-cell lymphoma</b>, the <b>most common of the aggressive lymphomas</b>, a disease of middle-aged adults that presents with adenopathy and splenomegaly, may have B symptoms and cytopenias, and can cause tumor lysis syndrome. Aggressive lymphomas <b>grow rapidly and may be cured</b> with standard chemotherapy (with or without radiation), unlike indolent lymphomas, which respond but are rarely cured. A rapidly enlarging node with new B symptoms in a patient with known follicular lymphoma is the warning sign of this transformation.</p><p>This woman's original node showed BCL2-positive follicles with t(14;18); the new node shows diffuse sheets of large B cells, so it is an aggressive lymphoma that grows fast but may be cured.</p>",
+    "table": "<table><tr><th></th><th>Follicular lymphoma</th><th>Diffuse large B-cell lymphoma</th></tr><tr><td>Pattern</td><td>Follicles of centrocytes and centroblasts</td><td>Diffuse sheets of large B cells</td></tr><tr><td>Group</td><td>Indolent</td><td>Aggressive (most common)</td></tr><tr><td>With treatment</td><td>Rarely cured</td><td>May be cured</td></tr></table>",
     "why": [
-     "A diffuse sheet of large cells with rapid growth and B symptoms is no longer indolent behavior.",
+     "Diffuse sheets of large B cells and a node growing over a month mark transformation to an aggressive lymphoma.",
      "",
-     "Hodgkin lymphoma has rare Reed-Sternberg cells in a reactive background, not a diffuse sheet of large B cells.",
-     "The cells are B cells arising in a node from a known B-cell lymphoma, not a skin T-cell lymphoma.",
-     "Effacement of architecture by a sheet of large atypical B cells is a feature of lymphoma, not reactive hyperplasia."
+     "Hodgkin lymphoma shows rare Reed-Sternberg cells among many reactive cells, not diffuse sheets of large B cells.",
+     "Her new tumor is made of B cells in an abdominal node, with no skin disease.",
+     "Architecture effaced by a diffuse sheet of large B cells in a known lymphoma patient is not a reactive change."
     ],
-    "takeaway": "About 25 to 30 percent of follicular lymphomas transform to diffuse large B-cell lymphoma, the most common aggressive lymphoma, which grows rapidly but may be cured.",
+    "takeaway": "About 25 to 30 percent of follicular lymphomas transform to diffuse large B-cell lymphoma, the most common aggressive lymphoma, which grows rapidly but may be cured with chemotherapy.",
     "topic": "Transformation of follicular lymphoma",
-    "subject": "Oncology"
+    "subject": "Oncology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Diffuse sheets of large B cells and a node growing over a month mark transformation to an aggressive lymphoma.",
+      "if_right": "the new biopsy had again shown small and large cells in back-to-back BCL2-positive follicles"
+     },
+     {
+      "choice": 2,
+      "why": "Hodgkin lymphoma shows rare Reed-Sternberg cells among many reactive cells, not diffuse sheets of large B cells.",
+      "if_right": "a young adult's node with rare CD15- and CD30-positive owl's eye cells among reactive lymphocytes"
+     },
+     {
+      "choice": 3,
+      "why": "Her new tumor is made of B cells in an abdominal node, with no skin disease.",
+      "if_right": "a man with years of skin patches progressing to plaques and tumors"
+     },
+     {
+      "choice": 4,
+      "why": "Architecture effaced by a diffuse sheet of large B cells in a known lymphoma patient is not a reactive change.",
+      "if_right": "a node with intact architecture and polarized follicles after a recent infection"
+     }
+    ],
+    "objective": "Learn the basics about Diffuse Large B-Cell Lymphoma",
+    "slides": {
+     "stem": [
+      49,
+      48
+     ],
+     "answer": [
+      49,
+      45,
+      30
+     ],
+     "distractors": [
+      30,
+      76,
+      68,
+      13
+     ]
+    },
+    "deck": "21 22 Malignant Lymphomas",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

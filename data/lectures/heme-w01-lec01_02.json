@@ -20,20 +20,67 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The mass has every feature of a benign neoplasm: slow growth, encapsulation, close resemblance to the cell of origin, rare mitoses, and no invasion. Because it contains two proliferating components (fibrous stroma and glands), it is a neoplasm with mixed elements, the fibroadenoma, which the lecture uses as the classic example of mixed benign tumors.</p><p>Malignant tumors grow faster, are not encapsulated, invade adjacent tissue, and often provoke a desmoplastic (dense fibrous) reaction. A teratoma arises from germ cells and contains tissues from different embryonic layers, while a hamartoma is disorganized normal tissue rather than a clonal proliferation.</p>",
-    "table": null,
+    "html": "<p>Neoplasms are first sorted into benign and malignant by behavior and appearance. <b>Benign neoplasms grow slowly</b>, <b>do not invade</b> or metastasize, are <b>often encapsulated</b>, <b>closely resemble their cell of origin</b>, and uncommonly cause death; malignant ones grow faster, invade, lack a capsule, provoke desmoplasia and look less like their origin. Naming follows the cell type: cell type plus \"oma\" is benign, plus \"carcinoma\" is a malignant epithelial tumor, and plus \"sarcoma\" is a malignant mesenchymal tumor. Some neoplasms contain <b>mixed elements</b>, such as the fibroadenoma (benign) and the carcinosarcoma (malignant). This woman's mass grew slowly, shelled out of a thin capsule, looks like normal breast, has rare mitoses and does not invade, and it has two proliferating parts, stroma and glands. That makes it a benign neoplasm with mixed elements, the fibroadenoma.</p>",
+    "table": "<table><tr><th>Feature</th><th>Benign</th><th>Malignant</th></tr><tr><td>Growth</td><td>Slow</td><td>More rapid</td></tr><tr><td>Invasion and metastasis</td><td>No</td><td>Invades, can metastasize</td></tr><tr><td>Capsule</td><td>Often encapsulated</td><td>Not encapsulated, desmoplasia</td></tr><tr><td>Resemblance to origin</td><td>Close (differentiated)</td><td>Less close</td></tr><tr><td>Death</td><td>Uncommon</td><td>More likely</td></tr></table>",
     "why": [
-     "A hamartoma is disorganized but normal tissue for that site, not an encapsulated clonal proliferation of stroma and glands.",
-     "Carcinoma invades and lacks a capsule; this mass shelled out with no invasion.",
+     "A hamartoma is disorganized normal tissue from impaired embryonic development, while this lesion is an encapsulated proliferation of two components.",
+     "There is no invasion and no desmoplastic stroma, and the cells resemble normal breast, so this is not a carcinoma.",
      "",
-     "A teratoma contains tissues from more than one germ layer, such as skin, hair, or cartilage, which are not described.",
-     "A sarcoma is malignant and would show invasion, pleomorphism, and frequent mitoses."
+     "A teratoma arises from germ cells and contains tissues from different embryonic layers, not just breast stroma and glands.",
+     "A sarcoma is malignant and invasive, while this lesion is encapsulated, bland and noninvasive."
     ],
-    "takeaway": "Benign neoplasms grow slowly, are often encapsulated, resemble their cell of origin, and do not invade; a fibroadenoma is a benign tumor with mixed stromal and glandular elements.",
+    "takeaway": "Benign neoplasms grow slowly, are often encapsulated, resemble their cell of origin and do not invade; a fibroadenoma is a benign neoplasm with mixed stromal and glandular elements.",
     "topic": "Benign neoplasms and nomenclature",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A hamartoma is disorganized normal tissue from impaired embryonic development, while this lesion is an encapsulated proliferation of two components.",
+      "if_right": "a lesion made of a jumble of mature tissue native to the site, without a capsule"
+     },
+     {
+      "choice": 1,
+      "why": "There is no invasion and no desmoplastic stroma, and the cells resemble normal breast, so this is not a carcinoma.",
+      "if_right": "irregular atypical glands infiltrating fat within dense collagen-rich stroma, with no capsule"
+     },
+     {
+      "choice": 3,
+      "why": "A teratoma arises from germ cells and contains tissues from different embryonic layers, not just breast stroma and glands.",
+      "if_right": "a gonadal mass containing skin, hair, teeth and gut-type tissue"
+     },
+     {
+      "choice": 4,
+      "why": "A sarcoma is malignant and invasive, while this lesion is encapsulated, bland and noninvasive.",
+      "if_right": "a fast-growing invasive tumor of pleomorphic spindle cells that stain for vimentin"
+     }
+    ],
+    "objective": "Basic classification of neoplasms",
+    "slides": {
+     "stem": [
+      9,
+      11
+     ],
+     "answer": [
+      11,
+      16
+     ],
+     "distractors": [
+      25,
+      12,
+      25,
+      16
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec01_02/q01_fig.jpg",
+     "slide": 11,
+     "caption": "Fibroadenoma: an encapsulated benign breast neoplasm with both fibrous stroma and glands."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec01_02-q02",
@@ -50,18 +97,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Immunohistochemistry is a morphology adjunct used when a tumor is too poorly differentiated to classify by appearance. Cytokeratin marks epithelial cells, vimentin marks mesenchymal cells, leukocyte common antigen marks white blood cells, and Ki-67 marks proliferating cells. A cytokeratin-negative, vimentin-positive, leukocyte common antigen-negative tumor is mesenchymal.</p><p>A malignant mesenchymal neoplasm is a sarcoma. The high Ki-67 fraction and pleomorphism fit a malignant, rapidly proliferating tumor rather than a benign one.</p>",
-    "table": null,
+    "html": "<p>When a tumor is too poorly differentiated to classify by its appearance, pathologists use <b>morphology adjuncts</b>: cytochemical stains, <b>immunohistochemistry</b>, electron microscopy and tumor markers. The immunohistochemistry panel names the line of differentiation. <b>Cytokeratin marks epithelial cells</b>, <b>vimentin marks mesenchymal cells</b>, leukocyte common antigen marks white blood cells, and <b>Ki-67 marks proliferating cells</b>. Combined with the naming rules, the line of differentiation plus malignant behavior gives the name: malignant epithelial is carcinoma, malignant mesenchymal is sarcoma. This thigh tumor is cytokeratin negative, vimentin strongly positive and leukocyte common antigen negative, so it is mesenchymal, and its pleomorphism and high Ki-67 fraction fit a malignant, rapidly dividing tumor. A malignant mesenchymal neoplasm is a <b>sarcoma</b>.</p>",
+    "table": "<table><tr><th>Marker</th><th>Marks</th><th>Positive in</th></tr><tr><td>Cytokeratin</td><td>Epithelial cells</td><td>Carcinoma</td></tr><tr><td>Vimentin</td><td>Mesenchymal cells</td><td>Sarcoma</td></tr><tr><td>Leukocyte common antigen</td><td>White blood cells</td><td>Lymphoma</td></tr><tr><td>Ki-67</td><td>Proliferating cells</td><td>Rapidly dividing tumors</td></tr></table>",
     "why": [
-     "Carcinomas are epithelial and would stain for cytokeratin.",
-     "Lymphomas are of white blood cell origin and would stain for leukocyte common antigen.",
-     "An adenoma is a benign epithelial tumor; it would be cytokeratin positive and would not show this pleomorphism.",
+     "A carcinoma is epithelial and would stain for cytokeratin, which is negative here.",
+     "A lymphoma is a white cell tumor and would stain for leukocyte common antigen, which is negative here.",
+     "An adenoma is a benign epithelial tumor, while this one is mesenchymal and pleomorphic with a high proliferation rate.",
      "",
-     "A teratoma contains tissues from several germ layers rather than a single spindle cell population."
+     "A teratoma arises from germ cells and contains tissues from several embryonic layers, not a uniform spindle cell population."
     ],
-    "takeaway": "Cytokeratin marks epithelial, vimentin mesenchymal, and leukocyte common antigen hematolymphoid cells; Ki-67 reflects proliferation.",
+    "takeaway": "Cytokeratin marks epithelial cells (carcinoma), vimentin mesenchymal cells (sarcoma) and leukocyte common antigen white cells (lymphoma); Ki-67 measures proliferation.",
     "topic": "Immunohistochemistry",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A carcinoma is epithelial and would stain for cytokeratin, which is negative here.",
+      "if_right": "a poorly differentiated tumor that is cytokeratin positive and vimentin negative"
+     },
+     {
+      "choice": 1,
+      "why": "A lymphoma is a white cell tumor and would stain for leukocyte common antigen, which is negative here.",
+      "if_right": "a tumor of discohesive cells positive for leukocyte common antigen"
+     },
+     {
+      "choice": 2,
+      "why": "An adenoma is a benign epithelial tumor, while this one is mesenchymal and pleomorphic with a high proliferation rate.",
+      "if_right": "a well-differentiated, encapsulated glandular tumor that is cytokeratin positive with few mitoses"
+     },
+     {
+      "choice": 4,
+      "why": "A teratoma arises from germ cells and contains tissues from several embryonic layers, not a uniform spindle cell population.",
+      "if_right": "a gonadal tumor containing elements of several embryonic layers"
+     }
+    ],
+    "objective": "Morphologic features of neoplasms",
+    "slides": {
+     "stem": [
+      36
+     ],
+     "answer": [
+      16,
+      36
+     ],
+     "distractors": [
+      16,
+      25,
+      30,
+      25
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -104,18 +191,59 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Grading and staging both predict behavior and guide therapy, but they measure different things. Grade is an assessment of differentiation and proliferative capacity: how closely the tumor resembles its cell of origin and how many mitoses it shows.</p><p>Stage is an assessment of tumor size and the extent of local and distant spread. Tumor size, depth of invasion, lymph node involvement, and distant metastasis are all staging information.</p>",
-    "table": null,
+    "html": "<p>Grading and staging both predict how a malignant neoplasm will behave and guide therapy, but they measure different things. <b>Grade</b> is an assessment of <b>degree of differentiation and proliferative capacity</b>, how closely the tumor resembles its cell of origin and how fast it divides, from grade I (well differentiated) to grade IV (nearly anaplastic). <b>Stage</b> is an assessment of <b>tumor size and extent of spread</b> locally and distantly, as in the colorectal staging scheme that moves from infiltration of the wall to lymph node involvement to distant metastasis. In this report, the 5-cm size, extension into pericolic fat, 3 positive nodes and the liver nodule are all staging information. Only the <b>well-formed glands that closely resemble normal colon and the few mitoses</b> describe differentiation and proliferation, so they set the grade, which here is low.</p>",
+    "table": "<table><tr><th></th><th>Grade</th><th>Stage</th></tr><tr><td>Measures</td><td>Differentiation and proliferative capacity</td><td>Size and extent of local and distant spread</td></tr><tr><td>Findings used</td><td>Resemblance to origin, mitotic rate</td><td>Tumor size, depth of invasion, lymph nodes, distant metastasis</td></tr><tr><td>Scale</td><td>I well differentiated to IV nearly anaplastic</td><td>Localized to distant metastasis</td></tr></table>",
     "why": [
-     "Size is part of staging, not grading.",
-     "Depth of local extension is part of staging.",
-     "Lymph node involvement is part of staging.",
-     "Distant metastasis is part of staging.",
+     "Tumor size is part of the stage, not the grade.",
+     "Depth of invasion through the wall is local spread, which is staging information.",
+     "Lymph node involvement is regional spread and belongs to the stage.",
+     "A distant metastasis is the highest level of spread and defines stage, not grade.",
      ""
     ],
-    "takeaway": "Grade reflects differentiation and proliferation; stage reflects size and extent of local and distant spread.",
+    "takeaway": "Grade reflects differentiation and proliferation (how the cells look); stage reflects size and extent of local and distant spread (where the tumor has gone).",
     "topic": "Grading versus staging",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Tumor size is part of the stage, not the grade.",
+      "if_right": "the finding used, with depth and nodes, to stage the tumor"
+     },
+     {
+      "choice": 1,
+      "why": "Depth of invasion through the wall is local spread, which is staging information.",
+      "if_right": "the finding that separates infiltration of the muscularis from extension through the wall"
+     },
+     {
+      "choice": 2,
+      "why": "Lymph node involvement is regional spread and belongs to the stage.",
+      "if_right": "the finding that moves the tumor into a node-positive stage"
+     },
+     {
+      "choice": 3,
+      "why": "A distant metastasis is the highest level of spread and defines stage, not grade.",
+      "if_right": "the finding that places the tumor in the distant metastasis stage"
+     }
+    ],
+    "objective": "Grading and staging of neoplasms",
+    "slides": {
+     "stem": [
+      53,
+      55
+     ],
+     "answer": [
+      53,
+      54
+     ],
+     "distractors": [
+      53,
+      55,
+      55,
+      55
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -134,20 +262,66 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Full-thickness malignant-appearing cells confined above an intact basement membrane define carcinoma in situ. The cells are cytologically malignant, but the lecture's sequence of spread runs from carcinoma in situ to microinvasion, frank invasion, and then metastasis.</p><p>Lymphatics and blood vessels lie in the stroma beneath the basement membrane, so a lesion that has not crossed it cannot yet reach the routes of metastasis. That is why finding it at this stage matters.</p>",
-    "table": null,
+    "html": "<p>Malignant epithelial tumors spread in an orderly sequence: <b>carcinoma in situ</b>, then <b>microinvasion</b>, then <b>frank invasion</b>, then <b>metastasis</b>. In carcinoma in situ the cells look malignant (large, dark, pleomorphic nuclei with mitoses) but stay above an <b>intact basement membrane</b>. The capillaries and <b>blood and lymph vessels sit in the stroma beneath that membrane</b>, so until the tumor crosses it, the routes of metastasis are out of reach. This cervical biopsy shows full-thickness atypical cells with the basement membrane intact all the way along and no tumor in the stroma, which is carcinoma in situ. That is why finding it at this stage matters: removing it removes the tumor before it can spread.</p>",
+    "table": "<table><tr><th>Step</th><th>Basement membrane</th><th>Can metastasize?</th></tr><tr><td>Carcinoma in situ</td><td>Intact</td><td>No</td></tr><tr><td>Microinvasion</td><td>Breached focally</td><td>Beginning</td></tr><tr><td>Frank invasion</td><td>Crossed, tumor in stroma</td><td>Yes, vessels reachable</td></tr><tr><td>Metastasis</td><td>Crossed</td><td>Has spread</td></tr></table>",
     "why": [
      "",
-     "The cells are pleomorphic with mitoses; this is cytologically malignant, not benign.",
-     "Seeding of body cavities requires invasion through the organ; nothing has left the epithelium.",
-     "Microinvasion means tumor cells have just crossed the basement membrane, and none are in the stroma.",
-     "A hamartoma is disorganized normal tissue, not atypical proliferating cells."
+     "The cells are cytologically malignant with pleomorphic nuclei and mitoses, not a benign tumor resembling its origin.",
+     "Seeding of body cavities is a route of metastasis, and this lesion has not even crossed the basement membrane.",
+     "Microinvasion means tumor cells have crossed into the stroma, but the stroma here is free of tumor.",
+     "A hamartoma is disorganized normal tissue from impaired development, while these cells are atypical and dividing."
     ],
-    "takeaway": "Carcinoma in situ is malignant epithelium confined by an intact basement membrane, the stage before microinvasion, invasion, and metastasis.",
+    "takeaway": "Carcinoma in situ is malignant-appearing epithelium confined by an intact basement membrane; it cannot reach the vessels beneath until it invades.",
     "topic": "Carcinoma in situ",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "The cells are cytologically malignant with pleomorphic nuclei and mitoses, not a benign tumor resembling its origin.",
+      "if_right": "a slow-growing, encapsulated lesion of bland cells that closely resemble normal epithelium"
+     },
+     {
+      "choice": 2,
+      "why": "Seeding of body cavities is a route of metastasis, and this lesion has not even crossed the basement membrane.",
+      "if_right": "an ovarian carcinoma that has spread across the peritoneal surfaces"
+     },
+     {
+      "choice": 3,
+      "why": "Microinvasion means tumor cells have crossed into the stroma, but the stroma here is free of tumor.",
+      "if_right": "a few tumor cells just below a focally breached basement membrane"
+     },
+     {
+      "choice": 4,
+      "why": "A hamartoma is disorganized normal tissue from impaired development, while these cells are atypical and dividing.",
+      "if_right": "a lesion of disorganized mature tissue native to the site"
+     }
+    ],
+    "objective": "Patterns of spread of neoplasms",
+    "slides": {
+     "stem": [
+      43,
+      44
+     ],
+     "answer": [
+      45
+     ],
+     "distractors": [
+      9,
+      47,
+      43,
+      25
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec01_02/q04_fig.jpg",
+     "slide": 45,
+     "caption": "In situ tumor above an intact basement membrane, then invasion past it into stroma containing blood and lymph vessels."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec01_02-q05",
@@ -164,18 +338,57 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Carcinomas commonly spread through lymphatics, and the sentinel lymph node is the first node that receives lymph draining from the tumor bed. If tumor cells have entered the lymphatics, this node is the most likely place to find them.</p><p>A negative sentinel node therefore suggests that regional lymphatic spread has not occurred. It says nothing definite about hematogenous spread or seeding of cavities, which are separate routes of metastasis, and the tumor is already described as invasive.</p>",
-    "table": null,
+    "html": "<p>Neoplasms spread by three routes: <b>seeding of body cavities</b>, <b>lymphatic spread</b> to lymph nodes, and <b>hematogenous spread</b> to distant sites. Carcinomas commonly travel through lymphatics, and the <b>sentinel lymph node</b> is the <b>first node that receives lymph from the tumor</b>. If tumor cells have entered the lymphatics, that node is the most likely place to find them, so it is removed and examined closely. A negative sentinel node means <b>regional lymphatic spread is unlikely</b> and the rest of the nodes can usually be spared. It does not exclude the other routes, because blood vessels and body cavities are separate paths, and this tumor is already described as invasive. That is the reason sentinel node sampling is standard in breast carcinoma.</p>",
+    "table": "<table><tr><th>Route</th><th>Where it goes</th></tr><tr><td>Seeding of body cavities</td><td>Across pleural or peritoneal surfaces</td></tr><tr><td>Lymphatic</td><td>Regional lymph nodes, sentinel node first</td></tr><tr><td>Hematogenous</td><td>Distant metastasis (for example liver, lung)</td></tr></table>",
     "why": [
-     "Seeding of a body cavity is a separate route and is not assessed by an axillary node.",
-     "Hematogenous spread follows blood vessels and is not excluded by a lymph node result.",
+     "Seeding of the pleural cavity is a separate route, and a node result cannot show it.",
+     "Hematogenous spread uses blood vessels, so a negative lymph node does not rule it out.",
      "",
-     "The tumor is already invasive; in situ disease would not have been described as invasive carcinoma.",
-     "Breast carcinoma is epithelial; the node result does not change the tumor's lineage."
+     "The tumor is already described as invasive, so it is not carcinoma in situ.",
+     "Breast carcinoma is epithelial, and a node result says nothing about the tumor's cell of origin."
     ],
-    "takeaway": "The sentinel lymph node is the first node draining a tumor; its status predicts whether lymphatic spread to regional nodes has occurred.",
+    "takeaway": "The sentinel lymph node is the first node draining a tumor, so a negative sentinel node makes regional lymphatic spread unlikely but does not exclude hematogenous spread.",
     "topic": "Sentinel lymph node",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Seeding of the pleural cavity is a separate route, and a node result cannot show it.",
+      "if_right": "malignant cells found in a pleural effusion"
+     },
+     {
+      "choice": 1,
+      "why": "Hematogenous spread uses blood vessels, so a negative lymph node does not rule it out.",
+      "if_right": "a bone scan and imaging showing no distant deposits"
+     },
+     {
+      "choice": 3,
+      "why": "The tumor is already described as invasive, so it is not carcinoma in situ.",
+      "if_right": "a biopsy showing atypical cells confined above an intact basement membrane"
+     },
+     {
+      "choice": 4,
+      "why": "Breast carcinoma is epithelial, and a node result says nothing about the tumor's cell of origin.",
+      "if_right": "a vimentin-positive, cytokeratin-negative tumor"
+     }
+    ],
+    "objective": "Patterns of spread of neoplasms",
+    "slides": {
+     "stem": [
+      47
+     ],
+     "answer": [
+      47
+     ],
+     "distractors": [
+      47,
+      47,
+      43,
+      36
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -194,18 +407,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Clots that keep appearing in different veins (migratory thrombophlebitis) in an older man with weight loss and epigastric pain radiating to the back are the Trousseau syndrome picture. The lecture links Trousseau syndrome to pancreatic adenocarcinoma.</p><p>Hematologic paraneoplastic effects include anemia, thrombosis, and disseminated intravascular coagulation. Unexplained migratory venous thrombosis should prompt a search for an occult malignancy.</p>",
-    "table": null,
+    "html": "<p>Beyond hormones, <b>paraneoplastic syndromes</b> include hematologic, neuromuscular, gastrointestinal, renal and cutaneous effects. The <b>hematologic</b> group is anemia, <b>thrombosis</b> and disseminated intravascular coagulation. Its classic form is <b>Trousseau syndrome</b>, <b>migratory venous thrombosis</b>, linked to <b>pancreatic adenocarcinoma</b>; tumors can also seed thrombotic vegetations onto heart valves. This man has tender venous cords that appear in one limb after another, each fading as a new one appears, along with weight loss and epigastric pain radiating to the back. That picture of migrating clots with a hidden abdominal cancer is Trousseau syndrome from pancreatic adenocarcinoma. Unexplained migratory venous thrombosis in an older adult should prompt a search for an occult malignancy.</p>",
+    "table": "<table><tr><th>Paraneoplastic group</th><th>Examples</th></tr><tr><td>Hematologic</td><td>Anemia, thrombosis (Trousseau syndrome), DIC</td></tr><tr><td>Neuromuscular</td><td>Neuropathy, myasthenia</td></tr><tr><td>Gastrointestinal</td><td>Malabsorption, hypoalbuminemia</td></tr><tr><td>Renal</td><td>Nephrotic syndrome</td></tr><tr><td>Cutaneous</td><td>Acanthosis nigricans, Leser-Trelat sign</td></tr></table>",
     "why": [
-     "Ectopic antidiuretic hormone causes hyponatremia, not thrombosis.",
+     "Ectopic antidiuretic hormone causes hyponatremia, not recurrent venous clots.",
      "",
-     "Ectopic erythropoietin raises the hematocrit; it does not produce migrating venous cords.",
-     "Carcinoid syndrome presents with cutaneous flushing.",
-     "An atrial myxoma sends emboli into arteries, not recurrent clots in superficial and deep veins."
+     "Ectopic erythropoietin raises the hemoglobin; nothing here suggests erythrocytosis or a renal mass.",
+     "Serotonin from a carcinoid tumor causes flushing, not migratory thrombophlebitis.",
+     "An atrial myxoma is a benign tumor that causes symptoms by location and would not produce tender cords in one vein after another."
     ],
     "takeaway": "Trousseau syndrome, migratory venous thrombosis, is a hematologic paraneoplastic syndrome classically tied to pancreatic adenocarcinoma.",
     "topic": "Paraneoplastic syndromes: Trousseau",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Ectopic antidiuretic hormone causes hyponatremia, not recurrent venous clots.",
+      "if_right": "a euvolemic smoker with low sodium, low serum osmolality and concentrated urine"
+     },
+     {
+      "choice": 2,
+      "why": "Ectopic erythropoietin raises the hemoglobin; nothing here suggests erythrocytosis or a renal mass.",
+      "if_right": "flank pain, hematuria and a hemoglobin of 19 g/dL with normal oxygen saturation"
+     },
+     {
+      "choice": 3,
+      "why": "Serotonin from a carcinoid tumor causes flushing, not migratory thrombophlebitis.",
+      "if_right": "episodic cutaneous flushing from a neuroendocrine tumor"
+     },
+     {
+      "choice": 4,
+      "why": "An atrial myxoma is a benign tumor that causes symptoms by location and would not produce tender cords in one vein after another.",
+      "if_right": "positional dizziness and dyspnea from a pedunculated left atrial mass"
+     }
+    ],
+    "objective": "Clinical effects of neoplasms",
+    "slides": {
+     "stem": [
+      73
+     ],
+     "answer": [
+      72,
+      73
+     ],
+     "distractors": [
+      67,
+      70,
+      69,
+      61
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -224,18 +477,58 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Neoplasms are clonal: they arise from one transformed cell, which is why every cell shares the founding mutation. Carcinogenesis is multistep, with successive DNA mutations accumulating as repair fails.</p><p>As the clone expands, new mutations create subclones that differ from one another (tumor heterogeneity). Treatment selects for subclones that survive it, so the recurrent tumor is dominated by cells with additional mutations and resistance.</p>",
-    "table": null,
+    "html": "<p>A neoplasm is a <b>clonal proliferation</b> of cells whose growth is autonomous and not coordinated with normal growth controls, driven by <b>mutations in DNA</b> and with an <b>irreversible phenotype</b>. Carcinogenesis is a <b>multistep process</b>: successive DNA mutations accumulate as repair fails, the neoplastic phenotype appears, and the transformed cell expands as a clone. As the clone grows, new mutations keep arising, so <b>clonal progression</b> produces subclones that differ from one another, which is <b>tumor heterogeneity</b>. In this tumor every cell shares the founding mutation, which shows a single clonal origin, and the recurrence carries extra mutations that vary by region. Chemotherapy killed the sensitive cells and left subclones that could survive it, which is why the recurrence no longer responds to the same drug.</p>",
+    "table": "<table><tr><th>Step of carcinogenesis</th><th>What happens</th></tr><tr><td>Successive DNA mutations</td><td>Accumulate as repair fails</td></tr><tr><td>Neoplastic phenotype</td><td>Autonomous, irreversible growth</td></tr><tr><td>Clonal expansion</td><td>One transformed cell gives a tumor sharing its founding mutation</td></tr><tr><td>Clonal progression</td><td>New mutations create subclones (tumor heterogeneity)</td></tr></table>",
     "why": [
-     "The neoplastic phenotype is irreversible; the tumor gained, not lost, abnormalities.",
-     "A shared founding mutation in every cell shows a single clonal origin, not many unrelated cells.",
+     "The neoplastic phenotype is irreversible, and the recurrent tumor has gained mutations rather than lost them.",
+     "Every cell carries the same founding mutation, which shows the tumor came from one cell, not many unrelated cells.",
      "",
-     "A hamartoma is disorganized normal tissue and would not show a founding somatic mutation.",
-     "Seeding of body cavities is a pattern of spread, not an explanation for new mutations and drug resistance."
+     "A hamartoma is disorganized normal tissue from impaired development, not a clone gaining mutations over time.",
+     "Seeding a body cavity is a route of spread and does not explain new mutations or drug resistance."
     ],
-    "takeaway": "Neoplasms are clonal, and clonal progression with accumulating mutations creates tumor heterogeneity that underlies recurrence and resistance.",
+    "takeaway": "Neoplasms are clonal, and clonal progression adds mutations that create subclones (tumor heterogeneity), so treatment can select resistant subclones that cause recurrence.",
     "topic": "Clonal progression and heterogeneity",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The neoplastic phenotype is irreversible, and the recurrent tumor has gained mutations rather than lost them.",
+      "if_right": "a lesion that regressed to normal tissue once its stimulus was removed"
+     },
+     {
+      "choice": 1,
+      "why": "Every cell carries the same founding mutation, which shows the tumor came from one cell, not many unrelated cells.",
+      "if_right": "a lesion whose cells carried several unrelated founding changes"
+     },
+     {
+      "choice": 3,
+      "why": "A hamartoma is disorganized normal tissue from impaired development, not a clone gaining mutations over time.",
+      "if_right": "a lesion of disorganized mature tissue native to the site that never accumulates new mutations"
+     },
+     {
+      "choice": 4,
+      "why": "Seeding a body cavity is a route of spread and does not explain new mutations or drug resistance.",
+      "if_right": "tumor nodules scattered across the peritoneal surface"
+     }
+    ],
+    "objective": "Definition of neoplasia",
+    "slides": {
+     "stem": [
+      5,
+      57
+     ],
+     "answer": [
+      57
+     ],
+     "distractors": [
+      5,
+      5,
+      25,
+      47
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -254,18 +547,59 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>The microscopic findings (bland cells, no invasion, rare mitoses) describe a benign neoplasm. Benign tumors can still cause serious disease, and the lecture lists three ways: location, hormone production, and progression to malignancy.</p><p>Here the mass sits in the left atrium and swings into the mitral valve, so it harms by location. The atrial myxoma and the meningioma are the lecture's examples of benign tumors that matter because of where they are.</p>",
-    "table": null,
+    "html": "<p>A benign neoplasm grows slowly, does not invade and resembles its origin, but it can still cause serious disease. Benign tumors cause harm in three ways: by <b>location</b>, by <b>hormone production</b>, and by <b>progression to a malignant neoplasm</b>. The <b>atrial myxoma</b> and the <b>meningioma</b> are the classic examples of benign tumors that matter because of where they sit. This woman's mass shows bland cells, no invasion of the atrial wall and rare mitoses, so it is benign, and it sits on a stalk in the left atrium and swings toward the mitral valve with each beat. Her lightheadedness and shortness of breath that worsen when upright come from the mass <b>obstructing blood flow</b> through the valve. Removing it cures the problem precisely because it never invaded.</p>",
+    "table": "<table><tr><th>How a benign neoplasm causes disease</th><th>Example</th></tr><tr><td>Location</td><td>Atrial myxoma, meningioma</td></tr><tr><td>Hormone production</td><td>A functioning benign endocrine tumor</td></tr><tr><td>Progression to malignancy</td><td>A benign tumor that transforms over time</td></tr></table>",
     "why": [
-     "Nothing suggests a hormone syndrome; her symptoms follow position and heartbeat.",
-     "Benign neoplasms do not metastasize.",
+     "Nothing suggests a hormone effect, and her symptoms track with the mass moving into the valve.",
+     "The tumor is benign and noninvasive, so it does not metastasize.",
      "",
-     "The histology is bland with rare mitoses, not high grade.",
-     "No invasion was found, and desmoplasia accompanies malignant invasion."
+     "The cells are bland with rare mitoses and no invasion, so there is no sign of malignant progression.",
+     "There is no invasion of the atrial wall and no desmoplasia, both features of malignancy."
     ],
-    "takeaway": "Benign neoplasms cause disease through location, hormone production, or progression; an atrial myxoma harms by obstructing flow.",
+    "takeaway": "Benign neoplasms cause disease through location, hormone production or progression to malignancy; an atrial myxoma harms by obstructing flow through the mitral valve.",
     "topic": "Clinical effects of benign neoplasms",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Nothing suggests a hormone effect, and her symptoms track with the mass moving into the valve.",
+      "if_right": "a benign endocrine tumor whose symptoms come from the hormone it secretes"
+     },
+     {
+      "choice": 1,
+      "why": "The tumor is benign and noninvasive, so it does not metastasize.",
+      "if_right": "an invasive malignant tumor with nodules in the lungs and pleura"
+     },
+     {
+      "choice": 3,
+      "why": "The cells are bland with rare mitoses and no invasion, so there is no sign of malignant progression.",
+      "if_right": "a once-bland tumor that now shows pleomorphism, many mitoses and invasion"
+     },
+     {
+      "choice": 4,
+      "why": "There is no invasion of the atrial wall and no desmoplasia, both features of malignancy.",
+      "if_right": "an infiltrating malignant tumor surrounded by dense fibrous stroma"
+     }
+    ],
+    "objective": "Clinical effects of neoplasms",
+    "slides": {
+     "stem": [
+      60,
+      61
+     ],
+     "answer": [
+      60,
+      61
+     ],
+     "distractors": [
+      60,
+      47,
+      60,
+      15
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -279,25 +613,72 @@
     "Potential to spread to regional lymph nodes",
     "Cells that closely resemble normal ductal epithelium",
     "A low likelihood of causing the patient's death",
-    "A lifelong fixed size once it reaches maturity"
+    "Slow growth over many years"
    ],
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Glands infiltrating fat with no capsule show invasion, and the dense collagenous stroma around them is a desmoplastic reaction, a fibrous response the host mounts to invading malignant cells. Together these identify a malignant epithelial neoplasm (carcinoma).</p><p>The defining behavior of a malignant neoplasm is the ability to invade and metastasize, and carcinomas commonly spread through lymphatics to regional nodes. Benign tumors push tissue aside within a capsule, resemble their cell of origin, and rarely kill the patient.</p>",
-    "table": null,
+    "html": "<p>Malignant neoplasms differ from benign ones in five ways: they <b>grow more rapidly</b>, <b>invade adjacent tissue and can metastasize</b>, are <b>not encapsulated and provoke desmoplasia</b>, resemble their cell of origin less, and are more likely to kill. <b>Desmoplasia</b> is the dense fibrous stroma the host lays down around invading malignant cells. Carcinomas, the malignant epithelial tumors, commonly spread through lymphatics to the regional nodes, and the first node in that chain is the sentinel node. In this biopsy the glands extend into fat with no capsule and sit in dense, pale, collagen-rich stroma, which shows <b>invasion with a desmoplastic reaction</b>. A malignant epithelial tumor of the breast like this one carries the <b>potential to spread to regional lymph nodes</b>, which is why node status is part of its workup.</p>",
+    "table": "<table><tr><th>Feature</th><th>Benign</th><th>Malignant</th></tr><tr><td>Growth</td><td>Slow</td><td>More rapid</td></tr><tr><td>Invasion and metastasis</td><td>No</td><td>Invades, can metastasize</td></tr><tr><td>Capsule</td><td>Often encapsulated</td><td>Not encapsulated, desmoplasia</td></tr><tr><td>Resemblance to origin</td><td>Close</td><td>Less close</td></tr><tr><td>Death</td><td>Uncommon</td><td>More likely</td></tr></table>",
     "why": [
-     "Pushing growth without crossing planes describes a benign encapsulated tumor, not this infiltrating one.",
+     "Pushing tissue aside without crossing planes is benign behavior, while these glands have already invaded the fat.",
      "",
-     "Malignant cells resemble the cell of origin less closely; the atypical, enlarged nuclei point the other way.",
-     "Malignant neoplasms are more likely to cause death than benign ones.",
-     "Tumor growth varies over time and depends on blood supply and hormones; it does not stop at a fixed size."
+     "The atypical cells with enlarged nuclei resemble their origin less, which fits a malignant tumor.",
+     "Malignant neoplasms are more likely, not less likely, to cause the patient's death.",
+     "Malignant neoplasms grow more rapidly; slow growth over years is a benign feature."
     ],
-    "takeaway": "Infiltrative growth without a capsule and a desmoplastic stromal reaction indicate malignancy, which carries the potential to metastasize.",
+    "takeaway": "Infiltrative growth without a capsule and a desmoplastic stromal reaction mark a malignant neoplasm, which can invade and metastasize, typically to regional lymph nodes for carcinomas.",
     "topic": "Invasion and desmoplasia",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Pushing tissue aside without crossing planes is benign behavior, while these glands have already invaded the fat.",
+      "if_right": "a slow-growing encapsulated mass that shells out easily, like a fibroadenoma"
+     },
+     {
+      "choice": 2,
+      "why": "The atypical cells with enlarged nuclei resemble their origin less, which fits a malignant tumor.",
+      "if_right": "a lesion of bland cells that look like normal ductal epithelium with rare mitoses"
+     },
+     {
+      "choice": 3,
+      "why": "Malignant neoplasms are more likely, not less likely, to cause the patient's death.",
+      "if_right": "a benign encapsulated neoplasm that does not invade"
+     },
+     {
+      "choice": 4,
+      "why": "Malignant neoplasms grow more rapidly; slow growth over years is a benign feature.",
+      "if_right": "a rubbery, freely mobile, encapsulated mass in a young woman"
+     }
+    ],
+    "objective": "Basic classification of neoplasms",
+    "slides": {
+     "stem": [
+      12,
+      15
+     ],
+     "answer": [
+      12,
+      47
+     ],
+     "distractors": [
+      9,
+      9,
+      9,
+      9
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec01_02/q09_fig.jpg",
+     "slide": 15,
+     "caption": "Desmoplastic reaction: dense fibrous stroma around infiltrating malignant cells."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec01_02-q10",
@@ -314,18 +695,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Keratin pearls and intercellular bridges identify squamous cell carcinoma of the lung. The lecture pairs this tumor with a paraneoplastic syndrome: secretion of a parathyroid hormone-like molecule that acts on bone and kidney to raise calcium.</p><p>Because the calcium rises from a tumor product rather than from the parathyroid glands, the native parathyroid hormone is suppressed. No bone lesions are seen, which argues against direct destruction of bone by metastases.</p>",
-    "table": null,
+    "html": "<p><b>Paraneoplastic syndromes</b> are effects of a tumor that are not caused by its local growth or metastases; they include fever, cachexia, and <b>ectopic hormone production</b> (endocrine syndromes). Each classic lung tumor has its own hormone. <b>Small cell carcinoma</b> secretes ACTH (Cushing syndrome) or antidiuretic hormone (SIADH), and <b>squamous cell carcinoma</b> secretes a <b>parathyroid hormone-like molecule</b> that causes <b>hypercalcemia</b>. In this smoker the central mass with keratin pearls is squamous cell carcinoma, and his constipation, confusion and polyuria fit a calcium of 13.6 mg/dL. His own parathyroid hormone is low because the high calcium suppresses the glands, which shows the calcium is coming from a tumor product. With no bone lesions on imaging, direct bone destruction by metastases does not explain it.</p>",
+    "table": "<table><tr><th>Tumor</th><th>Product</th><th>Syndrome</th></tr><tr><td>Small cell carcinoma of the lung</td><td>ACTH; antidiuretic hormone</td><td>Cushing syndrome; SIADH</td></tr><tr><td>Squamous cell carcinoma of the lung</td><td>Parathyroid hormone-like molecule</td><td>Hypercalcemia</td></tr><tr><td>Carcinoid tumor</td><td>Serotonin</td><td>Carcinoid syndrome (flushing)</td></tr><tr><td>Renal cell carcinoma</td><td>Erythropoietin</td><td>Erythroid hyperplasia, erythrocytosis</td></tr><tr><td>Pancreatic adenocarcinoma</td><td>Procoagulant state</td><td>Trousseau syndrome (migratory venous thrombosis)</td></tr></table>",
     "why": [
-     "Antidiuretic hormone secretion by small cell carcinoma causes hyponatremia, and his sodium is normal.",
+     "Antidiuretic hormone from small cell carcinoma lowers sodium, but his sodium is normal and his problem is calcium.",
      "",
      "Serotonin from a carcinoid tumor causes flushing, not hypercalcemia.",
-     "Ectopic erythropoietin, as with renal cell carcinoma, raises red cell mass rather than calcium.",
-     "Imaging shows no bone lesions, so lytic metastases do not explain the calcium."
+     "Erythropoietin raises red cell mass and has no effect on calcium.",
+     "Imaging shows no bone lesions, so metastatic bone destruction does not explain the calcium."
     ],
-    "takeaway": "Squamous cell carcinoma of the lung can cause paraneoplastic hypercalcemia through a parathyroid hormone-like molecule.",
+    "takeaway": "Squamous cell carcinoma of the lung causes paraneoplastic hypercalcemia by secreting a parathyroid hormone-like molecule, which suppresses native parathyroid hormone.",
     "topic": "Paraneoplastic syndromes: hypercalcemia",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Antidiuretic hormone from small cell carcinoma lowers sodium, but his sodium is normal and his problem is calcium.",
+      "if_right": "a euvolemic smoker with low sodium and concentrated urine"
+     },
+     {
+      "choice": 2,
+      "why": "Serotonin from a carcinoid tumor causes flushing, not hypercalcemia.",
+      "if_right": "a patient with episodic cutaneous flushing from a neuroendocrine tumor"
+     },
+     {
+      "choice": 3,
+      "why": "Erythropoietin raises red cell mass and has no effect on calcium.",
+      "if_right": "a renal mass with a high hemoglobin and hematocrit"
+     },
+     {
+      "choice": 4,
+      "why": "Imaging shows no bone lesions, so metastatic bone destruction does not explain the calcium.",
+      "if_right": "multiple lytic bone lesions on imaging"
+     }
+    ],
+    "objective": "Clinical effects of neoplasms",
+    "slides": {
+     "stem": [
+      22,
+      68
+     ],
+     "answer": [
+      68
+     ],
+     "distractors": [
+      67,
+      69,
+      70,
+      47
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -360,26 +781,66 @@
    "stem": "A 61-year-old woman who smokes has 3 weeks of headache and fatigue. She appears euvolemic. Chest imaging shows a large central hilar mass.\n\n[[labs 0]]\n\nA biopsy of the mass is most likely to show which tumor?",
    "choices": [
     "Squamous cell carcinoma",
-    "Renal cell carcinoma",
+    "Carcinoid tumor",
     "Small cell carcinoma",
-    "Adenocarcinoma of the pancreas",
-    "Atrial myxoma"
+    "Adenocarcinoma",
+    "Metastatic renal cell carcinoma"
    ],
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Low serum sodium and osmolality with an inappropriately concentrated urine in a euvolemic patient is the picture of inappropriate antidiuretic hormone secretion: the kidney keeps retaining water despite dilute blood.</p><p>The lecture links this paraneoplastic syndrome to small cell carcinoma of the lung, a central tumor in smokers that can also produce ectopic hormones causing Cushing syndrome. Squamous cell carcinoma instead causes hypercalcemia, and her calcium is normal.</p>",
-    "table": null,
+    "html": "<p>Lung tumors are a common source of <b>ectopic hormone production</b>, and the hormone points to the tumor type. <b>Inappropriate antidiuretic hormone secretion</b> makes the kidney keep retaining water despite dilute blood, giving <b>euvolemic hyponatremia</b> with low serum osmolality and an <b>inappropriately concentrated urine</b>. That syndrome is linked to <b>small cell carcinoma of the lung</b>, a central tumor in smokers that can also secrete ACTH and cause Cushing syndrome. Squamous cell carcinoma, the other central smoker's tumor, instead makes a parathyroid hormone-like molecule and raises calcium. This woman has a sodium of 122, a serum osmolality of 255 with a urine osmolality of 610, a normal calcium and a central hilar mass, so the biopsy should show small cell carcinoma.</p>",
+    "table": "<table><tr><th>Tumor</th><th>Product</th><th>Syndrome</th></tr><tr><td>Small cell carcinoma of the lung</td><td>Antidiuretic hormone; ACTH</td><td>SIADH; Cushing syndrome</td></tr><tr><td>Squamous cell carcinoma of the lung</td><td>Parathyroid hormone-like molecule</td><td>Hypercalcemia</td></tr><tr><td>Carcinoid tumor</td><td>Serotonin</td><td>Flushing</td></tr><tr><td>Renal cell carcinoma</td><td>Erythropoietin</td><td>Erythrocytosis</td></tr></table>",
     "why": [
-     "Squamous cell carcinoma is linked to hypercalcemia from a parathyroid hormone-like molecule, not hyponatremia.",
-     "Renal cell carcinoma is linked to erythropoietin-driven erythroid hyperplasia and is not a hilar lung mass.",
+     "Squamous cell carcinoma causes hypercalcemia through a parathyroid hormone-like molecule, and her calcium is normal.",
+     "A carcinoid tumor makes serotonin and causes flushing, not water retention with low sodium.",
      "",
-     "Pancreatic adenocarcinoma is associated with migratory venous thrombosis (Trousseau syndrome).",
-     "Atrial myxoma is a benign cardiac tumor that harms through location, not hormone secretion."
+     "Adenocarcinoma is a gland-forming tumor not tied to antidiuretic hormone secretion.",
+     "Renal cell carcinoma is known for ectopic erythropoietin, raising hemoglobin, not for low sodium."
     ],
-    "takeaway": "Small cell carcinoma of the lung causes paraneoplastic inappropriate antidiuretic hormone secretion with euvolemic hyponatremia and concentrated urine.",
+    "takeaway": "Small cell carcinoma of the lung causes paraneoplastic SIADH (euvolemic hyponatremia with concentrated urine), while squamous cell carcinoma causes hypercalcemia.",
     "topic": "Paraneoplastic syndromes: SIADH",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Squamous cell carcinoma causes hypercalcemia through a parathyroid hormone-like molecule, and her calcium is normal.",
+      "if_right": "a central lung mass with keratin pearls and a calcium of 13.6 mg/dL"
+     },
+     {
+      "choice": 1,
+      "why": "A carcinoid tumor makes serotonin and causes flushing, not water retention with low sodium.",
+      "if_right": "a neuroendocrine tumor with episodic cutaneous flushing"
+     },
+     {
+      "choice": 3,
+      "why": "Adenocarcinoma is a gland-forming tumor not tied to antidiuretic hormone secretion.",
+      "if_right": "a gland-forming lung tumor whose cells stain for mucin"
+     },
+     {
+      "choice": 4,
+      "why": "Renal cell carcinoma is known for ectopic erythropoietin, raising hemoglobin, not for low sodium.",
+      "if_right": "a kidney mass with a high hemoglobin and hematocrit and erythroid marrow hyperplasia"
+     }
+    ],
+    "objective": "Clinical effects of neoplasms",
+    "slides": {
+     "stem": [
+      67
+     ],
+     "answer": [
+      66,
+      67
+     ],
+     "distractors": [
+      68,
+      69,
+      37,
+      70
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
@@ -387,7 +848,7 @@
      [
       "Test",
       "Result",
-      "Reference"
+      "Normal"
      ],
      [
       "Sodium",
@@ -427,18 +888,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>A renal mass with flank pain and hematuria is renal cell carcinoma. An isolated rise in red cell mass with normal oxygen saturation and normal white cells and platelets points to a paraneoplastic hormone rather than hypoxia.</p><p>The lecture pairs renal cell carcinoma with ectopic erythropoietin production, and the marrow responds with erythroid hyperplasia. This is one of the endocrine paraneoplastic syndromes, alongside antidiuretic hormone from small cell carcinoma and a parathyroid hormone-like molecule from squamous cell carcinoma.</p>",
+    "html": "<p>Some tumors produce hormones that act far from the tumor, the <b>endocrine paraneoplastic syndromes</b>. <b>Renal cell carcinoma</b> can make <b>erythropoietin ectopically</b>, and the marrow answers with <b>erythroid hyperplasia</b>, raising the red cell mass. The same group includes antidiuretic hormone and ACTH from small cell carcinoma, a parathyroid hormone-like molecule from squamous cell carcinoma, and serotonin from carcinoid tumors. This man has flank pain, hematuria and a solid kidney mass, so renal cell carcinoma is the tumor. His hemoglobin of 19.2 and hematocrit of 58% with <b>normal oxygen saturation</b> and normal white cells and platelets mean the red cell rise is not a response to hypoxia but to a tumor hormone. A marrow biopsy now would show erythroid hyperplasia driven by that erythropoietin.</p>",
     "table": null,
     "why": [
      "",
-     "Marrow replacement would lower counts rather than raise the hematocrit.",
-     "High erythropoietin stimulates, not suppresses, red cell precursors.",
-     "Only the red cell line is increased; white cells are normal.",
-     "Ringed sideroblasts reflect a defect in heme synthesis and cause anemia, not erythrocytosis."
+     "Metastatic carcinoma replacing the marrow would lower blood counts, not raise the hemoglobin selectively.",
+     "Erythropoietin is high, not suppressed, so the erythroid line expands rather than shrinks.",
+     "White cells are normal, so the marrow is not making extra granulocytes.",
+     "Ringed sideroblasts reflect a defect in heme synthesis and go with anemia, not a high hemoglobin."
     ],
-    "takeaway": "Renal cell carcinoma can produce erythropoietin ectopically, causing erythroid hyperplasia and erythrocytosis.",
+    "takeaway": "Renal cell carcinoma can secrete erythropoietin ectopically, causing erythroid hyperplasia and erythrocytosis with normal oxygen saturation.",
     "topic": "Paraneoplastic syndromes: erythrocytosis",
-    "subject": "Pathology"
+    "subject": "Pathology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Metastatic carcinoma replacing the marrow would lower blood counts, not raise the hemoglobin selectively.",
+      "if_right": "falling counts with a teardrop-cell smear and nests of carcinoma in the marrow"
+     },
+     {
+      "choice": 2,
+      "why": "Erythropoietin is high, not suppressed, so the erythroid line expands rather than shrinks.",
+      "if_right": "a low hemoglobin with a low reticulocyte count and few erythroid precursors"
+     },
+     {
+      "choice": 3,
+      "why": "White cells are normal, so the marrow is not making extra granulocytes.",
+      "if_right": "a high white count with an expanded granulocyte line in the marrow"
+     },
+     {
+      "choice": 4,
+      "why": "Ringed sideroblasts reflect a defect in heme synthesis and go with anemia, not a high hemoglobin.",
+      "if_right": "an anemia with iron trapped in mitochondria around the nucleus of marrow precursors"
+     }
+    ],
+    "objective": "Clinical effects of neoplasms",
+    "slides": {
+     "stem": [
+      70
+     ],
+     "answer": [
+      70
+     ],
+     "distractors": [
+      47,
+      70,
+      64,
+      70
+     ]
+    },
+    "deck": "01&02 Neoplasia I:II",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [

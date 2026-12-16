@@ -20,20 +20,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Neutrophilia above 7,000/µL with a left shift (increased bands), toxic granulation, Döhle bodies (pale blue cytoplasmic patches) and toxic vacuolization in a septic patient is a reactive neutrophilia, typical of bacterial infection. Inflammation mobilizes neutrophils from the marginal pool and the marrow storage pool, and stimulated production releases younger forms.</p><p>Nothing points to a clonal process: no blasts, no basophilia, no splenomegaly. A very high reactive count can mimic leukemia (a leukemoid reaction), but the toxic changes and the clinical setting identify it as reactive. Viral infections more typically raise lymphocytes.</p>",
-    "table": null,
+    "html": "<p><b>Neutrophilia</b> is a neutrophil count above 7,000/µL, and its common causes are acute stress, inflammation, infection (especially bacterial), steroids and pregnancy. The count rises because cells are <b>mobilized from the marginal pool and the marrow storage pool</b>, and as demand continues, the marrow releases younger cells. The smear then shows the reactive signature: a <b>left shift</b> (more bands), <b>toxic granulation</b> (coarse dark granules), <b>Döhle bodies</b> (pale blue cytoplasmic patches) and toxic vacuolization. A very high reactive count can mimic leukemia (a leukemoid reaction), so the absence of blasts, basophilia and splenomegaly matters. This septic woman with a urinary source, a white count of 31,000 with 12% bands and all three toxic changes has a reactive neutrophilia from bacterial infection. Recognizing it as reactive keeps attention on treating the sepsis rather than chasing a leukemia.</p>",
+    "table": "<table><tr><th>Feature</th><th>Reactive neutrophilia</th><th>CML</th><th>Acute leukemia</th></tr><tr><td>Cells</td><td>neutrophils, bands, toxic changes</td><td>myeloid cells at every stage</td><td>20% or more blasts</td></tr><tr><td>Basophils</td><td>not increased</td><td>increased</td><td>variable</td></tr><tr><td>Spleen</td><td>normal</td><td>enlarged</td><td>variable</td></tr><tr><td>Setting</td><td>infection, inflammation, steroids</td><td>often an incidental high count</td><td>cytopenias, bleeding, fever</td></tr></table>",
     "why": [
      "",
-     "CML has myeloid cells at all stages, basophilia and splenomegaly rather than toxic changes in sepsis.",
-     "Acute leukemia requires 20% or more blasts, and she has none.",
-     "Abnormal fused lysosomes describe Chediak-Higashi syndrome, an inherited disorder with giant granules and albinism.",
-     "Viral infections typically cause lymphocytosis with reactive lymphocytes, not toxic neutrophilia."
+     "A fusion tyrosine kinase drives CML, which shows myeloid cells at every stage, basophilia and splenomegaly rather than toxic changes in sepsis.",
+     "Acute leukemia needs at least 20% blasts, and her smear has none.",
+     "Abnormal fused lysosomes describe Chediak-Higashi syndrome, an inherited disorder with giant granules and albinism in childhood.",
+     "Viral infections typically raise lymphocytes with reactive forms, not neutrophils with toxic changes."
     ],
-    "takeaway": "Reactive neutrophilia from bacterial infection shows a left shift, toxic granulation, Döhle bodies and toxic vacuoles, from mobilization of marginal and marrow pools.",
+    "takeaway": "Bacterial infection causes reactive neutrophilia with a left shift, toxic granulation, Döhle bodies and vacuoles, from mobilization of marginal and marrow storage pools.",
     "topic": "Reactive neutrophilia with toxic changes",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "A fusion tyrosine kinase drives CML, which shows myeloid cells at every stage, basophilia and splenomegaly rather than toxic changes in sepsis.",
+      "if_right": "an asymptomatic adult with a white count near 100,000, basophilia and a palpable spleen"
+     },
+     {
+      "choice": 2,
+      "why": "Acute leukemia needs at least 20% blasts, and her smear has none.",
+      "if_right": "many large blasts with prominent nucleoli and fever with petechiae"
+     },
+     {
+      "choice": 3,
+      "why": "Abnormal fused lysosomes describe Chediak-Higashi syndrome, an inherited disorder with giant granules and albinism in childhood.",
+      "if_right": "a child with partial albinism, easy bruising and giant granules in leukocytes"
+     },
+     {
+      "choice": 4,
+      "why": "Viral infections typically raise lymphocytes with reactive forms, not neutrophils with toxic changes.",
+      "if_right": "an adolescent with pharyngitis, cervical adenopathy and large reactive lymphocytes"
+     }
+    ],
+    "objective": "Identify and distinguish on a morphologic basis, the features of reactive conditions involving leukocytes",
+    "slides": {
+     "stem": [
+      36,
+      37
+     ],
+     "answer": [
+      7,
+      9
+     ],
+     "distractors": [
+      53,
+      27,
+      26,
+      12
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-app-02b/q01_fig.jpg",
+     "slide": 9,
+     "caption": "Reactive neutrophil changes: left shift, toxic granulation, Döhle body, toxic vacuolization."
+    }
+   ]
   },
   {
    "id": "heme-w02-app-02b-q02",
@@ -50,18 +97,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Lymphocytosis above 5,000/µL in an adolescent with fever, pharyngitis, cervical adenopathy and splenomegaly, with large lymphocytes whose abundant cytoplasm scallops around red cells, describes reactive (atypical) lymphocytes. The lecture lists infection, especially viral, as the main reactive cause, and this picture is classic for infectious mononucleosis.</p><p>The key distinction is reactive versus clonal. Reactive lymphocytes vary in appearance from cell to cell and are polyclonal on flow cytometry, and the other cell lines are preserved. A clonal disorder shows a uniform population and, for B cells, light chain restriction.</p>",
-    "table": null,
+    "html": "<p><b>Lymphocytosis</b> in an adult is a lymphocyte count above 5,000/µL, and it comes from two broad sources: an <b>infectious process, especially viral</b>, or a clonal disorder. Reactive (\"atypical\") lymphocytes are <b>large cells with abundant pale blue cytoplasm that scallops around neighboring red cells</b> and nuclei of varied shapes, and they <b>vary from cell to cell</b> because many different clones are responding. On flow cytometry they are <b>polyclonal</b>, with both kappa and lambda B cells present. A clonal disorder looks different: one uniform population and, for B cells, light chain restriction. This 17-year-old has fever, sore throat, tender posterior cervical nodes, a palpable spleen and exactly those varied reactive lymphocytes with preserved hemoglobin and platelets, the classic picture of infectious mononucleosis. Telling reactive from clonal is the decision that keeps a teenager with a virus from a leukemia workup.</p>",
+    "table": "<table><tr><th>Feature</th><th>Reactive lymphocytes</th><th>Clonal lymphocytes (CLL)</th></tr><tr><td>Appearance</td><td>large, varied, abundant cytoplasm hugging red cells</td><td>small, uniform, dense chromatin, smudge cells</td></tr><tr><td>Flow cytometry</td><td>polyclonal, kappa and lambda both present</td><td>light chain restriction</td></tr><tr><td>Typical patient</td><td>adolescent or young adult with a viral illness</td><td>older adult</td></tr></table>",
     "why": [
-     "Light chain restriction indicates a clonal B cell disorder such as chronic lymphocytic leukemia, usually in older adults with uniform small cells.",
-     "Cells with hairlike projections are hairy cell leukemia, which causes cytopenias in middle-aged men.",
-     "T lymphoblasts are TdT positive blasts, often with a mediastinal mass, and blasts are absent here.",
+     "Light chain restriction marks a clonal B cell disorder such as CLL, which is a uniform population of small cells in older adults.",
+     "Hairy projections define hairy cell leukemia, with pancytopenia and a massive spleen in a middle-aged man.",
+     "TdT positive lymphoblasts are acute lymphoblastic leukemia cells, and his smear has no blasts.",
      "",
-     "Auer rods are seen in myeloid blasts of acute myeloid leukemia."
+     "Auer rods sit in myeloid blasts of acute myeloid leukemia, and no blasts are present."
     ],
-    "takeaway": "Reactive (atypical) lymphocytes in viral infection are large, varied, polyclonal cells with abundant cytoplasm; clonal disorders show a uniform population and light chain restriction.",
+    "takeaway": "Reactive lymphocytes in viral infection are large, varied and polyclonal with abundant cytoplasm; a uniform population with light chain restriction instead means a clonal disorder.",
     "topic": "Reactive lymphocytosis",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Light chain restriction marks a clonal B cell disorder such as CLL, which is a uniform population of small cells in older adults.",
+      "if_right": "a 76-year-old with small uniform lymphocytes and only kappa on flow cytometry"
+     },
+     {
+      "choice": 1,
+      "why": "Hairy projections define hairy cell leukemia, with pancytopenia and a massive spleen in a middle-aged man.",
+      "if_right": "a 59-year-old with pancytopenia, a massive spleen and TRAP positive B cells"
+     },
+     {
+      "choice": 2,
+      "why": "TdT positive lymphoblasts are acute lymphoblastic leukemia cells, and his smear has no blasts.",
+      "if_right": "blasts that are CD34 and TdT positive with cytopenias"
+     },
+     {
+      "choice": 4,
+      "why": "Auer rods sit in myeloid blasts of acute myeloid leukemia, and no blasts are present.",
+      "if_right": "myeloperoxidase positive blasts with needle-shaped cytoplasmic inclusions"
+     }
+    ],
+    "objective": "Identify and distinguish on a morphologic basis, the features of reactive conditions involving leukocytes",
+    "slides": {
+     "stem": [
+      38,
+      39
+     ],
+     "answer": [
+      12,
+      14
+     ],
+     "distractors": [
+      58,
+      65,
+      32,
+      28
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,18 +168,57 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Recurrent abscesses with normal neutrophil numbers and appearance, normal phagocytosis, failure to make superoxide, and a maternal uncle affected (X-linked inheritance) describe chronic granulomatous disease. The deficient enzyme is NADPH oxidase, which drives the respiratory burst that generates superoxide and other reactive oxygen species for killing.</p><p>In myeloperoxidase deficiency, superoxide and hydrogen peroxide are made normally but cannot be converted to hypochlorous acid, and patients mainly get Candida infections. Chediak-Higashi syndrome shows giant granules on the smear.</p>",
-    "table": null,
+    "html": "<p>Neutrophils kill ingested bacteria with a <b>respiratory burst</b>: <b>NADPH oxidase</b> turns oxygen into superoxide, which becomes hydrogen peroxide, and myeloperoxidase then converts that into hypochlorous acid. <b>Chronic granulomatous disease (CGD)</b> is an <b>X-linked deficiency of NADPH oxidase</b>, so the burst never starts and no superoxide is made. The neutrophils look normal, are present in normal numbers and <b>ingest bacteria normally</b>, but cannot kill catalase-positive organisms, which leads to recurrent abscesses. This boy has liver abscesses and lymph node infections with catalase-positive organisms, an affected maternal uncle (X-linked), normal counts and morphology, normal phagocytosis and <b>no superoxide after stimulation</b>. That places the block at the very first enzyme of the burst. In myeloperoxidase deficiency, by contrast, superoxide is made normally and only the last step fails.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Inheritance</th><th>Defect</th><th>Clue</th></tr><tr><td>Chronic granulomatous disease</td><td>X-linked</td><td>NADPH oxidase, no respiratory burst</td><td>catalase-positive abscesses, normal-looking neutrophils</td></tr><tr><td>Myeloperoxidase deficiency</td><td>inherited or acquired</td><td>less hypochlorous acid</td><td>Candida infections</td></tr><tr><td>Chediak-Higashi syndrome</td><td>autosomal recessive</td><td>abnormal fused lysosomes</td><td>giant granules, albinism, platelet dysfunction</td></tr></table>",
     "why": [
-     "Myeloperoxidase deficiency still produces superoxide; the missing step is hypochlorous acid formation.",
+     "In myeloperoxidase deficiency superoxide is still made; only hypochlorous acid formation fails.",
      "",
-     "Lysosome defects (Chediak-Higashi) show giant granules and albinism.",
-     "TdT is a marker of lymphoblasts, not a killing enzyme.",
-     "Leukocyte alkaline phosphatase is decreased in CML and is not involved in the respiratory burst."
+     "A lysosome defect is Chediak-Higashi, with giant granules and albinism on the smear, and his neutrophils look normal.",
+     "TdT is a nuclear enzyme marking lymphoblasts, not part of the killing machinery.",
+     "Leukocyte alkaline phosphatase is a granulocyte marker, not part of the respiratory burst."
     ],
-    "takeaway": "Chronic granulomatous disease is an X-linked NADPH oxidase deficiency: phagocytosis is normal but the respiratory burst fails.",
+    "takeaway": "Chronic granulomatous disease is an X-linked NADPH oxidase deficiency: phagocytosis is normal but no superoxide is made, so the respiratory burst fails.",
     "topic": "Chronic granulomatous disease",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "In myeloperoxidase deficiency superoxide is still made; only hypochlorous acid formation fails.",
+      "if_right": "normal superoxide production with Candida infections and absent peroxidase"
+     },
+     {
+      "choice": 2,
+      "why": "A lysosome defect is Chediak-Higashi, with giant granules and albinism on the smear, and his neutrophils look normal.",
+      "if_right": "a child with giant cytoplasmic granules, albinism and easy bruising"
+     },
+     {
+      "choice": 3,
+      "why": "TdT is a nuclear enzyme marking lymphoblasts, not part of the killing machinery.",
+      "if_right": "blasts that need to be classified as lymphoid on flow cytometry"
+     },
+     {
+      "choice": 4,
+      "why": "Leukocyte alkaline phosphatase is a granulocyte marker, not part of the respiratory burst.",
+      "if_right": "a stain used to separate a reactive neutrophilia from CML"
+     }
+    ],
+    "objective": "Review the normal morphology of leukocytes",
+    "slides": {
+     "stem": [
+      26
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      26,
+      26,
+      32,
+      32
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -110,20 +237,67 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Leukocytosis with myeloid cells at every stage, basophilia and splenomegaly in an asymptomatic adult suggests chronic myeloid leukemia. The diagnosis requires showing the BCR-ABL fusion, formed by the 9;22 translocation (the Philadelphia chromosome).</p><p>Ancillary studies show it in different ways: a karyotype shows the derivative chromosome 22, FISH shows the separate BCR and ABL probe signals brought together into a fused signal, and PCR detects the BCR-ABL transcript, which is also sensitive enough to follow response to treatment. Normal separate signals would argue against CML.</p>",
-    "table": null,
+    "html": "<p>A very high white count with <b>myeloid cells at every stage of maturation, increased basophils and splenomegaly</b> in an otherwise well adult suggests chronic myeloid leukemia, and the diagnosis rests on finding the <b>BCR-ABL fusion</b>. It forms when chromosome 9 (carrying ABL at 9q34) and chromosome 22 (carrying BCR at 22q11) swap pieces, producing the shortened <b>Philadelphia chromosome</b>. Each ancillary study sees it differently. A karyotype shows the derivative chromosome 22. <b>FISH</b> on interphase nuclei uses one color probe for BCR and another for ABL: a normal nucleus shows separate signals, while a CML nucleus shows the two colors brought together into a <b>fused signal</b>. <b>PCR</b> detects the BCR-ABL transcript and is sensitive enough to follow response to therapy. In this man, fused BCR-ABL signals and a BCR-ABL transcript confirm CML.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Blood</th><th>Exam</th><th>Ancillary study that clinches it</th></tr><tr><td>CML</td><td>very high WBC, myeloid cells at every stage, basophilia</td><td>splenomegaly</td><td>t(9;22) on karyotype, fused BCR-ABL on FISH, BCR-ABL by PCR</td></tr><tr><td>CLL</td><td>small uniform mature lymphocytes, smudge cells</td><td>generalized adenopathy, mild splenomegaly</td><td>CD5 and CD23 B cells with one light chain only</td></tr><tr><td>Hairy cell leukemia</td><td>pancytopenia, few B cells with projections</td><td>massive spleen, no adenopathy, dry tap</td><td>TRAP positive, CD11c and CD103 positive B cells</td></tr></table>",
     "why": [
      "",
-     "Separate signals mean no fusion and argue against CML.",
-     "Monosomy 7 is a poor-risk change seen in myelodysplasia and AML.",
-     "PML-RARA defines acute promyelocytic leukemia.",
-     "Absent CD55 and CD59 is the flow finding in paroxysmal nocturnal hemoglobinuria."
+     "Separate signals for each probe with no fusion mean no BCR-ABL rearrangement, which argues against CML.",
+     "Monosomy 7 is a poor-risk change in AML and myelodysplasia, not the defining lesion of CML.",
+     "PML-RARA is the fusion from t(15;17) in acute promyelocytic leukemia, not CML.",
+     "Absent CD55 and CD59 on flow is the finding in paroxysmal nocturnal hemoglobinuria."
     ],
-    "takeaway": "CML is confirmed by demonstrating BCR-ABL: Philadelphia chromosome on karyotype, fused BCR/ABL signals on FISH, or the BCR-ABL transcript by PCR.",
+    "takeaway": "CML is confirmed by showing BCR-ABL from t(9;22): the Philadelphia chromosome on karyotype, fused BCR and ABL signals on FISH, or the BCR-ABL transcript by PCR.",
     "topic": "CML: FISH and molecular testing",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Separate signals for each probe with no fusion mean no BCR-ABL rearrangement, which argues against CML.",
+      "if_right": "a reactive neutrophilia in which CML has been ruled out"
+     },
+     {
+      "choice": 2,
+      "why": "Monosomy 7 is a poor-risk change in AML and myelodysplasia, not the defining lesion of CML.",
+      "if_right": "an AML patient whose karyotype shows -7 and a poor prognosis"
+     },
+     {
+      "choice": 3,
+      "why": "PML-RARA is the fusion from t(15;17) in acute promyelocytic leukemia, not CML.",
+      "if_right": "promyelocytic blasts with t(15;17) in a patient with bleeding"
+     },
+     {
+      "choice": 4,
+      "why": "Absent CD55 and CD59 on flow is the finding in paroxysmal nocturnal hemoglobinuria.",
+      "if_right": "hemolysis with dark morning urine and blood clots in unusual sites"
+     }
+    ],
+    "objective": "Understand the role of various ancillary studies (e.g. flow cytometry, cytogenetics, FISH, and molecular assays) in the evaluation of disorders involving leukocytes",
+    "slides": {
+     "stem": [
+      50,
+      51
+     ],
+     "answer": [
+      53,
+      54
+     ],
+     "distractors": [
+      54,
+      34,
+      34,
+      32
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-app-02b/q04_fig.jpg",
+     "slide": 54,
+     "caption": "FISH: separate BCR and ABL signals in a normal nucleus and a fused signal in a Philadelphia-positive cell, with PCR detection of the transcript."
+    }
+   ]
   },
   {
    "id": "heme-w02-app-02b-q05",
@@ -140,20 +314,68 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Massive splenomegaly without lymphadenopathy, pancytopenia with monocytopenia, B cells with circumferential hairlike projections, a dry tap from marrow fibrosis, tartrate-resistant acid phosphatase (TRAP) positivity and a CD11c and CD103 positive B cell phenotype define hairy cell leukemia, a chronic lymphoid leukemia of mature B cells.</p><p>The pattern of ancillary studies (special stain plus flow cytometry markers) separates it from look-alikes. CLL has lymphocytosis with small round cells, CD5 and CD23, and lymphadenopathy. Primary myelofibrosis also causes a dry tap and splenomegaly, but its smear shows teardrop cells and leukoerythroblastosis rather than abnormal B cells.</p>",
-    "table": null,
+    "html": "<p>Among the chronic lymphoid leukemias, <b>hairy cell leukemia</b> stands out because it lowers rather than raises the blood counts. Its mature B cells fill the marrow with fibrosis, so the aspirate is a <b>dry tap</b> and the patient has <b>pancytopenia with a low monocyte count</b>. The cells collect in the red pulp, causing a <b>massive spleen</b> with early satiety, usually <b>without lymphadenopathy</b>. On the smear the few circulating cells have oval nuclei and fine circumferential cytoplasmic projections, and ancillary studies confirm them: they stain with <b>tartrate-resistant acid phosphatase (TRAP)</b> and are B cells that express <b>CD11c and CD103</b> on flow cytometry. This 59-year-old man has every one of those findings. CLL and primary myelofibrosis are the look-alikes, but neither fits a TRAP positive, CD103 positive B cell with pancytopenia.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Blood</th><th>Exam</th><th>Ancillary study that clinches it</th></tr><tr><td>CML</td><td>very high WBC, myeloid cells at every stage, basophilia</td><td>splenomegaly</td><td>t(9;22) on karyotype, fused BCR-ABL on FISH, BCR-ABL by PCR</td></tr><tr><td>CLL</td><td>small uniform mature lymphocytes, smudge cells</td><td>generalized adenopathy, mild splenomegaly</td><td>CD5 and CD23 B cells with one light chain only</td></tr><tr><td>Hairy cell leukemia</td><td>pancytopenia, few B cells with projections</td><td>massive spleen, no adenopathy, dry tap</td><td>TRAP positive, CD11c and CD103 positive B cells</td></tr></table>",
     "why": [
-     "CLL shows lymphocytosis of small round CD5 and CD23 positive cells and usually lymphadenopathy.",
+     "CLL raises the lymphocyte count with small round CD5 and CD23 cells and usually causes adenopathy.",
      "",
-     "Myelofibrosis causes a dry tap and splenomegaly but with teardrop cells and leukoerythroblastosis, not abnormal B cells.",
-     "CML gives a high white count with myeloid cells at all stages, not pancytopenia.",
-     "AML with monocytic differentiation shows myeloperoxidase or monocytic blasts above 20%, not mature B cells."
+     "Primary myelofibrosis also gives a dry tap and big spleen, but with teardrop cells and leukoerythroblastosis, not abnormal B cells.",
+     "CML raises the white count with myeloid cells at every stage, not pancytopenia.",
+     "AML with monocytic differentiation needs 20% or more myeloid or monocytic blasts, not mature B cells."
     ],
-    "takeaway": "Hairy cell leukemia: middle-aged man, massive splenomegaly, pancytopenia with monocytopenia, dry tap, TRAP positive B cells with projections, CD11c and CD103 positive.",
+    "takeaway": "Hairy cell leukemia: a middle-aged man with massive splenomegaly, pancytopenia with monocytopenia, a dry tap, and TRAP positive B cells with projections that express CD11c and CD103.",
     "topic": "Hairy cell leukemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "CLL raises the lymphocyte count with small round CD5 and CD23 cells and usually causes adenopathy.",
+      "if_right": "a 76-year-old with generalized adenopathy and a lymphocytosis of small uniform B cells"
+     },
+     {
+      "choice": 2,
+      "why": "Primary myelofibrosis also gives a dry tap and big spleen, but with teardrop cells and leukoerythroblastosis, not abnormal B cells.",
+      "if_right": "teardrop cells, nucleated red cells and immature granulocytes with a dry tap"
+     },
+     {
+      "choice": 3,
+      "why": "CML raises the white count with myeloid cells at every stage, not pancytopenia.",
+      "if_right": "a white count near 100,000 with basophilia and a BCR-ABL fusion"
+     },
+     {
+      "choice": 4,
+      "why": "AML with monocytic differentiation needs 20% or more myeloid or monocytic blasts, not mature B cells.",
+      "if_right": "fever and petechiae with over 20% marrow blasts that are myeloid on flow"
+     }
+    ],
+    "objective": "Identify and distinguish on a morphologic basis, the features of neoplastic conditions involving leukocytes, specifically acute and chronic leukemias",
+    "slides": {
+     "stem": [
+      62,
+      63
+     ],
+     "answer": [
+      65,
+      67,
+      68
+     ],
+     "distractors": [
+      55,
+      64,
+      50,
+      40
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w02-app-02b/q05_fig.jpg",
+     "slide": 65,
+     "caption": "Hairy cells with fine cytoplasmic projections and a positive TRAP stain."
+    }
+   ]
   },
   {
    "id": "heme-w02-app-02b-q06",
@@ -170,18 +392,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Recurrent pyogenic infections, partial albinism, easy bruising, giant granules in leukocytes and consanguineous parents (autosomal recessive) define Chediak-Higashi syndrome. The defect is abnormal fusion of lysosomes, so granulocytes cannot deliver their enzymes to phagosomes normally.</p><p>The same trafficking defect explains the other features: melanosomes in skin and hair are abnormal (albinism), and platelet granules are defective (platelet dysfunction and bruising). The lecture contrasts it with chronic granulomatous disease (X-linked NADPH oxidase deficiency, failed respiratory burst) and myeloperoxidase deficiency (reduced hypochlorous acid, Candida infections).</p>",
-    "table": null,
+    "html": "<p>Functional leukocyte disorders leave the cell count roughly normal but break a step in killing, and the lecture contrasts three. <b>Chronic granulomatous disease</b> is X-linked NADPH oxidase deficiency, so the respiratory burst fails. <b>Myeloperoxidase deficiency</b> lowers hypochlorous acid generation and mainly brings Candida infections. <b>Chediak-Higashi syndrome</b> is <b>autosomal recessive</b>, with <b>abnormal fused lysosomes</b> that appear as <b>giant granules</b> in leukocytes. The same trafficking defect affects melanosomes, causing <b>albinism</b>, and platelet granules, causing <b>platelet dysfunction</b> and easy bruising. This boy has recurrent pyogenic infections, light skin and silvery hair, easy bruising, consanguineous parents and giant granules in neutrophils and lymphocytes. Only a lysosome trafficking defect explains all of those at once.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Inheritance</th><th>Defect</th><th>Clue</th></tr><tr><td>Chronic granulomatous disease</td><td>X-linked</td><td>NADPH oxidase, no respiratory burst</td><td>catalase-positive abscesses, normal-looking neutrophils</td></tr><tr><td>Myeloperoxidase deficiency</td><td>inherited or acquired</td><td>less hypochlorous acid</td><td>Candida infections</td></tr><tr><td>Chediak-Higashi syndrome</td><td>autosomal recessive</td><td>abnormal fused lysosomes</td><td>giant granules, albinism, platelet dysfunction</td></tr></table>",
     "why": [
-     "NADPH oxidase deficiency is chronic granulomatous disease, which does not cause albinism or giant granules.",
-     "Myeloperoxidase deficiency mainly predisposes to Candida infections, without albinism or bleeding.",
-     "An activating cytokine receptor kinase mutation drives myeloproliferative neoplasms.",
+     "Absent NADPH oxidase is CGD, with normal-looking neutrophils and no albinism, bruising or giant granules.",
+     "Absent myeloperoxidase mainly predisposes to Candida, without albinism, bleeding or giant granules.",
+     "An activating cytokine receptor kinase mutation drives a myeloproliferative neoplasm, not childhood infections with albinism.",
      "Failure of nuclear segmentation is the Pelger-Huet anomaly, which causes no infections.",
      ""
     ],
-    "takeaway": "Functional leukocyte disorders: CGD (X-linked NADPH oxidase, no respiratory burst), MPO deficiency (less hypochlorous acid, Candida), Chediak-Higashi (AR, fused lysosomes, albinism, platelet dysfunction).",
+    "takeaway": "Chediak-Higashi syndrome is an autosomal recessive defect producing fused giant lysosomes, with recurrent infections, albinism and platelet dysfunction.",
     "topic": "Functional leukocyte disorders: Chediak-Higashi",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Absent NADPH oxidase is CGD, with normal-looking neutrophils and no albinism, bruising or giant granules.",
+      "if_right": "an X-linked pattern of catalase-positive abscesses with normal neutrophil morphology"
+     },
+     {
+      "choice": 1,
+      "why": "Absent myeloperoxidase mainly predisposes to Candida, without albinism, bleeding or giant granules.",
+      "if_right": "recurrent Candida infections with normal pigmentation and normal granules"
+     },
+     {
+      "choice": 2,
+      "why": "An activating cytokine receptor kinase mutation drives a myeloproliferative neoplasm, not childhood infections with albinism.",
+      "if_right": "an older adult with a high count of one myeloid cell line and splenomegaly"
+     },
+     {
+      "choice": 3,
+      "why": "Failure of nuclear segmentation is the Pelger-Huet anomaly, which causes no infections.",
+      "if_right": "bilobed neutrophils found by chance in a healthy person"
+     }
+    ],
+    "objective": "Review the normal morphology of leukocytes",
+    "slides": {
+     "stem": [
+      24,
+      26
+     ],
+     "answer": [
+      26
+     ],
+     "distractors": [
+      26,
+      26,
+      53,
+      25
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -200,18 +462,62 @@
    "answer": 2,
    "evidence": [],
    "explain": {
-    "html": "<p>Marrow blasts above 20% define acute leukemia. Flow cytometry sets the lineage: CD34 marks stem cells and blasts, while myeloperoxidase, CD13, CD33 and CD117 are myeloid markers, and the absence of TdT and CD19 argues against B-lymphoblasts. This is acute myeloid leukemia.</p><p>Cytogenetics then sets prognosis. In the lecture's AML table, t(8;21), t(15;17) and inv(16) are good risk (about 70% five-year survival), normal karyotype and several other changes are intermediate, and -5, -7, del(5q) and complex karyotypes are poor risk (about 15%). Her t(8;21) places her in the favorable group.</p>",
-    "table": null,
+    "html": "<p>An acute leukemia is a <b>maturation arrest with 20% or more blasts</b>, and the first ancillary question is lineage. <b>Flow cytometry</b> answers it from the markers on the blasts: CD34 marks stem cells and blasts, TdT and CD10 mark lymphoid blasts, CD19 marks B cells, and <b>CD13, CD15, CD33, CD117 and MPO</b> mark the myeloid line. Blasts that are CD34, MPO, CD13, CD33 and CD117 positive and TdT and CD19 negative are <b>acute myeloid leukemia</b>. The second question is prognosis, which <b>cytogenetics</b> sets: in AML, <b>t(8;21), t(15;17) and inv(16) are good risk</b> (about 70% five-year survival), a normal karyotype and many other changes are intermediate, and -5, -7, del(5q), 3q abnormalities and complex karyotypes are poor risk (about 15%). This woman's 70% marrow blasts, myeloid flow profile and t(8;21) place her in AML with a favorable karyotype. That risk group shapes how aggressive her treatment needs to be.</p>",
+    "table": "<table><tr><th>AML risk</th><th>Cytogenetics</th><th>5-year survival</th></tr><tr><td>Good</td><td>t(8;21), t(15;17), inv(16)</td><td>70%</td></tr><tr><td>Intermediate</td><td>normal, +8, +21, +22, del(7q), del(9q), abnormal 11q23, others</td><td>48%</td></tr><tr><td>Poor</td><td>-5, -7, del(5q), abnormal 3q, complex</td><td>15%</td></tr></table>",
     "why": [
-     "The blasts are myeloperoxidase positive and TdT and CD19 negative, which is myeloid rather than lymphoid.",
-     "Poor-risk AML karyotypes are -5, -7, del(5q), 3q abnormalities and complex karyotypes.",
+     "The blasts are MPO, CD13, CD33 and CD117 positive and TdT and CD19 negative, which is myeloid, not lymphoid.",
+     "Poor-risk AML karyotypes are -5, -7, del(5q), 3q abnormalities and complex changes, not t(8;21).",
      "",
-     "CML blast phase would carry a 9;22 translocation and usually a prior chronic phase with splenomegaly.",
-     "Myelodysplasia has fewer than 20% blasts."
+     "CML blast phase would carry t(9;22) and usually follows a chronic phase with splenomegaly.",
+     "Myelodysplasia has fewer than 20% blasts, and her marrow has 70%."
     ],
-    "takeaway": "Flow cytometry assigns lineage (MPO, CD13, CD33, CD117 for myeloid; TdT, CD19, CD10 for B-lymphoid); in AML, t(8;21), t(15;17) and inv(16) are favorable, and -5, -7 and complex karyotypes are poor.",
+    "takeaway": "Flow cytometry assigns lineage (MPO, CD13, CD33, CD117 myeloid; TdT, CD10, CD19 B-lymphoid), and in AML t(8;21), t(15;17) and inv(16) are favorable while -5, -7 and complex karyotypes are poor.",
     "topic": "AML: flow cytometry and cytogenetic risk",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The blasts are MPO, CD13, CD33 and CD117 positive and TdT and CD19 negative, which is myeloid, not lymphoid.",
+      "if_right": "CD34, TdT, CD10 and CD19 positive blasts with hyperdiploidy above 50"
+     },
+     {
+      "choice": 1,
+      "why": "Poor-risk AML karyotypes are -5, -7, del(5q), 3q abnormalities and complex changes, not t(8;21).",
+      "if_right": "myeloid blasts with monosomy 7 or a complex karyotype"
+     },
+     {
+      "choice": 3,
+      "why": "CML blast phase would carry t(9;22) and usually follows a chronic phase with splenomegaly.",
+      "if_right": "blasts arising in a patient with known Philadelphia-positive CML and a large spleen"
+     },
+     {
+      "choice": 4,
+      "why": "Myelodysplasia has fewer than 20% blasts, and her marrow has 70%.",
+      "if_right": "cytopenias with dysplastic cells and under 20% marrow blasts"
+     }
+    ],
+    "objective": "Understand the role of various ancillary studies (e.g. flow cytometry, cytogenetics, FISH, and molecular assays) in the evaluation of disorders involving leukocytes",
+    "slides": {
+     "stem": [
+      40,
+      41,
+      42,
+      43
+     ],
+     "answer": [
+      27,
+      32,
+      34
+     ],
+     "distractors": [
+      35,
+      34,
+      53,
+      27
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -230,18 +536,59 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>An older man with generalized lymphadenopathy, splenomegaly and a marked lymphocytosis of small, uniform mature lymphocytes with smudged (crushed) nuclei and a CD5 and CD23 positive B cell phenotype describes chronic lymphocytic leukemia, a chronic lymphoid leukemia made of mature cells with few blasts.</p><p>Each B cell expresses either kappa or lambda light chains. A reactive population is polyclonal, so both appear in a normal ratio. A clone descends from one cell and expresses only one light chain type; this light chain restriction on flow cytometry is the standard way to prove B cell clonality.</p>",
-    "table": null,
+    "html": "<p>Chronic leukemias are made of <b>maturing or mature cells with few blasts</b>, and the hard question with a mature lymphocytosis is whether it is reactive or clonal. Every B cell makes either <b>kappa or lambda light chains</b>, never both. A reactive population comes from many cells, so <b>kappa and lambda B cells appear together</b> in a normal ratio. A clone descends from a single cell, so all of its members carry the same light chain, which is <b>light chain restriction</b>, the standard flow cytometry proof of B cell clonality. This 76-year-old has generalized painless adenopathy, a mildly enlarged spleen, a white count of 58,000 made of small, uniform lymphocytes with crushed nuclear remnants (smudge cells), and a CD19, CD20, CD5 and CD23 phenotype, the picture of <b>chronic lymphocytic leukemia</b>. Showing only kappa or only lambda on those B cells proves they are a clone.</p>",
+    "table": "<table><tr><th>Disorder</th><th>Blood</th><th>Exam</th><th>Ancillary study that clinches it</th></tr><tr><td>CML</td><td>very high WBC, myeloid cells at every stage, basophilia</td><td>splenomegaly</td><td>t(9;22) on karyotype, fused BCR-ABL on FISH, BCR-ABL by PCR</td></tr><tr><td>CLL</td><td>small uniform mature lymphocytes, smudge cells</td><td>generalized adenopathy, mild splenomegaly</td><td>CD5 and CD23 B cells with one light chain only</td></tr><tr><td>Hairy cell leukemia</td><td>pancytopenia, few B cells with projections</td><td>massive spleen, no adenopathy, dry tap</td><td>TRAP positive, CD11c and CD103 positive B cells</td></tr></table>",
     "why": [
-     "A normal kappa to lambda mix indicates a polyclonal, reactive population.",
-     "Myeloperoxidase marks myeloid cells.",
+     "A normal mix of kappa and lambda B cells is polyclonal, the pattern of a reactive population.",
+     "Myeloperoxidase marks myeloid cells, and these are B lymphocytes.",
      "TdT and CD34 mark blasts, as in acute lymphoblastic leukemia, not mature CLL cells.",
      "",
-     "The T cell ratio does not establish clonality of the B cells."
+     "A T cell ratio says nothing about whether the B cells are a clone."
     ],
-    "takeaway": "Chronic lymphoid leukemias consist of mature cells; B cell clonality is proven on flow cytometry by light chain restriction (only kappa or only lambda).",
+    "takeaway": "B cell clonality is proven on flow cytometry by light chain restriction (only kappa or only lambda); a normal kappa and lambda mix means a reactive population.",
     "topic": "CLL: clonality by light chain restriction",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "A normal mix of kappa and lambda B cells is polyclonal, the pattern of a reactive population.",
+      "if_right": "a teenager with mononucleosis whose large reactive lymphocytes are polyclonal"
+     },
+     {
+      "choice": 1,
+      "why": "Myeloperoxidase marks myeloid cells, and these are B lymphocytes.",
+      "if_right": "blasts that need to be confirmed as myeloid in acute myeloid leukemia"
+     },
+     {
+      "choice": 2,
+      "why": "TdT and CD34 mark blasts, as in acute lymphoblastic leukemia, not mature CLL cells.",
+      "if_right": "a child with cytopenias and CD34 and TdT positive lymphoblasts"
+     },
+     {
+      "choice": 4,
+      "why": "A T cell ratio says nothing about whether the B cells are a clone.",
+      "if_right": "a question about T helper and suppressor cell balance in an immune disorder"
+     }
+    ],
+    "objective": "Understand the role of various ancillary studies (e.g. flow cytometry, cytogenetics, FISH, and molecular assays) in the evaluation of disorders involving leukocytes",
+    "slides": {
+     "stem": [
+      55,
+      59
+     ],
+     "answer": [
+      27,
+      58
+     ],
+     "distractors": [
+      58,
+      32,
+      32,
+      33
+     ]
+    },
+    "deck": "02B WBC Cases",
+    "deck_year": "2025-26"
    },
    "figures": []
   }

@@ -20,18 +20,58 @@
    "answer": 3,
    "evidence": [],
    "explain": {
-    "html": "<p>Anemia lowers oxygen-carrying capacity and causes tissue hypoxia. Hypoxia upregulates hypoxia-inducible factor 1, a transcription factor that increases erythropoietin (more red cell production), VEGF (angiogenesis), and vasoconstriction of cutaneous and splanchnic vessels, which causes pallor and reduced renal perfusion.</p><p>Her other findings are the remaining compensations: a right shift of the dissociation curve from higher 2,3-DPG and lower pH, a higher heart rate and cardiac output, faster breathing, and shunting of blood to vital organs.</p>",
-    "table": null,
+    "html": "<p>Anemia is a <b>decrease in circulating red cell mass</b>, and its functional result is lower oxygen-carrying capacity and <b>tissue hypoxia</b>. The body answers with a set of compensations: a right shift of the oxygen dissociation curve (lower pH, more 2,3-DPG), a higher heart rate and cardiac output, faster breathing, shunting of blood to vital organs, and more erythropoietin from the kidneys. Several of these run through one transcription factor, <b>hypoxia-inducible factor 1</b>, which hypoxia upregulates. It switches on <b>erythropoietin</b> (more red cell production), VEGF (more angiogenesis), and <b>vasoconstriction of cutaneous and splanchnic vessels</b>. In this woman the high erythropoietin and the cool, pale skin with slightly reduced urine output are all that one factor at work, since narrowed skin and splanchnic vessels cause pallor and lower renal perfusion. Her tachycardia, faster breathing and high 2,3-DPG are the other compensations running alongside it.</p>",
+    "table": "<table><tr><th>Compensation in anemia</th><th>What it does</th></tr><tr><td>Right shift of the dissociation curve (lower pH, more 2,3-DPG)</td><td>Hemoglobin releases oxygen more easily in tissue</td></tr><tr><td>Higher heart rate and cardiac output</td><td>Delivers the same blood around faster</td></tr><tr><td>Higher respiratory rate</td><td>Keeps blood oxygenated</td></tr><tr><td>Shunting to vital organs</td><td>Protects brain and heart</td></tr><tr><td>Hypoxia-inducible factor 1</td><td>Raises erythropoietin and VEGF, constricts skin and splanchnic vessels (pallor, less renal perfusion)</td></tr></table>",
     "why": [
-     "E2F drives G1/S progression and is not the hypoxia-responsive regulator of erythropoietin.",
-     "P53 responds to DNA damage, not to hypoxia from anemia.",
-     "GATA1 is a differentiation factor within erythroid cells; it does not cause skin vasoconstriction or raise erythropoietin.",
+     "E2F is the transcription factor released when RB is phosphorylated; it drives entry into S phase and is not turned on by hypoxia.",
+     "p53 is activated by ATM after DNA damage and arrests the cell cycle; it does not raise erythropoietin or constrict skin vessels.",
+     "GATA1 is a differentiation factor inside erythroid precursors; it does not sense hypoxia or narrow cutaneous vessels.",
      "",
-     "MYC overexpression is the Burkitt lymphoma mechanism."
+     "MYC overexpression from an immunoglobulin locus drives B-cell proliferation in Burkitt lymphoma, not the response to anemia."
     ],
-    "takeaway": "Hypoxia in anemia upregulates hypoxia-inducible factor 1, increasing erythropoietin and VEGF and constricting cutaneous and splanchnic vessels.",
+    "takeaway": "Hypoxia in anemia upregulates hypoxia-inducible factor 1, which raises erythropoietin and VEGF and constricts cutaneous and splanchnic vessels, causing pallor and lower renal perfusion.",
     "topic": "Compensatory mechanisms in anemia",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "E2F is the transcription factor released when RB is phosphorylated; it drives entry into S phase and is not turned on by hypoxia.",
+      "if_right": "a cell with hyperphosphorylated or mutant RB entering S phase without growth factors"
+     },
+     {
+      "choice": 1,
+      "why": "p53 is activated by ATM after DNA damage and arrests the cell cycle; it does not raise erythropoietin or constrict skin vessels.",
+      "if_right": "irradiated cells that arrest at G1/S through p21 after DNA damage"
+     },
+     {
+      "choice": 2,
+      "why": "GATA1 is a differentiation factor inside erythroid precursors; it does not sense hypoxia or narrow cutaneous vessels.",
+      "if_right": "a marrow disorder with too many or too few red cells from a differentiation factor mutation"
+     },
+     {
+      "choice": 4,
+      "why": "MYC overexpression from an immunoglobulin locus drives B-cell proliferation in Burkitt lymphoma, not the response to anemia.",
+      "if_right": "a child with a starry-sky B-cell tumor carrying t(8;14)"
+     }
+    ],
+    "objective": "1) Understand the definition of anemia and compensatory mechanism that occur in anemic patients",
+    "slides": {
+     "stem": [
+      5,
+      6
+     ],
+     "answer": [
+      7
+     ],
+     "distractors": [
+      7,
+      7,
+      7,
+      7
+     ]
+    },
+    "deck": "05 Introduction to Anemia and Hemolytic Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -50,18 +90,57 @@
    "answer": 0,
    "evidence": [],
    "explain": {
-    "html": "<p>Symptoms of anemia depend on both how severe it is and how quickly it develops. The lecture's summary is that it is not how low you go but how fast you get there.</p><p>With a slow fall, compensations (right-shifted curve from more 2,3-DPG, higher cardiac output, more erythropoietin, shunting to vital organs) have time to develop. A sudden drop overwhelms them, producing dizziness, tachycardia, and fainting at the same hemoglobin.</p>",
-    "table": null,
+    "html": "<p>How sick an anemic patient feels depends on two things: <b>how severe the anemia is</b> and <b>how fast it developed</b>. As a rough guide, a hemoglobin above 10 g/dL gives minimal symptoms, 7 to 10 brings tachycardia and shortness of breath, and below 7 brings hypoxic symptoms such as weakness, angina, dizziness and fainting. The rate of onset changes that picture, summed up as <b>\"it's not how low you go, it's how fast you get there.\"</b> A slow fall gives the <b>compensatory mechanisms</b> time to develop: more 2,3-DPG shifts the curve to the right, cardiac output rises, erythropoietin rises, and blood is shunted to vital organs. Here both patients sit at 7.5 g/dL, so severity is the same, but patient 1 lost blood over years while patient 2 fell from 14 to 7.5 in two days. That speed, not the number, is why patient 2 is dizzy, tachycardic and near fainting while patient 1 still works full time.</p>",
+    "table": "<table><tr><th>Hemoglobin</th><th>Typical symptoms</th></tr><tr><td>Above 10 g/dL</td><td>Minimal</td></tr><tr><td>7 to 10 g/dL</td><td>Tachycardia, shortness of breath</td></tr><tr><td>Below 7 g/dL</td><td>Hypoxic symptoms: weakness, angina, dizziness, fainting</td></tr><tr><td>Any level</td><td>Worse when the fall is fast, milder when slow</td></tr></table>",
     "why": [
      "",
-     "Chronic anemia shifts the curve to the right (more 2,3-DPG), not to the left.",
-     "Their hemoglobin values are the same, so severity alone does not explain the difference.",
-     "Patient 2 has acute blood loss, not decreased production.",
-     "Patient 1's anemia comes from chronic blood loss, not destruction."
+     "Chronic anemia shifts the curve to the right through more 2,3-DPG, so a left shift is the opposite of what patient 1 has.",
+     "Both patients have the same hemoglobin of 7.5 g/dL, so a difference in severity cannot explain their symptoms.",
+     "Patient 2 lost blood acutely, which is the acute blood loss category, not decreased production.",
+     "Patient 1 lost blood through heavy periods; nothing points to red cells being destroyed."
     ],
-    "takeaway": "Anemia symptoms depend on rate of onset as well as severity; slow anemia allows compensatory mechanisms to develop.",
+    "takeaway": "Anemia symptoms depend on rate of onset as well as hemoglobin level; a slow fall lets compensations develop, so a sudden drop causes far worse symptoms at the same hemoglobin.",
     "topic": "Severity and rate of onset",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 1,
+      "why": "Chronic anemia shifts the curve to the right through more 2,3-DPG, so a left shift is the opposite of what patient 1 has.",
+      "if_right": "a patient with alkalosis, low 2,3-DPG or carbon monoxide whose hemoglobin holds oxygen tightly"
+     },
+     {
+      "choice": 2,
+      "why": "Both patients have the same hemoglobin of 7.5 g/dL, so a difference in severity cannot explain their symptoms.",
+      "if_right": "two patients with the same rate of onset but hemoglobins of 9 and 5 g/dL"
+     },
+     {
+      "choice": 3,
+      "why": "Patient 2 lost blood acutely, which is the acute blood loss category, not decreased production.",
+      "if_right": "a patient with a low reticulocyte count and a fatty, empty marrow"
+     },
+     {
+      "choice": 4,
+      "why": "Patient 1 lost blood through heavy periods; nothing points to red cells being destroyed.",
+      "if_right": "a patient with a high reticulocyte count and laboratory evidence of red cell breakdown"
+     }
+    ],
+    "objective": "1) Understand the definition of anemia and compensatory mechanism that occur in anemic patients",
+    "slides": {
+     "stem": [
+      8
+     ],
+     "answer": [
+      8
+     ],
+     "distractors": [
+      6,
+      8,
+      9,
+      9
+     ]
+    },
+    "deck": "05 Introduction to Anemia and Hemolytic Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -80,20 +159,67 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Anemias are classified pathophysiologically as decreased production, ineffective production, increased destruction, or acute blood loss. The reticulocyte count separates them: it is low when the marrow cannot make or deliver cells and high when a healthy marrow is replacing cells lost to destruction or bleeding.</p><p>Patient A has a low count and a fatty, empty marrow, so production is decreased. Patient B has a high count and polychromasia (young red cells), so the marrow is responding to loss, which fits increased destruction.</p>",
-    "table": null,
+    "html": "<p>Pathophysiologically, every anemia falls into one of four groups: <b>decreased production</b>, <b>ineffective production</b>, <b>increased destruction</b>, or <b>acute blood loss</b>. The <b>reticulocyte count</b> sorts them into two pairs. It is decreased when the marrow cannot make or deliver red cells (decreased or ineffective production), and increased when a working marrow is replacing cells that are being destroyed or lost. Patient A has a reticulocyte count of 0.3% and a marrow replaced by fat, so the factory itself is empty, which is decreased production. Patient B has a reticulocyte count of 9% with <b>polychromasia</b>, the bluish young red cells that a responding marrow releases, which fits increased destruction among the choices offered. In practice the reticulocyte count is one of the first tests ordered because it tells you whether to look at the marrow or at the circulation.</p>",
+    "table": "<table><tr><th>Category</th><th>Reticulocytes</th><th>Example</th></tr><tr><td>Decreased production</td><td>Low</td><td>Fatty, empty marrow</td></tr><tr><td>Ineffective production</td><td>Low</td><td>Precursors die in the marrow before release</td></tr><tr><td>Increased destruction</td><td>High</td><td>Sickle cells</td></tr><tr><td>Acute blood loss</td><td>High</td><td>Trauma with bleeding</td></tr></table>",
     "why": [
-     "The categories are reversed; a fatty marrow with low reticulocytes cannot be destruction.",
+     "The labels are reversed: a fatty marrow with low reticulocytes cannot be destruction, and a high count does not fit decreased production.",
      "",
-     "Acute blood loss raises reticulocytes, and ineffective production lowers them; both are reversed here.",
-     "A high reticulocyte count does not fit decreased production.",
-     "Patient A's low count does not fit increased destruction."
+     "Acute blood loss raises the reticulocyte count, and ineffective production lowers it, so both labels are backwards.",
+     "A high reticulocyte count with polychromasia in patient B rules out decreased production.",
+     "Patient A's low reticulocyte count and fatty marrow do not fit increased destruction."
     ],
-    "takeaway": "Reticulocytes are low in decreased or ineffective production and high in increased destruction or acute blood loss.",
+    "takeaway": "A low reticulocyte count means decreased or ineffective production; a high count means increased destruction or acute blood loss.",
     "topic": "Reticulocytes in classification",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "The labels are reversed: a fatty marrow with low reticulocytes cannot be destruction, and a high count does not fit decreased production.",
+      "if_right": "patient A had a high reticulocyte count and patient B a fatty marrow with a low count"
+     },
+     {
+      "choice": 2,
+      "why": "Acute blood loss raises the reticulocyte count, and ineffective production lowers it, so both labels are backwards.",
+      "if_right": "patient A had a high count after a large bleed and patient B a low count despite a cellular marrow"
+     },
+     {
+      "choice": 3,
+      "why": "A high reticulocyte count with polychromasia in patient B rules out decreased production.",
+      "if_right": "patient B also had a low reticulocyte count and an empty marrow"
+     },
+     {
+      "choice": 4,
+      "why": "Patient A's low reticulocyte count and fatty marrow do not fit increased destruction.",
+      "if_right": "patient A had a high reticulocyte count with red cell breakdown and patient B had just bled"
+     }
+    ],
+    "objective": "2) Understand the different ways of classifying anemias (pathophysiologic versus morphologic)",
+    "slides": {
+     "stem": [
+      10,
+      16
+     ],
+     "answer": [
+      9,
+      16
+     ],
+     "distractors": [
+      16,
+      16,
+      16,
+      16
+     ]
+    },
+    "deck": "05 Introduction to Anemia and Hemolytic Anemias",
+    "deck_year": "2025-26"
    },
-   "figures": []
+   "figures": [
+    {
+     "image": "img/heme-w01-lec05/q03_fig.jpg",
+     "slide": 10,
+     "caption": "Two of the pathophysiologic categories of anemia: decreased production (fatty, empty marrow) and ineffective production (precursors dying in the marrow)."
+    }
+   ]
   },
   {
    "id": "heme-w01-lec05-q04",
@@ -110,18 +236,58 @@
    "answer": 4,
    "evidence": [],
    "explain": {
-    "html": "<p>Teardrop cells (dacrocytes) form when red cells are squeezed out of a scarred or infiltrated marrow. The lecture's poikilocyte table links them to myelofibrosis and other processes that replace the marrow.</p><p>The low reticulocyte count and nucleated red cells fit a marrow that cannot produce or retain cells normally, and the big spleen reflects blood formation moving outside the marrow. Each shape points to a mechanism: bite cells to oxidative damage, spherocytes to spectrin loss, schistocytes to fragmentation in small vessels, and sickle cells to hemoglobin S.</p>",
-    "table": null,
+    "html": "<p>Morphologic classification of anemia includes <b>shape (poikilocytosis)</b>, and many abnormal shapes point to a specific mechanism or disease. Spherocytes come from membrane loss (hereditary spherocytosis, autoimmune hemolysis), schistocytes from fragmentation (microangiopathic hemolytic anemia, mechanical valves), bite cells from <b>oxidative damage</b> (G6PD deficiency, oxidant drugs), and sickle cells from hemoglobin S. <b>Teardrop cells</b> are linked to <b>myelofibrosis</b> and other <b>underlying marrow processes or infiltrates</b>, where red cells are squeezed and deformed on their way out of a scarred marrow. This man's smear shows cells shaped like water drops tapering to one point, which are teardrop cells. His low reticulocyte count fits a marrow that cannot produce normally, and the nucleated red cells and big spleen go along with a marrow that has been replaced.</p>",
+    "table": "<table><tr><th>Shape</th><th>Associated with</th></tr><tr><td>Teardrop</td><td>Myelofibrosis, marrow infiltrate</td></tr><tr><td>Bite cell</td><td>G6PD deficiency, unstable hemoglobins, oxidant drugs</td></tr><tr><td>Spherocyte</td><td>Hereditary spherocytosis, autoimmune hemolytic anemia</td></tr><tr><td>Schistocyte</td><td>Microangiopathic hemolytic anemia, mechanical valve</td></tr><tr><td>Sickle cell</td><td>Hemoglobin SS, SC, SD, S-beta thalassemia</td></tr><tr><td>Target cell</td><td>Thalassemia, hemoglobinopathies, liver disease, post-splenectomy</td></tr><tr><td>Acanthocyte</td><td>Abetalipoproteinemia, liver disease, post-splenectomy</td></tr></table>",
     "why": [
-     "Oxidative damage produces bite cells, not teardrops.",
-     "Spectrin deficiency produces spherocytes.",
-     "Fibrin strands in small vessels fragment cells into schistocytes.",
-     "Hemoglobin S polymerization produces sickle cells.",
+     "Oxidative damage to hemoglobin produces bite cells, not cells that taper to a single point.",
+     "An inherited spectrin defect produces spherocytes, which are round and lack central pallor.",
+     "Fibrin strands in small vessels cut red cells into fragments (schistocytes), not teardrops.",
+     "Hemoglobin S polymerization produces sickle cells, which are crescent shaped and not single-tipped drops.",
      ""
     ],
-    "takeaway": "Teardrop cells indicate marrow fibrosis or infiltration; each poikilocyte shape points to a mechanism.",
+    "takeaway": "Teardrop cells point to myelofibrosis or another process replacing the marrow; each poikilocyte shape points to its own mechanism.",
     "topic": "Poikilocytes",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "Oxidative damage to hemoglobin produces bite cells, not cells that taper to a single point.",
+      "if_right": "a smear with bite cells after an oxidant drug in a patient with G6PD deficiency"
+     },
+     {
+      "choice": 1,
+      "why": "An inherited spectrin defect produces spherocytes, which are round and lack central pallor.",
+      "if_right": "a smear full of small round cells without central pallor and a family history of anemia"
+     },
+     {
+      "choice": 2,
+      "why": "Fibrin strands in small vessels cut red cells into fragments (schistocytes), not teardrops.",
+      "if_right": "a smear with fragmented helmet-shaped cells in microangiopathic hemolytic anemia"
+     },
+     {
+      "choice": 3,
+      "why": "Hemoglobin S polymerization produces sickle cells, which are crescent shaped and not single-tipped drops.",
+      "if_right": "a smear with crescent-shaped cells in a patient with hemoglobin SS disease"
+     }
+    ],
+    "objective": "2) Understand the different ways of classifying anemias (pathophysiologic versus morphologic)",
+    "slides": {
+     "stem": [
+      11,
+      14
+     ],
+     "answer": [
+      14
+     ],
+     "distractors": [
+      14,
+      14,
+      14,
+      14
+     ]
+    },
+    "deck": "05 Introduction to Anemia and Hemolytic Anemias",
+    "deck_year": "2025-26"
    },
    "figures": []
   },
@@ -140,18 +306,58 @@
    "answer": 1,
    "evidence": [],
    "explain": {
-    "html": "<p>Morphologic classification uses three features: size (microcytic, normocytic, or macrocytic, from the MCV), hemoglobin content (hypochromic, normochromic, or hyperchromic, from the MCHC and the central pallor), and shape (poikilocytosis).</p><p>An MCV of 68 is microcytic, a low MCHC with a widened central pallor is hypochromic, and a high red cell distribution width with varied sizes and shapes is anisopoikilocytosis. This classification complements the pathophysiologic one, which asks why the anemia occurred.</p>",
-    "table": null,
+    "html": "<p>Morphologic classification describes red cells by three features. <b>Size</b> comes from the MCV: microcytic, normocytic or macrocytic. <b>Hemoglobin content</b> comes from the MCHC and the area of central pallor: hypochromic, normochromic or hyperchromic. <b>Shape</b> is poikilocytosis, and variation in size is anisocytosis. Here the MCV of 68 fL is low, so the cells are <b>microcytic</b>; the MCHC of 28 g/dL is low and the central pale area is enlarged, so they are <b>hypochromic</b>; and the high red cell distribution width with cells of many sizes and shapes is <b>anisopoikilocytosis</b>. This morphologic label is the companion to the pathophysiologic one, which asks why the anemia happened rather than what the cells look like.</p>",
+    "table": "<table><tr><th>Feature</th><th>Measured by</th><th>Terms</th></tr><tr><td>Size</td><td>MCV</td><td>Microcytic, normocytic, macrocytic</td></tr><tr><td>Hemoglobin content</td><td>MCHC, central pallor</td><td>Hypochromic, normochromic, hyperchromic</td></tr><tr><td>Shape</td><td>Smear review</td><td>Poikilocytosis (named shapes)</td></tr></table>",
     "why": [
-     "The MCV is low, not high.",
+     "An MCV of 68 fL is small, not large, and the low MCHC rules out normochromic.",
      "",
-     "The MCV and MCHC are both low, and the cells vary.",
-     "The MCV and MCHC are abnormal, and the cells are not uniform.",
-     "Spherocytes lack central pallor and raise the MCHC; here pallor is enlarged and MCHC is low."
+     "Both the MCV and MCHC are low, and the cells vary widely rather than looking uniform.",
+     "The MCV and MCHC are both abnormal and the red cell distribution width is high, so the cells are neither normal sized nor uniform.",
+     "Spherocytes have no central pallor and a high MCHC, while this smear has enlarged pallor and a low MCHC."
     ],
-    "takeaway": "Morphologic classification uses size (MCV), hemoglobin content (MCHC, central pallor), and shape (poikilocytosis).",
+    "takeaway": "Anemia is classified morphologically by size (MCV), hemoglobin content (MCHC and central pallor) and shape; a low MCV and MCHC with varied cells is microcytic, hypochromic anisopoikilocytosis.",
     "topic": "Morphologic classification",
-    "subject": "Hematology"
+    "subject": "Hematology",
+    "rows": [
+     {
+      "choice": 0,
+      "why": "An MCV of 68 fL is small, not large, and the low MCHC rules out normochromic.",
+      "if_right": "an MCV above 100 fL with a normal MCHC and many abnormal shapes"
+     },
+     {
+      "choice": 2,
+      "why": "Both the MCV and MCHC are low, and the cells vary widely rather than looking uniform.",
+      "if_right": "an MCV of 80 to 100 fL with a high MCHC and cells of one size"
+     },
+     {
+      "choice": 3,
+      "why": "The MCV and MCHC are both abnormal and the red cell distribution width is high, so the cells are neither normal sized nor uniform.",
+      "if_right": "an MCV of 80 to 100 fL, a normal MCHC and a normal red cell distribution width"
+     },
+     {
+      "choice": 4,
+      "why": "Spherocytes have no central pallor and a high MCHC, while this smear has enlarged pallor and a low MCHC.",
+      "if_right": "small dense cells without central pallor and a high MCHC"
+     }
+    ],
+    "objective": "2) Understand the different ways of classifying anemias (pathophysiologic versus morphologic)",
+    "slides": {
+     "stem": [
+      11,
+      13
+     ],
+     "answer": [
+      11
+     ],
+     "distractors": [
+      11,
+      11,
+      11,
+      14
+     ]
+    },
+    "deck": "05 Introduction to Anemia and Hemolytic Anemias",
+    "deck_year": "2025-26"
    },
    "figures": [],
    "labs": [
