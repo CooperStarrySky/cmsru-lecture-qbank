@@ -1,0 +1,573 @@
+{
+ "lecture_id": "heme-w02-app-02a",
+ "block": "HEME ONC",
+ "week": 2,
+ "lecture": "02A Blood Banking and Immunohematology",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "heme-w02-app-02a-q01",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 47-year-old man with liver failure and a prolonged prothrombin time needs plasma before a procedure. His blood bank results are shown.\n\n[[labs 0]]\n\nPlasma from donors of which ABO groups is compatible for this patient?",
+   "choices": [
+    "Group O or group B",
+    "Group B or group AB",
+    "Group A or group AB",
+    "Group O only",
+    "Group AB only"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Forward typing tests the patient's red cells with reagent anti-A and anti-B; his cells react only with anti-B, so they carry B antigen. Back typing tests his plasma against reagent A1 and B cells; his plasma agglutinates A1 cells, so it contains anti-A. Both halves agree: he is group B, Rh(D) positive.</p><p>For plasma, the question flips from red cells to antibodies. Donor plasma must not contain an antibody against his B antigen. Group B plasma carries only anti-A, and group AB plasma carries no anti-A or anti-B, so both are safe. Group O and group A plasma both contain anti-B. That is why AB is the universal plasma donor and O is the universal red cell donor.</p>",
+    "table": null,
+    "why": [
+     "Group O plasma contains anti-A and anti-B, and the anti-B would attack his B red cells.",
+     "",
+     "Group A plasma contains anti-B.",
+     "Group O plasma is the least compatible choice, not the only one.",
+     "AB plasma is compatible, but so is group B plasma."
+    ],
+    "takeaway": "Forward typing reads red cell antigens and back typing reads plasma antibodies; plasma must lack antibodies to the recipient's antigens, so AB is the universal plasma donor and O the universal red cell donor.",
+    "topic": "ABO typing and plasma compatibility",
+    "subject": "Hematology"
+   },
+   "figures": [],
+   "labs": [
+    [
+     [
+      "Patient red cells + anti-A",
+      "0"
+     ],
+     [
+      "Patient red cells + anti-B",
+      "4+"
+     ],
+     [
+      "Patient plasma + A1 cells",
+      "4+"
+     ],
+     [
+      "Patient plasma + B cells",
+      "0"
+     ],
+     [
+      "Patient red cells + anti-D",
+      "4+"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "heme-w02-app-02a-q02",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 35-year-old woman who had two pregnancies and a transfusion 4 years ago is scheduled for elective hip surgery. Her ABO and Rh typing are routine. The blood bank incubates her plasma with three group O reagent red cells of known antigen types, adds antihuman globulin, and sees agglutination with two of the three cells. A direct antiglobulin test on her own red cells is negative.\n\nWhich of the following is the best interpretation of these results?",
+   "choices": [
+    "Her red cells are coated with antibody from an ongoing hemolytic process",
+    "She has anti-A and anti-B that are interfering with the screen",
+    "She has a free alloantibody in her plasma against a non-ABO red cell antigen",
+    "Her plasma contains donor antibodies from her old transfusion",
+    "She is Rh negative and needs Rh immune globulin before surgery"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The antibody screen is an indirect antiglobulin test: the patient's plasma is tested against group O screening cells that carry most clinically important antigens (D, C, E, c, e, K, Fy, Jk and others). Group O cells are used so that anti-A and anti-B cannot react. A positive screen means an unexpected, non-ABO alloantibody, often formed after pregnancy or transfusion.</p><p>The direct antiglobulin test asks a different question: is antibody already bound to the patient's own red cells in the body? Hers is negative, so there is no ongoing immune destruction. The next steps are an antibody identification panel and selection of antigen-negative units with a full crossmatch.</p>",
+    "table": null,
+    "why": [
+     "Antibody coating her own cells in vivo would make the direct antiglobulin test positive, and it is negative.",
+     "Group O screening cells have no A or B antigen, so anti-A and anti-B cannot cause the reactions.",
+     "",
+     "Transfused donor antibody is cleared within weeks to months and would not persist 4 years.",
+     "Her Rh typing is routine, and Rh immune globulin is a pregnancy prevention measure, not a pre-surgical step."
+    ],
+    "takeaway": "The antibody screen is an indirect antiglobulin test of patient plasma against group O cells to find non-ABO alloantibodies; the DAT detects antibody already bound to the patient's cells in vivo.",
+    "topic": "Antibody screen: indirect vs direct antiglobulin test",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q03",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 58-year-old woman is receiving her first unit of red cells after hip surgery. Ten minutes into the transfusion she reports chills, severe low back pain and burning at the IV site. Her temperature rises from 37.0°C to 39.1°C and her blood pressure falls from 128/76 to 84/50 mm Hg. Her urine in the catheter bag turns dark red-brown. The nurse discovers the unit was labeled for a different patient on the same floor.\n\nWhich of the following best explains her reaction?",
+   "choices": [
+    "Donor anti-HLA antibodies activating her own neutrophils within the pulmonary capillaries",
+    "A new alloantibody made by an anamnestic response",
+    "Cytokines released by donor white cells during storage",
+    "Preformed anti-A or anti-B fixing complement on donor cells",
+    "IgE against donor plasma proteins on her mast cells"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Fever, back and infusion-site pain, hypotension and hemoglobinuria starting minutes into a red cell unit meant for another patient is an acute hemolytic transfusion reaction, usually from ABO-incompatible blood given through a clerical error, a wrong specimen or the wrong patient.</p><p>Anti-A and anti-B are mostly IgM, preformed and complement-fixing, so the donor cells are lysed inside the vessels at once. Cytokines cause the fever (the most common symptom), bradykinin the pain, and C5a, TNF and IL-1 the hypotension. The blood bank finds a positive DAT on the post-transfusion sample and a pre/post ABO mismatch. The first step is to stop the transfusion, keep IV access and call the blood bank.</p>",
+    "table": null,
+    "why": [
+     "Donor anti-HLA antibodies cause transfusion-related acute lung injury, with hypoxia rather than hemoglobinuria.",
+     "An anamnestic alloantibody response causes delayed, extravascular hemolysis 5 to 14 days later.",
+     "Donor leukocyte cytokines cause febrile non-hemolytic reactions without hypotension or hemoglobinuria.",
+     "",
+     "IgE against plasma proteins causes allergic reactions with hives or anaphylaxis, not hemoglobinuria."
+    ],
+    "takeaway": "Acute hemolytic transfusion reactions usually follow clerical ABO errors: preformed IgM anti-A/anti-B cause intravascular hemolysis with fever, back pain, hypotension, hemoglobinuria and a positive DAT.",
+    "topic": "Acute hemolytic transfusion reaction",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q04",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 67-year-old man with myelodysplastic syndrome receives a platelet transfusion every week. During several recent transfusions his temperature rose by about 1.5°C with chills, starting toward the end of the unit. Each time the blood bank workup showed no clerical error, a negative DAT, no hemolysis and a negative culture of the unit, and he recovered within hours with acetaminophen.\n\nWhich of the following product modifications is most likely to prevent these reactions?",
+   "choices": [
+    "Irradiation to inactivate donor T cells",
+    "Leukoreduction of the components before storage",
+    "Washing to remove IgA from the plasma",
+    "Selecting only CMV-seronegative donors",
+    "Volume reduction to prevent circulatory overload"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A rise in temperature of 1°C or more with chills, no hemolysis, a negative DAT and a negative culture is a febrile non-hemolytic transfusion reaction. It is far more common with platelets (20 to 30%) than with red cells (about 1%), because platelets are stored at room temperature where donor white cells release cytokines.</p><p>The lecture attributes these reactions to donor leukocyte cytokines (IL-1, IL-6, TNF), and in patients sensitized by prior transfusion or pregnancy, to antibodies against donor white cells. Leukoreduction to fewer than 5 x 10<sup>6</sup> leukocytes per unit removes the source, and it also reduces alloimmunization and CMV transmission.</p>",
+    "table": null,
+    "why": [
+     "Irradiation prevents transfusion-associated graft versus host disease; it does not remove leukocytes or cytokines.",
+     "",
+     "Washing to remove IgA is for anaphylaxis in IgA-deficient patients.",
+     "CMV-negative selection prevents CMV transmission, not febrile reactions.",
+     "Volume reduction prevents circulatory overload, which causes dyspnea and hypertension, not isolated fever."
+    ],
+    "takeaway": "Febrile non-hemolytic transfusion reactions (more common with platelets) come from donor leukocyte cytokines; leukoreduction prevents them and also reduces alloimmunization and CMV transmission.",
+    "topic": "Febrile non-hemolytic reaction and leukoreduction",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q05",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 2-week-old infant with heart disease needs a large-volume red cell transfusion during cardiac surgery. The blood bank has two compatible units: one collected 4 days ago and one collected 38 days ago. The surgical team asks which to use and why.\n\nWhich change in the older unit makes it more dangerous for this infant?",
+   "choices": [
+    "Lower supernatant potassium and higher 2,3-DPG",
+    "Increased ATP in the red cells",
+    "Higher sodium and bicarbonate in the plasma",
+    "Higher supernatant potassium leaked from stored red cells",
+    "A higher number of viable donor platelets"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Red cells change during storage. Plasma potassium, free hemoglobin, lactate, hydrogen ions and ammonia rise, while sodium, chloride, bicarbonate and pH fall; inside the cells, 2,3-DPG, ATP and nitric oxide fall. Each unit holds only 70 to 150 mL of plasma, so the 5 to 10 mEq of leaked potassium is concentrated.</p><p>Potassium toxicity causes cardiac dysrhythmias, and neonates are most at risk. The lecture's prevention is a slower transfusion rate, fresh red cells (under 10 days old) or a washed component. The 4-day-old unit is the better choice.</p>",
+    "table": null,
+    "why": [
+     "Storage raises potassium and lowers 2,3-DPG, the reverse of this choice.",
+     "ATP falls during storage.",
+     "Sodium and bicarbonate fall during storage.",
+     "",
+     "Red cell units are not a source of viable platelets."
+    ],
+    "takeaway": "Stored red cells leak potassium (and lose 2,3-DPG and ATP); neonates and large-volume transfusions get fresh (under 10 days) or washed units to prevent hyperkalemic dysrhythmia.",
+    "topic": "Storage lesion and hyperkalemia",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q06",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 34-year-old woman with acute leukemia receives a unit of apheresis platelets that has been stored for 5 days. Thirty minutes after it finishes she has rigors, a temperature of 40.0°C, a heart rate of 132/min and a blood pressure of 78/42 mm Hg. Clerical checks are normal, the DAT is negative, and there is no hemoglobinuria. A Gram stain of the remaining product shows gram-positive cocci in clusters.\n\nWhich feature of this product most increases the risk of this complication compared with red cells?",
+   "choices": [
+    "Storage in an additive solution with adenine",
+    "Storage frozen at -18°C for up to 1 year",
+    "Storage at room temperature, which allows skin bacteria to grow",
+    "Refrigerated storage that favors cold-tolerant gram-negative rods",
+    "Irradiation that damages the bag"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>High fever, rigors and septic shock after a platelet unit, with no hemolysis and gram-positive cocci in the bag, is a septic reaction from bacterial contamination, the third most common cause of acute transfusion reactions in the lecture's table.</p><p>Platelets are stored at room temperature for up to 7 days, which lets contaminating bacteria multiply, most often skin flora such as Staphylococcus aureus, Staphylococcus epidermidis and streptococci. Red cells are refrigerated, so their contaminants are cold-tolerant gram-negative rods such as Yersinia enterocolitica, Pseudomonas and Serratia, which cause rapid-onset sepsis during transfusion.</p>",
+    "table": null,
+    "why": [
+     "Additive solutions extend red cell storage and do not explain gram-positive cocci in platelets.",
+     "Frozen storage at -18°C describes plasma and cryoprecipitate, which rarely support bacterial growth.",
+     "",
+     "Refrigeration describes red cells, whose typical contaminants are gram-negative rods such as Yersinia.",
+     "Irradiation inactivates T cells and does not introduce bacteria."
+    ],
+    "takeaway": "Platelets, stored at room temperature, are the component most often contaminated, usually by gram-positive skin cocci; refrigerated red cells are contaminated by cold-tolerant gram-negative rods such as Yersinia.",
+    "topic": "Bacterial contamination of platelets",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 27-year-old woman, gravida 1, is at 28 weeks of gestation. Her blood type is O, Rh(D) negative, and her antibody screen is negative. The father of the baby is Rh(D) positive. She has had no bleeding during the pregnancy.\n\nWhich of the following is the most appropriate plan to prevent hemolytic disease in this and future pregnancies?",
+   "choices": [
+    "No intervention, since ABO incompatibility fully protects her",
+    "Give Rh immune globulin only later, if her antibody screen becomes positive during the pregnancy",
+    "Transfuse her with Rh(D) positive red cells to induce tolerance",
+    "Give Rh immune globulin to the newborn after birth",
+    "Rh immune globulin now and within 72 hours of an Rh positive birth"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>An Rh(D) negative mother carrying a possibly Rh(D) positive fetus can be sensitized when fetal red cells cross into her circulation (fetomaternal hemorrhage). Her IgG anti-D then crosses the placenta in later pregnancies and destroys D positive fetal red cells. D is the most potent antigen: without prophylaxis about 16% of at-risk mothers become alloimmunized.</p><p>Rh immune globulin given passively removes fetal D positive cells before her immune system responds. The lecture's schedule is a dose at 28 weeks, more if bleeding occurs during pregnancy, and another within 72 hours after delivery if the newborn is Rh positive. It only works before sensitization, so it is pointless once anti-D is already made. ABO incompatibility is only partially protective (about 2%).</p>",
+    "table": null,
+    "why": [
+     "ABO incompatibility lowers the alloimmunization rate to about 2% but does not fully protect.",
+     "Once her screen shows anti-D she is already sensitized, and Rh immune globulin no longer prevents it.",
+     "Transfusing D positive cells would sensitize her, the opposite of the goal.",
+     "Rh immune globulin is given to the mother, whose immune system makes the antibody.",
+     ""
+    ],
+    "takeaway": "Rh immune globulin is given to D negative mothers at 28 weeks (more with bleeding) and within 72 hours after delivery of a D positive baby, preventing anti-D sensitization (16% without it).",
+    "topic": "HDFN: Rh immune globulin",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q08",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 45-year-old woman develops massive bleeding after delivery of a placenta that separated early. Her labs show platelets of 68,000/µL, a prolonged prothrombin time and partial thromboplastin time, and a fibrinogen of 70 mg/dL (200-400). She has already received red cells and plasma, but her fibrinogen remains very low and bleeding continues.\n\nWhich component is the most concentrated source of the factor she most needs?",
+   "choices": [
+    "Fresh frozen plasma",
+    "Cryoprecipitate",
+    "Whole blood-derived platelets",
+    "Granulocyte concentrate",
+    "Washed red cells"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Massive obstetric bleeding with low platelets, prolonged clotting times and a very low fibrinogen reflects consumption of clotting factors, and fibrinogen is the one that has not recovered. Plasma contains fibrinogen, but at a low concentration, so it would take a large volume to raise it.</p><p>Cryoprecipitate is prepared by cold centrifugation of fresh frozen plasma and concentrates fibrinogen, factor VIII, von Willebrand factor and factor XIII into a small volume. A pooled dose of 10 to 15 units raises fibrinogen by about 50 to 60%. Fresh frozen plasma is the product for warfarin reversal, massive hemorrhage and plasma exchange.</p>",
+    "table": null,
+    "why": [
+     "Fresh frozen plasma contains all factors at low concentration and has not corrected her fibrinogen.",
+     "",
+     "Platelets correct thrombocytopenia but contain little fibrinogen.",
+     "Granulocytes treat infection in severe neutropenia.",
+     "Red cells restore oxygen-carrying capacity, not clotting factors."
+    ],
+    "takeaway": "Cryoprecipitate, made by cold centrifugation of FFP, is the concentrated source of fibrinogen, factor VIII, vWF and factor XIII; FFP is for warfarin reversal, massive hemorrhage and plasma exchange.",
+    "topic": "Choosing components: cryoprecipitate vs plasma",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q09",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 52-year-old man is receiving a unit of platelets. Twenty minutes in, he develops several itchy raised wheals on his chest and arms. His temperature, blood pressure, heart rate and oxygen saturation are unchanged from baseline, and he has no wheezing, throat swelling or back pain. The transfusion is paused and he is examined.\n\nWhich of the following is the most appropriate management?",
+   "choices": [
+    "Stop permanently and start a full hemolytic transfusion reaction workup with the blood bank",
+    "Give acetaminophen and continue without pausing",
+    "Give epinephrine and admit to the ICU",
+    "Give an antihistamine and resume once the hives resolve",
+    "Stop and send the unit for Gram stain and culture"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Hives and itching alone, with normal vital signs and no airway or breathing symptoms, is a mild allergic transfusion reaction, a type I hypersensitivity in which recipient IgE on mast cells and basophils reacts with donor plasma proteins (or donor IgE is passively transferred). It occurs in 1 to 3% of transfusions.</p><p>The lecture's management is to stop the transfusion, evaluate the patient and give an antihistamine. This is the only transfusion reaction in which the transfusion may be resumed. Any sign of hypotension, laryngeal edema or wheezing moves it toward anaphylaxis, which calls for epinephrine and no further plasma-containing product from that unit.</p>",
+    "table": null,
+    "why": [
+     "A hemolytic workup is not needed for isolated hives with normal vitals and no fever or pain.",
+     "Acetaminophen treats fever, and every reaction should first prompt stopping and evaluating.",
+     "Epinephrine is for anaphylaxis with hypotension or airway involvement, which he does not have.",
+     "",
+     "Gram stain and culture are for suspected septic reactions with high fever and shock."
+    ],
+    "takeaway": "Mild allergic transfusion reactions (hives, itching, normal vitals) are type I reactions to plasma proteins: stop, give an antihistamine, and the transfusion may be resumed.",
+    "topic": "Mild allergic transfusion reaction",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 30-year-old woman needs red cells after a postpartum hemorrhage. Forward typing shows no reaction of her red cells with anti-A or anti-B. Her plasma strongly agglutinates reagent A1 cells, B cells, and also group O red cells, including every group O donor unit tested. Her antibody screen is positive with all screening cells, and her autocontrol is negative.\n\nWhich of the following best explains these results?",
+   "choices": [
+    "She lacks H fucosyltransferase and has made anti-H",
+    "She is group O and has developed a warm autoantibody",
+    "She has an acquired B antigen from a bacterial deacetylase",
+    "She is a weak D individual who has formed anti-D",
+    "She has an A2 subgroup with anti-A1 in her plasma"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The A and B transferases add their sugars onto H substance, which is built by an H fucosyltransferase. In the Bombay phenotype that fucosyltransferase is absent, so there is no H substance and therefore no A or B antigen either. She types like group O on forward typing.</p><p>Unlike group O people, who have plenty of H antigen, Bombay individuals make anti-H (sometimes called anti-O) along with anti-A and anti-B. Their plasma reacts with every normal red cell, including group O units and the group O screening cells. No compatible red cells exist except those from another Bombay donor. A negative autocontrol shows the antibody is not against her own cells.</p>",
+    "table": null,
+    "why": [
+     "",
+     "A warm autoantibody would make the autocontrol positive.",
+     "Acquired B occurs in a group A person and causes weak reactivity with anti-B, not reactivity against group O cells.",
+     "Anti-D would not react with D-negative cells or explain reactivity with every group O unit.",
+     "Anti-A1 in an A2 person reacts with A1 cells only, and she does not type with anti-A at all."
+    ],
+    "takeaway": "The Bombay phenotype lacks H fucosyltransferase (no H, A or B antigen) and makes anti-H, so only Bombay donor red cells are compatible.",
+    "topic": "Bombay phenotype",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 69-year-old man with a known group A blood type from two prior hospitalizations is admitted with gram-negative bacteremia from a perforated sigmoid colon tumor. His new typing shows his red cells react 4+ with anti-A and weakly (1+) with anti-B. Back typing shows his plasma agglutinates B cells strongly and does not react with A1 cells.\n\nWhich of the following best explains the weak reaction with anti-B?",
+   "choices": [
+    "He has inherited a B allele that was missed on both of his earlier typings",
+    "He has developed an autoantibody that agglutinates his own cells",
+    "He received group B plasma that coated his red cells",
+    "He has lost H substance from his red cells",
+    "A bacterial deacetylase has made his A antigen look like B"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>His plasma still contains anti-B and lacks anti-A, so he remains group A, and two earlier typings agree. A historically group A person who now types weakly with anti-B fits the acquired B phenotype, a transient serologic discrepancy.</p><p>Many gram-negative enteric bacteria carry a deacetylase. It converts the N-acetylgalactosamine of the A antigen into galactosamine, which looks enough like galactose (the B sugar) to react weakly with anti-B reagent. It is classically seen with GI infection and colon cancer and resolves when the infection clears.</p>",
+    "table": null,
+    "why": [
+     "An inherited B allele would make him group AB, but his plasma still contains anti-B and earlier typings were group A.",
+     "An autoantibody would cause agglutination in his own plasma and cell testing, not a selective weak anti-B reaction.",
+     "Passive plasma would add antibody, not create B antigen on his cells.",
+     "Loss of H substance (Bombay) would remove A antigen as well, and his anti-A reaction is 4+.",
+     ""
+    ],
+    "takeaway": "Acquired B is a transient discrepancy in a group A person with gram-negative GI infection or colon cancer: a bacterial deacetylase converts A antigen to a B-like sugar.",
+    "topic": "Acquired B antigen",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q12",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 41-year-old woman with three prior pregnancies received 4 units of red cells during surgery for a ruptured ectopic pregnancy. Her antibody screen before surgery was negative. Nine days later she has a low-grade fever and mild jaundice. Her hemoglobin has fallen from 10.2 to 7.9 g/dL, and her bilirubin and LD are elevated with low haptoglobin. Her urine is not dark. The DAT is now positive, and an antibody to a Kidd antigen is eluted from her red cells.\n\nWhich of the following best explains why the antibody was not detected before transfusion?",
+   "choices": [
+    "The antibody had waned below detection and was boosted",
+    "The blood bank transfused the wrong ABO group",
+    "The antibody was passively transferred in the plasma of the donor units she received",
+    "Donor T cells attacked her marrow after the transfusion",
+    "Her own red cells developed a new autoantigen"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Hemolysis that appears 5 to 14 days after transfusion with a new alloantibody, a positive DAT and an antibody in the eluate is a delayed hemolytic transfusion reaction. The hemolysis is mostly extravascular (jaundice, high bilirubin, falling hemoglobin) rather than the sudden intravascular picture of an ABO error.</p><p>She was sensitized long ago by pregnancy, and the antibody (Kidd antibodies are notorious for this) faded below the level a screen can detect. Transfusion of antigen-positive cells triggered an anamnestic, secondary response, and the boosted IgG coated the donor cells for removal in the spleen. Treatment is usually not needed beyond monitoring.</p>",
+    "table": null,
+    "why": [
+     "",
+     "An ABO error causes acute intravascular hemolysis within minutes, not a Kidd antibody 9 days later.",
+     "Passive donor antibody would not produce a new alloantibody directed against donor cells.",
+     "Donor T cell attack is transfusion-associated graft versus host disease, with pancytopenia, rash and diarrhea.",
+     "An autoantibody would target her own cells; the eluted antibody targets a foreign Kidd antigen."
+    ],
+    "takeaway": "Delayed hemolytic transfusion reactions (5 to 14 days) are anamnestic responses by alloantibodies that had fallen below detection, causing extravascular hemolysis with a new positive DAT.",
+    "topic": "Delayed hemolytic transfusion reaction",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q13",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 26-year-old man with a lifelong history of recurrent sinus and lung infections is given a unit of fresh frozen plasma before a procedure. Within 3 minutes he develops wheezing, throat tightness, diffuse hives and a blood pressure of 70/40 mm Hg. He has no fever, and there is no hemoglobinuria. He is treated with epinephrine and recovers.\n\nFor future transfusions, which of the following is most appropriate?",
+   "choices": [
+    "Leukoreduced components",
+    "Irradiated components",
+    "Fresher red cells stored for less than 10 days",
+    "Washed red cells and plasma from IgA-deficient donors",
+    "Premedication with acetaminophen alone"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Severe hypotension, airway compromise and hives within minutes of plasma, with no fever or hemolysis, is anaphylaxis. The lecture notes that the shorter the time to onset, the more severe the reaction. Recurrent sinopulmonary infections suggest IgA deficiency, and IgA-deficient patients can make antibodies against IgA, so any IgA in donor plasma triggers the reaction.</p><p>Because the target is a plasma protein, prevention removes the plasma: washed cellular components (saline washing removes IgA-containing plasma) and plasma from IgA-deficient donors. Acute treatment is epinephrine, antihistamines, steroids and support of blood pressure and breathing.</p>",
+    "table": null,
+    "why": [
+     "Leukoreduction prevents febrile and alloimmune reactions, not reactions to plasma proteins.",
+     "Irradiation prevents graft versus host disease and does not remove IgA.",
+     "Fresh red cells reduce potassium load, which is unrelated to anaphylaxis.",
+     "",
+     "Acetaminophen treats fever and would not prevent anaphylaxis."
+    ],
+    "takeaway": "Anaphylactic transfusion reactions are often from anti-IgA in IgA-deficient recipients; prevent with washed components and IgA-deficient plasma, and treat with epinephrine.",
+    "topic": "Anaphylaxis and IgA deficiency",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q14",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 63-year-old woman in the ICU after an emergency bowel resection receives a unit of plasma. Ninety minutes later she becomes acutely short of breath. Her oxygen saturation falls to 82% on room air, and her arterial PO2 to FiO2 ratio is 180. She has a fever of 38.4°C and a blood pressure of 92/58 mm Hg (before the transfusion, 124/70). Her jugular veins are flat, and chest x-ray shows new bilateral infiltrates with a normal heart size.\n\nWhich of the following is the most likely cause of her respiratory failure?",
+   "choices": [
+    "Volume overload from the plasma in a patient whose heart could not handle the extra volume",
+    "Bacterial contamination of the unit",
+    "IgE-mediated reaction to plasma proteins",
+    "Intravascular hemolysis from an ABO error",
+    "Donor anti-leukocyte antibodies activating primed lung neutrophils"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Acute hypoxemic respiratory failure (P/F below 300) with bilateral infiltrates within hours of a plasma-containing product, with fever, hypotension, flat neck veins and a normal heart size, is transfusion-related acute lung injury. It is the leading immune cause of serious acute transfusion reactions.</p><p>Two mechanisms are described. Donor plasma can contain antibodies against human leukocyte antigens (HLA) or human neutrophil antigens (HNA) that activate the recipient's neutrophils in the lung. In the two-hit model, a primed host (here, after major surgery) already has neutrophils stuck to activated pulmonary endothelium, and the transfusion delivers the second hit. Circulatory overload, by contrast, brings hypertension, distended neck veins and cardiogenic edema. Treatment of TRALI is supportive, and an implicated donor with anti-HLA or anti-HNA is permanently deferred.</p>",
+    "table": null,
+    "why": [
+     "Volume overload (TACO) gives hypertension, raised venous pressure and cardiogenic edema, not hypotension with flat neck veins.",
+     "Septic reactions cause high fever and shock but not this pattern of isolated lung injury with infiltrates.",
+     "An IgE-mediated reaction would give hives, wheezing and angioedema within minutes.",
+     "ABO hemolysis presents with back pain, hemoglobinuria and a positive DAT.",
+     ""
+    ],
+    "takeaway": "TRALI: hypoxemia (P/F below 300) with bilateral infiltrates within hours of a plasma-rich product, from donor anti-HLA/HNA antibodies or a two-hit mechanism; TACO instead has hypertension and cardiogenic edema.",
+    "topic": "TRALI vs TACO",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q15",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 60-year-old man receiving fludarabine, a purine analog, for a lymphoid malignancy is transfused with non-irradiated red cells donated by his son. Twelve days later he develops fever, a diffuse red rash, profuse watery diarrhea and elevated liver enzymes. His blood counts, which had been stable, fall to a white count of 600/µL, hemoglobin 6.9 g/dL and platelets 11,000/µL. Marrow biopsy shows near-total aplasia.\n\nWhich product step would most likely have prevented this complication?",
+   "choices": [
+    "Leukoreduction to fewer than 5 x 106 white cells",
+    "Washing the unit in saline",
+    "Irradiation of the unit to inactivate donor T lymphocytes",
+    "Selecting a CMV-seronegative donor",
+    "Using a unit stored for less than 10 days"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Rash, diarrhea, liver injury and marrow aplasia 2 to 30 days after transfusion is transfusion-associated graft versus host disease. Donor T lymphocytes engraft in a recipient who cannot reject them, then attack host tissues including the marrow, which is why pancytopenia occurs. Unlike graft versus host disease after marrow transplant, it almost never responds to therapy and mortality is near 100%.</p><p>He had two risk factors from the lecture's list: a purine analog and cellular blood from a relative (the shared HLA haplotype lets donor T cells escape recognition). Irradiation inactivates donor T cells and is the prevention. Leukoreduction lowers but does not eliminate lymphocytes, so it is not sufficient.</p>",
+    "table": null,
+    "why": [
+     "Leukoreduction reduces but does not eliminate lymphocytes and does not reliably prevent TA-GvHD.",
+     "Washing removes plasma proteins, not the lymphocytes that cause the disease.",
+     "",
+     "CMV-negative donors prevent CMV transmission, not T cell engraftment.",
+     "Fresher units lower potassium load but still contain viable T cells."
+    ],
+    "takeaway": "TA-GvHD (2 to 30 days, pancytopenia, near 100% mortality) is prevented by irradiation in at-risk recipients: neonates, immunocompromised patients, recipients of blood from relatives, and patients on purine analogs.",
+    "topic": "Transfusion-associated graft versus host disease",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q16",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 31-year-old woman with a known anti-D antibody from an earlier unprotected pregnancy has a fetus that develops severe anemia at 24 weeks. Ultrasound shows an enlarged liver and spleen, ascites and pleural and pericardial effusions. After an early delivery, the newborn is pale, the DAT is positive, and within the first day of life the unconjugated bilirubin rises steeply, although bilirubin had not been a problem before birth.\n\nWhich of the following best explains why bilirubin became dangerous only after birth?",
+   "choices": [
+    "Hemolysis begins only after the infant starts breathing",
+    "The maternal liver cleared fetal bilirubin until delivery",
+    "Maternal antibody crosses the placenta only at delivery, when the placenta separates from the uterus",
+    "The newborn liver overproduces conjugated bilirubin",
+    "Fetal red cells contain no hemoglobin to break down"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Maternal IgG anti-D crosses the placenta and destroys D positive fetal red cells. The fetal marrow first increases production, releasing nucleated red cells (erythroblastosis fetalis). As hemolysis worsens, erythropoiesis expands into the liver and spleen, causing organomegaly and portal hypertension, falling albumin and oncotic pressure, and high-output failure, which together produce edema and effusions (hydrops fetalis).</p><p>During gestation, the bilirubin from hemolysis is handled by the mother's liver. After birth that route is gone, the immature newborn liver cannot keep up, and unconjugated bilirubin accumulates. It can cross the blood-brain barrier and deposit in the brain, causing kernicterus.</p>",
+    "table": null,
+    "why": [
+     "Hemolysis was already severe in utero, as the hydrops shows.",
+     "",
+     "IgG crosses the placenta throughout pregnancy, which is why disease can begin at 18 to 20 weeks.",
+     "The problem is excess unconjugated bilirubin, not overproduction of the conjugated form.",
+     "Fetal red cells contain hemoglobin, and its breakdown produces the bilirubin."
+    ],
+    "takeaway": "In HDFN, fetal anemia drives extramedullary hematopoiesis and hydrops fetalis; after birth the loss of maternal hepatic clearance lets unconjugated bilirubin rise and cause kernicterus.",
+    "topic": "HDFN: hydrops and kernicterus",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q17",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 29-year-old woman who received several transfusions after a car accident years ago is now pregnant. Her antibody screen identifies an anti-K (Kell) antibody, and the father is K positive. At 26 weeks the fetus is severely anemic, yet amniotic fluid bilirubin levels are low and the reticulocyte response is poor. The maternal antibody titer is only modestly elevated.\n\nWhich of the following best explains the low bilirubin despite severe fetal anemia?",
+   "choices": [
+    "Anti-K suppresses fetal red cell production as well as destroying red cells",
+    "Anti-K is an IgM antibody that cannot cross the placenta",
+    "The fetus is K negative and unaffected",
+    "Anti-K causes only intravascular hemolysis with no bilirubin",
+    "Kell disease is always mild and the anemia must have another cause"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Hemolytic disease of the fetus and newborn can come from antibodies other than anti-D, including anti-K, anti-Fy and anti-Jk. Prior transfusion is a common route of sensitization to these antigens. Most non-D antibodies cause mild disease, but anti-K is an important exception.</p><p>The lecture notes that anti-K suppresses fetal erythropoiesis: the antigen is present on early red cell precursors, so the antibody attacks production as well as circulating cells. With fewer red cells being made and destroyed, bilirubin stays low and correlates poorly with the anti-K titer, so bilirubin and titers can underestimate how anemic the fetus is.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Anti-K causing HDFN is IgG, which crosses the placenta.",
+     "A severely anemic fetus of a K positive father is affected, not K negative.",
+     "Hemolysis of any kind produces bilirubin; low bilirubin reflects reduced red cell production.",
+     "Most non-D antibodies cause mild disease, but anti-K can cause severe anemia."
+    ],
+    "takeaway": "Anti-K causes HDFN that suppresses fetal erythropoiesis, so bilirubin is low and correlates poorly with titers despite severe anemia.",
+    "topic": "HDFN: anti-K",
+    "subject": "Hematology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w02-app-02a-q18",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Session 02A slides",
+   "stem": "A 17-year-old boy with sickle cell disease has received monthly red cell transfusions for 8 years to prevent stroke. He now has fatigue, an enlarged heart on chest x-ray, mildly elevated liver enzymes, new glucose intolerance and delayed puberty. His ferritin is markedly elevated.\n\nWhich of the following is the most appropriate treatment for this complication?",
+   "choices": [
+    "Phlebotomy of 1 unit weekly",
+    "Irradiated red cells for future transfusions",
+    "An iron chelator such as deferasirox or deferoxamine",
+    "Washed red cells to remove plasma",
+    "Stopping transfusions and starting hydroxyurea alone"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Each red cell unit carries about 200 mg of iron, and the body has no pathway to excrete excess iron. After years of chronic transfusion, iron deposits in the heart, liver, pancreas and gonads, causing cardiomegaly, liver dysfunction, diabetes and hypogonadism: transfusion hemosiderosis.</p><p>The lecture's treatment and prevention is chelation to increase iron excretion, with deferoxamine (intravenous) or deferasirox (oral). Phlebotomy removes iron in many settings, but a patient who needs transfusions to maintain safe hemoglobin cannot afford to lose red cells.</p>",
+    "table": null,
+    "why": [
+     "Phlebotomy would worsen the anemia that requires his transfusions.",
+     "Irradiation prevents graft versus host disease, not iron loading.",
+     "",
+     "Washing removes plasma proteins but leaves the iron in the red cells.",
+     "Stopping transfusions would raise stroke risk and would not remove iron already stored."
+    ],
+    "takeaway": "Chronic transfusion adds about 200 mg iron per unit, causing hemosiderosis of heart, liver, pancreas and gonads; treat and prevent with chelation (deferoxamine IV, deferasirox oral).",
+    "topic": "Transfusion hemosiderosis",
+    "subject": "Hematology"
+   },
+   "figures": []
+  }
+ ]
+}

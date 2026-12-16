@@ -1,0 +1,459 @@
+{
+ "lecture_id": "heme-w01-lec03",
+ "block": "HEME ONC",
+ "week": 1,
+ "lecture": "03 Neoplasia III",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "heme-w01-lec03-q01",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "Investigators engineer a cell line with a point mutation in the pocket of the RB protein. The mutant protein is expressed at normal levels and is not phosphorylated, but it can no longer bind its normal partner. When serum growth factors are withdrawn, normal cells stop dividing, but the mutant cells continue to enter S phase.\n\nThe mutant cells behave most like normal cells in which of the following states?",
+   "choices": [
+    "RB is hypophosphorylated and bound to E2F",
+    "p53 is bound to MDM2 and degraded",
+    "RB is hyperphosphorylated, releasing E2F",
+    "p21 is upregulated, inhibiting cyclin-dependent kinases",
+    "BCL-2 is overexpressed, blocking apoptosis"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>RB is a governor of the cell cycle: in its active, hypophosphorylated form it binds the transcription factor E2F and holds the cell at the G1/S checkpoint. Growth signals lead to hyperphosphorylation of RB, which releases E2F and lets the cell enter S phase.</p><p>The lecture notes that a mutation in RB that interferes with E2F binding has the same effect as hyperphosphorylation: E2F is free, the brake is gone, and the cell keeps dividing without growth factors.</p>",
+    "table": null,
+    "why": [
+     "Hypophosphorylated RB bound to E2F is the brake engaged; these cells have lost the brake.",
+     "MDM2-bound p53 describes absence of a DNA damage response, not loss of the RB checkpoint.",
+     "",
+     "P21 upregulation arrests the cell at G1/S, the opposite of what is observed.",
+     "BCL-2 overexpression blocks apoptosis but does not explain growth factor-independent entry into S phase."
+    ],
+    "takeaway": "RB restrains G1/S progression by binding E2F; hyperphosphorylation or mutation that prevents E2F binding removes this brake.",
+    "topic": "RB and the cell cycle",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q02",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "Two cell lines are exposed to the same dose of ionizing radiation. In line A, ATM kinase is activated, a nuclear protein is phosphorylated and released from MDM2, p21 levels rise, and the cells arrest before S phase; cells with irreparable damage undergo apoptosis. In line B, ATM is activated normally, but p21 does not rise, the cells continue into S phase, and many survive with chromosomal breaks.\n\nLine B most likely has an inactivating mutation in which gene?",
+   "choices": [
+    "RB",
+    "TP53",
+    "BCL2",
+    "KRAS",
+    "MYC"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The lecture describes p53 as the guardian that senses genomic damage. ATM and ATR kinases phosphorylate p53, freeing it from inhibitors such as MDM2. Active p53 turns on p21, a cyclin-dependent kinase inhibitor that arrests the cell at the G1/S checkpoint, and if damage cannot be repaired, p53 triggers apoptosis.</p><p>Line B senses the damage (ATM is active) but cannot induce p21, arrest, or apoptosis, so the defect lies at p53, one of the most commonly mutated genes in cancer. Damaged cells survive and pass on mutations.</p>",
+    "table": null,
+    "why": [
+     "Loss of RB removes the G1/S brake but would not block the damage-induced rise in p21.",
+     "",
+     "BCL-2 is anti-apoptotic; an inactivating mutation would increase, not prevent, apoptosis.",
+     "KRAS is a growth-signaling GTPase activated, not inactivated, in cancer.",
+     "MYC is an oncogene activated by overexpression; it does not mediate p21 induction after damage."
+    ],
+    "takeaway": "After DNA damage, ATM/ATR activate p53, which induces p21 for G1/S arrest or triggers apoptosis; loss of p53 lets damaged cells keep dividing.",
+    "topic": "p53 as guardian of the genome",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q03",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 9-year-old boy has a rapidly enlarging abdominal mass. Biopsy shows sheets of medium-sized B cells with a very high proliferation rate, scattered among pale macrophages filled with debris from dying tumor cells, giving a \"starry sky\" appearance. Karyotype shows a reciprocal translocation between chromosomes 8 and 14.\n\nWhich mechanism drives this tumor?",
+   "choices": [
+    "Overexpression of an anti-apoptotic protein by the heavy chain promoter",
+    "A fused tyrosine kinase that is constitutively active",
+    "Loss of a tumor suppressor gene by a large chromosomal deletion",
+    "Amplification of a transcription factor gene seen as double minutes",
+    "Overexpression of MYC driven by immunoglobulin regulatory elements"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A high-grade B-cell tumor with a starry sky pattern and t(8;14) is Burkitt lymphoma. The translocation moves the c-MYC gene on chromosome 8 next to the immunoglobulin heavy chain regulatory elements on chromosome 14 (alternative partners are the kappa locus on chromosome 2 and lambda on 22).</p><p>B cells drive immunoglobulin loci very actively, so MYC, a transcription factor, is overexpressed and pushes relentless proliferation. This is one of the two ways balanced translocations activate proto-oncogenes: placing them under a highly active promoter.</p>",
+    "table": null,
+    "why": [
+     "Overexpression of anti-apoptotic BCL-2 by the heavy chain promoter is the follicular lymphoma t(14;18) mechanism.",
+     "A constitutively active fused tyrosine kinase describes BCR-ABL in chronic myelogenous leukemia.",
+     "A deletion removing a tumor suppressor (such as 13q14 or 17p) is a different mechanism.",
+     "Amplification seen as double minutes is the NMYC mechanism in neuroblastoma.",
+     ""
+    ],
+    "takeaway": "Burkitt lymphoma t(8;14) places c-MYC under the immunoglobulin heavy chain regulatory elements, causing MYC overexpression.",
+    "topic": "Burkitt lymphoma translocation",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q04",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 48-year-old man has fatigue and early satiety. His spleen is palpable 8 cm below the costal margin. His white cell count is markedly elevated with myeloid cells at all stages of maturation. A karyotype of marrow cells shows a reciprocal translocation between chromosomes 9 and 22.\n\nThe product of this translocation acts through which mechanism?",
+   "choices": [
+    "A fusion tyrosine kinase driving myeloid proliferation",
+    "Overexpression of an anti-apoptotic mitochondrial protein",
+    "A chimeric transcription factor that alters a gene network",
+    "Loss of a GTPase that inactivates a signaling protein",
+    "Promoter hypermethylation of a DNA repair gene"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Massive splenomegaly with a myeloid leukocytosis and t(9;22) is chronic myelogenous leukemia. The translocation fuses the 3' end of ABL, a tyrosine kinase on chromosome 9, with the 5' end of BCR on chromosome 22.</p><p>The BCR-ABL fusion protein is a constitutively active tyrosine kinase that drives uncontrolled proliferation of myeloid cells. This is the second way translocations activate oncogenes: by creating a new fusion protein rather than simply moving a gene next to a strong promoter.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Anti-apoptotic BCL-2 overexpression is the follicular lymphoma mechanism.",
+     "A chimeric transcription factor (EWS-FLI1) is the Ewing sarcoma t(11;22) mechanism.",
+     "Impaired GTPase activity describes mutant KRAS, a point mutation, not a translocation.",
+     "MLH1 promoter hypermethylation is an epigenetic mechanism in some colon cancers."
+    ],
+    "takeaway": "Chronic myelogenous leukemia t(9;22) creates the BCR-ABL fusion, a constitutively active tyrosine kinase.",
+    "topic": "Chronic myelogenous leukemia",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q05",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 13-year-old girl has 2 months of pain and swelling over her left femoral shaft. Imaging shows a destructive bone lesion with a soft tissue component. Biopsy shows sheets of small, round, uniform tumor cells. Molecular testing shows that a gene on chromosome 22 is fused to a gene on chromosome 11 encoding a member of the ETS family.\n\nHow does this fusion product promote tumor growth?",
+   "choices": [
+    "It phosphorylates tyrosine residues on growth factor receptors without a ligand",
+    "It is overexpressed because it is copied into homogeneously staining regions",
+    "It blocks mitochondrial release of pro-apoptotic signals in lymphocytes",
+    "It binds DNA as an abnormal transcription factor and reprograms target genes",
+    "It removes the GTPase activity of a signaling protein"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>A destructive small round cell tumor of bone in a teenager with a chromosome 11 to 22 fusion involving an ETS family gene is Ewing sarcoma, with t(11;22) fusing the EWS transcription factor gene to FLI-1.</p><p>The fusion produces a chimeric transcription factor that changes the expression of a whole network of target genes, promoting abnormal proliferation and survival. It is an example of a balanced translocation in a soft tissue or bone tumor creating a new oncogenic transcription factor.</p>",
+    "table": null,
+    "why": [
+     "Ligand-independent tyrosine kinase activity describes mutant EGFR or BCR-ABL, not EWS-FLI1.",
+     "Homogeneously staining regions reflect gene amplification, as with NMYC in neuroblastoma.",
+     "Blocking apoptosis in lymphocytes describes BCL-2 overexpression in follicular lymphoma.",
+     "",
+     "Loss of GTPase activity is the KRAS mechanism."
+    ],
+    "takeaway": "Ewing sarcoma t(11;22) fuses EWS with the ETS family factor FLI-1, creating a chimeric transcription factor.",
+    "topic": "Ewing sarcoma",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q06",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 2-year-old child has an abdominal mass arising from the adrenal region. A karyotype of the tumor cells shows dozens of tiny paired chromatin bodies lying free outside the chromosomes. In a second tumor of the same type, a long segment of one chromosome stains evenly without the normal banding pattern. Both tumors carry many copies of a MYC family gene normally located on chromosome 2p.\n\nWhich mechanism converted the proto-oncogene into an oncogene in these tumors?",
+   "choices": [
+    "Balanced translocation to a strong promoter",
+    "Point mutation in the kinase domain",
+    "Gene amplification causing overexpression",
+    "Promoter hypermethylation and silencing",
+    "Aneuploidy from errors in mitosis"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Neuroblastoma, a childhood tumor of the adrenal region, classically shows amplification of NMYC. Highly amplified genes become visible on a karyotype in two mutually exclusive patterns: small extra-chromosomal double minutes, or a homogeneously staining region integrated into a chromosome.</p><p>Each extra copy is transcribed, so the protein is overexpressed. The gene itself is normal; the problem is copy number. Amplification is one of the chromosomal changes, along with translocations, deletions, and aneuploidy, that the lecture lists as somatic mechanisms in cancer.</p>",
+    "table": null,
+    "why": [
+     "A translocation would show exchanged segments between two chromosomes, not double minutes.",
+     "A kinase-domain point mutation (as in EGFR) changes protein activity, not copy number.",
+     "",
+     "Hypermethylation silences genes, typically tumor suppressors; it would not raise expression of MYCN.",
+     "Aneuploidy changes whole chromosome number, not the copy number of one small region."
+    ],
+    "takeaway": "Gene amplification, seen as double minutes or homogeneously staining regions, overexpresses proto-oncogenes such as NMYC in neuroblastoma.",
+    "topic": "Gene amplification",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A colon adenocarcinoma is sequenced. A point mutation is found in a membrane-associated signaling protein that sits downstream of the epidermal growth factor receptor. The mutant protein binds GTP normally, but in vitro it converts GTP to GDP far more slowly than the normal protein.\n\nWhich effect does this mutation have on the cell?",
+   "choices": [
+    "The receptor upstream is amplified on its chromosome",
+    "The protein cannot bind GTP and signaling is lost",
+    "The protein loses its function as a brake at G1/S",
+    "The protein stays active and signals continuously",
+    "The cell becomes unable to repair mismatched bases"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>KRAS is a protein in the EGFR signaling pathway with GTPase activity. GTP-bound KRAS is active; hydrolysis of GTP to GDP switches it off. A mutation that impairs GTPase activity keeps KRAS bound to GTP.</p><p>The result is constitutive activation of downstream pathways that drive growth and proliferation, which the lecture reports in 30 to 40 percent of colon cancers. This is the activating kind of single gene mutation that turns a proto-oncogene into an oncogene, unlike the inactivating mutations seen in tumor suppressors.</p>",
+    "table": null,
+    "why": [
+     "Nothing indicates amplification of EGFR; the change is a point mutation in KRAS.",
+     "The protein binds GTP normally; the defect is in turning it off.",
+     "Loss of a G1/S brake describes RB, a tumor suppressor.",
+     "",
+     "Mismatch repair loss is a separate mechanism (Lynch syndrome or MLH1 silencing)."
+    ],
+    "takeaway": "Activating KRAS mutations impair its GTPase activity, leaving it constitutively active and driving proliferation.",
+    "topic": "KRAS activating mutation",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q08",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 74-year-old woman with no family history of cancer has a right-sided colon adenocarcinoma. The tumor shows loss of a mismatch repair protein. Sequencing of the gene encoding that protein, in both the tumor and her blood, shows a completely normal coding sequence. In the tumor, the promoter of that gene contains extensive methylation of cytosine residues that is absent in her normal colon.\n\nWhich statement best describes this mechanism?",
+   "choices": [
+    "It is an inherited germline loss inactivating the gene",
+    "It is a balanced translocation removing the promoter",
+    "It is a reversible change made without mutation",
+    "It is a large chromosomal deletion of the gene",
+    "It is a nonsense mutation creating a truncated protein"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The gene's sequence is normal, yet the protein is missing and the promoter is heavily methylated only in the tumor. This is epigenetic silencing: a reversible, heritable change in gene expression without mutation of the target gene, through DNA methylation or histone modification.</p><p>Cancer cells show global hypomethylation with selective hypermethylation of tumor suppressor promoters. Hypermethylation of the MLH1 promoter, a mismatch repair gene, is the lecture's example and accounts for a subset of sporadic colon cancers in older patients.</p>",
+    "table": null,
+    "why": [
+     "Her blood and tumor sequences are normal, so there is no germline mutation.",
+     "No rearrangement is described; the promoter is present but methylated.",
+     "",
+     "A deletion would remove the gene, but the full coding sequence is present.",
+     "A nonsense mutation would appear on sequencing, which is normal."
+    ],
+    "takeaway": "Epigenetic silencing by promoter hypermethylation (for example MLH1 in sporadic colon cancer) turns off genes without mutating them.",
+    "topic": "Epigenetic silencing",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q09",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 7-year-old girl has had severe sunburn after minimal sun exposure since infancy, with freckling and dry skin on her face and arms. She has already had a basal cell carcinoma removed from her nose. Cultured skin fibroblasts from her are exposed to ultraviolet light and are unable to remove the abnormal links that form between adjacent bases on the same DNA strand.\n\nWhich DNA repair system is defective?",
+   "choices": [
+    "Mismatch repair",
+    "Homologous recombination",
+    "Proofreading by DNA polymerase",
+    "Telomere maintenance",
+    "Nucleotide excision repair"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Ultraviolet light cross-links adjacent pyrimidines, which blocks normal DNA replication. These lesions are normally removed by nucleotide excision repair. In xeroderma pigmentosum, an autosomal recessive syndrome of DNA instability, one of the excision repair proteins is defective.</p><p>Unrepaired UV damage leads to squamous cell carcinoma, basal cell carcinoma, and melanoma on sun-exposed skin at very young ages.</p>",
+    "table": null,
+    "why": [
+     "Mismatch repair corrects base-pairing errors and is defective in Lynch syndrome.",
+     "Homologous recombination repairs double-strand breaks and is the proposed role of BRCA1/2.",
+     "Proofreading during replication is not the system that removes UV cross-links.",
+     "Telomere maintenance by telomerase relates to replicative lifespan, not UV damage.",
+     ""
+    ],
+    "takeaway": "Xeroderma pigmentosum is an autosomal recessive defect in nucleotide excision repair of UV-induced pyrimidine cross-links, causing early skin cancers.",
+    "topic": "Xeroderma pigmentosum",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 46-year-old woman who never smoked has a lung adenocarcinoma. Molecular testing shows that a segment of the short arm of chromosome 2 has been inverted, fusing the 5' portion of one gene with the 3' portion of a gene encoding a tyrosine kinase. The fusion protein is active in the absence of any ligand.\n\nWhich treatment approach does this finding most directly support?",
+   "choices": [
+    "Drug that blocks BCL-2",
+    "Drug restoring GTPase activity",
+    "Agent that removes promoter methylation",
+    "Inhibitor of the fused kinase",
+    "Therapy targeting a mutant RB protein"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The lecture describes the EML4-ALK fusion in about 4 percent of lung carcinomas: an inversion in the short arm of chromosome 2 produces a constitutively active ALK tyrosine kinase that drives several pro-growth pathways.</p><p>Because the tumor depends on that kinase, it can be targeted by ALK inhibitors. This shows how identifying the specific oncogenic mechanism points to a specific therapy.</p>",
+    "table": null,
+    "why": [
+     "BCL-2 overexpression is the follicular lymphoma mechanism.",
+     "Loss of GTPase activity describes KRAS, not this fusion.",
+     "Promoter methylation silences tumor suppressors; this tumor has an activated oncogene.",
+     "",
+     "RB is a tumor suppressor that is lost, not a target for this fusion."
+    ],
+    "takeaway": "EML4-ALK, from an inversion on chromosome 2p, makes a constitutively active ALK kinase in some lung cancers that can be targeted by ALK inhibitors.",
+    "topic": "EML4-ALK fusion",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 14-month-old boy is brought in because a white pupillary reflex appears in both eyes in flash photographs. Examination shows tumors in both retinas. His father had one eye removed for a retinal tumor as an infant. Genetic testing of the boy's blood leukocytes shows one inactivated copy of a gene on chromosome 13q14. Tumor tissue shows loss of both copies.\n\nWhich statement best explains why this disorder appears dominant in the family?",
+   "choices": [
+    "One mutant allele of this gene is enough to transform a cell",
+    "Every cell carries one hit, so a second hit is likely",
+    "The tumor gene is an oncogene activated by a balanced translocation",
+    "Both alleles were inherited in a mutated state from the father",
+    "The second allele is silenced by imprinting in all paternal cells"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Bilateral retinal tumors in an infant with an affected father and a 13q14 gene inactivated in blood point to familial retinoblastoma from an inherited RB mutation. RB is a tumor suppressor, which is recessive at the cellular level: both alleles must be lost for a cell to become a tumor (the Knudson two-hit hypothesis).</p><p>The syndrome still behaves as dominant in families because the inherited hit is present in every cell of the body, so a second somatic hit in at least one retinal cell is very likely. That is why these children develop multiple, bilateral tumors at an early age, while sporadic tumors need two somatic hits in the same cell.</p>",
+    "table": null,
+    "why": [
+     "A single mutant allele transforms a cell only for oncogenes; RB is a tumor suppressor and the tumor shows loss of both copies.",
+     "",
+     "RB is a tumor suppressor lost by deletion or mutation, not an oncogene activated by translocation.",
+     "Only one inactivated copy is present in his blood; the second was lost in the tumor.",
+     "Imprinting is not the mechanism taught for RB loss; the second allele is mutated or deleted."
+    ],
+    "takeaway": "Tumor suppressor genes are recessive at the cell level, but familial syndromes such as retinoblastoma are inherited as dominant because the germline first hit makes a second somatic hit likely.",
+    "topic": "Tumor suppressor genes and the two-hit hypothesis",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q12",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 29-year-old woman is diagnosed with breast cancer. Her brother had an osteosarcoma at age 16, her mother died of an adrenal cortical carcinoma at 35, and a maternal cousin had leukemia in childhood. Germline testing is ordered.\n\nThe protein encoded by the most likely mutated gene normally performs which function?",
+   "choices": [
+    "Repairs base-pairing errors after DNA replication",
+    "Repairs double-strand breaks by homologous recombination",
+    "Removes UV-induced pyrimidine cross-links",
+    "Binds E2F to hold cells at the G1/S checkpoint",
+    "Senses DNA damage and triggers arrest or apoptosis"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Many different tumors (sarcoma, breast cancer, adrenal cortical carcinoma, leukemia) at unusually young ages across several relatives is Li-Fraumeni syndrome, an autosomal dominant familial cancer syndrome caused by germline TP53 mutations.</p><p>p53 senses genomic damage after activation by ATM/ATR, upregulates p21 to arrest cells at G1/S, and triggers apoptosis when damage cannot be repaired. Without it, damaged cells keep dividing and accumulate the mutations that drive many tumor types.</p>",
+    "table": null,
+    "why": [
+     "Mismatch repair defects cause Lynch syndrome, dominated by colon and endometrial cancer.",
+     "Homologous recombination is the proposed role of BRCA1/2, linked mainly to breast and ovarian cancer.",
+     "Nucleotide excision repair of UV damage is defective in xeroderma pigmentosum, which causes skin cancers.",
+     "Binding E2F is the role of RB, linked to retinoblastoma.",
+     ""
+    ],
+    "takeaway": "Li-Fraumeni syndrome (germline TP53) causes sarcomas, breast cancer, leukemia, brain tumors, and adrenal cortical carcinoma at young ages.",
+    "topic": "Li-Fraumeni syndrome",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q13",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 56-year-old woman has painless, slowly enlarging lymph nodes in her neck and groin that she first noticed over a year ago. A lymph node biopsy shows a neoplastic B-cell population, and cytogenetics shows a reciprocal translocation between chromosomes 14 and 18. The tumor has a low proliferation rate.\n\nWhich hallmark of cancer is most directly produced by this translocation?",
+   "choices": [
+    "Self-sufficiency in growth signals",
+    "Evasion of apoptosis",
+    "Limitless replicative potential",
+    "Sustained angiogenesis",
+    "Ability to invade and metastasize"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>An indolent B-cell lymphoma with t(14;18) is follicular lymphoma, the most common indolent non-Hodgkin lymphoma. The translocation places BCL-2 on chromosome 18 under the control of the immunoglobulin heavy chain promoter on chromosome 14.</p><p>BCL-2 is anti-apoptotic, so its overexpression keeps B cells from undergoing the normal apoptosis they would face in the lymph node. The tumor accumulates cells that fail to die rather than cells that divide quickly, which fits its slow growth and low proliferation rate.</p>",
+    "table": null,
+    "why": [
+     "Self-sufficiency in growth signals describes activated growth signaling, such as mutant EGFR or KRAS.",
+     "",
+     "Limitless replicative potential comes from upregulated telomerase.",
+     "Angiogenesis is not the direct product of BCL-2 overexpression.",
+     "Invasion and metastasis are not the primary effect of this translocation."
+    ],
+    "takeaway": "Follicular lymphoma t(14;18) overexpresses anti-apoptotic BCL-2 under the immunoglobulin heavy chain promoter, producing evasion of apoptosis.",
+    "topic": "Follicular lymphoma and apoptosis",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q14",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 42-year-old man is found to have an adenocarcinoma of the cecum. His sister had endometrial cancer at 45, and his father had colon cancer at 46. Colonoscopy shows only a few polyps. Tumor testing shows that many short repetitive DNA sequences vary in length compared with his normal tissue, and staining shows loss of a mismatch repair protein in the tumor.\n\nWhat is the most likely explanation for his tumor?",
+   "choices": [
+    "Germline mutation of APC with hundreds of polyps",
+    "Germline mutation of a mismatch repair gene",
+    "Sporadic hypermethylation of the MLH1 promoter",
+    "Somatic activating mutation of KRAS alone",
+    "Germline loss of nucleotide excision repair"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Proximal colon cancer in the 40s, few polyps, a first-degree relative with early colon cancer, a sister with endometrial cancer, and loss of a mismatch repair protein together point to Lynch syndrome (hereditary non-polyposis colorectal cancer). It is autosomal dominant, caused by germline mutations in MSH2, MLH1, MSH6, or PMS2.</p><p>Mismatch repair proteins check DNA for base-pairing errors, so their loss lets errors accumulate, including length changes in repetitive sequences. Sporadic MLH1 promoter hypermethylation also causes mismatch repair loss in about 15 percent of colon cancers, but it typically arises later in life without this family pattern.</p>",
+    "table": null,
+    "why": [
+     "APC mutation causes familial adenomatous polyposis with very many polyps; he has only a few.",
+     "",
+     "MLH1 promoter hypermethylation is sporadic and would not explain early cancers across three relatives.",
+     "A single KRAS mutation would not explain repetitive-sequence instability or the family history.",
+     "Nucleotide excision repair loss (xeroderma pigmentosum) causes skin cancers on sun-exposed sites."
+    ],
+    "takeaway": "Lynch syndrome is an autosomal dominant mismatch repair defect causing early proximal colon cancer and endometrial and other cancers.",
+    "topic": "Lynch syndrome",
+    "subject": "Pathology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w01-lec03-q15",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 03 slides",
+   "stem": "A 38-year-old woman has breast cancer. Her mother had ovarian cancer at 50 and her maternal aunt had breast cancer at 41. Germline testing finds one inactivating mutation in a gene on chromosome 17. Her tumor cells, but not her normal cells, have lost the remaining normal copy and show numerous chromosomal breaks and an abnormal chromosome number.\n\nLoss of which DNA repair process best explains the tumor's chromosomal findings?",
+   "choices": [
+    "Homologous recombination of broken DNA",
+    "Correction of single base-pairing errors",
+    "Excision of UV-induced pyrimidine cross-links",
+    "Removal of ribosomal RNA from maturing red cells",
+    "Phosphorylation of p53 by ATM after radiation"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Early breast cancer with relatives who had breast and ovarian cancer suggests an inherited BRCA1 or BRCA2 mutation; BRCA1 is on chromosome 17. These autosomal dominant syndromes still need loss of both copies in the tumor, as the second hit in her tumor shows.</p><p>The lecture notes that BRCA proteins are thought to work in homologous recombination DNA repair. Without them, double-strand breaks are repaired poorly, so cells develop chromosomal breaks and aneuploidy, which is what her tumor shows.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Correction of base-pairing errors is mismatch repair, defective in Lynch syndrome.",
+     "Excision of UV cross-links is nucleotide excision repair, defective in xeroderma pigmentosum.",
+     "Breakdown of ribosomal RNA in red cells is unrelated to breast cancer.",
+     "ATM phosphorylation of p53 is a damage-sensing step, not the process BRCA proteins perform."
+    ],
+    "takeaway": "BRCA1/2 are thought to act in homologous recombination repair; tumors that lose both copies develop chromosomal breaks and aneuploidy.",
+    "topic": "BRCA1 and BRCA2",
+    "subject": "Pathology"
+   },
+   "figures": []
+  }
+ ]
+}

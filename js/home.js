@@ -52,7 +52,7 @@
   await loadMine();
   const pubBlocks = blocks.filter(b => b !== MY);
   // blocks grouped by class year in the Lectures picker; GI unhidden Dec 10, 2026 (Caleb)
-  const YEARS = [["M1", ["MIID II"]], ["M2", ["CARDIO", "PULMONARY", "GI", "RENAL"]]];
+  const YEARS = [["M1", ["MIID II", "HEME ONC"]], ["M2", ["CARDIO", "PULMONARY", "GI", "RENAL"]]];
   const HIDDEN_BLOCKS = new URLSearchParams(location.search).has("preview") ? [] : [];
   // ?block=MIID%20II opens that block, so a class can be sent a link straight to its own questions
   const askBlock = new URLSearchParams(location.search).get("block");

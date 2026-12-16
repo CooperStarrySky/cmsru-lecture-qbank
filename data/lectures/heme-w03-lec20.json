@@ -1,0 +1,369 @@
+{
+ "lecture_id": "heme-w03-lec20",
+ "block": "HEME ONC",
+ "week": 3,
+ "lecture": "20 Pharmacology of Lymphoproliferative Disorders",
+ "contributor": "caleb",
+ "questions": [
+  {
+   "id": "heme-w03-lec20-q01",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 58-year-old woman who never smoked is diagnosed with metastatic non-small cell lung adenocarcinoma. Molecular profiling of the tumor finds a deletion in exon 19 of the gene for a receptor in the HER (ErbB) family. The mutation keeps the receptor's intracellular kinase active without ligand binding, driving the RAS-RAF-MEK-ERK and PI3K-AKT pathways.\n\nWhich of the following drugs is most appropriate to target this tumor's driver?",
+   "choices": [
+    "Imatinib",
+    "Osimertinib",
+    "Alectinib",
+    "Vemurafenib",
+    "Olaparib"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>An exon 19 deletion (or exon 21 mutation) in EGFR (HER1) is a gain-of-function mutation that activates the receptor's tyrosine kinase, giving the tumor a growth and survival advantage. The lecture emphasizes that such activating mutations predict sensitivity to EGFR tyrosine kinase inhibitors, which is why genotype screening is used to select patients.</p><p>EGFR inhibitors span generations: gefitinib and erlotinib (first), afatinib (second) and osimertinib (third). They compete with ATP at the kinase domain and shut off downstream signaling. The other choices hit other drivers: BCR-ABL, ALK, BRAF and PARP.</p>",
+    "table": null,
+    "why": [
+     "Imatinib targets BCR-ABL (and c-KIT and PDGFR), not EGFR.",
+     "",
+     "Alectinib targets ALK fusion proteins, another driver in non-small cell lung cancer.",
+     "Vemurafenib targets mutant BRAF, a serine/threonine kinase.",
+     "Olaparib is a PARP inhibitor for homologous recombination-deficient (BRCA-mutated) tumors."
+    ],
+    "takeaway": "Activating EGFR mutations (exons 19 and 21) in NSCLC predict response to EGFR TKIs (gefitinib, erlotinib, afatinib, osimertinib); molecular profiling selects patients.",
+    "topic": "EGFR tyrosine kinase inhibitors",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q02",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 41-year-old man who never smoked is diagnosed with metastatic lung adenocarcinoma. His tumor has no EGFR mutation. FISH shows a chromosomal rearrangement that fuses part of another gene to the kinase domain of a receptor normally expressed in the developing nervous system, producing a protein that signals constantly without ligand through PI3K-AKT, RAS-MAPK and JAK-STAT.\n\nWhich of the following drugs targets this tumor's driver?",
+   "choices": [
+    "Erlotinib",
+    "Lenalidomide",
+    "Nilotinib",
+    "Sunitinib",
+    "Alectinib"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Anaplastic lymphoma kinase (ALK) is a receptor tyrosine kinase normally expressed in the developing nervous system, first identified as a fusion protein in anaplastic large-cell lymphoma. Activating ALK alterations occur in neuroblastoma and in ALK-positive non-small cell lung cancer, often in younger never-smokers.</p><p>ALK fusion proteins are constitutively active and drive PI3K-AKT, RAS-MAPK and JAK-STAT signaling. Like BCR-ABL, they are oncogenic fusion proteins created by chromosomal rearrangement, and they are targeted with selective kinase inhibitors: alectinib, ceritinib and brigatinib.</p>",
+    "table": null,
+    "why": [
+     "Erlotinib inhibits EGFR, and his tumor has no EGFR mutation.",
+     "Lenalidomide is an immunomodulatory drug acting through cereblon.",
+     "Nilotinib inhibits BCR-ABL, a different fusion kinase.",
+     "Sunitinib is a multi-kinase VEGFR inhibitor that blocks angiogenesis.",
+     ""
+    ],
+    "takeaway": "ALK fusion proteins (ALK-positive NSCLC, ALCL, neuroblastoma) are constitutively active and treated with ALK inhibitors (alectinib, ceritinib, brigatinib).",
+    "topic": "ALK fusion inhibitors",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q03",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 63-year-old man has metastatic clear cell renal carcinoma, a highly vascular tumor. He starts an oral drug that blocks VEGF receptor 2 on endothelial cells along with several other receptor tyrosine kinases. After 3 months, imaging shows less contrast enhancement and some shrinkage of his metastases.\n\nWhich of the following best explains the drug's antitumor effect?",
+   "choices": [
+    "Inhibition of histone deacetylation in the tumor cells",
+    "Inhibition of a mutant EGFR in the tumor cells",
+    "Trapping of PARP on tumor DNA",
+    "Activation of cytotoxic T cells against tumor antigens",
+    "Reduced tumor-induced angiogenesis"
+   ],
+   "answer": 4,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Abnormal angiogenesis is a prerequisite for tumor growth and metastasis. VEGF receptors are receptor tyrosine kinases on endothelial cells, and VEGFR2 is the main mediator of VEGF signaling and a key therapeutic target.</p><p>Most VEGFR inhibitors, such as sorafenib and sunitinib, are multi-kinase inhibitors with limited receptor specificity. By blocking VEGFR2 they reduce tumor-induced angiogenesis and slow progression, seen here as less enhancement on imaging. The lecture notes that combining VEGFR inhibition with other pathway inhibitors (EGFR, FGFR, BRAF) may improve efficacy.</p>",
+    "table": null,
+    "why": [
+     "HDAC inhibition is the mechanism of vorinostat and romidepsin.",
+     "EGFR inhibitors target epithelial tumor cells with activating EGFR mutations, not endothelial VEGF signaling.",
+     "PARP trapping is the mechanism of PARP inhibitors.",
+     "Direct T cell activation is not the mechanism of a VEGFR kinase inhibitor.",
+     ""
+    ],
+    "takeaway": "VEGFR2 drives tumor angiogenesis; multi-kinase inhibitors such as sorafenib and sunitinib block it and slow tumor progression.",
+    "topic": "VEGFR multi-kinase inhibitors",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q04",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 75-year-old woman with relapsed chronic lymphocytic leukemia stopped a BTK inhibitor because of side effects. Her CLL cells depend on hyperactive B cell receptor signaling for survival and proliferation. Her oncologist chooses a drug that blocks a different enzyme in the same signaling network, a lipid kinase isoform found mainly in leukocytes.\n\nWhich of the following drugs fits this description?",
+   "choices": [
+    "Rituximab",
+    "Venetoclax",
+    "Idelalisib",
+    "Fludarabine",
+    "Bortezomib"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>CLL is an accumulation of monoclonal mature B cells whose B cell receptor is often hyperactivated, sending survival and proliferation signals through BTK and PI3K. That dependence makes CLL a prototype for pathway-targeted therapy.</p><p>The lecture's signaling inhibitors are BTK inhibitors (ibrutinib, acalabrutinib, zanubrutinib, pirtobrutinib), PI3K-delta inhibitors (idelalisib, duvelisib) and SYK inhibitors (still investigational). PI3K-delta is the leukocyte isoform. Venetoclax works differently, by blocking BCL-2 to trigger mitochondrial apoptosis.</p>",
+    "table": null,
+    "why": [
+     "Rituximab is an anti-CD20 antibody, not a signaling inhibitor.",
+     "Venetoclax inhibits BCL-2, an apoptosis regulator, not a kinase in receptor signaling.",
+     "",
+     "Fludarabine is a purine analog chemotherapy.",
+     "Bortezomib is a proteasome inhibitor used mainly in myeloma."
+    ],
+    "takeaway": "CLL depends on B cell receptor signaling through BTK and PI3K; PI3K-delta inhibitors (idelalisib, duvelisib) and BTK inhibitors block it, while venetoclax targets BCL-2.",
+    "topic": "PI3K-delta inhibition in CLL",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q05",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 66-year-old man with multiple myeloma receives bortezomib as part of his regimen. His malignant plasma cells secrete enormous amounts of monoclonal immunoglobulin, and a large fraction of the newly made protein misfolds and must be tagged with ubiquitin and degraded.\n\nWhich of the following best explains why myeloma cells are especially sensitive to this drug?",
+   "choices": [
+    "Blocking BTK removes survival signals coming from the B cell receptor on plasma cells",
+    "Misfolded proteins accumulate in cells with very high protein synthesis",
+    "Depleting asparagine stops protein synthesis",
+    "Increasing histone acetylation opens chromatin",
+    "Binding CD38 marks the cells for immune destruction"
+   ],
+   "answer": 1,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Proteasomes degrade ubiquitinated proteins, including misfolded proteins and regulators of the cell cycle and survival. Myeloma cells depend heavily on proteasome function because they synthesize and turn over so much protein.</p><p>Bortezomib (first generation, reversible), carfilzomib (second generation, irreversible) and ixazomib (oral) inhibit the 26S proteasome. Misfolded proteins pile up, cellular stress rises and the cells undergo apoptosis, so myeloma cells are hit hardest.</p>",
+    "table": null,
+    "why": [
+     "BTK inhibition targets B cell receptor signaling in CLL; myeloma cells do not rely on that receptor.",
+     "",
+     "Asparagine depletion is the mechanism of L-asparaginase in ALL.",
+     "Increased histone acetylation is the effect of HDAC inhibitors.",
+     "Anti-CD38 antibodies such as daratumumab act this way, not bortezomib."
+    ],
+    "takeaway": "Proteasome inhibitors (bortezomib reversible, carfilzomib irreversible, ixazomib oral) cause misfolded protein accumulation and apoptosis, especially in myeloma cells with high protein synthesis.",
+    "topic": "Proteasome inhibitors",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q06",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "In a laboratory study, lymphoma cells are treated with panobinostat. Chromatin from the treated cells shows more acetyl groups on histone lysines, the DNA becomes less tightly packed, and transcription of genes encoding cell cycle inhibitors and pro-apoptotic proteins increases. The cells arrest in the cell cycle and many undergo apoptosis.\n\nWhich of the following best describes this drug's mechanism and its most common adverse effect?",
+   "choices": [
+    "Inhibits the proteasome; hepatotoxicity",
+    "Inhibits DNA methyltransferase; teratogenicity and birth defects",
+    "Inhibits histone deacetylases; nausea and diarrhea",
+    "Inhibits PI3K-delta; pancreatitis",
+    "Inhibits topoisomerase; alopecia"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Histone acetylation opens chromatin and increases transcription, while histone deacetylases (HDACs) remove acetyl groups, condensing chromatin and repressing genes. HDAC inhibitors (vorinostat, romidepsin, panobinostat) increase histone acetylation, which raises transcription of pro-apoptotic and cell cycle inhibitory genes, causing cell cycle arrest and apoptosis with relative sparing of normal cells.</p><p>The lecture lists gastrointestinal symptoms (nausea, diarrhea) as the most common adverse effects, along with myelosuppression, and rare but serious pulmonary embolism and deep vein thrombosis.</p>",
+    "table": null,
+    "why": [
+     "Proteasome inhibition describes bortezomib.",
+     "DNA methyltransferase inhibition is the mechanism of azacitidine, not panobinostat.",
+     "",
+     "PI3K-delta inhibition describes idelalisib, which acts on signaling, not chromatin.",
+     "Topoisomerase inhibition is not the mechanism described, and no such drug is taught in this lecture."
+    ],
+    "takeaway": "HDAC inhibitors (vorinostat, romidepsin, panobinostat) increase histone acetylation and transcription of pro-apoptotic genes; most common adverse effects are GI, plus myelosuppression and rare VTE.",
+    "topic": "HDAC inhibitors",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q07",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 52-year-old woman has invasive breast cancer. Tumor testing shows that a receptor tyrosine kinase gene of the HER family is present in many extra copies, so the receptor is heavily overexpressed and forms constitutively active homodimers. Her tumor later progresses with brain metastases, and the receptor is found to have lost the extracellular domain that antibody therapy binds.\n\nWhich mechanism of receptor dysregulation does her tumor show, and which drug class still works against the truncated receptor?",
+   "choices": [
+    "Amplification; an intracellular HER2 kinase inhibitor",
+    "Gain-of-function point mutation in the kinase domain; a BRAF inhibitor with a MEK inhibitor",
+    "Chromosomal fusion; a BCR-ABL inhibitor",
+    "Ligand autocrine loop; a PARP inhibitor",
+    "Kinase domain duplication; a proteasome inhibitor"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The lecture lists five ways receptor tyrosine kinases become dysregulated: gain-of-function mutations, amplifications, fusions or translocations, kinase domain duplication and ligand dysregulation. HER2 (ERBB2) amplification and overexpression occurs in about 15 to 20% of invasive breast cancers; the HER2 homodimer is constitutively active and drives RAS-MAPK and PI3K-AKT signaling.</p><p>Small-molecule HER2 tyrosine kinase inhibitors act inside the cell at the kinase domain, so they still work when the extracellular antibody-binding domain is lost (truncated p95HER2). Lapatinib and tucatinib also show activity in the central nervous system, which matters with brain metastases. They are CYP3A4 substrates and can cause rash and reflux.</p>",
+    "table": null,
+    "why": [
+     "",
+     "BRAF inhibitors target a serine/threonine kinase downstream, not HER2, and this is amplification, not a point mutation.",
+     "Fusions describe BCR-ABL and ALK, and BCR-ABL inhibitors do not act on HER2.",
+     "PARP inhibitors target DNA repair defects, not HER2 signaling.",
+     "Proteasome inhibitors are used in myeloma, not HER2-driven breast cancer."
+    ],
+    "takeaway": "RTK dysregulation includes mutation, amplification (HER2 in 15 to 20% of breast cancer), fusion, kinase domain duplication and ligand loops; HER2 TKIs (lapatinib, tucatinib) act intracellularly, work on truncated HER2 and penetrate the CNS.",
+    "topic": "Receptor tyrosine kinase dysregulation: HER2 amplification",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q08",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 49-year-old man has metastatic melanoma. Tumor sequencing shows a point mutation that makes a serine/threonine kinase constitutively active, so it continuously phosphorylates and activates the next kinase in the mitogen-activated protein kinase pathway, which then activates ERK. His oncologist plans to combine an inhibitor of the mutant kinase with a second drug that blocks the pathway one step further downstream.\n\nWhich of the following pairs fits this plan?",
+   "choices": [
+    "Imatinib with dasatinib",
+    "Gefitinib with lapatinib",
+    "Vemurafenib with trametinib",
+    "Ibrutinib with venetoclax",
+    "Sorafenib with sunitinib"
+   ],
+   "answer": 2,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The mutant kinase is BRAF, a serine/threonine kinase in the MAPK pathway: RAF activates MEK1/2, which activates ERK, which phosphorylates transcription factors driving growth. BRAF mutations occur in melanoma, colorectal cancer, thyroid and lung cancer.</p><p>BRAF inhibitors (vemurafenib, encorafenib, dabrafenib) block the mutant kinase, and MEK inhibitors (trametinib, binimetinib) block the next step, so the pathway is shut off at two points. This combination is approved for melanoma and thyroid cancer.</p>",
+    "table": null,
+    "why": [
+     "Imatinib and dasatinib both target BCR-ABL in CML.",
+     "Gefitinib and lapatinib are receptor tyrosine kinase inhibitors of EGFR and HER2, which sit upstream of RAF.",
+     "",
+     "Ibrutinib and venetoclax target BTK and BCL-2 in CLL.",
+     "Sorafenib and sunitinib are multi-kinase VEGFR inhibitors that block angiogenesis."
+    ],
+    "takeaway": "BRAF is a serine/threonine kinase activating MEK then ERK; BRAF inhibitors (vemurafenib, encorafenib, dabrafenib) are combined with MEK inhibitors (trametinib, binimetinib) in melanoma and thyroid cancer.",
+    "topic": "BRAF and MEK inhibition",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q09",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 54-year-old man with Philadelphia chromosome positive chronic myeloid leukemia has taken an oral drug that blocks ATP binding to the fusion kinase for 3 years. His BCR-ABL transcript level by PCR is now rising, and sequencing shows a new mutation in the kinase domain that lowers the drug's binding. Separately, he recently began clarithromycin, a strong CYP3A4 inhibitor, for a respiratory infection.\n\nWhich of the following is the best next drug, and what is the concern with clarithromycin?",
+   "choices": [
+    "Switch to alectinib; clarithromycin induces its metabolism",
+    "Switch to vemurafenib; clarithromycin lowers its levels",
+    "Add olaparib; clarithromycin has no interaction",
+    "Switch to dasatinib or nilotinib; clarithromycin can raise kinase inhibitor levels",
+    "Continue the same drug at the same dose; clarithromycin blocks its absorption"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Imatinib inhibits BCR-ABL (as well as PDGFR and c-KIT) by blocking ATP binding, which stops proliferation and induces apoptosis in Philadelphia-positive cells. A kinase domain mutation that reduces imatinib binding causes resistance, shown here by a rising BCR-ABL transcript. The lecture lists dasatinib and nilotinib for cells that have become resistant to imatinib.</p><p>All three are taken orally and metabolized in the liver by CYP3A4, so CYP3A4 inhibitors such as clarithromycin can raise their blood levels and toxicity, while inducers can lower them. Drug interactions need to be checked whenever a new medication is started.</p>",
+    "table": null,
+    "why": [
+     "Alectinib targets ALK, not BCR-ABL.",
+     "Vemurafenib targets BRAF, not BCR-ABL.",
+     "Olaparib is a PARP inhibitor and has no role in CML.",
+     "",
+     "Continuing a drug the clone has become resistant to would allow progression."
+    ],
+    "takeaway": "Imatinib blocks ATP binding to BCR-ABL (also PDGFR, c-KIT); dasatinib and nilotinib treat imatinib resistance; all are CYP3A4 substrates, so watch for interactions.",
+    "topic": "BCR-ABL inhibitors: resistance and drug interactions",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q10",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 44-year-old woman with recurrent ovarian cancer carries an inherited mutation that disables a key protein needed for error-free repair of double-strand DNA breaks by homologous recombination. Her normal cells still have one working copy of the gene, but her tumor cells have lost both. She is started on an oral drug that blocks an enzyme that detects single-strand breaks and traps that enzyme on DNA.\n\nWhich of the following best explains why this drug kills her tumor cells while largely sparing her normal cells?",
+   "choices": [
+    "Unrepaired breaks become double-strand breaks that only intact homologous recombination can fix",
+    "The drug blocks a constitutively active fusion kinase present only in tumor cells",
+    "The drug depletes an amino acid that only tumor cells cannot make",
+    "The drug blocks new blood vessel growth into the tumor",
+    "The drug degrades transcription factors needed by plasma cells"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>The drug is a PARP (poly ADP-ribose polymerase) inhibitor such as olaparib. PARP detects single-strand breaks and recruits repair proteins. When PARP is blocked and trapped on DNA, single-strand breaks persist and turn into double-strand breaks during replication.</p><p>Normal cells repair those double-strand breaks by homologous recombination. Her tumor cells have lost both copies of BRCA1/2, so they cannot, and they die. Losing either pathway alone is survivable, but losing both is lethal, which is called synthetic lethality. That selectivity is why PARP inhibitors are used in homologous recombination-deficient (BRCA-mutated) cancers.</p>",
+    "table": null,
+    "why": [
+     "",
+     "Blocking a fusion kinase describes BCR-ABL or ALK inhibitors.",
+     "Depleting an amino acid the tumor cannot make describes L-asparaginase in ALL.",
+     "Blocking angiogenesis describes VEGFR inhibitors such as sorafenib and sunitinib.",
+     "Degrading Ikaros and Aiolos describes lenalidomide in myeloma."
+    ],
+    "takeaway": "PARP inhibitors (olaparib, niraparib, talazoparib, rucaparib) cause synthetic lethality in homologous recombination-deficient (BRCA1/2) tumors by turning single-strand breaks into unrepairable double-strand breaks.",
+    "topic": "PARP inhibitors and synthetic lethality",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q11",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 34-year-old woman with relapsed multiple myeloma is to start an oral thalidomide derivative. In her myeloma cells the drug binds a component of an E3 ubiquitin ligase complex and redirects it to tag two lymphoid transcription factors for destruction, which impairs survival signaling. Before the first prescription she is enrolled in a program requiring two forms of contraception and regular pregnancy tests.\n\nWhich of the following best describes this drug's mechanism and the reason for the program?",
+   "choices": [
+    "Inhibits BCL-2; it causes tumor lysis",
+    "Inhibits the 26S proteasome; it causes hepatotoxicity",
+    "Depletes asparagine; it causes pancreatitis",
+    "Binds cereblon to degrade Ikaros and Aiolos; it can be teratogenic",
+    "Inhibits histone deacetylases; it causes diarrhea"
+   ],
+   "answer": 3,
+   "evidence": [],
+   "explain": {
+    "html": "<p>Lenalidomide, a thalidomide derivative, is an immunomodulatory drug with antineoplastic and anti-angiogenic effects. It binds cereblon (CRBN), part of an E3 ubiquitin ligase, which then ubiquitinates the transcription factors IKZF1 (Ikaros) and IKZF3 (Aiolos) for proteasomal degradation. Losing them impairs survival signaling and induces apoptosis in myeloma and other B cell malignancies.</p><p>The lecture flags that lenalidomide can be teratogenic, like its parent thalidomide, which is why a woman of childbearing age must avoid pregnancy while taking it.</p>",
+    "table": null,
+    "why": [
+     "BCL-2 inhibition is venetoclax.",
+     "26S proteasome inhibition is the mechanism of bortezomib, carfilzomib and ixazomib.",
+     "Asparagine depletion is L-asparaginase, used in ALL.",
+     "",
+     "HDAC inhibition is vorinostat, romidepsin and panobinostat."
+    ],
+    "takeaway": "Lenalidomide binds cereblon (an E3 ubiquitin ligase component), causing degradation of IKZF1 (Ikaros) and IKZF3 (Aiolos) in myeloma cells; it can be teratogenic.",
+    "topic": "Lenalidomide: cereblon and teratogenicity",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  },
+  {
+   "id": "heme-w03-lec20-q12",
+   "source": "practice",
+   "source_ref": "Written from the 2025-26 Lecture 20 slides",
+   "stem": "A 6-year-old boy with newly diagnosed acute lymphoblastic leukemia receives a multidrug induction regimen that includes a pegylated enzyme. Three weeks later he develops severe epigastric pain radiating to the back with vomiting, and his serum lipase is markedly elevated.\n\nWhich of the following best explains why the enzyme selectively kills his leukemic cells, and what is the likely cause of his new symptoms?",
+   "choices": [
+    "Blasts cannot make asparagine; pancreatitis is a known adverse effect",
+    "The enzyme traps PARP on blast DNA; myelosuppression with bone marrow pain causes his symptoms",
+    "The enzyme inhibits BCR-ABL; fluid retention causes his pain",
+    "The enzyme degrades Ikaros in the blasts; teratogenicity explains his symptoms",
+    "The enzyme blocks the proteasome; neuropathy explains his symptoms"
+   ],
+   "answer": 0,
+   "evidence": [],
+   "explain": {
+    "html": "<p>L-asparaginase (pegaspargase in its pegylated form) is used mainly in acute lymphoblastic leukemia. ALL cells express little or no asparagine synthetase, so they depend on asparagine from the blood: they are auxotrophic for it. The enzyme depletes circulating asparagine, protein synthesis in the blasts stops, and they undergo apoptosis. Normal cells can make their own asparagine and are relatively spared.</p><p>The lecture's high-yield adverse effects are hepatotoxicity, pancreatitis, bleeding and thrombosis, and hypersensitivity reactions. Severe epigastric pain radiating to the back with a high lipase is pancreatitis.</p>",
+    "table": null,
+    "why": [
+     "",
+     "PARP trapping is the mechanism of PARP inhibitors, which are not used in ALL.",
+     "BCR-ABL inhibition describes imatinib and related drugs.",
+     "Ikaros degradation is the mechanism of lenalidomide.",
+     "Proteasome inhibition is the mechanism of bortezomib in myeloma."
+    ],
+    "takeaway": "L-asparaginase depletes circulating asparagine, killing ALL cells that lack asparagine synthetase (auxotrophy); adverse effects are hepatotoxicity, pancreatitis, bleeding/thrombosis and hypersensitivity.",
+    "topic": "L-asparaginase",
+    "subject": "Pharmacology"
+   },
+   "figures": []
+  }
+ ]
+}
